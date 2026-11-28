@@ -1975,7 +1975,8 @@ async def aud_status(course) -> dict:
     if not _lg:
         lg_load()
     for b, bk in sorted(_lg.items()):                  # Lug‘at audiosi: har 15 unitga bitta paket
-        stems += sorted({lg_pack(b, u) for u in bk["units"]}, key=lambda n: (len(n), n))
+        # faqat so'zli unitlar — grammatika kitoblarida (Round-Up, Grammarway, Destination) ovozli so'z paketi yo'q va kerak emas
+        stems += sorted({lg_pack(b, u) for u, x in bk["units"].items() if (x or {}).get("words")}, key=lambda n: (len(n), n))
     reg = {n: i for (c, n), i in (await aud_registered()).items() if c == course}
     files = []
     for st in stems:

@@ -5212,11 +5212,11 @@ async function renderBooks(){
           ${buy && lst === "ustoz" && !x.home ? (inBuy.has(bkK(x.title)) ? `<span class="tag buyt" title="Sotib olish ro‘yxatida">🛒</span>` : `<button data-lbuy="${x.id}" style="padding:6px" aria-label="Sotib olish ro‘yxatiga">🛒</button>`) : ""}
           ${lst === "borrowed" && lib.can_edit ? `<button class="btn ghost sm" data-lret="${x.id}" data-v="${x.returned ? 0 : 1}" ${x.returned ? 'aria-label="Qaytarishni bekor qilish"' : ""}>${x.returned ? "↺" : "✅ Qaytarildi"}</button>` : ""}
           ${x.can_edit ? `<button data-le="${x.id}" style="padding:6px" aria-label="Tahrirlash">✏️</button>` : ""}${x.can_del !== false ? `<button data-ld="${x.id}" style="color:var(--ink-3);padding:6px" aria-label="O‘chirish">✕</button>` : ""}</div>`; }).join("")}</div>${pager(lst, L.length)}`
-        : `<div class="empty"><b>Ro‘yxat bo‘sh</b>Pastdan bir yo‘la kiriting.</div>`}
-      <details class="card" ${L.length ? "" : "open"}><summary style="font-weight:600;cursor:pointer">＋ Ro‘yxat bilan kiritish</summary>
+        : `<div class="empty"><b>Ro‘yxat bo‘sh</b>${lst === "ustoz" && !lib.can_edit ? "Ustoz tavsiyasini admin qo‘shadi." : "Pastdan bir yo‘la kiriting."}</div>`}
+      ${lst === "ustoz" && !lib.can_edit ? "" : `<details class="card" ${L.length ? "" : "open"}><summary style="font-weight:600;cursor:pointer">＋ Ro‘yxat bilan kiritish</summary>
         <p class="note" style="margin:6px 0">Har qatorda bitta kitob: <i>Nomi — Muallif (320 bet)</i>. Raqamlar o‘zi olib tashlanadi, bor kitob qayta qo‘shilmaydi.</p>
         <textarea id="lT" rows="6" placeholder="1. O‘tkan kunlar — Abdulla Qodiriy (384 bet)&#10;2. Boburnoma — Zahiriddin Muhammad Bobur"></textarea>
-        <div class="acts"><button class="btn" id="lAdd" data-list="${lst}">Qo‘shish</button></div></details>`;
+        <div class="acts"><button class="btn" id="lAdd" data-list="${lst}">Qo‘shish</button></div></details>`}`;      // Ustoz tavsiyasi — faqat admin
   };
   const body = S.bkTab === "reading" ? ((reading && B.reading.length > 1 ? sortBar("reading") : "") + reading || `<div class="empty"><b>Hozir o‘qilayotgan kitob yo‘q</b>${ed ? "«＋ Kitob» bilan qo‘shing yoki «O‘qimoqchi»dan boshlang." : ""}</div>`)
     : S.bkTab === "want" ? (B.want.length ? sortBar("want") + `<div class="list">${sorted("want", B.want).map(b => `<div class="item"><div class="body"><div class="t">${b.private ? "🔒 " : ""}${esc(b.title)}</div>
@@ -8163,7 +8163,8 @@ const presList = () => { const it = PRES.j && PRES.j.items ? Object.entries(PRES
   let qm = null; try { qm = new URLSearchParams(location.search).get("mode"); } catch(e){}
   S.mode = !S.staff ? "member" : (qm === "admin" || qm === "member") ? qm : await chooseMode();
   if (S.mode === "admin") S.tab = "panel";
-  try { const qt = new URLSearchParams(location.search).get("tab"); if (TABS_ALL().some(t => t[0] === qt)) S.tab = qt; } catch(e){}
+  try { const qp = new URLSearchParams(location.search), qt = qp.get("tab"); if (TABS_ALL().some(t => t[0] === qt)) S.tab = qt;
+    if (S.tab === "books" && /^(reading|want|done|quiz|ustoz|home|borrowed|buy)$/.test(qp.get("bk") || "")) S.bkTab = qp.get("bk"); } catch(e){}
   await presPing();
   await render();
   hideSplash();
