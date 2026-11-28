@@ -3418,6 +3418,29 @@ async def f_settings(request, body):
 
 
 @api
+async def f_admin(request, body):
+    """⭐ Admin paneli: umumiy statistika (faqat ADMIN_IDS)."""
+    uid = request["uid"]
+    if not is_admin(uid):
+        raise FamError("Bu bo‘lim faqat admin uchun.", 403)
+    t = d_iso(today())
+    wk = d_iso(today() - timedelta(days=6))
+    enr = await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_enroll")
+    pr = await db.fetchrow("SELECT COUNT(DISTINCT user_id) AS n FROM kurs_prog WHERE at>=?", t)
+    duels = await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_duel_match WHERE state='done'")
+    pc = _pclock()
+    newest = sorted(_members.values(), key=lambda m: m.get("created_at") or "", reverse=True)[:10]
+    return {"users": len(_members), "today": sum(1 for m in _members.values() if (m.get("created_at") or "")[:10] == t),
+            "week": sum(1 for m in _members.values() if (m.get("created_at") or "")[:10] >= wk),
+            "enrolled": int((enr or {}).get("n") or 0), "lesson_today": int((pr or {}).get("n") or 0),
+            "online": sum(1 for x in _seen.values() if pc - x <= PRES_ON), "active24": sum(1 for x in _seen.values() if pc - x < 86400),
+            "friend_pairs": sum(len(v) for v in _friends.values()) // 2, "duels": int((duels or {}).get("n") or 0),
+            "admins": [{"id": a, "name": member_name(a)} for a in ADMIN_IDS],
+            "newest": [{"name": m.get("name") or "", "username": m.get("username") or "", "at": m.get("created_at") or "",
+                        "ref": member_name(m["ref"]) if m.get("ref") else ""} for m in newest]}
+
+
+@api
 async def f_friends(request, body):
     """👥 Do'stlar: GET — ro'yxat va taklif havolasi; POST {del: id} — o'chirish; {vs: id} — haftalik raqib."""
     uid = request["uid"]
@@ -3487,7 +3510,7 @@ def add_routes(app: web.Application, bot):
     app.router.add_post("/fapi/clientlog", f_clientlog)
     app.router.add_get("/fapi/batch", f_batch)
     app.router.add_post("/fapi/batch", f_batch)
-    for path, fn in (("me", f_me), ("friends", f_friends), ("presence", f_presence), ("apptime", f_apptime),
+    for path, fn in (("me", f_me), ("admin", f_admin), ("friends", f_friends), ("presence", f_presence), ("apptime", f_apptime),
                      ("kurs", f_kurs), ("kurs/day", f_kurs_day), ("kurs/srs", f_kurs_srs), ("kurs/ask", f_kurs_ask), ("kurs/report", f_kurs_report),
                      ("kurs/mist", f_kurs_mist), ("kurs/words", f_kurs_words), ("kurs/mock", f_kurs_mock), ("kurs/notify", f_kurs_notify),
                      ("kurs/coins", f_kurs_coins), ("kurs/duel", f_kurs_duel), ("hduel", f_hduel), ("duel/inbox", f_duel_inbox),

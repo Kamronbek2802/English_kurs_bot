@@ -1384,6 +1384,7 @@ const dual = () => S.role === "manager" && S.members.some(m => m.id === S.me.id)
 const isMgr = () => S.role === "manager" && !(dual() && S.view === "member");
 /* 🔗 Kurs video havolalari — faqat Menejer ko‘rinishida (ikki rolli foydalanuvchi «A’zo» ko‘rinishida o‘zgartira olmaydi) */
 const vEditOk = () => S.role === "admin";
+const isAdm = () => S.role === "admin";
 const couple = () => S.members.map(m => m.id);
 const who = id => id == null ? "both" : isMgr() ? (id === couple()[0] ? "me" : "sp") : (id === S.me.id ? "me" : "sp");
 const nameOf = id => id == null ? (isMgr() ? "Ikkalasi" : "Ikkalamiz") : ((S.members.find(m => m.id === id) || {}).name || "A’zo");
@@ -1423,7 +1424,7 @@ function drawNav(){
 }
 function header(title, sub){
   return `${DEMO ? `<p class="demo">Namuna rejimi — haqiqiy ma’lumotlar Telegram ichida</p>` : ""}
-    <div class="hdr"><div><h1>${title}</h1>${sub || isMgr() ? `<small>${isMgr() ? `<span class="role">Menejer</span> ` : ""}${sub || ""}</small>` : ""}</div>
+    <div class="hdr"><div><h1>${title}</h1>${sub || isMgr() || isAdm() ? `<small>${isMgr() ? `<span class="role">Menejer</span> ` : isAdm() ? `<span class="role">⭐ Admin</span> ` : ""}${sub || ""}</small>` : ""}</div>
       <div style="display:flex;gap:6px;align-items:center">${S.me && !isMgr() ? `<button class="cpill hdc" id="hdCoin" aria-label="Tangalar: ${S.coins ?? 0}">🪙 <b>${S.coins ?? 0}</b></button>` : ""}${S.me && S.me.school_bot ? `<button class="ico" id="schBot" aria-label="Maktab ilovasiga o‘tish" title="Maktab">🏫</button>` : ""}${dual() ? `<button class="ico rolesw" id="roleSw" aria-label="Rolni almashtirish">${isMgr() ? "⭐" : "👤"}</button>` : ""}<button class="ico" id="setBtn" aria-label="Sozlamalar">⚙️</button></div></div>`;
 }
 function bindHeader(){
@@ -6012,9 +6013,11 @@ function openSettings(){
     <button class="btn ghost" id="xNav" style="width:100%;margin-top:10px">🧭 Pastki menyuni sozlash</button>
     ${TGV8 ? `<div class="setrow"><div><b>📲 Telefon ekraniga belgi</b><small id="hsS">Ilova bosh ekranda alohida ikonka bo‘lib turadi</small></div><button class="btn ghost sm" id="xHome">Qo‘shish</button></div>
       ${MOBILE ? `<div class="setrow"><div><b>⛶ To‘liq ekran</b><small>Telegram paneli yashirinadi, ilova butun ekranni egallaydi</small></div><label class="sw"><input type="checkbox" id="xFs" ${fsWanted() ? "checked" : ""}><span></span></label></div>` : ""}` : ""}
+    ${isAdm() ? `<span class="lbl">⭐ Admin paneli</span><div class="card" style="margin:0;padding:8px 12px" id="xAdm"><p class="note">Yuklanmoqda…</p></div>` : ""}
     <p class="note" style="margin:10px 2px 0;text-align:right">English kurs · 1-versiya</p>
     <div class="acts"><button class="btn" id="xSave">Saqlash</button></div>`);
   if ($("#xTime")) appTimeBox($("#xTime"));
+  if ($("#xAdm")) adminBox($("#xAdm"));
   el.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => { if (b.dataset.lang === LANG) return;
     try { localStorage.setItem("oila_lang", b.dataset.lang); } catch(e){} haptic("medium"); location.reload(); });
   $("#xNav").onclick = openNavEdit;
@@ -6041,6 +6044,19 @@ function openSettings(){
       const m = S.members.find(x => x.id === S.me.id); if (m) m.name = S.me.name;
       closeSheet(); toast("Saqlandi"); render(); } catch(e){ toast(e.message); }
   };
+}
+
+async function adminBox(box){
+  try {
+    const a = await api("/fapi/admin");
+    const row = (t, v) => `<div class="rowx"><span>${t}</span><b>${v}</b></div>`;
+    box.innerHTML = row("👥 Foydalanuvchilar", `${a.users} <small class="muted">· bugun +${a.today} · 7 kunda +${a.week}</small>`)
+      + row("🎓 Kursga yozilgan", a.enrolled) + row("📖 Bugun dars qilgan", a.lesson_today)
+      + row("🟢 Hozir ilovada", `${a.online} <small class="muted">· 24 soatda ${a.active24}</small>`)
+      + row("🤝 Do‘st juftliklari", a.friend_pairs) + row("⚔️ O‘tkazilgan duellar", a.duels)
+      + `<details class="kdet" style="margin-top:6px"><summary>🆕 Eng yangi foydalanuvchilar</summary>${a.newest.map(m => `<div class="rowx"><span>${esc(m.name)}${m.username ? ` <small class="muted">@${esc(m.username)}</small>` : ""}${m.ref ? ` <small class="muted">· ${esc(m.ref)} taklifi</small>` : ""}</span><small>${esc(String(m.at).slice(5, 16))}</small></div>`).join("")}</details>`
+      + `<p class="note" style="margin:6px 0 0">Adminlar: ${a.admins.map(x => esc(x.name)).join(", ")}. Video havolalari — Kurs → 🎬 Video darslar; tanga sozlamalari — 🪙 → ⚙️ Admin.</p>`;
+  } catch(e){ box.innerHTML = `<p class="note">${esc(e.message)}</p>`; }
 }
 
 /* ================= 👥 Do'stlar: taklif havolasi, ro'yxat, haftalik raqib ================= */
