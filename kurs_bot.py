@@ -1703,12 +1703,12 @@ async def vid_link_all(username, msg_id, n) -> int:
 KURS_CHANNELS = {x.strip().lstrip("@").lower() for x in os.getenv("KURS_CHANNEL", "english_kurs_er").split(",") if x.strip()}
 
 
-async def ch_ok_auto(m) -> dict:
+async def ch_ok_auto(chat) -> dict:
     """Tasdiqlangan kanallar ro'yxati; oldindan tasdiqlangan kanal birinchi postidayoq unga qo'shiladi."""
     ok = await _kvj("kvch_ok", {})
-    cid, un = str(m.chat.id), (m.chat.username or "")
+    cid, un = str(chat.id), (chat.username or "")
     if cid not in ok and un.lower() in KURS_CHANNELS:
-        ok[cid] = {"username": un, "title": m.chat.title or "", "lessons": {}, "pre": True}
+        ok[cid] = {"username": un, "title": chat.title or "", "lessons": {}, "pre": True}
         await kv_set("kvch_ok", json.dumps(ok, ensure_ascii=False))
     return ok
 
@@ -1845,23 +1845,24 @@ async def aud_register(name, info, bot=None) -> int:
     return n
 
 
-async def aud_channel_post(m: Message, bot=None):
+async def aud_channel_post(m: Message, bot=None, chat=None, mid=None):
+    chat, mid = chat or m.chat, mid or m.message_id      # /skan: forward qilingan post — asl kanal va post raqami
     doc = m.document or m.audio          # .m4a ni Telegram ko'pincha «musiqa» (audio) qilib yuboradi — nomi baribir saqlanadi
     fm = AUD_FILE_RX.match(str(doc.file_name or "")) if doc else None
     if not fm:
         return None
     name = f"{fm.group(1).lower()}.{fm.group(2).lower()}"
-    if not m.chat.username:
-        await kv_set("kvch_warn", json.dumps({"id": m.chat.id, "title": m.chat.title or "", "at": now().isoformat(timespec="seconds")}, ensure_ascii=False))
+    if not chat.username:
+        await kv_set("kvch_warn", json.dumps({"id": chat.id, "title": chat.title or "", "at": now().isoformat(timespec="seconds")}, ensure_ascii=False))
         return "private"
-    info = {"file_id": doc.file_id, "uid": doc.file_unique_id, "size": doc.file_size or 0, "msg": m.message_id, "chat": m.chat.id}
-    ok = await ch_ok_auto(m)
-    cid = str(m.chat.id)
+    info = {"file_id": doc.file_id, "uid": doc.file_unique_id, "size": doc.file_size or 0, "msg": mid, "chat": chat.id}
+    ok = await ch_ok_auto(chat)
+    cid = str(chat.id)
     if cid in ok:
         await aud_register(name, info, bot)
         return "audio"
     pend = await _kvj("kvch_pend", {})
-    p = pend.setdefault(cid, {"username": m.chat.username, "title": m.chat.title or "", "posts": {}})
+    p = pend.setdefault(cid, {"username": chat.username, "title": chat.title or "", "posts": {}})
     p.setdefault("audio", {})[name] = info
     await kv_set("kvch_pend", json.dumps(pend, ensure_ascii=False))
     return "pending"
@@ -1893,8 +1894,9 @@ async def aud_status(course) -> dict:
             "channel": sum(1 for x in files if x["state"] in ("ok", "loading", "chan"))}
 
 
-async def vid_channel_post(m: Message, bot=None):
-    a = await aud_channel_post(m, bot)
+async def vid_channel_post(m: Message, bot=None, chat=None, mid=None):
+    chat, mid = chat or m.chat, mid or m.message_id
+    a = await aud_channel_post(m, bot, chat, mid)
     if a:
         return a
     v = m.video
@@ -1902,27 +1904,27 @@ async def vid_channel_post(m: Message, bot=None):
     is_vid = bool(v) or bool(doc and ((doc.mime_type or "").startswith("video/") or re.search(r"\.(mp4|mov|m4v|webm|mkv)$", doc.file_name or "", re.I)))
     if not is_vid:
         return "skip"
-    un = m.chat.username
+    un = chat.username
     if not un:
-        await kv_set("kvch_warn", json.dumps({"id": m.chat.id, "title": m.chat.title or "", "at": now().isoformat(timespec="seconds")}, ensure_ascii=False))
+        await kv_set("kvch_warn", json.dumps({"id": chat.id, "title": chat.title or "", "at": now().isoformat(timespec="seconds")}, ensure_ascii=False))
         return "private"
     n = vid_lesson_num((v.file_name if v else None) or (doc.file_name if doc else None), m.caption or m.text)
     if not n:
         return "nonum"
-    await vp_fid_save(un, m.message_id, v or doc)
-    ok = await ch_ok_auto(m)
-    cid = str(m.chat.id)
+    await vp_fid_save(un, mid, v or doc)
+    ok = await ch_ok_auto(chat)
+    cid = str(chat.id)
     if cid in ok:
-        ok[cid].update({"username": un, "title": m.chat.title or ok[cid].get("title", "")})
+        ok[cid].update({"username": un, "title": chat.title or ok[cid].get("title", "")})
         lk = ok[cid].setdefault("lessons", {})
-        lk[str(n)] = m.message_id
+        lk[str(n)] = mid
         await kv_set("kvch_ok", json.dumps(ok, ensure_ascii=False))
-        await vid_link_all(un, m.message_id, n)
+        await vid_link_all(un, mid, n)
         return "linked"
     pend = await _kvj("kvch_pend", {})
-    p = pend.setdefault(cid, {"username": un, "title": m.chat.title or "", "posts": {}})
-    p.update({"username": un, "title": m.chat.title or p.get("title", "")})
-    p["posts"][str(n)] = m.message_id
+    p = pend.setdefault(cid, {"username": un, "title": chat.title or "", "posts": {}})
+    p.update({"username": un, "title": chat.title or p.get("title", "")})
+    p["posts"][str(n)] = mid
     await kv_set("kvch_pend", json.dumps(pend, ensure_ascii=False))
     return "pending"
 
@@ -5350,6 +5352,102 @@ async def cmd_stat(message: Message):
     act = sum(1 for x in _seen.values() if _pclock() - x < 86400)
     await message.answer(f"📊 Foydalanuvchilar: <b>{len(_members)}</b> (bugun +{new})\n🎓 Kursga yozilgan: <b>{(enr or {}).get('n') or 0}</b>\n"
                          f"🟢 Oxirgi 24 soatda ilovada: <b>{act}</b>")
+
+
+# --- 🔎 /skan — kanaldagi ESKI postlarni ulash. Bot kanalga admin bo'lishidan oldingi postlarni Telegram botga yubormaydi,
+# shuning uchun bot har bir postni adminga jim forward qiladi, fayl nomini o'qib ulaydi va forwardni darhol o'chiradi.
+_SKAN = {"run": False}
+
+
+async def skan_last_id(ch) -> int:
+    """Ochiq kanalning oxirgi post raqami (t.me/s/<kanal> sahifasidan); topilmasa 0."""
+    import aiohttp
+    try:
+        async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=20)) as s_:
+            async with s_.get(f"https://t.me/s/{ch}") as r:
+                html = await r.text()
+        ids = [int(x) for x in re.findall(rf"{re.escape(ch)}/(\d+)", html, re.I)]
+        return max(ids) if ids else 0
+    except Exception:
+        return 0
+
+
+async def skan_run(bot: Bot, uid: int, ch: str, a: int, b: int, status: Message):
+    from aiogram.exceptions import TelegramRetryAfter
+    cnt = {"audio": 0, "linked": 0, "pending": 0, "skip": 0, "nonum": 0, "empty": 0}
+    last = a - 1
+    try:
+        chat = await bot.get_chat(f"@{ch}")
+        miss = 0
+        for mid in range(a, b + 1):
+            if not _SKAN["run"]:
+                break
+            last = mid
+            fm = None
+            for _ in range(3):
+                try:
+                    fm = await bot.forward_message(chat_id=uid, from_chat_id=chat.id, message_id=mid, disable_notification=True)
+                    break
+                except TelegramRetryAfter as e:
+                    await asyncio.sleep(e.retry_after + 1)
+                except Exception:
+                    break
+            if not fm:
+                cnt["empty"] += 1
+                miss += 1
+                if b == 10 ** 6 and miss >= 50:          # oxiri noma'lum — ketma-ket 50 ta bo'sh raqamdan keyin to'xtaymiz
+                    break
+                continue
+            miss = 0
+            try:
+                r = await vid_channel_post(fm, bot, chat, mid) or "skip"
+                cnt[r if r in cnt else "skip"] += 1
+            except Exception:
+                log.exception("🔎 skan: %s/%s", ch, mid)
+            finally:
+                try:
+                    await bot.delete_message(chat_id=uid, message_id=fm.message_id)
+                except Exception:
+                    pass
+            if mid % 25 == 0:
+                try:
+                    await status.edit_text(f"🔎 Skan: {mid}/{b if b < 10 ** 6 else '?'} · 🔊 {cnt['audio']} · ▶ {cnt['linked']}")
+                except Exception:
+                    pass
+            await asyncio.sleep(0.7)
+    except Exception as e:
+        log.exception("🔎 skan to'xtadi")
+        cnt["xato"] = type(e).__name__
+    finally:
+        _SKAN["run"] = False
+    await bot.send_message(uid, f"✅ Skan tugadi (@{ch}, {a}–{last}).\n"
+                                f"🔊 Audio fayllar: <b>{cnt['audio']}</b>\n▶ Video darslar: <b>{cnt['linked']}</b>\n"
+                                f"⏳ Tasdiq kutayotgan: {cnt['pending']}\n❔ Video, lekin dars raqami topilmadi: {cnt['nonum']}\n"
+                                f"▫️ Boshqa postlar: {cnt['skip']} · bo‘sh raqamlar: {cnt['empty']}"
+                                + (f"\n⚠️ Xato: {cnt['xato']}" if cnt.get("xato") else ""))
+
+
+@router.message(Command("skan"), F.chat.type == ChatType.PRIVATE)
+async def cmd_skan(message: Message, command: CommandObject):
+    """/skan [kanal] [dan] [gacha] — kanal postlarini qaytadan o'qib, audio va videolarni ulaydi. /skan stop — to'xtatish."""
+    if not is_admin(message.from_user.id):
+        return
+    args = (command.args or "").split()
+    if args[:1] == ["stop"]:
+        _SKAN["run"] = False
+        await message.answer("⏹ Skan to‘xtatilmoqda…")
+        return
+    if _SKAN["run"]:
+        await message.answer("🔎 Skan allaqachon ketyapti. To‘xtatish: /skan stop")
+        return
+    ch = next((x.lstrip("@") for x in args if not x.isdigit()), None) or sorted(KURS_CHANNELS)[0]
+    nums = [int(x) for x in args if x.isdigit()]
+    a = nums[0] if nums else 1
+    b = nums[1] if len(nums) > 1 else (await skan_last_id(ch) or 10 ** 6)
+    _SKAN["run"] = True
+    status = await message.answer(f"🔎 @{ch} kanali skanerlanmoqda: {a}–{b if b < 10 ** 6 else '…'}. "
+                                  "Bir necha daqiqa oladi — chatda xabarlar chiqib, darhol o‘chib turadi. To‘xtatish: /skan stop")
+    asyncio.get_running_loop().create_task(skan_run(message.bot, message.from_user.id, ch, a, b, status))
 
 
 async def tick(bot: Bot):
