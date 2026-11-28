@@ -324,6 +324,9 @@ async def kv_set(key, value, quiet=False):
 _members: dict = {}      # user_id -> dict (xotirada; ilovaga birinchi kirganda qo'shiladi)
 _friends: dict = {}      # user_id -> set(do'stlar)
 _blocks: dict = {}       # user_id -> set(u bloklaganlar); blok ikki tomonlama ta'sir qiladi
+_MGR: set = set()        # 🛠 menejerlar (admin tayinlaydi; kv "managers")
+_MUTE: set = set()       # yangi a'zo xabarini o'chirib qo'ygan admin/menejerlar (kv "mgr_mute")
+_BOT = {"b": None}       # bot obyekti (HTTP so'rovlardan xabar yuborish uchun)
 _sent: set = set()       # yuborilgan eslatma kalitlari
 
 
@@ -337,6 +340,8 @@ async def load_cache():
         _friends.setdefault(r["b"], set()).add(r["a"])
     for r in await db.fetch("SELECT a, b FROM blocks"):
         _blocks.setdefault(r["a"], set()).add(r["b"])
+    _MGR.clear(); _MGR.update(int(x) for x in _rjson(await kv_get("managers"), []) or [])
+    _MUTE.clear(); _MUTE.update(int(x) for x in _rjson(await kv_get("mgr_mute"), []) or [])
     for r in await db.fetch("SELECT key FROM sent WHERE day >= ?", d_iso(today() - timedelta(days=1))):
         _sent.add(r["key"])
     await db.execute("DELETE FROM sent WHERE day < ?", d_iso(today() - timedelta(days=3)))
@@ -357,6 +362,10 @@ async def member_touch(user, ref=None) -> dict:
                          uid, name, un, m["ref"], m["created_at"])
         if m["ref"] and m["ref"] in _members:
             await friend_add(uid, m["ref"])
+        try:
+            asyncio.get_running_loop().create_task(staff_new_member(uid))
+        except RuntimeError:
+            pass
     elif (m.get("username") or "") != un or not m.get("name"):        # ism — foydalanuvchi o'zi o'zgartirgan bo'lsa, tegilmaydi
         m["username"], m["name"] = un, m.get("name") or name
         await db.execute_quiet("UPDATE members SET name=?, username=? WHERE user_id=?", m["name"], un, uid)
@@ -385,8 +394,8 @@ def blocked_pair(a, b) -> bool:
 
 
 def can_meet(a, b) -> bool:
-    """Ikki a'zo bir-birini ko'radimi (duel, sovg'a, natijalar): ikkalasi ham a'zo va hech biri ikkinchisini bloklamagan."""
-    return a != b and b in _members and not blocked_pair(a, b)
+    """Ikki a'zo bir-birini ko'radimi (duel, sovg'a, natijalar): ikkalasi ham a'zo, botdan bloklanmagan va bir-birini bloklamagan."""
+    return a != b and b in _members and not _members[b].get("blocked") and not blocked_pair(a, b)
 
 
 async def block_set(a, b, on=True):
@@ -416,7 +425,37 @@ def is_admin(uid) -> bool:
     return uid in ADMIN_IDS
 
 
+def is_staff(uid) -> bool:
+    """Admin yoki menejer — 🛠 Boshqaruv bo'limi va yangi a'zo xabarlari."""
+    return uid in ADMIN_IDS or uid in _MGR
+
+
+def staff_role(uid):
+    return "admin" if uid in ADMIN_IDS else "manager" if uid in _MGR else None
+
+
 can_manage = is_admin
+
+
+def staff_kb():
+    if not BASE_URL:
+        return None
+    return InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="🛠 Boshqaruv", web_app=WebAppInfo(url=f"{BASE_URL}/app?tab=boshqaruv"))]])
+
+
+async def staff_new_member(uid):
+    """🆕 Yangi a'zo — admin va menejerlarga xabar (o'chirib qo'yganlardan tashqari)."""
+    bot = _BOT["b"]
+    m = _members.get(uid) or {}
+    if not bot or os.getenv("NO_TELEGRAM"):
+        return
+    ref = m.get("ref")
+    txt = (f"🆕 <b>Yangi a’zo:</b> {esc(member_name(uid))}" + (f" (@{esc(m.get('username'))})" if m.get("username") else "")
+           + (f"\n🤝 {esc(member_name(ref))} taklifi bilan" if ref else "") + f"\n👥 Jami: <b>{len(_members)}</b>")
+    for s in list(dict.fromkeys(list(ADMIN_IDS) + sorted(_MGR))):
+        if s != uid and s not in _MUTE:
+            await _notify(bot, s, txt, staff_kb())
+            await asyncio.sleep(0.05)
 
 
 def invite_link(uid) -> str:
@@ -3427,7 +3466,7 @@ async def f_me(request, body):
     return {"me": {"id": uid, "name": member_name(uid), "emoji": m.get("emoji") or "", "username": m.get("username") or ""},
             "role": "admin" if is_admin(uid) else "member", "spouse": None, "members": [{"id": uid, "name": member_name(uid)}],
             "friends": [{"id": f, "name": member_name(f), "emoji": (_members.get(f) or {}).get("emoji") or ""} for f in friends_of(uid)],
-            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()),
+            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()), "staff": staff_role(uid),
             "nav": _rjson(await kv_get(f"nav:{uid}"), None), "kurs": await kurs_mini(uid), "coins": await coin_balance(uid, "")}
 
 
@@ -3447,10 +3486,10 @@ async def f_settings(request, body):
 
 @api
 async def f_admin(request, body):
-    """⭐ Admin paneli: umumiy statistika (faqat ADMIN_IDS)."""
+    """⭐ Umumiy statistika (admin va menejerlar)."""
     uid = request["uid"]
-    if not is_admin(uid):
-        raise FamError("Bu bo‘lim faqat admin uchun.", 403)
+    if not is_staff(uid):
+        raise FamError("Bu bo‘lim faqat admin va menejer uchun.", 403)
     t = d_iso(today())
     wk = d_iso(today() - timedelta(days=6))
     enr = await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_enroll")
@@ -3464,8 +3503,112 @@ async def f_admin(request, body):
             "online": sum(1 for x in _seen.values() if pc - x <= PRES_ON), "active24": sum(1 for x in _seen.values() if pc - x < 86400),
             "friend_pairs": sum(len(v) for v in _friends.values()) // 2, "duels": int((duels or {}).get("n") or 0),
             "admins": [{"id": a, "name": member_name(a)} for a in ADMIN_IDS],
+            "managers": [{"id": a, "name": member_name(a)} for a in sorted(_MGR)],
             "newest": [{"name": m.get("name") or "", "username": m.get("username") or "", "at": m.get("created_at") or "",
                         "ref": member_name(m["ref"]) if m.get("ref") else ""} for m in newest]}
+
+
+_BCAST = {"run": False}
+
+
+async def staff_broadcast(bot, sender, text):
+    """📣 E'lon — hamma a'zolarga (botdan bloklanganlardan tashqari); ~20 ta xabar/soniya; oxirida yuboruvchiga hisobot."""
+    ok = bad = 0
+    try:
+        body = f"📣 <b>E’lon</b>\n\n{esc(text)}"
+        for u in list(_members):
+            if (_members.get(u) or {}).get("blocked"):
+                continue
+            try:
+                await bot.send_message(u, body, reply_markup=app_kb())
+                ok += 1
+            except Exception:
+                bad += 1
+            await asyncio.sleep(0.05)
+    finally:
+        _BCAST["run"] = False
+    await _notify(bot, sender, f"📣 E’lon yuborildi: <b>{ok}</b> ta" + (f" · yetib bormadi: {bad}" if bad else ""))
+
+
+@api
+async def f_manage(request, body):
+    """🛠 Boshqaruv (admin + menejer). GET — a'zolar ro'yxati (faollik, kurs, taklif) va sozlamalar.
+    POST {ban: id} / {unban: id} — botdan bloklash; {msg: {to, text}} — shaxsiy xabar; {broadcast: text} — hammaga e'lon;
+    {notify: bool} — yangi a'zo xabari; faqat admin: {mgr_add: id} / {mgr_del: id}."""
+    uid = request["uid"]
+    if not is_staff(uid):
+        raise FamError("Bu bo‘lim faqat admin va menejer uchun.", 403)
+    bot = request.app.get("fam_bot")
+    if request.method == "POST":
+        def target(k):
+            t = int(body.get(k) or 0)
+            if t not in _members:
+                raise FamError("Bunday a’zo yo‘q.", 404)
+            return t
+        if body.get("ban") or body.get("unban"):
+            t = target("ban" if body.get("ban") else "unban")
+            if is_admin(t) or (t in _MGR and not is_admin(uid)) or t == uid:
+                raise FamError("Bu odamni bloklab bo‘lmaydi.", 403)
+            on = 1 if body.get("ban") else None
+            _members[t]["blocked"] = on
+            await db.execute("UPDATE members SET blocked=? WHERE user_id=?", on, t)
+            if on and t in _MGR:
+                _MGR.discard(t)
+                await kv_set("managers", json.dumps(sorted(_MGR)))
+        if body.get("mgr_add") or body.get("mgr_del"):
+            if not is_admin(uid):
+                raise FamError("Menejerni faqat admin tayinlaydi.", 403)
+            t = target("mgr_add" if body.get("mgr_add") else "mgr_del")
+            if body.get("mgr_add"):
+                if _members[t].get("blocked"):
+                    raise FamError("Bloklangan odamni menejer qilib bo‘lmaydi.")
+                _MGR.add(t)
+                if bot:
+                    await _notify(bot, t, "🛠 Siz <b>English kurs</b> botida <b>menejer</b> etib tayinlandingiz.\n"
+                                          "Yangi a’zolar haqida xabar olasiz; boshqaruv — ilovadagi «🛠 Boshqaruv» bo‘limida yoki /menejer.", staff_kb())
+            else:
+                _MGR.discard(t)
+            await kv_set("managers", json.dumps(sorted(_MGR)))
+        if "notify" in body:
+            (_MUTE.discard if body.get("notify") else _MUTE.add)(uid)
+            await kv_set("mgr_mute", json.dumps(sorted(_MUTE)))
+        if body.get("msg"):
+            x = body["msg"] if isinstance(body["msg"], dict) else {}
+            t = int(x.get("to") or 0)
+            if t not in _members:
+                raise FamError("Bunday a’zo yo‘q.", 404)
+            text = str(x.get("text") or "").strip()[:2000]
+            if not text:
+                raise FamError("Xabar matnini yozing.")
+            if not bot:
+                raise FamError("Bot ulanmagan.")
+            try:
+                await bot.send_message(t, f"✉️ <b>{esc(member_name(uid))}</b> (kurs {'admini' if is_admin(uid) else 'menejeri'}):\n\n{esc(text)}",
+                                       reply_markup=app_kb())
+            except Exception:
+                raise FamError("Xabar yetib bormadi — u botni to‘xtatgan bo‘lishi mumkin.")
+            return {"ok": True, "sent": 1}
+        if body.get("broadcast") is not None:
+            text = str(body.get("broadcast") or "").strip()[:2000]
+            if not text:
+                raise FamError("E’lon matnini yozing.")
+            if _BCAST["run"]:
+                raise FamError("Oldingi e’lon hali yuborilmoqda.")
+            if not bot:
+                raise FamError("Bot ulanmagan.")
+            _BCAST["run"] = True
+            asyncio.get_running_loop().create_task(staff_broadcast(bot, uid, text))
+            return {"ok": True, "queued": sum(1 for m in _members.values() if not m.get("blocked"))}
+    enr = {r["user_id"] for r in await db.fetch("SELECT DISTINCT user_id FROM kurs_enroll")}
+    prog = {r["user_id"]: r for r in await db.fetch("SELECT user_id, MAX(day) AS day, MAX(at) AS at FROM kurs_prog GROUP BY user_id")}
+    items = []
+    for m in sorted(_members.values(), key=lambda m: m.get("created_at") or "", reverse=True):
+        u = m["user_id"]
+        p = prog.get(u) or {}
+        items.append({"id": u, "name": member_name(u), "username": m.get("username") or "", "joined": m.get("created_at") or "",
+                      "ref": member_name(m["ref"]) if m.get("ref") else "", "banned": bool(m.get("blocked")), "role": staff_role(u),
+                      "enrolled": u in enr, "day": p.get("day"), "lesson_at": (p.get("at") or "")[:10], **pres_one(u)})
+    return {"items": items, "me": staff_role(uid), "notify": uid not in _MUTE, "busy": _BCAST["run"]}
 
 
 @api
@@ -3526,6 +3669,7 @@ async def f_batch(request):
 
 def add_routes(app: web.Application, bot):
     app["fam_bot"] = bot
+    _BOT["b"] = bot
     app.middlewares.append(fam_gzip_mw)
     app.on_cleanup.append(lambda _a: app_time_flush(True))
     _AUD["bot"] = bot
@@ -3550,13 +3694,13 @@ def add_routes(app: web.Application, bot):
     app.router.add_post("/fapi/clientlog", f_clientlog)
     app.router.add_get("/fapi/batch", f_batch)
     app.router.add_post("/fapi/batch", f_batch)
-    for path, fn in (("me", f_me), ("admin", f_admin), ("friends", f_friends), ("presence", f_presence), ("apptime", f_apptime),
+    for path, fn in (("me", f_me), ("admin", f_admin), ("manage", f_manage), ("friends", f_friends), ("presence", f_presence), ("apptime", f_apptime),
                      ("kurs", f_kurs), ("kurs/day", f_kurs_day), ("kurs/srs", f_kurs_srs), ("kurs/ask", f_kurs_ask), ("kurs/report", f_kurs_report),
                      ("kurs/mist", f_kurs_mist), ("kurs/words", f_kurs_words), ("kurs/mock", f_kurs_mock), ("kurs/notify", f_kurs_notify),
                      ("kurs/coins", f_kurs_coins), ("kurs/duel", f_kurs_duel), ("hduel", f_hduel), ("duel/inbox", f_duel_inbox),
                      ("kurs/wcards", f_kurs_wcards), ("kurs/video", f_kurs_video), ("lugat", f_lugat), ("lugat/srs", f_lugat_srs), ("lduel", f_lduel)):
         app.router.add_get(f"/fapi/{path}", fn)
-    for path, fn in (("friends", f_friends), ("apptime", f_apptime), ("settings", f_settings),
+    for path, fn in (("friends", f_friends), ("manage", f_manage), ("apptime", f_apptime), ("settings", f_settings),
                      ("kurs", f_kurs_save), ("kurs/answer", f_kurs_answer), ("kurs/srs", f_kurs_srs), ("kurs/ask", f_kurs_ask),
                      ("kurs/mist", f_kurs_mist), ("kurs/log", f_kurs_log), ("kurs/mock", f_kurs_mock), ("kurs/notify", f_kurs_notify),
                      ("kurs/coins", f_kurs_coins), ("kurs/duel", f_kurs_duel), ("hduel", f_hduel), ("duel/inbox", f_duel_inbox),
@@ -5383,7 +5527,7 @@ async def cmd_friend(message: Message):
 
 @router.message(Command("stat"), F.chat.type == ChatType.PRIVATE)
 async def cmd_stat(message: Message):
-    if not is_admin(message.from_user.id):
+    if not is_staff(message.from_user.id):
         return
     t = d_iso(today())
     enr = await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_enroll")
@@ -5391,6 +5535,17 @@ async def cmd_stat(message: Message):
     act = sum(1 for x in _seen.values() if _pclock() - x < 86400)
     await message.answer(f"📊 Foydalanuvchilar: <b>{len(_members)}</b> (bugun +{new})\n🎓 Kursga yozilgan: <b>{(enr or {}).get('n') or 0}</b>\n"
                          f"🟢 Oxirgi 24 soatda ilovada: <b>{act}</b>")
+
+
+@router.message(Command("menejer"), F.chat.type == ChatType.PRIVATE)
+async def cmd_manager(message: Message):
+    """🛠 Admin/menejer uchun alohida kirish: Boshqaruv bo'limini ochadigan tugma."""
+    uid = message.from_user.id
+    if not is_staff(uid):
+        return
+    await message.answer(f"🛠 <b>Boshqaruv</b> ({'admin' if is_admin(uid) else 'menejer'})\n"
+                         "A’zolar ro‘yxati, faollik, shaxsiy xabar, e’lon, bloklash" + (", menejer tayinlash" if is_admin(uid) else "") + ".\n"
+                         f"🔔 Yangi a’zo xabari: {'o‘chiq' if uid in _MUTE else 'yoqilgan'}.", reply_markup=staff_kb())
 
 
 # --- 🔎 /skan — kanaldagi ESKI postlarni ulash. Bot kanalga admin bo'lishidan oldingi postlarni Telegram botga yubormaydi,
@@ -5548,7 +5703,7 @@ def build_app() -> web.Application:
         except Exception:
             log.exception("Telegram'ga ulanib bo'lmadi (token yoki internet)")
         log.info("English kurs boti ishga tushdi: @%s (%s foydalanuvchi)", BOT_USERNAME, len(_members))
-        if BASE_URL and not DATABASE_URL.startswith("postgres"):
+        if os.getenv("RENDER") and not DATABASE_URL.startswith("postgres"):      # faqat Render (vaqtinchalik disk); Oracle'da SQLite doimiy
             for uid in ADMIN_IDS:
                 await _notify(bot, uid, "⚠️ DATABASE_URL kiritilmagan: ma’lumotlar vaqtinchalik faylda va server qayta ishga tushganda o‘chadi. "
                                         "Render → Environment’ga Neon manzilini qo‘shing.")
