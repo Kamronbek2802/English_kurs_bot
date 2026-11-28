@@ -763,7 +763,7 @@ async def f_kurs_speak(request, body):
     if not await kurs_enr(uid, key):
         raise FamError("Avval kursga yoziling.", 403)
     if not (GEMINI_KEY and ANTHROPIC_KEY):
-        raise FamError("Ovoz bilan tekshirish ulanmagan (GEMINI_API_KEY yo‘q) — klaviatura mikrofonidan foydalaning.", 503)
+        raise FamError("Ovozli tekshiruv hozircha yoqilmagan — klaviatura mikrofonidan foydalaning.", 503)
     b64 = str(body.get("audio") or "")
     mime = str(body.get("mime") or "audio/webm").split(";")[0].strip().lower()
     if mime not in ("audio/webm", "audio/ogg", "audio/mp4", "audio/mpeg", "audio/wav", "audio/aac", "audio/x-m4a"):
@@ -1992,7 +1992,7 @@ async def kurs_ai_used(uid, kind) -> int:
 async def claude_call(system: str, messages: list, max_tokens=1500) -> tuple:
     import aiohttp
     if not ANTHROPIC_KEY:
-        raise FamError("SI ulanmagan: Render → Environment’ga ANTHROPIC_API_KEY qo‘shilmagan.", 503)
+        raise FamError("🧑‍🏫 SI ustoz tez orada ishga tushadi.", 503)
     try:
         async with aiohttp.ClientSession(trust_env=True, timeout=aiohttp.ClientTimeout(total=90)) as s:
             async with s.post("https://api.anthropic.com/v1/messages",
@@ -2271,7 +2271,7 @@ async def claude_stream(system: str, messages: list, max_tokens=1200, usage: dic
     """Claude javobini bo'lak-bo'lak (stream) beradi."""
     import aiohttp
     if not ANTHROPIC_KEY:
-        raise FamError("SI ulanmagan: Render → Environment’ga ANTHROPIC_API_KEY qo‘shilmagan.", 503)
+        raise FamError("🧑‍🏫 SI ustoz tez orada ishga tushadi.", 503)
     async with aiohttp.ClientSession(trust_env=True, timeout=aiohttp.ClientTimeout(total=120, sock_read=60)) as ses:
         async with ses.post("https://api.anthropic.com/v1/messages",
                             headers={"x-api-key": ANTHROPIC_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"},

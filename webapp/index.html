@@ -1594,7 +1594,7 @@ function renderKursHub(d){
     <div class="bento2">
       <button class="bt" data-kv="mock"><i>📝</i><b>${lastM ? bandTxt(lastM.overall) : lastT && lastT.overall ? bandTxt(lastT.overall) : "—"}</b><span>Mock test · ${lastM ? `oxirgisi ${esc(lastM.title)}` : nm ? `${nm.day}-kunda` : "natijalar"}</span></button>
       <button class="bt" data-kv="hduel"><i>🏟</i><b>Duel markazi</b><span>do‘stlar · manba · o‘yin</span></button><button class="bt" data-kv="duel"><i>⚔️</i><b>${D ? `${D.me.points} : ${D.sp.points}` : "Duel"}</b><span>${D ? `${esc(D.sp.name)} bilan · ${D.me.points > D.sp.points ? "siz oldindasiz" : D.me.points < D.sp.points ? "siz ortdasiz" : "teng"}` : "do‘stingiz kursga yozilsa ochiladi"}</span></button>
-      <button class="bt gold" data-kv="ustoz"><i>🧑‍🏫</i><b style="font-size:16px">Ustoz</b><span>${d.ai ? "Savol bering, Writing’ni tekshirtiring" : "SI ulanmagan"}</span></button>
+      <button class="bt gold" data-kv="ustoz"><i>🧑‍🏫</i><b style="font-size:16px">Ustoz</b><span>${d.ai ? "Savol bering, Writing’ni tekshirtiring" : "tez orada"}</span></button>
       <button class="bt" id="kSrs"><i>🔁</i><b>${d.srs || 0}</b><span>so‘z bugun takrorlanadi</span></button>
       ${TK ? `<button class="bt span2 row${TK.today ? " gold" : ""}" id="kTalk"><i>🗣</i><div style="flex:1;text-align:left"><b style="font-size:14px">Gaplashish kuni${TK.today ? " — bugun!" : " · chorshanba, shanba"}</b><span>${esc(TK.title_uz || TK.title)}</span></div><em>›</em></button>` : ""}
       <button class="bt span2 row gold" data-kv="lugat"><i>📚</i><div style="flex:1;text-align:left"><b style="font-size:14px">Qo‘shimcha darsliklar</b><span>10 kitob · 10 800 so‘z · 13 xil mashq, hikoya, test</span></div><em>›</em></button>
@@ -2095,7 +2095,7 @@ function kDuelPlay(B){
 /* ---------- 🧑‍🏫 Ustoz suhbati ---------- */
 async function renderKursUstoz(d){
   const A = await api(`/fapi/kurs/ask?${kq()}`);
-  $("#app").innerHTML = `<div class="kuh"><button class="ico" id="kvBack" aria-label="Orqaga">‹</button><img src="${USTOZ_IMG}" alt=""><div style="flex:1"><b>Ustoz</b><small>${d.ai ? "IELTS bo‘yicha savol, Writing tekshiruvi, mini mashqlar" : "SI ulanmagan — ANTHROPIC_API_KEY kerak"}</small></div>
+  $("#app").innerHTML = `<div class="kuh"><button class="ico" id="kvBack" aria-label="Orqaga">‹</button><img src="${USTOZ_IMG}" alt=""><div style="flex:1"><b>Ustoz</b><small>${d.ai ? "IELTS bo‘yicha savol, Writing tekshiruvi, mini mashqlar" : "tez orada ishga tushadi"}</small></div>
       ${A.items.length ? `<button class="ico" id="kClr" aria-label="Suhbatni tozalash">🧹</button>` : ""}</div>
     <div class="kchat kpage" id="kCh">${A.items.length ? A.items.map(m => kMsg(m.role, m.text)).join("") : `<div class="ktip">Masalan: «Present Perfect bilan Past Simple farqi nima?», «TRUE va NOT GIVEN ni qanday ajrataman?», «Shu gapim to‘g‘rimi: I am agree with this opinion»</div>`}</div>
     <div class="kchips">${["Iltimos, Ustoz, mini mashq bering!", "Ustoz, bugungi grammatikani tushuntirib bera olasizmi?", "Ustoz, inshoimni tekshirib bering, iltimos:", "Ustoz, keyingi qadamim qanday bo‘lishi kerak?"].map(q => `<button data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>
@@ -2106,7 +2106,7 @@ async function renderKursUstoz(d){
   tx.oninput = () => { tx.style.height = "auto"; tx.style.height = Math.min(160, tx.scrollHeight) + "px"; };
   document.querySelectorAll("[data-q]").forEach(b => b.onclick = () => { tx.value = b.dataset.q + (b.dataset.q.endsWith(":") ? "\n" : ""); tx.focus(); tx.oninput(); if (!b.dataset.q.endsWith(":")) $("#kQs").click(); });
   $("#kQs").onclick = async () => {
-    if (!d.ai) return toast("SI ulanmagan: Render → Environment’ga ANTHROPIC_API_KEY qo‘shing");
+    if (!d.ai) return toast("🧑‍🏫 SI ustoz tez orada ishga tushadi");
     const q = tx.value.trim(); if (!q) return;
     const tip = ch.querySelector(".ktip"); if (tip) tip.remove();
     ch.insertAdjacentHTML("beforeend", kMsg("user", q) + `<div class="kmsg a ktyping" id="kTy"><i></i><i></i><i></i></div>`); tx.value = ""; tx.oninput();
@@ -2472,7 +2472,7 @@ function kFree(L, b){
     <div class="kwc"><span id="kWc">0 so‘z</span>${R ? `<span>✓ topshirilgan</span>` : ""}</div>
     ${!W && L.gem ? recUI("kRec", true) : ""}
     <div class="acts" style="margin-top:8px">${L.ai ? `<button class="btn" id="kAi">🤖 SI tekshirsin</button>` : ""}<button class="btn ${L.ai ? "ghost" : ""}" id="kDone">${W ? "Topshirish" : "Gapirdim ✓"}</button></div>
-    ${L.ai ? "" : `<p class="note" style="margin:6px 2px 0">SI tekshiruvi o‘chiq (ANTHROPIC_API_KEY yo‘q). Topshirgandan keyin namunaviy javob va tekshiruv ro‘yxati ochiladi.</p>`}
+    ${L.ai ? "" : `<p class="note" style="margin:6px 2px 0">SI tekshiruvi hozircha o‘chiq. Topshirgandan keyin namunaviy javob va tekshiruv ro‘yxati ochiladi.</p>`}
     <div id="kFb">${R && R.feedback ? kFbHtml(R.feedback, b) : ""}</div>
     ${R ? kModel(b) : `<p class="note" style="margin:10px 2px 0">🔒 Namunaviy javob topshirgandan keyin ochiladi — avval o‘zingiz yozing.</p>`}`;
 }
@@ -4065,7 +4065,7 @@ function bqBind(d){
   document.querySelectorAll("[data-bqd]").forEach(b => b.onclick = () => bqEdit(+b.dataset.bqd));
   const c = $("#bqC"); if (c) c.onclick = kCoins;
   const du = $("#bqDuel"); if (du) du.onclick = () => { S.bkDuel = { b:null }; haptic(); render(); window.scrollTo(0, 0); };
-  const g = $("#bqGen"); if (g) g.onclick = () => d.ai ? bqGen(d) : toast("SI ulanmagan: Render → Environment’ga ANTHROPIC_API_KEY qo‘shing");
+  const g = $("#bqGen"); if (g) g.onclick = () => d.ai ? bqGen(d) : toast("🧑‍🏫 SI ustoz tez orada ishga tushadi");
   const n = $("#bqNew"); if (n) n.onclick = () => bqEdit(null);
 }
 async function bqHistSheet(b, user){
