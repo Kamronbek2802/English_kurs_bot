@@ -6118,9 +6118,9 @@ async def f_library(request, body):  # oila kutubxonasi — qarindosh-a'zo faqat
             hm = hix.first(r["title"], r["author"]) if lst != "home" else None
             us = uix.first(r["title"], r["author"]) if lst != "ustoz" else None
             items.append({"id": r["id"], "title": r["title"], "author": r["author"] or "", "pages": r["pages"], "note": r["note"] or "",
-                          "place": r["place"] or "", "who": who, "by": r["created_by"], "can_del": (can_manage(uid) if r["list"] == "ustoz" else r["created_by"] == uid),
+                          "place": r["place"] or "", "who": who, "by": r["created_by"], "can_del": (adm_on(request, uid) if r["list"] == "ustoz" else r["created_by"] == uid),
                           "created": (r["created_at"] or "")[:10], "pos": r["pos"] or 0, "returned": r["returned"] or "",
-                          "can_edit": r["list"] != "ustoz" or can_manage(uid), "home": bool(hm) if lst != "home" else None, "home_place": (hm["place"] or "") if hm else "",
+                          "can_edit": r["list"] != "ustoz" or adm_on(request, uid), "home": bool(hm) if lst != "home" else None, "home_place": (hm["place"] or "") if hm else "",
                           "home_id": hm["id"] if hm else None, "ustoz": bool(us) if lst != "ustoz" else None, "ustoz_id": us["id"] if us else None})
         out[lst] = items
     prog = {}
@@ -6128,7 +6128,7 @@ async def f_library(request, body):  # oila kutubxonasi — qarindosh-a'zo faqat
         w = [x["who"].get(str(u)) for x in out.get("ustoz", [])]
         prog[str(u)] = {"done": w.count("done"), "reading": w.count("reading"), "want": w.count("want"), "total": len(w),
                         "pct": round(w.count("done") * 100 / len(w)) if w else 0}
-    return {"lists": LIB_LISTS, **out, "can_edit": can_manage(uid), "ustoz_progress": prog,
+    return {"lists": LIB_LISTS, **out, "can_edit": adm_on(request, uid), "ustoz_progress": prog,
             "home_denied": False,
             "ustoz_home": sum(1 for x in out.get("ustoz", []) if x["home"])}
 
@@ -6216,7 +6216,7 @@ async def f_library_save(request, body):
         if not r:
             raise FamError("Kitob topilmadi.", 404)
         if body.get("delete"):
-            if not (can_manage(uid) if r["list"] == "ustoz" else r["created_by"] == uid):
+            if not (adm_on(request, uid) if r["list"] == "ustoz" else r["created_by"] == uid):
                 raise FamError("Kitobni kiritgan odam (Ustoz tavsiyasini — admin) o‘chiradi.", 403)
             await audit(uid, "delete", "library", r["id"], r["title"], {"row": r})
             await db.execute("DELETE FROM library WHERE id=?", r["id"])
@@ -6228,7 +6228,7 @@ async def f_library_save(request, body):
             await audit(uid, "edit", "library", r["id"], f"{r['title']}: {'qaytarildi' if body.get('returned') else 'qaytarish bekor'}")
             return {"ok": True}
         if body.get("edit"):
-            if not (can_manage(uid) if r["list"] == "ustoz" else r["created_by"] == uid):
+            if not (adm_on(request, uid) if r["list"] == "ustoz" else r["created_by"] == uid):
                 raise FamError("Faqat o‘zingiz kiritgan kitobni o‘zgartirasiz.", 403)
             title = cur_alpha(" ".join(str(body.get("title") or "").split()))[:150]
             if len(title) < 2:
@@ -6256,7 +6256,7 @@ async def f_library_save(request, body):
         title = cur_alpha(" ".join(str(body.get("title") or "").split()))[:150]
         if len(title) < 2:
             raise FamError("Kitob nomini yozing.")
-        if not (can_manage(uid) if r["list"] == "ustoz" else r["created_by"] == uid):
+        if not (adm_on(request, uid) if r["list"] == "ustoz" else r["created_by"] == uid):
             raise FamError("Faqat o‘zingiz kiritgan kitobni o‘zgartirasiz.", 403)
         await db.execute("UPDATE library SET title=?, author=?, pages=?, note=?, place=? WHERE id=?", title,
                          " ".join(str(body.get("author") or "").split())[:100] or None, _pint(body.get("pages"), "Bet", 1, 20000, None),
@@ -6265,7 +6265,7 @@ async def f_library_save(request, body):
     lst = body.get("list")
     if lst not in LIB_LISTS:
         raise FamError("Ro‘yxatni tanlang.")
-    if lst == "ustoz" and not can_manage(uid):
+    if lst == "ustoz" and not adm_on(request, uid):
         raise FamError("Ustoz tavsiyasiga kitobni admin qo‘shadi.", 403)
     have = {_norm_t(r["title"]) for r in await db.fetch("SELECT title FROM library WHERE list=? AND (list='ustoz' OR created_by=?)", lst, uid)}
     pos = (await db.fetchrow("SELECT COALESCE(MAX(pos), 0) AS m FROM library WHERE list=?", lst))["m"] or 0
@@ -6567,18 +6567,18 @@ async def f_bquiz(request, body):
             r = res.get(bq_rkey(qz))
             items.append({"b": i, "title": qz["book_title"], "author": qz.get("book_author") or "", "n": len(qz["questions"]), "status": st,
                           "best": r["best"] if r else None, "tries": r["tries"] if r else 0, "hist": trs.get(bq_rkey(qz), []), "cid": qz.get("cid"),
-                          "com": bool(qz.get("com")), "by_name": member_name(by) if by else "", "mine": by == uid, "can_edit": bool(qz.get("cid")) and (by == uid or can_manage(uid))})
+                          "com": bool(qz.get("com")), "by_name": member_name(by) if by else "", "mine": by == uid, "can_edit": bool(qz.get("cid")) and (by == uid or staff_on(request, uid))})
         items.sort(key=lambda x: (0 if x["status"] == "done" else 1 if x["status"] else 2, x["title"]))
         done = [x for x in items if x["best"] is not None]
         drafts = [{"id": r["id"], "title": r["book_title"], "n": len(_rjson(r["questions"], [])), "by": member_name(r["created_by"]) if r["created_by"] else ""}
                   for r in await db.fetch("SELECT id, book_title, questions, created_by FROM book_quiz_custom WHERE status='draft' ORDER BY id DESC LIMIT 60")
-                  if r["created_by"] == uid or can_manage(uid)][:20]
+                  if r["created_by"] == uid or staff_on(request, uid)][:20]
         people = [uid] + ([person] if person != uid else [])
         return {"items": items, "done": len(done), "coins": await coin_balance(uid, ""), "perfect": sum(1 for x in done if x["best"] == x["n"]),
                 "avg": round(100 * sum(x["best"] / x["n"] for x in done) / len(done)) if done else None, "user": person, "me": person == uid,
                 "people": [{"id": x, "name": member_name(x)} for x in people], "drafts": drafts, "ai": bool(ANTHROPIC_KEY), "gen_left": await bq_gen_left(),
                 "rules": "Birinchi urinish: har to‘g‘ri javob — 1 🪙, 18+ to‘g‘ri — +5, hammasi to‘g‘ri — +10. Qayta yechib natijani yaxshilasangiz — har yangi to‘g‘ri javob uchun 1 🪙 (kuniga 80 gacha). O‘zingiz tuzgan testga tanga berilmaydi.",
-                "admin": can_manage(uid)}
+                "admin": adm_on(request, uid)}
     qz = bq_get(body.get("b"))
     ans = body.get("answers") or []
     if not isinstance(ans, list):
@@ -6669,9 +6669,17 @@ async def f_bquiz_gen(request, body):
 async def f_bquiz_custom(request, body):
     """Qo'lda test: ko'rish/tahrirlash/e'lon qilish/o'chirish; tayyor testdan nusxa olish."""
     uid = request["uid"]
+    if request.method == "GET" and request.query.get("list"):
+        if not staff_on(request, uid):
+            raise FamError("Bu bo‘lim faqat Admin rejimida.", 403)
+        rows = await db.fetch("SELECT id, book_title, author, created_by, questions, status, updated_at FROM book_quiz_custom ORDER BY id DESC LIMIT 300")
+        tries = {r["book"]: r["n"] for r in await db.fetch("SELECT book, COUNT(*) AS n FROM book_quiz_try GROUP BY book")}
+        return {"items": [{"id": r["id"], "title": r["book_title"], "author": r["author"] or "", "by": member_name(r["created_by"]) if r["created_by"] else "",
+                           "by_id": r["created_by"], "n": len(_rjson(r["questions"], [])), "status": r["status"], "at": (r["updated_at"] or "")[:10],
+                           "tries": tries.get(f"{r['book_title']} · #{r['id']}", 0)} for r in rows], "admin": adm_on(request, uid)}
     if request.method == "GET":
         r = await db.fetchrow("SELECT * FROM book_quiz_custom WHERE id=?", int(request.query.get("id") or 0))
-        if not r or (r["status"] not in ("published", "community") and r["created_by"] != uid and not can_manage(uid)):
+        if not r or (r["status"] not in ("published", "community") and r["created_by"] != uid and not staff_on(request, uid)):
             raise FamError("Test topilmadi.", 404)
         return {"id": r["id"], "title": r["book_title"], "author": r["author"] or "", "status": r["status"], "questions": _rjson(r["questions"], []),
                 "by": member_name(r["created_by"]) if r["created_by"] else ""}
@@ -6685,9 +6693,16 @@ async def f_bquiz_custom(request, body):
     cr = await db.fetchrow("SELECT id, created_by FROM book_quiz_custom WHERE id=?", cid) if cid else None
     if cid and not cr:
         raise FamError("Test topilmadi.", 404)
-    if cr and cr["created_by"] != uid and not can_manage(uid):
+    if cr and cr["created_by"] != uid and not staff_on(request, uid):
         raise FamError("Faqat o‘zingiz tuzgan testni o‘zgartirasiz.", 403)
 
+    if body.get("promote") or body.get("demote"):
+        if not adm_on(request, uid):
+            raise FamError("Rasmiy testlarni faqat admin belgilaydi (Admin rejimida).", 403)
+        await db.execute("UPDATE book_quiz_custom SET status=? WHERE id=? AND status IN ('published', 'community')",
+                         "published" if body.get("promote") else "community", cid)
+        await bq_refresh()
+        return {"ok": True}
     if body.get("delete"):
         await db.execute("DELETE FROM book_quiz_custom WHERE id=?", cid)
         await bq_refresh()
@@ -6702,7 +6717,7 @@ async def f_bquiz_custom(request, body):
     if errs:
         raise FamError("Tuzating: " + "; ".join(bq_err_uz(e) for e in errs[:4]))
     # e'lon: admin — rasmiy testlar qatoriga; a'zo — «👥 A'zolar testlari» bo'limiga
-    st = ("published" if can_manage(uid) and not body.get("community") else "community") if body.get("publish") else "draft"
+    st = ("published" if adm_on(request, uid) and not body.get("community") else "community") if body.get("publish") else "draft"
     if cid:
         await db.execute("UPDATE book_quiz_custom SET book_title=?, author=?, questions=?, status=?, updated_at=? WHERE id=?",
                          title, str(body.get("author") or "")[:120], json.dumps(qs, ensure_ascii=False), st, at, cid)
