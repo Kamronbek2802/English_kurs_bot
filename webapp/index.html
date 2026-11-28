@@ -6195,11 +6195,14 @@ async function renderFriends(){
   const it = S.friends, on = it.filter(x => x.on).length, bl = d.blocked || [];
   const seen = x => x.on ? `<b style="color:#1a9d5a">hozir ilovada</b>` : x.at ? "oxirgi kirish: " + esc(String(x.at).replace("T", " ")) : "ilovaga hali kirmagan";
   const row = x => `<div class="item" data-frq="${esc(String(x.name).toLowerCase())}"><span style="font-size:22px">${x.on ? "🟢" : esc(x.emoji || "👤")}</span>
-        <div class="body"><div class="t">${esc(x.name)}${x.friend ? ` <span class="tag">🤝 do‘st</span>` : ""}${d.vs === x.id ? ` <span class="tag both">⚔️ haftalik raqib</span>` : ""}</div><div class="meta">${seen(x)}</div>
+        <div class="body"><div data-prof="${x.id}" style="cursor:pointer"><div class="t">${esc(x.name)}${x.friend ? ` <span class="tag">🤝 do‘st</span>` : ""}${d.vs === x.id ? ` <span class="tag both">⚔️ haftalik raqib</span>` : ""}</div><div class="meta">${seen(x)}</div>
+          <div class="meta">⭐ ${x.lvl}-daraja · ⚔️ ${x.elo}${x.book ? ` · 📖 «${esc(x.book.title)}» ${x.book.current}${x.book.pages ? "/" + x.book.pages : ""}-bet` : ""} · <u>karta ›</u></div></div>
           <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap"><button class="btn sm" data-frduel="${x.id}">⚔️ Duel</button>
           <button class="btn ghost sm" data-frvs="${x.id}">${d.vs === x.id ? "✓ Raqib" : "🏁 Haftalik raqib"}</button></div></div>
         <button class="ico" data-frblk="${x.id}" aria-label="Bloklash" title="Bloklash">🚫</button></div>`;
   $("#app").innerHTML = header("A‘zolar", `${it.length} o‘quvchi · 🟢 ${on} ta hozir ilovada`) + `
+    <div style="display:flex;gap:8px;margin:0 0 12px"><button class="btn" data-prof="${S.me.id}" style="flex:1">🪪 Mening kartam · ⭐ ${d.me_lvl ? d.me_lvl.n : 1}</button>
+      <button class="btn ghost" id="frFb" style="flex:1">💬 Taklif / shikoyat</button></div>
     <div class="card" style="margin:0 0 12px"><b>🤝 Do‘stni taklif qilish</b>
       <p class="note" style="margin:4px 0 8px">Shu havolani do‘stingizga yuboring. U orqali kelgan odam ro‘yxatingizda «🤝 do‘st» bo‘lib, tepada turadi.</p>
       ${d.invite ? `<div id="frLink" data-nolat style="padding:10px 12px;border:1.5px dashed var(--line);border-radius:12px;font:600 14px/1.35 ui-monospace,monospace;word-break:break-all;margin-bottom:8px;user-select:all">${esc(d.invite)}</div>`
@@ -6217,6 +6220,8 @@ async function renderFriends(){
   const cp = $("#frCopy"); if (cp) cp.onclick = () => { try { navigator.clipboard.writeText(d.invite).then(() => toast("Nusxa olindi")); } catch(e){ toast(d.invite); } };
   const q = $("#frQ"); if (q) q.oninput = () => { const s = q.value.trim().toLowerCase(); document.querySelectorAll("#frList [data-frq]").forEach(el => { el.style.display = !s || el.dataset.frq.includes(s) ? "" : "none"; }); };
   document.querySelectorAll("[data-frduel]").forEach(b => b.onclick = () => { S.duelVs = +b.dataset.frduel; S.tab = "duel"; haptic(); render(); window.scrollTo(0, 0); });
+  document.querySelectorAll("[data-prof]").forEach(b => b.onclick = () => { haptic(); openProfile(+b.dataset.prof); });
+  $("#frFb").onclick = () => { haptic(); openFeedback(); };
   document.querySelectorAll("[data-frvs]").forEach(b => b.onclick = async () => {
     try { const id = +b.dataset.frvs; await api("/fapi/friends", { vs: d.vs === id ? 0 : id }); MEM.clear(); haptic(); render(); } catch(e){ toast(e.message); } });
   document.querySelectorAll("[data-frblk]").forEach(b => b.onclick = async () => {
@@ -6286,10 +6291,16 @@ async function renderPanel(){
     <div class="list">
       <button class="item" id="mgCast" style="width:100%;text-align:left" ${d.busy ? "disabled" : ""}><span style="font-size:22px">📣</span><div class="body"><div class="t">${d.busy ? "E’lon yuborilmoqda…" : "Hammaga e’lon"}</div><div class="meta">Botdagi barcha a’zolarga xabar</div></div><span class="muted">›</span></button>
       <button class="item" id="mgNt" style="width:100%;text-align:left"><span style="font-size:22px">${d.notify ? "🔔" : "🔕"}</span><div class="body"><div class="t">Yangi a’zo xabari: ${d.notify ? "yoqilgan" : "o‘chiq"}</div><div class="meta">Kimdir botga qo‘shilsa, sizga xabar keladi</div></div><span class="muted">${d.notify ? "O‘chirish" : "Yoqish"}</span></button></div>
+    <h2>🗄 Zaxira nusxa</h2><div class="list">
+      <button class="item" id="pBk" style="width:100%;text-align:left"><span style="font-size:22px">${d.backup ? "🗄" : "🔕"}</span><div class="body"><div class="t">Har kuni ${esc(d.backup_at || "03:00")} da: ${d.backup ? "yoqilgan" : "o‘chiq"}</div>
+        <div class="meta">Dushanba — haftalik, oyning 1-kuni — oylik deb belgilanadi${d.backup_last ? ` · oxirgisi: ${esc(d.backup_last)}` : ""}</div></div><span class="muted">${d.backup ? "O‘chirish" : "Yoqish"}</span></button>
+      <button class="item" id="pBkNow" style="width:100%;text-align:left"><span style="font-size:22px">📥</span><div class="body"><div class="t">Hozir zaxira olish</div><div class="meta">Bazaning to‘liq nusxasi Telegram’ga fayl bo‘lib keladi (botda: /zaxira)</div></div><span class="muted">›</span></button></div>
+    <h2>💬 Murojaatlar</h2><div class="list">
+      <button class="item" id="pFb" style="width:100%;text-align:left"><span style="font-size:22px">💬</span><div class="body"><div class="t">Taklif va shikoyatlar</div><div class="meta" id="pFbN">A’zolar yozgan murojaatlar</div></div><span class="muted">›</span></button></div>
     ${adm ? `<h2>⚙️ Kontent va sozlamalar</h2><div class="list">
       <button class="item" id="pVid" style="width:100%;text-align:left"><span style="font-size:22px">🎬</span><div class="body"><div class="t">Video darslar va audio</div><div class="meta">Kanal postlari, havolalar, audio fayllar holati</div></div><span class="muted">›</span></button>
       <button class="item" id="pCoin" style="width:100%;text-align:left"><span style="font-size:22px">🪙</span><div class="body"><div class="t">Tanga sozlamalari</div><div class="meta">Bo‘limlar bo‘yicha tanga miqdori</div></div><span class="muted">›</span></button></div>` : ""}
-    <div class="card" style="margin-top:10px"><b>🤖 Botdagi buyruqlar</b><p class="note" style="margin-top:4px">/stat — qisqa statistika · /menejer — shu panelni ochish${adm ? " · /skan — kanaldagi eski video va audiolarni ulash" : ""}</p></div>`;
+    <div class="card" style="margin-top:10px"><b>🤖 Botdagi buyruqlar</b><p class="note" style="margin-top:4px">/stat — qisqa statistika · /menejer — shu panelni ochish · /zaxira — zaxira nusxa${adm ? " · /skan — kanaldagi eski video va audiolarni ulash" : ""}</p></div>`;
   bindHeader();
   adminBox($("#mgStat"));
   const post = async (b, ok) => { try { const r = await api("/fapi/manage", b); MEM.clear(); if (ok) toast(ok); haptic(); return r; } catch(e){ toast(e.message); throw e; } };
@@ -6304,8 +6315,77 @@ async function renderPanel(){
       if (!await confirmBox("E’lon hamma a’zolarga yuborilsinmi?")) return;
       try { const r = await post({ broadcast:t }); closeSheet(); toast(`📣 ${r.queued} ta a’zoga yuborilmoqda`); renderPanel(); } catch(e){} };
   };
+  $("#pFb").onclick = () => { haptic(); openFeedbackAdmin(); };
+  $("#pBk").onclick = async () => { try { await post({ backup:!d.backup }, d.backup ? "🔕 Zaxira yuborilmaydi" : "🗄 Har kuni yuboriladi"); renderPanel(); } catch(e){} };
+  $("#pBkNow").onclick = async () => { const b = $("#pBkNow"); b.disabled = true; try { const r = await post({ backup_now:true }); toast(r.sent ? "📥 Zaxira Telegram’ga yuborildi" : "Yuborib bo‘lmadi"); } catch(e){} finally { b.disabled = false; } };
+  api("/fapi/feedback?st=new").then(f => { const n = $("#pFbN"); if (n) n.innerHTML = f.new ? `<b style="color:var(--bad)">${f.new} ta yangi</b> · ${f.done} ta ko‘rilgan` : `Yangi yo‘q · ${f.done} ta ko‘rilgan`; }).catch(() => {});
   const pv = $("#pVid"); if (pv) pv.onclick = () => { haptic(); kVideoList().catch(e => toast(e.message)); };
   const pc = $("#pCoin"); if (pc) pc.onclick = () => { haptic(); kCoins("mgr").catch(e => toast(e.message)); };
+}
+
+/* 🪪 A’zo kartasi — hammaga ko‘rinadi (bloklanganlardan tashqari): daraja, IELTS ball, duel, kurs, so‘zlar, kitoblar */
+async function openProfile(id){
+  let p; try { p = await api(`/fapi/profile?id=${id}`); } catch(e){ return toast(e.message); }
+  const L = p.lvl, D = p.duel, K = p.kurs, lp = Math.round(100 * L.cur / Math.max(1, L.need));
+  const seen = p.on ? `<b style="color:#1a9d5a">🟢 hozir ilovada</b>` : p.at ? "oxirgi kirish: " + esc(String(p.at).replace("T", " ")) : "ilovaga hali kirmagan";
+  const kpi = (ic, v, t) => `<div class="kpi" style="text-align:center"><div style="font-size:18px">${ic}</div><b style="font-size:19px;display:block">${v}</b><span style="font-size:11.5px;color:var(--ink-2)">${t}</span></div>`;
+  const vs = D.vs || { win:0, draw:0, loss:0 }, vsn = vs.win + vs.draw + vs.loss;
+  const el = sheet(`<h3><span>🪪 A’zo kartasi</span><button data-close aria-label="Yopish">✕</button></h3>
+    <div class="khero" style="align-items:center"><div class="kgoal" style="font-size:30px;color:#1F2A2E;font-weight:800">${esc(p.emoji || (p.name || "?")[0])}</div>
+      <div style="flex:1;min-width:0"><small>${p.role === "admin" ? "⭐ Admin · " : p.role === "manager" ? "🛠 Menejer · " : ""}${p.friend ? "🤝 do‘st · " : ""}qo‘shilgan ${esc(p.joined || "")}</small>
+        <b style="display:block;font-size:19px">${esc(p.name)}</b><p style="margin:2px 0 0">${p.username ? "@" + esc(p.username) + " · " : ""}${seen}</p></div></div>
+    <div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><b>⭐ ${L.n}-daraja · ${esc(L.title)}</b><small class="muted">${L.xp} XP</small></div>
+      <div class="bar" style="margin:8px 0 4px"><i style="width:${lp}%"></i></div><small class="muted">Keyingi darajagacha ${L.need - L.cur} XP (XP — topilgan tangalar)</small></div>
+    <div class="kpis k3">${kpi("🎯", K && K.band != null ? K.band : "—", "IELTS ball" + (K && K.target ? ` · maqsad ${esc(String(K.target))}` : ""))}${kpi("⚔️", p.elo.r, esc(p.elo.t))}${kpi("🔥", K ? K.streak : 0, "kunlik zanjir")}</div>
+    <div class="kpis k3">${kpi("🏆", `${D.win}·${D.draw}·${D.loss}`, "g‘alaba · durang · mag‘lubiyat")}${kpi("📝", p.words, "so‘z o‘rganilgan")}${kpi("📗", p.books_done, "kitob o‘qigan")}</div>
+    <div class="card">${K ? `<div class="rowx"><span>🎓 ${esc(K.title)}</span><b>${K.day || 1}-kun · ${K.pct ?? 0}%</b></div><div class="rowx"><span>📅 Faol kunlar</span><b>${K.active_days}</b></div>` : `<div class="rowx"><span>🎓 Kurs</span><b>yozilmagan</b></div>`}
+      <div class="rowx"><span>📚 Darsliklar: ishlangan unitlar</span><b>${p.units}</b></div><div class="rowx"><span>🧠 Kitob testlari</span><b>${p.quizzes}</b></div>
+      <div class="rowx"><span>⚔️ Duellar jami</span><b>${D.games}</b></div><div class="rowx"><span>🪙 Tangalar</span><b>${p.coins}</b></div>
+      ${!p.me && vsn ? `<div class="rowx"><span>🤜 Siz bilan duellar</span><b>siz ${vs.loss} · ${esc(p.name)} ${vs.win}${vs.draw ? ` · durang ${vs.draw}` : ""}</b></div>` : ""}</div>
+    ${p.reading.length ? `<span class="lbl">📖 Hozir o‘qiyapti</span><div class="list">${p.reading.map(b => `<div class="item"><span style="font-size:20px">${b.fmt === "audio" ? "🎧" : "📖"}</span><div class="body"><div class="t">${esc(b.title)}</div>
+      <div class="meta">${b.author ? esc(b.author) + " · " : ""}${b.current}${b.pages ? ` / ${b.pages} ${b.fmt === "audio" ? "daq" : "bet"} · ${b.pct}%` : "-bet"}${b.today ? ` · bugun +${b.today}` : ""}</div></div></div>`).join("")}</div>` : ""}
+    ${p.me ? "" : `<div class="acts"><button class="btn" id="pfDuel">⚔️ Duelga chaqirish</button><button class="btn ghost" id="pfBooks">📚 Kitoblari</button></div>`}`, { full:false });
+  const du = $("#pfDuel"); if (du) du.onclick = () => { closeSheet(); S.duelVs = p.id; S.tab = "duel"; haptic(); render(); window.scrollTo(0, 0); };
+  const bk = $("#pfBooks"); if (bk) bk.onclick = () => { closeSheet(); S.pnames = S.pnames || {}; S.pnames[p.id] = p.name; S.spUser = p.id; S.bkTab = null; S.bkBook = null; S.tab = "books"; haptic(); render(); window.scrollTo(0, 0); };
+}
+
+/* 💬 Taklif va shikoyatlar — a’zo yozadi, admin/menejer javob beradi (javob a’zoga bot orqali boradi) */
+async function openFeedback(){
+  let d; try { d = await api("/fapi/feedback"); } catch(e){ return toast(e.message); }
+  let kind = "idea";
+  const st = x => x.status === "done" ? `<span class="tag" style="background:var(--ok-soft);color:var(--ok-ink)">✅ ko‘rib chiqildi</span>` : `<span class="tag both">⏳ kutilmoqda</span>`;
+  const opts = (S.friends || []).map(m => `<option value="${m.id}">${esc(m.name)}</option>`).join("");
+  const el = sheet(`<h3><span>💬 Taklif va shikoyatlar</span><button data-close aria-label="Yopish">✕</button></h3>
+    <p class="note" style="margin:-4px 0 10px">Fikringiz admin va menejerlarga boradi. Javob bo‘lsa, bot orqali xabar keladi.</p>
+    <div class="seg" id="fbK">${Object.entries(d.kinds).map(([k, t]) => `<button data-fk="${k}" aria-pressed="${k === kind}">${t}</button>`).join("")}</div>
+    <textarea id="fbT" rows="5" maxlength="2000" placeholder="Taklifingiz yoki shikoyatingizni yozing…" style="width:100%"></textarea>
+    <div id="fbAb" style="display:none;margin-top:8px"><span class="lbl" style="margin-top:0">Kim haqida (ixtiyoriy)</span><select id="fbA"><option value="">— hech kim —</option>${opts}</select></div>
+    <button class="btn" id="fbS" style="width:100%;margin-top:10px">📨 Yuborish</button>
+    ${d.items.length ? `<span class="lbl">📜 Murojaatlarim</span><div class="list">${d.items.map(x => `<div class="item" style="align-items:flex-start"><div class="body">
+      <div class="t">${x.kind_t} ${st(x)}</div><div class="meta">${esc(x.at)}${x.about_name ? ` · 🎯 ${esc(x.about_name)}` : ""}</div><p style="margin:4px 0 0;white-space:pre-wrap">${esc(x.text)}</p>
+      ${x.reply ? `<div class="card" style="margin:6px 0 0;padding:8px 10px"><b>💬 ${esc(x.reply_by)}:</b> ${esc(x.reply)}</div>` : ""}</div></div>`).join("")}</div>` : ""}`, { full:false });
+  el.querySelectorAll("[data-fk]").forEach(b => b.onclick = () => { kind = b.dataset.fk; el.querySelectorAll("[data-fk]").forEach(x => x.setAttribute("aria-pressed", x === b)); $("#fbAb").style.display = kind === "bad" ? "" : "none"; haptic(); });
+  $("#fbS").onclick = async () => { const t = $("#fbT").value.trim(); if (t.length < 5) return toast("Fikringizni batafsilroq yozing");
+    try { await api("/fapi/feedback", { kind, text:t, about:kind === "bad" ? $("#fbA").value : "" }); closeSheet(); haptic("medium"); toast("📨 Yuborildi — rahmat!"); } catch(e){ toast(e.message); } };
+}
+async function openFeedbackAdmin(st){
+  st = st || "new";
+  let d; try { d = await api(`/fapi/feedback?st=${st}`); } catch(e){ return toast(e.message); }
+  const el = sheet(`<h3><span>💬 Murojaatlar</span><button data-close aria-label="Yopish">✕</button></h3>
+    <div class="seg">${[["new", `⏳ Yangi · ${d.new}`], ["done", `✅ Ko‘rilgan · ${d.done}`], ["all", "Hammasi"]].map(([k, t]) => `<button data-fs="${k}" aria-pressed="${k === st}">${t}</button>`).join("")}</div>
+    ${d.items.length ? `<div class="list">${d.items.map(x => `<div class="item" style="align-items:flex-start"><div class="body">
+      <div class="t">${x.kind_t} · <span data-prof="${x.user}" style="text-decoration:underline;cursor:pointer">${esc(x.name)}</span></div>
+      <div class="meta">${esc(x.at)}${x.about_name ? ` · 🎯 kim haqida: ${esc(x.about_name)}` : ""}</div><p style="margin:4px 0 6px;white-space:pre-wrap">${esc(x.text)}</p>
+      ${x.reply ? `<div class="card" style="margin:0 0 6px;padding:8px 10px"><b>💬 ${esc(x.reply_by)}</b> <small class="muted">${esc(x.reply_at)}</small><br>${esc(x.reply)}</div>` : ""}
+      <textarea data-fr="${x.id}" rows="2" maxlength="2000" placeholder="${x.reply ? "Yana javob yozish…" : "Javob yozing (a’zoga bot orqali boradi)…"}" style="width:100%"></textarea>
+      <div style="display:flex;gap:6px;margin-top:6px"><button class="btn sm" data-fsend="${x.id}">📨 Javob</button>
+        <button class="btn ghost sm" data-fdone="${x.id}" data-v="${x.status === "done" ? "new" : "done"}">${x.status === "done" ? "↺ Yangi qilish" : "✅ Ko‘rib chiqildi"}</button></div></div></div>`).join("")}</div>`
+      : `<div class="empty"><b>Murojaat yo‘q</b>${st === "new" ? "Yangi taklif yoki shikoyat kelganda shu yerda chiqadi." : ""}</div>`}`, { full:false });
+  el.querySelectorAll("[data-fs]").forEach(b => b.onclick = () => openFeedbackAdmin(b.dataset.fs));
+  el.querySelectorAll("[data-prof]").forEach(b => b.onclick = () => openProfile(+b.dataset.prof));
+  el.querySelectorAll("[data-fsend]").forEach(b => b.onclick = async () => { const t = el.querySelector(`[data-fr="${b.dataset.fsend}"]`).value.trim(); if (!t) return toast("Javob yozing");
+    try { await api("/fapi/feedback", { id:+b.dataset.fsend, reply:t }); MEM.clear(); toast("📨 Javob yuborildi"); openFeedbackAdmin(st); } catch(e){ toast(e.message); } });
+  el.querySelectorAll("[data-fdone]").forEach(b => b.onclick = async () => { try { await api("/fapi/feedback", { id:+b.dataset.fdone, status:b.dataset.v }); MEM.clear(); openFeedbackAdmin(st); } catch(e){ toast(e.message); } });
 }
 
 async function renderManage(){
@@ -6313,22 +6393,31 @@ async function renderManage(){
   const it = d.items || [], adm = d.me === "admin", F = S.mgF || "all";
   const cnt = { all:it.length, on:it.filter(x => x.on).length, new:it.filter(x => (x.joined || "").slice(0, 10) === S.today).length,
     kurs:it.filter(x => x.enrolled).length, ban:it.filter(x => x.banned).length };
-  const flt = x => F === "on" ? x.on : F === "new" ? (x.joined || "").slice(0, 10) === S.today : F === "kurs" ? x.enrolled : F === "ban" ? x.banned : true;
+  const ACT = { hot:"🔥 faol", ok:"🙂 o‘rtacha", low:"💤 sust", sleep:"😴 nofaol (14+ kun)", off:"⛔ 30+ kun kirmagan" };
+  const slp = x => x.act && (x.act.lv === "sleep" || x.act.lv === "off") && !x.banned && !x.role;
+  cnt.sleep = it.filter(slp).length; cnt.act = it.filter(x => !x.banned).length;
+  const flt = x => F === "on" ? x.on : F === "new" ? (x.joined || "").slice(0, 10) === S.today : F === "kurs" ? x.enrolled : F === "ban" ? x.banned : F === "sleep" ? slp(x) : F === "act" ? !x.banned : true;
+  const actLine = x => x.act ? `<div class="meta">${ACT[x.act.lv]} · 7 kun: ${x.act.m7} daq · ${x.act.l7} dars · ${x.act.d7} duel · ⭐ ${x.lvl}</div>` : "";
   const roleTag = r => r === "admin" ? ` <span class="tag both">⭐ admin</span>` : r === "manager" ? ` <span class="tag both">🛠 menejer</span>` : "";
   const seen = x => x.on ? `<b style="color:#1a9d5a">🟢 hozir ilovada</b>` : x.at ? "oxirgi: " + esc(String(x.at).replace("T", " ")) : "ilovaga kirmagan";
   const row = x => `<button class="item" data-mg="${x.id}" data-mgq="${esc((x.name + " " + x.username).toLowerCase())}" style="width:100%;text-align:left${x.banned ? ";opacity:.55" : ""}">
       <span style="font-size:22px">${x.banned ? "🚫" : x.on ? "🟢" : "👤"}</span>
       <div class="body"><div class="t">${esc(x.name)}${roleTag(x.role)}</div>
         <div class="meta">${x.username ? "@" + esc(x.username) + " · " : ""}qo‘shildi ${esc((x.joined || "").slice(0, 10))}${x.ref ? " · " + esc(x.ref) + " taklifi" : ""}</div>
-        <div class="meta">${seen(x)} · ${x.enrolled ? `🎓 kurs${x.day ? `: ${x.day}-kun` : ""}` : "kursga yozilmagan"}</div></div><span class="muted">›</span></button>`;
+        <div class="meta">${seen(x)} · ${x.enrolled ? `🎓 kurs${x.day ? `: ${x.day}-kun` : ""}` : "kursga yozilmagan"}</div>${actLine(x)}</div><span class="muted">›</span></button>`;
   $("#app").innerHTML = header("A’zolar", `${it.length} o‘quvchi · 🟢 ${cnt.on} ta ilovada`) + `
-    <div class="chips">${[["all", "Hammasi"], ["on", "🟢 Ilovada"], ["new", "🆕 Bugun"], ["kurs", "🎓 Kursda"], ["ban", "🚫 Bloklangan"]].map(([k, t]) =>
+    <div class="chips">${[["all", "Hammasi"], ["act", "📈 Faollik bo‘yicha"], ["on", "🟢 Ilovada"], ["sleep", "😴 Nofaol"], ["new", "🆕 Bugun"], ["kurs", "🎓 Kursda"], ["ban", "🚫 Bloklangan / chiqarilgan"]].map(([k, t]) =>
       `<button data-mgf="${k}" aria-pressed="${F === k}">${t} · ${cnt[k]}</button>`).join("")}</div>
     ${it.length > 6 ? `<input id="mgQ" type="search" placeholder="🔎 Ism yoki @username" style="width:100%;margin:0 0 10px">` : ""}
-    <div class="list" id="mgList">${it.filter(flt).map(row).join("") || `<div class="empty"><b>Bu ro‘yxat bo‘sh</b></div>`}</div>
+    ${F === "sleep" && cnt.sleep ? `<div class="card" style="margin-bottom:10px"><b>🚪 Nofaollarni chiqarish</b><p class="note" style="margin:4px 0 8px">Belgilangan kundan beri ilovaga kirmaganlar guruhdan chiqariladi va ularga bot xabar yuboradi. Keyin «Qaytarish» bilan qaytarsa bo‘ladi.</p>
+      <div style="display:flex;gap:6px">${[14, 30, 60].map(n => `<button class="btn ghost sm" data-kin="${n}" style="flex:1">${n}+ kun · ${it.filter(x => slp(x) && x.act.days >= n).length}</button>`).join("")}</div></div>` : ""}
+    <div class="list" id="mgList">${(F === "act" ? it.filter(flt).sort((a, b) => ((b.act || {}).score || 0) - ((a.act || {}).score || 0)) : it.filter(flt)).map(row).join("") || `<div class="empty"><b>Bu ro‘yxat bo‘sh</b></div>`}</div>
     <p class="note" style="margin-top:10px">A’zoni bosing: shaxsiy xabar, bloklash${adm ? ", menejer qilish" : ""}. Botda ham: /menejer, /stat.</p>`;
   bindHeader();
   document.querySelectorAll("[data-mgf]").forEach(b => b.onclick = () => { S.mgF = b.dataset.mgf; haptic(); renderManage(); });
+  document.querySelectorAll("[data-kin]").forEach(b => b.onclick = async () => { const n = +b.dataset.kin, k = it.filter(x => slp(x) && x.act.days >= n).length;
+    if (!k) return toast("Bunday a’zo yo‘q"); if (!await confirmBox(`${n}+ kun kirmagan ${k} ta a’zo chiqarilsinmi? Ularga bot xabar yuboradi.`)) return;
+    try { const r = await api("/fapi/manage", { kick_inactive:n }); MEM.clear(); toast(`🚪 ${r.kicked} ta a’zo chiqarildi`); renderManage(); } catch(e){ toast(e.message); } });
   const q = $("#mgQ"); if (q) q.oninput = () => { const s = q.value.trim().toLowerCase().replace(/^@/, ""); document.querySelectorAll("#mgList [data-mgq]").forEach(el => { el.style.display = !s || el.dataset.mgq.includes(s) ? "" : "none"; }); };
   const post = async (b, ok) => { try { const r = await api("/fapi/manage", b); MEM.clear(); if (ok) toast(ok); haptic(); return r; } catch(e){ toast(e.message); throw e; } };
   document.querySelectorAll("[data-mg]").forEach(b => b.onclick = () => {
@@ -6340,12 +6429,19 @@ async function renderManage(){
         <div class="rowx"><span>Qo‘shilgan</span><b>${esc(x.joined || "—")}</b></div>
         <div class="rowx"><span>Taklif qilgan</span><b>${esc(x.ref || "—")}</b></div>
         <div class="rowx"><span>Faollik</span><b>${seen(x)}</b></div>
-        <div class="rowx"><span>Kurs</span><b>${x.enrolled ? (x.day ? `${x.day}-kun` : "yozilgan") + (x.lesson_at ? ` · ${esc(x.lesson_at)}` : "") : "yozilmagan"}</b></div></div>
+        <div class="rowx"><span>Kurs</span><b>${x.enrolled ? (x.day ? `${x.day}-kun` : "yozilgan") + (x.lesson_at ? ` · ${esc(x.lesson_at)}` : "") : "yozilmagan"}</b></div>
+        ${x.act ? `<div class="rowx"><span>Faollik</span><b>${ACT[x.act.lv]}</b></div><div class="rowx"><span>Oxirgi 7 kun</span><b>${x.act.m7} daq · ${x.act.l7} dars · ${x.act.d7} duel</b></div>` : ""}
+        <div class="rowx"><span>Daraja</span><b>⭐ ${x.lvl}</b></div></div>
+      <button class="btn ghost" id="mgPf" style="width:100%;margin-top:8px">🪪 To‘liq karta</button>
       ${self ? "" : `<span class="lbl">✉️ Shaxsiy xabar (bot orqali)</span><textarea id="mgMT" rows="3" maxlength="2000" placeholder="Xabar…" style="width:100%"></textarea>
       <button class="btn" id="mgMS" style="width:100%;margin-top:6px">✉️ Yuborish</button>`}
       ${x.username ? `<button class="btn ghost" id="mgTg" style="width:100%;margin-top:8px">💬 Telegram’da ochish</button>` : ""}
       ${adm && !self && x.role !== "admin" && !x.banned ? `<button class="btn ghost" id="mgMg" style="width:100%;margin-top:8px">${x.role === "manager" ? "🛠 Menejerlikdan olish" : "🛠 Menejer qilish"}</button>` : ""}
-      ${prot ? "" : `<button class="btn ghost" id="mgBan" style="width:100%;margin-top:8px;color:#d33">${x.banned ? "✅ Blokdan chiqarish" : "🚫 Botdan bloklash"}</button>`}`, { full:false });
+      ${prot || x.banned ? "" : `<button class="btn ghost" id="mgKick" style="width:100%;margin-top:8px">🚪 Chiqarib yuborish (nofaol)</button>`}
+      ${prot ? "" : `<button class="btn ghost" id="mgBan" style="width:100%;margin-top:8px;color:#d33">${x.kicked ? "✅ Qaytarish" : x.banned ? "✅ Blokdan chiqarish" : "🚫 Botdan bloklash"}</button>`}`, { full:false });
+    $("#mgPf").onclick = () => openProfile(x.id);
+    const kk = $("#mgKick"); if (kk) kk.onclick = async () => { if (!await confirmBox(`${x.name} guruhdan chiqarilsinmi? Unga bot xabar yuboradi; keyin «Qaytarish» mumkin.`)) return;
+      try { await post({ kick:x.id, reason:"faol bo‘lmaganingiz uchun" }, "🚪 Chiqarildi"); closeSheet(); renderManage(); } catch(e){} };
     const ms = $("#mgMS"); if (ms) ms.onclick = async () => { const t = $("#mgMT").value.trim(); if (!t) return toast("Xabar yozing");
       try { await post({ msg:{ to:x.id, text:t } }, "✉️ Yuborildi"); closeSheet(); } catch(e){} };
     const tgb = $("#mgTg"); if (tgb) tgb.onclick = () => { const u = "https://t.me/" + x.username; if (tg && tg.openTelegramLink && !DEMO) tg.openTelegramLink(u); else window.open(u, "_blank"); };
@@ -8071,6 +8167,9 @@ const presList = () => { const it = PRES.j && PRES.j.items ? Object.entries(PRES
   await presPing();
   await render();
   hideSplash();
+  /* ?open=profile:<id> | feedback — bot havolalari (masalan, murojaatga javob) uchun */
+  try { const op = new URLSearchParams(location.search).get("open") || "";
+    if (op.startsWith("profile:")) openProfile(+op.slice(8)); else if (op === "feedback") (admMode() ? openFeedbackAdmin() : openFeedback()); } catch(e){}
   presStart();
   // «Darsliklar» tez ochilishi uchun — ro'yxat orqa fonda oldindan yuklanadi
   setTimeout(() => { if (DEMO) return; if (!MEM.get("/fapi/lugat")) api("/fapi/lugat").catch(() => {}); }, 1200);

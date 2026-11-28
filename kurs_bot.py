@@ -27,7 +27,7 @@ from aiogram import Bot, Dispatcher, F, Router
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ChatType, ParseMode
 from aiogram.filters import Command, CommandObject, CommandStart
-from aiogram.types import (InlineKeyboardButton, InlineKeyboardMarkup, MenuButtonWebApp, Message,
+from aiogram.types import (BufferedInputFile, InlineKeyboardButton, InlineKeyboardMarkup, MenuButtonWebApp, Message,
                            WebAppInfo)
 from aiogram.utils.web_app import safe_parse_webapp_init_data
 from aiogram.webhook.aiohttp_server import SimpleRequestHandler
@@ -63,6 +63,8 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS members (user_id BIGINT PRIMARY KEY, name TEXT, emoji TEXT, username TEXT, ref BIGINT, created_at TEXT, blocked INTEGER);
 CREATE TABLE IF NOT EXISTS friends (a BIGINT NOT NULL, b BIGINT NOT NULL, at TEXT, PRIMARY KEY (a, b));
 CREATE TABLE IF NOT EXISTS blocks (a BIGINT NOT NULL, b BIGINT NOT NULL, at TEXT, PRIMARY KEY (a, b));
+CREATE TABLE IF NOT EXISTS feedback (id {pk}, user_id BIGINT NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL, about BIGINT, status TEXT NOT NULL DEFAULT 'new',
+  reply TEXT, reply_by BIGINT, reply_at TEXT, created_at TEXT);
 CREATE TABLE IF NOT EXISTS books (id {pk}, user_id BIGINT NOT NULL, title TEXT NOT NULL, author TEXT, pages INTEGER, current INTEGER NOT NULL DEFAULT 0,
   start_page INTEGER NOT NULL DEFAULT 0, status TEXT NOT NULL, started TEXT, due TEXT, finished TEXT, created_at TEXT, rating INTEGER, summary TEXT,
   private INTEGER, fmt TEXT);
@@ -345,6 +347,7 @@ _friends: dict = {}      # user_id -> set(do'stlar)
 _blocks: dict = {}       # user_id -> set(u bloklaganlar); blok ikki tomonlama ta'sir qiladi
 _MGR: set = set()        # 🛠 menejerlar (admin tayinlaydi; kv "managers")
 _MUTE: set = set()       # yangi a'zo xabarini o'chirib qo'ygan admin/menejerlar (kv "mgr_mute")
+_BKM: set = set()        # 🗄 zaxira nusxani olmaydigan admin/menejerlar (kv "bk_mute")
 _BOT = {"b": None}       # bot obyekti (HTTP so'rovlardan xabar yuborish uchun)
 _sent: set = set()       # yuborilgan eslatma kalitlari
 
@@ -361,6 +364,7 @@ async def load_cache():
         _blocks.setdefault(r["a"], set()).add(r["b"])
     _MGR.clear(); _MGR.update(int(x) for x in _rjson(await kv_get("managers"), []) or [])
     _MUTE.clear(); _MUTE.update(int(x) for x in _rjson(await kv_get("mgr_mute"), []) or [])
+    _BKM.clear(); _BKM.update(int(x) for x in _rjson(await kv_get("bk_mute"), []) or [])
     for r in await db.fetch("SELECT key FROM sent WHERE day >= ?", d_iso(today() - timedelta(days=1))):
         _sent.add(r["key"])
     await db.execute("DELETE FROM sent WHERE day < ?", d_iso(today() - timedelta(days=3)))
@@ -558,7 +562,8 @@ def api(fn):
                 raise FamError("Sessiya eskirgan. Ilovani yopib, qayta oching.", 401)
             mem = await member_touch(data.user)
             if mem.get("blocked"):
-                raise FamError("Siz bloklangansiz.", 403)
+                raise FamError("Siz faol bo‘lmaganingiz uchun guruhdan chiqarilgansiz. Qaytish uchun menejerga yozing." if mem.get("blocked") == 2
+                               else "Siz bloklangansiz.", 403)
             request["uid"] = data.user.id
             request["mode"] = "admin" if request.headers.get("X-Mode") == "admin" and is_staff(data.user.id) else "member"
             _last_req[0] = time.time()
@@ -969,7 +974,7 @@ async def f_clientlog(request, body):
         return {"ok": True, "sent": False}
     _clientlog_seen[key] = t
     _clientlog_day["n"] += 1
-    bot = request.app.get("fam_bot")
+    bot = _BOT["b"]
     if bot:
         top = "\n".join(stack.splitlines()[:6])[:800]
         text = (f"🚨 <b>Ilovada xato</b>\n👤 {esc(member_name(uid))} · bo‘lim: <code>{esc(tab or '—')}</code> · joyi: <code>{esc(where or '—')}</code>\n"
@@ -3357,7 +3362,7 @@ async def coin_extra_get(uid) -> dict:
 
 async def coin_extra_post(request, uid, body, bal):
     """Yangi amallar. Bajarilsa — javob dict, aks holda None."""
-    bot = request.app.get("fam_bot")
+    bot = _BOT["b"]
     if body.get("gift"):
         x = body["gift"]
         to = int(x.get("to") or 0)
@@ -3581,7 +3586,7 @@ async def f_manage(request, body):
     uid = request["uid"]
     if not staff_on(request, uid):
         raise FamError("Bu bo‘lim faqat Admin rejimida.", 403)
-    bot = request.app.get("fam_bot")
+    bot = _BOT["b"]
     if request.method == "POST":
         def target(k):
             t = int(body.get(k) or 0)
@@ -3598,6 +3603,23 @@ async def f_manage(request, body):
             if on and t in _MGR:
                 _MGR.discard(t)
                 await kv_set("managers", json.dumps(sorted(_MGR)))
+        if body.get("kick"):
+            t = target("kick")
+            if is_staff(t) or t == uid:
+                raise FamError("Admin yoki menejerni chiqarib bo‘lmaydi.", 403)
+            if not await staff_kick(bot, uid, t, str(body.get("reason") or "").strip()[:200]):
+                raise FamError("Bu a’zo allaqachon chiqarilgan yoki bloklangan.")
+            return {"ok": True, "kicked": 1}
+        if body.get("kick_inactive"):
+            days = _pint(body.get("kick_inactive"), "Kun", 7, 3650)
+            act = await activity_map()
+            n = 0
+            for u, a in act.items():
+                if a["days"] >= days and not is_staff(u) and not (_members.get(u) or {}).get("blocked"):
+                    if await staff_kick(bot, uid, u, f"{days}+ kun faol bo‘lmaganingiz uchun"):
+                        n += 1
+                        await asyncio.sleep(0.05)
+            return {"ok": True, "kicked": n}
         if body.get("mgr_add") or body.get("mgr_del"):
             if not is_admin(uid):
                 raise FamError("Menejerni faqat admin tayinlaydi.", 403)
@@ -3615,6 +3637,14 @@ async def f_manage(request, body):
         if "notify" in body:
             (_MUTE.discard if body.get("notify") else _MUTE.add)(uid)
             await kv_set("mgr_mute", json.dumps(sorted(_MUTE)))
+        if "backup" in body:
+            (_BKM.discard if body.get("backup") else _BKM.add)(uid)
+            await kv_set("bk_mute", json.dumps(sorted(_BKM)))
+        if body.get("backup_now"):
+            if not bot or os.getenv("NO_TELEGRAM"):
+                raise FamError("Bot ulanmagan.")
+            r = await backup_send(bot, [uid], ["qo‘lda"])
+            return {"ok": True, "sent": r}
         if body.get("msg"):
             x = body["msg"] if isinstance(body["msg"], dict) else {}
             t = int(x.get("to") or 0)
@@ -3645,13 +3675,17 @@ async def f_manage(request, body):
     enr = {r["user_id"] for r in await db.fetch("SELECT DISTINCT user_id FROM kurs_enroll")}
     prog = {r["user_id"]: r for r in await db.fetch("SELECT user_id, MAX(day) AS day, MAX(at) AS at FROM kurs_prog GROUP BY user_id")}
     items = []
+    act = await activity_map()
+    xps = await xp_map()
     for m in sorted(_members.values(), key=lambda m: m.get("created_at") or "", reverse=True):
         u = m["user_id"]
         p = prog.get(u) or {}
         items.append({"id": u, "name": member_name(u), "username": m.get("username") or "", "joined": m.get("created_at") or "",
-                      "ref": member_name(m["ref"]) if m.get("ref") else "", "banned": bool(m.get("blocked")), "role": staff_role(u),
+                      "ref": member_name(m["ref"]) if m.get("ref") else "", "banned": bool(m.get("blocked")), "kicked": m.get("blocked") == 2, "role": staff_role(u),
+                      "act": act.get(u), "lvl": lvl_of(xps.get(u, 0))["n"],
                       "enrolled": u in enr, "day": p.get("day"), "lesson_at": (p.get("at") or "")[:10], **pres_one(u)})
-    return {"items": items, "me": staff_role(uid), "notify": uid not in _MUTE, "busy": _BCAST["run"]}
+    return {"items": items, "me": staff_role(uid), "notify": uid not in _MUTE, "busy": _BCAST["run"], "backup": uid not in _BKM,
+            "backup_at": BK_AT, "backup_last": await kv_get("bk_last") or ""}
 
 
 @api
@@ -3676,8 +3710,11 @@ async def f_friends(request, body):
             await kv_set(f"kdvs:{uid}", str(v or ""))
     fr = _friends.get(uid, set())
     mine = sorted(_blocks.get(uid, set()) & set(_members), key=lambda x: member_name(x).lower())
-    return {"items": [{"id": f, "name": member_name(f), "emoji": (_members.get(f) or {}).get("emoji") or "", "friend": f in fr, **pres_one(f)}
-                      for f in friends_of(uid)],
+    ids = friends_of(uid)
+    xps, R, rd = await xp_map(), (await elo_table())[0], await reading_now(ids)
+    return {"items": [{"id": f, "name": member_name(f), "emoji": (_members.get(f) or {}).get("emoji") or "", "friend": f in fr, **pres_one(f),
+                       "lvl": lvl_of(xps.get(f, 0))["n"], "elo": round(R.get(f, ELO0)), "book": (rd.get(f) or [None])[0]} for f in ids],
+            "me_lvl": lvl_of(xps.get(uid, 0)), "me_elo": round(R.get(uid, ELO0)),
             "blocked": [{"id": b, "name": member_name(b)} for b in mine], "invite": invite_link(uid),
             "vs": _pint(await kv_get(f"kdvs:{uid}"), "raqib", 0, 10**15)}
 
@@ -3739,10 +3776,10 @@ def add_routes(app: web.Application, bot):
     app.router.add_post("/fapi/batch", f_batch)
     for path, fn in (("spirit", f_spirit), ("library", f_library), ("bookbuy", f_bookbuy), ("book/notes", f_book_notes), ("book/check", f_book_check),
                      ("library/check", f_library_check), ("suggest", f_suggest), ("bquiz", f_bquiz), ("bookstats", f_bookstats), ("bookpage", f_bookpage),
-                     ("bquiz/custom", f_bquiz_custom), ("bduel", f_bduel), ("readfeed", f_readfeed)):
+                     ("bquiz/custom", f_bquiz_custom), ("bduel", f_bduel), ("readfeed", f_readfeed), ("profile", f_profile), ("feedback", f_feedback)):
         app.router.add_get(f"/fapi/{path}", fn)
     for path, fn in (("book", f_book), ("library", f_library_save), ("bookbuy", f_bookbuy_save), ("book/notes", f_book_notes_save), ("bquiz", f_bquiz),
-                     ("bookstats", f_bookstats), ("booksession", f_booksession), ("bduel", f_bduel), ("bquiz/gen", f_bquiz_gen), ("bquiz/custom", f_bquiz_custom)):
+                     ("bookstats", f_bookstats), ("booksession", f_booksession), ("bduel", f_bduel), ("bquiz/gen", f_bquiz_gen), ("bquiz/custom", f_bquiz_custom), ("feedback", f_feedback)):
         app.router.add_post(f"/fapi/{path}", fn)
     for path, fn in (("me", f_me), ("admin", f_admin), ("manage", f_manage), ("friends", f_friends), ("presence", f_presence), ("apptime", f_apptime),
                      ("kurs", f_kurs), ("kurs/day", f_kurs_day), ("kurs/srs", f_kurs_srs), ("kurs/ask", f_kurs_ask), ("kurs/report", f_kurs_report),
@@ -7106,6 +7143,250 @@ async def f_readfeed(request, body):
     return {"items": items}
 
 
+# @@@ ZAXIRA @@@
+# ---------------------------- 🗄 Zaxira nusxa: har kuni (BACKUP_AT, standart 03:00) admin va menejerlarga Telegram orqali ----------------------------
+# Dushanba — «haftalik», oyning 1-kuni — «oylik» deb belgilanadi (bitta fayl). Bot o'chiq bo'lsa — yonishi bilan o'sha kun yuboriladi.
+# Fayl — SQLite bazaning to'liq, izchil nusxasi (sqlite backup API), gzip. Tiklash: ochib, /opt/kurs/data/kurs.db o'rniga qo'yiladi.
+BK_AT = (os.getenv("BACKUP_AT") or "03:00").strip()
+BK_MAX = 48 * 1024 * 1024                      # Telegram bot hujjat chegarasi ~50 MB
+
+
+def _db_snapshot() -> bytes:
+    import gzip
+    import sqlite3
+    import tempfile
+    with tempfile.TemporaryDirectory() as td:
+        p = Path(td) / "kurs.db"
+        src, dst = sqlite3.connect(SQLITE_PATH), sqlite3.connect(str(p))
+        try:
+            src.backup(dst)
+        finally:
+            dst.close()
+            src.close()
+        return gzip.compress(p.read_bytes(), 6)
+
+
+async def backup_send(bot, to, kinds) -> int:
+    """Nusxani olib, ro'yxatdagilarga yuboradi. Necha kishiga yetib borgani."""
+    if DATABASE_URL.startswith("postgres"):
+        return 0                                   # Postgres — zaxira provayder tomonida
+    data = await asyncio.to_thread(_db_snapshot)
+    d = d_iso(today())
+    label = "+".join(kinds)
+    if len(data) > BK_MAX:
+        for s_ in to:
+            await _notify(bot, s_, f"⚠️ Zaxira nusxa {len(data) // 1048576} MB — Telegram orqali yuborib bo‘lmaydi. Serverda: /opt/kurs/data/backups")
+        return 0
+    enr = await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_enroll")
+    cap = (f"🗄 <b>Zaxira nusxa · {label}</b> · {d}\n👥 {len(_members)} a’zo · 🎓 {(enr or {}).get('n') or 0} kursda · 📦 {max(1, len(data) // 1024)} KB\n"
+           "Tiklash: faylni ochib (gzip), serverdagi kurs.db o‘rniga qo‘yiladi.")
+    fn = f"kurs_{label.replace('‘', '')}_{d}.db.gz"
+    n = 0
+    for s_ in to:
+        try:
+            await bot.send_document(s_, BufferedInputFile(data, filename=fn), caption=cap, disable_notification=True)
+            n += 1
+        except Exception as e:
+            log.warning("🗄 zaxira yuborilmadi (%s): %s", s_, type(e).__name__)
+        await asyncio.sleep(0.1)
+    await kv_set("bk_last", f"{now().strftime('%Y-%m-%d %H:%M')} · {label}", quiet=True)
+    return n
+
+
+async def backup_tick(bot, n: datetime):
+    if not bot or os.getenv("NO_TELEGRAM") or n.strftime("%H:%M") < BK_AT:
+        return
+    key = f"bk:d:{d_iso(n.date())}"
+    if key in _sent:
+        return
+    await _mark(key)                               # xato bo'lsa ham bugun qayta urinmaydi (har 30 s takrorlanmasin)
+    kinds = ["kunlik"] + (["haftalik"] if n.weekday() == 0 else []) + (["oylik"] if n.day == 1 else [])
+    to = [s_ for s_ in dict.fromkeys(list(ADMIN_IDS) + sorted(_MGR)) if s_ not in _BKM]
+    if to:
+        try:
+            log.info("🗄 zaxira: %s → %s ta", "+".join(kinds), await backup_send(bot, to, kinds))
+        except Exception:
+            log.exception("🗄 zaxira olinmadi")
+
+
+# @@@ KARTA @@@
+# ---------------------------- 🪪 A'zo kartasi, ⭐ daraja (XP), 📈 faollik, 💬 taklif va shikoyatlar ----------------------------
+# XP — topilgan tangalar (sovg'a va xaridlarsiz). Daraja: 2-daraja 100 XP, 3 — 300, 4 — 600, 5 — 1000 … (har daraja oldingisidan 100 ko'p).
+LVL_T = ["🌱 Boshlovchi", "📘 O‘quvchi", "✏️ Izlanuvchi", "🎯 Maqsadli", "🚀 Ilg‘or", "🏅 Bilimdon", "🧠 Ustoz", "👑 Afsona"]
+
+
+def lvl_of(xp) -> dict:
+    n, acc, need = 1, 0, 100
+    while xp >= acc + need:
+        acc += need
+        n += 1
+        need = 100 * n
+    return {"n": n, "title": LVL_T[min(n - 1, len(LVL_T) - 1)], "xp": int(xp), "cur": int(xp - acc), "need": need}
+
+
+XP_KINDS = EARN_KINDS + ("bquiz", "read")             # + kitob testlari va mutolaa
+
+
+async def xp_map() -> dict:
+    marks = ",".join("?" * len(XP_KINDS))
+    return {r["user_id"]: int(r["s"] or 0) for r in await db.fetch(
+        f"SELECT user_id, SUM(amount) AS s FROM kurs_coins WHERE amount > 0 AND kind IN ({marks}) GROUP BY user_id", *XP_KINDS)}
+
+
+async def duel_rec(pid, viewer=None) -> dict:
+    """Tugagan duellar: g'alaba / durang / mag'lubiyat; viewer berilsa — unga qarshi natija ham."""
+    out = {"games": 0, "win": 0, "draw": 0, "loss": 0, "vs": {"win": 0, "draw": 0, "loss": 0}}
+    for r in await db.fetch("SELECT a, b, data FROM kurs_duel_match WHERE state='done' AND (a=? OR b=?)", pid, pid):
+        w = _dj(r).get("winner")
+        k = "draw" if w is None else "win" if w == pid else "loss"
+        out["games"] += 1
+        out[k] += 1
+        if viewer and viewer != pid and viewer in (r["a"], r["b"]):
+            out["vs"][k] += 1
+    return out
+
+
+@api
+async def f_profile(request, body):
+    """🪪 A'zo kartasi (hammaga ko'rinadi, bloklanganlardan tashqari): daraja, IELTS ball, kurs, duel, so'zlar, kitoblar."""
+    uid = request["uid"]
+    pid = _person(uid, request.query.get("id"))
+    m = _members.get(pid)
+    if not m:
+        raise FamError("Bunday a’zo yo‘q.", 404)
+    xp = (await xp_map()).get(pid, 0)
+    R, _N = await elo_table()
+    elo = round(R.get(pid, ELO0))
+    kurs = None
+    if not _kurs:
+        kurs_load()
+    for key, c in _kurs.items():
+        enr = await kurs_enr(pid, key)
+        if not enr:
+            continue
+        s = kurs_summary(c, await kurs_prog(pid, key), enr)
+        st = await kurs_stats(pid, key, c)
+        last = next((t for t in reversed(st.get("tests") or []) if t.get("overall") is not None), None)
+        kurs = {"key": key, "title": c.get("title") or key, "day": s.get("cur"), "pct": s.get("pct"), "target": enr.get("target") or "",
+                "band": last.get("overall") if last else None, "streak": st.get("streak") or 0, "active_days": st.get("active_days") or 0}
+        break
+    words = int((await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_words WHERE user_id=?", pid) or {}).get("n") or 0)
+    units = int((await db.fetchrow("SELECT COUNT(DISTINCT b * 1000 + u) AS n FROM lugat_prog WHERE user_id=? AND best > 0", pid) or {}).get("n") or 0)
+    bdone = int((await db.fetchrow("SELECT COUNT(*) AS n FROM books WHERE user_id=? AND status='done'", pid) or {}).get("n") or 0)
+    quiz = int((await db.fetchrow("SELECT COUNT(*) AS n FROM book_quiz WHERE user_id=?", pid) or {}).get("n") or 0)
+    return {"id": pid, "name": member_name(pid), "emoji": m.get("emoji") or "", "username": m.get("username") or "",
+            "joined": (m.get("created_at") or "")[:10], "me": pid == uid, "friend": pid in _friends.get(uid, set()), "role": staff_role(pid),
+            "lvl": lvl_of(xp), "elo": {"r": elo, "t": elo_lvl(elo)}, "duel": await duel_rec(pid, uid), "kurs": kurs,
+            "words": words, "units": units, "reading": (await reading_now([pid])).get(pid, []), "books_done": bdone, "quizzes": quiz,
+            "coins": await coin_balance(pid, ""), **pres_one(pid)}
+
+
+async def activity_map() -> dict:
+    """📈 Faollik (oxirgi 7 kun): ilovadagi daqiqa, dars bloklari, duellar; oxirgi kirishdan beri kunlar; baho."""
+    d7 = d_iso(today() - timedelta(days=6))
+    mins = {r["user_id"]: int((r["s"] or 0) // 60) for r in await db.fetch("SELECT user_id, SUM(secs) AS s FROM app_time WHERE day>=? GROUP BY user_id", d7)}
+    les = {r["user_id"]: r["n"] for r in await db.fetch("SELECT user_id, COUNT(*) AS n FROM kurs_prog WHERE at>=? GROUP BY user_id", d7)}
+    du: dict = {}
+    for r in await db.fetch("SELECT a, b FROM kurs_duel_match WHERE state='done' AND created>=?", d7):
+        for u in (r["a"], r["b"]):
+            du[u] = du.get(u, 0) + 1
+    pc, out = _pclock(), {}
+    for u, m in _members.items():
+        seen = _seen.get(u)
+        days = int((pc - seen) // 86400) if seen else None
+        if days is None:                                   # ilovaga umuman kirmagan — qo'shilgan kundan beri
+            try:
+                days = (today() - d_parse((m.get("created_at") or "")[:10])).days
+            except ValueError:
+                days = 0
+        score = mins.get(u, 0) + 10 * les.get(u, 0) + 5 * du.get(u, 0)
+        lv = "off" if days >= 30 else "sleep" if days >= 14 else "hot" if score >= 60 else "ok" if score > 0 else "low"
+        out[u] = {"m7": mins.get(u, 0), "l7": les.get(u, 0), "d7": du.get(u, 0), "days": days, "score": score, "lv": lv}
+    return out
+
+
+async def staff_kick(bot, by, t, reason="") -> bool:
+    """🚪 Chiqarib yuborish: blocked=2 (bloklashdan farqi — sababi «nofaol»), a'zoga xabar. Admin/menejerni chiqarib bo'lmaydi."""
+    m = _members.get(t)
+    if not m or is_staff(t) or t == by or m.get("blocked"):
+        return False
+    m["blocked"] = 2
+    await db.execute("UPDATE members SET blocked=2 WHERE user_id=?", t)
+    if bot and not os.getenv("NO_TELEGRAM"):
+        await _notify(bot, t, "🚪 Siz <b>English kurs</b> guruhidan chiqarildingiz" + (f": {esc(reason)}" if reason else "") +
+                      ".\nQaytmoqchi bo‘lsangiz, menejerga yozing.")
+    return True
+
+
+# ---------------------------- 💬 Taklif va shikoyatlar ----------------------------
+FB_KINDS = {"idea": "💡 Taklif", "bad": "⚠️ Shikoyat", "bug": "🐞 Xatolik"}
+FB_DAY = 10                                 # kuniga bitta a'zodan ko'pi bilan shuncha murojaat
+
+
+def fb_out(r) -> dict:
+    return {"id": r["id"], "user": r["user_id"], "name": member_name(r["user_id"]), "kind": r["kind"], "kind_t": FB_KINDS.get(r["kind"], r["kind"]),
+            "text": r["text"], "about": r["about"], "about_name": member_name(r["about"]) if r["about"] else "", "status": r["status"],
+            "reply": r["reply"] or "", "reply_by": member_name(r["reply_by"]) if r["reply_by"] else "", "at": (r["created_at"] or "")[:16],
+            "reply_at": (r["reply_at"] or "")[:16]}
+
+
+@api
+async def f_feedback(request, body):
+    """GET — o'z murojaatlari (Admin rejimida — hammasi, ?st=new|done|all). POST {kind, text, about?} — yangi;
+    Admin rejimida {id, reply} — javob (a'zoga bot orqali boradi), {id, status} — holat."""
+    uid = request["uid"]
+    staff = staff_on(request, uid)
+    bot = _BOT["b"]
+    if request.method == "POST":
+        if body.get("id"):
+            if not staff:
+                raise FamError("Javobni admin yoki menejer yozadi.", 403)
+            r = await db.fetchrow("SELECT * FROM feedback WHERE id=?", int(body["id"]))
+            if not r:
+                raise FamError("Murojaat topilmadi.", 404)
+            at = now().strftime("%Y-%m-%d %H:%M")
+            if body.get("reply") is not None:
+                rep = str(body.get("reply") or "").strip()[:2000]
+                if not rep:
+                    raise FamError("Javob matnini yozing.")
+                await db.execute("UPDATE feedback SET reply=?, reply_by=?, reply_at=?, status='done' WHERE id=?", rep, uid, at, r["id"])
+                if bot and not os.getenv("NO_TELEGRAM"):
+                    await _notify(bot, r["user_id"], f"💬 Murojaatingizga javob ({FB_KINDS.get(r['kind'], '')}):\n<i>{esc(r['text'][:300])}</i>\n\n"
+                                                     f"<b>{esc(member_name(uid))}:</b> {esc(rep)}", app_kb())
+            elif body.get("status") in ("new", "done"):
+                await db.execute("UPDATE feedback SET status=? WHERE id=?", body["status"], r["id"])
+            return {"ok": True}
+        kind = body.get("kind") if body.get("kind") in FB_KINDS else "idea"
+        text = re.sub(r"[ \t]+", " ", str(body.get("text") or "")).strip()[:2000]
+        if len(text) < 5:
+            raise FamError("Fikringizni batafsilroq yozing.")
+        about = _pint(body.get("about"), "Kim haqida", 0, 10 ** 15, 0) or None
+        if about and about not in _members:
+            about = None
+        n = (await db.fetchrow("SELECT COUNT(*) AS n FROM feedback WHERE user_id=? AND created_at>=?", uid, d_iso(today())) or {}).get("n") or 0
+        if n >= FB_DAY:
+            raise FamError(f"Bugun {FB_DAY} ta murojaat yubordingiz — ertaga davom eting.")
+        at = now().strftime("%Y-%m-%d %H:%M")
+        fid = await db.insert("INSERT INTO feedback(user_id, kind, text, about, status, created_at) VALUES(?, ?, ?, ?, 'new', ?) RETURNING id",
+                              uid, kind, text, about, at)
+        if bot and not os.getenv("NO_TELEGRAM"):
+            txt = (f"💬 <b>Yangi murojaat</b> · {FB_KINDS[kind]}\n👤 {esc(member_name(uid))}" + (f"\n🎯 Kim haqida: {esc(member_name(about))}" if about else "")
+                   + f"\n\n{esc(text[:1500])}")
+            for s_ in list(dict.fromkeys(list(ADMIN_IDS) + sorted(_MGR))):
+                if s_ != uid:
+                    await _notify(bot, s_, txt, staff_kb())
+                    await asyncio.sleep(0.05)
+        return {"ok": True, "id": fid}
+    if staff:
+        st = request.query.get("st") or "new"
+        rows = await db.fetch("SELECT * FROM feedback " + ("" if st == "all" else "WHERE status=? ") + "ORDER BY id DESC LIMIT 200",
+                              *([] if st == "all" else [st]))
+        cnt = {r["status"]: r["n"] for r in await db.fetch("SELECT status, COUNT(*) AS n FROM feedback GROUP BY status")}
+        return {"items": [fb_out(r) for r in rows], "staff": True, "new": cnt.get("new", 0), "done": cnt.get("done", 0), "kinds": FB_KINDS}
+    rows = await db.fetch("SELECT * FROM feedback WHERE user_id=? ORDER BY id DESC LIMIT 50", uid)
+    return {"items": [fb_out(r) for r in rows], "staff": False, "kinds": FB_KINDS}
+
+
 # @@@ MAIN @@@
 # ---------------------------- 🤖 Bot: /start (taklif havolasi bilan), fon sikli, ishga tushirish ----------------------------
 START_TEXT = ("🎓 <b>English kurs</b> — ingliz tilini noldan IELTS 7.0 gacha o‘rganing!\n\n"
@@ -7155,6 +7436,15 @@ async def cmd_stat(message: Message):
     act = sum(1 for x in _seen.values() if _pclock() - x < 86400)
     await message.answer(f"📊 Foydalanuvchilar: <b>{len(_members)}</b> (bugun +{new})\n🎓 Kursga yozilgan: <b>{(enr or {}).get('n') or 0}</b>\n"
                          f"🟢 Oxirgi 24 soatda ilovada: <b>{act}</b>")
+
+
+@router.message(Command("zaxira"), F.chat.type == ChatType.PRIVATE)
+async def cmd_backup(message: Message):
+    """🗄 Zaxira nusxani hozir olish (admin/menejer)."""
+    if not is_staff(message.from_user.id):
+        return
+    if not await backup_send(message.bot, [message.from_user.id], ["qo‘lda"]):
+        await message.answer("Zaxira nusxani yuborib bo‘lmadi.")
 
 
 @router.message(Command("menejer"), F.chat.type == ChatType.PRIVATE)
@@ -7275,6 +7565,10 @@ async def tick(bot: Bot):
         await kurs_tick(bot, n)
     except Exception:
         log.exception("Kurs eslatmalari")
+    try:
+        await backup_tick(bot, n)
+    except Exception:
+        log.exception("Zaxira")
 
 
 async def loop(bot: Bot):
