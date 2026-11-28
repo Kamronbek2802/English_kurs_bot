@@ -992,8 +992,97 @@ html.hide-pres .pdot,html.hide-pres .pbadge,html.hide-pres .presl,html.hide-pres
 .muring{width:100%;height:6px;background:var(--line);border-radius:9px;overflow:hidden}.muring i{display:block;height:100%;background:var(--me);transition:width .6s}
 .mucard .two{width:100%}
 </style>
+<style id="skins">
+/* 🎨 Dizayn uslublari: html[data-skin=A..E]. Standart (Avto): Telegram yorug' — C, qorong'i — B. Foydalanuvchi Sozlamalar → «🎨 Dizayn»da o'zi tanlaydi. */
+/* A · Toza minimal */
+:root[data-skin="A"]{ --paper:#FFFFFF; --sheet:#FFFFFF; --ink:#14151A; --ink-2:#5B5F6B; --ink-3:#8A8E99; --line:#ECEEF2; --accent:#4F46E5;
+  --me:#4F46E5; --me-soft:#EEF2FF; --me-ink:#4338CA; --both:#7C3AED; --both-soft:#F5F3FF; --ok:#16A34A; --ok-ink:#15803D;
+  --r:14px; --sh:none; --body:"Segoe UI",system-ui,-apple-system,sans-serif; --display:"Segoe UI",system-ui,sans-serif; }
+[data-skin="A"] .hdr h1{font-weight:700;letter-spacing:-.4px}
+[data-skin="A"] nav button[aria-current]{color:var(--me)}
+[data-skin="A"] .khero{background:var(--me-soft);border-color:#E0E7FF}
+
+/* B · Tungi neon */
+:root[data-skin="B"]{ --paper:#0B0D17; --sheet:#141729; --ink:#E8EAF6; --ink-2:#A3A8CC; --ink-3:#7B80A6; --line:#252A48; --accent:#7C5CFF;
+  --me:#7C5CFF; --me-soft:#231D4A; --me-ink:#B9A8FF; --sp:#FF5FA2; --sp-soft:#3A1630; --sp-ink:#FF8CC0; --both:#00D4FF; --both-soft:#0F2A3D; --both-ink:#5EE7FF;
+  --ok:#3EF0A6; --ok-ink:#3EF0A6; --ok-soft:#0F3328; --bad:#FF5C7A; --bad-soft:#3A1520; --warn-soft:#3A2B12; --z-soft:#1D2140;
+  --r:18px; --sh:0 10px 30px rgba(0,0,0,.35); --body:"Segoe UI",system-ui,sans-serif; --display:"Bahnschrift","Segoe UI",sans-serif; }
+[data-skin="B"] body{background:radial-gradient(120% 60% at 50% -10%,#1B1740 0%,#0B0D17 60%) fixed}
+[data-skin="B"] .btn:not(.ghost):not(.danger){background:linear-gradient(90deg,#7C5CFF,#00D4FF);color:#fff;box-shadow:0 6px 22px rgba(124,92,255,.4)}
+[data-skin="B"] .btn.ghost{background:#1B1F38;border-color:#2C3260}
+[data-skin="B"] .seg button[aria-pressed="true"],[data-skin="B"] .role{background:#7C5CFF;color:#fff;box-shadow:0 0 14px rgba(124,92,255,.55)}
+[data-skin="B"] .khero{background:linear-gradient(135deg,#1D1640,#0F2A3D);border-color:#5B4BD6;box-shadow:0 0 24px rgba(124,92,255,.3)}
+[data-skin="B"] nav{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));border:1px solid #2C3260;border-radius:22px;background:rgba(20,23,41,.94);padding:6px}
+[data-skin="B"] nav button[aria-current]{color:#fff;text-shadow:0 0 12px #7C5CFF}
+[data-skin="B"] .hdr h1{font-weight:800}
+[data-skin="B"] input,[data-skin="B"] textarea,[data-skin="B"] select{background:#10132A;border-color:#2C3260}
+
+/* C · Quvnoq o'yin */
+:root[data-skin="C"]{ --paper:#FFF8EC; --sheet:#FFFFFF; --ink:#2B2118; --ink-2:#6F5D4B; --ink-3:#9A8670; --line:#F0DFC6; --accent:#14B8A6;
+  --me:#14B8A6; --me-soft:#D9F6F1; --me-ink:#0E8A7D; --both:#FF8A3D; --both-soft:#FFE7C7; --both-ink:#C85A12; --ok:#14B8A6; --ok-ink:#0E8A7D;
+  --r:20px; --sh:0 4px 0 #F0DFC6; --body:"Segoe UI",system-ui,sans-serif; --display:"Trebuchet MS","Segoe UI",sans-serif; }
+[data-skin="C"] .card,[data-skin="C"] .list,[data-skin="C"] .kpi,[data-skin="C"] .prog,[data-skin="C"] .empty{border-width:2px}
+[data-skin="C"] .btn:not(.ghost):not(.danger){color:#fff;box-shadow:0 4px 0 #0E8A7D;font-weight:800;letter-spacing:.2px}
+[data-skin="C"] .btn.ghost{background:#fff;border:2px solid var(--line);box-shadow:0 4px 0 var(--line);font-weight:700}
+[data-skin="C"] .btn:active{transform:translateY(3px);box-shadow:none!important}
+[data-skin="C"] .seg button[aria-pressed="true"],[data-skin="C"] .role{background:#14B8A6;color:#fff}
+[data-skin="C"] .khero{background:linear-gradient(135deg,#FFB020,#FF8A3D);border:0;color:#fff;box-shadow:0 5px 0 #C85A12}
+[data-skin="C"] .khero p,[data-skin="C"] .khero small{color:rgba(255,255,255,.92)}
+[data-skin="C"] .hdr h1{font-weight:900}
+[data-skin="C"] nav{border-top:2px solid var(--line)}
+[data-skin="C"] nav button[aria-current]{color:#FF8A3D;font-weight:800}
+
+/* D · Shisha */
+:root[data-skin="D"]{ --paper:#6F4FE6; --sheet:rgba(255,255,255,.14); --ink:#FFFFFF; --ink-2:rgba(255,255,255,.84); --ink-3:rgba(255,255,255,.66); --line:rgba(255,255,255,.28);
+  --accent:#FFFFFF; --me:#FFE36E; --me-soft:rgba(255,255,255,.18); --me-ink:#FFF3B0; --sp-soft:rgba(255,160,200,.22); --both:#FFE36E; --both-soft:rgba(255,255,255,.14); --both-ink:#FFE36E;
+  --ok:#7DFFB2; --ok-ink:#B8FFD9; --ok-soft:rgba(125,255,178,.18); --bad-soft:rgba(255,120,140,.22); --warn-soft:rgba(255,227,110,.18); --z-soft:rgba(255,255,255,.12);
+  --r:22px; --sh:0 8px 30px rgba(40,10,90,.18); --body:"Segoe UI",system-ui,sans-serif; --display:"Segoe UI",system-ui,sans-serif; }
+[data-skin="D"] body{background:linear-gradient(160deg,#6D5DFC 0%,#9B5DE5 48%,#F15BB5 100%) fixed}
+[data-skin="D"] .card,[data-skin="D"] .list,[data-skin="D"] .kpi,[data-skin="D"] .prog{backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+[data-skin="D"] .btn:not(.ghost):not(.danger){background:#fff;color:#6D3DF0;box-shadow:0 8px 22px rgba(40,10,90,.25)}
+[data-skin="D"] .btn.ghost{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.4);color:#fff}
+[data-skin="D"] .seg button[aria-pressed="true"],[data-skin="D"] .role{background:#fff;color:#6D3DF0}
+[data-skin="D"] .khero{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.35);backdrop-filter:blur(14px)}
+[data-skin="D"] nav{left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom));border:1px solid rgba(255,255,255,.4);border-radius:24px;background:rgba(255,255,255,.2);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:6px}
+[data-skin="D"] nav button{color:rgba(255,255,255,.72)}[data-skin="D"] nav button[aria-current]{color:#fff}
+[data-skin="D"] input,[data-skin="D"] textarea,[data-skin="D"] select{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35)}
+[data-skin="D"] input::placeholder,[data-skin="D"] textarea::placeholder{color:rgba(255,255,255,.6)}
+
+/* E · Akademik */
+:root[data-skin="E"]{ --paper:#F7F2E8; --sheet:#FFFDF8; --ink:#1D2433; --ink-2:#5F5747; --ink-3:#7D7462; --line:#E3D9C5; --accent:#1D2A4D;
+  --me:#1D2A4D; --me-soft:#E8ECF5; --me-ink:#1D2A4D; --both:#A07D2C; --both-soft:#F3EAD3; --both-ink:#7D5F1C; --ok:#2F7A4A; --ok-ink:#2F7A4A;
+  --r:6px; --sh:none; --body:"Segoe UI",system-ui,sans-serif; --display:Georgia,"Times New Roman",serif; }
+[data-skin="E"] .hdr h1{font:700 25px/1.1 Georgia,serif}
+[data-skin="E"] .hdr small{font-style:italic;font-family:Georgia,serif}
+[data-skin="E"] .btn{border-radius:3px;text-transform:uppercase;letter-spacing:.8px;font-size:13px}
+[data-skin="E"] .btn.sm{letter-spacing:.3px}
+[data-skin="E"] .khero{background:#1D2A4D;color:#F7F2E8;border:0}
+[data-skin="E"] .khero p,[data-skin="E"] .khero small{color:rgba(247,242,232,.8)}
+[data-skin="E"] h2{font-family:"Segoe UI";font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#A07D2C;border-bottom:2px solid #1D2A4D;padding-bottom:5px}
+[data-skin="E"] nav{border-top:2px solid #1D2A4D}
+[data-skin="E"] nav button{text-transform:uppercase;font-size:10.5px;letter-spacing:.5px}
+[data-skin="E"] nav button[aria-current]{text-decoration:underline 2px #A07D2C;text-underline-offset:4px}
+.skinpick{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.skinpick button{border:2px solid var(--line);border-radius:14px;padding:8px 6px;text-align:center;font-size:12.5px;background:var(--sheet)}
+.skinpick button[aria-pressed="true"]{border-color:var(--me);box-shadow:0 0 0 2px var(--me)}
+.skinpick i{display:block;height:34px;border-radius:9px;margin-bottom:5px;font-style:normal}
+.modepick{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.modepick button{display:flex;gap:14px;align-items:center;text-align:left;padding:18px 16px;border:2px solid var(--line);border-radius:var(--r);background:var(--sheet);box-shadow:var(--sh)}
+.modepick button span{font-size:34px}.modepick b{display:block;font-size:17px}.modepick small{color:var(--ink-2)}
+</style>
 </head>
 <body>
+<script>
+/* 🎨 uslubni chizishdan OLDIN qo'llaymiz (miltillamasin) */
+(function(){ try {
+  var qs = new URLSearchParams(location.search).get("skin"); if (qs && /^(auto|[A-E])$/.test(qs)) localStorage.setItem("kurs_skin", qs);
+  var p = localStorage.getItem("kurs_skin") || "auto", w = window.Telegram && window.Telegram.WebApp;
+  var dark = w && w.colorScheme ? w.colorScheme === "dark" : !!(window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
+  var s = /^[A-E]$/.test(p) ? p : (dark ? "B" : "C");
+  document.documentElement.dataset.skin = s;
+  document.documentElement.dataset.theme = (s === "B" || s === "D") ? "dark" : "light";
+} catch(e){} })();
+</script>
 <div id="splash" aria-hidden="true">
   <svg viewBox="0 0 110 110"><circle class="glow" cx="55" cy="68" r="16"/><path class="hs" d="M55 30 C42 22 26 22 14 26 V88 C26 84 42 84 55 92 C68 84 84 84 96 88 V26 C84 22 68 22 55 30 Z M55 30 V92"/><rect class="win" x="24" y="40" width="22" height="4" rx="2"/><rect class="win" x="64" y="40" width="22" height="4" rx="2"/></svg>
   <div class="t">English kurs</div><div class="s">Ingliz tili · IELTS 7.0</div>
@@ -1199,16 +1288,17 @@ function cachePut(path, j){
 const netErr = e => e && (e.name === "TypeError" || e.name === "AbortError" || e.offline);
 /* ⚡ Bir vaqtda ketgan GET so'rovlar (ilova ochilganda 10–12 ta) — bitta /fapi/batch so'rovida: tarmoq aylanishlari kamayadi */
 const BQ = { q:[], t:null, off:false };
+const xMode = () => (typeof S !== "undefined" && S.mode === "admin") ? "admin" : "member";      // 🔐 server ham rejimni tekshiradi
 function batchGet(path){
   return new Promise((res, rej) => { BQ.q.push({ path, res, rej }); if (!BQ.t) BQ.t = setTimeout(bFlush, 12); });
 }
 async function bFlush(){
   const q = BQ.q; BQ.q = []; BQ.t = null;
-  const solo = x => fetch(x.path, { headers:{ "X-Init-Data": tg.initData } }).then(x.res, x.rej);
+  const solo = x => fetch(x.path, { headers:{ "X-Init-Data": tg.initData, "X-Mode": xMode() } }).then(x.res, x.rej);
   if (q.length === 1 || BQ.off) return q.forEach(solo);
   const ac = new AbortController(), tm = setTimeout(() => ac.abort(), 15000);
   try {
-    const r = await fetch("/fapi/batch?p=" + encodeURIComponent(JSON.stringify(q.map(x => x.path))), { method:"POST", headers:{ "X-Init-Data": tg.initData }, signal:ac.signal });
+    const r = await fetch("/fapi/batch?p=" + encodeURIComponent(JSON.stringify(q.map(x => x.path))), { method:"POST", headers:{ "X-Init-Data": tg.initData, "X-Mode": xMode() }, signal:ac.signal });
     if (r.status === 404 || r.status === 405) { BQ.off = true; return q.forEach(solo); }      // eski server — oddiy usul
     if (!r.ok) throw Object.assign(new Error("batch"), { status:r.status });
     const j = await r.json();
@@ -1222,7 +1312,7 @@ async function rawFetch(path, body, opt){
   const ac = new AbortController(), tm = setTimeout(() => ac.abort(), (opt && opt.timeout) || (slow ? 120000 : 15000));
   try {
     const r = !body && !opt && path.startsWith("/fapi/") && !DEMO ? await batchGet(path)
-      : await fetch(path, { method: body ? "POST" : "GET", headers:{ "X-Init-Data": tg.initData, "Content-Type":"application/json" },
+      : await fetch(path, { method: body ? "POST" : "GET", headers:{ "X-Init-Data": tg.initData, "X-Mode": xMode(), "Content-Type":"application/json" },
         body: body ? JSON.stringify(body) : undefined, signal: ac.signal });
     if ([502, 503, 504].includes(r.status) && !slow) { const e = new Error("Server vaqtincha javob bermayapti"); e.offline = true; throw e; }
     return r;
@@ -1383,8 +1473,10 @@ function confirmBox(msg){ msg = lat(msg); return new Promise(res => { if (tg && 
 const dual = () => S.role === "manager" && S.members.some(m => m.id === S.me.id);
 const isMgr = () => S.role === "manager" && !(dual() && S.view === "member");
 /* 🔗 Kurs video havolalari — faqat Menejer ko‘rinishida (ikki rolli foydalanuvchi «A’zo» ko‘rinishida o‘zgartira olmaydi) */
-const vEditOk = () => S.role === "admin";
-const isAdm = () => S.role === "admin";
+/* 🔐 Rejim: admin/menejer kirishda «A’zo» yoki «Admin» rejimini tanlaydi — biridagi imkoniyat ikkinchisida yo‘q */
+const admMode = () => !!S.staff && S.mode === "admin";
+const vEditOk = () => S.role === "admin" && admMode();
+const isAdm = () => S.role === "admin" && admMode();
 const couple = () => S.members.map(m => m.id);
 const who = id => id == null ? "both" : isMgr() ? (id === couple()[0] ? "me" : "sp") : (id === S.me.id ? "me" : "sp");
 const nameOf = id => id == null ? (isMgr() ? "Ikkalasi" : "Ikkalamiz") : ((S.members.find(m => m.id === id) || {}).name || "A’zo");
@@ -1407,7 +1499,8 @@ const ownerOpts = () => isMgr() ? [...S.members.map(m => [String(m.id), esc(labe
 const TABS0 = [["kurs","🎓","Kurs"],["lugat","📚","Darsliklar"],["duel","⚔️","Duel"],["friends","👥","A‘zolar"]];
 const MGR_TABS = ["today", "spirit", "stats"];          // ⭐ Menejer rejimi — faqat boshqaruv: a’zolar vazifalari, natijalari, me’yorlar
 const REL_TABS = ["today", "spirit", "books", "money", "work", "kurs", "stats"];      // 👤 qarindosh-a'zo (uka, ota…) — o'z bo'limlari; oilaviy bo'limlar yopiq
-const TABS_ALL = () => S.staff ? [...TABS0, ["boshqaruv","🛠","Boshqaruv"]] : TABS0;      // 🛠 admin / menejer
+const ADM_TABS = [["panel","📊","Panel"],["boshqaruv","👥","A‘zolar"]];
+const TABS_ALL = () => admMode() ? ADM_TABS : TABS0;      // 🛠 admin rejimida — faqat boshqaruv bo‘limlari
 /* foydalanuvchi sozlagan menyu: tartib, yashirilgan, o'z nomi va belgisi */
 const TABS_ = () => {
   const base = TABS_ALL(), cfg = S.nav;
@@ -1424,11 +1517,11 @@ function drawNav(){
 }
 function header(title, sub){
   return `${DEMO ? `<p class="demo">Namuna rejimi — haqiqiy ma’lumotlar Telegram ichida</p>` : ""}
-    <div class="hdr"><div><h1>${title}</h1>${sub || isMgr() || isAdm() || S.staff ? `<small>${isMgr() ? `<span class="role">Menejer</span> ` : isAdm() ? `<span class="role">⭐ Admin</span> ` : S.staff === "manager" ? `<span class="role">🛠 Menejer</span> ` : ""}${sub || ""}</small>` : ""}</div>
-      <div style="display:flex;gap:6px;align-items:center">${S.me && !isMgr() ? `<button class="cpill hdc" id="hdCoin" aria-label="Tangalar: ${S.coins ?? 0}">🪙 <b>${S.coins ?? 0}</b></button>` : ""}${S.me && S.me.school_bot ? `<button class="ico" id="schBot" aria-label="Maktab ilovasiga o‘tish" title="Maktab">🏫</button>` : ""}${dual() ? `<button class="ico rolesw" id="roleSw" aria-label="Rolni almashtirish">${isMgr() ? "⭐" : "👤"}</button>` : ""}<button class="ico" id="setBtn" aria-label="Sozlamalar">⚙️</button></div></div>`;
+    <div class="hdr"><div><h1>${title}</h1>${sub || isMgr() || admMode() ? `<small>${isMgr() ? `<span class="role">Menejer</span> ` : isAdm() ? `<span class="role">⭐ Admin</span> ` : admMode() ? `<span class="role">🛠 Menejer</span> ` : ""}${sub || ""}</small>` : ""}</div>
+      <div style="display:flex;gap:6px;align-items:center">${S.me && !isMgr() && !admMode() ? `<button class="cpill hdc" id="hdCoin" aria-label="Tangalar: ${S.coins ?? 0}">🪙 <b>${S.coins ?? 0}</b></button>` : ""}${S.me && S.me.school_bot ? `<button class="ico" id="schBot" aria-label="Maktab ilovasiga o‘tish" title="Maktab">🏫</button>` : ""}${dual() ? `<button class="ico rolesw" id="roleSw" aria-label="Rolni almashtirish">${isMgr() ? "⭐" : "👤"}</button>` : ""}<button class="ico" id="setBtn" aria-label="Sozlamalar">⚙️</button></div></div>`;
 }
 function bindHeader(){
-  $("#setBtn").onclick = openSettings;
+  $("#setBtn").onclick = admMode() ? openAdmSettings : openSettings;
   const hc = $("#hdCoin"); if (hc) hc.onclick = e => { e.stopPropagation(); haptic(); kCoins().catch(er => toast(er.message)); };
   const sb = $("#schBot"); if (sb) sb.onclick = () => { haptic(); const u = S.me.school_bot; if (tg && tg.openTelegramLink && !DEMO) tg.openTelegramLink(u); else window.open(u, "_blank"); };
   const rs = $("#roleSw"); if (rs) rs.onclick = () => {
@@ -1448,6 +1541,7 @@ async function render(){
     else if (S.tab === "duel") await (!(S.friends || []).length && !DEMO ? renderNoFriends() : S.kView === "lgduel" ? renderLgDuel() : renderHDuel());
     else if (S.tab === "friends") await renderFriends();
     else if (S.tab === "boshqaruv") await renderManage();
+    else if (S.tab === "panel") await renderPanel();
     else await (S.kMock ? renderMock() : S.kDay ? renderLesson() : S.kView === "lugat" ? renderLugat() : S.kView === "lgduel" ? renderLgDuel() : renderKurs());
     coinPillSync();
   } catch(e){ reportErr(e, "render:" + tab0); if (rid !== S._rid || S.tab !== tab0) return; $("#app").innerHTML = header("English kurs") + `<div class="empty"><b>Ochib bo‘lmadi</b>${esc(e.message)}</div>`; bindHeader(); }
@@ -3882,7 +3976,7 @@ async function kCoins(tab){
   const d = await api(`/fapi/kurs/coins?${kq()}`);
   coinSet(d.balance);
   K.cTab = tab || K.cTab || "main";
-  const T = [["main","🪙 Asosiy"],["treas","🏦 Jamg‘arma"],["stats","📊 Statistika"]].concat(d.can_set ? [["mgr", "⚙️ Admin"]] : []);
+  const T = admMode() ? (d.can_set ? [["mgr", "⚙️ Tanga sozlamalari"]] : []) : [["main","🪙 Asosiy"],["treas","🏦 Jamg‘arma"],["stats","📊 Statistika"]];      // admin sozlamasi — faqat Admin rejimida
   if (!T.some(t => t[0] === K.cTab)) K.cTab = "main";
   const C = d.chest, tr = d.treas;
   const pane = {
@@ -6014,11 +6108,13 @@ function openSettings(){
     <button class="btn ghost" id="xNav" style="width:100%;margin-top:10px">🧭 Pastki menyuni sozlash</button>
     ${TGV8 ? `<div class="setrow"><div><b>📲 Telefon ekraniga belgi</b><small id="hsS">Ilova bosh ekranda alohida ikonka bo‘lib turadi</small></div><button class="btn ghost sm" id="xHome">Qo‘shish</button></div>
       ${MOBILE ? `<div class="setrow"><div><b>⛶ To‘liq ekran</b><small>Telegram paneli yashirinadi, ilova butun ekranni egallaydi</small></div><label class="sw"><input type="checkbox" id="xFs" ${fsWanted() ? "checked" : ""}><span></span></label></div>` : ""}` : ""}
-    ${isAdm() ? `<span class="lbl">⭐ Admin paneli</span><div class="card" style="margin:0;padding:8px 12px" id="xAdm"><p class="note">Yuklanmoqda…</p></div>` : ""}
+    <span class="lbl">🎨 Dizayn</span>${skinPickHtml()}
+    ${S.staff ? `<button class="btn ghost" id="xMode" style="width:100%;margin-top:12px">🛠 ${S.staff === "admin" ? "Admin" : "Menejer"} rejimiga o‘tish</button>` : ""}
     <p class="note" style="margin:10px 2px 0;text-align:right">English kurs · 1-versiya</p>
     <div class="acts"><button class="btn" id="xSave">Saqlash</button></div>`);
   if ($("#xTime")) appTimeBox($("#xTime"));
-  if ($("#xAdm")) adminBox($("#xAdm"));
+  skinPickBind(el);
+  if ($("#xMode")) $("#xMode").onclick = () => { closeSheet(); setMode("admin"); };
   el.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => { if (b.dataset.lang === LANG) return;
     try { localStorage.setItem("oila_lang", b.dataset.lang); } catch(e){} haptic("medium"); location.reload(); });
   $("#xNav").onclick = openNavEdit;
@@ -6056,7 +6152,7 @@ async function adminBox(box){
       + row("🟢 Hozir ilovada", `${a.online} <small class="muted">· 24 soatda ${a.active24}</small>`)
       + row("🤝 Do‘st juftliklari", a.friend_pairs) + row("⚔️ O‘tkazilgan duellar", a.duels)
       + `<details class="kdet" style="margin-top:6px"><summary>🆕 Eng yangi foydalanuvchilar</summary>${a.newest.map(m => `<div class="rowx"><span>${esc(m.name)}${m.username ? ` <small class="muted">@${esc(m.username)}</small>` : ""}${m.ref ? ` <small class="muted">· ${esc(m.ref)} taklifi</small>` : ""}</span><small>${esc(String(m.at).slice(5, 16))}</small></div>`).join("")}</details>`
-      + `<p class="note" style="margin:6px 0 0">Adminlar: ${a.admins.map(x => esc(x.name)).join(", ")}${(a.managers || []).length ? ` · Menejerlar: ${a.managers.map(x => esc(x.name)).join(", ")}` : ""}. Video havolalari — Kurs → 🎬 Video darslar; tanga sozlamalari — 🪙 → ⚙️ Admin.</p>`;
+      + `<p class="note" style="margin:6px 0 0">Adminlar: ${a.admins.map(x => esc(x.name)).join(", ")}${(a.managers || []).length ? ` · Menejerlar: ${a.managers.map(x => esc(x.name)).join(", ")}` : ""}.</p>`;
   } catch(e){ box.innerHTML = `<p class="note">${esc(e.message)}</p>`; }
 }
 
@@ -6121,6 +6217,86 @@ async function renderFriends(){
 }
 
 /* ================= 🛠 Boshqaruv (admin + menejer): statistika, a'zolar, xabar, e'lon, bloklash, menejer tayinlash ================= */
+/* 🎨 Dizayn: Avto (Telegram yorug' → C, qorong'i → B) yoki A–E — shu telefonda saqlanadi */
+const SKINS = [["auto", "Avto", "kunduzi C · kechasi B", "linear-gradient(90deg,#FFF8EC 50%,#0B0D17 50%)"], ["A", "A · Minimal", "", "#4F46E5"],
+  ["B", "B · Neon", "", "linear-gradient(90deg,#7C5CFF,#00D4FF)"], ["C", "C · Quvnoq", "", "linear-gradient(90deg,#14B8A6,#FF8A3D)"],
+  ["D", "D · Shisha", "", "linear-gradient(135deg,#6D5DFC,#F15BB5)"], ["E", "E · Akademik", "", "linear-gradient(90deg,#1D2A4D 60%,#A07D2C 0)"]];
+const skinPref = () => { try { return localStorage.getItem("kurs_skin") || "auto"; } catch(e){ return "auto"; } };
+function applySkin(){
+  const p = skinPref(), dark = tg && tg.colorScheme ? tg.colorScheme === "dark" : !!(window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches);
+  const s = /^[A-E]$/.test(p) ? p : (dark ? "B" : "C"), R = document.documentElement;
+  R.dataset.skin = s; R.dataset.theme = (s === "B" || s === "D") ? "dark" : "light";
+  try { const bg = getComputedStyle(R).getPropertyValue("--paper").trim(); if (tg && bg && !DEMO) { tg.setHeaderColor(bg); tg.setBackgroundColor(bg); } } catch(e){}
+}
+try { if (tg && tg.onEvent) tg.onEvent("themeChanged", () => { if (skinPref() === "auto") applySkin(); }); } catch(e){}
+const skinPickHtml = () => `<div class="skinpick">${SKINS.map(([k, t, sub, g]) => `<button data-skin="${k}" aria-pressed="${skinPref() === k}"><i style="background:${g}"></i>${t}${sub ? `<small class="muted" style="display:block;font-size:10.5px">${sub}</small>` : ""}</button>`).join("")}</div>`;
+function skinPickBind(el){
+  el.querySelectorAll(".skinpick [data-skin]").forEach(b => b.onclick = () => {
+    try { localStorage.setItem("kurs_skin", b.dataset.skin); } catch(e){}
+    applySkin(); haptic(); el.querySelectorAll(".skinpick [data-skin]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    render();
+  });
+}
+
+/* 🔐 Kirish rejimi (faqat admin/menejer uchun): 👤 A’zo — o‘qish, duel; 🛠 Admin — boshqaruv. Biri ikkinchisida yo‘q. */
+function setMode(m){
+  S.mode = m === "admin" && S.staff ? "admin" : "member";
+  S.tab = S.mode === "admin" ? "panel" : "kurs";
+  MEM.clear(); haptic("medium"); render(); window.scrollTo(0, 0);
+}
+function chooseMode(){
+  return new Promise(res => {
+    const who = S.staff === "admin" ? "Admin" : "Menejer";
+    $("#nav").innerHTML = "";
+    $("#app").innerHTML = `<div class="hdr"><div><h1>Qanday kirasiz?</h1><small>${esc(S.me.name)} · ${who}</small></div></div>
+      <div class="modepick"><button data-md="member"><span>👤</span><div><b>A’zo bo‘lib</b><small>Kurs, darsliklar, duel, a’zolar — oddiy o‘quvchi kabi</small></div></button>
+        <button data-md="admin"><span>🛠</span><div><b>${who} bo‘lib</b><small>Statistika, a’zolar ro‘yxati, xabar va e’lon, bloklash${S.staff === "admin" ? ", menejerlar, video va tangalar" : ""}</small></div></button></div>
+      <p class="note" style="margin-top:14px">Rejimni keyin ⚙️ Sozlamalarda almashtirasiz. Bir rejimdagi imkoniyatlar ikkinchisida ko‘rinmaydi.</p>`;
+    hideSplash();
+    document.querySelectorAll("[data-md]").forEach(b => b.onclick = () => { haptic("medium"); res(b.dataset.md); });
+  });
+}
+function openAdmSettings(){
+  const el = sheet(`<h3>Sozlamalar · ${S.staff === "admin" ? "Admin" : "Menejer"}<button data-close aria-label="Yopish">✕</button></h3>
+    <span class="lbl" style="margin-top:0">🎨 Dizayn</span>${skinPickHtml()}
+    <button class="btn" id="xMem" style="width:100%;margin-top:14px">👤 A’zo rejimiga o‘tish</button>
+    <p class="note" style="margin-top:8px">A’zo rejimida kurs, duel va a’zolar bo‘limlari ochiladi; boshqaruv imkoniyatlari u yerda ko‘rinmaydi.</p>`, { full:false });
+  skinPickBind(el);
+  $("#xMem").onclick = () => { closeSheet(); setMode("member"); };
+}
+
+/* 📊 Panel (admin rejimi): statistika, e’lon, yangi a’zo xabari; admin uchun — video/audio va tanga sozlamalari */
+async function renderPanel(){
+  const d = await api("/fapi/manage"), adm = d.me === "admin";
+  if (!S.kc) S.kc = (S.me.kurs && S.me.kurs.key) || S.course0 || "";
+  $("#app").innerHTML = header("Panel", adm ? "Admin boshqaruvi" : "Menejer boshqaruvi") + `
+    <div class="card" id="mgStat" style="padding:8px 12px"><p class="note">Yuklanmoqda…</p></div>
+    <h2>📣 Xabarlar</h2>
+    <div class="list">
+      <button class="item" id="mgCast" style="width:100%;text-align:left" ${d.busy ? "disabled" : ""}><span style="font-size:22px">📣</span><div class="body"><div class="t">${d.busy ? "E’lon yuborilmoqda…" : "Hammaga e’lon"}</div><div class="meta">Botdagi barcha a’zolarga xabar</div></div><span class="muted">›</span></button>
+      <button class="item" id="mgNt" style="width:100%;text-align:left"><span style="font-size:22px">${d.notify ? "🔔" : "🔕"}</span><div class="body"><div class="t">Yangi a’zo xabari: ${d.notify ? "yoqilgan" : "o‘chiq"}</div><div class="meta">Kimdir botga qo‘shilsa, sizga xabar keladi</div></div><span class="muted">${d.notify ? "O‘chirish" : "Yoqish"}</span></button></div>
+    ${adm ? `<h2>⚙️ Kontent va sozlamalar</h2><div class="list">
+      <button class="item" id="pVid" style="width:100%;text-align:left"><span style="font-size:22px">🎬</span><div class="body"><div class="t">Video darslar va audio</div><div class="meta">Kanal postlari, havolalar, audio fayllar holati</div></div><span class="muted">›</span></button>
+      <button class="item" id="pCoin" style="width:100%;text-align:left"><span style="font-size:22px">🪙</span><div class="body"><div class="t">Tanga sozlamalari</div><div class="meta">Bo‘limlar bo‘yicha tanga miqdori</div></div><span class="muted">›</span></button></div>` : ""}
+    <div class="card" style="margin-top:10px"><b>🤖 Botdagi buyruqlar</b><p class="note" style="margin-top:4px">/stat — qisqa statistika · /menejer — shu panelni ochish${adm ? " · /skan — kanaldagi eski video va audiolarni ulash" : ""}</p></div>`;
+  bindHeader();
+  adminBox($("#mgStat"));
+  const post = async (b, ok) => { try { const r = await api("/fapi/manage", b); MEM.clear(); if (ok) toast(ok); haptic(); return r; } catch(e){ toast(e.message); throw e; } };
+  $("#mgNt").onclick = async () => { try { await post({ notify:!d.notify }, d.notify ? "🔕 O‘chirildi" : "🔔 Yoqildi"); renderPanel(); } catch(e){} };
+  $("#mgCast").onclick = () => {
+    const n = d.items.filter(x => !x.banned).length;
+    sheet(`<h3>📣 Hammaga e’lon<button data-close aria-label="Yopish">✕</button></h3>
+      <p class="note">Botdagi ${n} ta a’zoga xabar boradi (bloklanganlardan tashqari).</p>
+      <textarea id="mgCT" rows="6" maxlength="2000" placeholder="Matn…" style="width:100%"></textarea>
+      <button class="btn" id="mgCS" style="width:100%;margin-top:8px">Yuborish</button>`, { full:false });
+    $("#mgCS").onclick = async () => { const t = $("#mgCT").value.trim(); if (!t) return toast("Matn yozing");
+      if (!await confirmBox("E’lon hamma a’zolarga yuborilsinmi?")) return;
+      try { const r = await post({ broadcast:t }); closeSheet(); toast(`📣 ${r.queued} ta a’zoga yuborilmoqda`); renderPanel(); } catch(e){} };
+  };
+  const pv = $("#pVid"); if (pv) pv.onclick = () => { haptic(); kVideoList().catch(e => toast(e.message)); };
+  const pc = $("#pCoin"); if (pc) pc.onclick = () => { haptic(); kCoins("mgr").catch(e => toast(e.message)); };
+}
+
 async function renderManage(){
   const d = await api("/fapi/manage");
   const it = d.items || [], adm = d.me === "admin", F = S.mgF || "all";
@@ -6134,32 +6310,16 @@ async function renderManage(){
       <div class="body"><div class="t">${esc(x.name)}${roleTag(x.role)}</div>
         <div class="meta">${x.username ? "@" + esc(x.username) + " · " : ""}qo‘shildi ${esc((x.joined || "").slice(0, 10))}${x.ref ? " · " + esc(x.ref) + " taklifi" : ""}</div>
         <div class="meta">${seen(x)} · ${x.enrolled ? `🎓 kurs${x.day ? `: ${x.day}-kun` : ""}` : "kursga yozilmagan"}</div></div><span class="muted">›</span></button>`;
-  $("#app").innerHTML = header("Boshqaruv", adm ? "Admin imkoniyatlari" : "Menejer imkoniyatlari") + `
-    <div class="card" id="mgStat" style="padding:8px 12px"><p class="note">Yuklanmoqda…</p></div>
-    <div style="display:flex;gap:8px;margin:10px 0">
-      <button class="btn" id="mgCast" style="flex:1" ${d.busy ? "disabled" : ""}>📣 ${d.busy ? "E’lon ketmoqda…" : "Hammaga e’lon"}</button>
-      <button class="btn ghost" id="mgNt" style="flex:1">${d.notify ? "🔔 Yangi a’zo: yoqilgan" : "🔕 Yangi a’zo: o‘chiq"}</button></div>
-    <h2>👥 A’zolar · ${it.length}</h2>
+  $("#app").innerHTML = header("A’zolar", `${it.length} o‘quvchi · 🟢 ${cnt.on} ta ilovada`) + `
     <div class="chips">${[["all", "Hammasi"], ["on", "🟢 Ilovada"], ["new", "🆕 Bugun"], ["kurs", "🎓 Kursda"], ["ban", "🚫 Bloklangan"]].map(([k, t]) =>
       `<button data-mgf="${k}" aria-pressed="${F === k}">${t} · ${cnt[k]}</button>`).join("")}</div>
     ${it.length > 6 ? `<input id="mgQ" type="search" placeholder="🔎 Ism yoki @username" style="width:100%;margin:0 0 10px">` : ""}
     <div class="list" id="mgList">${it.filter(flt).map(row).join("") || `<div class="empty"><b>Bu ro‘yxat bo‘sh</b></div>`}</div>
     <p class="note" style="margin-top:10px">A’zoni bosing: shaxsiy xabar, bloklash${adm ? ", menejer qilish" : ""}. Botda ham: /menejer, /stat.</p>`;
   bindHeader();
-  adminBox($("#mgStat"));
   document.querySelectorAll("[data-mgf]").forEach(b => b.onclick = () => { S.mgF = b.dataset.mgf; haptic(); renderManage(); });
   const q = $("#mgQ"); if (q) q.oninput = () => { const s = q.value.trim().toLowerCase().replace(/^@/, ""); document.querySelectorAll("#mgList [data-mgq]").forEach(el => { el.style.display = !s || el.dataset.mgq.includes(s) ? "" : "none"; }); };
   const post = async (b, ok) => { try { const r = await api("/fapi/manage", b); MEM.clear(); if (ok) toast(ok); haptic(); return r; } catch(e){ toast(e.message); throw e; } };
-  $("#mgNt").onclick = async () => { await post({ notify:!d.notify }, d.notify ? "🔕 O‘chirildi" : "🔔 Yoqildi"); renderManage(); };
-  $("#mgCast").onclick = () => {
-    sheet(`<h3>📣 Hammaga e’lon<button data-close aria-label="Yopish">✕</button></h3>
-      <p class="note">Botdagi ${it.filter(x => !x.banned).length} ta a’zoga xabar boradi (bloklanganlardan tashqari).</p>
-      <textarea id="mgCT" rows="6" maxlength="2000" placeholder="Matn…" style="width:100%"></textarea>
-      <button class="btn" id="mgCS" style="width:100%;margin-top:8px">Yuborish</button>`, { full:false });
-    $("#mgCS").onclick = async () => { const t = $("#mgCT").value.trim(); if (!t) return toast("Matn yozing");
-      if (!await confirmBox("E’lon hamma a’zolarga yuborilsinmi?")) return;
-      try { const r = await post({ broadcast:t }); closeSheet(); toast(`📣 ${r.queued} ta a’zoga yuborilmoqda`); renderManage(); } catch(e){} };
-  };
   document.querySelectorAll("[data-mg]").forEach(b => b.onclick = () => {
     const x = it.find(y => y.id === +b.dataset.mg); if (!x) return;
     const self = x.id === S.me.id, prot = x.role === "admin" || (x.role === "manager" && !adm) || self;
@@ -7881,15 +8041,21 @@ const presList = () => { const it = PRES.j && PRES.j.items ? Object.entries(PRES
   it.sort((a, b) => (a[1].sec ?? 1e12) - (b[1].sec ?? 1e12));
   return it.map(([id, p]) => `<div class="rowx"><span>${esc(label(+id) || p.name)}</span>${p.at ? presBadge(id) : `<span class="muted">hali kirmagan</span>`}</div>`).join(""); };
 (async function boot(){
+  applySkin();
   try {
     const m = await api("/fapi/me");
     try { S.view = localStorage.getItem("oila_view") || "member"; } catch(e){ S.view = "member"; }
     S.coins = m.coins ?? 0;
     if (m.me) m.me.relative = !!m.relative;          // 👤 qarindosh-a'zo — o'z bo'limlari
-    Object.assign(S, { me:m.me, role:m.role, spouse:m.spouse || null, members:m.members || [m.me], friends:m.friends || [], invite:m.invite || "", managers:[], today:m.today, nav:m.nav, staff:m.staff || null });
+    Object.assign(S, { me:m.me, role:m.role, spouse:m.spouse || null, members:m.members || [m.me], friends:m.friends || [], invite:m.invite || "", managers:[], today:m.today, nav:m.nav, staff:m.staff || null, _courses:m.courses || [] });
   } catch(e){
     $("#app").innerHTML = `<div class="hdr"><div><h1>English kurs</h1></div></div><div class="empty"><b>Ochib bo‘lmadi</b>${esc(e.message)}</div>`; hideSplash(); return;
   }
+  S.course0 = (S._courses || [])[0] || "";
+  /* 🔐 admin/menejer: har kirishda «A’zo» yoki «Admin» rejimini tanlaydi (?mode=admin|member — bot tugmasidan to‘g‘ridan-to‘g‘ri) */
+  let qm = null; try { qm = new URLSearchParams(location.search).get("mode"); } catch(e){}
+  S.mode = !S.staff ? "member" : (qm === "admin" || qm === "member") ? qm : await chooseMode();
+  if (S.mode === "admin") S.tab = "panel";
   try { const qt = new URLSearchParams(location.search).get("tab"); if (TABS_ALL().some(t => t[0] === qt)) S.tab = qt; } catch(e){}
   await presPing();
   await render();

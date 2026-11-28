@@ -437,10 +437,19 @@ def staff_role(uid):
 can_manage = is_admin
 
 
+def adm_on(request, uid) -> bool:
+    """Admin amali faqat ilova «Admin» rejimida bo'lsa (A'zo rejimida — yo'q)."""
+    return can_manage(uid) and request.get("mode") == "admin"
+
+
+def staff_on(request, uid) -> bool:
+    return is_staff(uid) and request.get("mode") == "admin"
+
+
 def staff_kb():
     if not BASE_URL:
         return None
-    return InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="🛠 Boshqaruv", web_app=WebAppInfo(url=f"{BASE_URL}/app?tab=boshqaruv"))]])
+    return InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="🛠 Boshqaruv", web_app=WebAppInfo(url=f"{BASE_URL}/app?mode=admin&tab=panel"))]])
 
 
 async def staff_new_member(uid):
@@ -532,11 +541,12 @@ def api(fn):
             if mem.get("blocked"):
                 raise FamError("Siz bloklangansiz.", 403)
             request["uid"] = data.user.id
+            request["mode"] = "admin" if request.headers.get("X-Mode") == "admin" and is_staff(data.user.id) else "member"
             _last_req[0] = time.time()
             _seen[data.user.id] = _pclock()
             rck = None
             if request.method == "GET" and request.path not in RC_SKIP:
-                rck = (data.user.id, request.path_qs)
+                rck = (data.user.id, request["mode"], request.path_qs)
                 e = _rc.get(rck)
                 if e and e[0] == db.ver and e[1] == d_iso(today()) and time.time() - e[2] < RC_TTL:
                     return web.Response(text=e[3], content_type="application/json", headers={"X-Cache": "hit"})
@@ -1656,7 +1666,7 @@ async def f_kurs_video(request, body):
             v = await vid_info(uid, key, d)
             items.append({"num": m["num"], "day": d, "week": m["week"], "title": m["title"] or vid_title(c, d), "ready": d in c["days"],
                           "url": v["url"] if v else "", "seen": bool(v and v["seen"])})
-        return {"items": items, "can_edit": await vid_can_edit(uid, key), "channels": await vid_channels(), "audio": await aud_status(key)}
+        return {"items": items, "can_edit": await vid_can_edit(uid, key) and adm_on(request, uid), "channels": await vid_channels(), "audio": await aud_status(key)}
     if body.get("prep"):                             # ▶ ilova pleyeri uchun: file_id'ni topib, yuklashni boshlaydi
         v = await vid_get(key, _pint(body.get("day"), "Kun", 1, 400))
         if not v:
@@ -1681,8 +1691,8 @@ async def f_kurs_video(request, body):
         got = []
         await coin(uid, key, "video", f"vid:{key}:{day}", VIDEO_COIN, f"▶ Video dars ko‘rildi: {vid_title(c, day)}", got)
         return {"ok": True, "seen": True, "coins": await coins_out(uid, key, got)}
-    if not await vid_can_edit(uid, key):
-        raise FamError("Video havolasini faqat admin qo‘yadi.", 403)
+    if not (await vid_can_edit(uid, key) and adm_on(request, uid)):
+        raise FamError("Video havolasini faqat admin (Admin rejimida) qo‘yadi.", 403)
     if body.get("approve") or body.get("reject") or body.get("unlink"):
         return await vid_channel_act(body)
     if body.get("bulk") is not None:
@@ -3133,7 +3143,7 @@ async def f_kurs_coins(request, body):
         can_freeze = d_iso(y) not in dates and d_iso(y - timedelta(days=1)) in dates
         return {"balance": await coin_balance(uid, key), "today": await coins_today(uid, key, ("quiz", "day", "streak", "mock", "game", "srs", "mist", "write", "mini", "dict", "talk", "record", "tutor", "shadow", "bquiz", "read")),
                 "week": int((r or {}).get("s") or 0), "hist": hist, "shop": SHOP, "can_freeze": can_freeze, "rewards": rw, "rewards_all": [],
-                "can_set": can_manage(uid), "rw_members": [], "self_rewards": True,
+                "can_set": adm_on(request, uid), "rw_members": [], "self_rewards": True,
                 **(await coin_extra_get(uid)),
                 "rules": ["✅ Test: har to‘g‘ri javob — 2 🪙 (birinchi urinishda)", "💯 Xatosiz — +5 · 🎯 80%+ — +3 · ⚡ tez va aniq — +3",
                           "✍️ Writing/Speaking: topshirish +5, SI ballining 2 baravari", "📋 Mock: har bo‘lim ballining 3 baravari, to‘liq mock +30",
@@ -3372,7 +3382,7 @@ async def coin_extra_post(request, uid, body, bal):
         await kv_set(f"ftreas:{uid}", json.dumps(t, ensure_ascii=False))
         return {"ok": True}
     if body.get("req_give") or body.get("req_reject"):
-        if not can_manage(uid):
+        if not adm_on(request, uid):
             raise FamError("Bu amal faqat admin uchun.", 403)
         rid = str(body.get("req_give") or body.get("req_reject"))
         reqs = _rjson(await kv_get("rwreq"), None) or []
@@ -3403,7 +3413,7 @@ async def coin_extra_post(request, uid, body, bal):
         await coin(uid, "coin", "chest", f"chest:{d_iso(today())}", amt, "🏆 Oltin sandiq!" if gold else "🧰 Kunlik sandiq", got)
         return {"ok": True, "amt": amt, "gold": gold}
     if body.get("mult_set") is not None:
-        if not can_manage(uid):
+        if not adm_on(request, uid):
             raise FamError("Sozlamani faqat admin o‘zgartiradi.", 403)
         x = body["mult_set"]
         cur = await coin_mults()
@@ -3466,7 +3476,7 @@ async def f_me(request, body):
     return {"me": {"id": uid, "name": member_name(uid), "emoji": m.get("emoji") or "", "username": m.get("username") or ""},
             "role": "admin" if is_admin(uid) else "member", "spouse": None, "members": [{"id": uid, "name": member_name(uid)}],
             "friends": [{"id": f, "name": member_name(f), "emoji": (_members.get(f) or {}).get("emoji") or ""} for f in friends_of(uid)],
-            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()), "staff": staff_role(uid),
+            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()), "staff": staff_role(uid), "courses": sorted(_kurs),
             "nav": _rjson(await kv_get(f"nav:{uid}"), None), "kurs": await kurs_mini(uid), "coins": await coin_balance(uid, "")}
 
 
@@ -3486,10 +3496,10 @@ async def f_settings(request, body):
 
 @api
 async def f_admin(request, body):
-    """⭐ Umumiy statistika (admin va menejerlar)."""
+    """⭐ Umumiy statistika (admin va menejerlar, Admin rejimida)."""
     uid = request["uid"]
-    if not is_staff(uid):
-        raise FamError("Bu bo‘lim faqat admin va menejer uchun.", 403)
+    if not staff_on(request, uid):
+        raise FamError("Bu bo‘lim faqat Admin rejimida.", 403)
     t = d_iso(today())
     wk = d_iso(today() - timedelta(days=6))
     enr = await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_enroll")
@@ -3536,8 +3546,8 @@ async def f_manage(request, body):
     POST {ban: id} / {unban: id} — botdan bloklash; {msg: {to, text}} — shaxsiy xabar; {broadcast: text} — hammaga e'lon;
     {notify: bool} — yangi a'zo xabari; faqat admin: {mgr_add: id} / {mgr_del: id}."""
     uid = request["uid"]
-    if not is_staff(uid):
-        raise FamError("Bu bo‘lim faqat admin va menejer uchun.", 403)
+    if not staff_on(request, uid):
+        raise FamError("Bu bo‘lim faqat Admin rejimida.", 403)
     bot = request.app.get("fam_bot")
     if request.method == "POST":
         def target(k):
