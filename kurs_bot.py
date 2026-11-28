@@ -63,6 +63,25 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS members (user_id BIGINT PRIMARY KEY, name TEXT, emoji TEXT, username TEXT, ref BIGINT, created_at TEXT, blocked INTEGER);
 CREATE TABLE IF NOT EXISTS friends (a BIGINT NOT NULL, b BIGINT NOT NULL, at TEXT, PRIMARY KEY (a, b));
 CREATE TABLE IF NOT EXISTS blocks (a BIGINT NOT NULL, b BIGINT NOT NULL, at TEXT, PRIMARY KEY (a, b));
+CREATE TABLE IF NOT EXISTS books (id {pk}, user_id BIGINT NOT NULL, title TEXT NOT NULL, author TEXT, pages INTEGER, current INTEGER NOT NULL DEFAULT 0,
+  start_page INTEGER NOT NULL DEFAULT 0, status TEXT NOT NULL, started TEXT, due TEXT, finished TEXT, created_at TEXT, rating INTEGER, summary TEXT,
+  private INTEGER, fmt TEXT);
+CREATE TABLE IF NOT EXISTS book_log (book_id INTEGER NOT NULL, day TEXT NOT NULL, page INTEGER NOT NULL, PRIMARY KEY (book_id, day));
+CREATE TABLE IF NOT EXISTS norms (user_id BIGINT PRIMARY KEY, quran_pages INTEGER, qazo_per_day INTEGER, qazo_total INTEGER, quran_start INTEGER,
+  book_pages INTEGER, set_by BIGINT, updated_at TEXT);
+CREATE TABLE IF NOT EXISTS book_quotes (id {pk}, book_id INTEGER NOT NULL, text TEXT NOT NULL, page INTEGER, created_at TEXT);
+CREATE TABLE IF NOT EXISTS library (id {pk}, list TEXT NOT NULL, title TEXT NOT NULL, author TEXT, pages INTEGER, note TEXT, place TEXT,
+  pos INTEGER NOT NULL DEFAULT 0, created_by BIGINT, created_at TEXT, returned TEXT);
+CREATE TABLE IF NOT EXISTS book_buy (id {pk}, title TEXT NOT NULL, author TEXT, price BIGINT, for_id BIGINT, prio INTEGER NOT NULL DEFAULT 2,
+  shop TEXT, note TEXT, status TEXT NOT NULL DEFAULT 'want', created_by BIGINT, created_at TEXT, bought_by BIGINT, bought_at TEXT,
+  paid BIGINT, expense_id INTEGER, lib_id INTEGER);
+CREATE TABLE IF NOT EXISTS book_quiz (user_id BIGINT NOT NULL, book TEXT NOT NULL, best INTEGER NOT NULL DEFAULT 0, total INTEGER, tries INTEGER NOT NULL DEFAULT 0,
+  last_at TEXT, PRIMARY KEY (user_id, book));
+CREATE TABLE IF NOT EXISTS book_session (id {pk}, user_id BIGINT NOT NULL, book_id INTEGER NOT NULL, day TEXT NOT NULL, minutes INTEGER NOT NULL DEFAULT 0,
+  pages INTEGER NOT NULL DEFAULT 0, at TEXT);
+CREATE TABLE IF NOT EXISTS book_quiz_try (id {pk}, user_id BIGINT NOT NULL, book TEXT NOT NULL, score INTEGER NOT NULL, total INTEGER NOT NULL, secs INTEGER, at TEXT);
+CREATE TABLE IF NOT EXISTS book_quiz_custom (id {pk}, book_title TEXT NOT NULL, author TEXT, created_by BIGINT, questions TEXT NOT NULL, status TEXT NOT NULL DEFAULT 'draft',
+  created_at TEXT, updated_at TEXT);
 CREATE TABLE IF NOT EXISTS sent (key TEXT PRIMARY KEY, day TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS kv (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE IF NOT EXISTS app_seen (user_id BIGINT PRIMARY KEY, at TEXT);
@@ -3228,17 +3247,31 @@ _cmult = {"v": None, "t": 0}
 
 
 # @@@ COINS @@@
+# 🧠 Kitob testlari — quiz_seed.json (39 kitob × 20 savol) + a'zolar tuzib, admin e'lon qilgan testlar (_bqc, book_quiz_custom)
+BQ_FILE = Path(__file__).with_name("quiz_seed.json")
+
+
 def bq_load() -> list:
-    """Kitob testlari (oila botidagi «Kitobxonlik») bu botda yo'q — duel manbalarida ko'rinmaydi."""
-    return []
-
-
-def bq_get(i) -> dict:
-    raise FamError("Kitob testlari bu botda yo‘q.", 404)
+    if not _bq and BQ_FILE.exists():
+        try:
+            _bq.extend(json.loads(BQ_FILE.read_text(encoding="utf-8")))
+        except Exception as e:
+            log.warning("quiz_seed.json o'qilmadi: %s", e)
+    return _bq + _bqc
 
 
 def bq_key(t) -> str:
-    return str(t or "").strip().lower()
+    t = str(t or "").lower().replace("’", "").replace("‘", "").replace("'", "").replace("ʻ", "")
+    t = re.sub(r"[«»\"“”().,!?:;–—-]", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def bq_get(i) -> dict:
+    Q = bq_load()
+    try:
+        return Q[int(i)]
+    except (ValueError, IndexError, TypeError):
+        raise FamError("Test topilmadi.", 404)
 
 
 async def coin_any_key(uid) -> str:
@@ -3704,6 +3737,13 @@ def add_routes(app: web.Application, bot):
     app.router.add_post("/fapi/clientlog", f_clientlog)
     app.router.add_get("/fapi/batch", f_batch)
     app.router.add_post("/fapi/batch", f_batch)
+    for path, fn in (("spirit", f_spirit), ("library", f_library), ("bookbuy", f_bookbuy), ("book/notes", f_book_notes), ("book/check", f_book_check),
+                     ("library/check", f_library_check), ("suggest", f_suggest), ("bquiz", f_bquiz), ("bookstats", f_bookstats), ("bookpage", f_bookpage),
+                     ("bquiz/custom", f_bquiz_custom), ("bduel", f_bduel), ("readfeed", f_readfeed)):
+        app.router.add_get(f"/fapi/{path}", fn)
+    for path, fn in (("book", f_book), ("library", f_library_save), ("bookbuy", f_bookbuy_save), ("book/notes", f_book_notes_save), ("bquiz", f_bquiz),
+                     ("bookstats", f_bookstats), ("booksession", f_booksession), ("bduel", f_bduel), ("bquiz/gen", f_bquiz_gen), ("bquiz/custom", f_bquiz_custom)):
+        app.router.add_post(f"/fapi/{path}", fn)
     for path, fn in (("me", f_me), ("admin", f_admin), ("manage", f_manage), ("friends", f_friends), ("presence", f_presence), ("apptime", f_apptime),
                      ("kurs", f_kurs), ("kurs/day", f_kurs_day), ("kurs/srs", f_kurs_srs), ("kurs/ask", f_kurs_ask), ("kurs/report", f_kurs_report),
                      ("kurs/mist", f_kurs_mist), ("kurs/words", f_kurs_words), ("kurs/mock", f_kurs_mock), ("kurs/notify", f_kurs_notify),
@@ -5496,6 +5536,1576 @@ async def duel_api(request, body, uid, sp, key, like, make_qs, title="", cfg=Non
         return x
 
 
+# @@@ KITOB @@@
+# ---------------------------- 📚 Kitobxonlik (oila botidan ko'chirilgan, ochiq bot uchun moslashtirilgan) ----------------------------
+# Har kim o'z kitoblarini yuritadi (o'qilmoqda / o'qimoqchi / o'qilgan, bet, mutolaa, xulosa, iqtiboslar, testlar, duel);
+# boshqalarning nima o'qiyotgani va qaysi betga yetgani hammaga ko'rinadi (bloklanganlardan tashqari, 🔒 shaxsiy kitoblar — nomisiz).
+# Kutubxona: «Ustoz tavsiyasi» — umumiy (admin to'ldiradi); «Mening kutubxonam», «Qarzga olingan», 🛒 sotib olish — har kimniki o'zi.
+import functools
+
+
+def _person(uid, v) -> int:
+    """So'rovdagi odam: berilmasa — o'zi; boshqa a'zo — faqat bir-birini ko'ra oladiganlar (blok yo'q)."""
+    if v in (None, "", "me"):
+        return uid
+    try:
+        v = int(v)
+    except (TypeError, ValueError):
+        raise FamError("Kim ekanini tanlang.")
+    if v != uid and not can_meet(uid, v):
+        raise FamError("Bu a’zoning ma’lumotlari sizga ochiq emas.", 403)
+    return v
+
+
+def can_edit_person(uid, person) -> bool:
+    return uid == person
+
+
+def can_view(uid, x) -> bool:
+    return x == uid or can_meet(uid, x)
+
+
+async def audit(*_a, **_k):
+    """Oila botidagi o'zgarishlar jurnali bu botda yo'q."""
+    return None
+
+
+# === family.py:2999-3111
+_CYR = dict(zip("абвгдеёжзийклмнопрстуфхцчшщъыьэюяўқғҳ",
+                ["a", "b", "v", "g", "d", "e", "yo", "j", "z", "i", "y", "k", "l", "m", "n", "o", "p", "r", "s", "t", "u", "f", "x", "ts", "ch", "sh",
+                 "sh", "", "i", "", "e", "yu", "ya", "o", "q", "g", "h"]))
+_CYR.update({"ö": "o", "ğ": "g", "ş": "sh", "ç": "ch"})        # yangi alifbo (2027): Ö, Ğ, Ş, Ç — hozirgi O‘, G‘, Sh, Ch bilan bir xil tanilsin
+
+
+def cur_alpha(t) -> str:
+    """Yangi alifboda (Ö, Ğ, Ş, Ç) yozilgan kitob nomi/muallif — bazada hozirgi alifboda saqlanadi."""
+    t = str(t or "")
+    for a_, b_ in (("Ö", "O‘"), ("ö", "o‘"), ("Ğ", "G‘"), ("ğ", "g‘"), ("Ş", "Sh"), ("ş", "sh"), ("Ç", "Ch"), ("ç", "ch")):
+        t = t.replace(a_, b_)
+    return t
+
+
+def book_key(t) -> str:
+    """Kitob nomini solishtirish uchun: kirill → lotin, tutuq belgilari, tinish belgilari, raqamli boshlanish, katta-kichik harf farqi yo'qoladi."""
+    t = "".join(_CYR.get(ch, ch) for ch in str(t or "").lower())
+    t = re.sub(r"^\s*\d+\s*[.)]\s+", "", t)
+    t = re.sub(r"[‘’ʻʼ`´'\"«»“”]", "", t)
+    t = re.sub(r"[^\w\s]", " ", t)
+    return " ".join(t.split())
+
+
+def _norm_t(t) -> str:
+    return book_key(t)
+
+
+@functools.lru_cache(maxsize=20000)
+def _vol_nums(k: str) -> frozenset:
+    return frozenset(re.findall(r"\d+", k))
+
+
+@functools.lru_cache(maxsize=20000)
+def _bkey(t: str) -> str:
+    return book_key(t)
+
+
+def book_sim(a, b, aa=None, ab=None) -> float:
+    """0..1 — ikki kitob bir xilmi. Jild/qism raqamlari farq qilsa — boshqa kitob; mualliflar aniq boshqa bo'lsa — boshqa kitob."""
+    return _book_sim(str(a or ""), str(b or ""), str(aa or ""), str(ab or ""))
+
+
+@functools.lru_cache(maxsize=200000)
+def _book_sim(a, b, aa, ab) -> float:
+    # Tezlik: kutubxona sahifasi yuzlab kitobni bir-biri bilan solishtiradi. Natija xotirada saqlanadi,
+    # nomlar umuman o'xshamasa (difflib'ning tez yuqori chegarasi 0.86 dan past) — og'ir hisob qilinmaydi.
+    from difflib import SequenceMatcher
+    ka, kb = _bkey(a), _bkey(b)
+    if not ka or not kb or _vol_nums(ka) != _vol_nums(kb):
+        return 0.0
+    if ka == kb:
+        r = 1.0
+    elif 2 * min(len(ka), len(kb)) / (len(ka) + len(kb)) < 0.86 and not (min(len(ka), len(kb)) >= 6 and (ka in kb or kb in ka)):
+        r = 0.0   # uzunliklar juda farq qiladi — o'xshashlik 0.86 ga yetmaydi (difflib real_quick_ratio)
+    else:
+        sm = SequenceMatcher(None, ka, kb)
+        r = sm.real_quick_ratio()
+        if r >= 0.86:
+            r = sm.quick_ratio()
+            if r >= 0.86:
+                r = sm.ratio()
+    if ka != kb and min(len(ka), len(kb)) >= 6 and (ka in kb or kb in ka):
+        r = max(r, 0.9)
+    if aa and ab:
+        xa, xb = _bkey(aa), _bkey(ab)
+        if xa and xb and SequenceMatcher(None, xa, xb).ratio() < 0.5 and not (xa in xb or xb in xa):
+            r = min(r, 0.6)
+    return r
+
+
+class _SimIndex:
+    """Tez o'xshash kitob qidirish: har kitob uning so'zlari (3+ harf) va to'liq kaliti bo'yicha indekslanadi —
+    faqat umumiy so'zi bor kitoblar book_sim bilan solishtiriladi (yuzlab kitobda ham bir zumda)."""
+    def __init__(self, rows):
+        self.rows = list(rows)
+        self.by_word: dict = {}
+        self._nw = []
+        for i, r in enumerate(self.rows):
+            ws = [w for w in set(_bkey(str(r["title"] or "")).split()) if len(w) >= 3]
+            self._nw.append(len(ws))
+            for w in ws:
+                self.by_word.setdefault(w, []).append(i)
+        self._pref: dict = {}
+        for w, L in self.by_word.items():
+            if len(w) >= 5:
+                self._pref.setdefault(w[:4], []).append((w, L))
+
+    def _cands(self, title):
+        """Nomzodlar: umumiy so'zlari (to'liq yoki 4 harfli boshi bo'yicha) yetarli bo'lganlar. 0.86 o'xshashlik uchun
+        so'zlarning kamida yarmi mos kelishi kerak — qolganlari og'ir solishtirishsiz tashlab yuboriladi."""
+        k = _bkey(str(title or ""))
+        words = [w for w in set(k.split()) if len(w) >= 3]
+        if not words:
+            return list(range(len(self.rows))) if k else []
+        hits: dict = {}
+        for w in words:
+            ids = set(self.by_word.get(w, ()))
+            if len(w) >= 5:                                       # imlo xatosi: so'z boshi bo'yicha ham
+                ids.update(i for ww, L in self._pref.get(w[:4], ()) if ww != w for i in L)
+            for i in ids:
+                hits[i] = hits.get(i, 0) + 1
+        need = max(1, -(-len(words) // 2))
+        return sorted(i for i, n in hits.items() if n >= need and self._nw[i] <= 2 * len(words) + 1)
+
+    def match(self, title, author=None, limit=0.86):
+        return [self.rows[i] for i in self._cands(title) if book_sim(title, self.rows[i]["title"], author, self.rows[i]["author"]) >= limit]
+
+    def first(self, title, author=None, limit=0.86):
+        for i in self._cands(title):
+            r = self.rows[i]
+            if book_sim(title, r["title"], author, r["author"]) >= limit:
+                return r
+        return None
+
+
+# === family.py:2995 LIB_LISTS
+LIB_LISTS = {"ustoz": "Ustoz Muhammadali Eshonqulov tavsiyasi", "home": "Mening kutubxonam", "borrowed": "Qarzga olingan kitoblar"}
+# 🤝 borrowed — boshqalarniki (qarzga olingan): place = kimniki, returned = qaytarilgan sana
+
+
+# === family.py:1854 norms_of
+async def norms_of(person) -> dict:
+    r = await db.fetchrow("SELECT * FROM norms WHERE user_id=?", person) or {}
+    return {"quran_pages": r.get("quran_pages") or 0, "qazo_per_day": r.get("qazo_per_day") or 0,
+            "qazo_total": r.get("qazo_total") or 0, "quran_start": r.get("quran_start") or 1, "book_pages": r.get("book_pages") or 0}
+
+
+# === family.py:1860 AUDIO_MIN_PER_PAGE
+AUDIO_MIN_PER_PAGE = 2      # 🎧 audio kitob: shuncha daqiqa eshitish = 1 bet (maktab boti bilan bir xil)
+
+
+# === family.py:1863 audio_eq
+def audio_eq(mins) -> int:
+    return (int(mins or 0) + AUDIO_MIN_PER_PAGE // 2) // AUDIO_MIN_PER_PAGE
+
+
+# === family.py:1867 book_daily
+async def book_daily(person) -> dict:
+    """{kun: o'sha kuni barcha kitoblardan o'qilgan betlar} — bitta so'rov bilan (uzoq davr statistikasi uchun).
+    🎧 audio kitobda yozuvlar daqiqada — betga aylantiriladi (2 daqiqa = 1 bet)."""
+    rows = await db.fetch("SELECT id, start_page, fmt FROM books WHERE user_id=?", person)
+    starts = {r["id"]: r["start_page"] or 0 for r in rows}
+    audio = {r["id"] for r in rows if r["fmt"] == "audio"}
+    out: dict = {}
+    if not starts:
+        return out
+    prev = dict(starts)
+    for r in await db.fetch("SELECT l.book_id, l.day, l.page FROM book_log l JOIN books b ON b.id = l.book_id WHERE b.user_id=? "
+                            "ORDER BY l.book_id, l.day", person):
+        inc = max(0, r["page"] - prev.get(r["book_id"], 0))
+        prev[r["book_id"]] = max(prev.get(r["book_id"], 0), r["page"])
+        if inc and r["book_id"] in audio:
+            inc = audio_eq(inc)
+        if inc:
+            out[r["day"]] = out.get(r["day"], 0) + inc
+    return out
+
+
+# === family.py:10901 book_daily_one
+async def book_daily_one(bid) -> dict:
+    """Bitta kitob: {kun: o'sha kuni o'qilgan betlar}."""
+    b = await db.fetchrow("SELECT start_page FROM books WHERE id=?", bid)
+    prev, out = (b or {}).get("start_page") or 0, {}
+    for r in await db.fetch("SELECT day, page FROM book_log WHERE book_id=? ORDER BY day", bid):
+        inc = max(0, r["page"] - prev)
+        prev = max(prev, r["page"])
+        if inc:
+            out[r["day"]] = inc
+    return out
+
+
+# === family.py:1888 book_pages_between
+async def book_pages_between(person, a: date, b: date) -> int:
+    """Shu kunlarda barcha kitoblardan o'qilgan betlar."""
+    m = await book_daily(person)
+    return sum(v for k, v in m.items() if d_iso(a) <= k <= d_iso(b))
+
+
+# === family.py:1899 _book_calc
+def _book_calc(b: dict, base_today: int) -> dict:
+    """O'qilayotgan kitob: qolgan bet, muddatgacha kuniga kerakli bet, haqiqiy sur'at, taxminiy tugash."""
+    t = today()
+    pages, cur = b["pages"] or 0, b["current"] or 0
+    left = max(0, pages - cur) if pages else None
+    out = {"left": left, "today_read": max(0, cur - base_today), "need_per_day": None, "days_left": None, "overdue": False,
+           "pace": None, "eta": None, "state": None, "pct": round(100 * cur / pages) if pages else None}
+    if b["due"] and left is not None:
+        due = d_parse(b["due"])
+        days_left = (due - t).days + 1
+        out["days_left"] = days_left
+        if days_left <= 0:
+            out["overdue"] = left > 0
+        else:
+            out["need_per_day"] = -(-left // days_left)
+    if b["started"]:
+        spent = max(1, (t - d_parse(b["started"])).days + 1)
+        read = cur - (b["start_page"] or 0)
+        if read > 0:
+            out["pace"] = round(read / spent, 1)
+            if left:
+                out["eta"] = d_iso(t + timedelta(days=int(-(-left // max(0.1, read / spent))) - 1))
+        if b["due"] and pages:
+            due = d_parse(b["due"])
+            total_days = max(1, (due - d_parse(b["started"])).days + 1)
+            plan = (b["start_page"] or 0) + (pages - (b["start_page"] or 0)) * min(spent, total_days) / total_days
+            out["state"] = "ahead" if cur >= plan + 1 else ("behind" if cur < plan - 1 else "ontrack")
+    return out
+
+
+# === family.py:1929 books_of
+async def books_of(person) -> dict:
+    rows = await db.fetch("SELECT * FROM books WHERE user_id=? ORDER BY id", person)
+    t = d_iso(today())
+    base = {}
+    if rows:
+        for r in await db.fetch("SELECT book_id, page FROM book_log WHERE book_id IN (SELECT id FROM books WHERE user_id=?) AND day < ? "
+                                "ORDER BY day", person, t):
+            base[r["book_id"]] = r["page"]
+    out = {"reading": [], "want": [], "done": []}
+    for b in rows:
+        x = {k: b[k] for k in ("id", "title", "author", "pages", "current", "status", "started", "due", "finished", "rating")}
+        x["fmt"] = b["fmt"] or ""
+        x["private"] = bool(b["private"])
+        x["created"] = (b["created_at"] or "")[:10]
+        x["has_notes"] = bool(b["summary"])
+        x["author"] = x["author"] or ""
+        if b["status"] == "reading":
+            x.update(_book_calc(b, base.get(b["id"], b["start_page"] or 0)))
+        out[b["status"] if b["status"] in out else "want"].append(x)
+    out["done"].sort(key=lambda x: x["finished"] or "", reverse=True)
+    return out
+
+
+# === family.py:2094 _book_row
+async def _book_row(uid, bid):
+    b = await db.fetchrow("SELECT * FROM books WHERE id=?", int(bid))
+    if not b:
+        raise FamError("Kitob topilmadi.", 404)
+    if not can_edit_person(uid, b["user_id"]):
+        raise FamError("Faqat o‘z kitoblaringizni o‘zgartirasiz.", 403)
+    return b
+
+
+# === family.py:2103 _book_day_pages
+async def _book_day_pages(bid, d: date) -> int:
+    rows = await db.fetch("SELECT day, page FROM book_log WHERE book_id=? AND day <= ? ORDER BY day DESC LIMIT 2", bid, d_iso(d))
+    if not rows or rows[0]["day"] != d_iso(d):
+        return 0
+    prev = rows[1]["page"] if len(rows) > 1 else ((await db.fetchrow("SELECT start_page FROM books WHERE id=?", bid)) or {}).get("start_page") or 0
+    return max(0, rows[0]["page"] - prev)
+
+
+# === family.py:2111 _log_page
+async def _log_page(bid, page):
+    await db.execute("INSERT INTO book_log(book_id, day, page) VALUES(?, ?, ?) ON CONFLICT(book_id, day) DO UPDATE SET page=excluded.page",
+                     bid, d_iso(today()), page)
+
+
+# === family.py:2116 _book_set_day
+async def _book_set_day(b, d: date, val: int) -> dict:
+    """✏️ O'tgan kun: shu kitobdan o'sha kuni o'qilgan bet (audio — daqiqa) `val` bo'ladi.
+    book_log — yig'ma bet: o'sha kundan keyingi yozuvlar ham farq qadar suriladi, books.current ham."""
+    bid, di = b["id"], d_iso(d)
+    rows = await db.fetch("SELECT day, page FROM book_log WHERE book_id=? ORDER BY day", bid)
+    before = max([b["start_page"] or 0] + [r["page"] for r in rows if r["day"] < di])
+    at = next((r["page"] for r in rows if r["day"] == di), None)
+    old = max(0, at - before) if at is not None else 0
+    delta = val - old
+    if b["pages"]:
+        delta = min(delta, b["pages"] - (b["current"] or 0))
+    if delta:
+        await db.execute("UPDATE book_log SET page = page + ? WHERE book_id=? AND day > ?", delta, bid, di)
+        await db.execute("INSERT INTO book_log(book_id, day, page) VALUES(?, ?, ?) ON CONFLICT(book_id, day) DO UPDATE SET page=excluded.page",
+                         bid, di, before + old + delta)
+        cur = max(0, (b["current"] or 0) + delta)
+        done = bool(b["pages"]) and cur >= b["pages"]
+        last = (await db.fetchrow("SELECT MAX(day) AS m FROM book_log WHERE book_id=?", bid) or {}).get("m") or di
+        await db.execute("UPDATE books SET current=?, status=?, finished=? WHERE id=?", cur, "done" if done else b["status"],
+                         (b["finished"] or last) if done else b["finished"], bid)
+    return {"day": di, "pages": old + delta, "delta": delta}
+
+
+# === family.py:2139 _book_history
+async def _book_history(b) -> list:
+    """Kitobning kunlik yozuvlari (yangisi birinchi): [{day, pages}]."""
+    return [{"day": k, "pages": v} for k, v in sorted((await book_daily_one(b["id"])).items(), reverse=True)]
+
+
+# === family.py:2144 f_book
+@api
+async def f_book(request, body):
+    """{user, title, author, pages, status: reading|want, current, due} — yangi; {id, page} — qaysi betga yetdi;
+    {id, start, due, pages} — o'qishni boshlash; {id, finish}; {id, delete}; {id, title, author, pages, due} — tahrir."""
+    uid = request["uid"]
+    t = d_iso(today())
+    if body.get("id"):
+        b = await _book_row(uid, body["id"])
+        if body.get("delete"):
+            lg = [dict(x) for x in await db.fetch("SELECT day, page FROM book_log WHERE book_id=?", b["id"])]
+            qs = [dict(x) for x in await db.fetch("SELECT text, page, created_at FROM book_quotes WHERE book_id=?", b["id"])]
+            await audit(uid, "delete", "book", b["id"], b["title"], {"row": b, "children": {"log": lg, "quotes": qs}})
+            await db.execute("DELETE FROM books WHERE id=?", b["id"])
+            await db.execute("DELETE FROM book_log WHERE book_id=?", b["id"])
+            await db.execute("DELETE FROM book_quotes WHERE book_id=?", b["id"])
+            return {"ok": True}
+        if body.get("history") or "day_pages" in body:     # ✏️ kitobning o'tgan kunlari — Menejer (oila) / bosh koordinator (maktab)
+            if b["user_id"] != uid:
+                raise FamError("Faqat o‘z kitobingizni tuzatasiz.", 403)
+            if "day_pages" in body:
+                d = _date(body.get("day"))
+                if d > today():
+                    raise FamError("Kelajakdagi kunni yozib bo‘lmaydi.")
+                if d < today() - timedelta(days=800):
+                    raise FamError("Sana juda eski.")
+                r = await _book_set_day(b, d, _pint(body.get("day_pages"), "Bet", 0, 20000, 0))
+                await audit(uid, "edit", "book", b["id"], f"{b['title']}: {r['day']} — {r['pages']}")
+                b = await db.fetchrow("SELECT * FROM books WHERE id=?", b["id"])
+            return {"ok": True, "days": await _book_history(b), "current": b["current"], "pages": b["pages"], "status": b["status"],
+                    "started": b["started"], "fmt": b["fmt"], "today": d_iso(today())}
+        if set(body) <= {"id", "private"}:          # 🔒 shaxsiy: maktabdagi «Ustozlar nima o'qiyapti»da nomi ko'rinmaydi (betlari hisobga kiradi)
+            await db.execute("UPDATE books SET private=? WHERE id=?", 1 if body.get("private") else None, b["id"])
+            return {"ok": True}
+        if "page" in body:
+            page = _pint(body.get("page"), "Bet", 0, 20000, 0)
+            if b["pages"] and page > b["pages"]:
+                page = b["pages"]
+            done = bool(b["pages"]) and page >= b["pages"]
+            await db.execute("UPDATE books SET current=?, status=?, finished=? WHERE id=?", page, "done" if done else b["status"],
+                             t if done else b["finished"], b["id"])
+            await _log_page(b["id"], page)
+            if done and request.app.get("fam_bot"):
+                for other in sorted(_friends.get(uid, set())):
+                    await _notify(request.app["fam_bot"], other, f"📗 {esc(member_name(b['user_id']))} «{esc(b['title'])}» kitobini o‘qib tugatdi!")
+            return {"ok": True, "done": done}
+        if body.get("finish"):
+            await db.execute("UPDATE books SET status='done', finished=?, current=COALESCE(pages, current) WHERE id=?", t, b["id"])
+            if b["pages"]:
+                await _log_page(b["id"], b["pages"])
+            return {"ok": True}
+        if body.get("start"):
+            pages = _pint(body.get("pages"), "Kitob necha bet", 1, 20000, b["pages"])
+            due = d_iso(_date(body["due"])) if body.get("due") else None
+            if due and due < t:
+                raise FamError("Tugatish sanasi bugundan oldin bo‘lmasin.")
+            await db.execute("UPDATE books SET status='reading', started=?, due=?, pages=?, current=0, start_page=0 WHERE id=?", t, due, pages, b["id"])
+            return {"ok": True}
+        title = cur_alpha(" ".join(str(body.get("title") or "").split()))[:150]
+        if len(title) < 2:
+            raise FamError("Kitob nomini yozing.")
+        author = cur_alpha(" ".join(str(body.get("author") or "").split()))[:100]
+        pages = _pint(body.get("pages"), "Kitob necha bet", 1, 20000, None)
+        if b["status"] == "reading" and not pages:
+            raise FamError("O‘qilayotgan kitobning necha betligini yozing.")
+        if pages and b["current"] and pages < b["current"]:
+            raise FamError(f"Siz {b['current']}-betgacha o‘qigansiz — kitob undan kam bo‘lmasin.")
+        due = d_iso(_date(body["due"])) if body.get("due") and b["status"] == "reading" else (b["due"] if b["status"] == "reading" and "due" not in body else None)
+        fin = b["finished"]
+        if b["status"] == "done" and body.get("finished"):
+            fd = _date(body["finished"])
+            if fd > today():
+                raise FamError("Tugatilgan sana kelajakda bo‘lmasin.")
+            fin = d_iso(fd)
+        if not body.get("force"):
+            d_ = await book_dupes(b["user_id"], title, author or None, exclude=b["id"])
+            if d_:
+                raise _dupe_error(d_)
+        await db.execute("UPDATE books SET title=?, author=?, pages=?, due=?, finished=? WHERE id=?", title, author or None, pages, due, fin, b["id"])
+        if "fmt" in body and (body.get("fmt") == "audio") != (b["fmt"] == "audio"):       # 📖 ↔ 🎧 — faqat hali bet/daqiqa yozilmagan kitobda
+            if (b["current"] or 0) > (b["start_page"] or 0):
+                raise FamError("Bu kitob bo‘yicha bet/daqiqa yozilgan — turini o‘zgartirib bo‘lmaydi. Yangi kitob sifatida qo‘shing.")
+            await db.execute("UPDATE books SET fmt=? WHERE id=?", "audio" if body.get("fmt") == "audio" else None, b["id"])
+        if "private" in body:
+            await db.execute("UPDATE books SET private=? WHERE id=?", 1 if body.get("private") else None, b["id"])
+        await audit(uid, "edit", "book", b["id"], title, before=b, after=await db.fetchrow("SELECT * FROM books WHERE id=?", b["id"]))
+        return {"ok": True}
+    person = _person(uid, body.get("user"))
+    if not can_edit_person(uid, person):
+        raise FamError("Faqat o‘zingizga kitob qo‘shasiz.", 403)
+    title = cur_alpha(" ".join(str(body.get("title") or "").split()))[:150]
+    if len(title) < 2:
+        raise FamError("Kitob nomini yozing.")
+    author = cur_alpha(" ".join(str(body.get("author") or "").split()))[:100]
+    status = body.get("status") if body.get("status") in ("reading", "want", "done") else "reading"
+    pages = _pint(body.get("pages"), "Kitob necha bet", 1, 20000, None)
+    if status == "reading" and not pages:
+        raise FamError("Audio kitob necha daqiqaligini yozing." if body.get("fmt") == "audio" else
+                       "Kitob necha betligini yozing — kuniga qancha o‘qish kerakligi shundan hisoblanadi.")
+    cur = _pint(body.get("current"), "Hozirgi bet", 0, 20000, 0) if status == "reading" else 0
+    if pages and cur > pages:
+        raise FamError("Hozirgi bet kitob betidan ko‘p bo‘lmasin.")
+    due = d_iso(_date(body["due"])) if body.get("due") and status == "reading" else None
+    if due and due < t:
+        raise FamError("Tugatish sanasi bugundan oldin bo‘lmasin.")
+    if not body.get("force"):
+        d_ = await book_dupes(person, title, author or None)
+        if d_:
+            raise _dupe_error(d_)
+    bid = await db.insert("INSERT INTO books(user_id, title, author, pages, current, start_page, status, started, due, finished, created_at, private, fmt) "
+                          "VALUES(?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING id", person, title, author or None, pages, cur, cur, status,
+                          t if status == "reading" else None, due, t if status == "done" else None, now().strftime("%Y-%m-%d %H:%M"),
+                          1 if body.get("private") else None, "audio" if body.get("fmt") == "audio" else None)
+    if status == "reading":
+        await _log_page(bid, cur)
+    return {"ok": True, "id": bid}
+
+
+# === family.py:3114 BOOK_ST
+BOOK_ST = {"reading": "o‘qilmoqda", "want": "o‘qimoqchi", "done": "o‘qilgan"}
+
+
+# === family.py:3117 book_dupes
+async def book_dupes(person, title, author=None, exclude=None, limit=0.86) -> list:
+    out = []
+    for r in await db.fetch("SELECT id, title, author, status, pages FROM books WHERE user_id=?", person):
+        if exclude and r["id"] == exclude:
+            continue
+        sc = book_sim(title, r["title"], author, r["author"])
+        if sc >= limit:
+            out.append({"id": r["id"], "title": r["title"], "author": r["author"] or "", "status": r["status"], "status_name": BOOK_ST.get(r["status"], ""),
+                        "score": round(sc, 2)})
+    return sorted(out, key=lambda x: -x["score"])
+
+
+# === family.py:3129 _dupe_error
+def _dupe_error(d):
+    x = d[0]
+    return FamError(f"Bu kitob ro‘yxatingizda bor: «{x['title']}» ({x['status_name']}).", 409, {"dupes": d})
+
+
+# === family.py:3134 f_book_check
+@api
+async def f_book_check(request, body):
+    """Kitob nomi yozilayotganda: o'zida bor-yo'qligi va oila kutubxonasi / tavsiyalardan tayyor ma'lumot (muallif, bet)."""
+    uid = request["uid"]
+    person = _person(uid, request.query.get("user"))
+    title, author = request.query.get("title") or "", request.query.get("author") or ""
+    ex = int(request.query.get("id")) if str(request.query.get("id") or "").isdigit() else None
+    if len(book_key(title)) < 3:
+        return {"dupes": [], "suggest": []}
+    dupes = await book_dupes(person, title, author or None, ex)
+    k = book_key(title)
+    sug, seen = [], set()
+    rows = [("lib", r["title"], r["author"], r["pages"], r["list"]) for r in await db.fetch("SELECT title, author, pages, list FROM library")]
+    rows += [("book", r["title"], r["author"], r["pages"], None) for r in await db.fetch("SELECT title, author, pages FROM books WHERE user_id != ?", person)]
+    for src, t_, a_, p_, lst in rows:
+        kk = book_key(t_)
+        if kk in seen:
+            continue
+        from difflib import SequenceMatcher
+        sc = 1.0 if kk.startswith(k) else SequenceMatcher(None, k, kk[:len(k) + 4]).ratio()
+        if sc >= 0.75:
+            seen.add(kk)
+            sug.append({"title": t_, "author": a_ or "", "pages": p_, "src": {"ustoz": "Ustoz tavsiyasi", "home": "Oila kutubxonasi"}.get(lst, "Turmush o‘rtog‘ingizda"),
+                        "score": sc})
+    sug.sort(key=lambda x: -x["score"])
+    return {"dupes": dupes, "suggest": sug[:5]}
+
+
+# === family.py:3162 _lib_parse
+def _lib_parse(line: str):
+    line = re.sub(r"^\s*(?:\d{1,3}\s*[.)]\s*|[-•*·]+\s*)", "", line.replace("\t", " — ")).strip()
+    if not line:
+        return None
+    pages = None
+    m = re.search(r"[(\[,]?\s*(\d{2,5})\s*(?:bet|b\.|sahifa)\s*[)\]]?\s*$", line, re.I)
+    if m:
+        pages = int(m.group(1))
+        line = line[:m.start()].strip(" ,;-–—")
+    parts = re.split(r"\s+[—–-]\s+|\s*\|\s*", line, maxsplit=1)
+    title = " ".join(parts[0].split()).strip(" .,;")
+    if len(title) < 2:
+        return None
+    return title[:150], (" ".join(parts[1].split()).strip(" .,;")[:100] if len(parts) > 1 else ""), pages
+
+
+# === family.py:3178 f_library
+@api
+async def f_library(request, body):  # oila kutubxonasi — qarindosh-a'zo faqat ko'radi (boshqalarning o'qishi ko'rinmaydi)
+    uid = request["uid"]
+    books = [dict(b) for b in await db.fetch("SELECT user_id, title, author, status FROM books")]
+    allr = [r for r in await db.fetch("SELECT * FROM library ORDER BY pos, id") if r["list"] == "ustoz" or r["created_by"] == uid]
+    home_rows = [r for r in allr if r["list"] == "home"]
+    ustoz_rows = [r for r in allr if r["list"] == "ustoz"]
+    bix, hix, uix = _SimIndex(books), _SimIndex(home_rows), _SimIndex(ustoz_rows)
+    out = {}
+    for lst in LIB_LISTS:
+        rows = [r for r in allr if r["list"] == lst]
+        items = []
+        for r in rows:
+            who = {}
+            for b in bix.match(r["title"], r["author"]):
+                if can_view(uid, b["user_id"]):          # kim nimani o'qiyotgani — faqat ko'ra oladiganlar
+                    who[str(b["user_id"])] = b["status"]
+            hm = hix.first(r["title"], r["author"]) if lst != "home" else None
+            us = uix.first(r["title"], r["author"]) if lst != "ustoz" else None
+            items.append({"id": r["id"], "title": r["title"], "author": r["author"] or "", "pages": r["pages"], "note": r["note"] or "",
+                          "place": r["place"] or "", "who": who, "by": r["created_by"], "can_del": (can_manage(uid) if r["list"] == "ustoz" else r["created_by"] == uid),
+                          "created": (r["created_at"] or "")[:10], "pos": r["pos"] or 0, "returned": r["returned"] or "",
+                          "can_edit": r["list"] != "ustoz" or can_manage(uid), "home": bool(hm) if lst != "home" else None, "home_place": (hm["place"] or "") if hm else "",
+                          "home_id": hm["id"] if hm else None, "ustoz": bool(us) if lst != "ustoz" else None, "ustoz_id": us["id"] if us else None})
+        out[lst] = items
+    prog = {}
+    for u in [uid]:
+        w = [x["who"].get(str(u)) for x in out.get("ustoz", [])]
+        prog[str(u)] = {"done": w.count("done"), "reading": w.count("reading"), "want": w.count("want"), "total": len(w),
+                        "pct": round(w.count("done") * 100 / len(w)) if w else 0}
+    return {"lists": LIB_LISTS, **out, "can_edit": can_manage(uid), "ustoz_progress": prog,
+            "home_denied": False,
+            "ustoz_home": sum(1 for x in out.get("ustoz", []) if x["home"])}
+
+
+# === family.py:3219 f_suggest
+@api
+async def f_suggest(request, body):
+    """Yozayotganda tavsiya: ?kind=author|source|spec|project&q= — oldin kiritilganlardan (ikkalangizniki), eng ko'p ishlatilgani oldinda."""
+    uid = request["uid"]
+    kind = request.query.get("kind") or "author"
+    q = book_key(request.query.get("q") or "")
+    cnt: dict = {}
+    disp: dict = {}
+    def add(v):
+        v = " ".join(str(v or "").split())
+        if len(v) < 2:
+            return
+        k = book_key(v)
+        cnt[k] = cnt.get(k, 0) + 1
+        disp.setdefault(k, v)
+    if kind == "author":
+        for r in await db.fetch("SELECT author FROM books WHERE author IS NOT NULL"):
+            add(r["author"])
+        for r in await db.fetch("SELECT author FROM library WHERE author IS NOT NULL"):
+            add(r["author"])
+    elif kind == "place":
+        for r in await db.fetch("SELECT place FROM library WHERE place IS NOT NULL AND list=? AND created_by=?", request.query.get("list") or "home", uid):
+            add(r["place"])
+    else:
+        return {"items": []}
+    def score(k):
+        if not q:
+            return (0, -cnt[k])
+        words = k.split()
+        if k.startswith(q):
+            return (0, -cnt[k])
+        if any(w.startswith(q) for w in words):
+            return (1, -cnt[k])
+        if q in k:
+            return (2, -cnt[k])
+        return None
+    out = [(score(k), k) for k in cnt]
+    out = sorted((sc, k) for sc, k in out if sc is not None)
+    return {"items": [{"value": disp[k], "n": cnt[k]} for _sc, k in out[:8]]}
+
+
+# === family.py:3269 f_library_check
+@api
+async def f_library_check(request, body):
+    """Kutubxonaga kitob yozilayotganda: shu ro'yxatda bor-yo'qligi va boshqa ro'yxat / kitoblardan tayyor variantlar (Ustoz tavsiyasi birinchi)."""
+    uid = request["uid"]
+    lst = request.query.get("list") if request.query.get("list") in LIB_LISTS else "home"
+    title, author = request.query.get("title") or "", request.query.get("author") or ""
+    k = book_key(title)
+    if len(k) < 2:
+        return {"dupes": [], "suggest": []}
+    from difflib import SequenceMatcher
+    dupes, sug, seen = [], [], set()
+    for r in await db.fetch("SELECT * FROM library WHERE list='ustoz' OR created_by=? ORDER BY list, pos", uid):
+        kk = book_key(r["title"])
+        if r["list"] == lst:
+            if book_sim(title, r["title"], author or None, r["author"]) >= 0.86 or (len(k) >= 4 and kk.startswith(k)):
+                dupes.append({"id": r["id"], "title": r["title"], "author": r["author"] or "", "place": r["place"] or ""})
+            continue
+        sc = 1.0 if kk.startswith(k) or k in kk else SequenceMatcher(None, k, kk[:len(k) + 4]).ratio()
+        if sc >= 0.72 and kk not in seen:
+            seen.add(kk)
+            sug.append({"title": r["title"], "author": r["author"] or "", "pages": r["pages"], "src": LIB_LISTS.get(r["list"], r["list"]), "score": sc + (0.01 if r["list"] == "ustoz" else 0)})
+    for b in await db.fetch("SELECT title, author, pages, user_id FROM books"):
+        kk = book_key(b["title"])
+        sc = 1.0 if kk.startswith(k) or k in kk else SequenceMatcher(None, k, kk[:len(k) + 4]).ratio()
+        if sc >= 0.72 and kk not in seen:
+            seen.add(kk)
+            sug.append({"title": b["title"], "author": b["author"] or "", "pages": b["pages"], "src": f"{member_name(b['user_id'])}ning kitoblari", "score": sc})
+    sug.sort(key=lambda x: -x["score"])
+    return {"dupes": dupes[:3], "suggest": sug[:6]}
+
+
+# === family.py:3300 f_library_save
+@api
+async def f_library_save(request, body):
+    uid = request["uid"]
+    if body.get("id"):
+        r = await db.fetchrow("SELECT * FROM library WHERE id=?", int(body["id"]))
+        if not r:
+            raise FamError("Kitob topilmadi.", 404)
+        if body.get("delete"):
+            if not (can_manage(uid) if r["list"] == "ustoz" else r["created_by"] == uid):
+                raise FamError("Kitobni kiritgan odam (Ustoz tavsiyasini — admin) o‘chiradi.", 403)
+            await audit(uid, "delete", "library", r["id"], r["title"], {"row": r})
+            await db.execute("DELETE FROM library WHERE id=?", r["id"])
+            return {"ok": True}
+        if "returned" in body and set(body) <= {"id", "returned"}:      # 🤝 qarzga olingan kitob egasiga qaytarildi / qaytarish bekor
+            if r["created_by"] != uid or r["list"] != "borrowed":
+                raise FamError("Faqat qarzga olingan kitobni belgilaysiz.", 403)
+            await db.execute("UPDATE library SET returned=? WHERE id=?", d_iso(today()) if body.get("returned") else None, r["id"])
+            await audit(uid, "edit", "library", r["id"], f"{r['title']}: {'qaytarildi' if body.get('returned') else 'qaytarish bekor'}")
+            return {"ok": True}
+        if body.get("edit"):
+            if not (can_manage(uid) if r["list"] == "ustoz" else r["created_by"] == uid):
+                raise FamError("Faqat o‘zingiz kiritgan kitobni o‘zgartirasiz.", 403)
+            title = cur_alpha(" ".join(str(body.get("title") or "").split()))[:150]
+            if len(title) < 2:
+                raise FamError("Kitob nomini yozing.")
+            for x in await db.fetch("SELECT id, title, author FROM library WHERE list=? AND id != ? AND (list='ustoz' OR created_by=?)", r["list"], r["id"], uid):
+                if book_sim(title, x["title"], body.get("author"), x["author"]) >= 0.86 and not body.get("force"):
+                    raise FamError(f"Bu ro‘yxatda shunday kitob bor: «{x['title']}».", 409, {"dupes": [{"id": x["id"], "title": x["title"]}]})
+            await db.execute("UPDATE library SET title=?, author=?, pages=?, place=?, note=? WHERE id=?", title,
+                             " ".join(str(body.get("author") or "").split())[:100] or None, _pint(body.get("pages"), "Bet", 1, 20000, None),
+                             str(body.get("place") or "").strip()[:60] or None, str(body.get("note") or "").strip()[:300] or None, r["id"])
+            await audit(uid, "edit", "library", r["id"], title, before=r, after=await db.fetchrow("SELECT * FROM library WHERE id=?", r["id"]))
+            return {"ok": True}
+        if body.get("want") or body.get("read"):
+            person = _person(uid, body.get("user"))
+            if not can_edit_person(uid, person):
+                raise FamError("Faqat o‘zingizga qo‘shasiz.", 403)
+            d_ = await book_dupes(person, r["title"], r["author"])
+            if d_:
+                raise _dupe_error(d_)
+            st = "done" if body.get("read") else "want"
+            await db.execute("INSERT INTO books(user_id, title, author, pages, current, start_page, status, finished, created_at) "
+                             "VALUES(?, ?, ?, ?, ?, 0, ?, ?, ?)", person, r["title"], r["author"], r["pages"], r["pages"] or 0 if st == "done" else 0,
+                             st, d_iso(today()) if st == "done" else None, now().strftime("%Y-%m-%d %H:%M"))
+            return {"ok": True}
+        title = cur_alpha(" ".join(str(body.get("title") or "").split()))[:150]
+        if len(title) < 2:
+            raise FamError("Kitob nomini yozing.")
+        if not (can_manage(uid) if r["list"] == "ustoz" else r["created_by"] == uid):
+            raise FamError("Faqat o‘zingiz kiritgan kitobni o‘zgartirasiz.", 403)
+        await db.execute("UPDATE library SET title=?, author=?, pages=?, note=?, place=? WHERE id=?", title,
+                         " ".join(str(body.get("author") or "").split())[:100] or None, _pint(body.get("pages"), "Bet", 1, 20000, None),
+                         str(body.get("note") or "").strip()[:200] or None, str(body.get("place") or "").strip()[:60] or None, r["id"])
+        return {"ok": True}
+    lst = body.get("list")
+    if lst not in LIB_LISTS:
+        raise FamError("Ro‘yxatni tanlang.")
+    if lst == "ustoz" and not can_manage(uid):
+        raise FamError("Ustoz tavsiyasiga kitobni admin qo‘shadi.", 403)
+    have = {_norm_t(r["title"]) for r in await db.fetch("SELECT title FROM library WHERE list=? AND (list='ustoz' OR created_by=?)", lst, uid)}
+    pos = (await db.fetchrow("SELECT COALESCE(MAX(pos), 0) AS m FROM library WHERE list=?", lst))["m"] or 0
+    if body.get("title") is not None and not body.get("text"):          # bitta kitob — forma orqali
+        title = cur_alpha(" ".join(str(body.get("title") or "").split()))[:150]
+        if len(title) < 2:
+            raise FamError("Kitob nomini yozing.")
+        if _norm_t(title) in have:
+            raise FamError("Bu kitob ro‘yxatda bor.")
+        await db.execute("INSERT INTO library(list, title, author, pages, place, pos, created_by, created_at) VALUES(?, ?, ?, ?, ?, ?, ?, ?)",
+                         lst, title, " ".join(str(body.get("author") or "").split())[:100] or None, _pint(body.get("pages"), "Bet", 1, 20000, None),
+                         str(body.get("place") or "").strip()[:60] or None, pos + 1, uid, now().strftime("%Y-%m-%d %H:%M"))
+        return {"ok": True, "added": 1, "skipped": 0}
+    added, skipped = 0, 0
+    for raw in str(body.get("text") or "").splitlines()[:500]:
+        p_ = _lib_parse(raw)
+        if not p_:
+            continue
+        if _norm_t(p_[0]) in have:
+            skipped += 1
+            continue
+        have.add(_norm_t(p_[0])); pos += 1
+        await db.execute("INSERT INTO library(list, title, author, pages, pos, created_by, created_at) VALUES(?, ?, ?, ?, ?, ?, ?)",
+                         lst, p_[0], p_[1] or None, p_[2], pos, uid, now().strftime("%Y-%m-%d %H:%M"))
+        added += 1
+    if not added and not skipped:
+        raise FamError("Kitoblarni yozing: har qatorda bitta.")
+    return {"ok": True, "added": added, "skipped": skipped}
+
+
+# === family.py:3389 BUY_PRIO
+BUY_PRIO = {1: "Albatta kerak", 2: "Kerak", 3: "Keyinroq"}
+
+
+# === family.py:3392 _buy_price
+def _buy_price(v):
+    if v in (None, ""):
+        return None
+    try:
+        n = int(re.sub(r"[^\d]", "", str(v)) or 0)
+    except ValueError:
+        n = 0
+    if not 0 < n <= 100_000_000:
+        raise FamError("Narxni so‘mda yozing.")
+    return n
+
+
+# === family.py:3404 _buy_line
+def _buy_line(line: str):
+    """«Nomi — Muallif — 45 000 so‘m» → (nom, muallif, narx). Raqamli boshlanish, «(320 bet)» olib tashlanadi."""
+    price = None
+    m = re.search(r"[\s,;—–-]*(\d[\d\s]{2,})\s*(?:so[‘'’`ʻ]?m|sum|сўм|сум)\.?\s*$", line, re.I)
+    if m:
+        price = int(re.sub(r"\D", "", m.group(1)))
+        line = line[:m.start()]
+    p_ = _lib_parse(line)
+    if not p_:
+        return None
+    return p_[0], p_[1], price
+
+
+# === family.py:3417 _buy_flags
+async def _buy_flags(rows, uid) -> dict:
+    """Har bir kitob: uyda bormi (oila kutubxonasi), Ustoz tavsiyasidami, kim o'qigan/o'qiyapti."""
+    lib = await db.fetch("SELECT id, list, title, author, place FROM library WHERE list='ustoz' OR created_by=?", uid)
+    hix, uix = _SimIndex([x for x in lib if x["list"] == "home"]), _SimIndex([x for x in lib if x["list"] == "ustoz"])
+    bix = _SimIndex(await db.fetch("SELECT user_id, title, author, status FROM books"))
+    out = {}
+    for r in rows:
+        home = hix.first(r["title"], r["author"])
+        ust = bool(uix.first(r["title"], r["author"]))
+        who = {}
+        for b in bix.match(r["title"], r["author"]):
+            if b["user_id"] == uid or can_meet(uid, b["user_id"]):
+                who[str(b["user_id"])] = b["status"]
+        out[r["id"]] = {"home": bool(home), "home_place": (home["place"] or "") if home else "", "ustoz": ust, "who": who}
+    return out
+
+
+# === family.py:3433 f_bookbuy
+@api
+async def f_bookbuy(request, body):
+    uid = request["uid"]
+    rows = await db.fetch("SELECT * FROM book_buy WHERE status='want' AND created_by=? ORDER BY prio, id DESC", uid)
+    bought = await db.fetch("SELECT * FROM book_buy WHERE status='bought' AND created_by=? ORDER BY bought_at DESC, id DESC LIMIT 60", uid)
+    fl = await _buy_flags(list(rows), uid)
+    item = lambda r, f=None: {"id": r["id"], "title": r["title"], "author": r["author"] or "", "price": r["price"], "for_id": r["for_id"],
+                              "prio": r["prio"] or 2, "shop": r["shop"] or "", "note": r["note"] or "", "by": r["created_by"],
+                              "created": (r["created_at"] or "")[:10], "bought_at": (r["bought_at"] or "")[:10] or None, "bought_by": r["bought_by"],
+                              "paid": r["paid"], "lib_id": r["lib_id"], "expense_id": r["expense_id"], **(f or {})}
+    items = [item(r, fl.get(r["id"])) for r in rows]
+    # Ustoz tavsiyasidan: uyda yo'q, ro'yxatda yo'q, hech kim o'qimagan — sotib olishga taklif
+    lib = await db.fetch("SELECT * FROM library WHERE list='ustoz' OR created_by=? ORDER BY pos, id", uid)
+    hix = _SimIndex([x for x in lib if x["list"] == "home"])
+    dix = _SimIndex(await db.fetch("SELECT title, author FROM books WHERE user_id=? AND status IN ('done', 'reading')", uid))
+    rix = _SimIndex(list(rows) + list(bought))
+    sug = []
+    for u in (x for x in lib if x["list"] == "ustoz"):
+        if hix.first(u["title"], u["author"]) or rix.first(u["title"], u["author"]) or dix.first(u["title"], u["author"]):
+            continue
+        sug.append({"lib_id": u["id"], "title": u["title"], "author": u["author"] or "", "pages": u["pages"]})
+        if len(sug) >= 8:
+            break
+    month = d_iso(today().replace(day=1))
+    spent_m = sum(r["paid"] or 0 for r in bought if (r["bought_at"] or "") >= month)
+    return {"items": items, "bought": [item(r) for r in bought], "prio": BUY_PRIO, "suggest": sug, "can_edit": True,
+            "stats": {"count": len(items), "sum": sum(x["price"] or 0 for x in items), "no_price": sum(1 for x in items if not x["price"]),
+                      "must": sum(1 for x in items if x["prio"] == 1), "must_sum": sum(x["price"] or 0 for x in items if x["prio"] == 1),
+                      "at_home": sum(1 for x in items if x["home"]), "bought_month": sum(1 for r in bought if (r["bought_at"] or "") >= month),
+                      "spent_month": spent_m}}
+
+
+# === family.py:3465 f_bookbuy_save
+@api
+async def f_bookbuy_save(request, body):
+    """{title, author, price, for_id, prio, shop, note, force} | {text} ro'yxat bilan | {from_lib: id} |
+    {id, edit...} | {id, delete} | {id, buy: true, paid, to_home, to_expense, method, category, want} | {id, unbuy: true}"""
+    uid = request["uid"]
+    now_s = now().strftime("%Y-%m-%d %H:%M")
+    want_rows = list(await db.fetch("SELECT id, title, author FROM book_buy WHERE status='want' AND created_by=?", uid))
+
+    def fields():
+        title = cur_alpha(" ".join(str(body.get("title") or "").split()))[:150]
+        if len(title) < 2:
+            raise FamError("Kitob nomini yozing.")
+        fid = body.get("for_id")
+        fid = None
+        prio = int(body.get("prio")) if str(body.get("prio")) in ("1", "2", "3") else 2
+        return (title, " ".join(str(body.get("author") or "").split())[:100] or None, _buy_price(body.get("price")), fid, prio,
+                " ".join(str(body.get("shop") or "").split())[:80] or None, str(body.get("note") or "").strip()[:300] or None)
+
+    async def dup_check(title, author, exclude=None):
+        if body.get("force"):
+            return
+        for r in want_rows:
+            if r["id"] != exclude and book_sim(title, r["title"], author, r["author"]) >= 0.86:
+                raise FamError(f"«{r['title']}» sotib olish ro‘yxatida bor.", 409, {"dupes": [{"id": r["id"], "title": r["title"]}]})
+        for h in await db.fetch("SELECT title, author, place FROM library WHERE list='home' AND created_by=?", uid):
+            if book_sim(title, h["title"], author, h["author"]) >= 0.86:
+                raise FamError(f"«{h['title']}» kutubxonangizda bor{' (📍 ' + h['place'] + ')' if h['place'] else ''}.", 409, {"home": True})
+
+    if body.get("id"):
+        r = await db.fetchrow("SELECT * FROM book_buy WHERE id=? AND created_by=?", int(body["id"]), uid)
+        if not r:
+            raise FamError("Kitob topilmadi.", 404)
+        if body.get("delete"):
+            await audit(uid, "delete", "bookbuy", r["id"], r["title"], {"row": r})
+            await db.execute("DELETE FROM book_buy WHERE id=?", r["id"])
+            return {"ok": True}
+        if body.get("buy"):
+            if r["status"] == "bought":
+                raise FamError("Bu kitob allaqachon sotib olingan.")
+            paid = _buy_price(body.get("paid")) if body.get("paid") not in (None, "") else r["price"]
+            lib_id = exp_id = None
+            if body.get("to_home", True):
+                ex = next((h for h in await db.fetch("SELECT id, title, author FROM library WHERE list='home' AND created_by=?", uid)
+                           if book_sim(r["title"], h["title"], r["author"], h["author"]) >= 0.86), None)
+                if not ex:
+                    pos = (await db.fetchrow("SELECT COALESCE(MAX(pos), 0) AS m FROM library WHERE list='home' AND created_by=?", uid))["m"] or 0
+                    lib_id = await db.insert("INSERT INTO library(list, title, author, place, pos, created_by, created_at) VALUES('home', ?, ?, ?, ?, ?, ?) RETURNING id",
+                                             r["title"], r["author"], " ".join(str(body.get("place") or "").split())[:60] or None, pos + 1, uid, now_s)
+            if body.get("want") and not await book_dupes(uid, r["title"], r["author"]):
+                await db.execute("INSERT INTO books(user_id, title, author, current, start_page, status, created_at) VALUES(?, ?, ?, 0, 0, 'want', ?)",
+                                 uid, r["title"], r["author"], now_s)
+            await db.execute("UPDATE book_buy SET status='bought', bought_by=?, bought_at=?, paid=?, lib_id=?, expense_id=? WHERE id=?",
+                             uid, now_s, paid, lib_id, exp_id, r["id"])
+            return {"ok": True, "home": bool(lib_id), "expense": bool(exp_id)}
+        if body.get("unbuy"):
+            if r["lib_id"]:
+                await db.execute("DELETE FROM library WHERE id=? AND list='home' AND created_by=?", r["lib_id"], uid)
+            await db.execute("UPDATE book_buy SET status='want', bought_by=NULL, bought_at=NULL, paid=NULL, lib_id=NULL, expense_id=NULL WHERE id=?", r["id"])
+            return {"ok": True}
+        f = fields()
+        await dup_check(f[0], f[1], exclude=r["id"])
+        await db.execute("UPDATE book_buy SET title=?, author=?, price=?, for_id=?, prio=?, shop=?, note=? WHERE id=?", *f, r["id"])
+        await audit(uid, "edit", "bookbuy", r["id"], f[0], before=r, after=await db.fetchrow("SELECT * FROM book_buy WHERE id=?", r["id"]))
+        return {"ok": True}
+    if body.get("from_lib"):
+        x = await db.fetchrow("SELECT * FROM library WHERE id=? AND (list='ustoz' OR created_by=?)", int(body["from_lib"]), uid)
+        if not x:
+            raise FamError("Kitob topilmadi.", 404)
+        body = {"title": x["title"], "author": x["author"], "prio": body.get("prio") or 2, "force": body.get("force")}
+    if body.get("text") is not None and body.get("title") is None:
+        added, skipped = 0, 0
+        for raw in str(body.get("text") or "").splitlines()[:300]:
+            p_ = _buy_line(raw)
+            if not p_:
+                continue
+            if any(book_sim(p_[0], r["title"], p_[1] or None, r["author"]) >= 0.86 for r in want_rows):
+                skipped += 1
+                continue
+            await db.insert("INSERT INTO book_buy(title, author, price, prio, status, created_by, created_at) VALUES(?, ?, ?, 2, 'want', ?, ?) RETURNING id",
+                            p_[0], p_[1] or None, p_[2], uid, now_s)
+            want_rows.append({"id": 0, "title": p_[0], "author": p_[1]})
+            added += 1
+        if not added and not skipped:
+            raise FamError("Kitoblarni yozing: har qatorda bitta.")
+        return {"ok": True, "added": added, "skipped": skipped}
+    f = fields()
+    await dup_check(f[0], f[1])
+    n = (await db.fetchrow("SELECT COUNT(*) AS n FROM book_buy WHERE status='want' AND created_by=?", uid))["n"]
+    if n >= 500:
+        raise FamError("Ro‘yxatda 500 ta kitob — avval keraksizlarini o‘chiring.")
+    bid = await db.insert("INSERT INTO book_buy(title, author, price, for_id, prio, shop, note, status, created_by, created_at) "
+                          "VALUES(?, ?, ?, ?, ?, ?, ?, 'want', ?, ?) RETURNING id", *f, uid, now_s)
+    return {"ok": True, "id": bid}
+
+
+# === family.py:4299 f_book_notes
+@api
+async def f_book_notes(request, body):
+    uid = request["uid"]
+    b = await db.fetchrow("SELECT * FROM books WHERE id=?", int(request.query.get("id") or 0))
+    if not b:
+        raise FamError("Kitob topilmadi.", 404)
+    qs = await db.fetch("SELECT id, text, page, created_at FROM book_quotes WHERE book_id=? ORDER BY id", b["id"])
+    return {"id": b["id"], "title": b["title"], "author": b["author"] or "", "rating": b["rating"], "summary": b["summary"] or "",
+            "quotes": [{"id": q["id"], "text": q["text"], "page": q["page"]} for q in qs], "can_edit": can_edit_person(uid, b["user_id"])}
+
+
+# === family.py:4310 f_book_notes_save
+@api
+async def f_book_notes_save(request, body):
+    """{id, rating?, summary?} | {id, quote, page?} | {quote_id, delete}"""
+    uid = request["uid"]
+    if body.get("quote_id"):
+        q = await db.fetchrow("SELECT q.id, b.user_id FROM book_quotes q JOIN books b ON b.id = q.book_id WHERE q.id=?", int(body["quote_id"]))
+        if not q or not can_edit_person(uid, q["user_id"]):
+            raise FamError("Iqtibos topilmadi.", 404)
+        await db.execute("DELETE FROM book_quotes WHERE id=?", q["id"])
+        return {"ok": True}
+    b = await db.fetchrow("SELECT * FROM books WHERE id=?", int(body.get("id") or 0))
+    if not b:
+        raise FamError("Kitob topilmadi.", 404)
+    if not can_edit_person(uid, b["user_id"]):
+        raise FamError("Faqat o‘z kitobingizga yozasiz.", 403)
+    if body.get("quote") is not None:
+        txt = str(body.get("quote") or "").strip()[:1000]
+        if len(txt) < 3:
+            raise FamError("Iqtibosni yozing.")
+        await db.execute("INSERT INTO book_quotes(book_id, text, page, created_at) VALUES(?, ?, ?, ?)", b["id"], txt,
+                         _pint(body.get("page"), "Bet", 1, 20000, None), now().strftime("%Y-%m-%d %H:%M"))
+        return {"ok": True}
+    rating = _pint(body.get("rating"), "Baho", 0, 5, b["rating"])
+    summary = str(body.get("summary") if "summary" in body else (b["summary"] or "")).strip()[:3000]
+    await db.execute("UPDATE books SET rating=?, summary=? WHERE id=?", rating or None, summary or None, b["id"])
+    return {"ok": True}
+
+
+# === family.py:10522 BQ_ERR_UZ
+BQ_ERR_UZ = {"prompt length 3-500": "savol matnini yozing", "2-6 non-empty options": "2–6 ta variantni to‘ldiring", "correct must be list of option indexes": "to‘g‘ri variantni belgilang",
+             "single needs exactly 1 correct": "bitta to‘g‘ri javobni belgilang", "multi needs >=2 correct": "kamida 2 ta to‘g‘ri javobni belgilang", "option >200 chars": "variant 200 belgidan oshmasin",
+             "tf correct must be true/false": "To‘g‘ri yoki Noto‘g‘rini tanlang", "answers list required": "to‘g‘ri javobni yozing", "text/blank answers must be 1-4 words": "javob 1–4 so‘z bo‘lsin",
+             "blank prompt must contain ___": "savolda bo‘sh joy (___) bo‘lsin", "number answer must be numeric": "javob son bo‘lsin", "order 3-6 items in CORRECT order": "3–6 band yozing",
+             "match 3-6 [left,right] pairs": "3–6 juftlik yozing (chap — o‘ng)", "not an object": "savol noto‘g‘ri"}
+
+
+# === family.py:10537 BQ_KINDS
+BQ_KINDS = {"single", "multi", "tf", "text", "blank", "number", "order", "match"}
+
+
+# === family.py:10631 bq_norm
+def bq_norm(s) -> str:
+    s = str(s or "").lower().replace("’", "'").replace("‘", "'").replace("ʻ", "'").replace("`", "'")
+    s = re.sub(r"[^\w' ]+", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+# === family.py:10700 f_bquiz
+@api
+async def f_bquiz(request, body):
+    uid = request["uid"]
+    Q = bq_load()
+    if request.method == "GET":
+        person = bq_who(uid, request.query.get("user"))
+        if request.query.get("b") is not None:
+            qz = bq_get(request.query["b"])
+            tr = await bq_tries(person, bq_rkey(qz))
+            if request.query.get("hist"):
+                return {"b": int(request.query["b"]), "title": qz["book_title"], "user": person, "name": member_name(person), "tries": tr}
+            mine = await db.fetchrow("SELECT COUNT(*) AS n FROM book_quiz_try WHERE user_id=? AND book=?", uid, bq_rkey(qz))
+            seed = uid * 1009 + int((mine or {}).get("n") or 0) * 7919 + int(request.query["b"]) * 31 + int(time.time()) // 60   # har urinishda boshqa tartib
+            return {"b": int(request.query["b"]), "title": qz["book_title"], "author": qz.get("book_author"), "n": len(qz["questions"]),
+                    "cid": qz.get("cid"), "questions": bq_public(qz, seed)}
+        mine = {}
+        for r in await db.fetch("SELECT title, status FROM books WHERE user_id=?", person):
+            mine[bq_key(r["title"])] = r["status"]
+        res = {r["book"]: r for r in await db.fetch("SELECT book, best, total, tries, last_at FROM book_quiz WHERE user_id=?", person)}
+        trs = {}
+        for r in await db.fetch("SELECT book, score, total FROM book_quiz_try WHERE user_id=? ORDER BY id", person):
+            trs.setdefault(r["book"], []).append(round(100 * r["score"] / (r["total"] or 1)))
+        items = []
+        for i, qz in enumerate(Q):
+            k = bq_key(qz["book_title"])
+            st = next((v for kk, v in mine.items() if kk == k or (len(k) > 5 and (k in kk or kk in k))), None)
+            r = res.get(bq_rkey(qz))
+            items.append({"b": i, "title": qz["book_title"], "author": qz.get("book_author") or "", "n": len(qz["questions"]), "status": st,
+                          "best": r["best"] if r else None, "tries": r["tries"] if r else 0, "hist": trs.get(bq_rkey(qz), []), "cid": qz.get("cid")})
+        items.sort(key=lambda x: (0 if x["status"] == "done" else 1 if x["status"] else 2, x["title"]))
+        done = [x for x in items if x["best"] is not None]
+        drafts = [{"id": r["id"], "title": r["book_title"], "n": len(_rjson(r["questions"], [])), "by": member_name(r["created_by"]) if r["created_by"] else ""}
+                  for r in await db.fetch("SELECT id, book_title, questions, created_by FROM book_quiz_custom WHERE status='draft' ORDER BY id DESC LIMIT 60")
+                  if r["created_by"] == uid or can_manage(uid)][:20]
+        people = [uid] + ([person] if person != uid else [])
+        return {"items": items, "done": len(done), "coins": await coin_balance(uid, ""), "perfect": sum(1 for x in done if x["best"] == x["n"]),
+                "avg": round(100 * sum(x["best"] / x["n"] for x in done) / len(done)) if done else None, "user": person, "me": person == uid,
+                "people": [{"id": x, "name": member_name(x)} for x in people], "drafts": drafts, "ai": bool(ANTHROPIC_KEY), "gen_left": await bq_gen_left(),
+                "rules": "Birinchi urinish: har to‘g‘ri javob — 1 🪙, 18+ to‘g‘ri — +5, hammasi to‘g‘ri — +10. Qayta yechib natijani yaxshilasangiz — har yangi to‘g‘ri javob uchun 1 🪙 (kuniga 80 gacha)."}
+    qz = bq_get(body.get("b"))
+    ans = body.get("answers") or []
+    if not isinstance(ans, list):
+        ans = []
+    oks = [bq_check(q, ans[i] if i < len(ans) else None) for i, q in enumerate(qz["questions"])]
+    sc, n = sum(oks), len(oks)
+    title, rk = qz["book_title"], bq_rkey(qz)
+    old = await db.fetchrow("SELECT best, tries FROM book_quiz WHERE user_id=? AND book=?", uid, rk)
+    at = now().isoformat(timespec="seconds")
+    await db.execute("INSERT INTO book_quiz(user_id, book, best, total, tries, last_at) VALUES(?, ?, ?, ?, 1, ?) "
+                     "ON CONFLICT(user_id, book) DO UPDATE SET best=CASE WHEN excluded.best > book_quiz.best THEN excluded.best ELSE book_quiz.best END, "
+                     "total=excluded.total, tries=book_quiz.tries+1, last_at=excluded.last_at", uid, rk, sc, n, at)
+    secs = _pint(body.get("secs"), "Vaqt", 0, 86400, 0) if body.get("secs") not in (None, "") else None
+    await db.execute("INSERT INTO book_quiz_try(user_id, book, score, total, secs, at) VALUES(?, ?, ?, ?, ?, ?)", uid, rk, sc, n, secs, at)
+    key = await coin_any_key(uid)
+    got = []
+    room = BQ_CAP - await coins_today(uid, key, ("bquiz",))
+    awards = []
+    if not old:
+        awards.append((sc, f"🧠 «{title}»: {sc}/{n} to‘g‘ri"))
+        if sc == n:
+            awards.append((10, "💯 Kitob testi xatosiz"))
+        elif sc >= round(n * 0.9):
+            awards.append((5, "🎯 Kitob testi 90%+"))
+    elif sc > old["best"]:
+        awards.append((sc - old["best"], f"📈 «{title}»: natija yaxshilandi ({old['best']} → {sc})"))
+        if sc == n:
+            awards.append((5, "💯 Endi xatosiz!"))
+    for amt, note in awards:
+        amt = min(amt, room)
+        if amt > 0:
+            room -= await coin(uid, key, "bquiz", None, amt, note, got)
+    if awards and room <= 0 and not got:
+        got.append({"amount": 0, "note": f"Bugungi kitob testi tangalari limiti ({BQ_CAP}) to‘ldi"})
+    return {"ok": True, "score": sc, "total": n, "best": max(sc, old["best"] if old else 0), "first": not old, "tries": await bq_tries(uid, rk),
+            "res": [{"ok": o, "answer": bq_answer(q)} for o, q in zip(oks, qz["questions"])], "coins": await coins_out(uid, key, got)}
+
+
+# === family.py:10812 f_bquiz_gen
+@api
+async def f_bquiz_gen(request, body):
+    """SI kitob matnidan 20 savollik test tuzadi → qoralama (ko'rib chiqib e'lon qilinadi)."""
+    uid = request["uid"]
+    title = str(body.get("title") or "").strip()[:160]
+    author = str(body.get("author") or "").strip()[:120]
+    text = str(body.get("text") or "").strip()
+    if not title:
+        raise FamError("Kitob nomini yozing.")
+    if len(text) < 600:
+        raise FamError("Matn juda qisqa — kamida 1 sahifa (600+ belgi) konspekt yoki parcha qo‘ying.")
+    text = text[:60000]
+    if not ANTHROPIC_KEY:
+        raise FamError("SI testi tez orada ishga tushadi. Hozircha testni qo‘lda tuzishingiz mumkin.", 503)
+    if await bq_gen_left() <= 0:
+        raise FamError(f"Bugungi SI test limiti ({BQ_GEN_DAY} ta) tugadi — ertaga yana urinib ko‘ring.")
+    kk = f"bqgen:{d_iso(today())}"
+    await kv_set(kk, str(int(await kv_get(kk) or 0) + 1))
+    msgs = [{"role": "user", "content": f"BOOK: {title}" + (f" — {author}" if author else "") + f"\n\nTEXT:\n{text}"}]
+    out, errs = None, ["no output"]
+    for attempt in range(2):
+        txt, _ = await claude_call(BQ_GEN_SYS, msgs, 8000)
+        try:
+            d = bq_json(txt)
+            qs = d.get("questions") if isinstance(d, dict) else None
+            errs = bq_check_quiz(qs or [], True) if isinstance(qs, list) else ["questions list missing"]
+        except (ValueError, TypeError) as e:
+            d, qs, errs = None, None, [f"invalid JSON: {e}"]
+        if not errs:
+            out = qs
+            break
+        msgs += [{"role": "assistant", "content": txt[:12000]},
+                 {"role": "user", "content": "Fix these problems and output the full corrected JSON object only:\n- " + "\n- ".join(errs[:30])}]
+    if out is None:
+        if qs and isinstance(qs, list) and not bq_check_quiz(qs, False):
+            out = qs                                  # 20 ta bo'lmasa ham — ishlaydigan savollar qoralamaga
+        else:
+            raise FamError("SI testni to‘g‘ri tuza olmadi — matnni qisqartirib yoki boshqa parcha bilan qayta urinib ko‘ring.", 502)
+    at = now().isoformat(timespec="seconds")
+    cid = await db.insert("INSERT INTO book_quiz_custom(book_title, author, created_by, questions, status, created_at, updated_at) VALUES(?, ?, ?, ?, 'draft', ?, ?) RETURNING id",
+                          title, author, uid, json.dumps(out, ensure_ascii=False), at, at)
+    return {"ok": True, "id": cid, "title": title, "author": author, "questions": out, "status": "draft", "warn": errs if errs else [], "gen_left": await bq_gen_left()}
+
+
+# === family.py:10856 f_bquiz_custom
+@api
+async def f_bquiz_custom(request, body):
+    """Qo'lda test: ko'rish/tahrirlash/e'lon qilish/o'chirish; tayyor testdan nusxa olish."""
+    uid = request["uid"]
+    if request.method == "GET":
+        r = await db.fetchrow("SELECT * FROM book_quiz_custom WHERE id=?", int(request.query.get("id") or 0))
+        if not r or (r["status"] != "published" and r["created_by"] != uid and not can_manage(uid)):
+            raise FamError("Test topilmadi.", 404)
+        return {"id": r["id"], "title": r["book_title"], "author": r["author"] or "", "status": r["status"], "questions": _rjson(r["questions"], []),
+                "by": member_name(r["created_by"]) if r["created_by"] else ""}
+    at = now().isoformat(timespec="seconds")
+    if body.get("copy_b") is not None:
+        qz = bq_get(body["copy_b"])
+        cid = await db.insert("INSERT INTO book_quiz_custom(book_title, author, created_by, questions, status, created_at, updated_at) VALUES(?, ?, ?, ?, 'draft', ?, ?) RETURNING id",
+                              qz["book_title"], qz.get("book_author") or "", uid, json.dumps(qz["questions"], ensure_ascii=False), at, at)
+        return {"ok": True, "id": cid}
+    cid = int(body.get("id") or 0)
+    cr = await db.fetchrow("SELECT id, created_by FROM book_quiz_custom WHERE id=?", cid) if cid else None
+    if cid and not cr:
+        raise FamError("Test topilmadi.", 404)
+    if cr and cr["created_by"] != uid and not can_manage(uid):
+        raise FamError("Faqat o‘zingiz tuzgan testni o‘zgartirasiz.", 403)
+    if body.get("publish") and not can_manage(uid):
+        raise FamError("Testni hamma uchun admin e’lon qiladi — qoralama saqlandi, adminga ayting.", 403)
+    if body.get("delete"):
+        await db.execute("DELETE FROM book_quiz_custom WHERE id=?", cid)
+        await bq_refresh()
+        return {"ok": True}
+    title = str(body.get("title") or "").strip()[:160]
+    if not title:
+        raise FamError("Kitob nomini yozing.")
+    qs = body.get("questions")
+    if not isinstance(qs, list):
+        raise FamError("Savollar topilmadi.")
+    errs = bq_check_quiz(qs, False)
+    if errs:
+        raise FamError("Tuzating: " + "; ".join(bq_err_uz(e) for e in errs[:4]))
+    st = "published" if body.get("publish") else "draft"
+    if cid:
+        await db.execute("UPDATE book_quiz_custom SET book_title=?, author=?, questions=?, status=?, updated_at=? WHERE id=?",
+                         title, str(body.get("author") or "")[:120], json.dumps(qs, ensure_ascii=False), st, at, cid)
+    else:
+        cid = await db.insert("INSERT INTO book_quiz_custom(book_title, author, created_by, questions, status, created_at, updated_at) VALUES(?, ?, ?, ?, ?, ?, ?) RETURNING id",
+                              title, str(body.get("author") or "")[:120], uid, json.dumps(qs, ensure_ascii=False), st, at, at)
+    await bq_refresh()
+    idx = next((i for i, q in enumerate(bq_load()) if q.get("cid") == cid), None)
+    return {"ok": True, "id": cid, "status": st, "b": idx}
+
+
+# === family.py:10934 f_bookstats
+@api
+async def f_bookstats(request, body):
+    uid = request["uid"]
+    person = _person(uid, request.query.get("user") or body.get("user"))
+    if request.method == "POST":
+        if person != uid:
+            raise FamError("Faqat o‘z maqsadingizni o‘zgartirasiz.", 403)
+        g = _pint(body.get("goal"), "Yillik maqsad", 1, 365)
+        await kv_set(f"bkgoal:{uid}", str(g))
+        return {"ok": True, "goal": g}
+    t = today()
+    daily = await book_daily(person)
+    ses = {r["day"] for r in await db.fetch("SELECT DISTINCT day FROM book_session WHERE user_id=? AND minutes>0", person)}
+    cur, best = day_streak(set(daily) | ses)
+    y = str(t.year)
+    done_year = await db.fetchrow("SELECT COUNT(*) AS n FROM books WHERE user_id=? AND status='done' AND finished LIKE ?", person, y + "%")
+    n = await norms_of(person)
+    wk0 = t - timedelta(days=6)
+    q = await db.fetch("SELECT best, total FROM book_quiz WHERE user_id=?", person)
+    return {"goal": int(await kv_get(f"bkgoal:{person}") or 24), "done_year": int((done_year or {}).get("n") or 0), "year": t.year,
+            "streak": cur, "best_streak": best, "today": daily.get(d_iso(t), 0), "norm": n.get("book_pages") or 0,
+            "week": sum(v for k, v in daily.items() if k >= d_iso(wk0)),
+            "week_days": [{"d": d_iso(wk0 + timedelta(days=i)), "p": daily.get(d_iso(wk0 + timedelta(days=i)), 0)} for i in range(7)],
+            "min_today": await mutolaa_minutes(person, d_iso(t)), "year_pages": sum(v for k, v in daily.items() if k.startswith(y)),
+            "quiz_done": len(q), "quiz_total": len(bq_load()), "quiz_avg": round(100 * sum(r["best"] / (r["total"] or 20) for r in q) / len(q)) if q else None}
+
+
+# === family.py:10970 f_bookpage
+@api
+async def f_bookpage(request, body):
+    uid = request["uid"]
+    b = await db.fetchrow("SELECT * FROM books WHERE id=?", int(request.query.get("id") or 0))
+    if not b:
+        raise FamError("Kitob topilmadi.", 404)
+    if b["user_id"] != uid and (b["private"] or not can_meet(uid, b["user_id"])):
+        raise FamError("Bu kitob sizga ochiq emas.", 403)
+    daily = await book_daily_one(b["id"])
+    t = today()
+    base = 0
+    for r in await db.fetch("SELECT page FROM book_log WHERE book_id=? AND day < ? ORDER BY day", b["id"], d_iso(t)):
+        base = r["page"]
+    x = {k: b[k] for k in ("id", "title", "author", "pages", "current", "status", "started", "due", "finished", "rating")}
+    x["fmt"] = b["fmt"] or ""
+    x.update({"author": b["author"] or "", "summary": b["summary"] or "", "user": b["user_id"], "can_edit": can_edit_person(uid, b["user_id"]), "owner": member_name(b["user_id"])})
+    if b["status"] == "reading":
+        x.update(_book_calc(b, base or (b["start_page"] or 0)))
+    else:
+        x["pct"] = 100 if b["status"] == "done" else (round(100 * (b["current"] or 0) / b["pages"]) if b["pages"] else 0)
+    days = [{"d": d_iso(t - timedelta(days=13 - i)), "p": daily.get(d_iso(t - timedelta(days=13 - i)), 0)} for i in range(14)]
+    read_days = len(daily)
+    qn = await db.fetchrow("SELECT COUNT(*) AS n FROM book_quotes WHERE book_id=?", b["id"])
+    mins = await db.fetchrow("SELECT SUM(minutes) AS s, COUNT(*) AS n FROM book_session WHERE book_id=?", b["id"])
+    qi = bq_index(b["title"])
+    quiz = None
+    if qi is not None:
+        r = await db.fetchrow("SELECT best, total, tries FROM book_quiz WHERE user_id=? AND book=?", b["user_id"], bq_rkey(bq_load()[qi]))
+        quiz = {"b": qi, "n": len(bq_load()[qi]["questions"]), "best": r["best"] if r else None, "tries": r["tries"] if r else 0}
+    x.update({"days": days, "read_days": read_days, "per_day": round(sum(daily.values()) / read_days, 1) if read_days else None,
+              "quotes": int((qn or {}).get("n") or 0), "minutes": int((mins or {}).get("s") or 0), "sessions": int((mins or {}).get("n") or 0),
+              "quiz": quiz})
+    return x
+
+
+# === family.py:11005 f_booksession
+@api
+async def f_booksession(request, body):
+    """⏱ Bugungi mutolaa yakuni: {book_id, minutes, page?} — betni yozadi, vaqtni saqlaydi, tanga beradi."""
+    uid = request["uid"]
+    b = await _book_row(uid, body.get("book_id") or 0)
+    if b["user_id"] != uid:
+        raise FamError("Faqat o‘z kitobingizni o‘qiysiz 🙂", 403)
+    minutes = _pint(body.get("minutes"), "Daqiqa", 0, 600, 0)
+    t = d_iso(today())
+    before = (await book_daily(uid)).get(t, 0)
+    pages_read = 0
+    if body.get("page") not in (None, ""):
+        page = _pint(body.get("page"), "Bet", 0, 20000, 0)
+        if b["pages"] and page > b["pages"]:
+            page = b["pages"]
+        if page < (b["current"] or 0):
+            raise FamError(f"Siz {b['current']}-betgacha o‘qigansiz — kamroq bet yozib bo‘lmaydi.")
+        if page != (b["current"] or 0):
+            if (b["current"] or 0) > (b["start_page"] or 0) and not await db.fetchrow("SELECT 1 AS x FROM book_log WHERE book_id=? AND day < ?", b["id"], t):
+                # kitob qo'shilganda oldin o'qilgan betlar «bugun o'qildi» bo'lib ketmasin — kechagi holat sifatida yoziladi
+                await db.execute("INSERT INTO book_log(book_id, day, page) VALUES(?, ?, ?) ON CONFLICT(book_id, day) DO NOTHING",
+                                 b["id"], d_iso(today() - timedelta(days=1)), b["current"])
+            done = bool(b["pages"]) and page >= b["pages"]
+            await db.execute("UPDATE books SET current=?, status=?, finished=? WHERE id=?", page, "done" if done else b["status"], t if done else b["finished"], b["id"])
+            await _log_page(b["id"], page)
+            pages_read = page - (b["current"] or 0)
+    if minutes or pages_read:
+        await db.execute("INSERT INTO book_session(user_id, book_id, day, minutes, pages, at) VALUES(?, ?, ?, ?, ?, ?)",
+                         uid, b["id"], t, minutes, pages_read, now().isoformat(timespec="seconds"))
+    after = (await book_daily(uid)).get(t, 0)
+    norm = (await norms_of(uid)).get("book_pages") or 0
+    key = await coin_any_key(uid)
+    got = []
+    tot_min = await mutolaa_minutes(uid, t)
+    if tot_min >= 15:
+        await coin(uid, key, "read", f"mut:{t}", 5, "📖 Mutolaa: 15+ daqiqa", got)
+    if tot_min >= 30:
+        await coin(uid, key, "read", f"mut30:{t}", 5, "⏱ Mutolaa: 30+ daqiqa", got)
+    if norm and after >= norm > before:
+        await coin(uid, key, "read", f"norm:{t}", 10, f"🎯 Kunlik me’yor: {after}/{norm} bet", got)
+    if pages_read and (b["pages"] and (b["current"] or 0) + pages_read >= b["pages"]):
+        await coin(uid, key, "read", f"fin:{b['id']}", 20, f"📗 «{b['title']}» tugatildi", got)
+    return {"ok": True, "pages": pages_read, "today": after, "norm": norm, "minutes_today": tot_min, "coins": await coins_out(uid, key, got)}
+
+
+# === family.py:12008 f_bduel
+@api
+async def f_bduel(request, body):
+    """⚔️ Kitob testi bo'yicha duel — so'z duelining o'zi (jonli / kim birinchi / chaqiruv)."""
+    uid = request["uid"]
+    sp = duel_opp(uid, request.query.get("vs") or body.get("vs"))
+    if not sp:
+        raise FamError("Duel uchun yana bir a’zo ilovada bo‘lishi kerak.")
+    title = ""
+    key = "bk:%"
+    bi = request.query.get("b") if request.method == "GET" else body.get("b")
+    if request.method == "POST" and str(body.get("action") or "") == "invite":
+        qz = bq_get(bi)
+        title = qz["book_title"]
+        key = "bk:" + title
+        if len(bduel_qs(qz, 1)) < 5:
+            raise FamError("Bu kitob testida duel uchun savol yetarli emas.")
+
+    async def mk(seed, mode):
+        return bduel_qs(bq_get(bi), seed)
+    if request.method == "GET" and not request.query.get("m") and not request.query.get("lite"):
+        x = await duel_api(request, body, uid, sp, key, "bk:%", mk)
+        both = {}
+        for u in (uid, sp):
+            for r in await db.fetch("SELECT title, status FROM books WHERE user_id=?", u):
+                both.setdefault(bq_key(r["title"]), set()).add((u, r["status"]))
+        items = []
+        for i, qz in enumerate(bq_load()):
+            k = bq_key(qz["book_title"])
+            who = {u for kk, v in both.items() if kk == k or (len(k) > 5 and (k in kk or kk in k)) for (u, st) in v if st == "done"}
+            n = len(bduel_qs(qz, 1))
+            if n >= 5:
+                items.append({"b": i, "title": qz["book_title"], "author": qz.get("book_author") or "", "n": n, "both": len(who) == 2, "me": uid in who, "sp": sp in who})
+        items.sort(key=lambda x: (not x["both"], not (x["me"] or x["sp"]), x["title"]))
+        x["books"] = items
+        return x
+    return await duel_api(request, body, uid, sp, key, "bk:%", mk, title)
+
+
+# === family.py:10517 bq_rkey
+def bq_rkey(qz: dict) -> str:
+    """Natija kaliti: tayyor test — kitob nomi; o'zimiz qo'shgan — nomi + #id (tayyor test bilan aralashmasin)."""
+    return f"{qz['book_title']} · #{qz['cid']}" if qz.get("cid") else qz["book_title"]
+
+
+# === family.py:10781 bq_gen_left
+async def bq_gen_left() -> int:
+    return max(0, BQ_GEN_DAY - int(await kv_get(f"bqgen:{d_iso(today())}") or 0))
+
+
+# === family.py:10540 bq_check_quiz
+def bq_check_quiz(Q: list, strict: bool) -> list:
+    """validate.py bilan bir xil qoidalar. strict — SI tuzgan test (aniq 20 ta, kamida 5 tur)."""
+    errs = []
+    if strict and len(Q) != 20:
+        errs.append(f"need exactly 20 questions, got {len(Q)}")
+    if not strict and not 1 <= len(Q) <= 60:
+        errs.append("Savollar soni 1–60 bo‘lsin")
+    if strict and len({q.get("kind") for q in Q if isinstance(q, dict)}) < 5:
+        errs.append("use at least 5 different kinds")
+    for i, q in enumerate(Q, 1):
+        if not isinstance(q, dict):
+            errs.append(f"q{i}: not an object"); continue
+        k, pr = q.get("kind"), str(q.get("prompt") or "")
+        if k not in BQ_KINDS:
+            errs.append(f"q{i}: bad kind {k}"); continue
+        if len(pr.strip()) < 3 or len(pr) > 500:
+            errs.append(f"q{i}: prompt length 3-500")
+        if k in ("single", "multi"):
+            o, c = q.get("options") or [], q.get("correct") or []
+            if not 2 <= len(o) <= 6 or any(not str(x).strip() for x in o):
+                errs.append(f"q{i}: 2-6 non-empty options")
+            if not isinstance(c, list) or not c or any(not isinstance(x, int) or not 0 <= x < len(o) for x in c):
+                errs.append(f"q{i}: correct must be list of option indexes")
+            elif k == "single" and len(c) != 1:
+                errs.append(f"q{i}: single needs exactly 1 correct")
+            elif k == "multi" and len(c) < 2:
+                errs.append(f"q{i}: multi needs >=2 correct")
+            if any(len(str(x)) > 200 for x in o):
+                errs.append(f"q{i}: option >200 chars")
+        elif k == "tf":
+            if not isinstance(q.get("correct"), bool):
+                errs.append(f"q{i}: tf correct must be true/false")
+        elif k in ("text", "blank"):
+            a = q.get("answers") or []
+            if not isinstance(a, list) or not a or any(not str(x).strip() for x in a):
+                errs.append(f"q{i}: answers list required")
+            elif any(len(str(x).split()) > 4 for x in a):
+                errs.append(f"q{i}: text/blank answers must be 1-4 words")
+            if k == "blank" and "___" not in pr:
+                errs.append(f"q{i}: blank prompt must contain ___")
+        elif k == "number":
+            if not isinstance(q.get("answer"), (int, float)) or isinstance(q.get("answer"), bool):
+                errs.append(f"q{i}: number answer must be numeric")
+        elif k == "order":
+            if not 3 <= len(q.get("items") or []) <= 6:
+                errs.append(f"q{i}: order 3-6 items in CORRECT order")
+        elif k == "match":
+            pp = q.get("pairs") or []
+            if not 3 <= len(pp) <= 6 or any(not isinstance(x, list) or len(x) != 2 for x in pp):
+                errs.append(f"q{i}: match 3-6 [left,right] pairs")
+    return errs
+
+
+# === family.py:10929 mutolaa_minutes
+async def mutolaa_minutes(person, a: str, b: str = None) -> int:
+    r = await db.fetchrow("SELECT SUM(minutes) AS s FROM book_session WHERE user_id=? AND day>=? AND day<=?", person, a, b or a)
+    return int((r or {}).get("s") or 0)
+
+
+# === family.py:10685 bq_tries
+async def bq_tries(person, rk) -> list:
+    rows = await db.fetch("SELECT score, total, secs, at FROM book_quiz_try WHERE user_id=? AND book=? ORDER BY id", person, rk)
+    return [{"pct": round(100 * r["score"] / (r["total"] or 1)), "score": r["score"], "total": r["total"], "secs": r["secs"], "at": r["at"]} for r in rows]
+
+
+# === family.py:10506 bq_refresh
+async def bq_refresh():
+    _bqc.clear()
+    for r in await db.fetch("SELECT * FROM book_quiz_custom WHERE status='published' ORDER BY id"):
+        try:
+            qs = json.loads(r["questions"])
+        except ValueError:
+            continue
+        _bqc.append({"book_title": r["book_title"], "book_author": r["author"] or "", "title": f"«{r['book_title']}» bo‘yicha test", "age_from": None,
+                     "questions": qs, "cid": r["id"], "by": r["created_by"]})
+
+
+# === family.py:10490 BQ_CAP
+BQ_CAP = 80            # kuniga kitob testlaridan ko'pi bilan tanga
+_bq: list = []
+
+
+_bqc: list = []          # oila o'zi qo'shgan (e'lon qilingan) testlar — tayyor testlardan keyin
+
+
+# === family.py:10913 day_streak
+def day_streak(days: set) -> tuple:
+    """(hozirgi, eng uzun) ketma-ket kunlar."""
+    d, cur = today(), 0
+    if d_iso(d) not in days:
+        d -= timedelta(days=1)
+    while d_iso(d) in days:
+        cur += 1
+        d -= timedelta(days=1)
+    best, run, last = 0, 0, None
+    for k in sorted(days):
+        dd = d_parse(k)
+        run = run + 1 if last and (dd - last).days == 1 else 1
+        best, last = max(best, run), dd
+    return cur, best
+
+
+# === family.py:10690 bq_who
+def bq_who(uid, v) -> int:
+    """Kimning natijasi: o'zi, turmush o'rtog'i yoki (Menejer) er-xotindan biri."""
+    if v in (None, "", "me"):
+        return uid
+    p = _person(uid, v)
+    if p != uid and not can_meet(uid, p):
+        raise FamError("Bu natijani ko‘ra olmaysiz.", 403)
+    return p
+
+
+# === family.py:10607 bq_public
+def bq_public(qz: dict, seed: int) -> list:
+    """Javoblarsiz savollar. order/match variantlari aralashtiriladi (har urinishda bir xil — seed bo'yicha)."""
+    import random
+    rnd = random.Random(seed)
+    out = []
+    for i, q in enumerate(qz["questions"]):
+        x = {"i": i, "kind": q["kind"], "prompt": q["prompt"]}
+        if q["kind"] in ("single", "multi"):
+            x["options"] = q["options"]
+        elif q["kind"] == "order":
+            ids = list(range(len(q["items"])))
+            while len(ids) > 1 and ids == sorted(ids):
+                rnd.shuffle(ids)
+            x["items"] = [{"id": j, "t": q["items"][j]} for j in ids]
+        elif q["kind"] == "match":
+            r = list(range(len(q["pairs"])))
+            while len(r) > 1 and r == sorted(r):
+                rnd.shuffle(r)
+            x["left"] = [p[0] for p in q["pairs"]]
+            x["right"] = [{"id": j, "t": q["pairs"][j][1]} for j in r]
+        out.append(x)
+    return out
+
+
+# === family.py:10803 bq_json
+def bq_json(txt: str):
+    t = txt.strip()
+    t = re.sub(r"^```(?:json)?\s*|\s*```$", "", t)
+    i, j = t.find("{"), t.rfind("}")
+    if i < 0 or j < i:
+        raise ValueError("JSON topilmadi")
+    return json.loads(t[i:j + 1])
+
+
+# === family.py:10961 bq_index
+def bq_index(title) -> int:
+    k = bq_key(title)
+    for i, qz in enumerate(bq_load()):
+        kk = bq_key(qz["book_title"])
+        if kk == k or (len(k) > 5 and (k in kk or kk in k)):
+            return i
+    return None
+
+
+# === family.py:10529 bq_err_uz
+def bq_err_uz(e: str) -> str:
+    m = re.match(r"q(\d+): (.+)", e)
+    if m:
+        k = m.group(2)
+        return f"{m.group(1)}-savol: " + next((v for kk, v in BQ_ERR_UZ.items() if k.startswith(kk)), k)
+    return "Savollar soni 1–60 bo‘lsin" if "1–60" in e else e
+
+
+# === family.py:10637 bq_check
+def bq_check(q: dict, a) -> bool:
+    k = q["kind"]
+    try:
+        if k == "single":
+            return int(a) == q["correct"][0]
+        if k == "multi":
+            return sorted(int(x) for x in (a or [])) == sorted(q["correct"])
+        if k == "tf":
+            return bool(a) == bool(q["correct"]) and a is not None
+        if k in ("blank", "text"):
+            return bool(str(a or "").strip()) and bq_norm(a) in {bq_norm(x) for x in q["answers"]}
+        if k == "number":
+            return float(str(a).replace(",", ".").replace(" ", "")) == float(q["answer"])
+        if k == "order":
+            return [int(x) for x in a] == list(range(len(q["items"])))
+        if k == "match":
+            return [int(x) for x in a] == list(range(len(q["pairs"])))
+    except (TypeError, ValueError):
+        return False
+    return False
+
+
+# === family.py:10659 bq_answer
+def bq_answer(q: dict):
+    """To'g'ri javobni ko'rsatish uchun matn."""
+    k = q["kind"]
+    if k == "single":
+        return q["options"][q["correct"][0]]
+    if k == "multi":
+        return ", ".join(q["options"][i] for i in q["correct"])
+    if k == "tf":
+        return "To‘g‘ri" if q["correct"] else "Noto‘g‘ri"
+    if k in ("blank", "text"):
+        return q["answers"][0]
+    if k == "number":
+        return str(q["answer"])
+    if k == "order":
+        return " → ".join(q["items"])
+    if k == "match":
+        return "; ".join(f"{a} — {b}" for a, b in q["pairs"])
+    return ""
+
+
+# === family.py:10785 BQ_GEN_SYS
+BQ_GEN_SYS = """You write book quizzes for an Uzbek family reading app. Output ONLY a JSON object, no prose, no code fences:
+{"book_title": "...", "book_author": "...", "questions": [ ... exactly 20 ... ]}
+Use ONLY facts stated in the provided text (konspekt or excerpt). Never invent facts. If unsure about a fact, ask about another one.
+Exactly 20 questions with this mix: single 8, multi 3, tf 3 (at least 1 false statement), blank 2, text 1, number 1 (only if the text gives an exact number; otherwise one more single), order 1, match 1.
+Formats:
+{"kind":"single","prompt":"…?","options":["A","B","C","D"],"correct":[1]}
+{"kind":"multi","prompt":"…","options":["…","…","…","…"],"correct":[0,2]}   (2–3 correct of 4–5)
+{"kind":"tf","prompt":"Statement.","correct":true}
+{"kind":"blank","prompt":"… ___ …","answers":["1–3 words","alternative spelling"]}
+{"kind":"text","prompt":"…?","answers":["1–3 words"]}
+{"kind":"number","prompt":"…?","answer":2}
+{"kind":"order","prompt":"Voqealarni to‘g‘ri tartibda joylang","items":["first","second","third","fourth"]}   (items in the CORRECT order)
+{"kind":"match","prompt":"Juftlang","pairs":[["left","right"],["…","…"],["…","…"]]}   (3–5 pairs)
+correct = option indexes from 0. Option ≤ 200 chars, pair part ≤ 120, prompt ≤ 500.
+Language: Uzbek Latin with correct spelling — use ‘ (U+2018) for o‘ g‘ and ’ (U+2019) for the tutuq belgisi (ma’no). Short clear questions; plausible but clearly wrong distractors;
+cover the beginning, middle and end of the text and include some meaning/lesson questions whose answer is still unambiguous."""
+
+
+# === family.py:10778 BQ_GEN_DAY
+BQ_GEN_DAY = 10          # oilaga kuniga ko'pi bilan SI test
+
+
+
+
+@api
+async def f_spirit(request, body):
+    """📚 Kitoblar sahifasi uchun (oila botidagi «Ruhiyat»ning faqat kitob qismi): ?user= — boshqa a'zoniki (faqat ko'rish)."""
+    uid = request["uid"]
+    person = _person(uid, request.query.get("user"))
+    t = today()
+    bk = await books_of(person)
+    if person != uid:                                # 🔒 shaxsiy kitoblar boshqalarga ko'rinmaydi
+        bk = {k: [x for x in v if not x.get("private")] for k, v in bk.items()}
+    return {"user": person, "name": member_name(person), "norms": await norms_of(person),
+            "today": {"books": await book_pages_between(person, t, t)}, "books": bk,
+            "can_edit": person == uid, "can_norms": person == uid}
+
+
+async def reading_now(ids) -> dict:
+    """{uid: [o'qilayotgan kitoblar]} — shaxsiylarsiz; har kitob: nom, muallif, bet, foiz, bugun o'qilgani."""
+    ids = list(ids)
+    if not ids:
+        return {}
+    marks = ",".join("?" * len(ids))
+    rows = await db.fetch(f"SELECT * FROM books WHERE status='reading' AND (private IS NULL OR private=0) AND user_id IN ({marks}) ORDER BY id", *ids)
+    t = d_iso(today())
+    base = {}
+    if rows:
+        bm = ",".join("?" * len(rows))
+        for r in await db.fetch(f"SELECT book_id, page FROM book_log WHERE book_id IN ({bm}) AND day < ? ORDER BY day", *[r["id"] for r in rows], t):
+            base[r["book_id"]] = r["page"]
+    out: dict = {}
+    for b in rows:
+        pages, cur = b["pages"] or 0, b["current"] or 0
+        out.setdefault(b["user_id"], []).append({"id": b["id"], "title": b["title"], "author": b["author"] or "", "current": cur, "pages": pages,
+                                                 "pct": round(100 * cur / pages) if pages else None, "fmt": b["fmt"] or "",
+                                                 "today": max(0, cur - base.get(b["id"], b["start_page"] or 0))})
+    return out
+
+
+@api
+async def f_readfeed(request, body):
+    """👥 Kim nima o'qiyapti: o'zingiz + bir-biringizni ko'ra oladigan a'zolar (bloklanganlarsiz); o'qilgan kitoblar soni ham."""
+    uid = request["uid"]
+    ids = [uid] + friends_of(uid)
+    cur = await reading_now(ids)
+    marks = ",".join("?" * len(ids))
+    done = {r["user_id"]: r["n"] for r in await db.fetch(f"SELECT user_id, COUNT(*) AS n FROM books WHERE status='done' AND user_id IN ({marks}) GROUP BY user_id", *ids)}
+    items = []
+    for u in ids:
+        if u != uid and not cur.get(u) and not done.get(u):
+            continue
+        items.append({"id": u, "name": member_name(u), "me": u == uid, "reading": cur.get(u, []), "done": done.get(u, 0), **pres_one(u)})
+    items.sort(key=lambda x: (not x["me"], not x["reading"], -sum(b["today"] for b in x["reading"]), x["name"].lower()))
+    return {"items": items}
+
+
 # @@@ MAIN @@@
 # ---------------------------- 🤖 Bot: /start (taklif havolasi bilan), fon sikli, ishga tushirish ----------------------------
 START_TEXT = ("🎓 <b>English kurs</b> — ingliz tilini noldan IELTS 7.0 gacha o‘rganing!\n\n"
@@ -5696,6 +7306,10 @@ def build_app() -> web.Application:
         await db.connect()
         await load_cache()
         kurs_load()
+        try:
+            await bq_refresh()
+        except Exception:
+            log.exception("Kitob testlari yuklanmadi")
         asyncio.create_task(loop(bot))
         asyncio.create_task(_prewarm())
         asyncio.create_task(_hb_loop(bot))
