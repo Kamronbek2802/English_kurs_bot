@@ -638,7 +638,7 @@ async def fam_gzip_mw(request, handler):
 
 
 # ---------------------------- ⏱ Ilovada o'tgan vaqt: har signalda (≈45 s) oraliq qo'shiladi; bo'limlar kesimida ----------------------------
-TIME_SECTIONS = ("kurs", "lugat", "duel", "friends")
+TIME_SECTIONS = ("kurs", "lugat", "duel", "books", "friends")
 TIME_GAP, TIME_STEP, TIME_FLUSH = 90, 60, 120
 _tlast: dict = {}       # uid -> oxirgi signal (epoch)
 _tacc: dict = {}        # (uid, day, section) -> yozilmagan soniyalar
@@ -3489,7 +3489,8 @@ async def page(request):
 
 
 
-SW_JS = """const C = "kurs-v1";
+SW_JS = """const C = "kurs-v2";
+/* ⚡ Sahifa keshdan darhol ochiladi (sekin internetda ham), fonda yangisi yuklanadi; ETag o'zgarsa — ilovaga «yangilandi» xabari */
 self.addEventListener("install", e => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
 self.addEventListener("fetch", e => {
@@ -3498,8 +3499,20 @@ self.addEventListener("fetch", e => {
   const page = u.origin === location.origin && u.pathname === "/app", tgjs = u.hostname === "telegram.org" && u.pathname.endsWith("telegram-web-app.js");
   if (!page && !tgjs) return;
   const key = page ? "/app" : r.url;
-  e.respondWith(fetch(r).then(res => { if (res.ok || res.type === "opaque") { const c = res.clone(); caches.open(C).then(x => x.put(key, c)); } return res; })
-    .catch(() => caches.match(key).then(m => m || Response.error())));
+  e.respondWith(caches.open(C).then(async cache => {
+    const old = await cache.match(key);
+    const net = fetch(r).then(async res => {
+      if (res.ok || res.type === "opaque") {
+        await cache.put(key, res.clone());
+        if (page && old && res.headers.get("ETag") && old.headers.get("ETag") !== res.headers.get("ETag")) {
+          (await self.clients.matchAll({ type:"window" })).forEach(c => c.postMessage({ t:"upd" }));
+        }
+      }
+      return res;
+    }).catch(() => old || Response.error());
+    if (old) { e.waitUntil(net.catch(() => {})); return old; }
+    return net;
+  }));
 });
 """
 
@@ -6546,11 +6559,15 @@ async def f_bquiz(request, body):
             trs.setdefault(r["book"], []).append(round(100 * r["score"] / (r["total"] or 1)))
         items = []
         for i, qz in enumerate(Q):
+            by = qz.get("by")
+            if qz.get("com") and by and by != uid and not can_meet(uid, by):
+                continue                                   # bloklangan a'zoning testi ko'rinmaydi
             k = bq_key(qz["book_title"])
             st = next((v for kk, v in mine.items() if kk == k or (len(k) > 5 and (k in kk or kk in k))), None)
             r = res.get(bq_rkey(qz))
             items.append({"b": i, "title": qz["book_title"], "author": qz.get("book_author") or "", "n": len(qz["questions"]), "status": st,
-                          "best": r["best"] if r else None, "tries": r["tries"] if r else 0, "hist": trs.get(bq_rkey(qz), []), "cid": qz.get("cid")})
+                          "best": r["best"] if r else None, "tries": r["tries"] if r else 0, "hist": trs.get(bq_rkey(qz), []), "cid": qz.get("cid"),
+                          "com": bool(qz.get("com")), "by_name": member_name(by) if by else "", "mine": by == uid, "can_edit": bool(qz.get("cid")) and (by == uid or can_manage(uid))})
         items.sort(key=lambda x: (0 if x["status"] == "done" else 1 if x["status"] else 2, x["title"]))
         done = [x for x in items if x["best"] is not None]
         drafts = [{"id": r["id"], "title": r["book_title"], "n": len(_rjson(r["questions"], [])), "by": member_name(r["created_by"]) if r["created_by"] else ""}
@@ -6560,7 +6577,8 @@ async def f_bquiz(request, body):
         return {"items": items, "done": len(done), "coins": await coin_balance(uid, ""), "perfect": sum(1 for x in done if x["best"] == x["n"]),
                 "avg": round(100 * sum(x["best"] / x["n"] for x in done) / len(done)) if done else None, "user": person, "me": person == uid,
                 "people": [{"id": x, "name": member_name(x)} for x in people], "drafts": drafts, "ai": bool(ANTHROPIC_KEY), "gen_left": await bq_gen_left(),
-                "rules": "Birinchi urinish: har to‘g‘ri javob — 1 🪙, 18+ to‘g‘ri — +5, hammasi to‘g‘ri — +10. Qayta yechib natijani yaxshilasangiz — har yangi to‘g‘ri javob uchun 1 🪙 (kuniga 80 gacha)."}
+                "rules": "Birinchi urinish: har to‘g‘ri javob — 1 🪙, 18+ to‘g‘ri — +5, hammasi to‘g‘ri — +10. Qayta yechib natijani yaxshilasangiz — har yangi to‘g‘ri javob uchun 1 🪙 (kuniga 80 gacha). O‘zingiz tuzgan testga tanga berilmaydi.",
+                "admin": can_manage(uid)}
     qz = bq_get(body.get("b"))
     ans = body.get("answers") or []
     if not isinstance(ans, list):
@@ -6578,6 +6596,8 @@ async def f_bquiz(request, body):
     key = await coin_any_key(uid)
     got = []
     room = BQ_CAP - await coins_today(uid, key, ("bquiz",))
+    if qz.get("by") == uid:
+        room = 0                                       # o'z testiga tanga yo'q
     awards = []
     if not old:
         awards.append((sc, f"🧠 «{title}»: {sc}/{n} to‘g‘ri"))
@@ -6594,7 +6614,7 @@ async def f_bquiz(request, body):
         if amt > 0:
             room -= await coin(uid, key, "bquiz", None, amt, note, got)
     if awards and room <= 0 and not got:
-        got.append({"amount": 0, "note": f"Bugungi kitob testi tangalari limiti ({BQ_CAP}) to‘ldi"})
+        got.append({"amount": 0, "note": "✍️ O‘zingiz tuzgan test — tanga berilmaydi" if qz.get("by") == uid else f"Bugungi kitob testi tangalari limiti ({BQ_CAP}) to‘ldi"})
     return {"ok": True, "score": sc, "total": n, "best": max(sc, old["best"] if old else 0), "first": not old, "tries": await bq_tries(uid, rk),
             "res": [{"ok": o, "answer": bq_answer(q)} for o, q in zip(oks, qz["questions"])], "coins": await coins_out(uid, key, got)}
 
@@ -6651,7 +6671,7 @@ async def f_bquiz_custom(request, body):
     uid = request["uid"]
     if request.method == "GET":
         r = await db.fetchrow("SELECT * FROM book_quiz_custom WHERE id=?", int(request.query.get("id") or 0))
-        if not r or (r["status"] != "published" and r["created_by"] != uid and not can_manage(uid)):
+        if not r or (r["status"] not in ("published", "community") and r["created_by"] != uid and not can_manage(uid)):
             raise FamError("Test topilmadi.", 404)
         return {"id": r["id"], "title": r["book_title"], "author": r["author"] or "", "status": r["status"], "questions": _rjson(r["questions"], []),
                 "by": member_name(r["created_by"]) if r["created_by"] else ""}
@@ -6667,8 +6687,7 @@ async def f_bquiz_custom(request, body):
         raise FamError("Test topilmadi.", 404)
     if cr and cr["created_by"] != uid and not can_manage(uid):
         raise FamError("Faqat o‘zingiz tuzgan testni o‘zgartirasiz.", 403)
-    if body.get("publish") and not can_manage(uid):
-        raise FamError("Testni hamma uchun admin e’lon qiladi — qoralama saqlandi, adminga ayting.", 403)
+
     if body.get("delete"):
         await db.execute("DELETE FROM book_quiz_custom WHERE id=?", cid)
         await bq_refresh()
@@ -6682,7 +6701,8 @@ async def f_bquiz_custom(request, body):
     errs = bq_check_quiz(qs, False)
     if errs:
         raise FamError("Tuzating: " + "; ".join(bq_err_uz(e) for e in errs[:4]))
-    st = "published" if body.get("publish") else "draft"
+    # e'lon: admin — rasmiy testlar qatoriga; a'zo — «👥 A'zolar testlari» bo'limiga
+    st = ("published" if can_manage(uid) and not body.get("community") else "community") if body.get("publish") else "draft"
     if cid:
         await db.execute("UPDATE book_quiz_custom SET book_title=?, author=?, questions=?, status=?, updated_at=? WHERE id=?",
                          title, str(body.get("author") or "")[:120], json.dumps(qs, ensure_ascii=False), st, at, cid)
@@ -6923,13 +6943,13 @@ async def bq_tries(person, rk) -> list:
 # === family.py:10506 bq_refresh
 async def bq_refresh():
     _bqc.clear()
-    for r in await db.fetch("SELECT * FROM book_quiz_custom WHERE status='published' ORDER BY id"):
+    for r in await db.fetch("SELECT * FROM book_quiz_custom WHERE status IN ('published', 'community') ORDER BY id"):
         try:
             qs = json.loads(r["questions"])
         except ValueError:
             continue
         _bqc.append({"book_title": r["book_title"], "book_author": r["author"] or "", "title": f"«{r['book_title']}» bo‘yicha test", "age_from": None,
-                     "questions": qs, "cid": r["id"], "by": r["created_by"]})
+                     "questions": qs, "cid": r["id"], "by": r["created_by"], "com": r["status"] == "community"})
 
 
 # === family.py:10490 BQ_CAP

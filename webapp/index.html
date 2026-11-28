@@ -1449,6 +1449,11 @@ async function apiCore(path, body){
   return j;
 }
 if (!DEMO && "serviceWorker" in navigator) { try { navigator.serviceWorker.register("/app-sw.js", { scope:"/app" }).catch(() => {}); } catch(e){} }
+/* ⚡ ilova keshdan ochildi, fonda yangi versiya yuklandi — keyingi ochilishda yangisi; xohlasa hozir yangilaydi */
+if (!DEMO && "serviceWorker" in navigator) { try { navigator.serviceWorker.addEventListener("message", ev => { if (ev.data && ev.data.t === "upd") {
+  const b = document.createElement("button"); b.className = "btn"; b.textContent = "🔄 Yangi versiya tayyor — yangilash";
+  b.style.cssText = "position:fixed;left:16px;right:16px;bottom:calc(var(--navh, 74px) + 18px);z-index:70;box-shadow:0 8px 24px rgba(0,0,0,.25)";
+  b.onclick = () => location.reload(); document.body.appendChild(b); setTimeout(() => b.remove(), 15000); } }); } catch(e){} }
 /* 💬 Xabarchalar: ekranning TEPASIDA (Telegram paneli ostida), hamma narsaning ustida — klaviatura, ochiq oyna yoki pastki menyu ostida qolmaydi.
    Bitta joyda navbat: ko'pi bilan 2 tasi ko'rinadi, yangisi pastga qo'shiladi. */
 function toastBox(){ let b = document.getElementById("toasts"); if (!b) { b = document.createElement("div"); b.id = "toasts"; b.setAttribute("role", "status"); b.setAttribute("aria-live", "polite"); document.body.appendChild(b); } return b; }
@@ -1517,10 +1522,11 @@ function drawNav(){
 }
 function header(title, sub){
   return `${DEMO ? `<p class="demo">Namuna rejimi — haqiqiy ma’lumotlar Telegram ichida</p>` : ""}
-    <div class="hdr"><div><h1>${title}</h1>${sub || isMgr() || admMode() ? `<small>${isMgr() ? `<span class="role">Menejer</span> ` : isAdm() ? `<span class="role">⭐ Admin</span> ` : admMode() ? `<span class="role">🛠 Menejer</span> ` : ""}${sub || ""}</small>` : ""}</div>
+    <div class="hdr"><div><h1>${title}</h1>${sub || isMgr() || S.staff ? `<small>${isMgr() ? `<span class="role">Menejer</span> ` : S.staff ? roleBtn() : ""}${sub || ""}</small>` : ""}</div>
       <div style="display:flex;gap:6px;align-items:center">${S.me && !isMgr() && !admMode() ? `<button class="cpill hdc" id="hdCoin" aria-label="Tangalar: ${S.coins ?? 0}">🪙 <b>${S.coins ?? 0}</b></button>` : ""}${S.me && S.me.school_bot ? `<button class="ico" id="schBot" aria-label="Maktab ilovasiga o‘tish" title="Maktab">🏫</button>` : ""}${dual() ? `<button class="ico rolesw" id="roleSw" aria-label="Rolni almashtirish">${isMgr() ? "⭐" : "👤"}</button>` : ""}<button class="ico" id="setBtn" aria-label="Sozlamalar">⚙️</button></div></div>`;
 }
 function bindHeader(){
+  const rt = $("#roleTg"); if (rt) rt.onclick = e => { e.stopPropagation(); setMode(admMode() ? "member" : "admin"); };
   $("#setBtn").onclick = admMode() ? openAdmSettings : openSettings;
   const hc = $("#hdCoin"); if (hc) hc.onclick = e => { e.stopPropagation(); haptic(); kCoins().catch(er => toast(er.message)); };
   const sb = $("#schBot"); if (sb) sb.onclick = () => { haptic(); const u = S.me.school_bot; if (tg && tg.openTelegramLink && !DEMO) tg.openTelegramLink(u); else window.open(u, "_blank"); };
@@ -4143,16 +4149,22 @@ const bqHistTxt = h => { if (!h || !h.length) return ""; const rest = h.slice(1)
 function bqView(d){
   if (!d || !d.items.length) return `<div class="empty"><b>Testlar topilmadi</b>Serverda quiz_seed.json fayli yo‘q.</div>`;
   const ST = { done:["📗","o‘qigan"], reading:["📖","o‘qiyapti"], want:["📝","o‘qimoqchi"] };
-  return `<div class="bqtools"><button class="btn" id="bqDuel">⚔️ Duel</button><button class="btn ghost" id="bqGen">🧠 Test yaratish</button><button class="btn ghost" id="bqNew">✍️ Qo‘lda</button></div>
-    ${d.drafts && d.drafts.length ? `<div class="card"><b class="s">📝 Qoralamalar — ko‘rib chiqib e’lon qiling</b>${d.drafts.map(x => `<button class="rowx bqdr" data-bqd="${x.id}"><span>${esc(x.title)} <small class="muted">· ${x.n} savol${x.by ? ` · ${esc(x.by)}` : ""}</small></span><b>✏️</b></button>`).join("")}</div>` : ""}
+  return `<div class="bqtools"><button class="btn" id="bqDuel">⚔️ Duel</button><button class="btn ghost" id="bqGen">🧠 Test yaratish</button><button class="btn ghost" id="bqNew">✍️ Test qo‘shish</button></div>
+    ${d.drafts && d.drafts.length ? `<div class="card"><b class="s">📝 Qoralamalarim — tayyor bo‘lsa e’lon qiling</b>${d.drafts.map(x => `<button class="rowx bqdr" data-bqd="${x.id}"><span>${esc(x.title)} <small class="muted">· ${x.n} savol${x.by ? ` · ${esc(x.by)}` : ""}</small></span><b>✏️</b></button>`).join("")}</div>` : ""}
     <div class="kpis k3"><div class="kpi"><b>${d.done}<small style="font-size:13px;color:var(--ink-3)"> / ${d.items.length}</small></b><span>test yechildi</span></div>
       <div class="kpi"><b>${d.perfect}</b><span>💯 xatosiz</span></div><div class="kpi"><b>${d.avg != null ? d.avg + "%" : "—"}</b><span>o‘rtacha natija</span></div></div>
     ${d.me ? `<div class="bqhint"><span>🪙</span><div>${esc(d.rules)}</div><button class="kcoin" id="bqC">🪙 <b>${d.coins ?? ""}</b></button></div>` : `<p class="note">👁 ${esc((d.people.find(p => p.id === d.user) || {}).name || "")}ning natijalari · urinishlar tarixi uchun testni bosing</p>`}
-    <div class="list">${d.items.map(x => { const p = x.best != null ? Math.round(100 * x.best / x.n) : null;
+    ${(() => { const row = x => { const p = x.best != null ? Math.round(100 * x.best / x.n) : null;
       return `<div class="item bqi"><button class="bqm" data-bq="${x.b}" data-hl="${x.hist.length}"><span class="bqr ${p == null ? "" : p === 100 ? "ok" : p >= 70 ? "mid" : "low"}">${p == null ? "🧠" : x.best === x.n ? "💯" : `${x.best}`}</span>
-        <div class="body"><div class="t">${esc(x.title)}${x.cid ? ` <span class="tag both">✍️ oila testi</span>` : ""}</div><div class="meta">${x.author ? `<span>${esc(x.author)}</span>` : ""}${x.status && ST[x.status] ? `<span class="tag both">${ST[x.status][0]} ${ST[x.status][1]}</span>` : ""}
+        <div class="body"><div class="t">${esc(x.title)}${x.com ? (x.mine ? ` <span class="tag both">✍️ mening testim</span>` : "") : x.cid ? ` <span class="tag both">✍️ admin testi</span>` : ""}</div>${x.com && x.by_name ? `<div class="meta">✍️ tuzgan: ${esc(x.by_name)}</div>` : ""}<div class="meta">${x.author ? `<span>${esc(x.author)}</span>` : ""}${x.status && ST[x.status] ? `<span class="tag both">${ST[x.status][0]} ${ST[x.status][1]}</span>` : ""}
           <span>${x.best != null ? `eng yaxshi: ${x.best}/${x.n}` : `${x.n} savol`}</span></div>${x.hist.length ? `<div class="meta">${bqHistTxt(x.hist)}</div>` : ""}</div></button>
-        ${x.hist.length ? `<button class="bqx" data-bqh="${x.b}" aria-label="Urinishlar tarixi">🕓</button>` : ""}${x.cid && d.me ? `<button class="bqx" data-bqe="${x.cid}" aria-label="Tahrirlash">✏️</button>` : ""}</div>`; }).join("")}</div>
+        ${x.hist.length ? `<button class="bqx" data-bqh="${x.b}" aria-label="Urinishlar tarixi">🕓</button>` : ""}${x.can_edit && d.me ? `<button class="bqx" data-bqe="${x.cid}" aria-label="Tahrirlash">✏️</button>` : ""}</div>`; };
+      const off = d.items.filter(x => !x.com), com = d.items.filter(x => x.com);
+      const sec = S.bqSec === "com" ? "com" : "off";      // 📚 rasmiy | 👥 a'zolar testlari — alohida bo'lim
+      return `<div class="seg" style="margin-top:4px"><button data-bqs="off" aria-pressed="${sec === "off"}">📚 Rasmiy testlar · ${off.length}</button><button data-bqs="com" aria-pressed="${sec === "com"}">👥 A’zolar testlari · ${com.length}</button></div>
+      ${sec === "off" ? `<div class="list">${off.map(row).join("")}</div>`
+        : `<div class="sec2"><b>👥 A’zolar tuzgan testlar</b><button id="bqNew2">✍️ Test qo‘shish</button></div>
+           ${com.length ? `<div class="list">${com.map(row).join("")}</div>` : `<div class="empty"><b>Hali a’zolar testi yo‘q</b>O‘qigan kitobingiz bo‘yicha test tuzing — boshqalar yechadi, natijalar solishtiriladi.</div>`}`}`; })()}
     <p class="note">Birinchi urinish — haqiqiy bilim, u <b>qalin</b> ko‘rsatiladi. Har urinishda variantlarning o‘rni almashadi. Savollar kitob konspektlari asosida tuzilgan.</p>`;
 }
 function bqBind(d){
@@ -4164,6 +4176,8 @@ function bqBind(d){
   const du = $("#bqDuel"); if (du) du.onclick = () => { S.bkDuel = { b:null }; haptic(); render(); window.scrollTo(0, 0); };
   const g = $("#bqGen"); if (g) g.onclick = () => d.ai ? bqGen(d) : toast("🧑‍🏫 SI ustoz tez orada ishga tushadi");
   const n = $("#bqNew"); if (n) n.onclick = () => bqEdit(null);
+  const n2 = $("#bqNew2"); if (n2) n2.onclick = () => bqEdit(null);
+  document.querySelectorAll("[data-bqs]").forEach(b => b.onclick = () => { S.bqSec = b.dataset.bqs; haptic(); render(); });
 }
 async function bqHistSheet(b, user){
   const h = await api(`/fapi/bquiz?b=${b}&hist=1${user ? `&user=${user}` : ""}`);
@@ -4282,7 +4296,7 @@ async function bqEdit(id){
       : k === "number" ? { kind:k, prompt:"", answer:"" } : k === "order" ? { kind:k, prompt:"Voqealarni to‘g‘ri tartibda joylang", items:[] } : k === "match" ? { kind:k, prompt:"Juftlang", pairs:[] } : { kind:k, prompt:"", answers:[] });
     draw(); setTimeout(() => { const c = el.querySelector(`[data-qi="${Q.length - 1}"]`); if (c) c.scrollIntoView({ block:"center", behavior:"smooth" }); }, 50); });
   const save = async pub => { read(); try { const r = await api("/fapi/bquiz/custom", { id:E.id, title:$("#eT").value, author:$("#eA").value, questions:Q, publish:pub });
-      E.id = r.id; MEM.clear(); haptic("medium"); toast(pub ? "✅ Test e’lon qilindi — «Kitob testlari»da" : "💾 Qoralama saqlandi"); if (pub) { closeSheet(); render(); } } catch(e){ toast(e.message); } };
+      E.id = r.id; MEM.clear(); haptic("medium"); toast(pub ? (r.status === "community" ? "✅ E’lon qilindi — «👥 A’zolar testlari» bo‘limida" : "✅ Test e’lon qilindi — «Kitob testlari»da") : "💾 Qoralama saqlandi"); if (pub) { closeSheet(); render(); } } catch(e){ toast(e.message); } };
   $("#eSv").onclick = () => save(false); $("#ePb").onclick = () => save(true);
   const dl = $("#eDl"); if (dl) dl.onclick = async () => { if (!await confirmBox("Test o‘chirilsinmi?")) return; await api("/fapi/bquiz/custom", { id:E.id, delete:true }); MEM.clear(); closeSheet(); render(); };
   el.querySelectorAll("[data-close]").forEach(x => x.onclick = () => { closeSheet(); render(); });
@@ -6255,8 +6269,12 @@ function skinPickBind(el){
 }
 
 /* 🔐 Kirish rejimi (faqat admin/menejer uchun): 👤 A’zo — o‘qish, duel; 🛠 Admin — boshqaruv. Biri ikkinchisida yo‘q. */
+/* 🔁 Sarlavhadagi rejim tugmasi: bir bosishda Admin ⇄ A’zo (oxirgi tanlov shu telefonda eslab qolinadi) */
+const roleBtn = () => `<button class="role" id="roleTg" style="cursor:pointer" aria-label="Rejimni almashtirish">${admMode() ? (S.staff === "admin" ? "⭐ Admin" : "🛠 Menejer") : "👤 A’zo"} ⇄</button> `;
 function setMode(m){
   S.mode = m === "admin" && S.staff ? "admin" : "member";
+  try { localStorage.setItem("kurs_mode", S.mode); } catch(e){}
+  toast(S.mode === "admin" ? `${S.staff === "admin" ? "⭐ Admin" : "🛠 Menejer"} rejimi` : "👤 A’zo rejimi");
   S.tab = S.mode === "admin" ? "panel" : "kurs";
   MEM.clear(); haptic("medium"); render(); window.scrollTo(0, 0);
 }
@@ -8161,7 +8179,8 @@ const presList = () => { const it = PRES.j && PRES.j.items ? Object.entries(PRES
   S.course0 = (S._courses || [])[0] || "";
   /* 🔐 admin/menejer: har kirishda «A’zo» yoki «Admin» rejimini tanlaydi (?mode=admin|member — bot tugmasidan to‘g‘ridan-to‘g‘ri) */
   let qm = null; try { qm = new URLSearchParams(location.search).get("mode"); } catch(e){}
-  S.mode = !S.staff ? "member" : (qm === "admin" || qm === "member") ? qm : await chooseMode();
+  let lm = null; try { lm = localStorage.getItem("kurs_mode"); } catch(e){}
+  S.mode = !S.staff ? "member" : (qm === "admin" || qm === "member") ? qm : lm === "admin" ? "admin" : "member";      // kirishda so‘ralmaydi — sarlavhada ⇄
   if (S.mode === "admin") S.tab = "panel";
   try { const qp = new URLSearchParams(location.search), qt = qp.get("tab"); if (TABS_ALL().some(t => t[0] === qt)) S.tab = qt;
     if (S.tab === "books" && /^(reading|want|done|quiz|ustoz|home|borrowed|buy)$/.test(qp.get("bk") || "")) S.bkTab = qp.get("bk"); } catch(e){}
