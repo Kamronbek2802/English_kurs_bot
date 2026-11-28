@@ -62,6 +62,7 @@ MIGRATE = ()
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS members (user_id BIGINT PRIMARY KEY, name TEXT, emoji TEXT, username TEXT, ref BIGINT, created_at TEXT, blocked INTEGER);
 CREATE TABLE IF NOT EXISTS friends (a BIGINT NOT NULL, b BIGINT NOT NULL, at TEXT, PRIMARY KEY (a, b));
+CREATE TABLE IF NOT EXISTS blocks (a BIGINT NOT NULL, b BIGINT NOT NULL, at TEXT, PRIMARY KEY (a, b));
 CREATE TABLE IF NOT EXISTS sent (key TEXT PRIMARY KEY, day TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS kv (key TEXT PRIMARY KEY, value TEXT);
 CREATE TABLE IF NOT EXISTS app_seen (user_id BIGINT PRIMARY KEY, at TEXT);
@@ -322,17 +323,20 @@ async def kv_set(key, value, quiet=False):
 # ---------------------------- 👥 Foydalanuvchilar: har kim o'zi ro'yxatdan o'tadi; do'stlar — taklif havolasi orqali ----------------------------
 _members: dict = {}      # user_id -> dict (xotirada; ilovaga birinchi kirganda qo'shiladi)
 _friends: dict = {}      # user_id -> set(do'stlar)
+_blocks: dict = {}       # user_id -> set(u bloklaganlar); blok ikki tomonlama ta'sir qiladi
 _sent: set = set()       # yuborilgan eslatma kalitlari
 
 
 async def load_cache():
-    _members.clear(); _friends.clear(); _sent.clear()
+    _members.clear(); _friends.clear(); _blocks.clear(); _sent.clear()
     await seen_load()
     for r in await db.fetch("SELECT * FROM members"):
         _members[r["user_id"]] = r
     for r in await db.fetch("SELECT a, b FROM friends"):
         _friends.setdefault(r["a"], set()).add(r["b"])
         _friends.setdefault(r["b"], set()).add(r["a"])
+    for r in await db.fetch("SELECT a, b FROM blocks"):
+        _blocks.setdefault(r["a"], set()).add(r["b"])
     for r in await db.fetch("SELECT key FROM sent WHERE day >= ?", d_iso(today() - timedelta(days=1))):
         _sent.add(r["key"])
     await db.execute("DELETE FROM sent WHERE day < ?", d_iso(today() - timedelta(days=3)))
@@ -376,9 +380,31 @@ async def friend_del(a, b):
     _friends.get(b, set()).discard(a)
 
 
+def blocked_pair(a, b) -> bool:
+    return b in _blocks.get(a, ()) or a in _blocks.get(b, ())
+
+
+def can_meet(a, b) -> bool:
+    """Ikki a'zo bir-birini ko'radimi (duel, sovg'a, natijalar): ikkalasi ham a'zo va hech biri ikkinchisini bloklamagan."""
+    return a != b and b in _members and not blocked_pair(a, b)
+
+
+async def block_set(a, b, on=True):
+    if on:
+        await db.execute("INSERT INTO blocks(a, b, at) VALUES(?, ?, ?) ON CONFLICT DO NOTHING", a, b, now().strftime("%Y-%m-%d %H:%M"))
+        _blocks.setdefault(a, set()).add(b)
+        if await kv_get(f"kdvs:{a}") == str(b):
+            await kv_set(f"kdvs:{a}", "")
+    else:
+        await db.execute("DELETE FROM blocks WHERE a=? AND b=?", a, b)
+        _blocks.get(a, set()).discard(b)
+
+
 def friends_of(uid) -> list:
-    """Do'stlar — duel, natijalar va sovg'alar shular bilan (oila botidagi «oila a'zolari» o'rnida)."""
-    return sorted(_friends.get(uid, set()), key=lambda x: member_name(x).lower())
+    """Hamma a'zolar (bloklanganlardan tashqari) — duel, natijalar va sovg'alar. Tartib: hozir ilovada → do'stlar → oxirgi kirganlar."""
+    fr, pc = _friends.get(uid, set()), _pclock()
+    return sorted((x for x in _members if can_meet(uid, x)),
+                  key=lambda x: (pc - _seen.get(x, 0) > PRES_ON, x not in fr, -_seen.get(x, 0), member_name(x).lower()))
 
 
 def member_name(uid) -> str:
@@ -2586,7 +2612,7 @@ async def duel_points(uid, key, a: date, b: date) -> dict:
 async def kurs_duel(uid, key):
     sp = None                     # haftalik raqib: kursga yozilgan birinchi do'st (tanlangan bo'lsa — o'sha)
     pick = _pint(await kv_get(f"kdvs:{uid}"), "raqib", 0, 10**15)
-    for x in ([pick] if pick in _friends.get(uid, set()) else []) + friends_of(uid)[:30]:
+    for x in ([pick] if can_meet(uid, pick) else []) + friends_of(uid)[:30]:
         if await kurs_enr(x, key):
             sp = x
             break
@@ -3255,8 +3281,8 @@ async def coin_extra_post(request, uid, body, bal):
         to = int(x.get("to") or 0)
         amt = _pint(x.get("amount"), "Tanga", 1, 100000)
         note = str(x.get("note") or "").strip()[:80]
-        if to == uid or to not in _friends.get(uid, set()):
-            raise FamError("Tangani faqat do‘stingizga sovg‘a qilish mumkin.")
+        if not can_meet(uid, to):
+            raise FamError("Bu odamga tanga sovg‘a qilib bo‘lmaydi.")
         left = (await coin_extra_get(uid))["gift_left"]
         if amt > left:
             raise FamError(f"Bugun yana {left} 🪙 gacha sovg‘a qilish mumkin.")
@@ -3444,17 +3470,29 @@ async def f_admin(request, body):
 
 @api
 async def f_friends(request, body):
-    """👥 Do'stlar: GET — ro'yxat va taklif havolasi; POST {del: id} — o'chirish; {vs: id} — haftalik raqib."""
+    """👥 A'zolar: GET — hamma (bloklanganlarsiz) va taklif havolasi; POST {block: id} / {unblock: id}; {del: id} — do'stlikdan chiqarish;
+    {vs: id} — haftalik raqib."""
     uid = request["uid"]
     if request.method == "POST":
         if body.get("del"):
             await friend_del(uid, int(body["del"]))
+        if body.get("block"):
+            b = int(body["block"])
+            if b == uid or b not in _members:
+                raise FamError("Bunday a’zo yo‘q.")
+            await block_set(uid, b, True)
+        if body.get("unblock"):
+            await block_set(uid, int(body["unblock"]), False)
         if "vs" in body:
             v = int(body.get("vs") or 0)
-            if v and v not in _friends.get(uid, set()):
-                raise FamError("Bu odam do‘stlaringiz ro‘yxatida yo‘q.")
+            if v and not can_meet(uid, v):
+                raise FamError("Bu odamni raqib qilib bo‘lmaydi.")
             await kv_set(f"kdvs:{uid}", str(v or ""))
-    return {"items": [{"id": f, "name": member_name(f), **pres_one(f)} for f in friends_of(uid)], "invite": invite_link(uid),
+    fr = _friends.get(uid, set())
+    mine = sorted(_blocks.get(uid, set()) & set(_members), key=lambda x: member_name(x).lower())
+    return {"items": [{"id": f, "name": member_name(f), "emoji": (_members.get(f) or {}).get("emoji") or "", "friend": f in fr, **pres_one(f)}
+                      for f in friends_of(uid)],
+            "blocked": [{"id": b, "name": member_name(b)} for b in mine], "invite": invite_link(uid),
             "vs": _pint(await kv_get(f"kdvs:{uid}"), "raqib", 0, 10**15)}
 
 
@@ -5199,7 +5237,8 @@ async def duel_api(request, body, uid, sp, key, like, make_qs, title="", cfg=Non
                          "op": sc.get(str(oth), 0), "op_id": oth, "op_name": member_name(oth), "at": r["created"][:10], "book": duel_book(r),
                          "label": cf.get("label") or "", "req": cf.get("req")})
         return {"now": t, "open": open_, "hist": hist, "week": await duel_week(uid, like), "op_name": member_name(sp), "vs": sp,
-                "people": [{"id": x, "name": member_name(x)} for x in friends_of(uid)], "invite": invite_link(uid)}
+                "people": [{"id": x, "name": member_name(x), "on": pres_one(x)["on"]}
+                           for x in dict.fromkeys(([sp] if sp else []) + friends_of(uid)[:15])], "invite": invite_link(uid)}
     act = str(body.get("action") or "")
     if act == "invite":
         mode = str(body.get("mode") or "ball")
