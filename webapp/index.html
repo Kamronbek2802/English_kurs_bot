@@ -269,6 +269,11 @@ html.fs #splash{padding-top:calc(var(--tg-safe-area-inset-top, 0px) + var(--tg-c
 .pager button:disabled{opacity:.35}
 .pager span{color:var(--ink-3);padding:0 2px}
 .list > .item{content-visibility:auto;contain-intrinsic-size:auto 66px}
+.mgsec + .mgsec,.mgsec + .item{border-top:1px solid var(--line)}
+.mgsec > summary{display:flex;gap:11px;align-items:center;padding:13px 12px;cursor:pointer;list-style:none}.mgsec > summary::-webkit-details-marker{display:none}
+.mgsec > summary b{flex:1;font-weight:600}.mgsec > summary i{font-style:normal;opacity:.5;transition:transform .15s}.mgsec[open] > summary i{transform:rotate(90deg)}
+.mgsec > .in{padding:0 12px 12px}
+[data-psec][hidden],#pMenu[hidden],#pBack[hidden]{display:none}
 a.btn{text-decoration:none;display:flex;align-items:center;justify-content:center}
 .stars{display:flex;gap:4px;font-size:28px;color:#E3A008}.stars button{color:inherit;line-height:1}.strs{color:var(--star);font-size:12px;letter-spacing:-1px}
 .quote{position:relative;background:var(--sheet);border:1px solid var(--line);border-left:3px solid var(--both);border-radius:10px;padding:8px 30px 8px 10px;font-size:13.5px;margin-bottom:6px;font-style:italic}
@@ -1376,7 +1381,7 @@ const TABS_ = () => {
 function drawNav(){
   if (!TABS_().some(t => t[0] === S.tab)) S.tab = TABS_()[0][0];
   $("#nav").innerHTML = TABS_().map(([k, i, l]) => `<button data-t="${k}" ${S.tab === k ? 'aria-current="page"' : ""}><i>${i}</i>${l}</button>`).join("");
-  $("#nav").querySelectorAll("[data-t]").forEach(b => b.onclick = () => { if (S.tab === b.dataset.t) { MEM.clear(); if (["kurs", "lugat", "duel"].includes(b.dataset.t)) { S.kDay = null; S.kMock = null; S.kPart = null; S.kView = null; S.kDuelM = null; } if (b.dataset.t === "books") { S.bkTab = null; S.bkBook = null; S.bkRead = null; S.bkDuel = null; } if (b.dataset.t === "spirit") { S.spView = null; S.spSub = "main"; } if (b.dataset.t === "goals") S.goSub = "home"; if (b.dataset.t === "money") { S.mFull = 0; S.mDay = null; } } if (S.tab !== b.dataset.t) { S.kDay = null; S.kMock = null; S.kPart = null; S.kView = null; S.kDuelM = null; } S.tab = b.dataset.t; haptic(); render(); window.scrollTo(0, 0); });
+  $("#nav").querySelectorAll("[data-t]").forEach(b => b.onclick = () => { S.pSec = null; if (S.tab === b.dataset.t) { MEM.clear(); if (["kurs", "lugat", "duel"].includes(b.dataset.t)) { S.kDay = null; S.kMock = null; S.kPart = null; S.kView = null; S.kDuelM = null; } if (b.dataset.t === "books") { S.bkTab = null; S.bkBook = null; S.bkRead = null; S.bkDuel = null; } if (b.dataset.t === "spirit") { S.spView = null; S.spSub = "main"; } if (b.dataset.t === "goals") S.goSub = "home"; if (b.dataset.t === "money") { S.mFull = 0; S.mDay = null; } } if (S.tab !== b.dataset.t) { S.kDay = null; S.kMock = null; S.kPart = null; S.kView = null; S.kDuelM = null; } S.tab = b.dataset.t; haptic(); render(); window.scrollTo(0, 0); });
 }
 function header(title, sub){
   return `${DEMO ? `<p class="demo">Namuna rejimi — haqiqiy ma’lumotlar Telegram ichida</p>` : ""}
@@ -4995,33 +5000,43 @@ function openBkChan(c, post){
   on("#bcGo", () => { const t = window.Telegram && Telegram.WebApp; t && t.openTelegramLink ? t.openTelegramLink(c.link) : window.open(c.link); });
   on("#bcOff", async () => { if (!await confirmBox("Kanal uzilsinmi? Undagi fayl qoladi, lekin yangilanmaydi.")) return; try { await post({ chan_off:true }, "Kanal uzildi"); closeSheet(); renderPanel(); } catch(e){} });
 }
-/* 📊 Panel (admin rejimi): statistika, e’lon, yangi a’zo xabari; admin uchun — video/audio va tanga sozlamalari */
+/* 📊 Panel (admin rejimi; har mazmun — alohida bo‘lim, bitta tugma): statistika, e’lon, yangi a’zo xabari; admin uchun — video/audio va tanga sozlamalari */
 async function renderPanel(){
   const d = await api("/fapi/manage"), adm = d.me === "admin";
   if (!S.kc) S.kc = (S.me.kurs && S.me.kurs.key) || S.course0 || "";
+  const on = d.items.filter(x => x.on).length, ch = d.chan;
+  const PS = [["stat", "📊", "Statistika", `${d.items.length} a’zo · ${on} ta hozir ilovada`], ["xabar", "📣", "Xabarlar", "E’lon, yangi a’zo xabari, hafta natijalari"],
+    ["zaxira", "🗄", "Zaxira nusxa", ch && ch.err ? `<b style="color:var(--bad)">⚠️ kanal yangilanmayapti</b>` : `Kunlik nusxa${ch ? ` · kanal ${ch.on ? "ulangan" : "ulanmagan"}` : ""}`],
+    ["kitob", "📚", "Kitoblar", adm ? "Ustoz tavsiyasi, a’zolar testlari" : "A’zolar testlari nazorati"], ["fb", "💬", "Murojaatlar", `<span id="pFbN">Taklif va shikoyatlar</span>`],
+    ...(adm ? [["kontent", "⚙️", "Kontent va sozlamalar", "Video va audio, tangalar"]] : []), ["buyruq", "🤖", "Botdagi buyruqlar", "Bot chatida yoziladigan buyruqlar"]];
   $("#app").innerHTML = header("Panel", adm ? "Admin boshqaruvi" : "Menejer boshqaruvi") + `
-    <div class="card" id="mgStat" style="padding:8px 12px"><p class="note">Yuklanmoqda…</p></div>
-    <h2>📣 Xabarlar</h2>
+    <div class="list" id="pMenu">${PS.map(([k, ic, t, m]) => `<button class="item" ${k === "fb" ? `id="pFb"` : `data-ps="${k}"`} style="width:100%;text-align:left"><span style="font-size:22px;width:30px;text-align:center">${ic}</span><div class="body"><div class="t">${t}</div><div class="meta">${m}</div></div><span class="muted">›</span></button>`).join("")}</div>
+    <button class="btn ghost sm" id="pBack" hidden>‹ Panel</button>
+    <section data-psec="stat" hidden><h2>📊 Statistika</h2><div class="card" id="mgStat" style="padding:8px 12px"><p class="note">Yuklanmoqda…</p></div></section>
+    <section data-psec="xabar" hidden><h2>📣 Xabarlar</h2>
     <div class="list">
       <button class="item" id="pWk" style="width:100%;text-align:left"><span style="font-size:22px">📲</span><div class="body"><div class="t">Hafta natijalari — hikoya</div><div class="meta">Eng faol 10 a’zo rasmi; yashirilganlar kirmaydi</div></div><span class="muted">›</span></button>
       <button class="item" id="mgCast" style="width:100%;text-align:left" ${d.busy ? "disabled" : ""}><span style="font-size:22px">📣</span><div class="body"><div class="t">${d.busy ? "E’lon yuborilmoqda…" : "Hammaga e’lon"}</div><div class="meta">Botdagi barcha a’zolarga xabar</div></div><span class="muted">›</span></button>
       <button class="item" id="mgNt" style="width:100%;text-align:left"><span style="font-size:22px">${d.notify ? "🔔" : "🔕"}</span><div class="body"><div class="t">Yangi a’zo xabari: ${d.notify ? "yoqilgan" : "o‘chiq"}</div><div class="meta">Kimdir botga qo‘shilsa, sizga xabar keladi</div></div><span class="muted">${d.notify ? "O‘chirish" : "Yoqish"}</span></button></div>
-    <h2>🗄 Zaxira nusxa</h2><div class="list">
+    </section><section data-psec="zaxira" hidden><h2>🗄 Zaxira nusxa</h2><div class="list">
       <button class="item" id="pBk" style="width:100%;text-align:left"><span style="font-size:22px">${d.backup ? "🗄" : "🔕"}</span><div class="body"><div class="t">Har kuni ${esc(d.backup_at || "03:00")} da: ${d.backup ? "yoqilgan" : "o‘chiq"}</div>
         <div class="meta">Dushanba — haftalik, oyning 1-kuni — oylik deb belgilanadi${d.backup_last ? ` · oxirgisi: ${esc(d.backup_last)}` : ""}</div></div><span class="muted">${d.backup ? "O‘chirish" : "Yoqish"}</span></button>
       <button class="item" id="pBkNow" style="width:100%;text-align:left"><span style="font-size:22px">📥</span><div class="body"><div class="t">Hozir zaxira olish</div><div class="meta">Bazaning to‘liq nusxasi Telegram’ga fayl bo‘lib keladi (botda: /zaxira)</div></div><span class="muted">›</span></button>
       ${d.chan ? `<button class="item" id="pBkCh" style="width:100%;text-align:left"><span style="font-size:22px">📡</span><div class="body"><div class="t">Zaxira kanali: ${d.chan.on ? esc(d.chan.title) : "ulanmagan"}</div>
         <div class="meta">${!d.chan.on ? "Shaxsiy kanaldagi nusxa har soatda yangilanib turadi" : d.chan.err ? `<b style="color:var(--bad)">⚠️ yangilanmayapti</b> · oxirgisi: ${esc(d.chan.at || "—")}` : `Har soatda yangilanadi · oxirgisi: ${esc(d.chan.at || "—")}`}</div></div><span class="muted">›</span></button>` : ""}</div>
-    <h2>📚 Kitoblar</h2><div class="list">
+    </section><section data-psec="kitob" hidden><h2>📚 Kitoblar</h2><div class="list">
       ${adm ? `<button class="item" id="pUst" style="width:100%;text-align:left"><span style="font-size:22px">🎓</span><div class="body"><div class="t">Ustoz tavsiyasi</div><div class="meta">Hamma uchun umumiy ro‘yxat — faqat admin to‘ldiradi</div></div><span class="muted">›</span></button>` : ""}
       <button class="item" id="pBq" style="width:100%;text-align:left"><span style="font-size:22px">🧠</span><div class="body"><div class="t">A’zolar testlari nazorati</div><div class="meta">Noto‘g‘ri testni o‘chirish${adm ? ", yaxshisini rasmiy qilish" : ""}</div></div><span class="muted">›</span></button></div>
-    <h2>💬 Murojaatlar</h2><div class="list">
-      <button class="item" id="pFb" style="width:100%;text-align:left"><span style="font-size:22px">💬</span><div class="body"><div class="t">Taklif va shikoyatlar</div><div class="meta" id="pFbN">A’zolar yozgan murojaatlar</div></div><span class="muted">›</span></button></div>
-    ${adm ? `<h2>⚙️ Kontent va sozlamalar</h2><div class="list">
+    </section>
+    ${adm ? `<section data-psec="kontent" hidden><h2>⚙️ Kontent va sozlamalar</h2><div class="list">
       <button class="item" id="pVid" style="width:100%;text-align:left"><span style="font-size:22px">🎬</span><div class="body"><div class="t">Video darslar va audio</div><div class="meta">Kanal postlari, havolalar, audio fayllar holati</div></div><span class="muted">›</span></button>
-      <button class="item" id="pCoin" style="width:100%;text-align:left"><span style="font-size:22px">🪙</span><div class="body"><div class="t">Tanga sozlamalari</div><div class="meta">Bo‘limlar bo‘yicha tanga miqdori</div></div><span class="muted">›</span></button></div>` : ""}
-    <div class="card" style="margin-top:10px"><b>🤖 Botdagi buyruqlar</b><p class="note" style="margin-top:4px">/stat — qisqa statistika · /menejer — shu panelni ochish · /zaxira — zaxira nusxa${adm ? " · /skan — kanaldagi eski video va audiolarni ulash" : ""}</p></div>`;
+      <button class="item" id="pCoin" style="width:100%;text-align:left"><span style="font-size:22px">🪙</span><div class="body"><div class="t">Tanga sozlamalari</div><div class="meta">Bo‘limlar bo‘yicha tanga miqdori</div></div><span class="muted">›</span></button></div></section>` : ""}
+    <section data-psec="buyruq" hidden><h2>🤖 Botdagi buyruqlar</h2><div class="list">${[["/stat", "Qisqa statistika"], ["/menejer", "Shu panelni ochish"], ["/zaxira", "Zaxira nusxani hozir olish"], ...(adm ? [["/skan", "Kanaldagi eski video va audiolarni ulash"]] : [])].map(([c, t]) => `<div class="item"><div class="body"><div class="t">${c}</div><div class="meta">${t}</div></div></div>`).join("")}</div></section>`;
   bindHeader();
+  const pShow = k => { S.pSec = k || null; $("#pMenu").hidden = !!k; $("#pBack").hidden = !k; document.querySelectorAll("[data-psec]").forEach(x => x.hidden = x.dataset.psec !== k); };
+  pShow(document.querySelector(`[data-psec="${S.pSec}"]`) ? S.pSec : null);
+  document.querySelectorAll("[data-ps]").forEach(b => b.onclick = () => { haptic(); pShow(b.dataset.ps); window.scrollTo(0, 0); });
+  $("#pBack").onclick = () => { haptic(); pShow(null); };
   adminBox($("#mgStat"));
   const post = async (b, ok) => { try { const r = await api("/fapi/manage", b); MEM.clear(); if (ok) toast(ok); haptic(); return r; } catch(e){ toast(e.message); throw e; } };
   $("#mgNt").onclick = async () => { try { await post({ notify:!d.notify }, d.notify ? "🔕 O‘chirildi" : "🔔 Yoqildi"); renderPanel(); } catch(e){} };
@@ -5138,14 +5153,16 @@ async function renderManage(){
   const slp = x => x.act && (x.act.lv === "sleep" || x.act.lv === "off") && !x.banned && !x.role;
   cnt.hid = it.filter(x => x.hidden).length; cnt.sleep = it.filter(slp).length; cnt.act = it.filter(x => !x.banned).length;
   const flt = x => F === "on" ? x.on : F === "new" ? (x.joined || "").slice(0, 10) === S.today : F === "kurs" ? x.enrolled : F === "ban" ? x.banned : F === "hid" ? x.hidden : F === "sleep" ? slp(x) : F === "act" ? !x.banned : true;
-  const actLine = x => x.act ? `<div class="meta">${ACT[x.act.lv]} · 7 kun: ${x.act.m7} daq · ${x.act.l7} dars · ${x.act.d7} duel · ⭐ ${x.lvl}</div>` : "";
+  // ro‘yxatda — bitta qisqa qator; qolgani a’zo bosilganda oynada
+  const short = x => { const a = String(x.at || "").replace("T", " "), dt = a.slice(0, 10), w = !a ? "" : dt === S.today ? "bugun " + a.slice(11, 16) : dt.slice(8, 10) + "." + dt.slice(5, 7) + "." + dt.slice(0, 4);
+    const k = x.enrolled ? `🎓 ${x.day ? x.day + "-kun" : "kursda"}` : "";
+    return [x.on ? `<b style="color:#1a9d5a">hozir ilovada</b>` : w || "ilovaga kirmagan", F === "act" && x.act ? `7 kun: ${x.act.m7} daq` : k].filter(Boolean).join(" · "); };
   const roleTag = r => r === "admin" ? ` <span class="tag both">⭐ admin</span>` : r === "manager" ? ` <span class="tag both">🛠 menejer</span>` : "";
   const seen = x => x.on ? `<b style="color:#1a9d5a">🟢 hozir ilovada</b>` : x.at ? "oxirgi: " + esc(String(x.at).replace("T", " ")) : "ilovaga kirmagan";
   const row = x => `<button class="item" data-mg="${x.id}" data-mgq="${esc((x.name + " " + x.username).toLowerCase())}" style="width:100%;text-align:left${x.banned ? ";opacity:.55" : ""}">
       <span style="font-size:22px">${x.banned ? "🚫" : x.on ? "🟢" : "👤"}</span>
       <div class="body"><div class="t">${esc(x.name)}${roleTag(x.role)}${x.hidden ? ` <span class="tag both">🙈 yashirilgan</span>` : ""}</div>
-        <div class="meta">${x.username ? "@" + esc(x.username) + " · " : ""}qo‘shildi ${esc((x.joined || "").slice(0, 10))}${x.ref ? " · " + esc(x.ref) + " taklifi" : ""}</div>
-        <div class="meta">${seen(x)} · ${x.enrolled ? `🎓 kurs${x.day ? `: ${x.day}-kun` : ""}` : "kursga yozilmagan"}</div>${actLine(x)}</div><span class="muted">›</span></button>`;
+        <div class="meta" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${short(x)}</div></div>${x.act && !x.banned ? `<span style="font-size:17px">${ACT[x.act.lv].split(" ")[0]}</span>` : ""}<span class="muted">›</span></button>`;
   $("#app").innerHTML = header("A’zolar", `${it.length} o‘quvchi · 🟢 ${cnt.on} ta ilovada`) + `
     <div class="chips">${[["all", "Hammasi"], ["act", "📈 Faollik bo‘yicha"], ["on", "🟢 Ilovada"], ["sleep", "😴 Nofaol"], ["new", "🆕 Bugun"], ["kurs", "🎓 Kursda"], ["hid", "🙈 Yashirilgan"], ["ban", "🚫 Bloklangan / chiqarilgan"]].map(([k, t]) =>
       `<button data-mgf="${k}" aria-pressed="${F === k}">${t} · ${cnt[k]}</button>`).join("")}</div>
@@ -5153,7 +5170,7 @@ async function renderManage(){
     ${F === "sleep" && cnt.sleep ? `<div class="card" style="margin-bottom:10px"><b>🚪 Nofaollarni chiqarish</b><p class="note" style="margin:4px 0 8px">Belgilangan kundan beri ilovaga kirmaganlar guruhdan chiqariladi va ularga bot xabar yuboradi. Keyin «Qaytarish» bilan qaytarsa bo‘ladi.</p>
       <div style="display:flex;gap:6px">${[14, 30, 60].map(n => `<button class="btn ghost sm" data-kin="${n}" style="flex:1">${n}+ kun · ${it.filter(x => slp(x) && x.act.days >= n).length}</button>`).join("")}</div></div>` : ""}
     <div class="list" id="mgList">${(F === "act" ? it.filter(flt).sort((a, b) => ((b.act || {}).score || 0) - ((a.act || {}).score || 0)) : it.filter(flt)).map(row).join("") || `<div class="empty"><b>Bu ro‘yxat bo‘sh</b></div>`}</div>
-    <p class="note" style="margin-top:10px">A’zoni bosing: shaxsiy xabar, bloklash${adm ? ", menejer qilish" : ""}. Botda ham: /menejer, /stat.</p>`;
+    <p class="note" style="margin-top:10px">🔥 faol · 🙂 o‘rtacha · 💤 sust · 😴 14+ kun · ⛔ 30+ kun kirmagan.<br>A’zoni bosing: to‘liq ma’lumot, shaxsiy xabar, bloklash${adm ? ", menejer qilish" : ""}. Botda ham: /menejer, /stat.</p>`;
   bindHeader();
   document.querySelectorAll("[data-mgf]").forEach(b => b.onclick = () => { S.mgF = b.dataset.mgf; haptic(); renderManage(); });
   document.querySelectorAll("[data-kin]").forEach(b => b.onclick = async () => { const n = +b.dataset.kin, k = it.filter(x => slp(x) && x.act.days >= n).length;
@@ -5164,23 +5181,22 @@ async function renderManage(){
   document.querySelectorAll("[data-mg]").forEach(b => b.onclick = () => {
     const x = it.find(y => y.id === +b.dataset.mg); if (!x) return;
     const self = x.id === S.me.id, prot = x.role === "admin" || (x.role === "manager" && !adm) || self;
-    sheet(`<h3>${esc(x.name)}${roleTag(x.role)}<button data-close aria-label="Yopish">✕</button></h3>
-      <div class="card" style="padding:8px 12px">
-        <div class="rowx"><span>Telegram</span><b>${x.username ? "@" + esc(x.username) : "—"}</b></div>
-        <div class="rowx"><span>Qo‘shilgan</span><b>${esc(x.joined || "—")}</b></div>
-        <div class="rowx"><span>Taklif qilgan</span><b>${esc(x.ref || "—")}</b></div>
-        <div class="rowx"><span>Faollik</span><b>${seen(x)}</b></div>
-        <div class="rowx"><span>Kurs</span><b>${x.enrolled ? (x.day ? `${x.day}-kun` : "yozilgan") + (x.lesson_at ? ` · ${esc(x.lesson_at)}` : "") : "yozilmagan"}</b></div>
-        ${x.act ? `<div class="rowx"><span>Faollik</span><b>${ACT[x.act.lv]}</b></div><div class="rowx"><span>Oxirgi 7 kun</span><b>${x.act.m7} daq · ${x.act.l7} dars · ${x.act.d7} duel</b></div>` : ""}
-        <div class="rowx"><span>Daraja</span><b>⭐ ${x.lvl}</b></div></div>
-      <button class="btn ghost" id="mgPf" style="width:100%;margin-top:8px">🪪 To‘liq karta</button>
-      ${self ? "" : `<span class="lbl">✉️ Shaxsiy xabar (bot orqali)</span><textarea id="mgMT" rows="3" maxlength="2000" placeholder="Xabar…" style="width:100%"></textarea>
-      <button class="btn" id="mgMS" style="width:100%;margin-top:6px">✉️ Yuborish</button>`}
-      ${x.username ? `<button class="btn ghost" id="mgTg" style="width:100%;margin-top:8px">💬 Telegram’da ochish</button>` : ""}
-      ${adm && !self && x.role !== "admin" && !x.banned ? `<button class="btn ghost" id="mgMg" style="width:100%;margin-top:8px">${x.role === "manager" ? "🛠 Menejerlikdan olish" : "🛠 Menejer qilish"}</button>` : ""}
+    const sec = (ic, t, h) => h.trim() ? `<details class="mgsec" name="mgsec"><summary><span style="font-size:20px;width:28px;text-align:center">${ic}</span><b>${t}</b><i>›</i></summary><div class="in">${h}</div></details>` : "";
+    const R = (a, b) => `<div class="rowx"><span>${a}</span><b>${b}</b></div>`;
+    const ctl = `${adm && !self && x.role !== "admin" && !x.banned ? `<button class="btn ghost" id="mgMg" style="width:100%;margin-top:8px">${x.role === "manager" ? "🛠 Menejerlikdan olish" : "🛠 Menejer qilish"}</button>` : ""}
       ${x.role || x.banned ? "" : `<button class="btn ghost" id="mgHide" style="width:100%;margin-top:8px">${x.hidden ? "👁 Boshqalarga ko‘rsatish" : "🙈 Boshqalardan yashirish"}</button>`}
       ${prot || x.banned ? "" : `<button class="btn ghost" id="mgKick" style="width:100%;margin-top:8px">🚪 Chiqarib yuborish (nofaol)</button>`}
-      ${prot ? "" : `<button class="btn ghost" id="mgBan" style="width:100%;margin-top:8px;color:#d33">${x.kicked ? "✅ Qaytarish" : x.banned ? "✅ Blokdan chiqarish" : "🚫 Botdan bloklash"}</button>`}`, { full:false });
+      ${prot ? "" : `<button class="btn ghost" id="mgBan" style="width:100%;margin-top:8px;color:#d33">${x.kicked ? "✅ Qaytarish" : x.banned ? "✅ Blokdan chiqarish" : "🚫 Botdan bloklash"}</button>`}`;
+    sheet(`<h3>${esc(x.name)}${roleTag(x.role)}<button data-close aria-label="Yopish">✕</button></h3>
+      <p class="note" style="margin:-4px 0 10px">${short(x)}</p>
+      <div class="list">
+      ${sec("👤", "Umumiy ma’lumot", R("Telegram", x.username ? "@" + esc(x.username) : "—") + R("Qo‘shilgan", esc(x.joined || "—")) + R("Taklif qilgan", esc(x.ref || "—")))}
+      ${sec("📈", "Faollik", R("Oxirgi kirish", seen(x).replace("oxirgi: ", "")) + (x.act ? R("Holati", ACT[x.act.lv]) + R("Oxirgi 7 kun", `${x.act.m7} daq · ${x.act.l7} dars · ${x.act.d7} duel`) : ""))}
+      ${sec("🎓", "Kurs va daraja", R("Kurs", x.enrolled ? (x.day ? `${x.day}-kun` : "yozilgan") + (x.lesson_at ? ` · ${esc(x.lesson_at)}` : "") : "yozilmagan") + R("Daraja", `⭐ ${x.lvl}`))}
+      ${sec("✉️", "Xabar yozish", (self ? "" : `<textarea id="mgMT" rows="3" maxlength="2000" placeholder="Bot orqali shaxsiy xabar…" style="width:100%"></textarea>
+        <button class="btn" id="mgMS" style="width:100%;margin-top:6px">✉️ Yuborish</button>`) + (x.username ? `<button class="btn ghost" id="mgTg" style="width:100%;margin-top:8px">💬 Telegram’da ochish</button>` : ""))}
+      ${sec("🛠", "Boshqaruv", ctl)}
+      <button class="item" id="mgPf" style="width:100%;text-align:left"><span style="font-size:20px;width:28px;text-align:center">🪪</span><div class="body"><div class="t">To‘liq karta</div></div><span class="muted">›</span></button></div>`, { full:false });
     $("#mgPf").onclick = () => openProfile(x.id);
     const hd = $("#mgHide"); if (hd) hd.onclick = async () => {
       if (!x.hidden && !await confirmBox(`${x.name} yashirilsinmi? Boshqa a’zolar uni ro‘yxat, reyting, duel va kitoblarda ko‘rmaydi. U o‘qishda davom etadi, lekin duel o‘ynay olmaydi; ochiq duellari bekor bo‘ladi.`)) return;
