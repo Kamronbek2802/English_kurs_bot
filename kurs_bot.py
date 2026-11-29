@@ -5616,6 +5616,11 @@ def can_view(uid, x) -> bool:
     return x == uid or can_meet(uid, x)
 
 
+def can_see_book(uid, b) -> bool:
+    """Kitob (nomi, beti, xulosasi): o'ziniki; boshqaniki — shaxsiy bo'lmasa va bir-birini bloklamagan bo'lsa."""
+    return b["user_id"] == uid or (not b["private"] and can_meet(uid, b["user_id"]))
+
+
 async def audit(*_a, **_k):
     """Oila botidagi o'zgarishlar jurnali bu botda yo'q."""
     return None
@@ -6101,7 +6106,7 @@ def _lib_parse(line: str):
 @api
 async def f_library(request, body):  # oila kutubxonasi — qarindosh-a'zo faqat ko'radi (boshqalarning o'qishi ko'rinmaydi)
     uid = request["uid"]
-    books = [dict(b) for b in await db.fetch("SELECT user_id, title, author, status FROM books")]
+    books = [dict(b) for b in await db.fetch("SELECT user_id, title, author, status, private FROM books") if can_see_book(uid, b)]
     allr = [r for r in await db.fetch("SELECT * FROM library ORDER BY pos, id") if r["list"] == "ustoz" or r["created_by"] == uid]
     home_rows = [r for r in allr if r["list"] == "home"]
     ustoz_rows = [r for r in allr if r["list"] == "ustoz"]
@@ -6150,9 +6155,10 @@ async def f_suggest(request, body):
         cnt[k] = cnt.get(k, 0) + 1
         disp.setdefault(k, v)
     if kind == "author":
-        for r in await db.fetch("SELECT author FROM books WHERE author IS NOT NULL"):
-            add(r["author"])
-        for r in await db.fetch("SELECT author FROM library WHERE author IS NOT NULL"):
+        for r in await db.fetch("SELECT author, user_id, private FROM books WHERE author IS NOT NULL"):
+            if can_see_book(uid, r):
+                add(r["author"])
+        for r in await db.fetch("SELECT author FROM library WHERE author IS NOT NULL AND (list='ustoz' OR created_by=?)", uid):
             add(r["author"])
     elif kind == "place":
         for r in await db.fetch("SELECT place FROM library WHERE place IS NOT NULL AND list=? AND created_by=?", request.query.get("list") or "home", uid):
@@ -6197,7 +6203,9 @@ async def f_library_check(request, body):
         if sc >= 0.72 and kk not in seen:
             seen.add(kk)
             sug.append({"title": r["title"], "author": r["author"] or "", "pages": r["pages"], "src": LIB_LISTS.get(r["list"], r["list"]), "score": sc + (0.01 if r["list"] == "ustoz" else 0)})
-    for b in await db.fetch("SELECT title, author, pages, user_id FROM books"):
+    for b in await db.fetch("SELECT title, author, pages, user_id, private FROM books"):
+        if not can_see_book(uid, b):
+            continue
         kk = book_key(b["title"])
         sc = 1.0 if kk.startswith(k) or k in kk else SequenceMatcher(None, k, kk[:len(k) + 4]).ratio()
         if sc >= 0.72 and kk not in seen:
@@ -6332,7 +6340,7 @@ async def _buy_flags(rows, uid) -> dict:
     """Har bir kitob: uyda bormi (oila kutubxonasi), Ustoz tavsiyasidami, kim o'qigan/o'qiyapti."""
     lib = await db.fetch("SELECT id, list, title, author, place FROM library WHERE list='ustoz' OR created_by=?", uid)
     hix, uix = _SimIndex([x for x in lib if x["list"] == "home"]), _SimIndex([x for x in lib if x["list"] == "ustoz"])
-    bix = _SimIndex(await db.fetch("SELECT user_id, title, author, status FROM books"))
+    bix = _SimIndex([b for b in await db.fetch("SELECT user_id, title, author, status, private FROM books") if can_see_book(uid, b)])
     out = {}
     for r in rows:
         home = hix.first(r["title"], r["author"])
@@ -6481,6 +6489,8 @@ async def f_book_notes(request, body):
     b = await db.fetchrow("SELECT * FROM books WHERE id=?", int(request.query.get("id") or 0))
     if not b:
         raise FamError("Kitob topilmadi.", 404)
+    if not can_see_book(uid, b):
+        raise FamError("Bu kitob sizga ochiq emas.", 403)
     qs = await db.fetch("SELECT id, text, page, created_at FROM book_quotes WHERE book_id=? ORDER BY id", b["id"])
     return {"id": b["id"], "title": b["title"], "author": b["author"] or "", "rating": b["rating"], "summary": b["summary"] or "",
             "quotes": [{"id": q["id"], "text": q["text"], "page": q["page"]} for q in qs], "can_edit": can_edit_person(uid, b["user_id"])}
@@ -6679,12 +6689,14 @@ async def f_bquiz_custom(request, body):
                            "tries": tries.get(f"{r['book_title']} · #{r['id']}", 0)} for r in rows], "admin": adm_on(request, uid)}
     if request.method == "GET":
         r = await db.fetchrow("SELECT * FROM book_quiz_custom WHERE id=?", int(request.query.get("id") or 0))
-        if not r or (r["status"] not in ("published", "community") and r["created_by"] != uid and not staff_on(request, uid)):
+        if not r or (r["created_by"] != uid and not staff_on(request, uid)):
             raise FamError("Test topilmadi.", 404)
         return {"id": r["id"], "title": r["book_title"], "author": r["author"] or "", "status": r["status"], "questions": _rjson(r["questions"], []),
                 "by": member_name(r["created_by"]) if r["created_by"] else ""}
     at = now().isoformat(timespec="seconds")
     if body.get("copy_b") is not None:
+        if not staff_on(request, uid):
+            raise FamError("Tayyor testdan nusxani admin yoki menejer oladi (Admin rejimida).", 403)
         qz = bq_get(body["copy_b"])
         cid = await db.insert("INSERT INTO book_quiz_custom(book_title, author, created_by, questions, status, created_at, updated_at) VALUES(?, ?, ?, ?, 'draft', ?, ?) RETURNING id",
                               qz["book_title"], qz.get("book_author") or "", uid, json.dumps(qz["questions"], ensure_ascii=False), at, at)
@@ -6764,7 +6776,7 @@ async def f_bookpage(request, body):
     b = await db.fetchrow("SELECT * FROM books WHERE id=?", int(request.query.get("id") or 0))
     if not b:
         raise FamError("Kitob topilmadi.", 404)
-    if b["user_id"] != uid and (b["private"] or not can_meet(uid, b["user_id"])):
+    if not can_see_book(uid, b):
         raise FamError("Bu kitob sizga ochiq emas.", 403)
     daily = await book_daily_one(b["id"])
     t = today()
@@ -7286,7 +7298,7 @@ async def duel_rec(pid, viewer=None) -> dict:
 async def f_profile(request, body):
     """🪪 A'zo kartasi (hammaga ko'rinadi, bloklanganlardan tashqari): daraja, IELTS ball, kurs, duel, so'zlar, kitoblar."""
     uid = request["uid"]
-    pid = _person(uid, request.query.get("id"))
+    pid = _pint(request.query.get("id"), "A’zo", 1, 10 ** 15, uid) if staff_on(request, uid) else _person(uid, request.query.get("id"))
     m = _members.get(pid)
     if not m:
         raise FamError("Bunday a’zo yo‘q.", 404)
