@@ -15,6 +15,7 @@ import json
 import logging
 import os
 import re
+import sys
 import time
 from contextvars import ContextVar
 from datetime import date, datetime, timedelta, timezone
@@ -3885,6 +3886,8 @@ def add_routes(app: web.Application, bot):
     async def root(_r):
         raise web.HTTPFound("/app")
     app.router.add_get("/", root)
+    import oila_sync
+    oila_sync.setup(app, sys.modules[__name__])          # 🔗 oila botidagi natijalar shu yerga ko‘chadi
     app.router.add_get("/health", lambda _r: web.Response(text="ok"))
     app.router.add_get("/app", page)
     app.router.add_get("/app-sw.js", sw_js)
