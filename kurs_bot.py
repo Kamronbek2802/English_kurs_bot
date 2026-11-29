@@ -348,6 +348,7 @@ _friends: dict = {}      # user_id -> set(do'stlar)
 _blocks: dict = {}       # user_id -> set(u bloklaganlar); blok ikki tomonlama ta'sir qiladi
 _MGR: set = set()        # 🛠 menejerlar (admin tayinlaydi; kv "managers")
 _MUTE: set = set()       # yangi a'zo xabarini o'chirib qo'ygan admin/menejerlar (kv "mgr_mute")
+_HID: set = set()        # 🙈 yashirilgan a'zolar (menejer belgilaydi; kv "hidden") — boshqalarga umuman ko'rinmaydi
 _BKM: set = set()        # 🗄 zaxira nusxani olmaydigan admin/menejerlar (kv "bk_mute")
 _BOT = {"b": None}       # bot obyekti (HTTP so'rovlardan xabar yuborish uchun)
 _sent: set = set()       # yuborilgan eslatma kalitlari
@@ -364,6 +365,7 @@ async def load_cache():
     for r in await db.fetch("SELECT a, b FROM blocks"):
         _blocks.setdefault(r["a"], set()).add(r["b"])
     _MGR.clear(); _MGR.update(int(x) for x in _rjson(await kv_get("managers"), []) or [])
+    _HID.clear(); _HID.update(int(x) for x in _rjson(await kv_get("hidden"), []) or [])
     _MUTE.clear(); _MUTE.update(int(x) for x in _rjson(await kv_get("mgr_mute"), []) or [])
     _BKM.clear(); _BKM.update(int(x) for x in _rjson(await kv_get("bk_mute"), []) or [])
     for r in await db.fetch("SELECT key FROM sent WHERE day >= ?", d_iso(today() - timedelta(days=1))):
@@ -417,9 +419,19 @@ def blocked_pair(a, b) -> bool:
     return b in _blocks.get(a, ()) or a in _blocks.get(b, ())
 
 
+def can_see(a, b) -> bool:
+    """a b'ni ko'radimi (ro'yxat, karta, kitoblar, reyting): b — a'zo, bloklanmagan, yashirilmagan; bir-birini bloklamagan."""
+    return a != b and b in _members and not _members[b].get("blocked") and b not in _HID and not blocked_pair(a, b)
+
+
 def can_meet(a, b) -> bool:
-    """Ikki a'zo bir-birini ko'radimi (duel, sovg'a, natijalar): ikkalasi ham a'zo, botdan bloklanmagan va bir-birini bloklamagan."""
-    return a != b and b in _members and not _members[b].get("blocked") and not blocked_pair(a, b)
+    """O'zaro aloqa (duel, sovg'a, haftalik raqib): a b'ni ko'radi va a'ning o'zi ham yashirilmagan (aks holda ismi oshkor bo'lardi)."""
+    return a not in _HID and can_see(a, b)
+
+
+def seen_name(viewer, x) -> str:
+    """Eski duellar tarixidagi ism — ko'rinmaydigan a'zoniki yashiriladi."""
+    return member_name(x) if x == viewer or can_see(viewer, x) else "A’zo"
 
 
 async def block_set(a, b, on=True):
@@ -436,7 +448,7 @@ async def block_set(a, b, on=True):
 def friends_of(uid) -> list:
     """Hamma a'zolar (bloklanganlardan tashqari) — duel, natijalar va sovg'alar. Tartib: hozir ilovada → do'stlar → oxirgi kirganlar."""
     fr, pc = _friends.get(uid, set()), _pclock()
-    return sorted((x for x in _members if can_meet(uid, x)),
+    return sorted((x for x in _members if can_see(uid, x)),
                   key=lambda x: (pc - _seen.get(x, 0) > PRES_ON, x not in fr, -_seen.get(x, 0), member_name(x).lower()))
 
 
@@ -2695,7 +2707,7 @@ async def duel_points(uid, key, a: date, b: date) -> dict:
 async def kurs_duel(uid, key):
     sp = None                     # haftalik raqib: kursga yozilgan birinchi do'st (tanlangan bo'lsa — o'sha)
     pick = _pint(await kv_get(f"kdvs:{uid}"), "raqib", 0, 10**15)
-    for x in ([pick] if can_meet(uid, pick) else []) + friends_of(uid)[:30]:
+    for x in ([pick] if can_meet(uid, pick) else []) + [y for y in friends_of(uid) if can_meet(uid, y)][:30]:
         if await kurs_enr(x, key):
             sp = x
             break
@@ -3365,7 +3377,7 @@ async def coin_extra_get(uid) -> dict:
                       "contrib": [{"id": int(k), "name": member_name(int(k)), "v": v} for k, v in sorted(t.get("contrib", {}).items(), key=lambda kv: -kv[1])],
                       "done": (t.get("done") or [])[-5:]},
             "reqs": mine, "reqs_all": [x for x in reqs if x["st"] == "wait"] if can_manage(uid) else [],
-            "gift_to": [{"id": m, "name": member_name(m)} for m in friends_of(uid)],
+            "gift_to": [{"id": m, "name": member_name(m)} for m in friends_of(uid) if can_meet(uid, m)],
             "gift_left": max(0, GIFT_DAY_CAP - sent), "chest": await chest_state(uid), "stats": await coin_stats(uid),
             "mult": await coin_mults() if can_manage(uid) else None, "groups": COIN_GROUP_T, "mult_opts": COIN_MULTS}
 
@@ -3537,7 +3549,7 @@ async def f_me(request, body):
     return {"me": {"id": uid, "name": member_name(uid), "emoji": m.get("emoji") or "", "username": m.get("username") or ""},
             "role": "admin" if is_admin(uid) else "member", "spouse": None, "members": [{"id": uid, "name": member_name(uid)}],
             "friends": [{"id": f, "name": member_name(f), "emoji": (_members.get(f) or {}).get("emoji") or ""} for f in friends_of(uid)],
-            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()), "staff": staff_role(uid), "courses": sorted(_kurs),
+            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()), "staff": staff_role(uid), "duel_off": uid in _HID, "courses": sorted(_kurs),
             "nav": _rjson(await kv_get(f"nav:{uid}"), None), "kurs": await kurs_mini(uid), "coins": await coin_balance(uid, "")}
 
 
@@ -3633,6 +3645,18 @@ async def f_manage(request, body):
             if not await staff_kick(bot, uid, t, str(body.get("reason") or "").strip()[:200]):
                 raise FamError("Bu a’zo allaqachon chiqarilgan yoki bloklangan.")
             return {"ok": True, "kicked": 1}
+        if body.get("hide") or body.get("show"):
+            t = target("hide" if body.get("hide") else "show")
+            if is_staff(t):
+                raise FamError("Admin yoki menejerni yashirib bo‘lmaydi.", 403)
+            (_HID.add if body.get("hide") else _HID.discard)(t)
+            await kv_set("hidden", json.dumps(sorted(_HID)))
+            if body.get("hide"):               # ochiq taklif va duellar bekor; haftalik raqib sifatida ham olib tashlanadi
+                await db.execute("UPDATE kurs_duel_match SET state='cancel' WHERE (a=? OR b=?) AND state IN ('invite', 'live', 'async')", t, t)
+                for k, v in (await kv_like("kdvs:")).items():
+                    if v == str(t):
+                        await kv_set(k, "")
+            return {"ok": True}
         if body.get("kick_inactive"):
             days = _pint(body.get("kick_inactive"), "Kun", 7, 3650)
             act = await activity_map()
@@ -3650,6 +3674,8 @@ async def f_manage(request, body):
             if body.get("mgr_add"):
                 if _members[t].get("blocked"):
                     raise FamError("Bloklangan odamni menejer qilib bo‘lmaydi.")
+                if t in _HID:
+                    raise FamError("Yashirilgan a’zoni menejer qilib bo‘lmaydi — avval ko‘rsating.")
                 _MGR.add(t)
                 if bot:
                     await _notify(bot, t, "🛠 Siz <b>English kurs</b> botida <b>menejer</b> etib tayinlandingiz.\n"
@@ -3716,7 +3742,7 @@ async def f_manage(request, body):
         u = m["user_id"]
         p = prog.get(u) or {}
         items.append({"id": u, "name": member_name(u), "username": m.get("username") or "", "joined": m.get("created_at") or "",
-                      "ref": member_name(m["ref"]) if m.get("ref") else "", "banned": bool(m.get("blocked")), "kicked": m.get("blocked") == 2, "role": staff_role(u),
+                      "ref": member_name(m["ref"]) if m.get("ref") else "", "banned": bool(m.get("blocked")), "kicked": m.get("blocked") == 2, "hidden": u in _HID, "role": staff_role(u),
                       "act": act.get(u), "lvl": lvl_of(xps.get(u, 0))["n"],
                       "enrolled": u in enr, "day": p.get("day"), "lesson_at": (p.get("at") or "")[:10], **pres_one(u)})
     return {"items": items, "me": staff_role(uid), "notify": uid not in _MUTE, "busy": _BCAST["run"], "backup": uid not in _BKM,
@@ -3744,11 +3770,11 @@ async def f_friends(request, body):
                 raise FamError("Bu odamni raqib qilib bo‘lmaydi.")
             await kv_set(f"kdvs:{uid}", str(v or ""))
     fr = _friends.get(uid, set())
-    mine = sorted(_blocks.get(uid, set()) & set(_members), key=lambda x: member_name(x).lower())
+    mine = sorted((_blocks.get(uid, set()) & set(_members)) - _HID, key=lambda x: member_name(x).lower())
     ids = friends_of(uid)
     xps, R, rd = await xp_map(), (await elo_table())[0], await reading_now(ids)
     return {"items": [{"id": f, "name": member_name(f), "emoji": (_members.get(f) or {}).get("emoji") or "", "friend": f in fr, **pres_one(f),
-                       "lvl": lvl_of(xps.get(f, 0))["n"], "elo": round(R.get(f, ELO0)), "book": (rd.get(f) or [None])[0]} for f in ids],
+                       "lvl": lvl_of(xps.get(f, 0))["n"], "elo": round(R.get(f, ELO0)), "book": (rd.get(f) or [None])[0], "meet": can_meet(uid, f)} for f in ids],
             "me_lvl": lvl_of(xps.get(uid, 0)), "me_elo": round(R.get(uid, ELO0)),
             "blocked": [{"id": b, "name": member_name(b)} for b in mine], "invite": invite_link(uid),
             "vs": _pint(await kv_get(f"kdvs:{uid}"), "raqib", 0, 10**15)}
@@ -3804,6 +3830,8 @@ def add_routes(app: web.Application, bot):
     app.router.add_get("/app/audio/{course}/{name}", page_audio)
     app.router.add_get("/app/ru/{b}/{name}", page_ru_img)
     app.router.add_get("/app/vid/{name}", page_vid)
+    app.router.add_get("/app/story/{name}", page_story)
+    app.router.add_post("/fapi/story", f_story)
     app.router.add_post("/fapi/kurs/ask_stream", f_kurs_ask_stream)
     app.router.add_post("/fapi/presence", f_presence)
     app.router.add_post("/fapi/clientlog", f_clientlog)
@@ -4062,7 +4090,7 @@ def duel_pub(m, d, uid, t) -> dict:
     me, op = str(uid), str(m["b"] if uid == m["a"] else m["a"])
     opid = int(op)
     x = {"id": m["id"], "mode": m["mode"], "mode_t": DUEL_MODES[m["mode"]], "state": m["state"], "now": t, "n": len(qs),
-         "from": m["a"], "from_name": member_name(m["a"]), "op": opid, "op_name": member_name(opid), "mine": uid == m["a"],
+         "from": m["a"], "from_name": seen_name(uid, m["a"]), "op": opid, "op_name": seen_name(uid, opid), "mine": uid == m["a"],
          "expires": d.get("created_t", t) + DUEL_INV if m["state"] == "invite" else None, "book": duel_book(m)}
     if m["state"] in ("invite", "live", "async"):        # 🎧 eshitish savollari — telefon oldindan yuklab qo'yishi uchun
         x["says"] = [[q.get("pk") or "", q["say"]] for q in qs if q.get("say")]
@@ -5408,7 +5436,7 @@ async def f_hduel(request, body):
             if w_:
                 wins[w_] = wins.get(w_, 0) + 1
         R, N = await elo_table()
-        top = sorted((m for m in R if N.get(m)), key=lambda m: -R[m])[:10]          # 🌍 umumiy TOP-10 + siz + do'stlar
+        top = sorted((m for m in R if N.get(m) and (m == uid or can_see(uid, m))), key=lambda m: -R[m])[:10]          # 🌍 umumiy TOP-10 + siz + do'stlar
         who = list(dict.fromkeys(top + [uid] + friends_of(uid)[:30]))
         board = [{"id": m, "name": member_name(m), "wins": wins.get(m, 0), "r": round(R.get(m, ELO0)), "n": N.get(m, 0), "lvl": elo_lvl(R.get(m, ELO0)),
                   "fr": m in _friends.get(uid, set())} for m in who]
@@ -5463,7 +5491,7 @@ async def f_duel_inbox(request, body):
 
 def duel_opp(uid, v=None):
     """⚔️ Duel raqibi: tanlangan do'st (vs); bo'lmasa — haftalik raqib yoki birinchi do'st."""
-    others = friends_of(uid)
+    others = [x for x in friends_of(uid) if can_meet(uid, x)]
     try:
         v = int(v) if v not in (None, "") else None
     except (TypeError, ValueError):
@@ -5500,16 +5528,18 @@ async def duel_api(request, body, uid, sp, key, like, make_qs, title="", cfg=Non
             oth = r["b"] if r["a"] == uid else r["a"]
             cf = d.get("cfg") or {}
             hist.append({"id": r["id"], "mode": r["mode"], "mode_t": DUEL_MODES[r["mode"]], "winner": d.get("winner"), "me": sc.get(str(uid), 0),
-                         "op": sc.get(str(oth), 0), "op_id": oth, "op_name": member_name(oth), "at": r["created"][:10], "book": duel_book(r),
+                         "op": sc.get(str(oth), 0), "op_id": oth if can_see(uid, oth) else None, "op_name": seen_name(uid, oth), "at": r["created"][:10], "book": duel_book(r),
                          "label": cf.get("label") or "", "req": cf.get("req")})
         return {"now": t, "open": open_, "hist": hist, "week": await duel_week(uid, like), "op_name": member_name(sp), "vs": sp,
                 "people": [{"id": x, "name": member_name(x), "on": pres_one(x)["on"]}
-                           for x in dict.fromkeys(([sp] if sp else []) + friends_of(uid)[:15])], "invite": invite_link(uid)}
+                           for x in dict.fromkeys(([sp] if sp else []) + [y for y in friends_of(uid) if can_meet(uid, y)][:15])], "invite": invite_link(uid)}
     act = str(body.get("action") or "")
     if act == "invite":
         mode = str(body.get("mode") or "ball")
         if mode not in DUEL_MODES:
             raise FamError("Noma’lum duel turi.")
+        if not can_meet(uid, sp):
+            raise FamError("Bu a’zo bilan duel o‘ynab bo‘lmaydi.", 403)
         # avvalgi ochiq taklif (ikkalasi orasida) bekor qilinadi
         for r in await db.fetch("SELECT id FROM kurs_duel_match WHERE course LIKE ? AND a=? AND state='invite'", like, uid):
             await db.execute("UPDATE kurs_duel_match SET state='cancel' WHERE id=?", r["id"])
@@ -5624,7 +5654,7 @@ def _person(uid, v) -> int:
         v = int(v)
     except (TypeError, ValueError):
         raise FamError("Kim ekanini tanlang.")
-    if v != uid and not can_meet(uid, v):
+    if v != uid and not can_see(uid, v):
         raise FamError("Bu a’zoning ma’lumotlari sizga ochiq emas.", 403)
     return v
 
@@ -5634,12 +5664,12 @@ def can_edit_person(uid, person) -> bool:
 
 
 def can_view(uid, x) -> bool:
-    return x == uid or can_meet(uid, x)
+    return x == uid or can_see(uid, x)
 
 
 def can_see_book(uid, b) -> bool:
     """Kitob (nomi, beti, xulosasi): o'ziniki; boshqaniki — shaxsiy bo'lmasa va bir-birini bloklamagan bo'lsa."""
-    return b["user_id"] == uid or (not b["private"] and can_meet(uid, b["user_id"]))
+    return b["user_id"] == uid or (not b["private"] and can_see(uid, b["user_id"]))
 
 
 async def audit(*_a, **_k):
@@ -5979,7 +6009,7 @@ async def f_book(request, body):
                              t if done else b["finished"], b["id"])
             await _log_page(b["id"], page)
             if done and request.app.get("fam_bot"):
-                for other in sorted(_friends.get(uid, set())):
+                for other in [x for x in sorted(_friends.get(uid, set())) if can_see(x, uid)]:
                     await _notify(request.app["fam_bot"], other, f"📗 {esc(member_name(b['user_id']))} «{esc(b['title'])}» kitobini o‘qib tugatdi!")
             return {"ok": True, "done": done}
         if body.get("finish"):
@@ -6368,7 +6398,7 @@ async def _buy_flags(rows, uid) -> dict:
         ust = bool(uix.first(r["title"], r["author"]))
         who = {}
         for b in bix.match(r["title"], r["author"]):
-            if b["user_id"] == uid or can_meet(uid, b["user_id"]):
+            if b["user_id"] == uid or can_see(uid, b["user_id"]):
                 who[str(b["user_id"])] = b["status"]
         out[r["id"]] = {"home": bool(home), "home_place": (home["place"] or "") if home else "", "ustoz": ust, "who": who}
     return out
@@ -6591,7 +6621,7 @@ async def f_bquiz(request, body):
         items = []
         for i, qz in enumerate(Q):
             by = qz.get("by")
-            if qz.get("com") and by and by != uid and not can_meet(uid, by):
+            if qz.get("com") and by and by != uid and not can_see(uid, by):
                 continue                                   # bloklangan a'zoning testi ko'rinmaydi
             k = bq_key(qz["book_title"])
             st = next((v for kk, v in mine.items() if kk == k or (len(k) > 5 and (k in kk or kk in k))), None)
@@ -6989,6 +7019,25 @@ async def bq_tries(person, rk) -> list:
 
 
 # === family.py:10506 bq_refresh
+async def ustoz_seed():
+    """ustoz_seed.json (99 kitob) — faqat bir marta (kv ustoz_seed): admin keyin o'chirgan kitob qayta paydo bo'lmaydi."""
+    f = Path(__file__).with_name("ustoz_seed.json")
+    if await kv_get("ustoz_seed") or not f.is_file():
+        return
+    have = {_norm_t(r["title"]) for r in await db.fetch("SELECT title FROM library WHERE list='ustoz'")}
+    pos, n = (await db.fetchrow("SELECT COALESCE(MAX(pos), 0) AS m FROM library WHERE list='ustoz'"))["m"] or 0, 0
+    for x in json.loads(f.read_text(encoding="utf-8")):
+        t = cur_alpha(x["title"])[:150]
+        if _norm_t(t) in have:
+            continue
+        have.add(_norm_t(t))
+        pos, n = pos + 1, n + 1
+        await db.execute("INSERT INTO library(list, title, author, pos, created_at) VALUES('ustoz', ?, ?, ?, ?)", t, cur_alpha(x["author"])[:100] or None, pos,
+                         now().strftime("%Y-%m-%d %H:%M"))
+    await kv_set("ustoz_seed", str(n))
+    log.info("🎓 Ustoz tavsiyasi kiritildi: %s kitob", n)
+
+
 async def bq_refresh():
     _bqc.clear()
     for r in await db.fetch("SELECT * FROM book_quiz_custom WHERE status IN ('published', 'community') ORDER BY id"):
@@ -7031,7 +7080,7 @@ def bq_who(uid, v) -> int:
     if v in (None, "", "me"):
         return uid
     p = _person(uid, v)
-    if p != uid and not can_meet(uid, p):
+    if p != uid and not can_see(uid, p):
         raise FamError("Bu natijani ko‘ra olmaysiz.", 403)
     return p
 
@@ -7446,7 +7495,9 @@ async def duel_rec(pid, viewer=None) -> dict:
     out = {"games": 0, "win": 0, "draw": 0, "loss": 0, "vs": {"win": 0, "draw": 0, "loss": 0}}
     for r in await db.fetch("SELECT a, b, data FROM kurs_duel_match WHERE state='done' AND (a=? OR b=?)", pid, pid):
         w = _dj(r).get("winner")
-        k = "draw" if w is None else "win" if w == pid else "loss"
+        if w is None:
+            continue
+        k = "draw" if w == 0 else "win" if w == pid else "loss"
         out["games"] += 1
         out[k] += 1
         if viewer and viewer != pid and viewer in (r["a"], r["b"]):
@@ -7459,9 +7510,13 @@ async def f_profile(request, body):
     """🪪 A'zo kartasi (hammaga ko'rinadi, bloklanganlardan tashqari): daraja, IELTS ball, kurs, duel, so'zlar, kitoblar."""
     uid = request["uid"]
     pid = _pint(request.query.get("id"), "A’zo", 1, 10 ** 15, uid) if staff_on(request, uid) else _person(uid, request.query.get("id"))
-    m = _members.get(pid)
-    if not m:
+    if pid not in _members:
         raise FamError("Bunday a’zo yo‘q.", 404)
+    return await profile_data(uid, pid)
+
+
+async def profile_data(uid, pid) -> dict:
+    m = _members[pid]
     xp = (await xp_map()).get(pid, 0)
     R, _N = await elo_table()
     elo = round(R.get(pid, ELO0))
@@ -7486,7 +7541,7 @@ async def f_profile(request, body):
             "joined": (m.get("created_at") or "")[:10], "me": pid == uid, "friend": pid in _friends.get(uid, set()), "role": staff_role(pid),
             "lvl": lvl_of(xp), "elo": {"r": elo, "t": elo_lvl(elo)}, "duel": await duel_rec(pid, uid), "kurs": kurs,
             "words": words, "units": units, "reading": (await reading_now([pid])).get(pid, []), "books_done": bdone, "quizzes": quiz,
-            "coins": await coin_balance(pid, ""), **pres_one(pid)}
+            "coins": await coin_balance(pid, ""), "meet": can_meet(uid, pid), **pres_one(pid)}
 
 
 async def activity_map() -> dict:
@@ -7524,6 +7579,153 @@ async def staff_kick(bot, by, t, reason="") -> bool:
         await _notify(bot, t, "🚪 Siz <b>English kurs</b> guruhidan chiqarildingiz" + (f": {esc(reason)}" if reason else "") +
                       ".\nQaytmoqchi bo‘lsangiz, menejerga yozing.")
     return True
+
+
+# ---------------------------- 📲 Hikoya: natija rasmi (1080×1920) — Telegram hikoyasiga yoki chatga ulashish ----------------------------
+# Rasm faqat o'z natijasidan (a'zoning o'zi bosganda); «hafta» — Admin rejimida, yashirilgan/bloklanganlarsiz.
+# Fayl nomi tasodifiy (taxmin qilib bo'lmaydi), 24 soatdan keyin o'chadi — Telegram uni shu havoladan oladi.
+STORY_DIR = Path(__file__).parent / "_stories"
+STORY_RX = re.compile(r"^[A-Za-z0-9_-]{20,40}\.jpg$")
+STORY_DAY = 30
+_story_n: dict = {}
+
+
+def _story_font(size, bold=True):
+    from PIL import ImageFont
+    for f in (("DejaVuSans-Bold.ttf", "segoeuib.ttf", "arialbd.ttf") if bold else ("DejaVuSans.ttf", "segoeui.ttf", "arial.ttf")):
+        try:
+            return ImageFont.truetype(f, size)
+        except OSError:
+            continue
+    return ImageFont.load_default(size)
+
+
+def _story_txt(t) -> str:
+    """Shriftda yo'q belgilar (emoji) olib tashlanadi."""
+    return re.sub(r"\s+", " ", "".join(c for c in str(t or "") if ord(c) < 0x2500)).strip()
+
+
+def story_image(d) -> bytes:
+    """d: {title, name, sub, bar (0..1) | None, cells: [(qiymat, izoh)], rows: [(ism, qiymat)], foot}"""
+    import io
+    from PIL import Image, ImageDraw
+    W, H = 1080, 1920
+    grad = Image.new("RGB", (1, H))
+    for y in range(H):
+        k = y / H
+        grad.putpixel((0, y), tuple(round(a + (b - a) * k) for a, b in zip((255, 176, 32), (20, 150, 140))))
+    im = grad.resize((W, H))
+    dr = ImageDraw.Draw(im)
+    ink, soft, white = (43, 33, 24), (122, 102, 80), (255, 255, 255)
+
+    def fit(t, size, width, bold=True):
+        t = _story_txt(t)
+        while size > 26 and dr.textlength(t, font=_story_font(size, bold)) > width:
+            size -= 2
+        f = _story_font(size, bold)
+        while len(t) > 1 and dr.textlength(t, font=f) > width:
+            t = t[:-2].rstrip() + "…"
+        return t, f
+
+    def mid(y, t, size, fill, width=920, bold=True):
+        t, f = fit(t, size, width, bold)
+        dr.text((W / 2, y), t, font=f, fill=fill, anchor="mm")
+
+    mid(300, "English kurs", 46, white)
+    mid(380, d["title"], 66, white)
+    dr.rounded_rectangle((70, 470, W - 70, 1500), 56, fill=(255, 250, 240))
+    if d.get("rows") is not None:
+        y = 550
+        for i, (nm, v) in enumerate(d["rows"][:10]):
+            dr.rounded_rectangle((110, y - 38, W - 110, y + 38), 24, fill=(255, 231, 199) if i < 3 else white)
+            dr.text((140, y), f"{i + 1}.", font=_story_font(40), fill=(200, 90, 18) if i < 3 else soft, anchor="lm")
+            t, f = fit(nm, 40, 520)
+            dr.text((215, y), t, font=f, fill=ink, anchor="lm")
+            dr.text((W - 140, y), _story_txt(v), font=_story_font(38), fill=(14, 138, 125), anchor="rm")
+            y += 93
+        if not d["rows"]:
+            mid(960, "Bu hafta hali natija yo‘q", 44, soft)
+    else:
+        mid(570, d["name"], 76, ink, 860)
+        mid(650, d["sub"], 40, (200, 90, 18), 860)
+        dr.rounded_rectangle((140, 705, W - 140, 733), 14, fill=(240, 223, 198))
+        w = round((W - 280) * max(0.0, min(1.0, d.get("bar") or 0)))
+        if w > 28:
+            dr.rounded_rectangle((140, 705, 140 + w, 733), 14, fill=(20, 184, 166))
+        for i, (v, cap) in enumerate(d["cells"][:6]):
+            x0, y0 = 120 + (i % 2) * 430, 780 + (i // 2) * 230
+            dr.rounded_rectangle((x0, y0, x0 + 410, y0 + 205), 32, fill=white, outline=(240, 223, 198), width=4)
+            t, f = fit(v, 72, 370)
+            dr.text((x0 + 205, y0 + 85), t, font=f, fill=ink, anchor="mm")
+            t, f = fit(cap, 32, 375, False)
+            dr.text((x0 + 205, y0 + 158), t, font=f, fill=soft, anchor="mm")
+    mid(1585, d["foot"], 40, white)
+    if BOT_USERNAME:
+        mid(1650, "@" + BOT_USERNAME, 48, white)
+    out = io.BytesIO()
+    im.save(out, "JPEG", quality=88)
+    return out.getvalue()
+
+
+async def story_data(uid, kind) -> dict:
+    if kind == "week":
+        a, b = week_bounds(today())
+        marks = ",".join("?" * len(XP_KINDS))
+        rows = await db.fetch(f"SELECT user_id, SUM(amount) AS s FROM kurs_coins WHERE amount > 0 AND d>=? AND d<=? AND kind IN ({marks}) GROUP BY user_id ORDER BY s DESC",
+                              d_iso(a), d_iso(b), *XP_KINDS)
+        ok = [(member_name(r["user_id"]), f"{int(r['s'])} XP") for r in rows
+              if r["user_id"] in _members and r["user_id"] not in _HID and not _members[r["user_id"]].get("blocked")]
+        return {"title": f"Hafta natijalari · {a.day:02d}.{a.month:02d} – {b.day:02d}.{b.month:02d}", "rows": ok[:10], "foot": "Siz ham qo‘shiling!"}
+    p = await profile_data(uid, uid)
+    L, D, K = p["lvl"], p["duel"], p["kurs"]
+    return {"title": "Mening natijam", "name": p["name"], "sub": f"{L['n']}-daraja · {_story_txt(L['title'])} · {L['xp']} XP", "bar": L["cur"] / max(1, L["need"]),
+            "cells": [(f"{K['day'] or 1}-kun" if K else "—", f"kurs · {K['pct'] or 0}%" if K else "kursga yozilmagan"),
+                      (str(K["streak"] if K else 0), "kunlik zanjir"),
+                      (str(K["band"]) if K and K["band"] is not None else str(p["elo"]["r"]), "IELTS ball" if K and K["band"] is not None else "duel reytingi"),
+                      (f"{D['win']} / {D['games']}", "duelda g‘alaba"), (str(p["words"]), "so‘z o‘rganildi"), (str(p["books_done"]), "kitob o‘qildi")],
+            "foot": "Ingliz tilini birga o‘rganamiz"}
+
+
+@api
+async def f_story(request, body):
+    """POST {kind: me|week, send?: true} — rasm tayyorlaydi: havola (hikoya uchun) yoki bot orqali o'ziga yuborish."""
+    uid = request["uid"]
+    kind = "week" if body.get("kind") == "week" else "me"
+    if kind == "week" and not staff_on(request, uid):
+        raise FamError("Hafta natijalarini admin yoki menejer ulashadi (Admin rejimida).", 403)
+    k = (uid, d_iso(today()))
+    if _story_n.get(k, 0) >= STORY_DAY:
+        raise FamError("Bugungi rasm limiti tugadi — ertaga davom eting.")
+    _story_n[k] = _story_n.get(k, 0) + 1
+    img = await asyncio.to_thread(story_image, await story_data(uid, kind))
+    if body.get("send"):
+        bot = _BOT["b"]
+        if not bot or os.getenv("NO_TELEGRAM"):
+            raise FamError("Bot ulanmagan.")
+        try:
+            await bot.send_photo(uid, BufferedInputFile(img, filename="natija.jpg"), caption="📲 Natijangiz tayyor — do‘stlaringizga yoki kanalingizga yuboring.")
+        except Exception:
+            raise FamError("Bot sizga yoza olmadi — avval botda /start bosing.")
+        return {"ok": True, "sent": True}
+    import secrets
+    name = secrets.token_urlsafe(18) + ".jpg"
+
+    def save():
+        STORY_DIR.mkdir(exist_ok=True)
+        for f in STORY_DIR.glob("*.jpg"):
+            if time.time() - f.stat().st_mtime > 86400:
+                f.unlink(missing_ok=True)
+        (STORY_DIR / name).write_bytes(img)
+    await asyncio.to_thread(save)
+    return {"ok": True, "path": f"/app/story/{name}", "url": f"{BASE_URL}/app/story/{name}" if BASE_URL else "", "link": invite_link(uid)}
+
+
+async def page_story(request):
+    n = request.match_info["name"]
+    f = STORY_DIR / n
+    if not STORY_RX.match(n) or not f.is_file() or time.time() - f.stat().st_mtime > 86400:
+        raise web.HTTPNotFound()
+    return web.FileResponse(f, headers={"Content-Type": "image/jpeg", "Cache-Control": "private, max-age=3600", "X-Robots-Tag": "noindex"})
 
 
 # ---------------------------- 💬 Taklif va shikoyatlar ----------------------------
@@ -7814,8 +8016,9 @@ def build_app() -> web.Application:
         kurs_load()
         try:
             await bq_refresh()
+            await ustoz_seed()
         except Exception:
-            log.exception("Kitob testlari yuklanmadi")
+            log.exception("Kitob testlari yoki Ustoz ro'yxati yuklanmadi")
         asyncio.create_task(loop(bot))
         asyncio.create_task(_prewarm())
         asyncio.create_task(_hb_loop(bot))

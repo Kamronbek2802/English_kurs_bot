@@ -1402,7 +1402,7 @@ async function render(){
   if (!COIN_TABS.includes(S.tab)) { const cp = document.getElementById("cpillFx"); if (cp) cp.remove(); }
   try {
     if (S.tab === "lugat") await (S.kView === "lgduel" ? renderLgDuel() : renderLugat());
-    else if (S.tab === "duel") await (!(S.friends || []).length && !DEMO ? renderNoFriends() : S.kView === "lgduel" ? renderLgDuel() : renderHDuel());
+    else if (S.tab === "duel") await (S.duelOff ? duelErr("") : !(S.friends || []).length && !DEMO ? renderNoFriends() : S.kView === "lgduel" ? renderLgDuel() : renderHDuel());
     else if (S.tab === "friends") await renderFriends();
     else if (S.tab === "books") await renderBooks();
     else if (S.tab === "boshqaruv") await renderManage();
@@ -1739,11 +1739,18 @@ function hdClean(L){
   if (HD.tp && !(L.topics || []).some(t => t.k === HD.tp && t.kind === (k === 2 ? "g" : "w"))) HD.tp = "";
   const od = new Set(((L.kurs || {}).days || []).map(d => d[0])); HD.ds = HD.ds.filter(n => od.has(n));
 }
+function duelErr(msg){
+  $("#app").innerHTML = header("Duel", "So‘z bellashuvi") + (S.duelOff
+    ? `<div class="empty"><b>Duel hozircha siz uchun yopiq</b>Darslar, darsliklar va kitoblar odatdagidek ishlaydi. Savol bo‘lsa — A’zolar → 💬 Taklif / shikoyat.</div>`
+    : `<div class="empty"><b>Duel ochilmadi</b>${esc(msg)}</div><button class="btn" id="duRe" style="width:100%">🔄 Qayta urinish</button>`);
+  bindHeader();
+  const b = $("#duRe"); if (b) b.onclick = () => { haptic(); render(); };
+}
 async function renderHDuel(fetch = true){
   DSRC = DSRC_H; dStop();
   if (S.hdM) return renderDuelMatch({});
   let L = HD.L;
-  if (fetch || !L) { try { L = HD.L = await dGet(); } catch(e){ toast(e.message); S.kView = null; return render(); } }
+  if (fetch || !L) { try { L = HD.L = await dGet(); } catch(e){ S.kView = null; if (S.tab === "duel") return duelErr(e.message); toast(e.message); return render(); } }      // duel tabida render() yana shu yerga qaytardi — cheksiz aylanish
   const live = L.open.find(m => m.state === "live"); if (live) { S.hdM = live.id; return renderDuelMatch({}); }
   const y0 = window.scrollY;
   const inv = L.open.filter(m => m.state === "invite" && !m.mine), outv = L.open.find(m => m.state === "invite" && m.mine);
@@ -4862,8 +4869,8 @@ async function renderFriends(){
   const row = x => `<div class="item" data-frq="${esc(String(x.name).toLowerCase())}"><span style="font-size:22px">${x.on ? "🟢" : esc(x.emoji || "👤")}</span>
         <div class="body"><div data-prof="${x.id}" style="cursor:pointer"><div class="t">${esc(x.name)}${x.friend ? ` <span class="tag">🤝 do‘st</span>` : ""}${d.vs === x.id ? ` <span class="tag both">⚔️ haftalik raqib</span>` : ""}</div><div class="meta">${seen(x)}</div>
           <div class="meta">⭐ ${x.lvl}-daraja · ⚔️ ${x.elo}${x.book ? ` · 📖 «${esc(x.book.title)}» ${x.book.current}${x.book.pages ? "/" + x.book.pages : ""}-bet` : ""} · <u>karta ›</u></div></div>
-          <div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap"><button class="btn sm" data-frduel="${x.id}">⚔️ Duel</button>
-          <button class="btn ghost sm" data-frvs="${x.id}">${d.vs === x.id ? "✓ Raqib" : "🏁 Haftalik raqib"}</button></div></div>
+          ${x.meet === false ? "" : `<div style="display:flex;gap:6px;margin-top:6px;flex-wrap:wrap"><button class="btn sm" data-frduel="${x.id}">⚔️ Duel</button>
+          <button class="btn ghost sm" data-frvs="${x.id}">${d.vs === x.id ? "✓ Raqib" : "🏁 Haftalik raqib"}</button></div>`}</div>
         <button class="ico" data-frblk="${x.id}" aria-label="Bloklash" title="Bloklash">🚫</button></div>`;
   $("#app").innerHTML = header("A‘zolar", `${it.length} o‘quvchi · 🟢 ${on} ta hozir ilovada`) + `
     <div style="display:flex;gap:8px;margin:0 0 12px"><button class="btn" data-prof="${S.me.id}" style="flex:1">🪪 Mening kartam · ⭐ ${d.me_lvl ? d.me_lvl.n : 1}</button>
@@ -4996,6 +5003,7 @@ async function renderPanel(){
     <div class="card" id="mgStat" style="padding:8px 12px"><p class="note">Yuklanmoqda…</p></div>
     <h2>📣 Xabarlar</h2>
     <div class="list">
+      <button class="item" id="pWk" style="width:100%;text-align:left"><span style="font-size:22px">📲</span><div class="body"><div class="t">Hafta natijalari — hikoya</div><div class="meta">Eng faol 10 a’zo rasmi; yashirilganlar kirmaydi</div></div><span class="muted">›</span></button>
       <button class="item" id="mgCast" style="width:100%;text-align:left" ${d.busy ? "disabled" : ""}><span style="font-size:22px">📣</span><div class="body"><div class="t">${d.busy ? "E’lon yuborilmoqda…" : "Hammaga e’lon"}</div><div class="meta">Botdagi barcha a’zolarga xabar</div></div><span class="muted">›</span></button>
       <button class="item" id="mgNt" style="width:100%;text-align:left"><span style="font-size:22px">${d.notify ? "🔔" : "🔕"}</span><div class="body"><div class="t">Yangi a’zo xabari: ${d.notify ? "yoqilgan" : "o‘chiq"}</div><div class="meta">Kimdir botga qo‘shilsa, sizga xabar keladi</div></div><span class="muted">${d.notify ? "O‘chirish" : "Yoqish"}</span></button></div>
     <h2>🗄 Zaxira nusxa</h2><div class="list">
@@ -5017,6 +5025,7 @@ async function renderPanel(){
   adminBox($("#mgStat"));
   const post = async (b, ok) => { try { const r = await api("/fapi/manage", b); MEM.clear(); if (ok) toast(ok); haptic(); return r; } catch(e){ toast(e.message); throw e; } };
   $("#mgNt").onclick = async () => { try { await post({ notify:!d.notify }, d.notify ? "🔕 O‘chirildi" : "🔔 Yoqildi"); renderPanel(); } catch(e){} };
+  $("#pWk").onclick = () => { haptic(); openStory("week"); };
   $("#mgCast").onclick = () => {
     const n = d.items.filter(x => !x.banned).length;
     sheet(`<h3>📣 Hammaga e’lon<button data-close aria-label="Yopish">✕</button></h3>
@@ -5036,6 +5045,22 @@ async function renderPanel(){
   api("/fapi/feedback?st=new").then(f => { const n = $("#pFbN"); if (n) n.innerHTML = f.new ? `<b style="color:var(--bad)">${f.new} ta yangi</b> · ${f.done} ta ko‘rilgan` : `Yangi yo‘q · ${f.done} ta ko‘rilgan`; }).catch(() => {});
   const pv = $("#pVid"); if (pv) pv.onclick = () => { haptic(); kVideoList().catch(e => toast(e.message)); };
   const pc = $("#pCoin"); if (pc) pc.onclick = () => { haptic(); kCoins("mgr").catch(e => toast(e.message)); };
+}
+
+/* 📲 Hikoya: server natija rasmini tayyorlaydi → ko‘rib chiqib, Telegram hikoyasiga qo‘yiladi yoki bot orqali rasm bo‘lib keladi */
+async function openStory(kind){
+  let r; toast("🎨 Rasm tayyorlanmoqda…");
+  try { r = await api("/fapi/story", { kind }); } catch(e){ return toast(e.message); }
+  const can = !!(tg && tg.shareToStory && tg.isVersionAtLeast && tg.isVersionAtLeast("7.8") && r.url);
+  sheet(`<h3><span>📲 ${kind === "week" ? "Hafta natijalari" : "Mening natijam"}</span><button data-close aria-label="Yopish">✕</button></h3>
+    <img src="${esc(r.path)}" alt="Natija rasmi" style="display:block;width:100%;max-width:300px;aspect-ratio:9/16;margin:0 auto 12px;border-radius:18px;background:var(--line)">
+    ${can ? `<button class="btn" id="stGo" style="width:100%">📲 Hikoyaga qo‘yish</button>` : `<p class="note">Bu Telegram versiyasida hikoya ochilmaydi (telefondagi yangi Telegram kerak) — rasmni bot orqali olib, o‘zingiz ulashing.</p>`}
+    <button class="btn ghost" id="stSend" style="width:100%;margin-top:8px">💬 Rasmni botdan olish</button>
+    <p class="note" style="margin-top:8px">${kind === "week" ? "Rasmda a’zolarning ismlari bor. Yashirilganlar kiritilmagan." : "Hikoyani siz o‘zingiz nashr qilasiz — bot hech narsa joylamaydi."}</p>`, { full:false });
+  const g = $("#stGo"); if (g) g.onclick = () => { haptic("medium");
+    try { tg.shareToStory(r.url, { text:`Ingliz tilini birga o‘rganamiz! ${r.link || ""}`.trim() }); } catch(e){ toast("Hikoya ochilmadi — rasmni botdan oling"); } };
+  $("#stSend").onclick = async () => { const b = $("#stSend"); b.disabled = true;
+    try { await api("/fapi/story", { kind, send:true }); toast("💬 Rasm botga yuborildi"); } catch(e){ toast(e.message); } finally { b.disabled = false; } };
 }
 
 /* 🪪 A’zo kartasi — hammaga ko‘rinadi (bloklanganlardan tashqari): daraja, IELTS ball, duel, kurs, so‘zlar, kitoblar */
@@ -5059,7 +5084,8 @@ async function openProfile(id){
       ${!p.me && vsn ? `<div class="rowx"><span>🤜 Siz bilan duellar</span><b>siz ${vs.loss} · ${esc(p.name)} ${vs.win}${vs.draw ? ` · durang ${vs.draw}` : ""}</b></div>` : ""}</div>
     ${p.reading.length ? `<span class="lbl">📖 Hozir o‘qiyapti</span><div class="list">${p.reading.map(b => `<div class="item"><span style="font-size:20px">${b.fmt === "audio" ? "🎧" : "📖"}</span><div class="body"><div class="t">${esc(b.title)}</div>
       <div class="meta">${b.author ? esc(b.author) + " · " : ""}${b.current}${b.pages ? ` / ${b.pages} ${b.fmt === "audio" ? "daq" : "bet"} · ${b.pct}%` : "-bet"}${b.today ? ` · bugun +${b.today}` : ""}</div></div></div>`).join("")}</div>` : ""}
-    ${p.me ? "" : `<div class="acts"><button class="btn" id="pfDuel">⚔️ Duelga chaqirish</button><button class="btn ghost" id="pfBooks">📚 Kitoblari</button></div>`}`, { full:false });
+    ${p.me ? `<button class="btn" id="pfStory" style="width:100%;margin-top:4px">📲 Natijamni hikoyaga ulashish</button>` : `<div class="acts">${p.meet ? `<button class="btn" id="pfDuel">⚔️ Duelga chaqirish</button>` : ""}<button class="btn ghost" id="pfBooks">📚 Kitoblari</button></div>`}`, { full:false });
+  const ps = $("#pfStory"); if (ps) ps.onclick = () => { haptic(); openStory("me"); };
   const du = $("#pfDuel"); if (du) du.onclick = () => { closeSheet(); S.duelVs = p.id; S.tab = "duel"; haptic(); render(); window.scrollTo(0, 0); };
   const bk = $("#pfBooks"); if (bk) bk.onclick = () => { closeSheet(); S.pnames = S.pnames || {}; S.pnames[p.id] = p.name; S.spUser = p.id; S.bkTab = null; S.bkBook = null; S.tab = "books"; haptic(); render(); window.scrollTo(0, 0); };
 }
@@ -5110,18 +5136,18 @@ async function renderManage(){
     kurs:it.filter(x => x.enrolled).length, ban:it.filter(x => x.banned).length };
   const ACT = { hot:"🔥 faol", ok:"🙂 o‘rtacha", low:"💤 sust", sleep:"😴 nofaol (14+ kun)", off:"⛔ 30+ kun kirmagan" };
   const slp = x => x.act && (x.act.lv === "sleep" || x.act.lv === "off") && !x.banned && !x.role;
-  cnt.sleep = it.filter(slp).length; cnt.act = it.filter(x => !x.banned).length;
-  const flt = x => F === "on" ? x.on : F === "new" ? (x.joined || "").slice(0, 10) === S.today : F === "kurs" ? x.enrolled : F === "ban" ? x.banned : F === "sleep" ? slp(x) : F === "act" ? !x.banned : true;
+  cnt.hid = it.filter(x => x.hidden).length; cnt.sleep = it.filter(slp).length; cnt.act = it.filter(x => !x.banned).length;
+  const flt = x => F === "on" ? x.on : F === "new" ? (x.joined || "").slice(0, 10) === S.today : F === "kurs" ? x.enrolled : F === "ban" ? x.banned : F === "hid" ? x.hidden : F === "sleep" ? slp(x) : F === "act" ? !x.banned : true;
   const actLine = x => x.act ? `<div class="meta">${ACT[x.act.lv]} · 7 kun: ${x.act.m7} daq · ${x.act.l7} dars · ${x.act.d7} duel · ⭐ ${x.lvl}</div>` : "";
   const roleTag = r => r === "admin" ? ` <span class="tag both">⭐ admin</span>` : r === "manager" ? ` <span class="tag both">🛠 menejer</span>` : "";
   const seen = x => x.on ? `<b style="color:#1a9d5a">🟢 hozir ilovada</b>` : x.at ? "oxirgi: " + esc(String(x.at).replace("T", " ")) : "ilovaga kirmagan";
   const row = x => `<button class="item" data-mg="${x.id}" data-mgq="${esc((x.name + " " + x.username).toLowerCase())}" style="width:100%;text-align:left${x.banned ? ";opacity:.55" : ""}">
       <span style="font-size:22px">${x.banned ? "🚫" : x.on ? "🟢" : "👤"}</span>
-      <div class="body"><div class="t">${esc(x.name)}${roleTag(x.role)}</div>
+      <div class="body"><div class="t">${esc(x.name)}${roleTag(x.role)}${x.hidden ? ` <span class="tag both">🙈 yashirilgan</span>` : ""}</div>
         <div class="meta">${x.username ? "@" + esc(x.username) + " · " : ""}qo‘shildi ${esc((x.joined || "").slice(0, 10))}${x.ref ? " · " + esc(x.ref) + " taklifi" : ""}</div>
         <div class="meta">${seen(x)} · ${x.enrolled ? `🎓 kurs${x.day ? `: ${x.day}-kun` : ""}` : "kursga yozilmagan"}</div>${actLine(x)}</div><span class="muted">›</span></button>`;
   $("#app").innerHTML = header("A’zolar", `${it.length} o‘quvchi · 🟢 ${cnt.on} ta ilovada`) + `
-    <div class="chips">${[["all", "Hammasi"], ["act", "📈 Faollik bo‘yicha"], ["on", "🟢 Ilovada"], ["sleep", "😴 Nofaol"], ["new", "🆕 Bugun"], ["kurs", "🎓 Kursda"], ["ban", "🚫 Bloklangan / chiqarilgan"]].map(([k, t]) =>
+    <div class="chips">${[["all", "Hammasi"], ["act", "📈 Faollik bo‘yicha"], ["on", "🟢 Ilovada"], ["sleep", "😴 Nofaol"], ["new", "🆕 Bugun"], ["kurs", "🎓 Kursda"], ["hid", "🙈 Yashirilgan"], ["ban", "🚫 Bloklangan / chiqarilgan"]].map(([k, t]) =>
       `<button data-mgf="${k}" aria-pressed="${F === k}">${t} · ${cnt[k]}</button>`).join("")}</div>
     ${it.length > 6 ? `<input id="mgQ" type="search" placeholder="🔎 Ism yoki @username" style="width:100%;margin:0 0 10px">` : ""}
     ${F === "sleep" && cnt.sleep ? `<div class="card" style="margin-bottom:10px"><b>🚪 Nofaollarni chiqarish</b><p class="note" style="margin:4px 0 8px">Belgilangan kundan beri ilovaga kirmaganlar guruhdan chiqariladi va ularga bot xabar yuboradi. Keyin «Qaytarish» bilan qaytarsa bo‘ladi.</p>
@@ -5152,9 +5178,13 @@ async function renderManage(){
       <button class="btn" id="mgMS" style="width:100%;margin-top:6px">✉️ Yuborish</button>`}
       ${x.username ? `<button class="btn ghost" id="mgTg" style="width:100%;margin-top:8px">💬 Telegram’da ochish</button>` : ""}
       ${adm && !self && x.role !== "admin" && !x.banned ? `<button class="btn ghost" id="mgMg" style="width:100%;margin-top:8px">${x.role === "manager" ? "🛠 Menejerlikdan olish" : "🛠 Menejer qilish"}</button>` : ""}
+      ${x.role || x.banned ? "" : `<button class="btn ghost" id="mgHide" style="width:100%;margin-top:8px">${x.hidden ? "👁 Boshqalarga ko‘rsatish" : "🙈 Boshqalardan yashirish"}</button>`}
       ${prot || x.banned ? "" : `<button class="btn ghost" id="mgKick" style="width:100%;margin-top:8px">🚪 Chiqarib yuborish (nofaol)</button>`}
       ${prot ? "" : `<button class="btn ghost" id="mgBan" style="width:100%;margin-top:8px;color:#d33">${x.kicked ? "✅ Qaytarish" : x.banned ? "✅ Blokdan chiqarish" : "🚫 Botdan bloklash"}</button>`}`, { full:false });
     $("#mgPf").onclick = () => openProfile(x.id);
+    const hd = $("#mgHide"); if (hd) hd.onclick = async () => {
+      if (!x.hidden && !await confirmBox(`${x.name} yashirilsinmi? Boshqa a’zolar uni ro‘yxat, reyting, duel va kitoblarda ko‘rmaydi. U o‘qishda davom etadi, lekin duel o‘ynay olmaydi; ochiq duellari bekor bo‘ladi.`)) return;
+      try { await post(x.hidden ? { show:x.id } : { hide:x.id }, x.hidden ? "👁 Endi ko‘rinadi" : "🙈 Yashirildi"); closeSheet(); renderManage(); } catch(e){} };
     const kk = $("#mgKick"); if (kk) kk.onclick = async () => { if (!await confirmBox(`${x.name} guruhdan chiqarilsinmi? Unga bot xabar yuboradi; keyin «Qaytarish» mumkin.`)) return;
       try { await post({ kick:x.id, reason:"faol bo‘lmaganingiz uchun" }, "🚪 Chiqarildi"); closeSheet(); renderManage(); } catch(e){} };
     const ms = $("#mgMS"); if (ms) ms.onclick = async () => { const t = $("#mgMT").value.trim(); if (!t) return toast("Xabar yozing");
@@ -5410,7 +5440,7 @@ function presPaint(){
     try { S.view = localStorage.getItem("oila_view") || "member"; } catch(e){ S.view = "member"; }
     S.coins = m.coins ?? 0;
     if (m.me) m.me.relative = !!m.relative;          // 👤 qarindosh-a'zo — o'z bo'limlari
-    Object.assign(S, { me:m.me, role:m.role, spouse:m.spouse || null, members:m.members || [m.me], friends:m.friends || [], invite:m.invite || "", managers:[], today:m.today, nav:m.nav, staff:m.staff || null, _courses:m.courses || [] });
+    Object.assign(S, { me:m.me, role:m.role, spouse:m.spouse || null, members:m.members || [m.me], friends:m.friends || [], invite:m.invite || "", managers:[], today:m.today, nav:m.nav, staff:m.staff || null, duelOff:!!m.duel_off, _courses:m.courses || [] });
   } catch(e){
     $("#app").innerHTML = `<div class="hdr"><div><h1>English kurs</h1></div></div><div class="empty"><b>Ochib bo‘lmadi</b>${esc(e.message)}</div>`; hideSplash(); return;
   }
@@ -5427,7 +5457,7 @@ function presPaint(){
   hideSplash();
   /* ?open=profile:<id> | feedback — bot havolalari (masalan, murojaatga javob) uchun */
   try { const op = new URLSearchParams(location.search).get("open") || "";
-    if (op.startsWith("profile:")) openProfile(+op.slice(8)); else if (op === "feedback") (admMode() ? openFeedbackAdmin() : openFeedback()); } catch(e){}
+    if (op === "story:me" || op === "story:week") openStory(op.slice(6)); else if (op.startsWith("profile:")) openProfile(+op.slice(8)); else if (op === "feedback") (admMode() ? openFeedbackAdmin() : openFeedback()); } catch(e){}
   presStart();
   // «Darsliklar» tez ochilishi uchun — ro'yxat orqa fonda oldindan yuklanadi
   setTimeout(() => { if (DEMO) return; if (!MEM.get("/fapi/lugat")) api("/fapi/lugat").catch(() => {}); }, 1200);
