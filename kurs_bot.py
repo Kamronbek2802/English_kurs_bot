@@ -1146,7 +1146,7 @@ def block_public(b: dict, done: bool) -> dict:
         if b["kind"] == "speaking":
             out["qs"] = b["qs"]
         else:
-            out["qs"] = [q if done else {k: v for k, v in q.items() if k not in ("a", "why")} for q in b["qs"]]
+            out["qs"] = [q if done else {k: v for k, v in q.items() if k not in ("a", "why", "sayA")} for q in b["qs"]]
     if b["kind"] == "listening":
         out["script"] = b["script"] if done else None          # matn javobdan keyin ko'rinadi
         out["audio"] = audio_lines(b)                          # ovoz uchun (ekranda ko'rsatilmaydi)

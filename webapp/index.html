@@ -967,7 +967,10 @@ html[data-kl="ar"] .kw em[lang="en"]{unicode-bidi:normal;direction:ltr;font-size
 html[data-kl="ar"] .ktext p,html[data-kl="ar"] .ktask,html[data-kl="ar"] .kdet [lang="en"] p{font-size:22px;line-height:2.1;text-align:start}
 html[data-kl="ar"] .dgrid[lang="en"] span{font-size:20px}html[data-kl="ar"] .kqn div[lang="en"]{font-size:18px}
 html[data-kl="ar"] .kexp{font-size:16.5px;line-height:1.95}html[data-kl="ar"] textarea[lang="en"]{font-size:22px;direction:rtl}
-.kcs{display:flex;gap:6px;margin:0 0 10px}.kcs button{flex:1;padding:9px 8px;border:1.5px solid var(--line);border-radius:12px;background:var(--sheet);font-size:13.5px}.kcs button[aria-pressed="true"]{border-color:var(--me);box-shadow:0 0 0 1px var(--me);font-weight:700}
+.arl{display:flex;gap:10px;background:var(--sheet);border:1px solid var(--line);border-radius:16px;padding:10px;margin-bottom:8px}.arlc{width:84px;flex:none;border-radius:14px;background:var(--me-soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.arlc b{font-size:44px;line-height:1.35}.arlc span{font-size:15px}
+.arlb{flex:1;min-width:0}.arls,.arlf{display:grid;gap:6px;margin-top:7px}.arls{grid-template-columns:repeat(3,1fr)}.arlf{grid-template-columns:repeat(4,1fr)}.arls button{border:1.5px solid var(--me);border-radius:12px;padding:2px 4px 5px;background:var(--paper)}.arls b{display:block;font-size:27px;line-height:1.55}.arlf span{text-align:center;border-radius:10px;background:var(--paper);padding:2px 0 4px}.arlf b{display:block;font-size:22px;line-height:1.6}.arl small{font-size:11.5px;color:var(--ink-2)}
+.arl b,bdi{font-family:"Noto Naskh Arabic","Scheherazade New","Geeza Pro","Segoe UI","Traditional Arabic",serif}.arlb>div:first-child b{font-family:inherit}bdi.ars{cursor:pointer;border-bottom:2px dotted var(--me)}.arq{margin-left:auto;flex:none;width:44px;height:44px;border-radius:50%;background:var(--me);font-size:20px}.kqn:has(.arq){align-items:center}
+html[data-kl="ar"] .apvo{display:none}.kcs{display:flex;gap:6px;margin:0 0 10px}.kcs button{flex:1;padding:9px 8px;border:1.5px solid var(--line);border-radius:12px;background:var(--sheet);font-size:13.5px}.kcs button[aria-pressed="true"]{border-color:var(--me);box-shadow:0 0 0 1px var(--me);font-weight:700}
 </style>
 </head>
 <body>
@@ -2416,6 +2419,20 @@ async function renderLesson(){
 }
 const resTxt = b => b.res.total ? `${b.res.score}/${b.res.total}` : b.res.band != null ? `band ${bandTxt(b.res.band)}` : "bajarildi";
 
+/* 🕌 Harf kartalari: nomi, 4 shakli, bo‘g‘inlari — bosilsa o‘qiladi */
+const arLetters = ls => (ls || []).length ? `<p class="note" style="margin:10px 2px 6px">🔊 Harf yoki bo‘g‘inni bosing — o‘qib beradi.</p>` + ls.map(x => `<div class="arl"><button class="arlc" data-ars="${esc(x.say)}" aria-label="${esc(x.name)}"><b>${esc(x.c)}</b><span>🔊</span></button>
+    <div class="arlb"><div><b>${esc(x.name)}</b> <small>${esc(x.tr)}</small></div>
+      <div class="arls">${x.syl.map(([a, t]) => `<button data-ars="${esc(a)}"><b>${esc(a)}</b><small>${esc(t)}</small></button>`).join("")}</div>
+      <div class="arlf">${["alohida", "boshida", "o‘rtada", "oxirida"].map((n, i) => `<span><b>${esc(x.f[i])}</b><small>${n}</small></span>`).join("")}</div>
+      ${x.no ? `<small class="muted">⚠️ Keyingi harfga ulanmaydi</small>` : ""}</div></div>`).join("") : "";
+const arSay = t => say([{ t, v:"male" }], 1);
+/* qoida matnidagi har bir harakatli arabcha namuna ham bosiladi (ovozi bor bo‘lsa) */
+async function arSayBind(el){
+  if (!kArab()) return;
+  el.querySelectorAll("[data-ars]").forEach(b => b.onclick = e => { e.stopPropagation(); haptic(); arSay(b.dataset.ars); });
+  try { await audInit(); } catch(e){}
+  el.querySelectorAll(".kexp bdi, .kwhy bdi").forEach(b => { const t = audNorm(b.textContent); if (!audFind("male", t)) return; b.classList.add("ars"); b.onclick = () => { haptic(); arSay(t); }; });
+}
 function openBlock(L, i){
   const b = L.blocks[i];
   const head = `<h3><span>${KIND[b.kind][0]} ${esc(b.title)}</span><button data-close aria-label="Yopish">✕</button></h3><p class="note" style="margin:-6px 0 10px">${L.n}-kun · ⏱ ${b.min} daqiqa</p>`;
@@ -2425,9 +2442,10 @@ function openBlock(L, i){
     if (b.task_uz) body += `<p class="kuz">${kmd(b.task_uz)}</p>`;
     body += `<div class="kwords">${(b.words || []).map(w => `<div class="kw"><div><b data-nolat lang="en">${esc(w.w)}</b>${w.pos ? ` <i data-nolat>${esc(w.pos)}</i>` : ""} <button class="ksay" data-say="${esc(w.w)}" aria-label="Talaffuz">🔊</button></div><span>${esc(w.uz)}</span><em data-nolat lang="en">${esc(w.ex)}</em></div>`).join("")}</div>`;
   }
-  if (b.kind === "grammar") body += `<div class="kexp">${kmd(b.explain)}</div>`;
+  if (b.kind === "grammar") body += (b.explain ? `<div class="kexp">${kmd(b.explain)}</div>` : "") + arLetters(b.letters);
   if (b.kind === "reading") body += `<div class="ktimer" id="kTm"><button id="kTs">⏱ ${b.min} daqiqa — boshlash</button></div><div class="ktext" data-nolat lang="en">${esc(b.text).split(/\n\n+/).map((p, j) => j === 0 && !kArab() && p.split(" ").length < 12 && !/[.?!]$/.test(p) ? `<h4>${p}</h4>` : `<p>${p.replace(/\n/g, "<br>")}</p>`).join("")}</div>`;
-  if (b.kind === "listening") body += `${apHtml(K.rate || 0.9)}
+  const qVoice = b.kind === "listening" && !b.res && (b.qs || []).length && b.qs.every(q => q.say);      // har savolning o‘z ovozi — umumiy audio javobdan keyin
+  if (b.kind === "listening" && !qVoice) body += `${apHtml(K.rate || 0.9)}
       <p class="note" id="kPs" style="margin:6px 2px 10px">${b.res ? "Matn pastda ochiq." : "Avval savollarni o‘qib chiqing, so‘ng tinglang. Matn javob berganingizdan keyin ochiladi."}</p>`;
   if (b.kind === "writing") {
     body += `<div class="ktask" data-nolat lang="en">${kmd(b.task)}</div>${b.data ? kTable(b.data) : ""}<p class="kuz">${kmd(b.task_uz)}</p>`;
@@ -2448,7 +2466,8 @@ function openBlock(L, i){
   if (b.kind === "reading") kTimer($("#kTs"), b.min);
   if (b.kind === "speaking" && b.part === 2) kTimer($("#kTs2"), 3, [60, "Endi gapiring! 🎙"]);
   if (b.kind === "speaking") bindQT(el);
-  if (b.kind === "listening") {
+  arSayBind(el);
+  if (b.kind === "listening" && !qVoice) {
     apMount(el, b.audio, { rate:K.rate || 0.9, check:async () => { if (!ttsOk() && !(await audHas(b.audio))) { ttsFallback(L, b); return false; } return true; },
       onEnd:() => { const p = $("#kPs"); if (p) p.textContent = "Tugadi — endi javob bering."; } });
   }
@@ -2483,7 +2502,7 @@ function kQuiz(L, i, box){
   const opt = q => q.t === "tfng" ? ["TRUE", "FALSE", "NOT GIVEN"] : q.t === "ynng" ? ["YES", "NO", "NOT GIVEN"] : q.opts || [];
   box.innerHTML = `<h4 class="kh">Savollar <small>${b.qs.length} ta</small></h4>` + b.qs.map((q, j) => {
     const g = given[j] ?? "", ok = oks ? oks[j] : null;
-    return `<div class="kqq${ok === 1 ? " right" : ok === 0 ? " wrong" : ""}" data-q="${j}"><div class="kqn"><span>${j + 1}</span><div data-nolat lang="en">${kmd(q.q)}</div></div>
+    return `<div class="kqq${ok === 1 ? " right" : ok === 0 ? " wrong" : ""}" data-q="${j}"><div class="kqn"><span>${j + 1}</span><div data-nolat lang="en">${kmd(q.q)}</div>${q.say || (R && q.sayA) ? `<button class="arq" data-ars="${esc(R && q.sayA ? q.sayA : q.say)}" aria-label="Tinglash">🔊</button>` : ""}</div>
       ${q.t === "gap" || q.t === "short" ? `<input data-in="${j}" value="${esc(g)}" ${R ? "readonly" : ""} autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="javob">`
         : q.t === "mcq" ? tilesHtml(opt(q), o => ({ attr:`data-o="${j}" data-v="${esc(o)}" aria-pressed="${g === o}"`, dis:R, cls:R && o === q.a ? "key" : "" }), ` data-nolat lang="en"`)
         : `<div class="kopts row" data-nolat lang="en">${opt(q).map(o => `<button data-o="${j}" data-v="${esc(o)}" aria-pressed="${g === o}" ${R ? "disabled" : ""} class="${R && o === q.a ? "key" : ""}">${esc(o)}</button>`).join("")}</div>`}
@@ -2492,7 +2511,11 @@ function kQuiz(L, i, box){
     : `<button class="btn" id="kSub" style="width:100%;margin-top:12px">Tekshirish</button>`);
   const cur = () => b.qs.map((q, j) => { const inp = box.querySelector(`[data-in="${j}"]`); if (inp) return inp.value.trim(); const p = box.querySelector(`[data-o="${j}"][aria-pressed="true"]`); return p ? p.dataset.v : ""; });
   const keep = () => ls.set(`kq:${L.n}:${b.id}`, cur());
-  box.querySelectorAll("[data-o]").forEach(x => x.onclick = () => { box.querySelectorAll(`[data-o="${x.dataset.o}"]`).forEach(y => y.setAttribute("aria-pressed", y === x)); haptic(); keep(); });
+  box.querySelectorAll("[data-o]").forEach(x => x.onclick = () => { box.querySelectorAll(`[data-o="${x.dataset.o}"]`).forEach(y => y.setAttribute("aria-pressed", y === x)); haptic(); keep();
+    /* 🗣 javob belgilandi — keyingi javobsiz savol o‘zi aytiladi */
+    if (kArab() && !R) { const a = cur(), n = b.qs.findIndex((q, j) => j > +x.dataset.o && !a[j]); if (n === +x.dataset.o + 1 && b.qs[n].say) { const c = box.querySelector(`[data-q="${n}"]`); if (c) c.scrollIntoView({ block:"center", behavior:"smooth" }); setTimeout(() => { if (box.isConnected) arSay(b.qs[n].say); }, 350); } } });
+  if (kArab()) { box.querySelectorAll("[data-ars]").forEach(x => x.onclick = e => { e.stopPropagation(); haptic(); arSay(x.dataset.ars); });
+    if (!R && b.kind === "listening" && b.qs[0].say && !cur()[0]) setTimeout(() => { if (box.isConnected) arSay(b.qs[0].say); }, 500); }
   box.querySelectorAll("[data-in]").forEach(x => x.oninput = keep);
   const sb = box.querySelector("#kSub");
   if (sb) sb.onclick = async () => {

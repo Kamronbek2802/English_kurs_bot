@@ -9,7 +9,144 @@
     "kind": "grammar",
     "title": "Harflar: م ن ه و ي",
     "min": 12,
-    "explain": "**Hamza ء** — bo‘g‘izdagi qisqa uzilish. Ko‘pincha tayanch ustida keladi: أ إ ؤ ئ. So‘z boshida: أَبٌ (ab — ota), إِبِلٌ (ibil — tuyalar).\nو va ي ham undosh (w, y), ham cho‘ziq unli (ū, ī) bo‘la oladi — ertaga o‘rganamiz.\n\n**م  mīm** — m\nalohida م   boshida مـ   o‘rtada ـمـ   oxirida ـم\nمَ = ma   مِ = mi   مُ = mu\n\n**ن  nūn** — n\nalohida ن   boshida نـ   o‘rtada ـنـ   oxirida ـن\nنَ = na   نِ = ni   نُ = nu\n\n**ه  hāʼ** — h (yengil, inglizcha home)\nalohida ه   boshida هـ   o‘rtada ـهـ   oxirida ـه\nهَ = ha   هِ = hi   هُ = hu\n\n**و  wāw** — w yoki cho‘ziq ū\nalohida و   boshida و   o‘rtada ـو   oxirida ـو\nوَ = wa   وِ = wi   وُ = wu\nKeyingi harfga ulanmaydi.\n\n**ي  yāʼ** — y yoki cho‘ziq ī\nalohida ي   boshida يـ   o‘rtada ـيـ   oxirida ـي\nيَ = ya   يِ = yi   يُ = yu",
+    "explain": "**Hamza ء** — bo‘g‘izdagi qisqa uzilish. Ko‘pincha tayanch ustida keladi: أ إ ؤ ئ. So‘z boshida: أَبٌ (ab — ota), إِبِلٌ (ibil — tuyalar).\nو va ي ham undosh (w, y), ham cho‘ziq unli (ū, ī) bo‘la oladi — ertaga o‘rganamiz.",
+    "letters": [
+     {
+      "c": "م",
+      "name": "mīm",
+      "tr": "m",
+      "f": [
+       "م",
+       "مـ",
+       "ـمـ",
+       "ـم"
+      ],
+      "no": false,
+      "say": "مِيمْ",
+      "syl": [
+       [
+        "مَ",
+        "ma"
+       ],
+       [
+        "مِ",
+        "mi"
+       ],
+       [
+        "مُ",
+        "mu"
+       ]
+      ]
+     },
+     {
+      "c": "ن",
+      "name": "nūn",
+      "tr": "n",
+      "f": [
+       "ن",
+       "نـ",
+       "ـنـ",
+       "ـن"
+      ],
+      "no": false,
+      "say": "نُونْ",
+      "syl": [
+       [
+        "نَ",
+        "na"
+       ],
+       [
+        "نِ",
+        "ni"
+       ],
+       [
+        "نُ",
+        "nu"
+       ]
+      ]
+     },
+     {
+      "c": "ه",
+      "name": "hāʼ",
+      "tr": "h (yengil, inglizcha home)",
+      "f": [
+       "ه",
+       "هـ",
+       "ـهـ",
+       "ـه"
+      ],
+      "no": false,
+      "say": "هَاءْ",
+      "syl": [
+       [
+        "هَ",
+        "ha"
+       ],
+       [
+        "هِ",
+        "hi"
+       ],
+       [
+        "هُ",
+        "hu"
+       ]
+      ]
+     },
+     {
+      "c": "و",
+      "name": "wāw",
+      "tr": "w yoki cho‘ziq ū",
+      "f": [
+       "و",
+       "و",
+       "ـو",
+       "ـو"
+      ],
+      "no": true,
+      "say": "وَاوْ",
+      "syl": [
+       [
+        "وَ",
+        "wa"
+       ],
+       [
+        "وِ",
+        "wi"
+       ],
+       [
+        "وُ",
+        "wu"
+       ]
+      ]
+     },
+     {
+      "c": "ي",
+      "name": "yāʼ",
+      "tr": "y yoki cho‘ziq ī",
+      "f": [
+       "ي",
+       "يـ",
+       "ـيـ",
+       "ـي"
+      ],
+      "no": false,
+      "say": "يَاءْ",
+      "syl": [
+       [
+        "يَ",
+        "ya"
+       ],
+       [
+        "يِ",
+        "yi"
+       ],
+       [
+        "يُ",
+        "yu"
+       ]
+      ]
+     }
+    ],
     "qs": [
      {
       "t": "mcq",
@@ -21,7 +158,8 @@
        "ز"
       ],
       "a": "م",
-      "why": "م — mīm: m."
+      "why": "م — mīm: m.",
+      "say": "مِيمْ"
      },
      {
       "t": "mcq",
@@ -33,7 +171,8 @@
        "nūn"
       ],
       "a": "mīm",
-      "why": "Shakllari: alohida م · boshida مـ · o‘rtada ـمـ · oxirida ـم."
+      "why": "Shakllari: alohida م · boshida مـ · o‘rtada ـمـ · oxirida ـم.",
+      "sayA": "مِيمْ"
      },
      {
       "t": "mcq",
@@ -45,7 +184,8 @@
        "mi"
       ],
       "a": "mu",
-      "why": "م = m, harakat = u."
+      "why": "م = m, harakat = u.",
+      "sayA": "مُ"
      },
      {
       "t": "mcq",
@@ -57,7 +197,8 @@
        "ف"
       ],
       "a": "ن",
-      "why": "ن — nūn: n."
+      "why": "ن — nūn: n.",
+      "say": "نُونْ"
      },
      {
       "t": "mcq",
@@ -69,7 +210,8 @@
        "nūn"
       ],
       "a": "nūn",
-      "why": "Shakllari: alohida ن · boshida نـ · o‘rtada ـنـ · oxirida ـن."
+      "why": "Shakllari: alohida ن · boshida نـ · o‘rtada ـنـ · oxirida ـن.",
+      "sayA": "نُونْ"
      },
      {
       "t": "mcq",
@@ -81,7 +223,8 @@
        "na"
       ],
       "a": "na",
-      "why": "ن = n, harakat = a."
+      "why": "ن = n, harakat = a.",
+      "sayA": "نَ"
      },
      {
       "t": "mcq",
@@ -93,7 +236,8 @@
        "ن"
       ],
       "a": "ه",
-      "why": "ه — hāʼ: h (yengil, inglizcha home)."
+      "why": "ه — hāʼ: h (yengil, inglizcha home).",
+      "say": "هَاءْ"
      },
      {
       "t": "mcq",
@@ -105,7 +249,8 @@
        "ḥāʼ"
       ],
       "a": "hāʼ",
-      "why": "Shakllari: alohida ه · boshida هـ · o‘rtada ـهـ · oxirida ـه."
+      "why": "Shakllari: alohida ه · boshida هـ · o‘rtada ـهـ · oxirida ـه.",
+      "sayA": "هَاءْ"
      },
      {
       "t": "mcq",
@@ -117,7 +262,8 @@
        "dha"
       ],
       "a": "ha",
-      "why": "ه = h, harakat = a."
+      "why": "ه = h, harakat = a.",
+      "sayA": "هَ"
      },
      {
       "t": "mcq",
@@ -129,7 +275,8 @@
        "خ"
       ],
       "a": "و",
-      "why": "و — wāw: w yoki cho‘ziq ū."
+      "why": "و — wāw: w yoki cho‘ziq ū.",
+      "say": "وَاوْ"
      },
      {
       "t": "mcq",
@@ -141,7 +288,8 @@
        "wāw"
       ],
       "a": "wāw",
-      "why": "Shakllari: alohida و · boshida و · o‘rtada ـو · oxirida ـو."
+      "why": "Shakllari: alohida و · boshida و · o‘rtada ـو · oxirida ـو.",
+      "sayA": "وَاوْ"
      },
      {
       "t": "mcq",
@@ -153,7 +301,8 @@
        "wi"
       ],
       "a": "wu",
-      "why": "و = w, harakat = u."
+      "why": "و = w, harakat = u.",
+      "sayA": "وُ"
      },
      {
       "t": "mcq",
@@ -165,7 +314,8 @@
        "ي"
       ],
       "a": "ي",
-      "why": "ي — yāʼ: y yoki cho‘ziq ī."
+      "why": "ي — yāʼ: y yoki cho‘ziq ī.",
+      "say": "يَاءْ"
      },
      {
       "t": "mcq",
@@ -177,7 +327,8 @@
        "tāʼ"
       ],
       "a": "yāʼ",
-      "why": "Shakllari: alohida ي · boshida يـ · o‘rtada ـيـ · oxirida ـي."
+      "why": "Shakllari: alohida ي · boshida يـ · o‘rtada ـيـ · oxirida ـي.",
+      "sayA": "يَاءْ"
      },
      {
       "t": "mcq",
@@ -189,7 +340,8 @@
        "yi"
       ],
       "a": "ya",
-      "why": "ي = y, harakat = a."
+      "why": "ي = y, harakat = a.",
+      "sayA": "يَ"
      },
      {
       "t": "mcq",
@@ -201,7 +353,8 @@
        "lām"
       ],
       "a": "hamza",
-      "why": "أ — alif ustida hamza."
+      "why": "أ — alif ustida hamza.",
+      "say": "أَبٌ"
      },
      {
       "t": "mcq",
@@ -213,7 +366,8 @@
        "و"
       ],
       "a": "و",
-      "why": "vov — ulanmaydigan oltilikdan."
+      "why": "vov — ulanmaydigan oltilikdan.",
+      "sayA": "وَاوْ"
      }
     ]
    },
@@ -284,7 +438,8 @@
        "تِينٌ"
       ],
       "a": "مَاءٌ",
-      "why": "هٰذَا مَاءٌ — Bu suv."
+      "why": "هٰذَا مَاءٌ — Bu suv.",
+      "sayA": "مَاءٌ"
      },
      {
       "t": "mcq",
@@ -296,7 +451,8 @@
        "gul (atirgul)"
       ],
       "a": "ota",
-      "why": "أَبٌ (abun) — ota."
+      "why": "أَبٌ (abun) — ota.",
+      "say": "أَبٌ"
      },
      {
       "t": "mcq",
@@ -308,7 +464,8 @@
        "عِنَبٌ"
       ],
       "a": "يَدٌ",
-      "why": "هٰذِهِ يَدٌ — Bu qo‘l."
+      "why": "هٰذِهِ يَدٌ — Bu qo‘l.",
+      "sayA": "يَدٌ"
      },
      {
       "t": "mcq",
@@ -320,7 +477,8 @@
        "abun"
       ],
       "a": "abun",
-      "why": "أَبٌ = abun."
+      "why": "أَبٌ = abun.",
+      "sayA": "أَبٌ"
      },
      {
       "t": "mcq",
@@ -332,7 +490,8 @@
        "baytun"
       ],
       "a": "nārun",
-      "why": "نَارٌ = nārun."
+      "why": "نَارٌ = nārun.",
+      "sayA": "نَارٌ"
      },
      {
       "t": "mcq",
@@ -344,7 +503,8 @@
        "ضَيْفٌ"
       ],
       "a": "أَبٌ",
-      "why": "هٰذَا أَبٌ — Bu ota."
+      "why": "هٰذَا أَبٌ — Bu ota.",
+      "sayA": "أَبٌ"
      },
      {
       "t": "mcq",
@@ -356,7 +516,8 @@
        "ummun"
       ],
       "a": "ummun",
-      "why": "أُمٌّ = ummun."
+      "why": "أُمٌّ = ummun.",
+      "sayA": "أُمٌّ"
      },
      {
       "t": "mcq",
@@ -368,7 +529,8 @@
        "xātamun"
       ],
       "a": "māʼun",
-      "why": "مَاءٌ = māʼun."
+      "why": "مَاءٌ = māʼun.",
+      "sayA": "مَاءٌ"
      },
      {
       "t": "mcq",
@@ -380,7 +542,8 @@
        "suv"
       ],
       "a": "suv",
-      "why": "مَاءٌ (māʼun) — suv."
+      "why": "مَاءٌ (māʼun) — suv.",
+      "say": "مَاءٌ"
      },
      {
       "t": "mcq",
@@ -392,7 +555,8 @@
        "daryo"
       ],
       "a": "daryo",
-      "why": "نَهْرٌ (nahrun) — daryo."
+      "why": "نَهْرٌ (nahrun) — daryo.",
+      "say": "نَهْرٌ"
      },
      {
       "t": "mcq",
@@ -404,7 +568,8 @@
        "uzum"
       ],
       "a": "qo‘l",
-      "why": "يَدٌ (yadun) — qo‘l."
+      "why": "يَدٌ (yadun) — qo‘l.",
+      "say": "يَدٌ"
      },
      {
       "t": "mcq",
@@ -416,7 +581,8 @@
        "tog‘"
       ],
       "a": "olov",
-      "why": "نَارٌ (nārun) — olov."
+      "why": "نَارٌ (nārun) — olov.",
+      "say": "نَارٌ"
      },
      {
       "t": "mcq",
@@ -428,7 +594,8 @@
        "صَيْفٌ"
       ],
       "a": "نَارٌ",
-      "why": "هٰذِهِ نَارٌ — Bu olov."
+      "why": "هٰذِهِ نَارٌ — Bu olov.",
+      "sayA": "نَارٌ"
      },
      {
       "t": "mcq",
@@ -440,7 +607,8 @@
        "yog‘"
       ],
       "a": "ona",
-      "why": "أُمٌّ (ummun) — ona."
+      "why": "أُمٌّ (ummun) — ona.",
+      "say": "أُمٌّ"
      },
      {
       "t": "mcq",
@@ -452,7 +620,8 @@
        "نَهْرٌ"
       ],
       "a": "نَهْرٌ",
-      "why": "هٰذَا نَهْرٌ — Bu daryo."
+      "why": "هٰذَا نَهْرٌ — Bu daryo.",
+      "sayA": "نَهْرٌ"
      },
      {
       "t": "mcq",
@@ -464,7 +633,8 @@
        "arqon"
       ],
       "a": "o‘g‘il bola",
-      "why": "وَلَدٌ (waladun) — o‘g‘il bola."
+      "why": "وَلَدٌ (waladun) — o‘g‘il bola.",
+      "say": "وَلَدٌ"
      },
      {
       "t": "mcq",
@@ -476,7 +646,8 @@
        "عَسَلٌ"
       ],
       "a": "أُمٌّ",
-      "why": "هٰذِهِ أُمٌّ — Bu ona."
+      "why": "هٰذِهِ أُمٌّ — Bu ona.",
+      "sayA": "أُمٌّ"
      },
      {
       "t": "mcq",
@@ -488,7 +659,8 @@
        "وَلَدٌ"
       ],
       "a": "وَلَدٌ",
-      "why": "هٰذَا وَلَدٌ — Bu o‘g‘il bola."
+      "why": "هٰذَا وَلَدٌ — Bu o‘g‘il bola.",
+      "sayA": "وَلَدٌ"
      }
     ]
    },
@@ -510,7 +682,8 @@
        "o‘g‘il bola"
       ],
       "a": "o‘g‘il bola",
-      "why": "waladun."
+      "why": "waladun.",
+      "say": "وَلَدٌ"
      },
      {
       "t": "mcq",
@@ -522,7 +695,8 @@
        "nārun"
       ],
       "a": "nahrun",
-      "why": "na-h-run."
+      "why": "na-h-run.",
+      "sayA": "نَهْرٌ"
      },
      {
       "t": "mcq",
@@ -534,7 +708,8 @@
        "ota"
       ],
       "a": "ona",
-      "why": "ummun."
+      "why": "ummun.",
+      "say": "أُمٌّ"
      }
     ]
    },
@@ -543,7 +718,7 @@
     "kind": "listening",
     "title": "So‘zlarni tinglang",
     "min": 8,
-    "tip": "2–3 marta tinglang, har qatorni ovoz chiqarib takrorlang.",
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
     "voices": {
      "A": "male",
      "B": "male"
@@ -552,27 +727,68 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "Ikkinchi aytilgan so‘z nima?",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "suv",
-       "olov",
-       "ona",
+       "uzuk",
+       "olma",
+       "uzum",
        "ota"
       ],
-      "a": "ona",
-      "why": "ummun."
+      "a": "ota",
+      "why": "أَبٌ (abun) — ota.",
+      "say": "أَبٌ"
      },
      {
       "t": "mcq",
-      "q": "To‘rtinchi aytilgan so‘z nima?",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
+       "anjir",
+       "ona",
+       "bola (kichik)",
+       "qalam"
+      ],
+      "a": "ona",
+      "why": "أُمٌّ (ummun) — ona.",
+      "say": "أُمٌّ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sut",
+       "daraxtlar",
        "o‘g‘il bola",
-       "olov",
+       "tun"
+      ],
+      "a": "o‘g‘il bola",
+      "why": "وَلَدٌ (waladun) — o‘g‘il bola.",
+      "say": "وَلَدٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "daryo",
+       "sut",
        "suv",
-       "qo‘l"
+       "kitob"
       ],
       "a": "suv",
-      "why": "māʼun."
+      "why": "مَاءٌ (māʼun) — suv.",
+      "say": "مَاءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yurak",
+       "asal",
+       "baliq",
+       "olov"
+      ],
+      "a": "olov",
+      "why": "نَارٌ (nārun) — olov.",
+      "say": "نَارٌ"
      }
     ]
    },
@@ -616,7 +832,8 @@
        "bā"
       ],
       "a": "bū",
-      "why": "Zamma + و."
+      "why": "Zamma + و.",
+      "sayA": "بُو"
      },
      {
       "t": "mcq",
@@ -628,7 +845,8 @@
        "nūrun"
       ],
       "a": "nūrun",
-      "why": "Zamma + و = ū."
+      "why": "Zamma + و = ū.",
+      "sayA": "نُورٌ"
      },
      {
       "t": "mcq",
@@ -640,7 +858,8 @@
        "ā"
       ],
       "a": "ay",
-      "why": "Fatha va sukunli ي."
+      "why": "Fatha va sukunli ي.",
+      "say": "بَيْتٌ"
      },
      {
       "t": "mcq",
@@ -652,7 +871,8 @@
        "نُورٌ"
       ],
       "a": "دِينٌ",
-      "why": "dīnun."
+      "why": "dīnun.",
+      "sayA": "دِينٌ"
      }
     ]
    },
@@ -723,7 +943,8 @@
        "ʻasalun"
       ],
       "a": "ṣagʻīrun",
-      "why": "صَغِيرٌ = ṣagʻīrun."
+      "why": "صَغِيرٌ = ṣagʻīrun.",
+      "sayA": "صَغِيرٌ"
      },
      {
       "t": "mcq",
@@ -735,7 +956,8 @@
        "qalam"
       ],
       "a": "bozor",
-      "why": "سُوقٌ (sūqun) — bozor."
+      "why": "سُوقٌ (sūqun) — bozor.",
+      "say": "سُوقٌ"
      },
      {
       "t": "mcq",
@@ -747,7 +969,8 @@
        "dīnun"
       ],
       "a": "jadīdun",
-      "why": "جَدِيدٌ = jadīdun."
+      "why": "جَدِيدٌ = jadīdun.",
+      "sayA": "جَدِيدٌ"
      },
      {
       "t": "mcq",
@@ -759,7 +982,8 @@
        "anjir"
       ],
       "a": "nur, yorug‘lik",
-      "why": "نُورٌ (nūrun) — nur, yorug‘lik."
+      "why": "نُورٌ (nūrun) — nur, yorug‘lik.",
+      "say": "نُورٌ"
      },
      {
       "t": "mcq",
@@ -771,7 +995,8 @@
        "سُوقٌ"
       ],
       "a": "نُورٌ",
-      "why": "هٰذَا نُورٌ — Bu yorug‘lik."
+      "why": "هٰذَا نُورٌ — Bu yorug‘lik.",
+      "sayA": "نُورٌ"
      },
      {
       "t": "mcq",
@@ -783,7 +1008,8 @@
        "yangi"
       ],
       "a": "katta",
-      "why": "كَبِيرٌ (kabīrun) — katta."
+      "why": "كَبِيرٌ (kabīrun) — katta.",
+      "say": "كَبِيرٌ"
      },
      {
       "t": "mcq",
@@ -795,7 +1021,8 @@
        "شَجَرٌ"
       ],
       "a": "صَدِيقٌ",
-      "why": "هٰذَا صَدِيقٌ — Bu do‘st."
+      "why": "هٰذَا صَدِيقٌ — Bu do‘st.",
+      "sayA": "صَدِيقٌ"
      },
      {
       "t": "mcq",
@@ -807,7 +1034,8 @@
        "عَسَلٌ"
       ],
       "a": "جَدِيدٌ",
-      "why": "كِتَابٌ جَدِيدٌ — Yangi kitob."
+      "why": "كِتَابٌ جَدِيدٌ — Yangi kitob.",
+      "sayA": "جَدِيدٌ"
      },
      {
       "t": "mcq",
@@ -819,7 +1047,8 @@
        "yangi"
       ],
       "a": "yangi",
-      "why": "جَدِيدٌ (jadīdun) — yangi."
+      "why": "جَدِيدٌ (jadīdun) — yangi.",
+      "say": "جَدِيدٌ"
      },
      {
       "t": "mcq",
@@ -831,7 +1060,8 @@
        "وَرْدٌ"
       ],
       "a": "كَبِيرٌ",
-      "why": "بَيْتٌ كَبِيرٌ — Katta uy."
+      "why": "بَيْتٌ كَبِيرٌ — Katta uy.",
+      "sayA": "كَبِيرٌ"
      },
      {
       "t": "mcq",
@@ -843,7 +1073,8 @@
        "dīnun"
       ],
       "a": "dīnun",
-      "why": "دِينٌ = dīnun."
+      "why": "دِينٌ = dīnun.",
+      "sayA": "دِينٌ"
      },
      {
       "t": "mcq",
@@ -855,7 +1086,8 @@
        "din"
       ],
       "a": "din",
-      "why": "دِينٌ (dīnun) — din."
+      "why": "دِينٌ (dīnun) — din.",
+      "say": "دِينٌ"
      },
      {
       "t": "mcq",
@@ -867,7 +1099,8 @@
        "yoz"
       ],
       "a": "kichik",
-      "why": "صَغِيرٌ (ṣagʻīrun) — kichik."
+      "why": "صَغِيرٌ (ṣagʻīrun) — kichik.",
+      "say": "صَغِيرٌ"
      },
      {
       "t": "mcq",
@@ -879,7 +1112,8 @@
        "ظَرْفٌ"
       ],
       "a": "صَغِيرٌ",
-      "why": "وَلَدٌ صَغِيرٌ — Kichik bola."
+      "why": "وَلَدٌ صَغِيرٌ — Kichik bola.",
+      "sayA": "صَغِيرٌ"
      },
      {
       "t": "mcq",
@@ -891,7 +1125,8 @@
        "دِينٌ"
       ],
       "a": "دِينٌ",
-      "why": "هٰذَا دِينٌ — Bu din."
+      "why": "هٰذَا دِينٌ — Bu din.",
+      "sayA": "دِينٌ"
      },
      {
       "t": "mcq",
@@ -903,7 +1138,8 @@
        "ṣadīqun"
       ],
       "a": "ṣadīqun",
-      "why": "صَدِيقٌ = ṣadīqun."
+      "why": "صَدِيقٌ = ṣadīqun.",
+      "sayA": "صَدِيقٌ"
      },
      {
       "t": "mcq",
@@ -915,7 +1151,8 @@
        "do‘st"
       ],
       "a": "do‘st",
-      "why": "صَدِيقٌ (ṣadīqun) — do‘st."
+      "why": "صَدِيقٌ (ṣadīqun) — do‘st.",
+      "say": "صَدِيقٌ"
      },
      {
       "t": "mcq",
@@ -927,7 +1164,8 @@
        "بَيْتٌ"
       ],
       "a": "سُوقٌ",
-      "why": "هٰذِهِ سُوقٌ — Bu bozor."
+      "why": "هٰذِهِ سُوقٌ — Bu bozor.",
+      "sayA": "سُوقٌ"
      }
     ]
    },
@@ -949,7 +1187,8 @@
        "yangi kitob"
       ],
       "a": "yangi kitob",
-      "why": "Sifat otdan keyin keladi."
+      "why": "Sifat otdan keyin keladi.",
+      "say": "كِتَابٌ جَدِيدٌ"
      },
      {
       "t": "mcq",
@@ -961,7 +1200,8 @@
        "katta uy"
       ],
       "a": "katta uy",
-      "why": "kabīrun — katta."
+      "why": "kabīrun — katta.",
+      "say": "بَيْتٌ كَبِيرٌ"
      }
     ]
    },
@@ -970,7 +1210,7 @@
     "kind": "listening",
     "title": "Juft so‘zlar",
     "min": 8,
-    "tip": "2–3 marta tinglang, har qatorni ovoz chiqarib takrorlang.",
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
     "voices": {
      "A": "male",
      "B": "male"
@@ -979,27 +1219,55 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "Birinchi ibora nima?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "yangi kitob",
-       "katta uy",
-       "yorug‘lik",
-       "kichik bola"
+       "بَيْتٌ كَبِيرٌ",
+       "كِتَابٌ جَدِيدٌ",
+       "وَلَدٌ صَغِيرٌ",
+       "نُورٌ"
       ],
-      "a": "katta uy",
-      "why": "baytun kabīrun."
+      "a": "بَيْتٌ كَبِيرٌ",
+      "why": "بَيْتٌ كَبِيرٌ = baytun kabīrun.",
+      "say": "بَيْتٌ كَبِيرٌ"
      },
      {
       "t": "mcq",
-      "q": "Uchinchi ibora nima?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "yangi uy",
-       "katta uy",
-       "kichik bola",
-       "yangi kitob"
+       "وَلَدٌ صَغِيرٌ",
+       "بَيْتٌ كَبِيرٌ",
+       "كِتَابٌ جَدِيدٌ",
+       "نُورٌ"
       ],
-      "a": "yangi kitob",
-      "why": "kitābun jadīdun."
+      "a": "وَلَدٌ صَغِيرٌ",
+      "why": "وَلَدٌ صَغِيرٌ = waladun ṣagʻīrun.",
+      "say": "وَلَدٌ صَغِيرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "بَيْتٌ كَبِيرٌ",
+       "نُورٌ",
+       "كِتَابٌ جَدِيدٌ",
+       "وَلَدٌ صَغِيرٌ"
+      ],
+      "a": "كِتَابٌ جَدِيدٌ",
+      "why": "كِتَابٌ جَدِيدٌ = kitābun jadīdun.",
+      "say": "كِتَابٌ جَدِيدٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kiyim, ko‘ylak",
+       "qalam",
+       "nur, yorug‘lik",
+       "anjir"
+      ],
+      "a": "nur, yorug‘lik",
+      "why": "نُورٌ (nūrun) — nur, yorug‘lik.",
+      "say": "نُورٌ"
      }
     ]
    },
@@ -1043,7 +1311,8 @@
        "sukarun"
       ],
       "a": "sukkarun",
-      "why": "k ikkilanadi."
+      "why": "k ikkilanadi.",
+      "sayA": "سُكَّرٌ"
      },
      {
       "t": "mcq",
@@ -1055,7 +1324,8 @@
        "minna"
       ],
       "a": "min",
-      "why": "Nun sukunli."
+      "why": "Nun sukunli.",
+      "sayA": "مِنْ"
      },
      {
       "t": "mcq",
@@ -1067,7 +1337,8 @@
        "o‘qidi"
       ],
       "a": "o‘qitdi",
-      "why": "Shaddasi — o‘rgatish ma’nosi."
+      "why": "Shaddasi — o‘rgatish ma’nosi.",
+      "say": "دَرَّسَ"
      },
      {
       "t": "mcq",
@@ -1150,7 +1421,8 @@
        "قِطٌّ"
       ],
       "a": "قِطٌّ",
-      "why": "هٰذَا قِطٌّ — Bu mushuk."
+      "why": "هٰذَا قِطٌّ — Bu mushuk.",
+      "sayA": "قِطٌّ"
      },
      {
       "t": "mcq",
@@ -1162,7 +1434,8 @@
        "بَيْتٌ"
       ],
       "a": "حَقٌّ",
-      "why": "هٰذَا حَقٌّ — Bu haqiqat."
+      "why": "هٰذَا حَقٌّ — Bu haqiqat.",
+      "sayA": "حَقٌّ"
      },
      {
       "t": "mcq",
@@ -1174,7 +1447,8 @@
        "sukkarun"
       ],
       "a": "sukkarun",
-      "why": "سُكَّرٌ = sukkarun."
+      "why": "سُكَّرٌ = sukkarun.",
+      "sayA": "سُكَّرٌ"
      },
      {
       "t": "mcq",
@@ -1186,7 +1460,8 @@
        "عِنَبٌ"
       ],
       "a": "مُعَلِّمٌ",
-      "why": "هٰذَا مُعَلِّمٌ — Bu o‘qituvchi."
+      "why": "هٰذَا مُعَلِّمٌ — Bu o‘qituvchi.",
+      "sayA": "مُعَلِّمٌ"
      },
      {
       "t": "mcq",
@@ -1198,7 +1473,8 @@
        "kitob"
       ],
       "a": "deraza",
-      "why": "شُبَّاكٌ (shubbākun) — deraza."
+      "why": "شُبَّاكٌ (shubbākun) — deraza.",
+      "say": "شُبَّاكٌ"
      },
      {
       "t": "mcq",
@@ -1210,7 +1486,8 @@
        "جَدٌّ"
       ],
       "a": "جَدٌّ",
-      "why": "هٰذَا جَدٌّ — Bu bobo."
+      "why": "هٰذَا جَدٌّ — Bu bobo.",
+      "sayA": "جَدٌّ"
      },
      {
       "t": "mcq",
@@ -1222,7 +1499,8 @@
        "ḥaqqun"
       ],
       "a": "ḥaqqun",
-      "why": "حَقٌّ = ḥaqqun."
+      "why": "حَقٌّ = ḥaqqun.",
+      "sayA": "حَقٌّ"
      },
      {
       "t": "mcq",
@@ -1234,7 +1512,8 @@
        "tog‘"
       ],
       "a": "o‘qituvchi",
-      "why": "مُعَلِّمٌ (muʻallimun) — o‘qituvchi."
+      "why": "مُعَلِّمٌ (muʻallimun) — o‘qituvchi.",
+      "say": "مُعَلِّمٌ"
      },
      {
       "t": "mcq",
@@ -1246,7 +1525,8 @@
        "samakun"
       ],
       "a": "qiṭṭun",
-      "why": "قِطٌّ = qiṭṭun."
+      "why": "قِطٌّ = qiṭṭun.",
+      "sayA": "قِطٌّ"
      },
      {
       "t": "mcq",
@@ -1258,7 +1538,8 @@
        "bozor"
       ],
       "a": "bobo",
-      "why": "جَدٌّ (jaddun) — bobo."
+      "why": "جَدٌّ (jaddun) — bobo.",
+      "say": "جَدٌّ"
      },
      {
       "t": "mcq",
@@ -1270,7 +1551,8 @@
        "suv"
       ],
       "a": "shakar",
-      "why": "سُكَّرٌ (sukkarun) — shakar."
+      "why": "سُكَّرٌ (sukkarun) — shakar.",
+      "say": "سُكَّرٌ"
      },
      {
       "t": "mcq",
@@ -1282,7 +1564,8 @@
        "tog‘"
       ],
       "a": "talaba, o‘quvchi",
-      "why": "طَالِبٌ (ṭālibun) — talaba, o‘quvchi."
+      "why": "طَالِبٌ (ṭālibun) — talaba, o‘quvchi.",
+      "say": "طَالِبٌ"
      },
      {
       "t": "mcq",
@@ -1294,7 +1577,8 @@
        "نَارٌ"
       ],
       "a": "طَالِبٌ",
-      "why": "هٰذَا طَالِبٌ — Bu talaba."
+      "why": "هٰذَا طَالِبٌ — Bu talaba.",
+      "sayA": "طَالِبٌ"
      },
      {
       "t": "mcq",
@@ -1306,7 +1590,8 @@
        "مُعَلِّمٌ"
       ],
       "a": "سُكَّرٌ",
-      "why": "هٰذَا سُكَّرٌ — Bu shakar."
+      "why": "هٰذَا سُكَّرٌ — Bu shakar.",
+      "sayA": "سُكَّرٌ"
      },
      {
       "t": "mcq",
@@ -1318,7 +1603,8 @@
        "muʻallimun"
       ],
       "a": "muʻallimun",
-      "why": "مُعَلِّمٌ = muʻallimun."
+      "why": "مُعَلِّمٌ = muʻallimun.",
+      "sayA": "مُعَلِّمٌ"
      },
      {
       "t": "mcq",
@@ -1330,7 +1616,8 @@
        "daryo"
       ],
       "a": "mushuk",
-      "why": "قِطٌّ (qiṭṭun) — mushuk."
+      "why": "قِطٌّ (qiṭṭun) — mushuk.",
+      "say": "قِطٌّ"
      },
      {
       "t": "mcq",
@@ -1342,7 +1629,8 @@
        "بَيْتٌ"
       ],
       "a": "شُبَّاكٌ",
-      "why": "هٰذَا شُبَّاكٌ — Bu deraza."
+      "why": "هٰذَا شُبَّاكٌ — Bu deraza.",
+      "sayA": "شُبَّاكٌ"
      },
      {
       "t": "mcq",
@@ -1354,7 +1642,8 @@
        "haq, haqiqat"
       ],
       "a": "haq, haqiqat",
-      "why": "حَقٌّ (ḥaqqun) — haq, haqiqat."
+      "why": "حَقٌّ (ḥaqqun) — haq, haqiqat.",
+      "say": "حَقٌّ"
      }
     ]
    },
@@ -1376,7 +1665,8 @@
        "katta o‘qituvchi"
       ],
       "a": "yangi o‘qituvchi",
-      "why": "muʻallimun jadīdun."
+      "why": "muʻallimun jadīdun.",
+      "say": "مُعَلِّمٌ جَدِيدٌ"
      },
      {
       "t": "mcq",
@@ -1388,7 +1678,8 @@
        "it"
       ],
       "a": "mushuk",
-      "why": "qiṭṭun."
+      "why": "qiṭṭun.",
+      "say": "قِطٌّ"
      }
     ]
    },
@@ -1397,7 +1688,7 @@
     "kind": "listening",
     "title": "So‘zlarni tinglang",
     "min": 8,
-    "tip": "2–3 marta tinglang, har qatorni ovoz chiqarib takrorlang.",
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
     "voices": {
      "A": "male",
      "B": "male"
@@ -1406,27 +1697,68 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "Birinchi aytilgan so‘z nima?",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
+       "katta",
+       "it",
        "o‘qituvchi",
-       "talaba",
-       "shakar",
-       "deraza"
+       "bola (kichik)"
       ],
       "a": "o‘qituvchi",
-      "why": "muʻallimun."
+      "why": "مُعَلِّمٌ (muʻallimun) — o‘qituvchi.",
+      "say": "مُعَلِّمٌ"
      },
      {
       "t": "mcq",
-      "q": "To‘rtinchi aytilgan so‘z nima?",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "talaba",
-       "mushuk",
-       "deraza",
+       "fil",
+       "qalam",
+       "katta",
+       "talaba, o‘quvchi"
+      ],
+      "a": "talaba, o‘quvchi",
+      "why": "طَالِبٌ (ṭālibun) — talaba, o‘quvchi.",
+      "say": "طَالِبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yoz",
+       "eshik",
+       "bobo",
        "shakar"
       ],
+      "a": "shakar",
+      "why": "سُكَّرٌ (sukkarun) — shakar.",
+      "say": "سُكَّرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shifokor",
+       "deraza",
+       "nur, yorug‘lik",
+       "daryo"
+      ],
       "a": "deraza",
-      "why": "shubbākun."
+      "why": "شُبَّاكٌ (shubbākun) — deraza.",
+      "say": "شُبَّاكٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mushuk",
+       "fil",
+       "kiyim, ko‘ylak",
+       "bozor"
+      ],
+      "a": "mushuk",
+      "why": "قِطٌّ (qiṭṭun) — mushuk.",
+      "say": "قِطٌّ"
      }
     ]
    },
@@ -1470,7 +1802,8 @@
        "kitābin"
       ],
       "a": "kitāban",
-      "why": "Fathali tanvin — an."
+      "why": "Fathali tanvin — an.",
+      "sayA": "كِتَابًا"
      },
      {
       "t": "mcq",
@@ -1494,7 +1827,9 @@
        "طَلَبٌ"
       ],
       "a": "طَالِبَةٌ",
-      "why": "ة qo‘shiladi."
+      "why": "ة qo‘shiladi.",
+      "say": "طَالِبٌ",
+      "sayA": "طَالِبَةٌ"
      },
      {
       "t": "mcq",
@@ -1506,7 +1841,8 @@
        "maktab"
       ],
       "a": "o‘qituvchi ayol",
-      "why": "-a(tun) — ayol."
+      "why": "-a(tun) — ayol.",
+      "say": "مُعَلِّمَةٌ"
      }
     ]
    },
@@ -1577,7 +1913,8 @@
        "fil"
       ],
       "a": "shahar",
-      "why": "مَدِينَةٌ (madīnatun) — shahar."
+      "why": "مَدِينَةٌ (madīnatun) — shahar.",
+      "say": "مَدِينَةٌ"
      },
      {
       "t": "mcq",
@@ -1589,7 +1926,8 @@
        "قِطٌّ"
       ],
       "a": "مَدْرَسَةٌ",
-      "why": "هٰذِهِ مَدْرَسَةٌ — Bu maktab."
+      "why": "هٰذِهِ مَدْرَسَةٌ — Bu maktab.",
+      "sayA": "مَدْرَسَةٌ"
      },
      {
       "t": "mcq",
@@ -1601,7 +1939,8 @@
        "sut"
       ],
       "a": "xona",
-      "why": "غُرْفَةٌ (gʻurfatun) — xona."
+      "why": "غُرْفَةٌ (gʻurfatun) — xona.",
+      "say": "غُرْفَةٌ"
      },
      {
       "t": "mcq",
@@ -1613,7 +1952,8 @@
        "وَرْدٌ"
       ],
       "a": "شَجَرَةٌ",
-      "why": "هٰذِهِ شَجَرَةٌ — Bu daraxt."
+      "why": "هٰذِهِ شَجَرَةٌ — Bu daraxt.",
+      "sayA": "شَجَرَةٌ"
      },
      {
       "t": "mcq",
@@ -1625,7 +1965,8 @@
        "mushuk"
       ],
       "a": "soat",
-      "why": "سَاعَةٌ (sāʻatun) — soat."
+      "why": "سَاعَةٌ (sāʻatun) — soat.",
+      "say": "سَاعَةٌ"
      },
      {
       "t": "mcq",
@@ -1637,7 +1978,8 @@
        "نُورٌ"
       ],
       "a": "سَيَّارَةٌ",
-      "why": "هٰذِهِ سَيَّارَةٌ — Bu mashina."
+      "why": "هٰذِهِ سَيَّارَةٌ — Bu mashina.",
+      "sayA": "سَيَّارَةٌ"
      },
      {
       "t": "mcq",
@@ -1649,7 +1991,8 @@
        "qalbun"
       ],
       "a": "gʻurfatun",
-      "why": "غُرْفَةٌ = gʻurfatun."
+      "why": "غُرْفَةٌ = gʻurfatun.",
+      "sayA": "غُرْفَةٌ"
      },
      {
       "t": "mcq",
@@ -1661,7 +2004,8 @@
        "baliq"
       ],
       "a": "maktab",
-      "why": "مَدْرَسَةٌ (madrasatun) — maktab."
+      "why": "مَدْرَسَةٌ (madrasatun) — maktab.",
+      "say": "مَدْرَسَةٌ"
      },
      {
       "t": "mcq",
@@ -1673,7 +2017,8 @@
        "غُرْفَةٌ"
       ],
       "a": "غُرْفَةٌ",
-      "why": "هٰذِهِ غُرْفَةٌ — Bu xona."
+      "why": "هٰذِهِ غُرْفَةٌ — Bu xona.",
+      "sayA": "غُرْفَةٌ"
      },
      {
       "t": "mcq",
@@ -1685,7 +2030,8 @@
        "ummun"
       ],
       "a": "madrasatun",
-      "why": "مَدْرَسَةٌ = madrasatun."
+      "why": "مَدْرَسَةٌ = madrasatun.",
+      "sayA": "مَدْرَسَةٌ"
      },
      {
       "t": "mcq",
@@ -1697,7 +2043,8 @@
        "زَيْتٌ"
       ],
       "a": "سَاعَةٌ",
-      "why": "هٰذِهِ سَاعَةٌ — Bu soat."
+      "why": "هٰذِهِ سَاعَةٌ — Bu soat.",
+      "sayA": "سَاعَةٌ"
      },
      {
       "t": "mcq",
@@ -1709,7 +2056,8 @@
        "شَجَرَةٌ"
       ],
       "a": "وَرَقَةٌ",
-      "why": "هٰذِهِ وَرَقَةٌ — Bu varaq."
+      "why": "هٰذِهِ وَرَقَةٌ — Bu varaq.",
+      "sayA": "وَرَقَةٌ"
      },
      {
       "t": "mcq",
@@ -1721,7 +2069,8 @@
        "ẓarfun"
       ],
       "a": "madīnatun",
-      "why": "مَدِينَةٌ = madīnatun."
+      "why": "مَدِينَةٌ = madīnatun.",
+      "sayA": "مَدِينَةٌ"
      },
      {
       "t": "mcq",
@@ -1733,7 +2082,8 @@
        "xātamun"
       ],
       "a": "sayyāratun",
-      "why": "سَيَّارَةٌ = sayyāratun."
+      "why": "سَيَّارَةٌ = sayyāratun.",
+      "sayA": "سَيَّارَةٌ"
      },
      {
       "t": "mcq",
@@ -1745,7 +2095,8 @@
        "o‘g‘il bola"
       ],
       "a": "daraxt",
-      "why": "شَجَرَةٌ (shajaratun) — daraxt."
+      "why": "شَجَرَةٌ (shajaratun) — daraxt.",
+      "say": "شَجَرَةٌ"
      },
      {
       "t": "mcq",
@@ -1757,7 +2108,8 @@
        "varaq, qog‘oz"
       ],
       "a": "varaq, qog‘oz",
-      "why": "وَرَقَةٌ (waraqatun) — varaq, qog‘oz."
+      "why": "وَرَقَةٌ (waraqatun) — varaq, qog‘oz.",
+      "say": "وَرَقَةٌ"
      },
      {
       "t": "mcq",
@@ -1769,7 +2121,8 @@
        "mushuk"
       ],
       "a": "mashina",
-      "why": "سَيَّارَةٌ (sayyāratun) — mashina."
+      "why": "سَيَّارَةٌ (sayyāratun) — mashina.",
+      "say": "سَيَّارَةٌ"
      },
      {
       "t": "mcq",
@@ -1781,7 +2134,8 @@
        "مَدِينَةٌ"
       ],
       "a": "مَدِينَةٌ",
-      "why": "هٰذِهِ مَدِينَةٌ — Bu shahar."
+      "why": "هٰذِهِ مَدِينَةٌ — Bu shahar.",
+      "sayA": "مَدِينَةٌ"
      }
     ]
    },
@@ -1803,7 +2157,8 @@
        "katta shahar"
       ],
       "a": "katta maktab",
-      "why": "Ot muannas, sifat ham muannas."
+      "why": "Ot muannas, sifat ham muannas.",
+      "say": "مَدْرَسَةٌ كَبِيرَةٌ"
      },
      {
       "t": "mcq",
@@ -1815,7 +2170,8 @@
        "yangi xona"
       ],
       "a": "yangi mashina",
-      "why": "sayyāratun jadīdatun."
+      "why": "sayyāratun jadīdatun.",
+      "say": "سَيَّارَةٌ جَدِيدَةٌ"
      }
     ]
    },
@@ -1824,7 +2180,7 @@
     "kind": "listening",
     "title": "Muannas otlar",
     "min": 8,
-    "tip": "2–3 marta tinglang, har qatorni ovoz chiqarib takrorlang.",
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
     "voices": {
      "A": "male",
      "B": "male"
@@ -1833,27 +2189,68 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "Ikkinchi aytilgan so‘z nima?",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
        "maktab",
-       "soat",
-       "shahar",
-       "mashina"
+       "kiyim, ko‘ylak",
+       "olma",
+       "deraza"
       ],
-      "a": "mashina",
-      "why": "sayyāratun."
+      "a": "maktab",
+      "why": "مَدْرَسَةٌ (madrasatun) — maktab.",
+      "say": "مَدْرَسَةٌ"
      },
      {
       "t": "mcq",
-      "q": "Oxirgi ibora nima?",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "kichik soat",
-       "katta maktab",
-       "katta shahar",
-       "yangi mashina"
+       "mashina",
+       "o‘qituvchi",
+       "bozor",
+       "uzuk"
       ],
-      "a": "katta maktab",
-      "why": "madrasatun kabīratun."
+      "a": "mashina",
+      "why": "سَيَّارَةٌ (sayyāratun) — mashina.",
+      "say": "سَيَّارَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "soat",
+       "non",
+       "baliq",
+       "daraxtlar"
+      ],
+      "a": "soat",
+      "why": "سَاعَةٌ (sāʻatun) — soat.",
+      "say": "سَاعَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ota",
+       "shahar",
+       "uy",
+       "fil"
+      ],
+      "a": "shahar",
+      "why": "مَدِينَةٌ (madīnatun) — shahar.",
+      "say": "مَدِينَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "مَدْرَسَةٌ كَبِيرَةٌ",
+       "سَاعَةٌ",
+       "مَدْرَسَةٌ",
+       "سَيَّارَةٌ"
+      ],
+      "a": "مَدْرَسَةٌ كَبِيرَةٌ",
+      "why": "مَدْرَسَةٌ كَبِيرَةٌ = madrasatun kabīratun.",
+      "say": "مَدْرَسَةٌ كَبِيرَةٌ"
      }
     ]
    },
@@ -1897,7 +2294,8 @@
        "as-samsu"
       ],
       "a": "ash-shamsu",
-      "why": "ش — quyosh harfi."
+      "why": "ش — quyosh harfi.",
+      "sayA": "الشَّمْسُ"
      },
      {
       "t": "mcq",
@@ -1909,7 +2307,8 @@
        "al-qamarun"
       ],
       "a": "al-qamaru",
-      "why": "ق — oy harfi."
+      "why": "ق — oy harfi.",
+      "sayA": "القَمَرُ"
      },
      {
       "t": "mcq",
@@ -1921,7 +2320,9 @@
        "كِتَابُ"
       ],
       "a": "الكِتَابُ",
-      "why": "الـ va bitta zamma."
+      "why": "الـ va bitta zamma.",
+      "say": "كِتَابٌ",
+      "sayA": "الكِتَابُ"
      },
      {
       "t": "mcq",
@@ -1933,7 +2334,8 @@
        "البَيْتُ"
       ],
       "a": "الرَّجُلُ",
-      "why": "ر — quyosh harfi."
+      "why": "ر — quyosh harfi.",
+      "sayA": "الرَّجُلُ"
      },
      {
       "t": "mcq",
@@ -1945,7 +2347,8 @@
        "Eshik yangi."
       ],
       "a": "Eshik katta.",
-      "why": "Aniq ot + noaniq sifat = to‘liq gap."
+      "why": "Aniq ot + noaniq sifat = to‘liq gap.",
+      "say": "البَابُ كَبِيرٌ"
      }
     ]
    },
@@ -2009,7 +2412,8 @@
        "فِيلٌ"
       ],
       "a": "قَدِيمٌ",
-      "why": "البَابُ قَدِيمٌ — Eshik eski."
+      "why": "البَابُ قَدِيمٌ — Eshik eski.",
+      "sayA": "قَدِيمٌ"
      },
      {
       "t": "mcq",
@@ -2021,7 +2425,8 @@
        "gʻurābun"
       ],
       "a": "naẓīfun",
-      "why": "نَظِيفٌ = naẓīfun."
+      "why": "نَظِيفٌ = naẓīfun.",
+      "sayA": "نَظِيفٌ"
      },
      {
       "t": "mcq",
@@ -2033,7 +2438,8 @@
        "yoz"
       ],
       "a": "uzun, baland bo‘yli",
-      "why": "طَوِيلٌ (ṭawīlun) — uzun, baland bo‘yli."
+      "why": "طَوِيلٌ (ṭawīlun) — uzun, baland bo‘yli.",
+      "say": "طَوِيلٌ"
      },
      {
       "t": "mcq",
@@ -2045,7 +2451,8 @@
        "konvert"
       ],
       "a": "qisqa, past bo‘yli",
-      "why": "قَصِيرٌ (qaṣīrun) — qisqa, past bo‘yli."
+      "why": "قَصِيرٌ (qaṣīrun) — qisqa, past bo‘yli.",
+      "say": "قَصِيرٌ"
      },
      {
       "t": "mcq",
@@ -2057,7 +2464,8 @@
        "sayfun"
       ],
       "a": "qamarun",
-      "why": "قَمَرٌ = qamarun."
+      "why": "قَمَرٌ = qamarun.",
+      "sayA": "قَمَرٌ"
      },
      {
       "t": "mcq",
@@ -2069,7 +2477,8 @@
        "جَمَلٌ"
       ],
       "a": "جَمِيلٌ",
-      "why": "البَيْتُ جَمِيلٌ — Uy chiroyli."
+      "why": "البَيْتُ جَمِيلٌ — Uy chiroyli.",
+      "sayA": "جَمِيلٌ"
      },
      {
       "t": "mcq",
@@ -2081,7 +2490,8 @@
        "نَظِيفٌ"
       ],
       "a": "نَظِيفٌ",
-      "why": "الثَّوْبُ نَظِيفٌ — Ko‘ylak toza."
+      "why": "الثَّوْبُ نَظِيفٌ — Ko‘ylak toza.",
+      "sayA": "نَظِيفٌ"
      },
      {
       "t": "mcq",
@@ -2093,7 +2503,8 @@
        "كَلْبٌ"
       ],
       "a": "قَمَرٌ",
-      "why": "القَمَرُ جَمِيلٌ — Oy chiroyli."
+      "why": "القَمَرُ جَمِيلٌ — Oy chiroyli.",
+      "sayA": "قَمَرٌ"
      },
      {
       "t": "mcq",
@@ -2105,7 +2516,8 @@
        "o‘qituvchi"
       ],
       "a": "oy",
-      "why": "قَمَرٌ (qamarun) — oy."
+      "why": "قَمَرٌ (qamarun) — oy.",
+      "say": "قَمَرٌ"
      },
      {
       "t": "mcq",
@@ -2117,7 +2529,8 @@
        "سَيْفٌ"
       ],
       "a": "قَصِيرٌ",
-      "why": "الوَلَدُ قَصِيرٌ — Bola past bo‘yli."
+      "why": "الوَلَدُ قَصِيرٌ — Bola past bo‘yli.",
+      "sayA": "قَصِيرٌ"
      },
      {
       "t": "mcq",
@@ -2129,7 +2542,8 @@
        "eshik"
       ],
       "a": "toza",
-      "why": "نَظِيفٌ (naẓīfun) — toza."
+      "why": "نَظِيفٌ (naẓīfun) — toza.",
+      "say": "نَظِيفٌ"
      },
      {
       "t": "mcq",
@@ -2141,7 +2555,8 @@
        "kabīrun"
       ],
       "a": "qaṣīrun",
-      "why": "قَصِيرٌ = qaṣīrun."
+      "why": "قَصِيرٌ = qaṣīrun.",
+      "sayA": "قَصِيرٌ"
      },
      {
       "t": "mcq",
@@ -2153,7 +2568,8 @@
        "كَبِيرٌ"
       ],
       "a": "طَوِيلٌ",
-      "why": "الرَّجُلُ طَوِيلٌ — Erkak baland bo‘yli."
+      "why": "الرَّجُلُ طَوِيلٌ — Erkak baland bo‘yli.",
+      "sayA": "طَوِيلٌ"
      },
      {
       "t": "mcq",
@@ -2165,7 +2581,8 @@
        "ṭabībun"
       ],
       "a": "ṭawīlun",
-      "why": "طَوِيلٌ = ṭawīlun."
+      "why": "طَوِيلٌ = ṭawīlun.",
+      "sayA": "طَوِيلٌ"
      },
      {
       "t": "mcq",
@@ -2177,7 +2594,8 @@
        "eski"
       ],
       "a": "eski",
-      "why": "قَدِيمٌ (qadīmun) — eski."
+      "why": "قَدِيمٌ (qadīmun) — eski.",
+      "say": "قَدِيمٌ"
      },
      {
       "t": "mcq",
@@ -2189,7 +2607,8 @@
        "chiroyli"
       ],
       "a": "chiroyli",
-      "why": "جَمِيلٌ (jamīlun) — chiroyli."
+      "why": "جَمِيلٌ (jamīlun) — chiroyli.",
+      "say": "جَمِيلٌ"
      }
     ]
    },
@@ -2211,7 +2630,8 @@
        "Erkak chiroyli."
       ],
       "a": "Erkak baland bo‘yli.",
-      "why": "ar-rajulu ṭawīlun."
+      "why": "ar-rajulu ṭawīlun.",
+      "say": "الرَّجُلُ طَوِيلٌ"
      },
      {
       "t": "mcq",
@@ -2223,7 +2643,9 @@
        "شَمْسٌ — muannas ot"
       ],
       "a": "شَمْسٌ — muannas ot",
-      "why": "Quyosh arabchada muannas."
+      "why": "Quyosh arabchada muannas.",
+      "say": "جَمِيلَةٌ",
+      "sayA": "شَمْسٌ — muannas ot"
      }
     ]
    },
@@ -2232,7 +2654,7 @@
     "kind": "listening",
     "title": "Birinchi gaplar",
     "min": 8,
-    "tip": "2–3 marta tinglang, har qatorni ovoz chiqarib takrorlang.",
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
     "voices": {
      "A": "male",
      "B": "male"
@@ -2241,27 +2663,55 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "Birinchi gap nima?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Uy katta.",
-       "Erkak baland bo‘yli.",
-       "Kitob yangi.",
-       "Oy chiroyli."
+       "البَيْتُ كَبِيرٌ",
+       "الرَّجُلُ طَوِيلٌ",
+       "القَمَرُ جَمِيلٌ",
+       "الكِتَابُ جَدِيدٌ"
       ],
-      "a": "Uy katta.",
-      "why": "al-baytu kabīrun."
+      "a": "البَيْتُ كَبِيرٌ",
+      "why": "البَيْتُ كَبِيرٌ = al-baytu kabīrun.",
+      "say": "البَيْتُ كَبِيرٌ"
      },
      {
       "t": "mcq",
-      "q": "Oxirgi gap nima?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Uy chiroyli.",
-       "Oy chiroyli.",
-       "Kitob yangi.",
-       "Quyosh chiroyli."
+       "القَمَرُ جَمِيلٌ",
+       "الرَّجُلُ طَوِيلٌ",
+       "الكِتَابُ جَدِيدٌ",
+       "البَيْتُ كَبِيرٌ"
       ],
-      "a": "Oy chiroyli.",
-      "why": "al-qamaru jamīlun."
+      "a": "الكِتَابُ جَدِيدٌ",
+      "why": "الكِتَابُ جَدِيدٌ = al-kitābu jadīdun.",
+      "say": "الكِتَابُ جَدِيدٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "القَمَرُ جَمِيلٌ",
+       "البَيْتُ كَبِيرٌ",
+       "الكِتَابُ جَدِيدٌ",
+       "الرَّجُلُ طَوِيلٌ"
+      ],
+      "a": "الرَّجُلُ طَوِيلٌ",
+      "why": "الرَّجُلُ طَوِيلٌ = ar-rajulu ṭawīlun.",
+      "say": "الرَّجُلُ طَوِيلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "الكِتَابُ جَدِيدٌ",
+       "البَيْتُ كَبِيرٌ",
+       "الرَّجُلُ طَوِيلٌ",
+       "القَمَرُ جَمِيلٌ"
+      ],
+      "a": "القَمَرُ جَمِيلٌ",
+      "why": "القَمَرُ جَمِيلٌ = al-qamaru jamīlun.",
+      "say": "القَمَرُ جَمِيلٌ"
      }
     ]
    },
@@ -2305,7 +2755,8 @@
        "مَنْ"
       ],
       "a": "هٰذِهِ",
-      "why": "سَيَّارَةٌ — muannas."
+      "why": "سَيَّارَةٌ — muannas.",
+      "sayA": "هٰذِهِ سَيَّارَةٌ"
      },
      {
       "t": "mcq",
@@ -2317,7 +2768,8 @@
        "هٰذَا"
       ],
       "a": "هٰذَا",
-      "why": "كِتَابٌ — muzakkar."
+      "why": "كِتَابٌ — muzakkar.",
+      "sayA": "هٰذَا كِتَابٌ"
      },
      {
       "t": "mcq",
@@ -2329,7 +2781,8 @@
        "كَيْفَ حَالُكَ؟"
       ],
       "a": "مَا هٰذَا؟",
-      "why": "مَا — nima, مَنْ — kim."
+      "why": "مَا — nima, مَنْ — kim.",
+      "sayA": "مَا هٰذَا؟"
      },
      {
       "t": "mcq",
@@ -2341,7 +2794,9 @@
        "وَعَلَيْكُمُ السَّلَامُ"
       ],
       "a": "وَعَلَيْكُمُ السَّلَامُ",
-      "why": "Va alaykum assalom."
+      "why": "Va alaykum assalom.",
+      "say": "السَّلَامُ عَلَيْكُمْ",
+      "sayA": "وَعَلَيْكُمُ السَّلَامُ"
      },
      {
       "t": "mcq",
@@ -2353,13 +2808,15 @@
        "كَيْفَ حَالُكِ؟"
       ],
       "a": "كَيْفَ حَالُكِ؟",
-      "why": "-ki — ayolga."
+      "why": "-ki — ayolga.",
+      "sayA": "كَيْفَ حَالُكِ؟"
      },
      {
       "t": "gap",
       "q": "«Ha» arabchada: ___",
       "a": "نعم",
-      "why": "نَعَمْ."
+      "why": "نَعَمْ.",
+      "sayA": "نَعَمْ"
      }
     ]
    },
@@ -2423,7 +2880,8 @@
        "dars"
       ],
       "a": "ahvol, holat",
-      "why": "حَالٌ (ḥālun) — ahvol, holat."
+      "why": "حَالٌ (ḥālun) — ahvol, holat.",
+      "say": "حَالٌ"
      },
      {
       "t": "mcq",
@@ -2435,7 +2893,8 @@
        "erkak kishi"
       ],
       "a": "qanday, qalay",
-      "why": "كَيْفَ (kayfa) — qanday, qalay."
+      "why": "كَيْفَ (kayfa) — qanday, qalay.",
+      "say": "كَيْفَ"
      },
      {
       "t": "mcq",
@@ -2447,7 +2906,8 @@
        "نَارٌ"
       ],
       "a": "نَعَمْ",
-      "why": "نَعَمْ، هٰذَا كِتَابٌ — Ha, bu kitob."
+      "why": "نَعَمْ، هٰذَا كِتَابٌ — Ha, bu kitob.",
+      "sayA": "نَعَمْ"
      },
      {
       "t": "mcq",
@@ -2459,7 +2919,8 @@
        "قَلْبٌ"
       ],
       "a": "خَيْرٌ",
-      "why": "أَنَا بِخَيْرٍ — Men yaxshiman."
+      "why": "أَنَا بِخَيْرٍ — Men yaxshiman.",
+      "sayA": "خَيْرٌ"
      },
      {
       "t": "mcq",
@@ -2471,7 +2932,8 @@
        "salāmun"
       ],
       "a": "naʻam",
-      "why": "نَعَمْ = naʻam."
+      "why": "نَعَمْ = naʻam.",
+      "sayA": "نَعَمْ"
      },
      {
       "t": "mcq",
@@ -2483,7 +2945,8 @@
        "salom, tinchlik"
       ],
       "a": "salom, tinchlik",
-      "why": "سَلَامٌ (salāmun) — salom, tinchlik."
+      "why": "سَلَامٌ (salāmun) — salom, tinchlik.",
+      "say": "سَلَامٌ"
      },
      {
       "t": "mcq",
@@ -2495,7 +2958,8 @@
        "مَدِينَةٌ"
       ],
       "a": "حَالٌ",
-      "why": "كَيْفَ الحَالُ؟ — Ahvol qalay?."
+      "why": "كَيْفَ الحَالُ؟ — Ahvol qalay?.",
+      "sayA": "حَالٌ"
      },
      {
       "t": "mcq",
@@ -2507,7 +2971,8 @@
        "soat"
       ],
       "a": "yaxshilik",
-      "why": "خَيْرٌ (xayrun) — yaxshilik."
+      "why": "خَيْرٌ (xayrun) — yaxshilik.",
+      "say": "خَيْرٌ"
      },
      {
       "t": "mcq",
@@ -2519,7 +2984,8 @@
        "shukran"
       ],
       "a": "shukran",
-      "why": "شُكْرًا = shukran."
+      "why": "شُكْرًا = shukran.",
+      "sayA": "شُكْرًا"
      },
      {
       "t": "mcq",
@@ -2531,7 +2997,8 @@
        "كَبِيرٌ"
       ],
       "a": "كَيْفَ",
-      "why": "كَيْفَ حَالُكَ؟ — Ahvoling qalay?."
+      "why": "كَيْفَ حَالُكَ؟ — Ahvoling qalay?.",
+      "sayA": "كَيْفَ"
      },
      {
       "t": "mcq",
@@ -2543,7 +3010,8 @@
        "kitābun"
       ],
       "a": "ḥālun",
-      "why": "حَالٌ = ḥālun."
+      "why": "حَالٌ = ḥālun.",
+      "sayA": "حَالٌ"
      },
      {
       "t": "mcq",
@@ -2555,7 +3023,8 @@
        "ha"
       ],
       "a": "ha",
-      "why": "نَعَمْ (naʻam) — ha."
+      "why": "نَعَمْ (naʻam) — ha.",
+      "say": "نَعَمْ"
      },
      {
       "t": "mcq",
@@ -2567,7 +3036,8 @@
        "شُكْرًا"
       ],
       "a": "شُكْرًا",
-      "why": "شُكْرًا يَا صَدِيقُ — Rahmat, ey do‘st."
+      "why": "شُكْرًا يَا صَدِيقُ — Rahmat, ey do‘st.",
+      "sayA": "شُكْرًا"
      },
      {
       "t": "mcq",
@@ -2579,7 +3049,8 @@
        "سَلَامٌ"
       ],
       "a": "سَلَامٌ",
-      "why": "السَّلَامُ عَلَيْكُمْ — Assalomu alaykum."
+      "why": "السَّلَامُ عَلَيْكُمْ — Assalomu alaykum.",
+      "sayA": "سَلَامٌ"
      },
      {
       "t": "mcq",
@@ -2591,7 +3062,8 @@
        "ota"
       ],
       "a": "rahmat",
-      "why": "شُكْرًا (shukran) — rahmat."
+      "why": "شُكْرًا (shukran) — rahmat.",
+      "say": "شُكْرًا"
      },
      {
       "t": "mcq",
@@ -2603,7 +3075,8 @@
        "ṣayfun"
       ],
       "a": "kayfa",
-      "why": "كَيْفَ = kayfa."
+      "why": "كَيْفَ = kayfa.",
+      "sayA": "كَيْفَ"
      }
     ]
    },
@@ -2637,7 +3110,8 @@
        "Sen-chi?"
       ],
       "a": "Sen-chi?",
-      "why": "wa — va, anta — sen."
+      "why": "wa — va, anta — sen.",
+      "say": "وَأَنْتَ؟"
      }
     ]
    },
@@ -2646,7 +3120,7 @@
     "kind": "listening",
     "title": "Salomlashuv suhbati",
     "min": 8,
-    "tip": "2–3 marta tinglang, har qatorni ovoz chiqarib takrorlang.",
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
     "voices": {
      "A": "male",
      "B": "male"
@@ -2655,27 +3129,107 @@
     "qs": [
      {
       "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "مَا هٰذَا؟",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "السَّلَامُ عَلَيْكُمْ",
+       "هٰذَا كِتَابٌ جَدِيدٌ"
+      ],
+      "a": "السَّلَامُ عَلَيْكُمْ",
+      "why": "السَّلَامُ عَلَيْكُمْ = as-salāmu ʻalaykum.",
+      "say": "السَّلَامُ عَلَيْكُمْ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "كَيْفَ حَالُكَ؟",
+       "هٰذَا كِتَابٌ جَدِيدٌ",
+       "مَا هٰذَا؟",
+       "وَعَلَيْكُمُ السَّلَامُ"
+      ],
+      "a": "وَعَلَيْكُمُ السَّلَامُ",
+      "why": "وَعَلَيْكُمُ السَّلَامُ = waʻalaykumu as-salāmu.",
+      "say": "وَعَلَيْكُمُ السَّلَامُ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "هٰذَا كِتَابٌ جَدِيدٌ",
+       "السَّلَامُ عَلَيْكُمْ",
+       "كَيْفَ حَالُكَ؟",
+       "مَا هٰذَا؟"
+      ],
+      "a": "كَيْفَ حَالُكَ؟",
+      "why": "كَيْفَ حَالُكَ؟ = kayfa ḥāluka.",
+      "say": "كَيْفَ حَالُكَ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "كَيْفَ حَالُكَ؟",
+       "بِخَيْرٍ، الحَمْدُ لِلّٰهِ",
+       "مَا هٰذَا؟",
+       "هٰذَا كِتَابٌ جَدِيدٌ"
+      ],
+      "a": "بِخَيْرٍ، الحَمْدُ لِلّٰهِ",
+      "why": "بِخَيْرٍ، الحَمْدُ لِلّٰهِ = bixayrin al-ḥamdu lillāhi.",
+      "say": "بِخَيْرٍ، الحَمْدُ لِلّٰهِ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "السَّلَامُ عَلَيْكُمْ",
+       "بِخَيْرٍ، الحَمْدُ لِلّٰهِ",
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "مَا هٰذَا؟"
+      ],
+      "a": "مَا هٰذَا؟",
+      "why": "مَا هٰذَا؟ = mā hādhā.",
+      "say": "مَا هٰذَا؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "وَعَلَيْكُمُ السَّلَامُ",
+       "هٰذَا كِتَابٌ جَدِيدٌ",
+       "بِخَيْرٍ، الحَمْدُ لِلّٰهِ",
+       "مَا هٰذَا؟"
+      ],
+      "a": "هٰذَا كِتَابٌ جَدِيدٌ",
+      "why": "هٰذَا كِتَابٌ جَدِيدٌ = hādhā kitābun jadīdun.",
+      "say": "هٰذَا كِتَابٌ جَدِيدٌ"
+     },
+     {
+      "t": "mcq",
       "q": "Suhbat oxirida nima haqida so‘raldi?",
       "opts": [
-       "o‘qituvchi",
-       "uy",
        "kitob",
-       "mashina"
+       "mashina",
+       "uy",
+       "o‘qituvchi"
       ],
       "a": "kitob",
-      "why": "hādhā kitābun jadīdun."
+      "why": "hādhā kitābun jadīdun.",
+      "say": "هٰذَا كِتَابٌ جَدِيدٌ"
      },
      {
       "t": "mcq",
       "q": "Kitob qanday?",
       "opts": [
-       "eski",
        "yangi",
+       "kichik",
        "katta",
-       "kichik"
+       "eski"
       ],
       "a": "yangi",
-      "why": "jadīdun."
+      "why": "jadīdun.",
+      "say": "هٰذَا كِتَابٌ جَدِيدٌ"
      }
     ]
    },
@@ -2719,7 +3273,8 @@
        "al-madrasatu"
       ],
       "a": "al-madrasatu",
-      "why": "م — oy harfi, tanvin yo‘q."
+      "why": "م — oy harfi, tanvin yo‘q.",
+      "sayA": "المَدْرَسَةُ"
      },
      {
       "t": "mcq",
@@ -2731,7 +3286,8 @@
        "جَدِيدَةٌ"
       ],
       "a": "جَدِيدَةٌ",
-      "why": "Muannas ot — muannas sifat."
+      "why": "Muannas ot — muannas sifat.",
+      "sayA": "السَّيَّارَةُ جَدِيدَةٌ"
      },
      {
       "t": "mcq",
@@ -2743,7 +3299,8 @@
        "Uy chiroyli."
       ],
       "a": "chiroyli uy",
-      "why": "Ikkalasi noaniq — ibora, gap emas."
+      "why": "Ikkalasi noaniq — ibora, gap emas.",
+      "say": "بَيْتٌ جَمِيلٌ"
      },
      {
       "t": "mcq",
@@ -2755,7 +3312,8 @@
        "Bu uy."
       ],
       "a": "Uy chiroyli.",
-      "why": "Aniq + noaniq — gap."
+      "why": "Aniq + noaniq — gap.",
+      "say": "البَيْتُ جَمِيلٌ"
      },
      {
       "t": "mcq",
@@ -2767,25 +3325,29 @@
        "ة"
       ],
       "a": "ل",
-      "why": "muʻallimatun — l ikkilanadi."
+      "why": "muʻallimatun — l ikkilanadi.",
+      "say": "مُعَلِّمَةٌ"
      },
      {
       "t": "gap",
       "q": "«Maktab» so‘zini yozing: ___",
       "a": "مدرسة",
-      "why": "مَدْرَسَةٌ."
+      "why": "مَدْرَسَةٌ.",
+      "sayA": "مَدْرَسَةٌ"
      },
      {
       "t": "gap",
       "q": "«O‘qituvchi» (erkak) so‘zini yozing: ___",
       "a": "معلم",
-      "why": "مُعَلِّمٌ."
+      "why": "مُعَلِّمٌ.",
+      "sayA": "مُعَلِّمٌ"
      },
      {
       "t": "gap",
       "q": "«Rahmat» so‘zini yozing: ___",
       "a": "شكرا",
-      "why": "شُكْرًا."
+      "why": "شُكْرًا.",
+      "sayA": "شُكْرًا"
      }
     ]
    },
@@ -2905,7 +3467,8 @@
        "نَظِيفٌ"
       ],
       "a": "نَظِيفٌ",
-      "why": "الثَّوْبُ نَظِيفٌ — Ko‘ylak toza."
+      "why": "الثَّوْبُ نَظِيفٌ — Ko‘ylak toza.",
+      "sayA": "نَظِيفٌ"
      },
      {
       "t": "mcq",
@@ -2917,7 +3480,8 @@
        "حَلِيبٌ"
       ],
       "a": "حَالٌ",
-      "why": "كَيْفَ الحَالُ؟ — Ahvol qalay?."
+      "why": "كَيْفَ الحَالُ؟ — Ahvol qalay?.",
+      "sayA": "حَالٌ"
      },
      {
       "t": "mcq",
@@ -2929,7 +3493,8 @@
        "qanday, qalay"
       ],
       "a": "qanday, qalay",
-      "why": "كَيْفَ (kayfa) — qanday, qalay."
+      "why": "كَيْفَ (kayfa) — qanday, qalay.",
+      "say": "كَيْفَ"
      },
      {
       "t": "mcq",
@@ -2941,7 +3506,8 @@
        "naẓīfun"
       ],
       "a": "naẓīfun",
-      "why": "نَظِيفٌ = naẓīfun."
+      "why": "نَظِيفٌ = naẓīfun.",
+      "sayA": "نَظِيفٌ"
      },
      {
       "t": "mcq",
@@ -2953,7 +3519,8 @@
        "خَيْرٌ"
       ],
       "a": "نُورٌ",
-      "why": "هٰذَا نُورٌ — Bu yorug‘lik."
+      "why": "هٰذَا نُورٌ — Bu yorug‘lik.",
+      "sayA": "نُورٌ"
      },
      {
       "t": "mcq",
@@ -2965,7 +3532,8 @@
        "salom, tinchlik"
       ],
       "a": "o‘qituvchi",
-      "why": "مُعَلِّمٌ (muʻallimun) — o‘qituvchi."
+      "why": "مُعَلِّمٌ (muʻallimun) — o‘qituvchi.",
+      "say": "مُعَلِّمٌ"
      },
      {
       "t": "mcq",
@@ -2977,7 +3545,8 @@
        "كَيْفَ"
       ],
       "a": "سُوقٌ",
-      "why": "هٰذِهِ سُوقٌ — Bu bozor."
+      "why": "هٰذِهِ سُوقٌ — Bu bozor.",
+      "sayA": "سُوقٌ"
      },
      {
       "t": "mcq",
@@ -2989,7 +3558,8 @@
        "daraxt"
       ],
       "a": "daraxt",
-      "why": "شَجَرَةٌ (shajaratun) — daraxt."
+      "why": "شَجَرَةٌ (shajaratun) — daraxt.",
+      "say": "شَجَرَةٌ"
      },
      {
       "t": "mcq",
@@ -3001,7 +3571,8 @@
        "haq, haqiqat"
       ],
       "a": "rahmat",
-      "why": "شُكْرًا (shukran) — rahmat."
+      "why": "شُكْرًا (shukran) — rahmat.",
+      "say": "شُكْرًا"
      },
      {
       "t": "mcq",
@@ -3013,7 +3584,8 @@
        "nur, yorug‘lik"
       ],
       "a": "nur, yorug‘lik",
-      "why": "نُورٌ (nūrun) — nur, yorug‘lik."
+      "why": "نُورٌ (nūrun) — nur, yorug‘lik.",
+      "say": "نُورٌ"
      },
      {
       "t": "mcq",
@@ -3025,7 +3597,8 @@
        "سُكَّرٌ"
       ],
       "a": "نَارٌ",
-      "why": "هٰذِهِ نَارٌ — Bu olov."
+      "why": "هٰذِهِ نَارٌ — Bu olov.",
+      "sayA": "نَارٌ"
      },
      {
       "t": "mcq",
@@ -3037,7 +3610,8 @@
        "بِنْتٌ"
       ],
       "a": "كَيْفَ",
-      "why": "كَيْفَ حَالُكَ؟ — Ahvoling qalay?."
+      "why": "كَيْفَ حَالُكَ؟ — Ahvoling qalay?.",
+      "sayA": "كَيْفَ"
      },
      {
       "t": "mcq",
@@ -3049,7 +3623,8 @@
        "تِينٌ"
       ],
       "a": "صَدِيقٌ",
-      "why": "هٰذَا صَدِيقٌ — Bu do‘st."
+      "why": "هٰذَا صَدِيقٌ — Bu do‘st.",
+      "sayA": "صَدِيقٌ"
      },
      {
       "t": "mcq",
@@ -3061,7 +3636,8 @@
        "uy"
       ],
       "a": "xona",
-      "why": "غُرْفَةٌ (gʻurfatun) — xona."
+      "why": "غُرْفَةٌ (gʻurfatun) — xona.",
+      "say": "غُرْفَةٌ"
      },
      {
       "t": "mcq",
@@ -3073,7 +3649,8 @@
        "suv"
       ],
       "a": "ota",
-      "why": "أَبٌ (abun) — ota."
+      "why": "أَبٌ (abun) — ota.",
+      "say": "أَبٌ"
      },
      {
       "t": "mcq",
@@ -3085,7 +3662,8 @@
        "طِفْلٌ"
       ],
       "a": "غُرْفَةٌ",
-      "why": "هٰذِهِ غُرْفَةٌ — Bu xona."
+      "why": "هٰذِهِ غُرْفَةٌ — Bu xona.",
+      "sayA": "غُرْفَةٌ"
      },
      {
       "t": "mcq",
@@ -3097,7 +3675,8 @@
        "tuya"
       ],
       "a": "ahvol, holat",
-      "why": "حَالٌ (ḥālun) — ahvol, holat."
+      "why": "حَالٌ (ḥālun) — ahvol, holat.",
+      "say": "حَالٌ"
      },
      {
       "t": "mcq",
@@ -3109,7 +3688,8 @@
        "دِينٌ"
       ],
       "a": "مُعَلِّمٌ",
-      "why": "هٰذَا مُعَلِّمٌ — Bu o‘qituvchi."
+      "why": "هٰذَا مُعَلِّمٌ — Bu o‘qituvchi.",
+      "sayA": "مُعَلِّمٌ"
      },
      {
       "t": "mcq",
@@ -3121,7 +3701,8 @@
        "وَرْدٌ"
       ],
       "a": "مَدْرَسَةٌ",
-      "why": "هٰذِهِ مَدْرَسَةٌ — Bu maktab."
+      "why": "هٰذِهِ مَدْرَسَةٌ — Bu maktab.",
+      "sayA": "مَدْرَسَةٌ"
      },
      {
       "t": "mcq",
@@ -3133,7 +3714,8 @@
        "شُكْرًا"
       ],
       "a": "شُكْرًا",
-      "why": "شُكْرًا يَا صَدِيقُ — Rahmat, ey do‘st."
+      "why": "شُكْرًا يَا صَدِيقُ — Rahmat, ey do‘st.",
+      "sayA": "شُكْرًا"
      },
      {
       "t": "mcq",
@@ -3145,7 +3727,8 @@
        "bozor"
       ],
       "a": "bozor",
-      "why": "سُوقٌ (sūqun) — bozor."
+      "why": "سُوقٌ (sūqun) — bozor.",
+      "say": "سُوقٌ"
      },
      {
       "t": "mcq",
@@ -3157,7 +3740,8 @@
        "حَقٌّ"
       ],
       "a": "جَمِيلٌ",
-      "why": "البَيْتُ جَمِيلٌ — Uy chiroyli."
+      "why": "البَيْتُ جَمِيلٌ — Uy chiroyli.",
+      "sayA": "جَمِيلٌ"
      },
      {
       "t": "mcq",
@@ -3169,7 +3753,8 @@
        "أَبٌ"
       ],
       "a": "أَبٌ",
-      "why": "هٰذَا أَبٌ — Bu ota."
+      "why": "هٰذَا أَبٌ — Bu ota.",
+      "sayA": "أَبٌ"
      },
      {
       "t": "mcq",
@@ -3181,7 +3766,8 @@
        "hovli"
       ],
       "a": "olov",
-      "why": "نَارٌ (nārun) — olov."
+      "why": "نَارٌ (nārun) — olov.",
+      "say": "نَارٌ"
      },
      {
       "t": "mcq",
@@ -3193,7 +3779,8 @@
        "sūqun"
       ],
       "a": "sūqun",
-      "why": "سُوقٌ = sūqun."
+      "why": "سُوقٌ = sūqun.",
+      "sayA": "سُوقٌ"
      },
      {
       "t": "mcq",
@@ -3205,7 +3792,8 @@
        "erkak kishi"
       ],
       "a": "maktab",
-      "why": "مَدْرَسَةٌ (madrasatun) — maktab."
+      "why": "مَدْرَسَةٌ (madrasatun) — maktab.",
+      "say": "مَدْرَسَةٌ"
      },
      {
       "t": "mcq",
@@ -3217,7 +3805,8 @@
        "رَجُلٌ"
       ],
       "a": "شَجَرَةٌ",
-      "why": "هٰذِهِ شَجَرَةٌ — Bu daraxt."
+      "why": "هٰذِهِ شَجَرَةٌ — Bu daraxt.",
+      "sayA": "شَجَرَةٌ"
      },
      {
       "t": "mcq",
@@ -3229,7 +3818,8 @@
        "shakar"
       ],
       "a": "chiroyli",
-      "why": "جَمِيلٌ (jamīlun) — chiroyli."
+      "why": "جَمِيلٌ (jamīlun) — chiroyli.",
+      "say": "جَمِيلٌ"
      },
      {
       "t": "mcq",
@@ -3241,7 +3831,8 @@
        "waraqatun"
       ],
       "a": "kayfa",
-      "why": "كَيْفَ = kayfa."
+      "why": "كَيْفَ = kayfa.",
+      "sayA": "كَيْفَ"
      },
      {
       "t": "mcq",
@@ -3253,7 +3844,8 @@
        "tun"
       ],
       "a": "do‘st",
-      "why": "صَدِيقٌ (ṣadīqun) — do‘st."
+      "why": "صَدِيقٌ (ṣadīqun) — do‘st.",
+      "say": "صَدِيقٌ"
      },
      {
       "t": "mcq",
@@ -3265,7 +3857,8 @@
        "qarg‘a"
       ],
       "a": "toza",
-      "why": "نَظِيفٌ (naẓīfun) — toza."
+      "why": "نَظِيفٌ (naẓīfun) — toza.",
+      "say": "نَظِيفٌ"
      },
      {
       "t": "mcq",
@@ -3277,7 +3870,8 @@
        "naẓīfun"
       ],
       "a": "muʻallimun",
-      "why": "مُعَلِّمٌ = muʻallimun."
+      "why": "مُعَلِّمٌ = muʻallimun.",
+      "sayA": "مُعَلِّمٌ"
      }
     ]
    },
@@ -3332,7 +3926,7 @@
     "kind": "listening",
     "title": "Haftalik tinglash",
     "min": 8,
-    "tip": "2–3 marta tinglang, har qatorni ovoz chiqarib takrorlang.",
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
     "voices": {
      "A": "male",
      "B": "male"
@@ -3341,39 +3935,81 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "Ikkinchi gap nima haqida?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "o‘qituvchi",
-       "katta maktab",
-       "chiroyli kitob",
-       "kichik bola"
+       "شُكْرًا",
+       "هٰذِهِ مَدْرَسَةٌ كَبِيرَةٌ",
+       "الكِتَابُ جَمِيلٌ",
+       "هٰذَا وَلَدٌ صَغِيرٌ"
       ],
-      "a": "katta maktab",
-      "why": "hādhihi madrasatun kabīratun."
+      "a": "هٰذَا وَلَدٌ صَغِيرٌ",
+      "why": "هٰذَا وَلَدٌ صَغِيرٌ = hādhā waladun ṣagʻīrun.",
+      "say": "هٰذَا وَلَدٌ صَغِيرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "شُكْرًا",
+       "الكِتَابُ جَمِيلٌ",
+       "هٰذَا وَلَدٌ صَغِيرٌ",
+       "هٰذِهِ مَدْرَسَةٌ كَبِيرَةٌ"
+      ],
+      "a": "هٰذِهِ مَدْرَسَةٌ كَبِيرَةٌ",
+      "why": "هٰذِهِ مَدْرَسَةٌ كَبِيرَةٌ = hādhihi madrasatun kabīratun.",
+      "say": "هٰذِهِ مَدْرَسَةٌ كَبِيرَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "المُعَلِّمُ طَوِيلٌ",
+       "هٰذَا وَلَدٌ صَغِيرٌ",
+       "الكِتَابُ جَمِيلٌ",
+       "شُكْرًا"
+      ],
+      "a": "المُعَلِّمُ طَوِيلٌ",
+      "why": "المُعَلِّمُ طَوِيلٌ = al-muʻallimu ṭawīlun.",
+      "say": "المُعَلِّمُ طَوِيلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "الكِتَابُ جَمِيلٌ",
+       "شُكْرًا",
+       "هٰذَا وَلَدٌ صَغِيرٌ",
+       "المُعَلِّمُ طَوِيلٌ"
+      ],
+      "a": "الكِتَابُ جَمِيلٌ",
+      "why": "الكِتَابُ جَمِيلٌ = al-kitābu jamīlun.",
+      "say": "الكِتَابُ جَمِيلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tun",
+       "yog‘",
+       "rahmat",
+       "mashina"
+      ],
+      "a": "rahmat",
+      "why": "شُكْرًا (shukran) — rahmat.",
+      "say": "شُكْرًا"
      },
      {
       "t": "mcq",
       "q": "O‘qituvchi haqida nima deyildi?",
       "opts": [
-       "katta",
-       "baland bo‘yli",
+       "chiroyli",
        "yangi",
-       "chiroyli"
+       "katta",
+       "baland bo‘yli"
       ],
       "a": "baland bo‘yli",
-      "why": "ṭawīlun."
-     },
-     {
-      "t": "mcq",
-      "q": "Oxirgi so‘z nima?",
-      "opts": [
-       "yo‘q",
-       "rahmat",
-       "ha",
-       "salom"
-      ],
-      "a": "rahmat",
-      "why": "shukran."
+      "why": "ṭawīlun.",
+      "say": "المُعَلِّمُ طَوِيلٌ"
      }
     ]
    },

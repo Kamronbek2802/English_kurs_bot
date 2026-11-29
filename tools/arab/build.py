@@ -9,7 +9,8 @@ dNN.txt — bitta kun:
   @g savol ___ | javob|boshqa javob = izoh            — yozma javob (harakatsiz ham qabul qilinadi)
   @w arabcha | o'zbekcha | misol (arabcha) | misol tarjimasi | rasm
   @read matn (keyingi @ gacha)   — o'qish matni;  @rq savol | to'g'ri | xato … = izoh
-  @listen Sarlavha               — dialog: «A: …» qatorlari;  @lq savol | to'g'ri | xato … = izoh
+  @listen Sarlavha               — «A: …» qatorlari; har qatorga eshitish savoli o'zi tuziladi. Qo'shimcha: @lq [3] savol | to'g'ri | xato … = izoh
+                                   ([3] yoki [2-4] — savoldan oldin aytiladigan qatorlar)
   @write vazifa (o'zbekcha) | namunaviy javob | eng kam so'z
 """
 import json
@@ -119,6 +120,44 @@ def forms(c):
     return (c, c, "ـ" + c, "ـ" + c) if L[c][2] else (c, c + "ـ", "ـ" + c + "ـ", "ـ" + c)
 
 
+# ---------------------------- ovoz: har savolning o'z ovozi
+AR_RUN = re.compile("[\u0600-\u06FF_][\u0600-\u06FF_ ،؛؟]*[\u0600-\u06FF_]|[\u0600-\u06FF]")      # ilovadagi arBdi bilan bir xil
+NAMES = dict(zip(L, "أَلِفْ بَاءْ تَاءْ ثَاءْ جِيمْ حَاءْ خَاءْ دَالْ ذَالْ رَاءْ زَايْ سِينْ شِينْ صَادْ ضَادْ طَاءْ ظَاءْ عَيْنْ غَيْنْ فَاءْ قَافْ كَافْ لَامْ مِيمْ نُونْ هَاءْ وَاوْ يَاءْ".split()))
+voc = lambda t: bool(t) and "_" not in t and any(c in MARKS for c in t)       # harakatli (ovoz berish mumkin) matn
+sp = lambda t: " ".join(t.split())
+
+
+def runs(t):
+    return [sp(x) for x in AR_RUN.findall(t or "")]
+
+
+def add_say(q):
+    """say — savoldan oldin aytiladi; sayA — javob oshkor bo'lmasligi uchun faqat javobdan keyin."""
+    if "say" in q or "sayA" in q:
+        return q
+    rq = runs(q["q"])
+    a = str(q["a"]).split("|")[0]
+    first = next((x for x in rq if voc(x)), None)
+    blank = next((x for x in rq if "_" in x), None)
+    if blank and voc(a):
+        q["sayA"] = sp(re.sub("_+", a, blank))
+    elif "o‘qil" in q["q"] and first:
+        q["sayA"] = first
+    elif first:
+        q["say"] = first
+        if voc(a):
+            q["sayA"] = sp(a)
+    elif voc(a):
+        q["sayA"] = sp(a)
+    elif a in NAMES:
+        q["sayA"] = NAMES[a]
+    else:
+        w = next((x for x in runs(q.get("why")) if voc(x)), None)
+        if w:
+            q["sayA"] = w
+    return q
+
+
 # ---------------------------- fayl o'qish
 def opts_q(s):
     s, _, why = s.partition(" = ")
@@ -182,12 +221,12 @@ def letter_qs(rng, ls, known):
     for c in ls:
         near = [x for x in (known + al) if x != c]
         ot = list(dict.fromkeys(rng.sample(near, 8)))[:3]
-        qs.append({"t": "mcq", "q": f"«{L[c][0]}» harfi qaysi?", "opts": [c] + ot, "a": c, "why": f"{c} — {L[c][0]}: {L[c][1]}."})
+        qs.append({"t": "mcq", "q": f"«{L[c][0]}» harfi qaysi?", "opts": [c] + ot, "a": c, "why": f"{c} — {L[c][0]}: {L[c][1]}.", "say": NAMES[c]})
         ot = [x for x in al if x != c and x not in "او"]
         ot = rng.sample(ot, 3)
         f = forms(c)
         qs.append({"t": "mcq", "q": f"So‘z o‘rtasidagi bu shakl qaysi harf: {f[2]}", "opts": [L[c][0]] + [L[x][0] for x in ot], "a": L[c][0],
-                   "why": f"Shakllari: alohida {f[0]} · boshida {f[1]} · o‘rtada {f[2]} · oxirida {f[3]}."})
+                   "why": f"Shakllari: alohida {f[0]} · boshida {f[1]} · o‘rtada {f[2]} · oxirida {f[3]}.", "sayA": NAMES[c]})
         v = rng.choice([(A, "a"), (I, "i"), (U, "u")])
         if c != "ا":
             s = lambda x: TR[x]
@@ -197,13 +236,33 @@ def letter_qs(rng, ls, known):
     return qs
 
 
-def letters_explain(ls):
-    rows = []
-    for c in ls:
-        f = forms(c)
-        rows.append(f"**{c}  {L[c][0]}** — {L[c][1]}\nalohida {f[0]}   boshida {f[1]}   o‘rtada {f[2]}   oxirida {f[3]}\n" +
-                    ("" if c == "ا" else f"{c}{A} = {TR[c]}a   {c}{I} = {TR[c]}i   {c}{U} = {TR[c]}u\n") + ("Keyingi harfga ulanmaydi.\n" if L[c][2] else ""))
-    return "\n".join(rows)
+def letter_cards(ls):
+    return [{"c": c, "name": L[c][0], "tr": L[c][1], "f": list(forms(c)), "no": bool(L[c][2]), "say": NAMES[c],
+             "syl": [["أَ", "a"], ["إِ", "i"], ["أُ", "u"]] if c == "ا" else [[c + m, TR[c] + v] for m, v in ((A, "a"), (I, "i"), (U, "u"))]} for c in ls]
+
+
+def listen_qs(rng, d, pool):
+    """Har qator — alohida ovozli savol."""
+    by = {w["ar"]: w for w in pool}
+    lines = [sp(x.split(":", 1)[1]) for x in d["listen"]]
+    allx = [sp(w["ex"]) for w in pool]
+    qs = []
+    for t in dict.fromkeys(lines):
+        if t in by:
+            o = [x["uz"] for x in rng.sample([x for x in pool if x["uz"] != by[t]["uz"]], 3)]
+            qs.append({"t": "mcq", "q": "Eshitgan so‘zingizning ma’nosi?", "opts": [by[t]["uz"]] + o, "a": by[t]["uz"], "why": f"{t} ({tr(t)}) — {by[t]['uz']}.", "say": t})
+        else:
+            o = [x for x in dict.fromkeys(lines) if x != t]
+            rng.shuffle(o)
+            o = (o + [x for x in rng.sample(allx, 6) if x != t and x not in o])[:3]
+            qs.append({"t": "mcq", "q": "Eshitgan gapingiz qaysi?", "opts": [t] + o, "a": t, "why": f"{t} = {tr(t)}.", "say": t})
+    for q in d["lqs"]:
+        m = re.match(r"\[(\d+)(?:-(\d+))?\]\s*", q["q"])
+        assert m, ("@lq oldida [qator] kerak", q["q"])
+        a, b = int(m[1]), int(m[2] or m[1])
+        assert 1 <= a <= b <= len(lines), q["q"]
+        qs.append({**q, "q": q["q"][m.end():], "say": " ".join(x + ("" if x[-1] in ".؟!" else ".") for x in lines[a - 1:b]) if b > a else lines[a - 1]})
+    return qs
 
 
 def word_qs(rng, ws, pool):
@@ -246,8 +305,8 @@ def build():
         rng = random.Random(1000 + n)
         bl = []
         if d["letters"] or d["explain"].strip():
-            ex = d["explain"].strip() + ("\n\n" if d["explain"].strip() and d["letters"] else "") + (letters_explain(d["letters"]) if d["letters"] else "")
-            bl.append({"id": "grammar", "kind": "grammar", "title": ("Harflar: " + " ".join(d["letters"])) if d["letters"] else "Qoida: " + d["title"], "min": 12, "explain": ex.strip(),
+            ex = d["explain"]
+            bl.append({"id": "grammar", "kind": "grammar", "title": ("Harflar: " + " ".join(d["letters"])) if d["letters"] else "Qoida: " + d["title"], "min": 12, "explain": ex.strip(), **({"letters": letter_cards(d["letters"])} if d["letters"] else {}),
                        "qs": [mix(rng, q) for q in letter_qs(rng, d["letters"], known)] + [mix(rng, q) if q["t"] == "mcq" else q for q in d["qs"]]})
         if d["words"]:
             bl.append(vocab(d, rng, [w for w in pool if seen[w["ar"]] <= max(n, 4)], "Yangi so‘zlar"))
@@ -260,13 +319,16 @@ def build():
             bl.append({"id": "reading", "kind": "reading", "title": "O‘qish", "min": 8, "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.", "text": re.sub(r"(?m)^[A-Z]: ", "— ", d["read"].strip()),
                        "qs": [mix(rng, q) for q in d["rqs"]]})
         if d["listen"]:
-            bl.append({"id": "listening", "kind": "listening", "title": d["ltitle"], "min": 8, "tip": "2–3 marta tinglang, har qatorni ovoz chiqarib takrorlang.", "voices": {"A": "male", "B": "male"},
-                       "script": "\n".join(d["listen"]), "qs": [mix(rng, q) for q in d["lqs"]]})
+            bl.append({"id": "listening", "kind": "listening", "title": d["ltitle"], "min": 8, "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.", "voices": {"A": "male", "B": "male"},
+                       "script": "\n".join(d["listen"]), "qs": [mix(rng, q) for q in listen_qs(rng, d, [w for w in pool if seen[w["ar"]] <= n])]})
         if d["write"]:
             bl.append({"id": "writing", "kind": "writing", "title": "Yozish", "min": 8, "task": d["write"][0], "task_uz": "Avval daftarga o‘ngdan chapga qo‘lda yozing, keyin telefonning arabcha klaviaturasida shu yerga kiriting. Harakat qo‘yish shart emas.",
                        "words": int(d["write"][2]), "min_words": int(d["write"][2]), "model": d["write"][1],
                        "check": ["Har bir harf to‘g‘ri shaklda ulanganmi?", "Ulanmaydigan harflardan (ا د ذ ر ز و) keyin uzilish bormi?", "Nuqtalar soni va joyi to‘g‘rimi?"]})
         assert bl, n
+        for b in bl:
+            for q in b.get("qs") or []:
+                add_say(q)
         days[n] = {"day": n, "title": d["title"], "focus": d["focus"], "blocks": bl}
         known += d["letters"]
     OUT.mkdir(parents=True, exist_ok=True)
@@ -278,6 +340,8 @@ def build():
     rng = random.Random(5)
     st = [{**s, "qs": [mix(rng, {"q": q[0], "opts": list(q[1:]), "a": q[1]}) for q in s["qs"]]} for s in plan.PLACE["stages"]]
     (OUT / "placement.json").write_text(json.dumps({**plan.PLACE, "stages": st}, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
+    qa = [q for d in days.values() for b in d["blocks"] for q in b.get("qs", [])]
+    print(f"ovozli savollar: oldin {sum('say' in q for q in qa)}, keyin {sum('say' not in q and 'sayA' in q for q in qa)}, ovozsiz {sum('say' not in q and 'sayA' not in q for q in qa)}")
     print(f"kunlar: {len(days)}, so'zlar: {len(pool)}, savollar: {sum(len(b.get('qs', [])) for d in days.values() for b in d['blocks'])}, harflar: {len(set(known))}")
     for w in pool:
         print(f"{seen[w['ar']]:>3} {w['ar']:<14} {tr(w['ar']):<18} {w['uz']:<22} | {w['ex']} = {tr(w['ex'])} — {w['exuz']}")
