@@ -4352,15 +4352,15 @@ async function renderBookPage(){
   const ST = { reading:["me","📖 O‘qilmoqda"], want:["bo","📝 O‘qimoqchi"], done:["ok","📗 O‘qilgan"] };
   const mx = Math.max(1, ...b.days.map(x => x.p));
   const info = [];
-  if (b.status === "reading") { if (b.left != null) info.push(`<b>${b.pct ?? 0}%</b> · ${b.left} bet qoldi`); if (b.eta) info.push(`≈ ${fmtD(b.eta)}da tugaydi${b.pace ? ` (kuniga ${b.pace} bet)` : ""}`); if (b.due) info.push(`🎯 muddat: ${fmtD(b.due)}${b.need_per_day ? ` · kuniga ${b.need_per_day} bet` : ""}`); }
+  if (b.status === "reading") { if (b.left != null) info.push(`<b>${b.pct ?? 0}%</b> · ${b.left} ${bkU(b)} qoldi`); if (b.eta) info.push(`≈ ${fmtD(b.eta)}da tugaydi${b.pace ? ` (kuniga ${b.pace} ${bkU(b)})` : ""}`); if (b.due) info.push(`🎯 muddat: ${fmtD(b.due)}${b.need_per_day ? ` · kuniga ${b.need_per_day} ${bkU(b)}` : ""}`); }
   if (b.status === "done" && b.finished) info.push(`✓ ${fmtD(b.finished)}da tugatilgan`);
   if (b.status === "want") info.push("Hali boshlanmagan");
   let body = "";
   if (tab === "prog") body = `<div class="card"><div class="bkm" style="margin-bottom:8px"><b class="s">Kunlik o‘qish</b><span class="muted xs">so‘nggi 14 kun</span></div>
-      <div class="bkwk tall">${b.days.map((x, i) => `<div><i style="height:${Math.max(5, Math.round(100 * x.p / mx))}%" class="${i === 13 ? "t" : x.p ? "" : "z"}" title="${x.p} bet"></i><span>${i % 2 ? "" : +x.d.slice(8)}</span></div>`).join("")}</div></div>
-    <div class="kpis k3"><div class="kpi"><b>${b.read_days}</b><span>kun o‘qildi</span></div><div class="kpi"><b>${b.per_day ?? "—"}</b><span>bet / kun</span></div><div class="kpi"><b>${b.minutes}</b><span>⏱ daqiqa mutolaa</span></div></div>
-    ${mine && b.status === "reading" ? `<div class="two"><button class="btn" id="bpPage">＋ Bet</button><button class="btn ghost" id="bpRead">⏱ Mutolaa</button></div>` : ""}
-    ${mine && b.status === "want" ? `<button class="btn" id="bpStart" style="width:100%">▶️ O‘qishni boshlash</button>` : ""}`;
+      <div class="bkwk tall">${b.days.map((x, i) => `<div><i style="height:${Math.max(5, Math.round(100 * x.p / mx))}%" class="${i === 13 ? "t" : x.p ? "" : "z"}" title="${x.p} ${bkU(b)}"></i><span>${i % 2 ? "" : +x.d.slice(8)}</span></div>`).join("")}</div></div>
+    <div class="kpis k3"><div class="kpi"><b>${b.read_days}</b><span>kun o‘qildi</span></div><div class="kpi"><b>${b.per_day ?? "—"}</b><span>${bkU(b)} / kun</span></div><div class="kpi"><b>${b.minutes}</b><span>⏱ daqiqa mutolaa</span></div></div>
+    ${mine && b.status === "reading" ? `<div class="two"><button class="btn" id="bpPage">＋ ${bkAU(b) ? "Daqiqa" : "Bet"}</button><button class="btn ghost" id="bpRead">⏱ Mutolaa</button></div>` : ""}
+    ${mine && b.status === "want" ? `<button class="btn" id="bpStart" style="width:100%">▶️ O‘qishni boshlash</button>` : ""}${b.link ? `<button class="btn ghost" id="bpLink" style="width:100%;margin-top:8px">🎧 Mutolaa’da ochish</button>` : ""}`;
   if (tab === "quotes") body = `<div id="bpQ"><div class="kwait">…</div></div>`;
   if (tab === "quiz") body = b.quiz ? `<div class="card bqcard"><div style="font-size:34px">🧠</div><b>«${esc(b.title)}» bo‘yicha test</b>
       <p class="note" style="margin:4px 0 10px">${b.quiz.n} ta savol · ${b.quiz.best != null ? `eng yaxshi natija: <b>${b.quiz.best}/${b.quiz.n}</b> · ${b.quiz.tries} marta yechilgan` : "hali yechilmagan · 🪙 30 gacha"}</p>
@@ -4370,7 +4370,7 @@ async function renderBookPage(){
       <span class="lbl">Fikrim / qisqacha mazmun</span><textarea id="bpSum" rows="6" maxlength="3000" ${mine ? "" : "readonly"} placeholder="Kitob sizga nima berdi? Asosiy g‘oyalar…">${esc(b.summary)}</textarea>
       ${mine ? `<button class="btn" id="bpSave" style="width:100%;margin-top:10px">Saqlash</button>` : ""}</div>`;
   $("#app").innerHTML = `<div class="bpbar"><button class="ico" id="bpBack" aria-label="Orqaga">‹</button><span>${esc(ST[b.status] ? ST[b.status][1] : "")}</span><span style="width:34px"></span></div>
-    <div class="bptop">${bCover(b, "lg")}<div style="flex:1;min-width:0"><h2 class="bph">${esc(b.title)}</h2><div class="muted s">${esc(b.author)}${b.pages ? ` · ${b.pages} bet` : ""}</div>
+    <div class="bptop">${bCover(b, "lg")}<div style="flex:1;min-width:0"><h2 class="bph">${esc(b.title)}</h2><div class="muted s">${bkAU(b) ? "🎧 " : ""}${esc(b.author)}${b.pages ? ` · ${b.pages} ${bkU(b)}` : ""}</div>
       <div style="margin:8px 0">${ST[b.status] ? `<span class="pill ${ST[b.status][0]}">${ST[b.status][1]}</span>` : ""} ${b.rating ? `<span class="pill bo">★ ${b.rating}</span>` : ""}</div>
       ${b.status === "reading" ? `<div class="bar"><i style="width:${b.pct || 0}%"></i></div>` : ""}<div class="bpinfo">${info.join("<br>")}</div></div></div>
     <div class="seg sub">${[["prog","Jarayon"],["quotes",`Iqtiboslar${b.quotes ? ` ${b.quotes}` : ""}`],["quiz","🧠 Test"],["review","Fikrim"]].map(([k, l]) => `<button data-bpt="${k}" aria-pressed="${tab === k}">${l}</button>`).join("")}</div>${body}`;
@@ -4378,7 +4378,8 @@ async function renderBookPage(){
   document.querySelectorAll("[data-bpt]").forEach(x => x.onclick = () => { S.bpTab = x.dataset.bpt; haptic(); renderBookPage(); });
   const pg = $("#bpPage"); if (pg) pg.onclick = () => bkPageSheet(b);
   const rdb = $("#bpRead"); if (rdb) rdb.onclick = () => { ls.set(MUT_K, { book:b.id, acc:0, run:0 }); S.bkRead = 1; S.bkBook = null; render(); window.scrollTo(0, 0); };
-  const sb = $("#bpStart"); if (sb) sb.onclick = () => { const el = sheet(`<h3>▶️ O‘qishni boshlash<button data-close aria-label="Yopish">✕</button></h3><span class="lbl" style="margin-top:0">Kitob necha bet?</span><input id="bsP" type="number" inputmode="numeric" value="${b.pages || ""}"><span class="lbl">Qachongacha tugatmoqchisiz? (ixtiyoriy)</span><input id="bsD" type="date"><div class="acts"><button class="btn" id="bsS">Boshlash</button></div>`);
+  const bl = $("#bpLink"); if (bl) bl.onclick = () => { if (tg && tg.openLink && !DEMO) tg.openLink(b.link); else window.open(b.link, "_blank"); };
+  const sb = $("#bpStart"); if (sb) sb.onclick = () => { const el = sheet(`<h3>▶️ O‘qishni boshlash<button data-close aria-label="Yopish">✕</button></h3><span class="lbl" style="margin-top:0">${bkAU(b) ? "Audio necha daqiqa?" : "Kitob necha bet?"}</span><input id="bsP" type="number" inputmode="numeric" value="${b.pages || ""}"><span class="lbl">Qachongacha tugatmoqchisiz? (ixtiyoriy)</span><input id="bsD" type="date"><div class="acts"><button class="btn" id="bsS">Boshlash</button></div>`);
     $("#bsS").onclick = async () => { try { await api("/fapi/book", { id:b.id, start:true, pages:$("#bsP").value, due:$("#bsD").value || null }); closeSheet(); toast("📖 Omad! Yaxshi mutolaa"); renderBookPage(); } catch(e){ toast(e.message); } }; };
   const qz = $("#bpQuiz"); if (qz) qz.onclick = () => bqTake(b.quiz.b);
   const bdu = $("#bpDuel"); if (bdu) bdu.onclick = () => { S.bkDuel = { b:b.quiz.b }; S.bkBook = null; haptic(); render(); window.scrollTo(0, 0); };

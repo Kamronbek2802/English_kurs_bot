@@ -60,7 +60,7 @@ log = logging.getLogger("kurs")
 INDEXES = (("ix_coins_user_d", "kurs_coins(user_id, d)"), ("ix_coins_user_ref", "kurs_coins(user_id, ref)"),
            ("ix_kprog_user", "kurs_prog(user_id, course)"), ("ix_kmist_user", "kurs_mist(user_id, course)"), ("ix_kchat_user", "kurs_chat(user_id, course)"),
            ("ix_lsrs_user_due", "lugat_srs(user_id, due)"), ("ix_duel_course", "kurs_duel_match(course, state)"), ("ix_friends_b", "friends(b)"))
-MIGRATE = ()
+MIGRATE = (("books", "link TEXT"),)          # 🔗 Mutolaa sahifasi (oila botidan ko‘chadi)
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS members (user_id BIGINT PRIMARY KEY, name TEXT, emoji TEXT, username TEXT, ref BIGINT, created_at TEXT, blocked INTEGER);
 CREATE TABLE IF NOT EXISTS friends (a BIGINT NOT NULL, b BIGINT NOT NULL, at TEXT, PRIMARY KEY (a, b));
@@ -5968,6 +5968,7 @@ async def books_of(person) -> dict:
     for b in rows:
         x = {k: b[k] for k in ("id", "title", "author", "pages", "current", "status", "started", "due", "finished", "rating")}
         x["fmt"] = b["fmt"] or ""
+        x["link"] = b.get("link") or ""
         x["private"] = bool(b["private"])
         x["created"] = (b["created_at"] or "")[:10]
         x["has_notes"] = bool(b["summary"])
@@ -6904,6 +6905,7 @@ async def f_bookpage(request, body):
         base = r["page"]
     x = {k: b[k] for k in ("id", "title", "author", "pages", "current", "status", "started", "due", "finished", "rating")}
     x["fmt"] = b["fmt"] or ""
+    x["link"] = dict(b).get("link") or ""
     x.update({"author": b["author"] or "", "summary": b["summary"] or "", "user": b["user_id"], "can_edit": can_edit_person(uid, b["user_id"]), "owner": member_name(b["user_id"])})
     if b["status"] == "reading":
         x.update(_book_calc(b, base or (b["start_page"] or 0)))
