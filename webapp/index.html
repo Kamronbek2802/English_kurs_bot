@@ -1606,6 +1606,8 @@ function renderKursHub(d){
   $("#kSet").onclick = () => kEnroll(d, true);
   $("#kVids").onclick = () => kVideoList();
   const kvt = $("#kVidT"); if (kvt) kvt.onclick = e => { e.stopPropagation(); haptic(); kVideo(d.today.n, d.video_today, d.today.title); };
+  /* 🕌 arab kursi — faqat o‘z darslari: inglizcha darsliklar, duel, SI ustoz, gaplashish, video, mock va hisobot yo‘q */
+  if (!kEn()) KURS_EN_ONLY.forEach(q => document.querySelectorAll(q).forEach(e => e.remove()));
   if (D) dGet().then(L => { const inv = L.open.filter(m => !m.mine && (m.state === "invite" || m.state === "live" || (m.state === "async" && !m.my_fin))); if (!inv.length || !$("#kCoin")) return;
     const m = inv[0], h = document.createElement("button"); h.className = "dban in hub"; h.innerHTML = `<div><small>${DM[m.mode][0]} ${DM[m.mode][1]}</small><b>${m.state === "async" ? `${esc(m.from_name)} sizga chaqiruv yubordi${m.op_fin ? `: ${m.op_fin.ok}/${m.n} · ${Math.round(m.op_fin.ms / 1000)} s` : ""}` : m.state === "live" ? "Duel davom etmoqda!" : `${esc(m.from_name)} sizni duelga chaqiryapti!`}</b></div><em>${m.state === "async" ? "Javob berish ›" : "Qabul qilish ›"}</em>`;
     h.onclick = () => kGo("duel"); const k = $(".kh2"); if (k) k.before(h); }).catch(() => {});
@@ -2110,6 +2112,10 @@ async function renderKursUstoz(d){
 /* arabcha ko'rinish faqat kurs sahifalarida: darslik va duellar inglizcha */
 const kArab = () => S.klang === "ar" && S.tab === "kurs" && !["lugat", "lgduel", "hduel"].includes(S.kView);
 function kLangMark(){ document.documentElement.dataset.kl = kArab() ? "ar" : "en"; }
+const KURS_EN_ONLY = ['[data-kv="lugat"]', '[data-kv="hduel"]', '[data-kv="duel"]', '[data-kv="ustoz"]', '[data-kv="mock"]', "#kTalk", "#kRep", "#kRep2", "#kVids", "#kVidT", ".dban", ".kpart"];
+const kEn = () => !S.klang || S.klang === "en";
+/* so‘z o‘yinlari: arab kursida lotin harfiga tayanadigan usullar (imlo, harf terish, bo‘sh joy, gap tuzish, eshitib yozish) yo‘q */
+const GM_AR = ["mix", "pic", "listen", "en_uz", "uz_en", "match", "blitz"];
 function kSetCourse(key, lang){
   if (S.kc !== key || S._audc !== key) { AUD.idx = {}; AUD.el = {}; AUD.packs = null; AUD.pend.clear(); AUD.blob = {}; S._audc = key; K.bank = null; }
   S.kc = key; S.klang = lang || "en"; kLangMark();
@@ -2164,6 +2170,7 @@ async function renderKurs(){
   const d = K.d = await api(`/fapi/kurs${kq() ? "?" + kq() : ""}`);
   if (!d.courses || !d.courses.length) { $("#app").innerHTML = header("Kurs") + `<div class="empty"><b>Kurs hali qo‘shilmagan</b>Serverdagi «kurs» papkasiga kurs fayllari yuklanganda shu yerda chiqadi.</div>`; bindHeader(); return; }
   kSetCourse(d.key, d.lang);
+  if (!kEn() && ["lugat", "lgduel", "hduel", "duel", "ustoz", "mock"].includes(S.kView)) S.kView = null;
   const sm = d.sum;
   if (!d.enrolled && sm.self) return renderKursIntro(d);
   if (!d.enrolled) {
@@ -2207,7 +2214,7 @@ async function renderKurs(){
     ${Object.keys(st.acc).length ? `<div class="kpis k3">${["vocab","grammar","reading","listening","review"].filter(k => st.acc[k] != null).map(k => `<div class="kpi"><b>${st.acc[k]}%</b><span>${KIND[k][0]} ${KIND[k][1]}</span></div>`).join("")}${st.writing_band ? `<div class="kpi"><b>${bandTxt(st.writing_band)}</b><span>✍️ Writing (SI)</span></div>` : ""}</div>` : `<p class="note">Birinchi darsdan keyin shu yerda aniqlik foizlari chiqadi.</p>`}
     ${st.tests.length ? `<div class="card"><b>Mock va haftalik testlar (ball)</b>${st.tests.map(t => `<div class="rowx"><span>${t.mock ? esc(t.title) : `${t.week}-hafta`}</span><span class="muted">R ${bandTxt(t.reading)} · L ${bandTxt(t.listening)} · W ${bandTxt(t.writing)} · S ${bandTxt(t.speaking)}</span><b>${bandTxt(t.overall)}</b></div>`).join("")}</div>` : ""}
     ${Object.keys(st.qtypes).length ? `<div class="card"><b>Savol turlari bo‘yicha</b><p class="note" style="margin:2px 0 6px">Eng past foiz — eng ko‘p mashq kerak joy.</p>${Object.entries(st.qtypes).sort((a, b) => a[1].pct - b[1].pct).map(([k, v]) => `<div class="rowx"><span>${esc(QTN[k] || k)} <small class="muted">· ${v.n} ta</small></span><b style="color:${v.pct < 60 ? "var(--bad)" : v.pct < 80 ? "var(--both-ink)" : "var(--ok-ink)"}">${v.pct}%</b></div>`).join("")}</div>` : ""}
-    ${kursExtras({ ...d, duel:null, talk:null, mocks:[] }).replace(/^<div class="ktiles">[\s\S]*?<\/div>/, "")}`;
+    ${!kEn() ? "" : kursExtras({ ...d, duel:null, talk:null, mocks:[] }).replace(/^<div class="ktiles">[\s\S]*?<\/div>/, "")}`;
   kBackBind();
   document.querySelectorAll("[data-kd]").forEach(b => b.onclick = () => { S.kDay = +b.dataset.kd; haptic(); render(); window.scrollTo(0, 0); });
   document.querySelectorAll("[data-ph]").forEach(b => b.onclick = () => { const n = +b.dataset.ph; S.kOpen = (S.kOpen ?? kCurPhase(sm)) === n ? 0 : n; render(); });
@@ -2456,7 +2463,7 @@ function openBlock(L, i){
   }
   if (b.qs && b.kind !== "speaking") body += `<div id="kQ"></div>`;
   if (b.kind === "writing" || b.kind === "speaking") body += kFree(L, b);
-  if (b.kind === "listening" && b.script) body += `<div class="klx"><button class="btn ghost" id="kDct">✍️ Diktant</button><button class="btn ghost" id="kShd">🗣 Shadowing</button></div>`;
+  if (b.kind === "listening" && b.script && kEn()) body += `<div class="klx"><button class="btn ghost" id="kDct">✍️ Diktant</button><button class="btn ghost" id="kShd">🗣 Shadowing</button></div>`;
   if (b.kind === "listening" && b.script) body += `<details class="kdet" open><summary>📄 Matn (transcript)</summary><div data-nolat lang="en">${esc(b.script).split("\n").map(x => `<p>${x}</p>`).join("")}</div></details>`;
   const el = sheet(head + body);
   el.querySelector(".pn").classList.add("kpn");
@@ -3180,7 +3187,13 @@ function ruRun(x, k){
 }
 
 async function renderLugat(){
-  const d = LG.home = await api("/fapi/lugat");
+  let d = await api("/fapi/lugat");
+  if (!d || !Array.isArray(d.books)) {                  // eski / buzilgan saqlangan javob — tozalab, serverdan qayta
+    MEM.delete("/fapi/lugat"); ls.del(CK() + "/fapi/lugat");
+    d = await api("/fapi/lugat");
+    if (!d || !Array.isArray(d.books)) throw new Error("Darsliklar ro‘yxati kelmadi — ilovani qayta oching");
+  }
+  LG.home = d;
   if (!d.books.length) { $("#app").innerHTML = kBack("📚 Qo‘shimcha darsliklar", "lgBk") + `<div class="empty"><b>Qo‘shimcha darsliklar hali yuklanmagan</b>Serverdagi «lugat/eew» papkasiga kitob fayllari qo‘yilganda shu yerda chiqadi.</div>`; return lgBackBind(); }
   if (LG.b == null) LG.b = (d.cur && d.cur.b) || d.books[0].b;
   const B = d.books.find(x => x.b === LG.b) || d.books[0], c = d.cur, SER = [...new Set(d.books.map(x => x.series))], cb = c && d.books.find(x => x.b === c.b);
@@ -3674,7 +3687,7 @@ async function kGameHub(){
   const pics = B.filter(w => w.pic).length;
   const el = sheet(`<h3>🎮 So‘z o‘yinlari<button data-close aria-label="Yopish">✕</button></h3>
     <p class="note" style="margin:-6px 0 10px">${B.length} ta so‘z o‘rganilmoqda. Har safar yangi savollar — zaif so‘zlar ko‘proq chiqadi.</p>
-    <div class="kgm">${GM.map(([k, i, t, s]) => `<button data-gm="${k}" class="${k === "pic" && pics < 4 ? "lock" : ""}"><i>${i}</i><b>${t}</b><small>${k === "pic" && pics < 4 ? `🖼 ${pics} / 4 rasmli so‘z` : s}</small></button>`).join("")}</div>`);
+    <div class="kgm">${GM.filter(g => kEn() || GM_AR.includes(g[0])).map(([k, i, t, s]) => `<button data-gm="${k}" class="${k === "pic" && pics < 4 ? "lock" : ""}"><i>${i}</i><b>${t}</b><small>${k === "pic" && pics < 4 ? `🖼 ${pics} / 4 rasmli so‘z` : s}</small></button>`).join("")}</div>`);
   el.querySelectorAll("[data-gm]").forEach(b => b.onclick = () => { if (b.dataset.gm === "pic" && pics < 4) return toast(`«Rasmga qarab» uchun kamida 4 ta rasmli so‘z kerak — hozir ${pics} ta. Yana bir-ikki lug‘at darsini o‘ting.`); b.dataset.gm === "blitz" ? kBlitz(B) : kGame(B, b.dataset.gm, b.dataset.gm === "match" ? 3 : 12); });
 }
 function kWeighted(B, n){
@@ -3685,7 +3698,7 @@ const isWord = w => /^[A-Za-z-]{3,14}$/.test(w.w);
 function kQuestion(B, w, mode){
   const others = n => pick(B.filter(x => x.w !== w.w && x.uz !== w.uz), n);
   const ch = (prompt, ans, opts) => ({ kind:"choice", prompt, ans, opts:shuffle([ans, ...opts]) });
-  const M = mode === "mix" ? pick(["pic","listen","dict","en_uz","uz_en","spell","scramble","order","cloze"].filter(m => m !== "pic" || w.pic), 1)[0] : mode;
+  const M = mode === "mix" ? pick(["pic","listen","dict","en_uz","uz_en","spell","scramble","order","cloze"].filter(m => (m !== "pic" || w.pic) && (kEn() || GM_AR.includes(m))), 1)[0] : mode;
   if (M === "pic" && w.pic) return { m:M, ...ch(`<div class="kbig">${esc(w.pic)}</div><p>Bu qaysi so‘z?</p>`, w.w, others(3).map(x => x.w)) };
   if (M === "listen") return { m:M, say:w.w, ...ch(`<button class="kbigsay" data-sayq>🔊</button><p>Eshitganingizni tanlang</p>`, w.w, others(3).map(x => x.w)) };
   if (M === "dict") return { m:M, say:w.w, kind:"type", prompt:`<button class="kbigsay" data-sayq>🔊</button><p>Eshitganingizni yozing</p>`, ans:w.w };
@@ -5569,6 +5582,7 @@ function presPaint(){
   S.mode = !S.staff ? "member" : (qm === "admin" || qm === "member") ? qm : lm === "admin" ? "admin" : "member";      // kirishda so‘ralmaydi — sarlavhada ⇄
   if (S.mode === "admin") S.tab = "panel";
   try { const qp = new URLSearchParams(location.search), qt = qp.get("tab"); if (TABS_ALL().some(t => t[0] === qt)) S.tab = qt;
+    if (S.tab === "kurs" && /^(lugat|hduel|tree|ustoz|mock)$/.test(qp.get("kv") || "")) S.kView = qp.get("kv");      // ?kv= — kurs ichidagi bo‘lim
     if (S.tab === "kurs" && (S._courses || []).includes(qp.get("kurs") || "")) { S.kc = qp.get("kurs"); ls.set("kurs_course", S.kc);      // ?kurs=arab365[&day=1[&blk=0]]
       if (/^\d+$/.test(qp.get("day") || "")) { S.kDay = +qp.get("day"); if (/^\d$/.test(qp.get("blk") || "")) S.kOpenBlk = +qp.get("blk"); } }
     if (S.tab === "books" && /^(reading|want|done|quiz|ustoz|home|borrowed|buy)$/.test(qp.get("bk") || "")) S.bkTab = qp.get("bk"); } catch(e){}

@@ -123,7 +123,7 @@ def forms(c):
 # ---------------------------- ovoz: har savolning o'z ovozi
 AR_RUN = re.compile("[\u0600-\u06FF_][\u0600-\u06FF_ ،؛؟]*[\u0600-\u06FF_]|[\u0600-\u06FF]")      # ilovadagi arBdi bilan bir xil
 NAMES = dict(zip(L, "أَلِفْ بَاءْ تَاءْ ثَاءْ جِيمْ حَاءْ خَاءْ دَالْ ذَالْ رَاءْ زَايْ سِينْ شِينْ صَادْ ضَادْ طَاءْ ظَاءْ عَيْنْ غَيْنْ فَاءْ قَافْ كَافْ لَامْ مِيمْ نُونْ هَاءْ وَاوْ يَاءْ".split()))
-voc = lambda t: bool(t) and "_" not in t and any(c in MARKS for c in t)       # harakatli (ovoz berish mumkin) matn
+voc = lambda t: bool(t) and "_" not in t and not re.search("[A-Za-z‘ʻ]", t) and any(c in MARKS for c in t)       # harakatli (ovoz berish mumkin) matn
 sp = lambda t: " ".join(t.split())
 
 
@@ -291,7 +291,8 @@ def build():
     sys.path.insert(0, str(HERE))
     import plan
     days, pool, known = {}, [], []
-    files = sorted(HERE.glob("d[0-9][0-9][0-9].txt"))
+    upto = int(sys.argv[1]) if len(sys.argv) > 1 else 10 ** 4          # python build.py 28 — faqat 1–28-kun (qolganlari hali tekshirilmagan)
+    files = sorted(f for f in HERE.glob("d[0-9][0-9][0-9].txt") if int(f.stem[1:]) <= upto)
     nums = [int(f.stem[1:]) for f in files]
     assert nums == list(range(1, len(nums) + 1)), "kunlar uzluksiz bo'lsin"
     P = [parse(f) for f in files]
