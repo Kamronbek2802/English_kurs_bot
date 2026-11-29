@@ -1423,7 +1423,7 @@ async function render(){
     else if (S.tab === "books") await renderBooks();
     else if (S.tab === "boshqaruv") await renderManage();
     else if (S.tab === "panel") await renderPanel();
-    else await (S.kMock ? renderMock() : S.kDay ? renderLesson() : S.kView === "lugat" ? renderLugat() : S.kView === "lgduel" ? renderLgDuel() : renderKurs());
+    else await (S.kMock ? renderMock() : S.kDay ? renderLesson() : S.klang !== "en" ? renderKurs() : S.kView === "lugat" ? renderLugat() : S.kView === "lgduel" ? renderLgDuel() : renderKurs());
     coinPillSync();
   } catch(e){ reportErr(e, "render:" + tab0); if (rid !== S._rid || S.tab !== tab0) return; $("#app").innerHTML = header("English kurs") + `<div class="empty"><b>Ochib bo‘lmadi</b>${esc(e.message)}</div>`; bindHeader(); }
 }
@@ -1577,7 +1577,7 @@ function renderKursHub(d){
       <button class="bt" id="kSrs"><i>🔁</i><b>${d.srs || 0}</b><span>so‘z bugun takrorlanadi</span></button>
       ${TK ? `<button class="bt span2 row${TK.today ? " gold" : ""}" id="kTalk"><i>🗣</i><div style="flex:1;text-align:left"><b style="font-size:14px">Gaplashish kuni${TK.today ? " — bugun!" : " · chorshanba, shanba"}</b><span>${esc(TK.title_uz || TK.title)}</span></div><em>›</em></button>` : ""}
       <button class="bt span2 row gold" data-kv="lugat"><i>📚</i><div style="flex:1;text-align:left"><b style="font-size:14px">Qo‘shimcha darsliklar</b><span>10 kitob · 10 800 so‘z · 13 xil mashq, hikoya, test</span></div><em>›</em></button>
-      <button class="bt span2 row" data-kv="tree"><i>🎯</i><div style="flex:1;text-align:left"><b style="font-size:14px">Maqsad daraxti va natijalar</b><span>${sm.pct}% · ${sm.phases.length} bosqich · Writing xaritasi</span></div><em>›</em></button>
+      <button class="bt span2 row" data-kv="tree"><i>🎯</i><div style="flex:1;text-align:left"><b style="font-size:14px">Maqsad daraxti va natijalar</b><span>${sm.pct}% · ${sm.phases.length} bosqich${kEn() ? " · Writing xaritasi" : ""}</span></div><em>›</em></button>
     </div>
     ${(d.partners || (d.partner ? [d.partner] : [])).map(P => `<div class="card kpart"><span class="av sp">${esc((P.name || "?")[0])}</span><div style="flex:1"><b>${esc(P.name)}</b><div class="meta">${P.cur}-kun · ${P.pct}% · 🔥 ${P.streak}${P.last ? ` · 📈 ${bandTxt(P.last)}` : ""}</div></div>
       <span class="kvs">${P.cur > sm.cur ? "oldinda" : P.cur < sm.cur ? "ortda" : "teng"}</span></div>`).join("")}
@@ -2165,12 +2165,15 @@ async function kPlace(key){
 async function renderKurs(){
   if (!S.kc) S.kc = ls.get("kurs_course") || "";
   if (S.kc && S._courses && S._courses.length && !S._courses.includes(S.kc)) S.kc = "";
-  if (S.kView === "hduel") return !(S.friends || []).length && !DEMO ? renderNoFriends() : renderHDuel();          // ⚔️ Duel markazi — kursga yozilmaganlarga ham (darslik, kitob)
+  if (S.kView === "hduel" && S.klang === "en") return !(S.friends || []).length && !DEMO ? renderNoFriends() : renderHDuel();          // ⚔️ Duel markazi — kursga yozilmaganlarga ham (darslik, kitob)
   setTimeout(() => audInit().catch(() => {}), 50);
   const d = K.d = await api(`/fapi/kurs${kq() ? "?" + kq() : ""}`);
   if (!d.courses || !d.courses.length) { $("#app").innerHTML = header("Kurs") + `<div class="empty"><b>Kurs hali qo‘shilmagan</b>Serverdagi «kurs» papkasiga kurs fayllari yuklanganda shu yerda chiqadi.</div>`; bindHeader(); return; }
   kSetCourse(d.key, d.lang);
-  if (!kEn() && ["lugat", "lgduel", "hduel", "duel", "ustoz", "mock"].includes(S.kView)) S.kView = null;
+  if (!kEn() && ["lugat", "lgduel", "hduel", "duel", "ustoz", "mock"].includes(S.kView)) S.kView = null;   // 🕌 arab kursida inglizcha bo‘limlar yo‘q
+  if (S.kView === "lugat") return renderLugat();
+  if (S.kView === "lgduel") return renderLgDuel();
+  if (S.kView === "hduel") return !(S.friends || []).length && !DEMO ? renderNoFriends() : renderHDuel();
   const sm = d.sum;
   if (!d.enrolled && sm.self) return renderKursIntro(d);
   if (!d.enrolled) {
