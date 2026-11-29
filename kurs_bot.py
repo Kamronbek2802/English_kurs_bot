@@ -2034,7 +2034,7 @@ async def vid_channel_post(m: Message, bot=None, chat=None, mid=None):
 async def on_channel_post(m: Message, bot: Bot):
     try:
         mine = (await bkc_get()).get("id") == m.chat.id          # zaxira kanali video/audio manbasi emas
-        if re.match(r"/zaxira\b", m.text or ""):
+        if re.match(r"/zaxira_kurs\b", m.text or ""):     # kanalda boshqa botlar ham bor — oddiy /zaxira tinglanmaydi
             await (bkc_update(bot, "buyruq") if mine else bkc_offer(bot, m.chat, ADMIN_IDS))
             return
         if mine:
@@ -7281,7 +7281,7 @@ async def backup_tick(bot, n: datetime):
 
 
 # ---------------------------- 📡 Zaxira kanali: shaxsiy (yopiq) kanaldagi bitta xabar har soat boshida yangilanadi ----------------------------
-# Ulash: admin botni yopiq kanaliga admin qiladi (yoki kanalga /zaxira yozadi) → bot admin shaxsiy chatiga «Ulash» tugmasini yuboradi.
+# Ulash: admin botni yopiq kanaliga admin qiladi (yoki kanalga /zaxira_kurs yozadi) → bot admin shaxsiy chatiga «Ulash» tugmasini yuboradi.
 # Baza begona kanalga ketib qolmasin: faqat username'siz kanal, unda ADMIN_IDS dan biri admin/egasi bo'lishi va o'zi tasdiqlashi shart.
 # Holat — kv "bk_chan": {"id", "title", "msg", "at", "n"}. Yangi (bo'sh) bazada bu yozuv yo'q — eski yaxshi nusxa ustidan yozilmaydi.
 BKC_RETRY = 600                                # xatodan keyin qayta urinish oralig'i (s)
@@ -7313,7 +7313,7 @@ async def bkc_offer(bot, chat, uids):
         except Exception:
             cnt = 0
         await _notify(bot, uid, f"🗄 <b>{esc(chat.title or 'Kanal')}</b> kanali zaxira uchun ulansinmi?\n\n"
-                                "Bot u yerga bazaning to‘liq nusxasini qo‘yadi va har soatda o‘sha faylni yangilab turadi.\n"
+                                "Bot u yerga o‘zining alohida xabarini (#english_kurs_zaxira) qo‘yadi va har soatda faqat o‘shani yangilaydi, boshqa botlarning xabarlariga tegmaydi.\n"
                                 f"👥 Kanalda {cnt} kishi. Faylda barcha a’zolarning ma’lumotlari bor — kanalda faqat o‘zingiz bo‘lganingiz ma’qul.",
                       InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="🗄 Ulash", callback_data=f"bkch:{chat.id}")]]))
 
@@ -7344,7 +7344,7 @@ async def on_bkc_link(cq: CallbackQuery, bot: Bot):
     if not ok:                                 # avvalgi kanal (bo'lsa) ulanganicha qoladi
         await (kv_set("bk_chan", old) if old else kv_del("bk_chan"))
     txt = (f"✅ <b>{esc(chat.title or 'Kanal')}</b> ulandi. Zaxira har soat boshida yangilanadi." if ok else
-           f"⚠️ Kanalga yuborib bo‘lmadi: {esc(_BKC['err'])}\nBotga «Post yuborish» va «Xabarlarni tahrirlash» ruxsatini berib, kanalga /zaxira deb yozing.")
+           f"⚠️ Kanalga yuborib bo‘lmadi: {esc(_BKC['err'])}\nBotga «Post yuborish» va «Xabarlarni tahrirlash» ruxsatini berib, kanalga /zaxira_kurs deb yozing.")
     await _notify(bot, uid, txt)
 
 
@@ -7361,10 +7361,10 @@ async def bkc_update(bot, why="soatlik") -> bool:
             t, n, msg = now(), len(_members), st.get("msg")
             lost = bool(msg) and n < (st.get("n") or 0) * 0.8     # a'zolar keskin kamaygan: eski nusxa saqlanib qolsin, yangisi alohida
             enr = await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_enroll")
-            cap = (f"🗄 <b>English kurs — zaxira nusxa</b>\n🕐 Yangilandi: <b>{t.strftime('%d.%m.%Y %H:%M')}</b> (har soatda)\n"
+            cap = (f"🎓 <b>ENGLISH KURS BOTI — zaxira</b>\n🤖 @{BOT_USERNAME} · #english_kurs_zaxira\n🕐 Yangilandi: <b>{t.strftime('%d.%m.%Y %H:%M')}</b> (har soatda)\n"
                    f"👥 {n} a’zo · 🎓 {(enr or {}).get('n') or 0} kursda · 📦 {max(1, len(data) // 1024)} KB\n"
                    "Tiklash: faylni ochib (gzip), serverdagi kurs.db o‘rniga qo‘yiladi.")
-            f = BufferedInputFile(data, filename=f"kurs_zaxira_{t.strftime('%Y-%m-%d_%H-%M')}.db.gz")
+            f = BufferedInputFile(data, filename=f"english_kurs_zaxira_{t.strftime('%Y-%m-%d_%H-%M')}.db.gz")
             edited = False
             if msg and not lost:
                 try:

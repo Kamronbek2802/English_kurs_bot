@@ -4982,7 +4982,7 @@ function openBkChan(c, post){
     ${c.link ? `<button class="btn ghost" id="bcGo" style="width:100%;margin-top:8px">↗ Kanaldagi faylni ochish</button>` : ""}
     <button class="btn ghost" id="bcOff" style="width:100%;margin-top:8px;color:var(--bad)">Kanalni uzish</button>` : `
     <div class="card"><b>Ulash — 3 qadam</b><p class="note" style="margin-top:6px;line-height:1.6">1. Telegram’da <b>yopiq (private) kanal</b> oching.<br>2. Botni kanalga <b>admin</b> qiling («Post yuborish» va «Xabarlarni tahrirlash» ruxsati bilan).<br>3. Bot sizga yuborgan xabardagi <b>«🗄 Ulash»</b> tugmasini bosing.</p></div>
-    <p class="note" style="margin-top:8px">Bot avvalroq admin qilingan bo‘lsa, kanalga <b>/zaxira</b> deb yozing. Faylda a’zolar ma’lumotlari bor — kanalga begonalarni qo‘shmang.</p>`), { full:false });
+    <p class="note" style="margin-top:8px">Bot avvalroq admin qilingan bo‘lsa, kanalga <b>/zaxira_kurs</b> deb yozing. Kanalda boshqa botlar ham bo‘lishi mumkin: bu bot faqat o‘zining <b>#english_kurs_zaxira</b> xabarini yangilaydi. Faylda a’zolar ma’lumotlari bor — kanalga begonalarni qo‘shmang.</p>`), { full:false });
   const on = (id, f) => { const b = $(id); if (b) b.onclick = f; };
   on("#bcNow", async () => { const b = $("#bcNow"); b.disabled = true; try { await post({ chan_now:true }, "🔄 Yangilandi"); closeSheet(); renderPanel(); } catch(e){ b.disabled = false; } });
   on("#bcGo", () => { const t = window.Telegram && Telegram.WebApp; t && t.openTelegramLink ? t.openTelegramLink(c.link) : window.open(c.link); });
