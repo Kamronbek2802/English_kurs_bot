@@ -960,6 +960,14 @@ html.hide-pres .pdot,html.hide-pres .pbadge,html.hide-pres .presl,html.hide-pres
 .skinpick i{display:block;height:34px;border-radius:9px;margin-bottom:5px;font-style:normal}
 
 
+/* 🕌 Arab tili kursi: matn o'ngdan chapga (har qator o'z yo'nalishida), yirikroq naskh */
+html[data-kl="ar"] [lang="en"],html[data-kl="ar"] .kwhy b{unicode-bidi:plaintext}html[data-kl="ar"] .kqn div[lang="en"],html[data-kl="ar"] .kexp{unicode-bidi:normal;direction:ltr}
+html[data-kl="ar"] [lang="en"]{font-family:"Noto Naskh Arabic","Scheherazade New","Geeza Pro","Segoe UI","Traditional Arabic",serif;line-height:1.9}
+html[data-kl="ar"] .kw em[lang="en"]{unicode-bidi:normal;direction:ltr;font-size:15.5px}html[data-kl="ar"] .ktext p,html[data-kl="ar"] .kdet [lang="en"] p{direction:rtl;text-align:start}html[data-kl="ar"] .kw b[lang="en"],html[data-kl="ar"] .kcard b[lang="en"],html[data-kl="ar"] .kbigw{font-size:27px;font-weight:600}
+html[data-kl="ar"] .ktext p,html[data-kl="ar"] .ktask,html[data-kl="ar"] .kdet [lang="en"] p{font-size:22px;line-height:2.1;text-align:start}
+html[data-kl="ar"] .dgrid[lang="en"] span{font-size:20px}html[data-kl="ar"] .kqn div[lang="en"]{font-size:18px}
+html[data-kl="ar"] .kexp{font-size:16.5px;line-height:1.95}html[data-kl="ar"] textarea[lang="en"]{font-size:22px;direction:rtl}
+.kcs{display:flex;gap:6px;margin:0 0 10px}.kcs button{flex:1;padding:9px 8px;border:1.5px solid var(--line);border-radius:12px;background:var(--sheet);font-size:13.5px}.kcs button[aria-pressed="true"]{border-color:var(--me);box-shadow:0 0 0 1px var(--me);font-weight:700}
 </style>
 </head>
 <body>
@@ -1402,7 +1410,7 @@ function bindHeader(){
 }
 async function render(){
   const rid = S._rid = (S._rid || 0) + 1, tab0 = S.tab;      // tez almashtirilsa — eskirgan chizish yangisining ustiga yozmasin
-  drawNav();
+  drawNav(); kLangMark();
   const old = document.querySelector(".fab"); if (old) old.remove();
   if (!COIN_TABS.includes(S.tab)) { const cp = document.getElementById("cpillFx"); if (cp) cp.remove(); }
   try {
@@ -1422,7 +1430,9 @@ const KIND = { vocab:["📝","Lug‘at"], grammar:["🧩","Grammatika"], reading
 const K = { d:null };
 const kq = () => S.kc ? `c=${encodeURIComponent(S.kc)}` : "";
 const uzD = s => { if (!s) return ""; const d = parse(s); return `${d.getDate()}-${MONTHS[d.getMonth() + 1]}`; };
-const kmd = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[\s(«“])\*([^*\n]+?)\*(?=[\s.,!?:;)»”]|$)/gm, "$1<i>$2</i>").replace(/^#{1,3}\s+(.+)$/gm, "<b>$1</b>").replace(/`(.+?)`/g, "<code>$1</code>").replace(/\n/g, "<br>");
+/* arabcha bo'lak (bo'sh joy bilan birga) o'z yo'nalishida — o'zbekcha gap ichida ham tartib buzilmaydi */
+const arBdi = h => kArab() ? h.replace(/[\u0600-\u06FF_][\u0600-\u06FF_ ،؛؟]*[\u0600-\u06FF_]|[\u0600-\u06FF]/g, m => /[\u0600-\u06FF]/.test(m) ? `<bdi dir="rtl">${m}</bdi>` : m) : h;
+const kmd = t => arBdi(esc(t)).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[\s(«“])\*([^*\n]+?)\*(?=[\s.,!?:;)»”]|$)/gm, "$1<i>$2</i>").replace(/^#{1,3}\s+(.+)$/gm, "<b>$1</b>").replace(/`(.+?)`/g, "<code>$1</code>").replace(/\n/g, "<br>");
 const bandTxt = b => b == null ? "—" : Number(b).toFixed(1);
 
 /* ================= 🎓 Kurs: Bugungi dars paneli · Mock natijalari · So'z dueli · Ustoz suhbati ================= */
@@ -1539,11 +1549,11 @@ function renderKursHub(d){
   const sm = d.sum, st = d.stats, T = d.today, D = d.duel, TK = d.talk;
   const tdone = T ? T.blocks.filter(b => b.done).length : 0, nb = T ? T.blocks.findIndex(b => !b.done) : -1;
   const tmin = T ? T.blocks.reduce((a, b) => a + (b.min || 0), 0) : 0;
-  const pill = sm.behind > 1 ? `<span class="pill behind">${sm.behind} kun ortda</span>` : sm.behind < 0 ? `<span class="pill ahead">${-sm.behind} kun oldinda</span>` : `<span class="pill ontrack">✓ Rejada</span>`;
+  const pill = sm.self ? `<span class="pill ontrack">🕊 O‘z sur’atingizda</span>` : sm.behind > 1 ? `<span class="pill behind">${sm.behind} kun ortda</span>` : sm.behind < 0 ? `<span class="pill ahead">${-sm.behind} kun oldinda</span>` : `<span class="pill ontrack">✓ Rejada</span>`;
   const R = 40, C = 2 * Math.PI * R, f = Math.min(1, sm.cur / Math.max(1, sm.total_days));
   const mocks = st.tests.filter(t => t.mock), lastM = mocks[mocks.length - 1], lastT = st.tests[st.tests.length - 1];
   const nm = (d.mocks || []).find(m => !m.done);
-  $("#app").innerHTML = header("Kurs", `${esc(d.title)}${d.exam_in != null ? ` · imtihongacha ${d.exam_in} kun` : ""}`) + `
+  $("#app").innerHTML = header("Kurs", `${esc(d.title)}${d.exam_in != null ? ` · imtihongacha ${d.exam_in} kun` : ""}`) + kCourses(d) + `
     <div class="kh2"><div class="kh2r"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="${R}" fill="var(--sheet)" stroke="var(--line)" stroke-width="8"/>
         <circle cx="50" cy="50" r="${R}" fill="none" stroke="var(--me)" stroke-width="8" stroke-linecap="round" stroke-dasharray="${(C * f).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 50 50)"/></svg>
         <div><b>${sm.cur}</b><small>/ ${sm.total_days} kun</small></div></div>
@@ -1558,7 +1568,7 @@ function renderKursHub(d){
     ${d.wcards && d.wcards.total ? `<button class="spbar" id="kWcB"><b>✍️ Xato kartalari</b><span>${d.wcards.due ? `${d.wcards.due} ta bugun` : "bugun takror yo‘q"} · jami ${d.wcards.total}</span><em>›</em></button>` : ""}
     <div class="k3t"><button id="kMini"><i>⚡</i><b>Mini dars</b></button><button id="kGame"><i>🧩</i><b>So‘z o‘yini</b></button><button id="kMist"><i>📕</i><b>Xatolar</b>${d.mist ? `<em>${d.mist}</em>` : ""}</button></div>
     <div class="bento2">
-      <button class="bt" data-kv="mock"><i>📝</i><b>${lastM ? bandTxt(lastM.overall) : lastT && lastT.overall ? bandTxt(lastT.overall) : "—"}</b><span>Mock test · ${lastM ? `oxirgisi ${esc(lastM.title)}` : nm ? `${nm.day}-kunda` : "natijalar"}</span></button>
+      ${sm.self ? "" : `<button class="bt" data-kv="mock"><i>📝</i><b>${lastM ? bandTxt(lastM.overall) : lastT && lastT.overall ? bandTxt(lastT.overall) : "—"}</b><span>Mock test · ${lastM ? `oxirgisi ${esc(lastM.title)}` : nm ? `${nm.day}-kunda` : "natijalar"}</span></button>`}
       <button class="bt" data-kv="hduel"><i>🏟</i><b>Duel markazi</b><span>do‘stlar · manba · o‘yin</span></button><button class="bt" data-kv="duel"><i>⚔️</i><b>${D ? `${D.me.points} : ${D.sp.points}` : "Duel"}</b><span>${D ? `${esc(D.sp.name)} bilan · ${D.me.points > D.sp.points ? "siz oldindasiz" : D.me.points < D.sp.points ? "siz ortdasiz" : "teng"}` : "do‘stingiz kursga yozilsa ochiladi"}</span></button>
       <button class="bt gold" data-kv="ustoz"><i>🧑‍🏫</i><b style="font-size:16px">Ustoz</b><span>${d.ai ? "Savol bering, Writing’ni tekshirtiring" : "tez orada"}</span></button>
       <button class="bt" id="kSrs"><i>🔁</i><b>${d.srs || 0}</b><span>so‘z bugun takrorlanadi</span></button>
@@ -1572,9 +1582,9 @@ function renderKursHub(d){
       <button class="item" id="kNot" style="width:100%"><span style="font-size:22px">🔔</span><div class="body"><div class="t">Eslatmalar</div><div class="meta">${d.notify_on ? "yoqilgan" : "o‘chiq"} · har ko‘nikmaga o‘z vaqti</div></div><em>›</em></button>
       <button class="item" id="kRep" style="width:100%"><span style="font-size:22px">📤</span><div class="body"><div class="t">Natijani ustozga yuborish</div><div class="meta">Keyingi oy darslari shunga moslab tuziladi</div></div><em>›</em></button>
       <button class="item" id="kVids" style="width:100%"><span style="font-size:22px">🎬</span><div class="body"><div class="t">Video darslar</div><div class="meta">Grammatika videolari · kanal havolalari</div></div><em>›</em></button>
-      <button class="item" id="kSet" style="width:100%"><span style="font-size:22px">⚙️</span><div class="body"><div class="t">Kurs sozlamalari</div><div class="meta">Boshlanish ${uzD(d.enr.start)} · imtihon ${uzD(d.enr.exam)} · maqsad ${esc(d.enr.target)}</div></div><em>›</em></button>
+      <button class="item" id="kSet" style="width:100%"><span style="font-size:22px">⚙️</span><div class="body"><div class="t">Kurs sozlamalari</div><div class="meta">${sm.self ? `Boshlangan: ${uzD(d.enr.start)} · ${d.enr.from_day}-kundan · boshlash joyini o‘zgartirish` : `Boshlanish ${uzD(d.enr.start)} · imtihon ${uzD(d.enr.exam)} · maqsad ${esc(d.enr.target)}`}</div></div><em>›</em></button>
     </div>`;
-  bindHeader();
+  bindHeader(); kCoursesBind();
   const o = $("#kOpen"); if (o) o.onclick = () => { S.kDay = T.n; S.kOpenBlk = nb >= 0 && tdone ? nb : null; haptic(); render(); window.scrollTo(0, 0); };
   document.querySelectorAll("[data-kb]").forEach(b => b.onclick = () => { S.kDay = T.n; S.kOpenBlk = +b.dataset.kb; haptic(); render(); window.scrollTo(0, 0); });
   document.querySelectorAll("[data-kv]").forEach(b => b.onclick = () => { if (b.dataset.kv === "duel" && !D) { toast("Haftalik duel uchun do‘stingiz ham kursga yozilishi kerak"); S.tab = "friends"; return render(); } kGo(b.dataset.kv); });
@@ -2093,15 +2103,68 @@ async function renderKursUstoz(d){
   if (S.ustozAuto) { const a = S.ustozAuto; S.ustozAuto = null; auto = { lg:a.lg }; tx.value = a.q; tx.oninput(); $("#kQs").click(); }   // 📚 darsliklardan: «Ustoz tahlili»
 }
 
+/* 📚 Bir nechta kurs: tanlov telefonda eslab qolinadi; kurs almashsa — audio ko'rsatkichlari yangidan */
+/* arabcha ko'rinish faqat kurs sahifalarida: darslik va duellar inglizcha */
+const kArab = () => S.klang === "ar" && S.tab === "kurs" && !["lugat", "lgduel", "hduel"].includes(S.kView);
+function kLangMark(){ document.documentElement.dataset.kl = kArab() ? "ar" : "en"; }
+function kSetCourse(key, lang){
+  if (S.kc !== key || S._audc !== key) { AUD.idx = {}; AUD.el = {}; AUD.packs = null; AUD.pend.clear(); AUD.blob = {}; S._audc = key; K.bank = null; }
+  S.kc = key; S.klang = lang || "en"; kLangMark();
+}
+const kCourses = d => (d.courses || []).length > 1 ? `<div class="kcs">${d.courses.map(c => `<button data-kcs="${esc(c.key)}" aria-pressed="${c.key === d.key}">${esc(c.icon)} ${esc(c.title)}</button>`).join("")}</div>` : "";
+function kCoursesBind(){ document.querySelectorAll("[data-kcs]").forEach(b => b.onclick = () => { if (b.dataset.kcs === S.kc) return;
+  S.kc = b.dataset.kcs; ls.set("kurs_course", S.kc); S.kDay = S.kMock = S.kPart = S.kView = null; S.kOpen = null; MEM.clear(); haptic(); render(); window.scrollTo(0, 0); }); }
+/* 🕌 Erkin sur'atli kurs: kirish sahifasi — 0 dan yoki imtihon bilan boshlash */
+function renderKursIntro(d){
+  const sm = d.sum;
+  $("#app").innerHTML = header("Kurs", esc(d.title)) + kCourses(d) + `
+    <div class="khero"><div class="kgoal">🕌</div><div><small>Katta maqsad</small><b>${esc(d.goal)}</b>
+      <p>${d.days_total} dars · kuniga ≈ ${d.minutes} daqiqa · o‘z sur’atingizda: tezroq ham, sekinroq ham mumkin</p></div></div>
+    <div class="card"><b>Yo‘l qanday bo‘laklangan</b>
+      ${sm.phases.map(p => `<div class="rowx"><span>${p.n}. ${esc(p.title)} <small class="muted">· ${7 * (p.weeks[0] - 1) + 1}–${Math.min(d.days_total, 7 * p.weeks[1])}-kun</small></span><b>${esc(p.level)}</b></div>`).join("")}
+      <p class="note" style="margin:8px 0 0">Hozir tayyor: <b>1–${sm.ready}-kun</b>. Qolgan darslar bosqichma-bosqich qo‘shiladi.</p></div>
+    <button class="btn" id="kGo0" style="width:100%;margin:6px 0 8px">🌱 0 dan boshlash (alifbo)</button>
+    ${d.place ? `<button class="btn ghost" id="kGoP" style="width:100%;margin:0 0 14px">🎯 Bilaman — imtihon bilan boshlash joyini aniqlash</button>` : ""}
+    <p class="note">Arabchani biroz bilsangiz, imtihon topshiring (har bosqich 5 ta savol) — qaysi kundan boshlashni tavsiya qilamiz. Yakuniy qaror o‘zingizniki.</p>`;
+  bindHeader(); kCoursesBind();
+  $("#kGo0").onclick = () => kStart(d.key, 1);
+  const p = $("#kGoP"); if (p) p.onclick = () => kPlace(d.key);
+}
+async function kStart(key, day, keep){ try { await api("/fapi/kurs", { c:key, action:"enroll", from_day:day, ...(keep || {}) }); MEM.clear(); closeSheet(); toast(`🚀 ${day}-kundan boshlandi`); S.kView = S.kDay = null; render(); } catch(e){ toast(e.message); } }
+async function kPlace(key){
+  let P; try { P = await api(`/fapi/kurs/place?c=${encodeURIComponent(key)}`); } catch(e){ return toast(e.message); }
+  let st = 0, A = [];
+  const done = r => { const el = sheet(`<h3>🎯 Natija<button data-close aria-label="Yopish">✕</button></h3>
+      <div class="card"><b style="font-size:18px">${r.passed ? "Ajoyib — hamma bosqichdan o‘tdingiz!" : `Siz uchun mos joy: ${r.want}-kun`}</b>
+        <p class="note" style="margin:6px 0 0">${esc(r.level)} bosqichida ${r.ok} / ${r.total} to‘g‘ri.${r.want > r.ready ? ` Tavsiya — <b>${r.want}-kun</b>, lekin hozircha 1–${r.ready}-kun tayyor. Shu darslar qo‘shilguncha ${r.day}-kundan takrorlab turishingiz mumkin.` : ""}</p></div>
+      <button class="btn" id="plG" style="width:100%">🚀 ${r.day}-kundan boshlash</button>
+      <button class="btn ghost" id="pl1" style="width:100%;margin-top:8px">🌱 Baribir 1-kundan</button>
+      <div style="display:flex;gap:8px;margin-top:8px;align-items:center"><input id="plN" type="number" inputmode="numeric" min="1" max="${r.ready}" placeholder="kun (1–${r.ready})"><button class="btn ghost" id="plS">Shu kundan</button></div>`, { full:false });
+    el.querySelector("#plG").onclick = () => kStart(key, r.day); el.querySelector("#pl1").onclick = () => kStart(key, 1);
+    el.querySelector("#plS").onclick = () => { const n = +el.querySelector("#plN").value; if (!(n >= 1 && n <= r.ready)) return toast(`1 dan ${r.ready} gacha`); kStart(key, n); }; };
+  const draw = () => { const s = P.stages[st]; A = s.qs.map(() => "");
+    const el = sheet(`<h3><span>🎯 ${esc(s.title)} · ${esc(s.level)}</span><button data-close aria-label="Yopish">✕</button></h3>
+      <p class="note" style="margin:-4px 0 10px">${st + 1} / ${P.stages.length}-bosqich · o‘tish uchun ${P.need} / ${s.qs.length}. Bilmasangiz — «Bilmayman», tavakkal qilmang.</p>
+      ${s.qs.map((q, j) => `<div class="kqq"><div class="kqn"><span>${j + 1}</span><div data-nolat lang="en">${kmd(q.q)}</div></div>${tilesHtml([...q.opts, "Bilmayman"], o => ({ attr:`data-o="${j}" data-v="${esc(o)}" aria-pressed="false"` }), ` data-nolat lang="en"`)}</div>`).join("")}
+      <button class="btn" id="plN2" style="width:100%;margin-top:12px">Davom etish</button>`);
+    el.querySelectorAll("[data-o]").forEach(b => b.onclick = () => { el.querySelectorAll(`[data-o="${b.dataset.o}"]`).forEach(y => y.setAttribute("aria-pressed", y === b)); A[+b.dataset.o] = b.dataset.v; haptic(); });
+    el.querySelector("#plN2").onclick = async () => { if (A.some(x => !x)) return toast("Hamma savolga javob bering (yoki «Bilmayman»)");
+      try { const r = await api("/fapi/kurs/place", { c:key, stage:st, answers:A }); if (r.next != null) { st = r.next; toast(`✅ ${r.ok} / ${r.total} — keyingi bosqich`); draw(); } else done(r); } catch(e){ toast(e.message); } };
+  };
+  draw();
+}
 async function renderKurs(){
+  if (!S.kc) S.kc = ls.get("kurs_course") || "";
+  if (S.kc && S._courses && S._courses.length && !S._courses.includes(S.kc)) S.kc = "";
   if (S.kView === "hduel") return !(S.friends || []).length && !DEMO ? renderNoFriends() : renderHDuel();          // ⚔️ Duel markazi — kursga yozilmaganlarga ham (darslik, kitob)
   setTimeout(() => audInit().catch(() => {}), 50);
   const d = K.d = await api(`/fapi/kurs${kq() ? "?" + kq() : ""}`);
   if (!d.courses || !d.courses.length) { $("#app").innerHTML = header("Kurs") + `<div class="empty"><b>Kurs hali qo‘shilmagan</b>Serverdagi «kurs» papkasiga kurs fayllari yuklanganda shu yerda chiqadi.</div>`; bindHeader(); return; }
-  S.kc = d.key;
+  kSetCourse(d.key, d.lang);
   const sm = d.sum;
+  if (!d.enrolled && sm.self) return renderKursIntro(d);
   if (!d.enrolled) {
-    $("#app").innerHTML = header("Kurs", esc(d.title)) + `
+    $("#app").innerHTML = header("Kurs", esc(d.title)) + kCourses(d) + `
       <div class="khero"><div class="kgoal">🎯</div><div><small>Katta maqsad</small><b>${esc(d.goal)}</b>
         <p>Hozir ${esc(d.from_band || "")} → <b>${esc(d.title)}</b> · ${uzD(d.plan_start)} – ${uzD(d.plan_end)} · kuniga ${Math.round(d.minutes / 60 * 10) / 10} soat</p></div></div>
       <div class="card"><b>Maqsad qanday bo‘laklangan</b>
@@ -2111,7 +2174,7 @@ async function renderKurs(){
       <button class="btn ghost" id="kLg" style="width:100%;margin:0 0 8px">📚 Qo‘shimcha darsliklar</button>
       <button class="btn ghost" id="kHd" style="width:100%;margin:0 0 14px">⚔️ Duel markazi</button>
       <p class="note">Har kimning darajasi, natijasi va takrorlash so‘zlari o‘ziniki. Do‘stlaringizni taklif qilsangiz, bir-biringizning qayerdaligini ko‘rib, duel o‘ynaysiz.</p>`;
-    bindHeader();
+    bindHeader(); kCoursesBind();
     $("#kGo").onclick = () => kEnroll(d);
     $("#kLg").onclick = () => kGo("lugat");
     $("#kHd").onclick = () => kGo("hduel");
@@ -2151,6 +2214,17 @@ const kCurPhase = sm => (sm.weeks.find(w => w.days.some(x => x.n === sm.cur)) ||
 
 function kEnroll(d, edit){
   const e = d.enr || {};
+  if (d.sum && d.sum.self) {
+    const el = sheet(`<h3>Kurs sozlamalari<button data-close aria-label="Yopish">✕</button></h3>
+      <span class="lbl" style="margin-top:0">Qaysi kundan davom etasiz?</span><div style="display:flex;gap:8px"><input id="kFd" type="number" inputmode="numeric" min="1" max="${d.sum.ready}" value="${e.from_day || 1}"><button class="btn" id="kFs">Saqlash</button></div>
+      <p class="note" style="margin:6px 2px 10px">Oldingi kunlar o‘tkazib yuborilgan hisoblanadi, lekin istalgan payt ochib o‘qiysiz. Bajarganlaringiz o‘chmaydi. Tayyor: 1–${d.sum.ready}-kun.</p>
+      ${d.place ? `<button class="btn ghost" id="kFp" style="width:100%">🎯 Imtihon bilan aniqlash</button>` : ""}
+      <div class="acts"><button class="btn danger" id="kL">Kursdan chiqish</button></div>`, { full:false });
+    el.querySelector("#kFs").onclick = () => { const n = +el.querySelector("#kFd").value; if (!(n >= 1 && n <= d.sum.ready)) return toast(`1 dan ${d.sum.ready} gacha`); kStart(d.key, n, { start:e.start, exam:e.exam }); };
+    const fp = el.querySelector("#kFp"); if (fp) fp.onclick = () => kPlace(d.key);
+    const lv = el.querySelector("#kL"); lv.onclick = () => { if (!confirmTwice(lv, "Hamma natija o‘chadi — yana bosing")) return; api("/fapi/kurs", { c:d.key, action:"leave" }).then(() => { closeSheet(); toast("Kursdan chiqdingiz"); render(); }).catch(x => toast(x.message)); };
+    return;
+  }
   const el = sheet(`<h3>${edit ? "Kurs sozlamalari" : "Kursni boshlash"}<button data-close aria-label="Yopish">✕</button></h3>
     <div class="two"><div><span class="lbl">Boshlanish</span><input id="kS" type="date" value="${e.start || (d.plan_start > S.today ? d.plan_start : S.today)}"></div>
       <div><span class="lbl">Imtihon sanasi</span><input id="kE" type="date" value="${e.exam || d.plan_end}"></div></div>
@@ -2316,6 +2390,7 @@ async function kVideoList(){
 /* ---------- Kunlik dars ---------- */
 async function renderLesson(){
   const L = await api(`/fapi/kurs/day?${kq()}&d=${S.kDay}`);
+  kSetCourse(S.kc, L.lang);
   K.L = L;
   const done = L.blocks.filter(b => b.res).length, mins = L.blocks.reduce((a, b) => a + (b.min || 0), 0), dmins = L.blocks.filter(b => b.res).reduce((a, b) => a + (b.min || 0), 0);
   $("#app").innerHTML = header("Kurs", `${L.n}-kun${L.week ? ` · ${L.week.n}-hafta: ${esc(L.week.topic)}` : ""}`) + `
@@ -2351,7 +2426,7 @@ function openBlock(L, i){
     body += `<div class="kwords">${(b.words || []).map(w => `<div class="kw"><div><b data-nolat lang="en">${esc(w.w)}</b>${w.pos ? ` <i data-nolat>${esc(w.pos)}</i>` : ""} <button class="ksay" data-say="${esc(w.w)}" aria-label="Talaffuz">🔊</button></div><span>${esc(w.uz)}</span><em data-nolat lang="en">${esc(w.ex)}</em></div>`).join("")}</div>`;
   }
   if (b.kind === "grammar") body += `<div class="kexp">${kmd(b.explain)}</div>`;
-  if (b.kind === "reading") body += `<div class="ktimer" id="kTm"><button id="kTs">⏱ ${b.min} daqiqa — boshlash</button></div><div class="ktext" data-nolat lang="en">${esc(b.text).split(/\n\n+/).map((p, j) => j === 0 && p.split(" ").length < 12 && !/[.?!]$/.test(p) ? `<h4>${p}</h4>` : `<p>${p.replace(/\n/g, "<br>")}</p>`).join("")}</div>`;
+  if (b.kind === "reading") body += `<div class="ktimer" id="kTm"><button id="kTs">⏱ ${b.min} daqiqa — boshlash</button></div><div class="ktext" data-nolat lang="en">${esc(b.text).split(/\n\n+/).map((p, j) => j === 0 && !kArab() && p.split(" ").length < 12 && !/[.?!]$/.test(p) ? `<h4>${p}</h4>` : `<p>${p.replace(/\n/g, "<br>")}</p>`).join("")}</div>`;
   if (b.kind === "listening") body += `${apHtml(K.rate || 0.9)}
       <p class="note" id="kPs" style="margin:6px 2px 10px">${b.res ? "Matn pastda ochiq." : "Avval savollarni o‘qib chiqing, so‘ng tinglang. Matn javob berganingizdan keyin ochiladi."}</p>`;
   if (b.kind === "writing") {
@@ -2482,10 +2557,11 @@ function kFreeBind(L, i, el){
 }
 
 /* 🔊 Ovoz: brauzerning o'z ovozi (internet shart emas); bo'lmasa — oddiy brauzerda ochiladi */
-const ttsOk = () => { try { return "speechSynthesis" in window && speechSynthesis.getVoices().some(v => /^en/i.test(v.lang)); } catch(e){ return false; } };
+const kLangRx = () => kArab() ? /^ar/i : /^en/i;
+const ttsOk = () => { try { return "speechSynthesis" in window && speechSynthesis.getVoices().some(v => kLangRx().test(v.lang)); } catch(e){ return false; } };
 try { if ("speechSynthesis" in window) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices(); } } catch(e){}
 function kVoices(){
-  const v = speechSynthesis.getVoices().filter(x => /^en/i.test(x.lang)), gb = v.filter(x => /GB/i.test(x.lang)), p = gb.length ? gb : v;
+  const v = speechSynthesis.getVoices().filter(x => kLangRx().test(x.lang)), gb = v.filter(x => /GB/i.test(x.lang)), p = gb.length ? gb : v;
   const f = p.find(x => /female|woman|libby|sonia|susan|serena|kate|martha|samantha|karen/i.test(x.name)) || p[0];
   const m = p.find(x => /male|man|ryan|daniel|thomas|george|arthur|oliver/i.test(x.name) && x !== f) || p.find(x => x !== f) || p[0];
   return { female:f, male:m };
@@ -2495,7 +2571,9 @@ const AUD = { idx:{}, el:{}, packs:null, tok:0, stop:null, pend:new Set(), mv:+(
 /* 🎙 Erkak ovozi: 1 — asosiy paket; 4, 5, 6 — alohida paketlar (w01_v4 …, faqat erkak gaplari). Tanlov telefonda eslab qolinadi */
 const AUD_MV = [[1, "🇬🇧", "Ryan"], [4, "🇺🇸", "Andrew"], [5, "🇺🇸", "Brian"], [6, "🇺🇸", "Christopher"]];     // pend — server hali kanaldan yuklayotgan paketlar (503)
 const audNorm = t => String(t || "").trim().split(/\s+/).join(" ");
-const audUrl = (n, ext) => `/app/audio/${encodeURIComponent(S.kc || "ielts7")}/${n}.${ext}`;
+/* arab kursi paketlari — ar01, ar02 …; qolgan hammasi (darslik, duel, inglizcha kurs) doim inglizcha kursdan */
+const audCourse = n => /^ar\d/.test(n) || n === "packs" ? S.kc || S.course0 || "ielts7" : S.klang && S.klang !== "en" ? S.course0 || "ielts7" : S.kc || "ielts7";
+const audUrl = (n, ext) => `/app/audio/${encodeURIComponent(audCourse(n))}/${n}.${ext}`;
 async function audInit(){
   if (!AUD.packs) AUD.packs = fetch(audUrl("packs", "json")).then(r => r.ok ? r.json() : { packs:[] }).then(j => j.packs || []).catch(() => []);
   const all = await AUD.packs, P = all.filter(n => !/^[lk]\d/.test(n) && !/_v\d$/.test(n) || AUD.mv > 1 && n.endsWith(`_v${AUD.mv}`));
@@ -2544,7 +2622,7 @@ function audPlay(c, rate){
   });
 }
 function stopSay(){ K.sayId = (K.sayId || 0) + 1; try { speechSynthesis.cancel(); } catch(e){} if (AUD.stop) AUD.stop(); }
-function speakOne(l, rate){ return new Promise(res => { const V = kVoices(), u = new SpeechSynthesisUtterance(l.t); u.lang = "en-GB"; u.rate = rate; const vv = V[l.v] || V.female; if (vv) u.voice = vv;
+function speakOne(l, rate){ return new Promise(res => { const V = kVoices(), u = new SpeechSynthesisUtterance(l.t); u.lang = kLangRx().test("ar") ? "ar-SA" : "en-GB"; u.rate = rate; const vv = V[l.v] || V.female; if (vv) u.voice = vv;
   u.onstart = () => { AUD.on = Date.now(); }; u.onend = () => res(); u.onerror = () => res(); speechSynthesis.speak(u); }); }
 /* 🎧 Duel audiosini oldindan tayyorlash: paket ro'yxatlari + har so'zning joyiga surib (bufer) qo'yish */
 const audSrc = n => { const j = AUD.idx[n]; return audUrl(n, "m4a") + `?v=${(j && j.duration) || 0}&r=2${AUD.bust[n] ? `&nc=${AUD.bust[n]}` : ""}`; };
@@ -2635,7 +2713,7 @@ async function say(lines, rate, onp){
   if (id !== K.sayId) return;
   const C = lines.map(l => audFind(l.v, l.t));
   let tts = false;
-  if (C.some(c => !c) && !ttsOk()) { if (!C.some(Boolean)) return toast("Bu qurilmada inglizcha ovoz yo‘q"); }
+  if (C.some(c => !c) && !ttsOk()) { if (!C.some(Boolean)) return toast(S.klang === "ar" ? "Bu qurilmada arabcha ovoz yo‘q" : "Bu qurilmada inglizcha ovoz yo‘q"); }
   for (let n = 0; n < lines.length; n++) {
     if (id !== K.sayId) return; if (onp) onp(n, lines.length);
     const r_ = Math.max(0.6, Math.min(1.25, rate || 1));
@@ -5467,13 +5545,15 @@ function presPaint(){
   S.mode = !S.staff ? "member" : (qm === "admin" || qm === "member") ? qm : lm === "admin" ? "admin" : "member";      // kirishda so‘ralmaydi — sarlavhada ⇄
   if (S.mode === "admin") S.tab = "panel";
   try { const qp = new URLSearchParams(location.search), qt = qp.get("tab"); if (TABS_ALL().some(t => t[0] === qt)) S.tab = qt;
+    if (S.tab === "kurs" && (S._courses || []).includes(qp.get("kurs") || "")) { S.kc = qp.get("kurs"); ls.set("kurs_course", S.kc);      // ?kurs=arab365[&day=1[&blk=0]]
+      if (/^\d+$/.test(qp.get("day") || "")) { S.kDay = +qp.get("day"); if (/^\d$/.test(qp.get("blk") || "")) S.kOpenBlk = +qp.get("blk"); } }
     if (S.tab === "books" && /^(reading|want|done|quiz|ustoz|home|borrowed|buy)$/.test(qp.get("bk") || "")) S.bkTab = qp.get("bk"); } catch(e){}
   await presPing();
   await render();
   hideSplash();
   /* ?open=profile:<id> | feedback — bot havolalari (masalan, murojaatga javob) uchun */
   try { const op = new URLSearchParams(location.search).get("open") || "";
-    if (op === "story:me" || op === "story:week") openStory(op.slice(6)); else if (op.startsWith("profile:")) openProfile(+op.slice(8)); else if (op === "feedback") (admMode() ? openFeedbackAdmin() : openFeedback()); } catch(e){}
+    if (op === "place" && S.kc) kPlace(S.kc); else if (op === "story:me" || op === "story:week") openStory(op.slice(6)); else if (op.startsWith("profile:")) openProfile(+op.slice(8)); else if (op === "feedback") (admMode() ? openFeedbackAdmin() : openFeedback()); } catch(e){}
   presStart();
   // «Darsliklar» tez ochilishi uchun — ro'yxat orqa fonda oldindan yuklanadi
   setTimeout(() => { if (DEMO) return; if (!MEM.get("/fapi/lugat")) api("/fapi/lugat").catch(() => {}); }, 1200);

@@ -1080,8 +1080,24 @@ def kurs_load():
         except Exception:
             topics = []
         plan["key"] = plan.get("key") or d.name
-        _kurs[plan["key"]] = {"plan": plan, "days": days, "mocks": mocks, "topics": topics}
+        try:
+            place = json.loads((d / "placement.json").read_text(encoding="utf-8")) if (d / "placement.json").exists() else None
+        except Exception as e:
+            log.warning("Boshlash imtihoni o'qilmadi (%s): %s", d.name, e)
+            place = None
+        _kurs[plan["key"]] = {"plan": plan, "days": days, "mocks": mocks, "topics": topics, "place": place}
         kurs_post_load(_kurs[plan["key"]])
+    for k in sorted(_kurs, key=lambda k: (_kurs[k]["plan"].get("order", 0), k)):      # birinchi kurs — standart (inglizcha)
+        _kurs[k] = _kurs.pop(k)
+
+
+def kurs_lang(key) -> str:
+    return (_kurs.get(key) or {}).get("plan", {}).get("lang") or "en"
+
+
+def kurs_en() -> list:
+    """Inglizcha kurslar — kanal audio/videolari, duel manbasi va IELTS ballari faqat shularga tegishli."""
+    return [k for k in _kurs if kurs_lang(k) == "en"]
 
 
 def kurs_get(key):
@@ -1093,7 +1109,12 @@ def kurs_get(key):
     return c
 
 
+_AR_MARK = re.compile("[\u0610-\u061a\u064b-\u065f\u0670\u0640]")
+_AR_LET = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي"})
+
+
 def _norm_ans(s) -> str:
+    s = _AR_MARK.sub("", str(s or "")).translate(_AR_LET)          # arabcha: harakatsiz va hamzasiz yozilgani ham to'g'ri
     s = str(s or "").lower().replace("’", "'").replace("‘", "'").strip()
     s = re.sub(r"[^\w' ]+", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
@@ -1255,7 +1276,11 @@ def kurs_cal_day(start: str) -> int:
 
 
 async def kurs_enr(uid, key):
-    return await db.fetchrow("SELECT * FROM kurs_enroll WHERE user_id=? AND course=?", uid, key)
+    r = await db.fetchrow("SELECT * FROM kurs_enroll WHERE user_id=? AND course=?", uid, key)
+    if r:
+        v = await kv_get(f"kfrom:{key}:{uid}")                     # imtihon bo'yicha boshlash kuni (oldingi kunlar o'tkazib yuborilgan)
+        r["from_day"] = int(v) if v and v.isdigit() else 1
+    return r
 
 
 async def kurs_prog(uid, key) -> dict:
@@ -1274,15 +1299,18 @@ def _day_blocks(c, n) -> list:
 def kurs_summary(c, prog: dict, enr) -> dict:
     plan = c["plan"]
     nweeks = len(plan["weeks"])
-    total_days = nweeks * 7
+    total_days = plan.get("days") or nweeks * 7
     cal = max(1, min(total_days, kurs_cal_day(enr["start"]))) if enr else 1
     cur = None
-    for n in range(1, total_days + 1):
+    for n in range(max(1, (enr or {}).get("from_day") or 1), total_days + 1):
         bl = _day_blocks(c, n)
         if not bl or any(b not in prog.get(n, {}) for b in bl):
             cur = n
             break
     cur = cur or total_days
+    if plan.get("self_paced"):                                     # har kim o'z sur'atida: «ortda» yo'q
+        cal = cur
+    base = d_iso(today()) if plan.get("self_paced") else plan["start"]
 
     def day_pct(n):
         bl = _day_blocks(c, n)
@@ -1291,9 +1319,9 @@ def kurs_summary(c, prog: dict, enr) -> dict:
         return sum(1 for b in bl if b in prog.get(n, {})) / len(bl)
     weeks = []
     for w in plan["weeks"]:
-        ds = range(7 * (w["n"] - 1) + 1, 7 * w["n"] + 1)
-        p = sum(day_pct(n) for n in ds) / 7
-        s0 = d_parse(enr["start"]) + timedelta(days=7 * (w["n"] - 1)) if enr else d_parse(w["start"])
+        ds = range(7 * (w["n"] - 1) + 1, min(total_days, 7 * w["n"]) + 1)
+        p = sum(day_pct(n) for n in ds) / max(1, len(ds))
+        s0 = d_parse(enr["start"] if enr else base) + timedelta(days=7 * (w["n"] - 1)) if enr or plan.get("self_paced") else d_parse(w["start"])
         weeks.append({**w, "pct": round(100 * p), "ready": sum(1 for n in ds if n in c["days"]),
                       "start": d_iso(s0), "end": d_iso(s0 + timedelta(days=6)),
                       "days": [{"n": n, "pct": round(100 * day_pct(n)), "title": (c["days"].get(n) or {}).get("title")} for n in ds]})
@@ -1304,7 +1332,8 @@ def kurs_summary(c, prog: dict, enr) -> dict:
     done_blocks = sum(len(v) for v in prog.values())
     all_blocks = sum(len(_day_blocks(c, n)) or 6 for n in range(1, total_days + 1))
     return {"cal": cal, "cur": cur, "behind": cal - cur, "total_days": total_days, "pct": (lambda x: round(x, 1) if 0 < x < 10 else round(x))(100 * done_blocks / all_blocks) if all_blocks else 0,
-            "weeks": weeks, "phases": phases, "ready": max(c["days"]) if c["days"] else 0}
+            "weeks": weeks, "phases": phases, "ready": max(c["days"]) if c["days"] else 0, "self": bool(plan.get("self_paced")),
+            "from": (enr or {}).get("from_day") or 1}
 
 
 def kurs_streak(dates: set) -> int:
@@ -1382,23 +1411,26 @@ async def f_kurs(request, body):
     c = kurs_get(key)
     enr = await kurs_enr(uid, key)
     plan = c["plan"]
-    res = {"courses": [{"key": k, "title": v["plan"]["title"]} for k, v in _kurs.items()], "key": key, "title": plan["title"], "goal": plan["goal"],
+    res = {"courses": [{"key": k, "title": v["plan"]["title"], "icon": v["plan"].get("icon") or "🇬🇧"} for k, v in _kurs.items()], "key": key,
+           "lang": kurs_lang(key), "place": bool(c.get("place")), "days_total": plan.get("days") or len(plan["weeks"]) * 7, "title": plan["title"], "goal": plan["goal"],
            "from_band": plan.get("from_band"), "plan_start": plan["start"], "plan_end": plan["end"], "minutes": plan.get("minutes", 120),
-           "ai": bool(ANTHROPIC_KEY), "gem": bool(GEMINI_KEY and ANTHROPIC_KEY), "enrolled": bool(enr),
+           "ai": bool(ANTHROPIC_KEY) and kurs_lang(key) == "en", "gem": bool(GEMINI_KEY and ANTHROPIC_KEY) and kurs_lang(key) == "en", "enrolled": bool(enr),
            "wcards": await wcard_counts(uid, key) if enr else None, "kmin_today": await app_time_sec(uid, d_iso(today()), "kurs") // 60 if enr else 0}
     prog = await kurs_prog(uid, key) if enr else {}
     res["sum"] = kurs_summary(c, prog, enr)
     if not enr:
         return res
     s = res["sum"]
-    res["enr"] = {"start": enr["start"], "exam": enr["exam"], "target": enr["target"]}
-    res["exam_in"] = (d_parse(enr["exam"]) - today()).days if enr["exam"] else None
+    res["enr"] = {"start": enr["start"], "exam": enr["exam"], "target": enr["target"], "from_day": enr.get("from_day") or 1}
+    res["exam_in"] = (d_parse(enr["exam"]) - today()).days if enr["exam"] and not plan.get("self_paced") else None
     L = c["days"].get(s["cur"])
     res["today"] = {"n": s["cur"], "title": L["title"], "focus": L.get("focus"),
                     "blocks": [{"id": b["id"], "kind": b["kind"], "title": b["title"], "min": b.get("min"), "done": b["id"] in prog.get(s["cur"], {})}
                                for b in L["blocks"]]} if L else None
     res["video_today"] = await vid_info(uid, key, s["cur"]) if L else None
     res["stats"] = await kurs_stats(uid, key, c)
+    if res["lang"] != "en":
+        res["stats"]["tests"] = []                                 # IELTS ball shkalasi faqat inglizcha kursda
     res["srs"] = await srs_due(uid, key)
     res["mist"] = int((await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_mist WHERE user_id=? AND course=?", uid, key) or {}).get("n") or 0)
     res["duel"] = await kurs_duel(uid, key)
@@ -1432,7 +1464,10 @@ async def f_kurs_save(request, body):
     act = body.get("action")
     if act == "enroll":
         st = _date(body.get("start")) if body.get("start") else today()
-        ex = _date(body.get("exam")) if body.get("exam") else d_parse(c["plan"]["end"])
+        ex = _date(body.get("exam")) if body.get("exam") else (st + timedelta(days=364) if c["plan"].get("self_paced") else d_parse(c["plan"]["end"]))
+        if body.get("from_day") is not None:
+            fd = _pint(body.get("from_day"), "Boshlash kuni", 1, max(c["days"] or [1]))
+            await kv_set(f"kfrom:{key}:{uid}", str(fd))
         if not (today() - timedelta(days=60) <= st <= today() + timedelta(days=60)):
             raise FamError("Boshlanish sanasi noto‘g‘ri.")
         if ex <= st:
@@ -1445,8 +1480,32 @@ async def f_kurs_save(request, body):
     if act == "leave":
         for t_ in ("kurs_enroll", "kurs_prog", "kurs_words", "kurs_chat", "kurs_mist", "kurs_log", "kurs_mock", "kurs_coins"):
             await db.execute(f"DELETE FROM {t_} WHERE user_id=? AND course=?", uid, key)
+        await kv_del(f"kfrom:{key}:{uid}")
         return {"ok": True}
     raise FamError("Noma’lum amal.")
+
+
+@api
+async def f_kurs_place(request, body):
+    """🎯 Boshlash imtihoni. GET ?c — bosqichlar va savollar (javobsiz). POST {c, stage, answers} — shu bosqich natijasi;
+    o'tsa — keyingisi, o'tmasa — tavsiya etilgan boshlash kuni. Kunni a'zoning o'zi tanlaydi (enroll {from_day})."""
+    key = request.query.get("c") or str(body.get("c") or "")
+    c = kurs_get(key)
+    P = c.get("place")
+    if not P:
+        raise FamError("Bu kursda boshlash imtihoni yo‘q.", 404)
+    ready = max(c["days"]) if c["days"] else 1
+    if request.method == "GET":
+        return {"stages": [{"title": s["title"], "level": s["level"], "qs": [{"q": q["q"], "opts": q["opts"]} for q in s["qs"]]} for s in P["stages"]], "need": P["need"], "ready": ready}
+    i = _pint(body.get("stage"), "Bosqich", 0, len(P["stages"]) - 1)
+    ans = body.get("answers") if isinstance(body.get("answers"), list) else []
+    s = P["stages"][i]
+    ok = sum(1 for j, q in enumerate(s["qs"]) if j < len(ans) and str(ans[j]) == q["a"])
+    passed = ok >= P["need"]
+    nxt = passed and i + 1 < len(P["stages"])
+    want = 1 if not passed and i == 0 else s["start"] if not passed else s["after"]
+    return {"ok": ok, "total": len(s["qs"]), "passed": passed, "next": i + 1 if nxt else None, "level": s["level"],
+            "want": want, "day": min(want, ready), "ready": ready}
 
 
 @api
@@ -1470,8 +1529,9 @@ async def f_kurs_day(request, body):
                         "data": json.loads(r["data"] or "{}"), "feedback": json.loads(r["feedback"]) if r["feedback"] else None}
         blocks.append(x)
     w = c["plan"]["weeks"][(n - 1) // 7] if (n - 1) // 7 < len(c["plan"]["weeks"]) else None
-    return {"n": n, "title": L["title"], "focus": L.get("focus"), "week": w and {"n": w["n"], "topic": w["topic"]}, "test": n % 7 == 0,
-            "blocks": blocks, "prev": n - 1 if n > 1 else None, "next": n + 1 if (n + 1) in c["days"] else None, "ai": bool(ANTHROPIC_KEY), "gem": bool(GEMINI_KEY and ANTHROPIC_KEY),
+    return {"n": n, "title": L["title"], "focus": L.get("focus"), "week": w and {"n": w["n"], "topic": w["topic"]}, "test": n % 7 == 0 and kurs_lang(key) == "en", "lang": kurs_lang(key),
+            "blocks": blocks, "prev": n - 1 if n > 1 else None, "next": n + 1 if (n + 1) in c["days"] else None, "ai": bool(ANTHROPIC_KEY) and kurs_lang(key) == "en",
+            "gem": bool(GEMINI_KEY and ANTHROPIC_KEY) and kurs_lang(key) == "en",
             "video": await vid_info(uid, key, n), "video_slot": n in vid_days(key).values(), "video_edit": await vid_can_edit(uid, key)}
 
 
@@ -1503,7 +1563,7 @@ def vid_manifest(key) -> list:
         except (ValueError, KeyError, TypeError) as e:
             log.warning("videos.json o'qilmadi (%s): %s", key, e)
             out = []
-    if not out:
+    if not out and kurs_lang(key) == "en":
         out = [{"num": n, "day": d, "week": (d - 1) // 7 + 1, "title": ""} for n, d in VIDEO_DAYS.items()]
     out.sort(key=lambda x: x["num"])
     _VMAN[key] = (mt, out)
@@ -1835,7 +1895,7 @@ def aud_courses_for(stem) -> list:
     """Bu audio paket qaysi kurslarga tegishli: kurs papkasida shu nomli dars fayli (w01.json / m01.json) bo'lsa."""
     if not _kurs:
         kurs_load()
-    return [k for k in _kurs if (KURS_DIR / k / f"{stem}.json").is_file()] or list(_kurs)
+    return [k for k in kurs_en() if (KURS_DIR / k / f"{stem}.json").is_file()] or kurs_en()
 
 
 def aud_path(course, name):
@@ -2190,7 +2250,7 @@ async def f_kurs_answer(request, body):
                 await db.execute("INSERT INTO kurs_words(user_id, course, w, uz, ex, box, due) VALUES(?, ?, ?, ?, ?, 0, ?) ON CONFLICT(user_id, course, w) DO NOTHING",
                                  uid, key, str(w["w"])[:80], str(w.get("uz") or "")[:200], str(w.get("ex") or "")[:300], due)
         res = {"ok": True, "score": sc, "total": len(qs), "res": oks, "block": block_public(b, True)}
-        if n % 7 == 0 and b["kind"] in ("reading", "listening") and qs:
+        if n % 7 == 0 and b["kind"] in ("reading", "listening") and qs and kurs_lang(key) == "en":
             res["band"] = band_of(100 * sc / len(qs))
         got = []
         try:
@@ -2204,8 +2264,11 @@ async def f_kurs_answer(request, body):
     # Writing / Speaking
     text = str(body.get("text") or "").strip()[:6000]
     nw = len(text.split())
-    if b["kind"] == "writing" and nw < 20:
-        raise FamError("Kamida 20 so‘z yozing — keyin tekshiramiz.")
+    need = int(b.get("min_words") or 20)
+    if b["kind"] == "writing" and nw < need:
+        raise FamError(f"Kamida {need} so‘z yozing — keyin tekshiramiz.")
+    if body.get("ai") and kurs_lang(key) != "en":
+        raise FamError("SI tekshiruvi hozircha faqat ingliz tili kursida.")
     fb, band = None, None
     best = await prev_best(uid, key, b["kind"][:5])
     if body.get("ai"):
@@ -3549,7 +3612,7 @@ async def f_me(request, body):
     return {"me": {"id": uid, "name": member_name(uid), "emoji": m.get("emoji") or "", "username": m.get("username") or ""},
             "role": "admin" if is_admin(uid) else "member", "spouse": None, "members": [{"id": uid, "name": member_name(uid)}],
             "friends": [{"id": f, "name": member_name(f), "emoji": (_members.get(f) or {}).get("emoji") or ""} for f in friends_of(uid)],
-            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()), "staff": staff_role(uid), "duel_off": uid in _HID, "courses": sorted(_kurs),
+            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()), "staff": staff_role(uid), "duel_off": uid in _HID, "courses": list(_kurs),
             "nav": _rjson(await kv_get(f"nav:{uid}"), None), "kurs": await kurs_mini(uid), "coins": await coin_balance(uid, "")}
 
 
@@ -3837,6 +3900,8 @@ def add_routes(app: web.Application, bot):
     app.router.add_post("/fapi/clientlog", f_clientlog)
     app.router.add_get("/fapi/batch", f_batch)
     app.router.add_post("/fapi/batch", f_batch)
+    app.router.add_get("/fapi/kurs/place", f_kurs_place)
+    app.router.add_post("/fapi/kurs/place", f_kurs_place)
     for path, fn in (("spirit", f_spirit), ("library", f_library), ("bookbuy", f_bookbuy), ("book/notes", f_book_notes), ("book/check", f_book_check),
                      ("library/check", f_library_check), ("suggest", f_suggest), ("bquiz", f_bquiz), ("bookstats", f_bookstats), ("bookpage", f_bookpage),
                      ("bquiz/custom", f_bquiz_custom), ("bduel", f_bduel), ("readfeed", f_readfeed), ("profile", f_profile), ("feedback", f_feedback)):
@@ -4869,7 +4934,7 @@ async def hd_kurs(uid, sp):
     """IELTS kurs (raqib yoki o'zi yozilgan) — (kalit, kurs)."""
     if not _kurs:
         kurs_load()
-    for key in list(_kurs):
+    for key in kurs_en():
         if await kurs_enr(sp, key) or await kurs_enr(uid, key):
             return key, _kurs[key]
     return None, None
@@ -4901,7 +4966,7 @@ def hd_ref_label(rk) -> str:
     try:
         if rk.startswith("k:"):
             n = int(rk[2:])
-            c = next(iter(_kurs.values()), None)
+            c = next((_kurs[k] for k in kurs_en()), None)
             t = ((c or {}).get("days", {}).get(n) or {}).get("title") or ""
             return f"🎓 IELTS · {n}-kun" + (f": {t}" if t else "")
         b, u = (int(v) for v in rk.split(":"))
@@ -4949,7 +5014,7 @@ async def hd_words_old(src, uid, sp) -> list:
     """🎲 Umumiy duel uchun so'zlar: kurs va darsliklar (ikkalasi o'rgangan qismlar)."""
     out = []
     if src in ("kurs", "mix"):
-        for key in list(_kurs):
+        for key in kurs_en():
             if await kurs_enr(uid, key) and await kurs_enr(sp, key):
                 try:
                     out += [{**w, "src": "🎓 IELTS kurs"} for w in await duel_pool(kurs_get(key), key, uid, sp)]
@@ -7529,7 +7594,7 @@ async def profile_data(uid, pid) -> dict:
             continue
         s = kurs_summary(c, await kurs_prog(pid, key), enr)
         st = await kurs_stats(pid, key, c)
-        last = next((t for t in reversed(st.get("tests") or []) if t.get("overall") is not None), None)
+        last = next((t for t in reversed(st.get("tests") or []) if t.get("overall") is not None), None) if kurs_lang(key) == "en" else None
         kurs = {"key": key, "title": c.get("title") or key, "day": s.get("cur"), "pct": s.get("pct"), "target": enr.get("target") or "",
                 "band": last.get("overall") if last else None, "streak": st.get("streak") or 0, "active_days": st.get("active_days") or 0}
         break
