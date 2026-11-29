@@ -4300,7 +4300,7 @@ async function renderBookHome(){
     ${cur ? `<div class="bkhero" data-bopen="${cur.id}">${bCover(cur, "md")}
       <div class="bkh"><span class="bkey">${R.length > 1 ? `DAVOM ETING · ${R.length} ta kitob` : "DAVOM ETING"}</span><b>${esc(cur.title)}</b><small>${esc(cur.author || "")}</small>
         <div class="bar" style="margin:8px 0 5px"><i style="width:${cur.pct || 0}%"></i></div>
-        <div class="bkm"><span><b>${cur.current}</b> / ${cur.pages || "?"} bet</span><span>${cur.pct ?? 0}%</span></div>
+        <div class="bkm"><span><b>${cur.current}</b> / ${cur.pages || "?"} ${bkU(cur)}</span><span>${cur.pct ?? 0}%</span></div>
         <div class="bkm" style="margin-top:2px"><span>Bugun <b>${st.today}</b>${st.norm ? ` / ${st.norm}` : ""} bet${st.min_today ? ` · ⏱ ${st.min_today} daq` : ""}</span>${st.norm && st.today >= st.norm ? `<span class="pill ok">✓ me’yor</span>` : ""}</div></div></div>
       ${mine ? `<button class="btn bkgo" id="bkRead">${m && m.book ? `⏱ Mutolaa davom etmoqda · ${fmtMs(mutMs(m))}` : "📖 Bugungi mutolaa"}</button>` : ""}`
     : `<div class="bkhero empty"><div style="font-size:30px">📖</div><div class="bkh"><span class="bkey">HOZIR O‘QILAYOTGAN KITOB YO‘Q</span><b>Yangi kitob boshlang</b><small>«O‘qimoqchi» ro‘yxatidan tanlang yoki yangi qo‘shing</small></div></div>`}
@@ -4390,8 +4390,8 @@ async function renderBookPage(){
 async function bkQuotes(b){
   const n = await api(`/fapi/book/notes?id=${b.id}`), box = $("#bpQ"); if (!box) return;
   box.innerHTML = (n.can_edit ? `<div class="card"><textarea id="bqT" rows="3" maxlength="1000" placeholder="Kitobdan yoqqan jumla — aynan o‘zi"></textarea>
-      <div style="display:flex;gap:8px;margin-top:8px"><input id="bqPg" type="number" inputmode="numeric" placeholder="Bet" value="${b.current || ""}" style="width:90px"><button class="btn" id="bqA" style="flex:1">＋ Iqtibos qo‘shish</button></div></div>` : "")
-    + (n.quotes.length ? n.quotes.slice().reverse().map(q => `<div class="bquote"><p>${esc(q.text)}</p><div><span>${q.page ? `${q.page}-bet` : ""}</span>${n.can_edit ? `<button data-qd="${q.id}" aria-label="O‘chirish">✕</button>` : ""}</div></div>`).join("")
+      <div style="display:flex;gap:8px;margin-top:8px"><input id="bqPg" type="number" inputmode="numeric" placeholder="${bkAU(b) ? "Daqiqa" : "Bet"}" value="${b.current || ""}" style="width:90px"><button class="btn" id="bqA" style="flex:1">＋ Iqtibos qo‘shish</button></div></div>` : "")
+    + (n.quotes.length ? n.quotes.slice().reverse().map(q => `<div class="bquote"><p>${esc(q.text)}</p><div><span>${q.page ? `${q.page}-${bkU(b)}` : ""}</span>${n.can_edit ? `<button data-qd="${q.id}" aria-label="O‘chirish">✕</button>` : ""}</div></div>`).join("")
       : `<div class="empty"><b>Hali iqtibos yo‘q</b>O‘qiyotganda yoqqan jumlalarni shu yerga yozib boring.</div>`);
   const a = $("#bqA"); if (a) a.onclick = async () => { try { await api("/fapi/book/notes", { id:b.id, quote:$("#bqT").value, page:$("#bqPg").value || null }); toast("✍️ Iqtibos saqlandi"); bkQuotes(b); } catch(e){ toast(e.message); } };
   box.querySelectorAll("[data-qd]").forEach(x => x.onclick = async () => { if (!confirmTwice(x, "✓?")) return; await api("/fapi/book/notes", { quote_id:+x.dataset.qd, delete:true }); bkQuotes(b); });
@@ -4610,11 +4610,11 @@ async function renderBooks(){
   document.querySelectorAll("[data-bpage]").forEach(b => b.onclick = () => {
     const bk = B.reading.find(x => x.id === +b.dataset.bpage);
     sheet(`<h3>${esc(bk.title)}<button data-close aria-label="Yopish">✕</button></h3>
-      <span class="lbl" style="margin-top:0">Hozir qaysi betdasiz? (jami ${bk.pages} bet)</span>
+      <span class="lbl" style="margin-top:0">Hozir qaysi ${bkU(bk)}dasiz? (jami ${bk.pages} ${bkU(bk)})</span>
       <input id="bP" type="number" inputmode="numeric" min="0" max="${bk.pages}" value="${bk.current}">
       <div class="hint" id="bPh"></div>
       <div class="acts"><button class="btn" id="bPs">Saqlash</button></div>`);
-    const upd = () => { const v = +$("#bP").value || 0, r = v - (bk.current - bk.today_read); $("#bPh").textContent = v >= bk.pages ? "🎉 Kitob tugaydi!" : r > 0 ? `Bugun jami ${r} bet o‘qilgan bo‘ladi` : ""; };
+    const upd = () => { const v = +$("#bP").value || 0, r = v - (bk.current - bk.today_read); $("#bPh").textContent = v >= bk.pages ? "🎉 Kitob tugaydi!" : r > 0 ? `Bugun jami ${r} ${bkU(bk)} ${bkAU(bk) ? "eshitilgan" : "o‘qilgan"} bo‘ladi` : ""; };
     $("#bP").oninput = upd; upd(); setTimeout(() => $("#bP").select(), 200);
     $("#bPs").onclick = async () => { try { const r = await api("/fapi/book", { id:bk.id, page:$("#bP").value }); closeSheet(); haptic("medium"); toast(r.done ? "Barakalla! Kitob o‘qib tugatildi 📗" : "Saqlandi"); render(); } catch(e){ toast(e.message); } };
   });
@@ -4746,10 +4746,10 @@ function buyDone(x){
       closeSheet(); haptic("medium"); toast(`📚 Muborak bo‘lsin!${r.home ? " Kutubxonaga qo‘shildi." : ""}${r.expense ? " Xarajat yozildi." : ""}`); render(); } catch(e){ toast(e.message); }
   };
 }
-function dueHint(pages, cur, due){
+function dueHint(pages, cur, due, au){
   if (!pages || !due) return "";
   const days = Math.round((parse(due) - parse(S.today)) / 864e5) + 1, left = Math.max(0, pages - (cur || 0));
-  return days > 0 ? `🎯 Kuniga ≈ ${Math.ceil(left / days)} bet o‘qish kerak (${days} kun)` : "Sana bugundan keyin bo‘lsin";
+  return days > 0 ? `🎯 Kuniga ≈ ${Math.ceil(left / days)} ${au ? "daqiqa eshitish" : "bet o‘qish"} kerak (${days} kun)` : "Sana bugundan keyin bo‘lsin";
 }
 async function bookSave(body, retry){
   try { await api("/fapi/book", body); return true; }
@@ -4810,7 +4810,7 @@ function openBook(b, mode){
       <div class="hint" id="bH"></div></div>
     ${mode !== "start" && S.me && S.me.school ? `<label class="both"><input type="checkbox" id="bPv" ${b && b.private ? "checked" : ""}> 🔒 Shaxsiy — maktab botidagi «Ustozlar nima o‘qiyapti»da nomi ko‘rinmasin</label>` : ""}
     <div class="acts">${mode === "edit" ? `<button class="btn danger" id="bX">O‘chirish</button>` : ""}<button class="btn" id="bS">Saqlash</button></div>`);
-  const upd = () => { $("#bH").textContent = status === "reading" ? dueHint(+$("#bN").value, mode === "new" ? +$("#bC").value : (b ? b.current : 0), $("#bD").value) : ""; };
+  const upd = () => { $("#bH").textContent = status === "reading" ? dueHint(+$("#bN").value, mode === "new" ? +$("#bC").value : (b ? b.current : 0), $("#bD").value, fmt === "audio") : ""; };
   el.querySelectorAll("[data-bfm]").forEach(x => x.onclick = () => { fmt = x.dataset.bfm; haptic(); el.querySelectorAll("[data-bfm]").forEach(y => y.setAttribute("aria-pressed", y === x));
     $("#bNl").textContent = fmt === "audio" ? "Necha daqiqalik" : "Kitob necha bet"; $("#bCl").textContent = fmt === "audio" ? "Hozir qaysi daqiqada" : "Hozir qaysi betda";
     $("#bAuN").style.display = fmt === "audio" ? "" : "none"; });
