@@ -1379,7 +1379,7 @@ const spouseName = () => S.spouse ? nameOf(S.spouse) : "Turmush o‘rtog‘im";
 /* "Kimniki" tanlovi: a'zo uchun Men / turmush o'rtog'i / Ikkalamiz; Menejer uchun ikkalasining ismi */
 const TABS0 = [["kurs","🎓","Kurs"],["lugat","📚","Darsliklar"],["duel","⚔️","Duel"],["books","📖","Kitoblar"],["friends","👥","A‘zolar"]];
 const ADM_TABS = [["panel","📊","Panel"],["boshqaruv","👥","A‘zolar"]];
-const TABS_ALL = () => admMode() ? ADM_TABS : TABS0;      // 🛠 admin rejimida — faqat boshqaruv bo‘limlari
+const TABS_ALL = () => admMode() ? ADM_TABS : S.klang === "ar" ? TABS0.filter(t => t[0] !== "lugat") : TABS0;   // 🕌 arab kursida inglizcha darsliklar yo‘q      // 🛠 admin rejimida — faqat boshqaruv bo‘limlari
 /* foydalanuvchi sozlagan menyu: tartib, yashirilgan, o'z nomi va belgisi */
 const TABS_ = () => {
   const base = TABS_ALL(), cfg = S.nav;
@@ -1418,7 +1418,7 @@ async function render(){
   if (!COIN_TABS.includes(S.tab)) { const cp = document.getElementById("cpillFx"); if (cp) cp.remove(); }
   try {
     if (S.tab === "lugat") await (S.kView === "lgduel" ? renderLgDuel() : renderLugat());
-    else if (S.tab === "duel") await (S.duelOff ? duelErr("") : !(S.friends || []).length && !DEMO ? renderNoFriends() : S.kView === "lgduel" ? renderLgDuel() : renderHDuel());
+    else if (S.tab === "duel") await (S.duelOff ? duelErr("") : !(S.friends || []).length && !DEMO ? renderNoFriends() : S.klang === "ar" ? renderArDuel() : S.kView === "lgduel" ? renderLgDuel() : renderHDuel());
     else if (S.tab === "friends") await renderFriends();
     else if (S.tab === "books") await renderBooks();
     else if (S.tab === "boshqaruv") await renderManage();
@@ -1607,10 +1607,11 @@ function renderKursHub(d){
   $("#kVids").onclick = () => kVideoList();
   const kvt = $("#kVidT"); if (kvt) kvt.onclick = e => { e.stopPropagation(); haptic(); kVideo(d.today.n, d.video_today, d.today.title); };
   /* 🕌 arab kursi — faqat o‘z darslari: inglizcha darsliklar, duel, SI ustoz, gaplashish, video, mock va hisobot yo‘q */
-  if (!kEn()) KURS_EN_ONLY.forEach(q => document.querySelectorAll(q).forEach(e => e.remove()));
+  if (!kEn()) { KURS_EN_ONLY.forEach(q => document.querySelectorAll(q).forEach(e => e.remove()));
+    document.querySelectorAll('[data-kv="hduel"]').forEach(b => { b.innerHTML = "<i>⚔️</i><b>Arab dueli</b><span>arabcha so‘zlar</span>"; b.onclick = () => { haptic(); S.tab = "duel"; S.kView = null; render(); window.scrollTo(0, 0); }; }); }
   if (D) dGet().then(L => { const inv = L.open.filter(m => !m.mine && (m.state === "invite" || m.state === "live" || (m.state === "async" && !m.my_fin))); if (!inv.length || !$("#kCoin")) return;
     const m = inv[0], h = document.createElement("button"); h.className = "dban in hub"; h.innerHTML = `<div><small>${DM[m.mode][0]} ${DM[m.mode][1]}</small><b>${m.state === "async" ? `${esc(m.from_name)} sizga chaqiruv yubordi${m.op_fin ? `: ${m.op_fin.ok}/${m.n} · ${Math.round(m.op_fin.ms / 1000)} s` : ""}` : m.state === "live" ? "Duel davom etmoqda!" : `${esc(m.from_name)} sizni duelga chaqiryapti!`}</b></div><em>${m.state === "async" ? "Javob berish ›" : "Qabul qilish ›"}</em>`;
-    h.onclick = () => kGo("duel"); const k = $(".kh2"); if (k) k.before(h); }).catch(() => {});
+    h.onclick = () => { if (kEn()) return kGo("duel"); haptic(); S.tab = "duel"; S.kView = null; render(); window.scrollTo(0, 0); }; const k = $(".kh2"); if (k) k.before(h); }).catch(() => {});
 }
 
 /* ---------- 📝 Mock natijalari ---------- */
@@ -1983,7 +1984,7 @@ async function renderDuelMatch(d){
       return;
     }
     const my = M.my_ans, lock = M.mode === "first" && my && !my.ok;
-    const big = M.q.kind ? ["meaning", "pic", "syn", "fam"].includes(M.q.kind) : !DSRC.book;
+    const big = M.q.kind ? ["meaning", "pic", "syn", "fam", "tr"].includes(M.q.kind) : !DSRC.book;
     st.innerHTML = `<div class="kgq"><small>${M.q.tag ? esc(M.q.tag) : M.mode === "first" ? "Kim birinchi topadi?" : (DSRC.book ? "Savol" : "Ma’nosini toping")}</small><div class="${big ? "kbigw" : "dqp"}${M.q.kind === "pic" ? " dpic" : ""}" ${big || ["fill", "def", "col", "tf"].includes(M.q.kind) ? `data-nolat lang="en"` : ""}>${esc(M.q.w)}</div>${M.q.say ? `<button class="btn ghost dsay" data-say="${esc(M.q.say)}" aria-label="Qayta eshitish">🔊 Qayta eshitish</button>` : ""}${M.q.pos ? `<p class="muted" style="margin:0">${esc(M.q.pos)}</p>` : ""}</div>
       ${dOpts(M.q.opts, "do", my)}
       <p class="dst">${lock ? "🔒 Xato — bu savolda navbat raqibda" : my ? (my.ok ? "✓ To‘g‘ri!" : "✗ Xato") + (M.mode === "ball" ? (M.op_answered ? ` · ${esc(M.op_name)} ham javob berdi` : ` · ${esc(M.op_name)} o‘ylayapti…`) : "")
@@ -2037,7 +2038,7 @@ async function dAsyncPlay(mid){
   const tm = setInterval(() => { const l = M.deadline - dNow(), e = $("#kdT"); if (!e) return clearInterval(tm); e.textContent = Math.max(0, Math.ceil(l)); if (l <= 0) finish(); }, 250);
   const draw = () => { if (i >= N) return finish(); const q = Q[i];
     $("#kdB").style.width = `${Math.round(100 * i / N)}%`;
-    const big = q.kind ? ["meaning", "pic", "syn", "fam"].includes(q.kind) : !DSRC.book;
+    const big = q.kind ? ["meaning", "pic", "syn", "fam", "tr"].includes(q.kind) : !DSRC.book;
     $("#kdQ").innerHTML = `<div class="kgq"><small>${i + 1} / ${N}${q.tag ? ` · ${esc(q.tag)}` : ""}</small><div class="${big ? "kbigw" : "dqp"}${q.kind === "pic" ? " dpic" : ""}" ${big || ["fill", "def", "col", "tf"].includes(q.kind) ? `data-nolat lang="en"` : ""}>${esc(q.w)}</div>${q.say ? `<button class="btn ghost dsay" data-say="${esc(q.say)}">🔊 Qayta eshitish</button>` : ""}<p>${q.kind === "listen" ? "Eshitgan so‘zingizni tanlang" : q.kind === "fill" ? "Bo‘sh joyga mos so‘z" : q.kind === "meaning" || (!q.kind && big) ? "Ma’nosini toping" : "To‘g‘ri javobni tanlang"}</p></div>
       ${dOpts(q.opts, "o", null)}`;
     if (q.say && q.alt) dListenGuard($("#kdQ"), q);
@@ -2110,15 +2111,15 @@ async function renderKursUstoz(d){
 
 /* 📚 Bir nechta kurs: tanlov telefonda eslab qolinadi; kurs almashsa — audio ko'rsatkichlari yangidan */
 /* arabcha ko'rinish faqat kurs sahifalarida: darslik va duellar inglizcha */
-const kArab = () => S.klang === "ar" && S.tab === "kurs" && !["lugat", "lgduel", "hduel"].includes(S.kView);
+const kArab = () => S.klang === "ar" && (S.tab === "kurs" || S.tab === "duel") && !["lugat", "lgduel", "hduel"].includes(S.kView);
 function kLangMark(){ document.documentElement.dataset.kl = kArab() ? "ar" : "en"; }
-const KURS_EN_ONLY = ['[data-kv="lugat"]', '[data-kv="hduel"]', '[data-kv="duel"]', '[data-kv="ustoz"]', '[data-kv="mock"]', "#kTalk", "#kRep", "#kRep2", "#kVids", "#kVidT", ".dban", ".kpart"];
+const KURS_EN_ONLY = ['[data-kv="lugat"]', '[data-kv="duel"]', '[data-kv="ustoz"]', '[data-kv="mock"]', "#kTalk", "#kRep", "#kRep2", "#kVids", "#kVidT", ".dban", ".kpart"];
 const kEn = () => !S.klang || S.klang === "en";
 /* so‘z o‘yinlari: arab kursida lotin harfiga tayanadigan usullar (imlo, harf terish, bo‘sh joy, gap tuzish, eshitib yozish) yo‘q */
 const GM_AR = ["mix", "pic", "listen", "en_uz", "uz_en", "match", "blitz"];
 function kSetCourse(key, lang){
   if (S.kc !== key || S._audc !== key) { AUD.idx = {}; AUD.el = {}; AUD.packs = null; AUD.pend.clear(); AUD.blob = {}; S._audc = key; K.bank = null; }
-  S.kc = key; S.klang = lang || "en"; kLangMark();
+  const was = S.klang; S.kc = key; S.klang = lang || "en"; ls.set("kurs_lang", S.klang); kLangMark(); if (was !== S.klang) drawNav();
 }
 const kCourses = d => (d.courses || []).length > 1 ? `<div class="kcs">${d.courses.map(c => `<button data-kcs="${esc(c.key)}" aria-pressed="${c.key === d.key}">${esc(c.icon)} ${esc(c.title)}</button>`).join("")}</div>` : "";
 function kCoursesBind(){ document.querySelectorAll("[data-kcs]").forEach(b => b.onclick = () => { if (b.dataset.kcs === S.kc) return;
@@ -2731,7 +2732,7 @@ function audUnlock(says){ [...new Set((says || []).map(s => s[0]).filter(Boolean
   try { a.muted = true; const p = a.play(); if (p && p.then) p.then(() => { a.pause(); a.muted = false; }).catch(() => { a.muted = false; }); else { a.pause(); a.muted = false; } } catch(e){ a.muted = false; } }); }
 /* 🛟 ovoz 2,5 s ichida chiqmasa — savol tarjimadan topishga almashadi (javob o'sha so'z, hisob buzilmaydi) */
 function dListenGuard(box, q){ const t0 = Date.now(); setTimeout(() => { if (!box.isConnected || (AUD.on || 0) >= t0) return; const p = box.querySelector(".kgq"); if (!p || !p.querySelector(".dsay, [data-say]")) return;
-  stopSay(); p.innerHTML = `<small>🔤 Ovoz chiqmadi — tarjimadan toping</small><div class="kbigu">${esc(q.alt)}</div><p>Inglizchasi qaysi?</p>`; }, 2500); }
+  stopSay(); p.innerHTML = `<small>🔤 Ovoz chiqmadi — tarjimadan toping</small><div class="kbigu">${esc(q.alt)}</div><p>${S.klang === "ar" ? "Arabchasi" : "Inglizchasi"} qaysi?</p>`; }, 2500); }
 /* ⏳ server audioni kanaldan qayta yuklayotgan bo'lsa (har yangilanishdan keyin) — telefon ovoziga o'tmay, tayyor bo'lishini kutamiz */
 async function audWait(id, ok, sec = 60){
   let shown = false;
@@ -3677,6 +3678,52 @@ async function renderLgDuel(){
     try { const j = await dGet("&lite=1", DPO); const lv = j.open.find(m => m.state === "live");
       if (lv) { S.lgDuel.m = lv.id; dStop(); haptic("heavy"); return render(); }
       if (JSON.stringify(j.open.map(m => [m.id, m.state, !!m.op_fin])) !== sig) { dStop(); render(); } } catch(e){}
+  }, 1000);
+}
+
+/* ⚔️🕌 Arab dueli — faqat arab kursi so‘zlari, raqiblari va reytingi; inglizcha duellar bilan aralashmaydi */
+const DSRC_A = { book:false, get:() => `/fapi/kurs/duel?c=${encodeURIComponent(S.kc)}${dvq()}`, post:"/fapi/kurs/duel", body:() => ({ c:S.kc, ...dvb() }),
+  getM:() => S.arM, setM:v => { S.arM = v; }, alive:() => S.tab === "duel" && S.klang === "ar" };
+async function renderArDuel(){
+  DSRC = DSRC_A; dStop(); kLangMark(); setTimeout(() => audInit().catch(() => {}), 50);
+  if (S.arM) return renderDuelMatch();
+  let L; try { L = await dGet(); } catch(e){ S.duelVs = null;
+    $("#app").innerHTML = header("Arab dueli", "Arabcha so‘z bellashuvi") + `<div class="empty"><b>Duel hali ochilmadi</b>${esc(e.message)}</div>
+      <div class="two"><button class="btn ghost" id="arRe">🔄 Qayta urinish</button><button class="btn" id="arKu">🕌 Kursga o‘tish</button></div>`;
+    bindHeader(); $("#arRe").onclick = () => { MEM.clear(); render(); }; $("#arKu").onclick = () => { S.tab = "kurs"; render(); }; return; }
+  const live = L.open.find(m => m.state === "live"); if (live) { S.arM = live.id; return renderDuelMatch(); }
+  const inv = L.open.filter(m => m.state === "invite" && !m.mine), outv = L.open.find(m => m.state === "invite" && m.mine);
+  const chIn = L.open.filter(m => m.state === "async" && !m.my_fin), chWait = L.open.filter(m => m.state === "async" && m.my_fin);
+  const res = h => h.winner === S.me.id ? "🏆" : h.winner === 0 ? "🤝" : "💪";
+  $("#app").innerHTML = header("Arab dueli", "Arabcha so‘z bellashuvi") + `<div id="arDu">
+    ${inv.map(m => `<div class="dban in"><div><small>${DM[m.mode][0]} ${DM[m.mode][1]} · ${fmtS(m.expires - dNow())} ichida</small><b>${esc(m.from_name)} sizni arab dueliga chaqiryapti!</b></div>
+      <div class="two"><button class="btn ghost" data-dno="${m.id}">Rad etish</button><button class="btn" data-dok="${m.id}">⚔️ Qabul qilish</button></div></div>`).join("")}
+    ${chIn.map(m => `<div class="dban ch"><div><small>📨 Chaqiruv</small><b>${m.mine ? "Siz chaqiruv yaratdingiz" : `${esc(m.from_name)} sizga chaqiruv yubordi`}${m.op_fin ? `: ${m.op_fin.ok}/${m.n} · ${Math.round(m.op_fin.ms / 1000)} s` : ""}</b></div>
+      <div class="two"><button class="btn ghost" data-dno="${m.id}">${m.mine ? "Bekor qilish" : "Rad etish"}</button><button class="btn" data-dpl="${m.id}">▶ ${m.mine ? "O‘ynash" : "Javob berish"}</button></div></div>`).join("")}
+    ${outv ? `<div class="dban out"><div><small>${DM[outv.mode][0]} ${DM[outv.mode][1]}</small><b>Taklif yuborildi — ${esc(outv.op_name)} javobini kutyapmiz…</b><span id="dExp">${fmtS(outv.expires - dNow())}</span></div>
+      <div class="two"><button class="btn ghost" data-dno="${outv.id}">Bekor qilish</button><button class="btn ghost" id="dToA">📨 Chaqiruv qilish</button></div></div>` : ""}
+    ${chWait.map(m => `<div class="dban wt"><div><small>📨 Chaqiruv</small><b>Natijangiz: ${m.my_fin.ok}/${m.n} · ${Math.round(m.my_fin.ms / 1000)} s</b><span>${esc(m.op_name)} javobini kutmoqda</span></div></div>`).join("")}
+    <div class="card kdsc"><div><span class="av me">${esc((S.me.name || "?")[0])}</span><b>${L.week.w}</b></div><div class="kdm"><small>shu hafta</small><span>arab duellari</span>${L.week.d ? `<span class="kdwl">${L.week.d} durang</span>` : ""}</div><div><b>${L.week.l}</b><span class="av sp">⚔️</span></div></div>
+    ${outv ? "" : `<div class="card"><b class="s">🕌 Yangi duel · ${esc(L.op_name)} bilan</b><p class="note" style="margin:2px 0 8px">Ikkalangiz yetib kelgan darslar so‘zlaridan 10 ta savol: ma’nosi, arabchasi, o‘qilishi va eshitib topish · g‘olibga +15 🪙</p>
+      <div class="dmodes">${Object.entries(DM).map(([k, [i, t, s]]) => `<button data-dm="${k}"><i>${i}</i><div><b>${t}</b><small>${s}</small></div><em>›</em></button>`).join("")}</div></div>`}
+    ${(L.board || []).length ? `<div class="card"><b class="s">🏅 Arab dueli reytingi</b>${L.board.map((b, i) => `<div class="kdr"><span>${i + 1}. ${b.id === S.me.id ? "<b>Siz</b>" : esc(b.name)} <small class="muted">· ${b.lvl} · ${b.n} duel</small></span><b>${b.r}</b></div>`).join("")}</div>` : ""}
+    ${L.hist.length ? `<div class="card"><b class="s">Oxirgi duellar</b>${L.hist.map(h => `<div class="kdr"><span>${res(h)} ${DM[h.mode][0]} ${esc(h.op_name)} <small class="muted">· ${uzD(h.at)}</small></span><b>${h.mode === "ball" ? `${nf(h.me)} : ${nf(h.op)}` : `${h.me} : ${h.op}`}</b></div>`).join("")}</div>` : ""}</div>`;
+  bindHeader();
+  const act = async b => { try { return await dPost(b); } catch(e){ toast(e.message); render(); } };
+  dVs(L, () => renderArDuel());
+  document.querySelectorAll("[data-dm]").forEach(b => b.onclick = async () => { haptic("medium"); const r = await act({ action:"invite", mode:b.dataset.dm }); if (!r) return; if (r.mode === "async") return dAsyncPlay(r.id); toast("⚔️ Taklif yuborildi"); render(); });
+  document.querySelectorAll("[data-dok]").forEach(b => b.onclick = async () => { haptic("heavy"); audUnlock((L.open.find(x => x.id === +b.dataset.dok) || {}).says); const r = await act({ action:"accept", match:+b.dataset.dok }); if (r) { S.arM = r.id; render(); } });
+  document.querySelectorAll("[data-dno]").forEach(b => b.onclick = async () => { await act({ action:"decline", match:+b.dataset.dno }); render(); });
+  document.querySelectorAll("[data-dpl]").forEach(b => b.onclick = () => dAsyncPlay(+b.dataset.dpl));
+  const ta = $("#dToA"); if (ta) ta.onclick = async () => { const r = await act({ action:"to_async", match:outv.id }); if (r) dAsyncPlay(r.id); };
+  const sig = JSON.stringify(L.open.map(m => [m.id, m.state, !!m.op_fin]));
+  dLoop(async () => {
+    if (!$("#arDu") || S.arM || S.tab !== "duel") return dStop();
+    const e = $("#dExp"); if (e && outv) e.textContent = fmtS(outv.expires - dNow());
+    if (Date.now() % 2000 > 1000) return;
+    const j = await dGet("&lite=1", DPO), lv = j.open.find(m => m.state === "live");
+    if (lv) { S.arM = lv.id; dStop(); haptic("heavy"); return render(); }
+    if (JSON.stringify(j.open.map(m => [m.id, m.state, !!m.op_fin])) !== sig) { dStop(); render(); }
   }, 1000);
 }
 
@@ -5498,15 +5545,20 @@ async function presPing(body){
 }
 /* ================= 📬 Duel qutisi: taklif ilovaning istalgan joyida — tepada banner; qabul qilinsa to'g'ri duelga; boshlangan duelga avtomatik kirish ================= */
 const DBX = { tm:null, seen:new Set(), joined:new Set(), hide:new Set(), busy:false, last:null };
+const dbxAr = it => it.view === "kurs" && String(it.course || "").startsWith("arab");
 function dbxHere(it){            // foydalanuvchi shu duelning o'z sahifasida turibdimi (u yerda o'z banneri bor)
+  if (dbxAr(it)) return S.tab === "duel" && S.klang === "ar";
   return it.view === "hub" ? S.tab === "kurs" && S.kView === "hduel" : it.view === "kurs" ? S.tab === "kurs" && S.kView === "duel"
     : it.view === "lg" ? S.tab === "kurs" && S.kView === "lgduel" : S.tab === "books" && !!S.bkDuel; }
 function dbxOpen(it, live){      // o'sha duelning sahifasiga o'tish (live — darhol o'yin ekrani)
   closeSheet(); dStop(); const id = live ? it.id : null;
+  const toC = (k, l) => { if (S.kc !== k || S.klang !== l) { ls.set("kurs_course", k); kSetCourse(k, l); MEM.clear(); } };
+  if (dbxAr(it)) { toC(it.course, "ar"); S.tab = "duel"; S.kView = null; S.arM = id; }
+  else { if (S.klang === "ar") toC(it.view === "kurs" ? it.course : S.course0 || "ielts7", "en");
   if (it.view === "hub") { S.tab = "kurs"; S.kView = "hduel"; S.hdM = id; }
   else if (it.view === "kurs") { S.tab = "kurs"; S.kView = "duel"; S.kDuelM = id; }
   else if (it.view === "lg") { S.tab = "kurs"; S.kView = "lgduel"; S.lgDuel = { m:id, g:String(it.course || "").startsWith("gr:") ? 1 : 0 }; }
-  else { S.tab = "books"; S.bkDuel = { b:null, m:id }; }
+  else { S.tab = "books"; S.bkDuel = { b:null, m:id }; } }
   S.kDay = null; render(); window.scrollTo(0, 0); }
 function dbxPaint(items){
   let el = document.getElementById("duelTop");
@@ -5538,7 +5590,7 @@ async function dbxPoll(){
   try { const t0 = Date.now() / 1000, j = await rawJ("/fapi/duel/inbox", null, { timeout:6000 }); dSync(j, t0); const items = j.items || [];
     /* taklifim qabul qilindi — qayerda bo'lsam ham o'yinga o'taman (bir marta; o'zim chiqib ketsam majburlamaymiz) */
     const lv = items.find(x => x.state === "live" && !DBX.joined.has(x.id));
-    if (lv) { DBX.joined.add(lv.id); const inMatch = (lv.view === "hub" && S.hdM === lv.id) || (lv.view === "kurs" && S.kDuelM === lv.id) || (lv.view === "lg" && S.lgDuel && S.lgDuel.m === lv.id) || (lv.view === "book" && S.bkDuel && S.bkDuel.m === lv.id);
+    if (lv) { DBX.joined.add(lv.id); const inMatch = dbxAr(lv) && S.arM === lv.id || (lv.view === "hub" && S.hdM === lv.id) || (lv.view === "kurs" && S.kDuelM === lv.id) || (lv.view === "lg" && S.lgDuel && S.lgDuel.m === lv.id) || (lv.view === "book" && S.bkDuel && S.bkDuel.m === lv.id);
       if (!inMatch) { try { tg.HapticFeedback.notificationOccurred("success"); } catch(e){} toast(`⚔️ ${lv.op_name} bilan duel boshlandi!`); dbxOpen(lv, true); } }
     dbxPaint(items); }
   catch(e){} finally { DBX.busy = false; }
@@ -5579,6 +5631,7 @@ function presPaint(){
     $("#app").innerHTML = `<div class="hdr"><div><h1>English kurs</h1></div></div><div class="empty"><b>Ochib bo‘lmadi</b>${esc(e.message)}</div>`; hideSplash(); return;
   }
   S.course0 = (S._courses || [])[0] || "";
+  { const k0 = ls.get("kurs_course"); if (k0 && (S._courses || []).includes(k0)) { S.kc = k0; S.klang = ls.get("kurs_lang") || ""; } }      // oxirgi tanlangan kurs — menyu va duel shu tilda ochiladi
   /* 🔐 admin/menejer: har kirishda «A’zo» yoki «Admin» rejimini tanlaydi (?mode=admin|member — bot tugmasidan to‘g‘ridan-to‘g‘ri) */
   let qm = null; try { qm = new URLSearchParams(location.search).get("mode"); } catch(e){}
   let lm = null; try { lm = localStorage.getItem("kurs_mode"); } catch(e){}
@@ -5586,7 +5639,7 @@ function presPaint(){
   if (S.mode === "admin") S.tab = "panel";
   try { const qp = new URLSearchParams(location.search), qt = qp.get("tab"); if (TABS_ALL().some(t => t[0] === qt)) S.tab = qt;
     if (S.tab === "kurs" && /^(lugat|hduel|tree|ustoz|mock)$/.test(qp.get("kv") || "")) S.kView = qp.get("kv");      // ?kv= — kurs ichidagi bo‘lim
-    if (S.tab === "kurs" && (S._courses || []).includes(qp.get("kurs") || "")) { S.kc = qp.get("kurs"); ls.set("kurs_course", S.kc);      // ?kurs=arab365[&day=1[&blk=0]]
+    if ((S.tab === "kurs" || S.tab === "duel") && (S._courses || []).includes(qp.get("kurs") || "")) { S.kc = qp.get("kurs"); S.klang = /^arab/.test(S.kc) ? "ar" : "en"; ls.set("kurs_course", S.kc);      // ?kurs=arab365[&day=1[&blk=0]]
       if (/^\d+$/.test(qp.get("day") || "")) { S.kDay = +qp.get("day"); if (/^\d$/.test(qp.get("blk") || "")) S.kOpenBlk = +qp.get("blk"); } }
     if (S.tab === "books" && /^(reading|want|done|quiz|ustoz|home|borrowed|buy)$/.test(qp.get("bk") || "")) S.bkTab = qp.get("bk"); } catch(e){}
   await presPing();

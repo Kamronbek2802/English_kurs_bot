@@ -700,7 +700,7 @@
        "حَالٌ",
        "أَهْلًا وَسَهْلًا",
        "نُورٌ",
-       "دِينٌ"
+       "طِينٌ"
       ],
       "a": "أَهْلًا وَسَهْلًا",
       "why": "أَهْلًا وَسَهْلًا يَا ضَيْفُ — Xush kelibsiz, mehmon.",
@@ -829,7 +829,7 @@
       "opts": [
        "xayrli kech",
        "katta",
-       "din",
+       "loy",
        "ona"
       ],
       "a": "xayrli kech",
@@ -905,7 +905,7 @@
       "t": "mcq",
       "q": "إِلَى اللِّقَاءِ — ma’nosi?",
       "opts": [
-       "din",
+       "loy",
        "ko‘rishguncha",
        "tun",
        "olma"
@@ -922,7 +922,7 @@
     "title": "O‘qish",
     "min": 8,
     "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
-    "text": "— صَبَاحُ الخَيْرِ!\n— صَبَاحُ النُّورِ! أَهْلًا وَسَهْلًا.\n— كَيْفَ حَالُكَ؟\n— بِخَيْرٍ، الحَمْدُ لِلّٰهِ.\n— مَعَ السَّلَامَةِ!\n— إِلَى اللِّقَاءِ!",
+    "text": "— صَبَاحُ الخَيْرِ!\n— صَبَاحُ النُّورِ! أَهْلًا وَسَهْلًا.\n— كَيْفَ حَالُكَ؟\n— بِخَيْرٍ، شُكْرًا.\n— مَعَ السَّلَامَةِ!\n— إِلَى اللِّقَاءِ!",
     "qs": [
      {
       "t": "mcq",
@@ -1070,7 +1070,7 @@
     "kind": "grammar",
     "title": "Qoida: Vasl hamzasi",
     "min": 12,
-    "explain": "**Ikki xil hamza:**\n**Qat’ hamzasi** — doim o‘qiladi, alif ustida yoki ostida belgi bor: أَبٌ، أُمٌّ، إِلَى.\n**Vasl hamzasi** — faqat gap boshida o‘qiladi; oldida so‘z bo‘lsa, tushib qoladi. Belgisiz yoziladi: ا (ba’zan ٱ).\n\nVasl hamzasi qayerda keladi:\n1) الـ artiklida: البَيْتُ — al-baytu, lekin وَالبَيْتُ — wal-baytu\n2) Ba’zi otlarda: اِسْمٌ (ism) → بِسْمِ اللّٰهِ — bismillāh (bu yerda alif yozilmaydi ham)\n3) اللّٰهُ so‘zida: الحَمْدُ لِلّٰهِ — al-ḥamdu lillāh\n\n**Qoida:** oldingi so‘zning oxirgi unlisi to‘g‘ridan-to‘g‘ri الـ ning ل iga ulanadi. Cho‘ziq unli qisqaradi:\nهٰذَا البَيْتُ — hādhal-baytu\nفِي السَّمَاءِ — fis-samāʼi",
+    "explain": "**Ikki xil hamza:**\n**Qat’ hamzasi** — doim o‘qiladi, alif ustida yoki ostida belgi bor: أَبٌ، أُمٌّ، إِلَى.\n**Vasl hamzasi** — faqat gap boshida o‘qiladi; oldida so‘z bo‘lsa, tushib qoladi. Belgisiz yoziladi: ا (ba’zan ٱ).\n\nVasl hamzasi qayerda keladi:\n1) الـ artiklida: البَيْتُ — al-baytu, lekin وَالبَيْتُ — wal-baytu\n2) Ba’zi otlarda: اِسْمٌ (ism), اِبْنٌ (o‘g‘il) — alif belgisiz; oldida so‘z bo‘lsa, o‘qilmaydi\n\n**Qoida:** oldingi so‘zning oxirgi unlisi to‘g‘ridan-to‘g‘ri الـ ning ل iga ulanadi. Cho‘ziq unli qisqaradi:\nهٰذَا البَيْتُ — hādhal-baytu\nفِي السَّمَاءِ — fis-samāʼi",
     "qs": [
      {
       "t": "mcq",
@@ -1090,7 +1090,7 @@
       "q": "Qaysi so‘zdagi hamza doim o‘qiladi?",
       "opts": [
        "اِسْمٌ",
-       "اللّٰهُ",
+       "اِبْنٌ",
        "أَبٌ",
        "البَابُ"
       ],
@@ -1100,16 +1100,16 @@
      },
      {
       "t": "mcq",
-      "q": "بِسْمِ اللّٰهِ — qanday o‘qiladi?",
+      "q": "فِي البَيْتِ — qanday o‘qiladi?",
       "opts": [
-       "bismi-allāh",
-       "bi-ismi allāh",
-       "bismillāh",
-       "bisimillāh"
+       "fil-baytun",
+       "fī al-bayti",
+       "fil-bayti",
+       "fī-bayti"
       ],
-      "a": "bismillāh",
-      "why": "Ikkala vasl hamzasi ham tushadi.",
-      "sayA": "بِسْمِ اللّٰهِ"
+      "a": "fil-bayti",
+      "why": "Alif o‘qilmaydi, ī qisqaradi.",
+      "sayA": "فِي البَيْتِ"
      },
      {
       "t": "mcq",
@@ -1139,9 +1139,10 @@
      },
      {
       "t": "gap",
-      "q": "بِسْمِ ___ (Allohning nomi bilan)",
-      "a": "الله",
-      "why": "bismillāh."
+      "q": "«Orol» so‘zini yozing: ___",
+      "a": "جزيرة",
+      "why": "جَزِيرَةٌ.",
+      "sayA": "جَزِيرَةٌ"
      }
     ]
    },
@@ -1152,256 +1153,256 @@
     "min": 12,
     "words": [
      {
-      "w": "بِسْمِ اللّٰهِ",
-      "pos": "bismi al-lāhi",
-      "uz": "Allohning nomi bilan",
-      "ex": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ — Mehribon, rahmli Alloh nomi bilan",
-      "pic": "🤲"
+      "w": "ضَوْءٌ",
+      "pos": "ḍawʼun",
+      "uz": "shu’la, yorug‘",
+      "ex": "هٰذَا ضَوْءُ القَمَرِ — Bu oyning shu’lasi",
+      "pic": "🔦"
      },
      {
-      "w": "الحَمْدُ لِلّٰهِ",
-      "pos": "al-ḥamdu lillāhi",
-      "uz": "Allohga hamd bo‘lsin",
-      "ex": "أَنَا بِخَيْرٍ، الحَمْدُ لِلّٰهِ — Men yaxshiman, Allohga hamd",
-      "pic": "🙌"
+      "w": "ظِلٌّ",
+      "pos": "ẓillun",
+      "uz": "soya",
+      "ex": "هٰذَا ظِلٌّ كَبِيرٌ — Bu katta soya",
+      "pic": "⛱"
      },
      {
-      "w": "إِنْ شَاءَ اللّٰهُ",
-      "pos": "in shāʼa al-lāhu",
-      "uz": "Alloh xohlasa",
-      "ex": "إِلَى اللِّقَاءِ، إِنْ شَاءَ اللّٰهُ — Ko‘rishguncha, Alloh xohlasa",
-      "pic": "🌙"
+      "w": "عُشٌّ",
+      "pos": "ʻushshun",
+      "uz": "in (qushniki)",
+      "ex": "هٰذَا عُشٌّ صَغِيرٌ — Bu kichik in",
+      "pic": "🪺"
      },
      {
-      "w": "مَا شَاءَ اللّٰهُ",
-      "pos": "mā shāʼa al-lāhu",
-      "uz": "mashaalloh (Alloh xohlagani bo‘ldi)",
-      "ex": "مَا شَاءَ اللّٰهُ! البَيْتُ جَمِيلٌ — Mashaalloh! Uy chiroyli",
-      "pic": "✨"
+      "w": "جَزِيرَةٌ",
+      "pos": "jazīratun",
+      "uz": "orol",
+      "ex": "الجَزِيرَةُ جَمِيلَةٌ — Orol chiroyli",
+      "pic": "🏝"
      },
      {
-      "w": "جَزَاكَ اللّٰهُ خَيْرًا",
-      "pos": "jazāka al-lāhu xayran",
-      "uz": "Alloh yaxshilik bilan mukofotlasin",
-      "ex": "شُكْرًا، جَزَاكَ اللّٰهُ خَيْرًا — Rahmat, Alloh yaxshilik bersin",
-      "pic": "💐"
+      "w": "صَخْرَةٌ",
+      "pos": "ṣaxratun",
+      "uz": "qoya, katta tosh",
+      "ex": "الصَّخْرَةُ كَبِيرَةٌ — Qoya katta",
+      "pic": "🪨"
      },
      {
-      "w": "بَارَكَ اللّٰهُ فِيكَ",
-      "pos": "bāraka al-lāhu fīka",
-      "uz": "Alloh baraka bersin",
-      "ex": "شُكْرًا يَا صَدِيقُ، بَارَكَ اللّٰهُ فِيكَ — Rahmat do‘stim, Alloh baraka bersin",
-      "pic": "🌿"
+      "w": "فَرَاشَةٌ",
+      "pos": "farāshatun",
+      "uz": "kapalak",
+      "ex": "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ — Bu chiroyli kapalak",
+      "pic": "🦋"
      }
     ],
     "qs": [
      {
       "t": "mcq",
-      "q": "مَا شَاءَ اللّٰهُ — ma’nosi?",
+      "q": "جَزِيرَةٌ — ma’nosi?",
       "opts": [
        "yo‘l",
        "tog‘",
-       "mashaalloh (Alloh xohlagani bo‘ldi)",
+       "orol",
        "varaq, qog‘oz"
       ],
-      "a": "mashaalloh (Alloh xohlagani bo‘ldi)",
-      "why": "مَا شَاءَ اللّٰهُ (mā shāʼa al-lāhu) — mashaalloh (Alloh xohlagani bo‘ldi).",
-      "say": "مَا شَاءَ اللّٰهُ"
+      "a": "orol",
+      "why": "جَزِيرَةٌ (jazīratun) — orol.",
+      "say": "جَزِيرَةٌ"
      },
      {
       "t": "mcq",
-      "q": "إِنْ شَاءَ اللّٰهُ — o‘qilishi?",
+      "q": "عُشٌّ — o‘qilishi?",
       "opts": [
        "gʻurfatun",
-       "in shāʼa al-lāhu",
+       "ʻushshun",
        "dhahabun",
        "zaytun"
       ],
-      "a": "in shāʼa al-lāhu",
-      "why": "إِنْ شَاءَ اللّٰهُ = in shāʼa al-lāhu.",
-      "sayA": "إِنْ شَاءَ اللّٰهُ"
+      "a": "ʻushshun",
+      "why": "عُشٌّ = ʻushshun.",
+      "sayA": "عُشٌّ"
      },
      {
       "t": "mcq",
-      "q": "«Allohning nomi bilan» arabchada qaysi?",
+      "q": "«shu’la, yorug‘» arabchada qaysi?",
       "opts": [
        "طِفْلٌ",
        "طَالِبٌ",
-       "بِسْمِ اللّٰهِ",
+       "ضَوْءٌ",
        "شَمْسٌ"
       ],
-      "a": "بِسْمِ اللّٰهِ",
-      "why": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ — Mehribon, rahmli Alloh nomi bilan.",
-      "sayA": "بِسْمِ اللّٰهِ"
+      "a": "ضَوْءٌ",
+      "why": "هٰذَا ضَوْءُ القَمَرِ — Bu oyning shu’lasi.",
+      "sayA": "ضَوْءٌ"
      },
      {
       "t": "mcq",
-      "q": "جَزَاكَ اللّٰهُ خَيْرًا — ma’nosi?",
+      "q": "صَخْرَةٌ — ma’nosi?",
       "opts": [
        "yurak",
        "daraxt",
-       "Alloh yaxshilik bilan mukofotlasin",
+       "qoya, katta tosh",
        "maktab"
       ],
-      "a": "Alloh yaxshilik bilan mukofotlasin",
-      "why": "جَزَاكَ اللّٰهُ خَيْرًا (jazāka al-lāhu xayran) — Alloh yaxshilik bilan mukofotlasin.",
-      "say": "جَزَاكَ اللّٰهُ خَيْرًا"
+      "a": "qoya, katta tosh",
+      "why": "صَخْرَةٌ (ṣaxratun) — qoya, katta tosh.",
+      "say": "صَخْرَةٌ"
      },
      {
       "t": "mcq",
-      "q": "«Alloh baraka bersin» arabchada qaysi?",
+      "q": "«kapalak» arabchada qaysi?",
       "opts": [
-       "بَارَكَ اللّٰهُ فِيكَ",
+       "فَرَاشَةٌ",
        "عَالَمٌ",
        "وَلَدٌ",
        "تُفَّاحٌ"
       ],
-      "a": "بَارَكَ اللّٰهُ فِيكَ",
-      "why": "شُكْرًا يَا صَدِيقُ، بَارَكَ اللّٰهُ فِيكَ — Rahmat do‘stim, Alloh baraka bersin.",
-      "sayA": "بَارَكَ اللّٰهُ فِيكَ"
+      "a": "فَرَاشَةٌ",
+      "why": "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ — Bu chiroyli kapalak.",
+      "sayA": "فَرَاشَةٌ"
      },
      {
       "t": "mcq",
-      "q": "الحَمْدُ لِلّٰهِ — ma’nosi?",
+      "q": "ظِلٌّ — ma’nosi?",
       "opts": [
        "nur, yorug‘lik",
-       "Allohga hamd bo‘lsin",
+       "soya",
        "ha",
        "kitob"
       ],
-      "a": "Allohga hamd bo‘lsin",
-      "why": "الحَمْدُ لِلّٰهِ (al-ḥamdu lillāhi) — Allohga hamd bo‘lsin.",
-      "say": "الحَمْدُ لِلّٰهِ"
+      "a": "soya",
+      "why": "ظِلٌّ (ẓillun) — soya.",
+      "say": "ظِلٌّ"
      },
      {
       "t": "mcq",
-      "q": "بَارَكَ اللّٰهُ فِيكَ — ma’nosi?",
+      "q": "فَرَاشَةٌ — ma’nosi?",
       "opts": [
        "gul (atirgul)",
-       "Alloh baraka bersin",
+       "kapalak",
        "oy",
        "erkak kishi"
       ],
-      "a": "Alloh baraka bersin",
-      "why": "بَارَكَ اللّٰهُ فِيكَ (bāraka al-lāhu fīka) — Alloh baraka bersin.",
-      "say": "بَارَكَ اللّٰهُ فِيكَ"
+      "a": "kapalak",
+      "why": "فَرَاشَةٌ (farāshatun) — kapalak.",
+      "say": "فَرَاشَةٌ"
      },
      {
       "t": "mcq",
-      "q": "بِسْمِ اللّٰهِ — o‘qilishi?",
+      "q": "ضَوْءٌ — o‘qilishi?",
       "opts": [
        "qaṣīrun",
-       "bismi al-lāhi",
+       "ḍawʼun",
        "kalbun",
        "muʻallimun"
       ],
-      "a": "bismi al-lāhi",
-      "why": "بِسْمِ اللّٰهِ = bismi al-lāhi.",
-      "sayA": "بِسْمِ اللّٰهِ"
+      "a": "ḍawʼun",
+      "why": "ضَوْءٌ = ḍawʼun.",
+      "sayA": "ضَوْءٌ"
      },
      {
       "t": "mcq",
-      "q": "بِسْمِ اللّٰهِ — ma’nosi?",
+      "q": "ضَوْءٌ — ma’nosi?",
       "opts": [
        "soat",
        "ahvol, holat",
        "yulduz",
-       "Allohning nomi bilan"
+       "shu’la, yorug‘"
       ],
-      "a": "Allohning nomi bilan",
-      "why": "بِسْمِ اللّٰهِ (bismi al-lāhi) — Allohning nomi bilan.",
-      "say": "بِسْمِ اللّٰهِ"
+      "a": "shu’la, yorug‘",
+      "why": "ضَوْءٌ (ḍawʼun) — shu’la, yorug‘.",
+      "say": "ضَوْءٌ"
      },
      {
       "t": "mcq",
-      "q": "جَزَاكَ اللّٰهُ خَيْرًا — o‘qilishi?",
+      "q": "صَخْرَةٌ — o‘qilishi?",
       "opts": [
        "sukkarun",
        "abun",
        "rajulun",
-       "jazāka al-lāhu xayran"
+       "ṣaxratun"
       ],
-      "a": "jazāka al-lāhu xayran",
-      "why": "جَزَاكَ اللّٰهُ خَيْرًا = jazāka al-lāhu xayran.",
-      "sayA": "جَزَاكَ اللّٰهُ خَيْرًا"
+      "a": "ṣaxratun",
+      "why": "صَخْرَةٌ = ṣaxratun.",
+      "sayA": "صَخْرَةٌ"
      },
      {
       "t": "mcq",
-      "q": "الحَمْدُ لِلّٰهِ — o‘qilishi?",
+      "q": "ظِلٌّ — o‘qilishi?",
       "opts": [
        "darsun",
        "sukkarun",
-       "al-ḥamdu lillāhi",
+       "ẓillun",
        "jamalun"
       ],
-      "a": "al-ḥamdu lillāhi",
-      "why": "الحَمْدُ لِلّٰهِ = al-ḥamdu lillāhi.",
-      "sayA": "الحَمْدُ لِلّٰهِ"
+      "a": "ẓillun",
+      "why": "ظِلٌّ = ẓillun.",
+      "sayA": "ظِلٌّ"
      },
      {
       "t": "mcq",
-      "q": "إِنْ شَاءَ اللّٰهُ — ma’nosi?",
+      "q": "عُشٌّ — ma’nosi?",
       "opts": [
        "ha",
-       "Alloh xohlasa",
+       "in (qushniki)",
        "daraxt",
-       "Alloh yaxshilik bilan mukofotlasin"
+       "qoya, katta tosh"
       ],
-      "a": "Alloh xohlasa",
-      "why": "إِنْ شَاءَ اللّٰهُ (in shāʼa al-lāhu) — Alloh xohlasa.",
-      "say": "إِنْ شَاءَ اللّٰهُ"
+      "a": "in (qushniki)",
+      "why": "عُشٌّ (ʻushshun) — in (qushniki).",
+      "say": "عُشٌّ"
      },
      {
       "t": "mcq",
-      "q": "«Allohga hamd bo‘lsin» arabchada qaysi?",
+      "q": "«soya» arabchada qaysi?",
       "opts": [
        "لَيْلٌ",
        "سَمَكٌ",
        "شُكْرًا",
-       "الحَمْدُ لِلّٰهِ"
+       "ظِلٌّ"
       ],
-      "a": "الحَمْدُ لِلّٰهِ",
-      "why": "أَنَا بِخَيْرٍ، الحَمْدُ لِلّٰهِ — Men yaxshiman, Allohga hamd.",
-      "sayA": "الحَمْدُ لِلّٰهِ"
+      "a": "ظِلٌّ",
+      "why": "هٰذَا ظِلٌّ كَبِيرٌ — Bu katta soya.",
+      "sayA": "ظِلٌّ"
      },
      {
       "t": "mcq",
-      "q": "«Alloh yaxshilik bilan mukofotlasin» arabchada qaysi?",
+      "q": "«qoya, katta tosh» arabchada qaysi?",
       "opts": [
-       "الحَمْدُ لِلّٰهِ",
-       "جَزَاكَ اللّٰهُ خَيْرًا",
+       "ظِلٌّ",
+       "صَخْرَةٌ",
        "وَرَقَةٌ",
        "خُبْزٌ"
       ],
-      "a": "جَزَاكَ اللّٰهُ خَيْرًا",
-      "why": "شُكْرًا، جَزَاكَ اللّٰهُ خَيْرًا — Rahmat, Alloh yaxshilik bersin.",
-      "sayA": "جَزَاكَ اللّٰهُ خَيْرًا"
+      "a": "صَخْرَةٌ",
+      "why": "الصَّخْرَةُ كَبِيرَةٌ — Qoya katta.",
+      "sayA": "صَخْرَةٌ"
      },
      {
       "t": "mcq",
-      "q": "«Alloh xohlasa» arabchada qaysi?",
+      "q": "«in (qushniki)» arabchada qaysi?",
       "opts": [
        "مُعَلِّمٌ",
        "صَدِيقٌ",
        "سَمَكٌ",
-       "إِنْ شَاءَ اللّٰهُ"
+       "عُشٌّ"
       ],
-      "a": "إِنْ شَاءَ اللّٰهُ",
-      "why": "إِلَى اللِّقَاءِ، إِنْ شَاءَ اللّٰهُ — Ko‘rishguncha, Alloh xohlasa.",
-      "sayA": "إِنْ شَاءَ اللّٰهُ"
+      "a": "عُشٌّ",
+      "why": "هٰذَا عُشٌّ صَغِيرٌ — Bu kichik in.",
+      "sayA": "عُشٌّ"
      },
      {
       "t": "mcq",
-      "q": "«mashaalloh (Alloh xohlagani bo‘ldi)» arabchada qaysi?",
+      "q": "«orol» arabchada qaysi?",
       "opts": [
-       "مَا شَاءَ اللّٰهُ",
+       "جَزِيرَةٌ",
        "دَرْسٌ",
        "نَارٌ",
        "سُكَّرٌ"
       ],
-      "a": "مَا شَاءَ اللّٰهُ",
-      "why": "مَا شَاءَ اللّٰهُ! البَيْتُ جَمِيلٌ — Mashaalloh! Uy chiroyli.",
-      "sayA": "مَا شَاءَ اللّٰهُ"
+      "a": "جَزِيرَةٌ",
+      "why": "الجَزِيرَةُ جَمِيلَةٌ — Orol chiroyli.",
+      "sayA": "جَزِيرَةٌ"
      }
     ]
    },
@@ -1411,7 +1412,7 @@
     "title": "O‘qish",
     "min": 8,
     "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
-    "text": "بِسْمِ اللّٰهِ.\nهٰذَا البَيْتُ جَمِيلٌ، مَا شَاءَ اللّٰهُ!\nالبَابُ جَدِيدٌ، وَالشُّبَّاكُ نَظِيفٌ.\nالشَّمْسُ وَالقَمَرُ وَالنَّجْمُ فِي السَّمَاءِ.",
+    "text": "هٰذَا البَيْتُ جَمِيلٌ.\nالبَابُ جَدِيدٌ، وَالشُّبَّاكُ نَظِيفٌ.\nالشَّمْسُ وَالقَمَرُ وَالنَّجْمُ فِي السَّمَاءِ.\nالجَزِيرَةُ جَمِيلَةٌ، وَالصَّخْرَةُ كَبِيرَةٌ.",
     "qs": [
      {
       "t": "mcq",
@@ -1456,79 +1457,79 @@
    {
     "id": "listening",
     "kind": "listening",
-    "title": "Duo va tilaklar",
+    "title": "Tabiat",
     "min": 8,
     "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
     "voices": {
      "A": "male",
      "B": "male"
     },
-    "script": "A: بِسْمِ اللّٰهِ\nA: الحَمْدُ لِلّٰهِ\nA: مَا شَاءَ اللّٰهُ\nA: إِنْ شَاءَ اللّٰهُ\nA: بَارَكَ اللّٰهُ فِيكَ",
+    "script": "A: هٰذَا ضَوْءُ القَمَرِ\nA: هٰذَا ظِلٌّ كَبِيرٌ\nA: هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ\nA: الجَزِيرَةُ جَمِيلَةٌ\nA: وَالصَّخْرَةُ كَبِيرَةٌ",
     "qs": [
      {
       "t": "mcq",
-      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Allohning nomi bilan",
-       "olov",
-       "kiyim, ko‘ylak",
-       "qanday, qalay"
+       "وَالصَّخْرَةُ كَبِيرَةٌ",
+       "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ",
+       "هٰذَا ضَوْءُ القَمَرِ",
+       "الجَزِيرَةُ جَمِيلَةٌ"
       ],
-      "a": "Allohning nomi bilan",
-      "why": "بِسْمِ اللّٰهِ (bismi al-lāhi) — Allohning nomi bilan.",
-      "say": "بِسْمِ اللّٰهِ"
+      "a": "هٰذَا ضَوْءُ القَمَرِ",
+      "why": "هٰذَا ضَوْءُ القَمَرِ = hādhā ḍawʼu al-qamari.",
+      "say": "هٰذَا ضَوْءُ القَمَرِ"
      },
      {
       "t": "mcq",
-      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "salom, tinchlik",
-       "Allohga hamd bo‘lsin",
-       "uzum",
-       "xayrli tun"
+       "الجَزِيرَةُ جَمِيلَةٌ",
+       "هٰذَا ظِلٌّ كَبِيرٌ",
+       "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ",
+       "وَالصَّخْرَةُ كَبِيرَةٌ"
       ],
-      "a": "Allohga hamd bo‘lsin",
-      "why": "الحَمْدُ لِلّٰهِ (al-ḥamdu lillāhi) — Allohga hamd bo‘lsin.",
-      "say": "الحَمْدُ لِلّٰهِ"
+      "a": "هٰذَا ظِلٌّ كَبِيرٌ",
+      "why": "هٰذَا ظِلٌّ كَبِيرٌ = hādhā ẓillun kabīrun.",
+      "say": "هٰذَا ظِلٌّ كَبِيرٌ"
      },
      {
       "t": "mcq",
-      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "konvert",
-       "mashaalloh (Alloh xohlagani bo‘ldi)",
-       "arqon",
-       "uzuk"
+       "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ",
+       "الجَزِيرَةُ جَمِيلَةٌ",
+       "هٰذَا ظِلٌّ كَبِيرٌ",
+       "هٰذَا ضَوْءُ القَمَرِ"
       ],
-      "a": "mashaalloh (Alloh xohlagani bo‘ldi)",
-      "why": "مَا شَاءَ اللّٰهُ (mā shāʼa al-lāhu) — mashaalloh (Alloh xohlagani bo‘ldi).",
-      "say": "مَا شَاءَ اللّٰهُ"
+      "a": "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ",
+      "why": "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ = hādhihi farāshatun jamīlatun.",
+      "say": "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ"
      },
      {
       "t": "mcq",
-      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Alloh xohlasa",
-       "yulduz",
-       "quyosh",
-       "ha"
+       "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ",
+       "الجَزِيرَةُ جَمِيلَةٌ",
+       "هٰذَا ظِلٌّ كَبِيرٌ",
+       "هٰذَا ضَوْءُ القَمَرِ"
       ],
-      "a": "Alloh xohlasa",
-      "why": "إِنْ شَاءَ اللّٰهُ (in shāʼa al-lāhu) — Alloh xohlasa.",
-      "say": "إِنْ شَاءَ اللّٰهُ"
+      "a": "الجَزِيرَةُ جَمِيلَةٌ",
+      "why": "الجَزِيرَةُ جَمِيلَةٌ = al-jazīratu jamīlatun.",
+      "say": "الجَزِيرَةُ جَمِيلَةٌ"
      },
      {
       "t": "mcq",
-      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Allohga hamd bo‘lsin",
-       "yulduz",
-       "qanday, qalay",
-       "Alloh baraka bersin"
+       "هٰذَا ظِلٌّ كَبِيرٌ",
+       "هٰذِهِ فَرَاشَةٌ جَمِيلَةٌ",
+       "وَالصَّخْرَةُ كَبِيرَةٌ",
+       "الجَزِيرَةُ جَمِيلَةٌ"
       ],
-      "a": "Alloh baraka bersin",
-      "why": "بَارَكَ اللّٰهُ فِيكَ (bāraka al-lāhu fīka) — Alloh baraka bersin.",
-      "say": "بَارَكَ اللّٰهُ فِيكَ"
+      "a": "وَالصَّخْرَةُ كَبِيرَةٌ",
+      "why": "وَالصَّخْرَةُ كَبِيرَةٌ = wālṣṣaxratu kabīratun.",
+      "say": "وَالصَّخْرَةُ كَبِيرَةٌ"
      }
     ]
    },
@@ -1537,11 +1538,11 @@
     "kind": "writing",
     "title": "Yozish",
     "min": 8,
-    "task": "Yozing: Bismillah. Allohga hamd. Alloh xohlasa.",
+    "task": "Yozing: Orol chiroyli. Qoya katta. Bu chiroyli kapalak.",
     "task_uz": "Avval daftarga o‘ngdan chapga qo‘lda yozing, keyin telefonning arabcha klaviaturasida shu yerga kiriting. Harakat qo‘yish shart emas.",
     "words": 7,
     "min_words": 7,
-    "model": "بسم الله الحمد لله إن شاء الله",
+    "model": "الجزيرة جميلة الصخرة كبيرة هذه فراشة جميلة",
     "check": [
      "Har bir harf to‘g‘ri shaklda ulanganmi?",
      "Ulanmaydigan harflardan (ا د ذ ر ز و) keyin uzilish bormi?",
@@ -1560,7 +1561,7 @@
     "kind": "grammar",
     "title": "Qoida: Ta marbuta: to‘xtash va ulash",
     "min": 12,
-    "explain": "**ة ning ikki o‘qilishi:**\n1) **To‘xtaganda** (gap oxirida) — «-a»: كَلِمَةٌ → kalima.\n2) **Davom etganda** — «-t» + harakat: كَلِمَةٌ جَمِيلَةٌ → kalimatun jamīla.\nاللُّغَةُ العَرَبِيَّةُ (arab tili) → al-lughatul-ʻarabiyya.\n\n**ة, ه va ت ni farqlang:**\nة — ikki nuqtali «yopiq t»: faqat so‘z oxirida, ko‘pincha muannas belgisi (لُغَةٌ).\nه — nuqtasiz hāʼ: doim «h» (اللّٰهُ، نَهْرٌ).\nت — oddiy tāʼ: doim «t» (بِنْتٌ، بَيْتٌ).\nة dan oldin doim fatha yoki alif keladi: ـَةٌ، ـَاةٌ.",
+    "explain": "**ة ning ikki o‘qilishi:**\n1) **To‘xtaganda** (gap oxirida) — «-a»: كَلِمَةٌ → kalima.\n2) **Davom etganda** — «-t» + harakat: كَلِمَةٌ جَمِيلَةٌ → kalimatun jamīla.\nاللُّغَةُ العَرَبِيَّةُ (arab tili) → al-lughatul-ʻarabiyya.\n\n**ة, ه va ت ni farqlang:**\nة — ikki nuqtali «yopiq t»: faqat so‘z oxirida, ko‘pincha muannas belgisi (لُغَةٌ).\nه — nuqtasiz hāʼ: doim «h» (هُوَ، نَهْرٌ).\nت — oddiy tāʼ: doim «t» (بِنْتٌ، بَيْتٌ).\nة dan oldin doim fatha yoki alif keladi: ـَةٌ، ـَاةٌ.",
     "qs": [
      {
       "t": "mcq",
@@ -1951,10 +1952,10 @@
       "t": "mcq",
       "q": "صُورَةٌ — o‘qilishi?",
       "opts": [
-       "jazāka al-lāhu xayran",
+       "ṣaxratun",
        "madrasatun",
        "ṣūratun",
-       "in shāʼa al-lāhu"
+       "ʻushshun"
       ],
       "a": "ṣūratun",
       "why": "صُورَةٌ = ṣūratun.",
@@ -2231,7 +2232,7 @@
       "w": "لَا بَأْسَ",
       "pos": "lā baʼsa",
       "uz": "hechqisi yo‘q",
-      "ex": "لَا بَأْسَ، الحَمْدُ لِلّٰهِ — Hechqisi yo‘q, Allohga hamd",
+      "ex": "لَا بَأْسَ، أَنَا بِخَيْرٍ — Hechqisi yo‘q, men yaxshiman",
       "pic": "🤝"
      },
      {
@@ -2351,7 +2352,7 @@
        "جَدِيدٌ"
       ],
       "a": "لَا بَأْسَ",
-      "why": "لَا بَأْسَ، الحَمْدُ لِلّٰهِ — Hechqisi yo‘q, Allohga hamd.",
+      "why": "لَا بَأْسَ، أَنَا بِخَيْرٍ — Hechqisi yo‘q, men yaxshiman.",
       "sayA": "لَا بَأْسَ"
      },
      {
@@ -2398,7 +2399,7 @@
       "q": "مِنْ فَضْلِكَ — ma’nosi?",
       "opts": [
        "iltimos",
-       "din",
+       "loy",
        "xayrli tong (javob: «nurli tong»)",
        "hikoya"
       ],
@@ -2492,7 +2493,7 @@
     "title": "O‘qish",
     "min": 8,
     "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
-    "text": "— السَّلَامُ عَلَيْكُمْ. تَفَضَّلْ!\n— وَعَلَيْكُمُ السَّلَامُ. شُكْرًا.\n— عَفْوًا. هٰذَا مَاءٌ، تَفَضَّلْ.\n— جَزَاكَ اللّٰهُ خَيْرًا.\n— آسِفٌ، البَيْتُ صَغِيرٌ.\n— لَا بَأْسَ، البَيْتُ جَمِيلٌ!",
+    "text": "— السَّلَامُ عَلَيْكُمْ. تَفَضَّلْ!\n— وَعَلَيْكُمُ السَّلَامُ. شُكْرًا.\n— عَفْوًا. هٰذَا مَاءٌ، تَفَضَّلْ.\n— شُكْرًا يَا صَدِيقُ.\n— آسِفٌ، البَيْتُ صَغِيرٌ.\n— لَا بَأْسَ، البَيْتُ جَمِيلٌ!",
     "qs": [
      {
       "t": "mcq",
@@ -2601,7 +2602,7 @@
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
        "so‘z",
-       "Alloh yaxshilik bilan mukofotlasin",
+       "qoya, katta tosh",
        "it",
        "arzimaydi; kechirasiz"
       ],
@@ -2887,7 +2888,7 @@
       "t": "mcq",
       "q": "جِدًّا — ma’nosi?",
       "opts": [
-       "Alloh baraka bersin",
+       "kapalak",
        "yer, zamin",
        "shahar",
        "juda"
@@ -3168,7 +3169,7 @@
     "kind": "grammar",
     "title": "Qoida: Takrorlash: erkin o‘qish",
     "min": 12,
-    "explain": "**Hafta xulosasi:**\n1) Bo‘g‘in harakatli harfdan boshlanadi: طَ · رِي · قٌ\n2) Vasl hamzasi (الـ، اِسْمٌ، اللّٰهُ) oldida so‘z bo‘lsa o‘qilmaydi: وَالقَمَرُ — wal-qamaru\n3) ة: to‘xtaganda «-a», davom etganda «-t»: قِصَّةٌ جَمِيلَةٌ — qiṣṣatun jamīla\n4) Iboralar: صَبَاحُ الخَيْرِ → صَبَاحُ النُّورِ · شُكْرًا → عَفْوًا · مَعَ السَّلَامَةِ\n5) جِدًّا va أَيْضًا sifatdan keyin keladi: سَهْلٌ جِدًّا",
+    "explain": "**Hafta xulosasi:**\n1) Bo‘g‘in harakatli harfdan boshlanadi: طَ · رِي · قٌ\n2) Vasl hamzasi (الـ، اِسْمٌ، اِبْنٌ) oldida so‘z bo‘lsa o‘qilmaydi: وَالقَمَرُ — wal-qamaru\n3) ة: to‘xtaganda «-a», davom etganda «-t»: قِصَّةٌ جَمِيلَةٌ — qiṣṣatun jamīla\n4) Iboralar: صَبَاحُ الخَيْرِ → صَبَاحُ النُّورِ · شُكْرًا → عَفْوًا · مَعَ السَّلَامَةِ\n5) جِدًّا va أَيْضًا sifatdan keyin keladi: سَهْلٌ جِدًّا",
     "qs": [
      {
       "t": "mcq",
@@ -3293,11 +3294,11 @@
       "pic": "🌤"
      },
      {
-      "w": "بِسْمِ اللّٰهِ",
-      "pos": "bismi al-lāhi",
-      "uz": "Allohning nomi bilan",
-      "ex": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ — Mehribon, rahmli Alloh nomi bilan",
-      "pic": "🤲"
+      "w": "ضَوْءٌ",
+      "pos": "ḍawʼun",
+      "uz": "shu’la, yorug‘",
+      "ex": "هٰذَا ضَوْءُ القَمَرِ — Bu oyning shu’lasi",
+      "pic": "🔦"
      },
      {
       "w": "عَفْوًا",
@@ -3328,11 +3329,11 @@
       "pic": "🌐"
      },
      {
-      "w": "الحَمْدُ لِلّٰهِ",
-      "pos": "al-ḥamdu lillāhi",
-      "uz": "Allohga hamd bo‘lsin",
-      "ex": "أَنَا بِخَيْرٍ، الحَمْدُ لِلّٰهِ — Men yaxshiman, Allohga hamd",
-      "pic": "🙌"
+      "w": "ظِلٌّ",
+      "pos": "ẓillun",
+      "uz": "soya",
+      "ex": "هٰذَا ظِلٌّ كَبِيرٌ — Bu katta soya",
+      "pic": "⛱"
      },
      {
       "w": "جِدًّا",
@@ -3432,16 +3433,16 @@
      },
      {
       "t": "mcq",
-      "q": "الحَمْدُ لِلّٰهِ — ma’nosi?",
+      "q": "ظِلٌّ — ma’nosi?",
       "opts": [
-       "Allohning nomi bilan",
+       "shu’la, yorug‘",
        "daraxtlar",
        "tosh",
-       "Allohga hamd bo‘lsin"
+       "soya"
       ],
-      "a": "Allohga hamd bo‘lsin",
-      "why": "الحَمْدُ لِلّٰهِ (al-ḥamdu lillāhi) — Allohga hamd bo‘lsin.",
-      "say": "الحَمْدُ لِلّٰهِ"
+      "a": "soya",
+      "why": "ظِلٌّ (ẓillun) — soya.",
+      "say": "ظِلٌّ"
      },
      {
       "t": "mcq",
@@ -3474,7 +3475,7 @@
       "q": "«hikoya» arabchada qaysi?",
       "opts": [
        "وَرَقَةٌ",
-       "إِنْ شَاءَ اللّٰهُ",
+       "عُشٌّ",
        "تُفَّاحٌ",
        "قِصَّةٌ"
       ],
@@ -3536,16 +3537,16 @@
      },
      {
       "t": "mcq",
-      "q": "«Allohga hamd bo‘lsin» arabchada qaysi?",
+      "q": "«soya» arabchada qaysi?",
       "opts": [
-       "دِينٌ",
+       "طِينٌ",
        "نَظِيفٌ",
-       "الحَمْدُ لِلّٰهِ",
+       "ظِلٌّ",
        "زَيْتٌ"
       ],
-      "a": "الحَمْدُ لِلّٰهِ",
-      "why": "أَنَا بِخَيْرٍ، الحَمْدُ لِلّٰهِ — Men yaxshiman, Allohga hamd.",
-      "sayA": "الحَمْدُ لِلّٰهِ"
+      "a": "ظِلٌّ",
+      "why": "هٰذَا ظِلٌّ كَبِيرٌ — Bu katta soya.",
+      "sayA": "ظِلٌّ"
      },
      {
       "t": "mcq",
@@ -3566,7 +3567,7 @@
       "opts": [
        "عَفْوًا",
        "سَهْلٌ",
-       "بَارَكَ اللّٰهُ فِيكَ",
+       "فَرَاشَةٌ",
        "رَجُلٌ"
       ],
       "a": "عَفْوًا",
@@ -3627,16 +3628,16 @@
      },
      {
       "t": "mcq",
-      "q": "الحَمْدُ لِلّٰهِ — o‘qilishi?",
+      "q": "ظِلٌّ — o‘qilishi?",
       "opts": [
        "madīnatun",
-       "bāraka al-lāhu fīka",
+       "farāshatun",
        "ḥablun",
-       "al-ḥamdu lillāhi"
+       "ẓillun"
       ],
-      "a": "al-ḥamdu lillāhi",
-      "why": "الحَمْدُ لِلّٰهِ = al-ḥamdu lillāhi.",
-      "sayA": "الحَمْدُ لِلّٰهِ"
+      "a": "ẓillun",
+      "why": "ظِلٌّ = ẓillun.",
+      "sayA": "ظِلٌّ"
      },
      {
       "t": "mcq",
@@ -3645,7 +3646,7 @@
        "faqat",
        "xayrli tong",
        "ota",
-       "Allohga hamd bo‘lsin"
+       "soya"
       ],
       "a": "faqat",
       "why": "فَقَطْ (faqaṭ) — faqat.",
@@ -3718,22 +3719,22 @@
      },
      {
       "t": "mcq",
-      "q": "«Allohning nomi bilan» arabchada qaysi?",
+      "q": "«shu’la, yorug‘» arabchada qaysi?",
       "opts": [
-       "بِسْمِ اللّٰهِ",
+       "ضَوْءٌ",
        "تَفَضَّلْ",
        "تِينٌ",
        "طِفْلٌ"
       ],
-      "a": "بِسْمِ اللّٰهِ",
-      "why": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيمِ — Mehribon, rahmli Alloh nomi bilan.",
-      "sayA": "بِسْمِ اللّٰهِ"
+      "a": "ضَوْءٌ",
+      "why": "هٰذَا ضَوْءُ القَمَرِ — Bu oyning shu’lasi.",
+      "sayA": "ضَوْءٌ"
      },
      {
       "t": "mcq",
       "q": "قِصَّةٌ — o‘qilishi?",
       "opts": [
-       "jazāka al-lāhu xayran",
+       "ṣaxratun",
        "qadīmun",
        "qiṣṣatun",
        "jadīdun"
@@ -3783,16 +3784,16 @@
      },
      {
       "t": "mcq",
-      "q": "بِسْمِ اللّٰهِ — ma’nosi?",
+      "q": "ضَوْءٌ — ma’nosi?",
       "opts": [
-       "Allohning nomi bilan",
+       "shu’la, yorug‘",
        "kechirasiz, afsusdaman",
        "qiyin",
        "eski"
       ],
-      "a": "Allohning nomi bilan",
-      "why": "بِسْمِ اللّٰهِ (bismi al-lāhi) — Allohning nomi bilan.",
-      "say": "بِسْمِ اللّٰهِ"
+      "a": "shu’la, yorug‘",
+      "why": "ضَوْءٌ (ḍawʼun) — shu’la, yorug‘.",
+      "say": "ضَوْءٌ"
      }
     ]
    },
@@ -3802,7 +3803,7 @@
     "title": "O‘qish",
     "min": 8,
     "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
-    "text": "— صَبَاحُ الخَيْرِ يَا مُعَلِّمُ!\n— صَبَاحُ النُّورِ! تَفَضَّلْ.\n— شُكْرًا. هَلْ هٰذِهِ قِصَّةٌ جَدِيدَةٌ؟\n— نَعَمْ، القِصَّةُ قَصِيرَةٌ وَسَهْلَةٌ.\n— مَا شَاءَ اللّٰهُ! الصُّورَةُ جَمِيلَةٌ جِدًّا.\n— شُكْرًا، مَعَ السَّلَامَةِ.\n— إِلَى اللِّقَاءِ.",
+    "text": "— صَبَاحُ الخَيْرِ يَا مُعَلِّمُ!\n— صَبَاحُ النُّورِ! تَفَضَّلْ.\n— شُكْرًا. هَلْ هٰذِهِ قِصَّةٌ جَدِيدَةٌ؟\n— نَعَمْ، القِصَّةُ قَصِيرَةٌ وَسَهْلَةٌ.\n— شُكْرًا! الصُّورَةُ جَمِيلَةٌ جِدًّا.\n— مَعَ السَّلَامَةِ.\n— إِلَى اللِّقَاءِ.",
     "qs": [
      {
       "t": "mcq",
@@ -3852,7 +3853,7 @@
      "A": "male",
      "B": "male"
     },
-    "script": "A: صَبَاحُ الخَيْرِ\nA: أَهْلًا وَسَهْلًا\nA: بِسْمِ اللّٰهِ\nA: هٰذِهِ قِصَّةٌ جَمِيلَةٌ\nA: البَحْرُ كَبِيرٌ جِدًّا\nA: مَعَ السَّلَامَةِ",
+    "script": "A: صَبَاحُ الخَيْرِ\nA: أَهْلًا وَسَهْلًا\nA: شُكْرًا يَا مُعَلِّمُ\nA: هٰذِهِ قِصَّةٌ جَمِيلَةٌ\nA: البَحْرُ كَبِيرٌ جِدًّا\nA: مَعَ السَّلَامَةِ",
     "qs": [
      {
       "t": "mcq",
@@ -3860,8 +3861,8 @@
       "opts": [
        "hikoya",
        "iltimos",
-       "xayrli tong",
-       "harf"
+       "harf",
+       "xayrli tong"
       ],
       "a": "xayrli tong",
       "why": "صَبَاحُ الخَيْرِ (ṣabāḥu al-xayri) — xayrli tong.",
@@ -3871,10 +3872,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "yaxshilik",
        "xush kelibsiz",
-       "chiroyli",
-       "shakar"
+       "yaxshilik",
+       "shakar",
+       "chiroyli"
       ],
       "a": "xush kelibsiz",
       "why": "أَهْلًا وَسَهْلًا (ahlan wasahlan) — xush kelibsiz.",
@@ -3882,25 +3883,25 @@
      },
      {
       "t": "mcq",
-      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "xush kelibsiz",
-       "xat, maktub",
-       "bola (kichik)",
-       "Allohning nomi bilan"
+       "مَعَ السَّلَامَةِ",
+       "شُكْرًا يَا مُعَلِّمُ",
+       "البَحْرُ كَبِيرٌ جِدًّا",
+       "هٰذِهِ قِصَّةٌ جَمِيلَةٌ"
       ],
-      "a": "Allohning nomi bilan",
-      "why": "بِسْمِ اللّٰهِ (bismi al-lāhi) — Allohning nomi bilan.",
-      "say": "بِسْمِ اللّٰهِ"
+      "a": "شُكْرًا يَا مُعَلِّمُ",
+      "why": "شُكْرًا يَا مُعَلِّمُ = shukran yā muʻallimu.",
+      "say": "شُكْرًا يَا مُعَلِّمُ"
      },
      {
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "هٰذِهِ قِصَّةٌ جَمِيلَةٌ",
        "مَعَ السَّلَامَةِ",
-       "بِسْمِ اللّٰهِ",
-       "البَحْرُ كَبِيرٌ جِدًّا"
+       "هٰذِهِ قِصَّةٌ جَمِيلَةٌ",
+       "البَحْرُ كَبِيرٌ جِدًّا",
+       "شُكْرًا يَا مُعَلِّمُ"
       ],
       "a": "هٰذِهِ قِصَّةٌ جَمِيلَةٌ",
       "why": "هٰذِهِ قِصَّةٌ جَمِيلَةٌ = hādhihi qiṣṣatun jamīlatun.",
@@ -3910,10 +3911,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "مَعَ السَّلَامَةِ",
+       "شُكْرًا يَا مُعَلِّمُ",
+       "صَبَاحُ الخَيْرِ",
        "البَحْرُ كَبِيرٌ جِدًّا",
-       "بِسْمِ اللّٰهِ",
-       "هٰذِهِ قِصَّةٌ جَمِيلَةٌ"
+       "أَهْلًا وَسَهْلًا"
       ],
       "a": "البَحْرُ كَبِيرٌ جِدًّا",
       "why": "البَحْرُ كَبِيرٌ جِدًّا = al-baḥru kabīrun jiddan.",
@@ -3923,10 +3924,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "maktab",
+       "toza",
        "xayr, sog‘ bo‘ling",
-       "varaq, qog‘oz",
-       "asal"
+       "tosh",
+       "uzuk"
       ],
       "a": "xayr, sog‘ bo‘ling",
       "why": "مَعَ السَّلَامَةِ (maʻa as-salāmati) — xayr, sog‘ bo‘ling.",
@@ -3936,10 +3937,10 @@
       "t": "mcq",
       "q": "Nima juda katta?",
       "opts": [
-       "yo‘l",
+       "osmon",
        "tosh",
        "dengiz",
-       "osmon"
+       "yo‘l"
       ],
       "a": "dengiz",
       "why": "al-baḥru kabīrun jiddan.",

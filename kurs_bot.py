@@ -3989,8 +3989,43 @@ async def duel_pool(c, key, a, b) -> list:
             for w in ws:
                 if isinstance(w, dict) and w.get("w") and w.get("uz") and w["w"].lower() not in seen:
                     seen.add(w["w"].lower())
-                    out.append({"w": w["w"], "uz": w["uz"], "pos": w.get("pos") or ""})
+                    out.append({"w": w["w"], "uz": w["uz"], "pos": w.get("pos") or "", "day": n})
     return out
+
+
+def duel_lg(course) -> str:
+    """Duel qaysi til kursiga tegishli: reyting, turnir va g'alabalar kurslar orasida aralashmaydi."""
+    if not _kurs:
+        kurs_load()
+    return kurs_lang(course) if course in _kurs else "en"
+
+
+def duel_ar_qs(pool: list, seed: int) -> list:
+    """🕌 Arab dueli: ma'no, arabchasini top, eshitib top va o'qilishi — aralash."""
+    import random
+    rnd = random.Random(seed)
+    words = rnd.sample(pool, min(DUEL_N, len(pool)))
+    kinds = [("meaning", "uzar", "listen", "tr")[i % 4] for i in range(len(words))]
+    rnd.shuffle(kinds)
+    qs = []
+    for w, k in zip(words, kinds):
+        if k == "tr" and (not w["pos"] or len({x["pos"] for x in pool if x["pos"]}) < 4):
+            k = "meaning"
+        f = {"meaning": "uz", "tr": "pos"}.get(k, "w")
+        others = sorted({x[f] for x in pool if x[f] and x[f] != w[f] and x["uz"] != w["uz"]})
+        opts = rnd.sample(others, min(3, len(others))) + [w[f]]
+        rnd.shuffle(opts)
+        q = {"w": w["w"], "pos": "", "opts": opts, "a": opts.index(w[f]), "kind": k, "src": f"{w['day']}-kun"}
+        if k == "meaning":
+            q.update({"pos": w["pos"], "tag": "🔤 Ma’nosini toping"})
+        elif k == "uzar":
+            q.update({"w": w["uz"], "tag": "📝 Arabchasini toping"})
+        elif k == "tr":
+            q.update({"tag": "🗣 Qanday o‘qiladi?"})
+        else:
+            q.update({"w": "🎧 Tinglang va toping", "tag": "🎧 Eshitib toping", "say": w["w"], "pk": f"ar{(w['day'] - 1) // 14 + 1:02d}", "alt": w["uz"]})
+        qs.append(q)
+    return qs
 
 
 def duel_make_qs(pool: list, seed: int) -> list:
@@ -4100,7 +4135,7 @@ async def duel_finish(m, d):
     key = m["course"]
     strong = None
     try:
-        R, N = await elo_table(upto=m["id"])
+        R, N = await elo_table(upto=m["id"], lg=duel_lg(key))
         before = {u: round(R.get(u, ELO0)) for u in (m["a"], m["b"])}
         elo_step(R, N, m["a"], m["b"], w)
         d["elo"] = {str(u): [before[u], round(R[u])] for u in (m["a"], m["b"])}
@@ -4777,6 +4812,13 @@ async def f_kurs_duel(request, body):
     if not await kurs_enr(uid, key):
         raise FamError("Avval kursga yoziling.", 403)
     sp = duel_opp(uid, request.query.get("vs") or body.get("vs"))
+    ar, who = kurs_lang(key) == "ar", None
+    if ar:                                               # 🕌 raqib faqat shu kursda o'qiyotganlardan
+        st_ = {r["user_id"] for r in await db.fetch("SELECT user_id FROM kurs_enroll WHERE course=?", key)}
+        who = [x for x in friends_of(uid) if x in st_ and can_meet(uid, x)]
+        sp = sp if sp in who else (who[0] if who else None)
+        if not sp:
+            raise FamError("Arab dueli uchun raqib kerak — do‘stingiz ham arab kursiga yozilsin.")
     if not sp or not await kurs_enr(sp, key):
         raise FamError(f"Duel uchun {member_name(sp) if sp else 'raqibingiz'} ham kursga yozilishi kerak.")
 
@@ -4784,8 +4826,13 @@ async def f_kurs_duel(request, body):
         pool = await duel_pool(c, key, uid, sp)
         if len(pool) < 5:
             raise FamError("Duel uchun so‘zlar hali yetarli emas.")
-        return duel_make_qs(pool, seed)
-    return await duel_api(request, body, uid, sp, key, key, mk)
+        return duel_ar_qs(pool, seed) if ar else duel_make_qs(pool, seed)
+    x = await duel_api(request, body, uid, sp, key, key, mk, note="🕌 Arab tili so‘zlari" if ar else "", who=who)
+    if ar and request.method == "GET" and not request.query.get("m") and not request.query.get("lite"):
+        R, N = await elo_table(lg="ar")
+        x["board"] = [{"id": m, "name": member_name(m), "r": round(R[m]), "n": N[m], "lvl": elo_lvl(R[m])}
+                      for m in sorted((m for m in R if m == uid or can_see(uid, m)), key=lambda m: -R[m])[:10]]
+    return x
 
 
 def bduel_qs(qz: dict, seed: int, n=DUEL_N) -> list:
@@ -5329,12 +5376,14 @@ def elo_step(R, N, a, b, w):
     N[a], N[b] = N.get(a, 0) + 1, N.get(b, 0) + 1
 
 
-async def elo_table(upto=None):
-    """Barcha tugagan duellar bo'yicha reyting (baza o'zgarmaguncha db.fetch keshida turadi)."""
+async def elo_table(upto=None, lg="en"):
+    """Tugagan duellar bo'yicha reyting — har til kursiniki alohida (baza o'zgarmaguncha db.fetch keshida turadi)."""
     R, N = {}, {}
-    for r in await db.fetch("SELECT id, a, b, data FROM kurs_duel_match WHERE state='done' ORDER BY id"):
+    for r in await db.fetch("SELECT id, a, b, course, data FROM kurs_duel_match WHERE state='done' ORDER BY id"):
         if upto is not None and r["id"] >= upto:
             break
+        if duel_lg(r["course"]) != lg:
+            continue
         elo_step(R, N, r["a"], r["b"], _dj(r).get("winner"))
     return R, N
 
@@ -5373,8 +5422,10 @@ async def hd_tour(uid) -> dict:
 
     async def calc(a, b):
         res: dict = {}
-        for r in await db.fetch("SELECT a, b, data FROM kurs_duel_match WHERE state='done' AND created>=? AND created<=? ORDER BY id",
+        for r in await db.fetch("SELECT a, b, course, data FROM kurs_duel_match WHERE state='done' AND created>=? AND created<=? ORDER BY id",
                                 d_iso(a), d_iso(b) + "T99"):
+            if duel_lg(r["course"]) != "en":
+                continue
             pr = tuple(sorted((r["a"], r["b"])))
             if pr in res or r["a"] not in ids or r["b"] not in ids:
                 continue
@@ -5499,9 +5550,9 @@ async def f_hduel(request, body):
                 books.append({"b": i, "title": qz["book_title"]})
         # 🏅 umumiy reyting — barcha duellar (kurs, lug'at, kitob, markaz): ELO + g'alabalar
         wins: dict = {}
-        for r in await db.fetch("SELECT a, b, data FROM kurs_duel_match WHERE state='done'"):
+        for r in await db.fetch("SELECT a, b, course, data FROM kurs_duel_match WHERE state='done'"):
             w_ = _dj(r).get("winner")
-            if w_:
+            if w_ and duel_lg(r["course"]) == "en":
                 wins[w_] = wins.get(w_, 0) + 1
         R, N = await elo_table()
         top = sorted((m for m in R if N.get(m) and (m == uid or can_see(uid, m))), key=lambda m: -R[m])[:10]          # 🌍 umumiy TOP-10 + siz + do'stlar
@@ -5552,7 +5603,7 @@ async def f_duel_inbox(request, body):
         x = duel_pub(m, d, uid, t)
         cf = x.get("cfg") or {}
         items.append({"id": m["id"], "state": m["state"], "mode": m["mode"], "mode_t": x["mode_t"], "from_name": x["from_name"], "op_name": x["op_name"],
-                      "mine": x["mine"], "label": cf.get("label") or (f"📚 {x['book']}" if x.get("book") else ""), "warn": cf.get("warn"),
+                      "mine": x["mine"], "label": cf.get("label") or (f"📚 {x['book']}" if x.get("book") else "") or ("🕌 Arab tili dueli" if duel_lg(m["course"]) == "ar" else ""), "warn": cf.get("warn"),
                       "expires": x.get("expires"), "view": duel_view(m["course"]), "course": m["course"], "says": x.get("says")})
     return {"now": t, "items": items}
 
@@ -5570,7 +5621,7 @@ def duel_opp(uid, v=None):
     return sp if sp in others else (others[0] if others else None)
 
 
-async def duel_api(request, body, uid, sp, key, like, make_qs, title="", cfg=None, note=""):
+async def duel_api(request, body, uid, sp, key, like, make_qs, title="", cfg=None, note="", who=None):
     """Umumiy duel API: kurs so'zlari (key=kurs) yoki kitob testi (key='bk:<nom>'). like — ro'yxat uchun course LIKE."""
     t = duel_clock()
     if request.method == "GET":
@@ -5600,7 +5651,7 @@ async def duel_api(request, body, uid, sp, key, like, make_qs, title="", cfg=Non
                          "label": cf.get("label") or "", "req": cf.get("req")})
         return {"now": t, "open": open_, "hist": hist, "week": await duel_week(uid, like), "op_name": member_name(sp), "vs": sp,
                 "people": [{"id": x, "name": member_name(x), "on": pres_one(x)["on"]}
-                           for x in dict.fromkeys(([sp] if sp else []) + [y for y in friends_of(uid) if can_meet(uid, y)][:15])], "invite": invite_link(uid)}
+                           for x in dict.fromkeys(([sp] if sp else []) + (who if who is not None else [y for y in friends_of(uid) if can_meet(uid, y)])[:15])], "invite": invite_link(uid)}
     act = str(body.get("action") or "")
     if act == "invite":
         mode = str(body.get("mode") or "ball")
@@ -7563,9 +7614,9 @@ async def xp_map() -> dict:
 async def duel_rec(pid, viewer=None) -> dict:
     """Tugagan duellar: g'alaba / durang / mag'lubiyat; viewer berilsa — unga qarshi natija ham."""
     out = {"games": 0, "win": 0, "draw": 0, "loss": 0, "vs": {"win": 0, "draw": 0, "loss": 0}}
-    for r in await db.fetch("SELECT a, b, data FROM kurs_duel_match WHERE state='done' AND (a=? OR b=?)", pid, pid):
+    for r in await db.fetch("SELECT a, b, course, data FROM kurs_duel_match WHERE state='done' AND (a=? OR b=?)", pid, pid):
         w = _dj(r).get("winner")
-        if w is None:
+        if w is None or duel_lg(r["course"]) != "en":
             continue
         k = "draw" if w == 0 else "win" if w == pid else "loss"
         out["games"] += 1
