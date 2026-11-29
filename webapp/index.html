@@ -4973,6 +4973,21 @@ async function openBqAdmin(){
   el.querySelectorAll("[data-bdl]").forEach(b => b.onclick = async () => { if (await confirmBox("Test butunlay o‘chirilsinmi?")) act({ id:+b.dataset.bdl, delete:true }, "🗑 O‘chirildi"); });
 }
 
+/* 📡 Zaxira kanali — faqat admin: ulash yo‘riqnomasi, hozir yangilash, uzish */
+function openBkChan(c, post){
+  sheet(`<h3><span>📡 Zaxira kanali</span><button data-close aria-label="Yopish">✕</button></h3>` + (c.on ? `
+    <div class="card"><div class="rowx"><span>Kanal</span><b>${esc(c.title)}</b></div><div class="rowx"><span>Oxirgi yangilanish</span><b>${esc(c.at || "—")}</b></div>
+      ${c.err ? `<p class="note" style="color:var(--bad);margin-top:6px">⚠️ ${esc(c.err)}</p>` : ""}</div>
+    <button class="btn" id="bcNow" style="width:100%;margin-top:10px">🔄 Hozir yangilash</button>
+    ${c.link ? `<button class="btn ghost" id="bcGo" style="width:100%;margin-top:8px">↗ Kanaldagi faylni ochish</button>` : ""}
+    <button class="btn ghost" id="bcOff" style="width:100%;margin-top:8px;color:var(--bad)">Kanalni uzish</button>` : `
+    <div class="card"><b>Ulash — 3 qadam</b><p class="note" style="margin-top:6px;line-height:1.6">1. Telegram’da <b>yopiq (private) kanal</b> oching.<br>2. Botni kanalga <b>admin</b> qiling («Post yuborish» va «Xabarlarni tahrirlash» ruxsati bilan).<br>3. Bot sizga yuborgan xabardagi <b>«🗄 Ulash»</b> tugmasini bosing.</p></div>
+    <p class="note" style="margin-top:8px">Bot avvalroq admin qilingan bo‘lsa, kanalga <b>/zaxira</b> deb yozing. Faylda a’zolar ma’lumotlari bor — kanalga begonalarni qo‘shmang.</p>`), { full:false });
+  const on = (id, f) => { const b = $(id); if (b) b.onclick = f; };
+  on("#bcNow", async () => { const b = $("#bcNow"); b.disabled = true; try { await post({ chan_now:true }, "🔄 Yangilandi"); closeSheet(); renderPanel(); } catch(e){ b.disabled = false; } });
+  on("#bcGo", () => { const t = window.Telegram && Telegram.WebApp; t && t.openTelegramLink ? t.openTelegramLink(c.link) : window.open(c.link); });
+  on("#bcOff", async () => { if (!await confirmBox("Kanal uzilsinmi? Undagi fayl qoladi, lekin yangilanmaydi.")) return; try { await post({ chan_off:true }, "Kanal uzildi"); closeSheet(); renderPanel(); } catch(e){} });
+}
 /* 📊 Panel (admin rejimi): statistika, e’lon, yangi a’zo xabari; admin uchun — video/audio va tanga sozlamalari */
 async function renderPanel(){
   const d = await api("/fapi/manage"), adm = d.me === "admin";
@@ -4986,7 +5001,9 @@ async function renderPanel(){
     <h2>🗄 Zaxira nusxa</h2><div class="list">
       <button class="item" id="pBk" style="width:100%;text-align:left"><span style="font-size:22px">${d.backup ? "🗄" : "🔕"}</span><div class="body"><div class="t">Har kuni ${esc(d.backup_at || "03:00")} da: ${d.backup ? "yoqilgan" : "o‘chiq"}</div>
         <div class="meta">Dushanba — haftalik, oyning 1-kuni — oylik deb belgilanadi${d.backup_last ? ` · oxirgisi: ${esc(d.backup_last)}` : ""}</div></div><span class="muted">${d.backup ? "O‘chirish" : "Yoqish"}</span></button>
-      <button class="item" id="pBkNow" style="width:100%;text-align:left"><span style="font-size:22px">📥</span><div class="body"><div class="t">Hozir zaxira olish</div><div class="meta">Bazaning to‘liq nusxasi Telegram’ga fayl bo‘lib keladi (botda: /zaxira)</div></div><span class="muted">›</span></button></div>
+      <button class="item" id="pBkNow" style="width:100%;text-align:left"><span style="font-size:22px">📥</span><div class="body"><div class="t">Hozir zaxira olish</div><div class="meta">Bazaning to‘liq nusxasi Telegram’ga fayl bo‘lib keladi (botda: /zaxira)</div></div><span class="muted">›</span></button>
+      ${d.chan ? `<button class="item" id="pBkCh" style="width:100%;text-align:left"><span style="font-size:22px">📡</span><div class="body"><div class="t">Zaxira kanali: ${d.chan.on ? esc(d.chan.title) : "ulanmagan"}</div>
+        <div class="meta">${!d.chan.on ? "Shaxsiy kanaldagi nusxa har soatda yangilanib turadi" : d.chan.err ? `<b style="color:var(--bad)">⚠️ yangilanmayapti</b> · oxirgisi: ${esc(d.chan.at || "—")}` : `Har soatda yangilanadi · oxirgisi: ${esc(d.chan.at || "—")}`}</div></div><span class="muted">›</span></button>` : ""}</div>
     <h2>📚 Kitoblar</h2><div class="list">
       ${adm ? `<button class="item" id="pUst" style="width:100%;text-align:left"><span style="font-size:22px">🎓</span><div class="body"><div class="t">Ustoz tavsiyasi</div><div class="meta">Hamma uchun umumiy ro‘yxat — faqat admin to‘ldiradi</div></div><span class="muted">›</span></button>` : ""}
       <button class="item" id="pBq" style="width:100%;text-align:left"><span style="font-size:22px">🧠</span><div class="body"><div class="t">A’zolar testlari nazorati</div><div class="meta">Noto‘g‘ri testni o‘chirish${adm ? ", yaxshisini rasmiy qilish" : ""}</div></div><span class="muted">›</span></button></div>
@@ -5015,6 +5032,7 @@ async function renderPanel(){
   $("#pBq").onclick = () => { haptic(); openBqAdmin(); };
   $("#pBk").onclick = async () => { try { await post({ backup:!d.backup }, d.backup ? "🔕 Zaxira yuborilmaydi" : "🗄 Har kuni yuboriladi"); renderPanel(); } catch(e){} };
   $("#pBkNow").onclick = async () => { const b = $("#pBkNow"); b.disabled = true; try { const r = await post({ backup_now:true }); toast(r.sent ? "📥 Zaxira Telegram’ga yuborildi" : "Yuborib bo‘lmadi"); } catch(e){} finally { b.disabled = false; } };
+  const bc = $("#pBkCh"); if (bc) bc.onclick = () => { haptic(); openBkChan(d.chan, post); };
   api("/fapi/feedback?st=new").then(f => { const n = $("#pFbN"); if (n) n.innerHTML = f.new ? `<b style="color:var(--bad)">${f.new} ta yangi</b> · ${f.done} ta ko‘rilgan` : `Yangi yo‘q · ${f.done} ta ko‘rilgan`; }).catch(() => {});
   const pv = $("#pVid"); if (pv) pv.onclick = () => { haptic(); kVideoList().catch(e => toast(e.message)); };
   const pc = $("#pCoin"); if (pc) pc.onclick = () => { haptic(); kCoins("mgr").catch(e => toast(e.message)); };

@@ -26,9 +26,10 @@ from aiohttp import web
 from aiogram import Bot, Dispatcher, F, Router
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ChatType, ParseMode
+from aiogram.exceptions import TelegramBadRequest
 from aiogram.filters import Command, CommandObject, CommandStart
-from aiogram.types import (BufferedInputFile, InlineKeyboardButton, InlineKeyboardMarkup, MenuButtonWebApp, Message,
-                           WebAppInfo)
+from aiogram.types import (BufferedInputFile, CallbackQuery, ChatMemberUpdated, InlineKeyboardButton, InlineKeyboardMarkup,
+                           InputMediaDocument, MenuButtonWebApp, Message, WebAppInfo)
 from aiogram.utils.web_app import safe_parse_webapp_init_data
 from aiogram.webhook.aiohttp_server import SimpleRequestHandler
 
@@ -2032,6 +2033,12 @@ async def vid_channel_post(m: Message, bot=None, chat=None, mid=None):
 @router.channel_post()
 async def on_channel_post(m: Message, bot: Bot):
     try:
+        mine = (await bkc_get()).get("id") == m.chat.id          # zaxira kanali video/audio manbasi emas
+        if re.match(r"/zaxira\b", m.text or ""):
+            await (bkc_update(bot, "buyruq") if mine else bkc_offer(bot, m.chat, ADMIN_IDS))
+            return
+        if mine:
+            return
         _AUD["bot"] = _AUD["bot"] or bot
         await vid_channel_post(m, bot)
     except Exception:
@@ -2041,6 +2048,8 @@ async def on_channel_post(m: Message, bot: Bot):
 @router.edited_channel_post()
 async def on_channel_post_edit(m: Message, bot: Bot):
     try:
+        if (await bkc_get()).get("id") == m.chat.id:
+            return
         _AUD["bot"] = _AUD["bot"] or bot
         await vid_channel_post(m, bot)
     except Exception:
@@ -3659,6 +3668,18 @@ async def f_manage(request, body):
                 raise FamError("Bot ulanmagan.")
             r = await backup_send(bot, [uid], ["qo‘lda"])
             return {"ok": True, "sent": r}
+        if body.get("chan_now") or body.get("chan_off"):
+            if not is_admin(uid):
+                raise FamError("Zaxira kanalini faqat admin boshqaradi.", 403)
+            if body.get("chan_off"):
+                await kv_del("bk_chan")
+                _BKC.update(fails=0, next=0.0, err="")
+                return {"ok": True}
+            if not bot or os.getenv("NO_TELEGRAM"):
+                raise FamError("Bot ulanmagan.")
+            if not await bkc_update(bot, "qo‘lda"):
+                raise FamError("Yangilab bo‘lmadi: " + (_BKC["err"] or "kanal ulanmagan"))
+            return {"ok": True}
         if body.get("msg"):
             x = body["msg"] if isinstance(body["msg"], dict) else {}
             t = int(x.get("to") or 0)
@@ -3699,7 +3720,7 @@ async def f_manage(request, body):
                       "act": act.get(u), "lvl": lvl_of(xps.get(u, 0))["n"],
                       "enrolled": u in enr, "day": p.get("day"), "lesson_at": (p.get("at") or "")[:10], **pres_one(u)})
     return {"items": items, "me": staff_role(uid), "notify": uid not in _MUTE, "busy": _BCAST["run"], "backup": uid not in _BKM,
-            "backup_at": BK_AT, "backup_last": await kv_get("bk_last") or ""}
+            "backup_at": BK_AT, "backup_last": await kv_get("bk_last") or "", "chan": await bkc_info() if is_admin(uid) else None}
 
 
 @api
@@ -7199,7 +7220,7 @@ BK_AT = (os.getenv("BACKUP_AT") or "03:00").strip()
 BK_MAX = 48 * 1024 * 1024                      # Telegram bot hujjat chegarasi ~50 MB
 
 
-def _db_snapshot() -> bytes:
+def _db_snapshot(check=False) -> bytes:
     import gzip
     import sqlite3
     import tempfile
@@ -7208,6 +7229,8 @@ def _db_snapshot() -> bytes:
         src, dst = sqlite3.connect(SQLITE_PATH), sqlite3.connect(str(p))
         try:
             src.backup(dst)
+            if check and (dst.execute("PRAGMA quick_check").fetchone() or [""])[0] != "ok":
+                raise RuntimeError("baza shikastlangan (quick_check) — eski nusxa ustidan yozilmadi")
         finally:
             dst.close()
             src.close()
@@ -7255,6 +7278,143 @@ async def backup_tick(bot, n: datetime):
             log.info("🗄 zaxira: %s → %s ta", "+".join(kinds), await backup_send(bot, to, kinds))
         except Exception:
             log.exception("🗄 zaxira olinmadi")
+
+
+# ---------------------------- 📡 Zaxira kanali: shaxsiy (yopiq) kanaldagi bitta xabar har soat boshida yangilanadi ----------------------------
+# Ulash: admin botni yopiq kanaliga admin qiladi (yoki kanalga /zaxira yozadi) → bot admin shaxsiy chatiga «Ulash» tugmasini yuboradi.
+# Baza begona kanalga ketib qolmasin: faqat username'siz kanal, unda ADMIN_IDS dan biri admin/egasi bo'lishi va o'zi tasdiqlashi shart.
+# Holat — kv "bk_chan": {"id", "title", "msg", "at", "n"}. Yangi (bo'sh) bazada bu yozuv yo'q — eski yaxshi nusxa ustidan yozilmaydi.
+BKC_RETRY = 600                                # xatodan keyin qayta urinish oralig'i (s)
+_BKC = {"lock": asyncio.Lock(), "fails": 0, "next": 0.0, "err": ""}
+
+
+async def bkc_get() -> dict:
+    return await _kvj("bk_chan", {})
+
+
+async def bkc_owner(bot, cid: int, uid: int) -> bool:
+    try:
+        return (await bot.get_chat_member(cid, uid)).status in ("creator", "administrator")
+    except Exception:
+        return False
+
+
+async def bkc_offer(bot, chat, uids):
+    """Yopiq kanal uchun «Zaxira kanali qilinsinmi?» taklifi — faqat shu kanalda admin bo'lgan bot adminlariga."""
+    if DATABASE_URL.startswith("postgres") or chat.type != ChatType.CHANNEL or chat.username:
+        return
+    if (await bkc_get()).get("id") == chat.id:
+        return
+    for uid in uids:
+        if not is_admin(uid) or not await bkc_owner(bot, chat.id, uid):
+            continue
+        try:
+            cnt = await bot.get_chat_member_count(chat.id)
+        except Exception:
+            cnt = 0
+        await _notify(bot, uid, f"🗄 <b>{esc(chat.title or 'Kanal')}</b> kanali zaxira uchun ulansinmi?\n\n"
+                                "Bot u yerga bazaning to‘liq nusxasini qo‘yadi va har soatda o‘sha faylni yangilab turadi.\n"
+                                f"👥 Kanalda {cnt} kishi. Faylda barcha a’zolarning ma’lumotlari bor — kanalda faqat o‘zingiz bo‘lganingiz ma’qul.",
+                      InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="🗄 Ulash", callback_data=f"bkch:{chat.id}")]]))
+
+
+@router.my_chat_member()
+async def on_bot_member(ev: ChatMemberUpdated, bot: Bot):
+    if ev.new_chat_member.status == "administrator" and is_admin(ev.from_user.id):
+        await bkc_offer(bot, ev.chat, [ev.from_user.id])
+
+
+@router.callback_query(F.data.startswith("bkch:"))
+async def on_bkc_link(cq: CallbackQuery, bot: Bot):
+    uid = cq.from_user.id
+    if not is_admin(uid):
+        return await cq.answer("Faqat admin uchun.", show_alert=True)
+    try:
+        cid = int(cq.data[5:])
+        chat = await bot.get_chat(cid)
+    except Exception:
+        return await cq.answer("Kanal topilmadi — bot kanalda adminmi?", show_alert=True)
+    if chat.type != ChatType.CHANNEL or chat.username or not await bkc_owner(bot, cid, uid):
+        return await cq.answer("Faqat siz admin bo‘lgan yopiq kanalni ulash mumkin.", show_alert=True)
+    await cq.answer("Zaxira yuborilmoqda…")
+    old = await kv_get("bk_chan")
+    if (await bkc_get()).get("id") != cid:
+        await kv_set("bk_chan", json.dumps({"id": cid, "title": chat.title or "Kanal"}, ensure_ascii=False))
+    ok = await bkc_update(bot, "ulash")
+    if not ok:                                 # avvalgi kanal (bo'lsa) ulanganicha qoladi
+        await (kv_set("bk_chan", old) if old else kv_del("bk_chan"))
+    txt = (f"✅ <b>{esc(chat.title or 'Kanal')}</b> ulandi. Zaxira har soat boshida yangilanadi." if ok else
+           f"⚠️ Kanalga yuborib bo‘lmadi: {esc(_BKC['err'])}\nBotga «Post yuborish» va «Xabarlarni tahrirlash» ruxsatini berib, kanalga /zaxira deb yozing.")
+    await _notify(bot, uid, txt)
+
+
+async def bkc_update(bot, why="soatlik") -> bool:
+    """Kanaldagi zaxira xabarini yangilaydi (yo'q bo'lsa — yangisini qo'yadi va qadaydi)."""
+    async with _BKC["lock"]:
+        st = await bkc_get()
+        if not bot or not st.get("id"):
+            return False
+        try:
+            data = await asyncio.to_thread(_db_snapshot, True)
+            if len(data) > BK_MAX:
+                raise RuntimeError(f"nusxa {len(data) // 1048576} MB — Telegram chegarasidan katta")
+            t, n, msg = now(), len(_members), st.get("msg")
+            lost = bool(msg) and n < (st.get("n") or 0) * 0.8     # a'zolar keskin kamaygan: eski nusxa saqlanib qolsin, yangisi alohida
+            enr = await db.fetchrow("SELECT COUNT(*) AS n FROM kurs_enroll")
+            cap = (f"🗄 <b>English kurs — zaxira nusxa</b>\n🕐 Yangilandi: <b>{t.strftime('%d.%m.%Y %H:%M')}</b> (har soatda)\n"
+                   f"👥 {n} a’zo · 🎓 {(enr or {}).get('n') or 0} kursda · 📦 {max(1, len(data) // 1024)} KB\n"
+                   "Tiklash: faylni ochib (gzip), serverdagi kurs.db o‘rniga qo‘yiladi.")
+            f = BufferedInputFile(data, filename=f"kurs_zaxira_{t.strftime('%Y-%m-%d_%H-%M')}.db.gz")
+            edited = False
+            if msg and not lost:
+                try:
+                    await bot.edit_message_media(chat_id=st["id"], message_id=msg, media=InputMediaDocument(media=f, caption=cap), request_timeout=120)
+                    edited = True
+                except TelegramBadRequest as e:
+                    # xabar o'chirilgan — yangisi qo'yiladi; boshqa xatolar (ruxsat va h.k.) yuqoriga
+                    if not re.search(r"message to edit not found|message_id_invalid|message can't be edited", str(e), re.I):
+                        raise
+            if not edited:
+                m = await bot.send_document(st["id"], f, caption=cap, disable_notification=True, request_timeout=120)
+                msg = m.message_id
+            st.update({"msg": msg, "at": t.strftime("%Y-%m-%d %H:%M"), "n": n})
+            await kv_set("bk_chan", json.dumps(st, ensure_ascii=False), quiet=True)
+            _BKC.update(fails=0, next=0.0, err="")
+            log.info("📡 zaxira kanali (%s): %s, %s KB", why, "yangilandi" if edited else "yangi xabar", len(data) // 1024)
+        except Exception as e:
+            _BKC["fails"] += 1
+            _BKC["next"] = time.time() + BKC_RETRY
+            _BKC["err"] = str(e)[:200] or type(e).__name__
+            log.warning("📡 zaxira kanali (%s): %s", why, _BKC["err"])
+            if _BKC["fails"] == 3:
+                for a in ADMIN_IDS:
+                    await _notify(bot, a, f"⚠️ <b>Zaxira kanali yangilanmayapti</b>\n{esc(_BKC['err'])}\nBot kanalda admin ekanini tekshiring.")
+            return False
+        if lost:
+            for a in ADMIN_IDS:
+                await _notify(bot, a, f"⚠️ A’zolar soni keskin kamaydi (hozir {n}). Zaxira kanalidagi eski nusxa saqlab qolindi, yangisi alohida xabar bo‘lib qo‘yildi.")
+        if not edited:
+            try:
+                await bot.pin_chat_message(st["id"], msg, disable_notification=True)
+            except Exception:
+                pass                           # qadash ruxsati bo'lmasa ham zaxira ishlayveradi
+        return True
+
+
+async def bkc_tick(bot, n: datetime):
+    if not bot or os.getenv("NO_TELEGRAM") or time.time() < _BKC["next"]:
+        return
+    st = await bkc_get()
+    if st.get("id") and (st.get("at") or "")[:13] != n.strftime("%Y-%m-%d %H"):
+        await bkc_update(bot)
+
+
+async def bkc_info() -> dict:
+    st = await bkc_get()
+    if not st.get("id"):
+        return {"on": False}
+    link = f"https://t.me/c/{str(st['id'])[4:]}/{st['msg']}" if st.get("msg") and str(st["id"]).startswith("-100") else ""
+    return {"on": True, "title": st.get("title") or "Kanal", "at": st.get("at") or "", "err": _BKC["err"], "link": link}
 
 
 # @@@ KARTA @@@
@@ -7617,6 +7777,10 @@ async def tick(bot: Bot):
         await backup_tick(bot, n)
     except Exception:
         log.exception("Zaxira")
+    try:
+        await bkc_tick(bot, n)
+    except Exception:
+        log.exception("Zaxira kanali")
 
 
 async def loop(bot: Bot):
@@ -7660,12 +7824,12 @@ def build_app() -> web.Application:
                 pass
             elif BASE_URL:
                 await bot.set_webhook(f"{BASE_URL}/webhook", secret_token=SECRET,
-                                      allowed_updates=["message", "callback_query", "channel_post", "edited_channel_post"])
+                                      allowed_updates=["message", "callback_query", "channel_post", "edited_channel_post", "my_chat_member"])
                 await bot.set_chat_menu_button(menu_button=MenuButtonWebApp(text="Kurs", web_app=WebAppInfo(url=f"{BASE_URL}/app")))
             else:
                 await bot.delete_webhook()
                 asyncio.create_task(dp.start_polling(bot, handle_signals=False,
-                                                     allowed_updates=["message", "callback_query", "channel_post", "edited_channel_post"]))
+                                                     allowed_updates=["message", "callback_query", "channel_post", "edited_channel_post", "my_chat_member"]))
         except Exception:
             log.exception("Telegram'ga ulanib bo'lmadi (token yoki internet)")
         log.info("English kurs boti ishga tushdi: @%s (%s foydalanuvchi)", BOT_USERNAME, len(_members))
