@@ -314,7 +314,7 @@ def build():
         elif n % 7 == 0:
             ws = [w for w in pool if n - 7 < seen[w["ar"]] < n]
             ws = rng.sample(ws, min(14, len(ws)))
-            b = vocab({"words": ws}, rng, pool, "Hafta so‘zlari: takrorlash", "review", "review")
+            b = vocab({"words": ws}, rng, [w for w in pool if seen[w["ar"]] <= max(n, 14)], "Hafta so‘zlari: takrorlash", "review", "review")
             bl.append(b)
         if d["read"].strip():
             bl.append({"id": "reading", "kind": "reading", "title": "O‘qish", "min": 8, "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.", "text": re.sub(r"(?m)^[A-Z]: ", "— ", d["read"].strip()),
