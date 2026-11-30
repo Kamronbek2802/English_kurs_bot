@@ -91,7 +91,7 @@ def setup():
         "zai": dict(name="Z.ai", key=_env("ZAI_API_KEY"), base=_env("AI_BASE_ZAI", "https://api.z.ai/api/paas/v4"),
                     models=_models("zai", "glm-4.7-flash"), free=True, shared=False),
         "gemini": dict(name="Gemini", key=_env("GEMINI_API_KEY"), base=_env("AI_BASE_GEMINI", "https://generativelanguage.googleapis.com/v1beta"),
-                       models=_models("gemini", _env("GEMINI_MODEL") or "gemini-3.5-flash,gemini-2.5-flash"), free=True, shared=False),
+                       models=_models("gemini", _env("GEMINI_MODEL") or "gemini-3.8-flash,gemini-3.5-flash"), free=True, shared=False),
     }
     for pid in [x.strip().lower() for x in _env("AI_ORDER", ORDER_DEFAULT).split(",")]:
         if pid in allp and pid not in P and allp[pid]["key"]:
@@ -477,8 +477,17 @@ def status() -> list:
     return out
 
 
+_KLOCK = asyncio.Lock()     # kalit sinovlari navbat bilan (ikki marta bosilsa bir-birini buzmasin)
+
+
 async def try_keys(pid, vals: dict, save) -> dict:
-    """Yangi kalitni sinab ko'radi: ishlasa — save(KEYS) bilan saqlanadi, ishlamasa — eskisi qoladi. vals da bo'sh qiymat — o'chirish."""
+    """Yangi kalitni sinab ko'radi: ishlasa — save(KEYS) bilan saqlanadi, ishlamasa — eskisi qoladi. vals da bo'sh qiymat — o'chirish.
+    Xizmat kalitni qabul qilib, faqat «band» desa (429, 5xx, model yo'q) — kalit to'g'ri, saqlanadi (busy=True)."""
+    async with _KLOCK:
+        return await _try_keys(pid, vals, save)
+
+
+async def _try_keys(pid, vals, save):
     old = dict(KEYS)
     for k, v in vals.items():
         if v:
@@ -495,7 +504,9 @@ async def try_keys(pid, vals: dict, save) -> dict:
     _cool.pop(pid, None)
     for m in P[pid]["models"]:
         _cool.pop(f"{pid}|{m}", None)
-    r = await _one(pid)
+    r = await _one(pid, 20)
+    if not r["ok"] and r.get("auth"):
+        r = {**r, "ok": True, "busy": True}
     if r["ok"]:
         save(dict(KEYS))
     else:
@@ -503,15 +514,18 @@ async def try_keys(pid, vals: dict, save) -> dict:
     return r
 
 
-async def _one(pid):
-    p, err = P[pid], ""
+async def _one(pid, tmo=25):
+    if pid not in P:
+        return {"id": pid, "name": pid, "ok": False, "err": "ulanmagan"}
+    p, err, auth = P[pid], "", False
     async with aiohttp.ClientSession(trust_env=True) as s:
         for m in p["models"]:
             url, h, b = _request(pid, m, "Reply with one word.", [{"role": "user", "content": "Say OK"}], 200, False)
             t0 = time.time()
             try:
-                async with s.post(url, headers=h, json=b, timeout=aiohttp.ClientTimeout(total=25)) as r:
+                async with s.post(url, headers=h, json=b, timeout=aiohttp.ClientTimeout(total=tmo)) as r:
                     raw = await r.text()
+                    auth = auth or ((r.status in (404, 408, 409, 429) or r.status >= 500) and not GEO_RE.search(raw))   # kalit qabul qilindi, faqat band
                     if r.status == 200 and '"error":{' not in raw.replace(" ", "")[:200]:
                         _cool.pop(pid, None)
                         _cool.pop(f"{pid}|{m}", None)
@@ -524,9 +538,14 @@ async def _one(pid):
             err = REASON.get(c[1], c[1]) if c else "so‘rov qabul qilinmadi"
             if c and c[1] in ("kalit", "pul", "hudud"):
                 break                                    # kalit butun xizmatga yaramaydi — boshqa modelni sinash shart emas
-    return {"id": pid, "name": p["name"], "ok": False, "err": err}
+    return {"id": pid, "name": p["name"], "ok": False, "err": err, "auth": auth}
 
 
 async def test() -> list:
     """Har xizmatga bittadan qisqa so'rov (chetga olingan bo'lsa ham) — kalit ishlayaptimi."""
-    return list(await asyncio.gather(*(_one(x) for x in list(P))))
+    async def one(pid):                 # ilova 2 daqiqa kutadi — har xizmatga ko'pi bilan 90 s
+        try:
+            return await asyncio.wait_for(_one(pid, 15), 90)
+        except asyncio.TimeoutError:
+            return {"id": pid, "name": P[pid]["name"] if pid in P else pid, "ok": False, "err": "javob bermadi"}
+    return list(await asyncio.gather(*(one(x) for x in list(P))))

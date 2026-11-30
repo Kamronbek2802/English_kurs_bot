@@ -1257,7 +1257,7 @@ async function bFlush(){
 }
 async function rawFetch(path, body, opt){
   /* SI ishlaydigan so'rovlar (ustoz, Writing/Speaking tekshiruvi, mock) 30–60 soniya olishi mumkin — ular uchun 2 daqiqa kutamiz */
-  const slow = body && (/^\/fapi\/kurs\/(ask|mock|speak)/.test(path) || path === "/fapi/bquiz/gen" || (path === "/fapi/kurs/answer" && body.ai));
+  const slow = body && (/^\/fapi\/kurs\/(ask|mock|speak)/.test(path) || path === "/fapi/bquiz/gen" || (path === "/fapi/kurs/answer" && body.ai) || (path === "/fapi/manage" && (body.ai_key || body.ai_test)));
   const ac = new AbortController(), tm = setTimeout(() => ac.abort(), (opt && opt.timeout) || (slow ? 120000 : 15000));
   try {
     const r = !body && !opt && path.startsWith("/fapi/") && !DEMO ? await batchGet(path)
@@ -5342,8 +5342,8 @@ function openAiKey(k, post, done){
   $("#akGo").onclick = () => { if (tg && tg.openLink && !DEMO) tg.openLink(k.url); else window.open(k.url, "_blank"); };
   $("#akSave").onclick = async () => { const vals = {}; el.querySelectorAll("[data-akf]").forEach(i => vals[i.dataset.akf] = i.value.trim());
     if (Object.values(vals).some(v => !v)) return toast("Kalitni qo‘ying");
-    const b = $("#akSave"); b.disabled = true; b.textContent = "⏳ Sinab ko‘rilmoqda…";
-    try { const r = await post({ ai_key:k.id, vals }); closeSheet(); toast(`✅ ${k.name} ulandi · ${(r.test.ms / 1000).toFixed(1)} s`); done(r); }
+    const b = $("#akSave"); if (b.disabled) return; b.disabled = true; b.textContent = "⏳ Sinab ko‘rilmoqda… (1 daqiqagacha)";
+    try { const r = await post({ ai_key:k.id, vals }); closeSheet(); toast(r.test.busy ? `✅ ${k.name} kaliti to‘g‘ri, ulandi — xizmat hozir band, birozdan keyin javob beradi` : `✅ ${k.name} ulandi · ${(r.test.ms / 1000).toFixed(1)} s`); done(r); }
     catch(e){ b.disabled = false; b.textContent = "🔌 Sinab ko‘rib saqlash"; } };
 }
 const aiBoxHtml = (a, test) => aiKeysHtml(a) + (!a.list.length ? `<div class="empty"><b>Hali hech qaysi xizmat ulanmagan</b>Yuqoridan bittasini ulang — Groq yoki OpenRouter tekin va karta so‘ramaydi. Shundan keyin SI ustoz o‘zi yoqiladi.</div>`
@@ -5351,7 +5351,7 @@ const aiBoxHtml = (a, test) => aiKeysHtml(a) + (!a.list.length ? `<div class="em
   + a.list.map((p, i) => { const t = (test || []).find(x => x.id === p.id), free = p.models.some(m => !m.why);
     return `<div class="card" style="padding:10px 12px;margin-bottom:8px"><div style="display:flex;justify-content:space-between;gap:8px"><b>${i + 1}. ${esc(p.name)}${p.free ? "" : " · pullik"}</b><span>${free ? "🟢 tayyor" : "⏳ kutilmoqda"}</span></div>
       ${p.models.map(m => `<div class="rowx" style="font-size:13px"><span style="overflow-wrap:anywhere">${esc(m.m)}${m.why ? `<br><small style="color:var(--bad)">${esc(m.why)} · ${m.min > 90 ? `${Math.round(m.min / 60)} soatdan` : `${m.min} daqiqadan`} keyin</small>` : ""}</span><small class="muted" style="white-space:nowrap">✓ ${m.ok}${m.err ? ` · ✕ ${m.err}` : ""}${m.tok ? ` · ${nf(m.tok)} token` : ""}</small></div>`).join("")}
-      ${t ? `<p class="note" style="margin:6px 0 0;color:${t.ok ? "var(--ok-ink)" : "var(--bad)"}">${t.ok ? `✓ ishlayapti · ${(t.ms / 1000).toFixed(1)} s` : `✕ ${esc(t.err)}`}</p>` : ""}</div>`; }).join("")
+      ${t ? `<p class="note" style="margin:6px 0 0;color:${t.ok ? "var(--ok-ink)" : "var(--bad)"}">${t.ok ? (t.busy ? "✓ kalit to‘g‘ri · xizmat hozir band" : `✓ ishlayapti · ${(t.ms / 1000).toFixed(1)} s`) : `✕ ${esc(t.err)}`}</p>` : ""}</div>`; }).join("")
   + `<button class="btn" id="aiTest" style="width:100%">🔌 Hammasini tekshirish</button><p class="note" style="margin-top:6px">Har xizmatga bittadan qisqa so‘rov yuboriladi. Sonlar — bugungi.</p>`);
 /* 📊 Panel (admin rejimi; har mazmun — alohida bo‘lim, bitta tugma): statistika, e’lon, yangi a’zo xabari; admin uchun — video/audio va tanga sozlamalari */
 async function renderPanel(){
