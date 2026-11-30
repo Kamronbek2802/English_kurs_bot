@@ -1,8 +1,8 @@
 """🤖 SI xizmatlari navbati: birining limiti tugasa yoki ishlamasa — keyingisi javob beradi.
 
 Kalitlar .env da (bo'lmagani o'tkazib yuboriladi, hech biri bo'lmasa SI o'chiq turadi):
-  ANTHROPIC_API_KEY · GROQ_API_KEY · CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID · OPENROUTER_API_KEY · GEMINI_API_KEY
-Ixtiyoriy: AI_ORDER=anthropic,groq,cloudflare,openrouter,gemini  va  <NOM>_MODELS=model1,model2 (model eskirsa, shu yerda almashtiriladi).
+  ANTHROPIC_API_KEY · GROQ_API_KEY · CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID · OPENROUTER_API_KEY · ZAI_API_KEY · GEMINI_API_KEY
+Ixtiyoriy: AI_ORDER=anthropic,groq,cloudflare,openrouter,zai,gemini  va  <NOM>_MODELS=model1,model2 (model eskirsa, shu yerda almashtiriladi).
 Limit xizmat + model juftligi («slot») bo'yicha hisoblanadi; Cloudflare va OpenRouter'da kunlik limit butun hisobniki.
 """
 import asyncio
@@ -33,7 +33,7 @@ def _models(pid, default):
     return [x.strip() for x in _env(f"{pid.upper()}_MODELS", default).split(",") if x.strip()]
 
 
-ORDER_DEFAULT = "anthropic,groq,cloudflare,openrouter,gemini"
+ORDER_DEFAULT = "anthropic,groq,cloudflare,openrouter,zai,gemini"
 P: dict = {}            # id -> {name, base, key, models, free, shared}
 _cool: dict = {}        # slot yoki xizmat -> (qachongacha epoch, sabab)
 USE: dict = {}          # slot -> {"ok", "err", "tok"} — bugungi hisob (kurs_bot kv'da saqlaydi)
@@ -56,9 +56,11 @@ def setup():
                      models=_models("groq", "openai/gpt-oss-120b,qwen/qwen3.8-27b"), free=True, shared=False),
         "cloudflare": dict(name="Cloudflare", key=_env("CLOUDFLARE_API_TOKEN") if acc else "",
                            base=_env("AI_BASE_CLOUDFLARE", f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/v1"),
-                           models=_models("cloudflare", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"), free=True, shared=True),
+                           models=_models("cloudflare", "@cf/openai/gpt-oss-120b,@cf/google/gemma-4-26b-a4b-it,@cf/zai-org/glm-4.7-flash,@cf/mistralai/mistral-small-3.1-24b-instruct"), free=True, shared=True),
         "openrouter": dict(name="OpenRouter", key=_env("OPENROUTER_API_KEY"), base=_env("AI_BASE_OPENROUTER", "https://openrouter.ai/api/v1"),
-                           models=_models("openrouter", "baidu/ernie-5.5-flash-preview:free,nvidia/nemotron-3-ultra-550b-a55b:free,google/gemma-4-31b-it:free,openrouter/free"), free=True, shared=True),
+                           models=_models("openrouter", "baidu/ernie-5.5-flash-preview:free,particle-ai/particle-1:free,nvidia/nemotron-3-ultra-550b-a55b:free,google/gemma-4-31b-it:free,openrouter/free"), free=True, shared=True),
+        "zai": dict(name="Z.ai", key=_env("ZAI_API_KEY"), base=_env("AI_BASE_ZAI", "https://api.z.ai/api/paas/v4"),
+                    models=_models("zai", "glm-4.7-flash"), free=True, shared=False),
         "gemini": dict(name="Gemini", key=_env("GEMINI_API_KEY"), base=_env("AI_BASE_GEMINI", "https://generativelanguage.googleapis.com/v1beta"),
                        models=_models("gemini", _env("GEMINI_MODEL") or "gemini-3.5-flash,gemini-2.5-flash"), free=True, shared=False),
     }
@@ -134,9 +136,52 @@ def _fail(pid, model, status, headers, text):
     return _set_cool(slot, 60, "aloqa")
 
 
-def _slots():
-    """Hozir ishlatsa bo'ladiganlar — tartib bilan."""
-    return [(pid, m) for pid, p in P.items() for m in p["models"] if not _blocked(pid, f"{pid}|{m}")]
+def _slots(prefer=None):
+    """Hozir ishlatsa bo'ladiganlar — tartib bilan; tanlangan AI (prefer) birinchi, qolganlari zaxira."""
+    s = [(pid, m) for pid, p in P.items() for m in p["models"] if not _blocked(pid, f"{pid}|{m}")]
+    return sorted(s, key=lambda x: mkey(x[1]) != prefer) if prefer else s
+
+
+# ---------------------------- 🤖 Ustozda AI tanlash: bitta model bir nechta xizmatda bo'lsa — bitta tanlov ----------------------------
+KNOWN = {  # kalit -> (nomi, kimniki, belgi, izoh)
+    "gpt-oss-120b": ("GPT-OSS 120B", "OpenAI", "🟢", "Tez, o‘zbekcha tushuntirishi yaxshi"),
+    "ernie-5.5-flash-preview": ("ERNIE 5.5", "Baidu", "🔵", "Qisqa va aniq javob"),
+    "particle-1": ("Particle 1", "Particle AI", "🟣", "Tez va qisqa"),
+    "nemotron-3-ultra-550b-a55b": ("Nemotron 3 Ultra", "NVIDIA", "🟩", "Batafsil, lekin sekin — 30 soniyagacha"),
+    "qwen3.8-27b": ("Qwen 3.8", "Alibaba", "🟠", "Juda tez, o‘zbekchasi o‘rtacha"),
+    "gemma-4-31b-it": ("Gemma 4", "Google", "🔷", "Tez-tez band bo‘ladi"),
+    "gemma-4-26b-a4b-it": ("Gemma 4 Mini", "Google", "🔹", "Yengil model"),
+    "glm-4.7-flash": ("GLM 4.7 Flash", "Z.ai", "⚫", "Yengil model"),
+    "mistral-small-3.1-24b-instruct": ("Mistral Small", "Mistral AI", "🟧", "Yengil model"),
+}
+
+
+def mkey(model) -> str:
+    return re.sub(r":free$", "", model.split("/")[-1])
+
+
+def label(model) -> str:
+    k = mkey(model)
+    if k in KNOWN:
+        return KNOWN[k][0]
+    return "Boshqa tekin AI" if k == "free" else re.sub(r"\b[a-z]", lambda m: m.group(0).upper(), k.replace("-", " "))
+
+
+def choices() -> list:
+    """Ustoz sahifasidagi AI ro'yxati: hozir tayyormi yoki necha daqiqadan keyin."""
+    t, out, lefts = time.time(), {}, {}
+    for pid, p in P.items():
+        for m in p["models"]:
+            k = mkey(m)
+            if k == "free":                                  # openrouter/free — tasodifiy model, faqat zaxira
+                continue
+            nm, by, icon, note = KNOWN.get(k) or (label(m), p["name"], "🤖", "")
+            out.setdefault(k, {"id": k, "name": nm, "by": by, "icon": icon, "note": note})
+            lefts.setdefault(k, []).append(max((_cool[x][0] - t for x in (pid, f"{pid}|{m}") if x in _cool), default=0))
+    for k, o in out.items():
+        lf = min(lefts[k])
+        o["ok"], o["min"] = lf <= 0, max(1, round(lf / 60)) if lf > 0 else 0
+    return list(out.values())
 
 
 def _none_error():
@@ -165,9 +210,15 @@ def _request(pid, model, system, messages, max_tokens, stream):
         b["max_tokens"] = max_tokens + 800           # fikrlash ham shu hisobdan ketadi
         if pid == "groq":
             b["reasoning_effort"] = "low"
+    elif pid == "openrouter":
+        b["max_tokens"] = max_tokens + 1200          # fikrlaydigan modellar javobni kesib qo'ymasin
+        b["reasoning"] = {"effort": "low"}
+    elif pid == "zai":
+        b["thinking"] = {"type": "disabled"}
     if stream:
         b["stream"] = True
-        b["stream_options"] = {"include_usage": True}
+        if pid != "zai":
+            b["stream_options"] = {"include_usage": True}
     return p["base"] + ("/openai" if pid == "gemini" else "") + "/chat/completions", {"Authorization": "Bearer " + p["key"]}, b
 
 
@@ -228,9 +279,9 @@ async def complete(system, messages, max_tokens=1500, check=None):
     raise _none_error()
 
 
-async def stream(system, messages, max_tokens=1200, usage=None):
+async def stream(system, messages, max_tokens=1200, usage=None, prefer=None):
     """Javobni bo'lak-bo'lak beradi. Birinchi so'z chiqquncha xizmat almashadi; matn boshlangach — almashtirib bo'lmaydi."""
-    slots, t0 = _slots(), time.time()
+    slots, t0 = _slots(prefer), time.time()
     if not slots:
         raise _none_error()
     async with aiohttp.ClientSession(trust_env=True) as s:
@@ -312,6 +363,7 @@ async def stream(system, messages, max_tokens=1200, usage=None):
             tok = tok or _est(system, messages, out)
             _count(f"{pid}|{model}", True, tok)
             if usage is not None:
+                usage["who"], usage["key"] = label(model), mkey(model)
                 usage["tok"] = usage.get("tok", 0) + tok
             return
     raise _none_error()

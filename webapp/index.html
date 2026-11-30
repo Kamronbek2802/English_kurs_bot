@@ -527,7 +527,7 @@ html.fs .mbar{top:calc(var(--tg-content-safe-area-inset-top,0px) + var(--tg-safe
 .kdr{display:flex;align-items:center;gap:10px;padding:9px 0;font-size:14.5px}.kdr+.kdr{border-top:1px solid var(--line)}.kdr span{flex:1}.kdr em{font-style:normal}.kdr.w b{color:var(--ok-ink)}
 .kdt{font:600 18px/1 var(--display);background:var(--both-soft);color:var(--both-ink);border-radius:10px;padding:4px 10px;font-variant-numeric:tabular-nums}
 .kopts button.right{background:var(--ok-soft);border-color:var(--ok);color:var(--ok-ink)}.kopts button.wrong{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
-.kuh{display:flex;align-items:center;gap:10px;padding:12px 0 10px;position:sticky;top:var(--topoff);background:var(--paper);z-index:3}.kuh img{width:42px;height:42px;border-radius:50%;object-fit:cover}.kuh b{font:600 20px/1.1 var(--display);display:block}.kuh small{font-size:12px;color:var(--ink-2)}
+.kuh{display:flex;align-items:center;gap:10px;padding:12px 0 10px;position:sticky;top:var(--topoff);background:var(--paper);z-index:3}.kuh img{width:42px;height:42px;border-radius:50%;object-fit:cover}.kuh b{font:600 20px/1.1 var(--display);display:block}.kuh small{font-size:12px;color:var(--ink-2)}.kaib{flex:none;display:inline-flex;align-items:center;gap:5px;max-width:140px;padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:var(--sheet);color:var(--ink);font:inherit;font-size:12.5px;font-weight:600;cursor:pointer}.kaib span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.kai{display:flex;align-items:center;gap:11px;width:100%;text-align:left;padding:10px 12px;margin-bottom:8px;border:2px solid var(--line);border-radius:14px;background:var(--sheet);color:var(--ink);font:inherit;cursor:pointer}.kai[aria-pressed="true"]{border-color:var(--me)}.kai i{font-style:normal;font-size:20px}.kai div{flex:1;min-width:0}.kai b{font-size:15px}.kai small{display:block;font-size:12px;color:var(--ink-2)}.kai em{font-style:normal;font-size:11.5px;white-space:nowrap;text-align:right;color:var(--ink-2)}
 .kchat.kpage{max-height:none;overflow:visible;padding:4px 0 10px;min-height:40vh}
 html:has(.kpage){overflow-anchor:none}.kolder{align-self:center;flex:none;background:var(--sheet);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;color:var(--ink-2)}.kolder:disabled{opacity:.6}
 .kchips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}.kchips button{flex:none;background:var(--sheet);border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;white-space:nowrap}
@@ -2152,6 +2152,19 @@ function uchMerge(A){
   UCH.kc = S.kc; UCH.sig = uchSig();
 }
 let uchIo = null;
+/* 🤖 Qaysi AI javob bersin — tanlov shu qurilmada saqlanadi; bandi bo'lsa server keyingisiga o'tkazadi */
+const aiPick = () => { const p = ls.get("kurs_ai"); return p && p.id && p.name ? p : { id:"", name:"Avto" }; };
+function aiPaint(){ const s = document.querySelector("#kAi span"); if (s) s.textContent = aiPick().name; }
+async function openAiPick(){
+  let L; try { L = (await rawJ("/fapi/kurs/ask", { c:S.kc, ais:true }, { timeout:15000 })).ais || []; } catch(e){ return toast(e.message); }
+  const p = aiPick(); if (p.id && L.length && !L.some(x => x.id === p.id)) { ls.set("kurs_ai", null); aiPaint(); }      // o‘chirilgan model
+  const cur = aiPick().id, row = (id, ic, nm, by, note, st) => `<button class="kai" data-ai="${esc(id)}" aria-pressed="${cur === id}"><i>${ic}</i><div><b>${esc(nm)}</b>${by ? ` <span class="muted" style="font-size:12px">${esc(by)}</span>` : ""}${note ? `<small>${esc(note)}</small>` : ""}</div><em>${st}${cur === id ? `${st ? "<br>" : ""}✓ tanlangan` : ""}</em></button>`;
+  const el = sheet(`<h3><span>🤖 AI tanlash · ${L.length} ta</span><button data-close aria-label="Yopish">✕</button></h3>
+    ${row("", "✨", "Avto", "", "Eng yaxshisi birinchi, band bo‘lsa — keyingisi (tavsiya)", "")}
+    ${L.map(x => row(x.id, x.icon, x.name, x.by, x.note, x.ok ? "🟢 tayyor" : `⏳ ${x.min > 90 ? `${Math.round(x.min / 60)} soat` : `${x.min} daqiqa`}`)).join("")}
+    <p class="note" style="margin:4px 2px 0">Tanlangan AI band bo‘lsa, boshqasi javob beradi va sizga aytiladi. Kunlik savollar soni hamma AI uchun umumiy.</p>`, { full:false });
+  el.querySelectorAll("[data-ai]").forEach(b => b.onclick = () => { const x = L.find(y => y.id === b.dataset.ai); ls.set("kurs_ai", x ? { id:x.id, name:x.name } : null); haptic(); closeSheet(); aiPaint(); toast(`🤖 ${aiPick().name} tanlandi`); });
+}
 function uchBind(){
   const b = $("#kOld"); if (uchIo) { uchIo.disconnect(); uchIo = null; } if (!b) return;
   b.onclick = uchOlder;
@@ -2188,13 +2201,14 @@ async function renderKursUstoz(d){
   }
   UCH.kc = null; uchMerge(A);
   $("#app").innerHTML = `<div class="kuh"><button class="ico" id="kvBack" aria-label="Orqaga">‹</button><img src="${USTOZ_IMG}" alt=""><div style="flex:1"><b>Ustoz</b><small>${d.ai ? "IELTS bo‘yicha savol, Writing tekshiruvi, mini mashqlar" : S.aiw === "age" ? "SI 18 yoshdan ochiladi" : "tez orada ishga tushadi"}</small></div>
+      <button class="kaib" id="kAi" aria-label="AI tanlash">🤖<span>${esc(aiPick().name)}</span>▾</button>
       <button class="ico" id="kClr" aria-label="Suhbatni tozalash"${A.items.length ? "" : ` style="display:none"`}>🧹</button></div>
     <div class="kchat kpage" id="kCh">${uchHtml()}</div>
     <div class="kchips">${["Iltimos, Ustoz, mini mashq bering!", "Ustoz, bugungi grammatikani tushuntirib bera olasizmi?", "Ustoz, inshoimni tekshirib bering, iltimos:", "Ustoz, keyingi qadamim qanday bo‘lishi kerak?"].map(q => `<button data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>
     <div class="kcomp"><textarea id="kQx" rows="1" maxlength="1500" placeholder="Savol yozing…"></textarea><button id="kQs" aria-label="Yuborish">➤</button></div>
     ${A.free ? `<p class="note" style="margin:6px 2px 0">ℹ️ Javobni tekin SI xizmatlari beradi, matndan o‘qitishda foydalanishi mumkin — shaxsiy ma’lumot yozmang. Xato javob ham bo‘lishi mumkin.</p>` : ""}
     <p class="note" style="margin:6px 2px 0" id="kLeft">Bugun yana ${A.left} ta savol · 🪙 mini mashqlarni to‘g‘ri yeching</p>`;
-  kBackBind();
+  kBackBind(); $("#kAi").onclick = () => { haptic(); openAiPick(); };
   const ch = $("#kCh"), tx = $("#kQx"); let auto = null; window.scrollTo(0, document.body.scrollHeight); uchBind();
   tx.oninput = () => { tx.style.height = "auto"; tx.style.height = Math.min(160, tx.scrollHeight) + "px"; };
   document.querySelectorAll("[data-q]").forEach(b => b.onclick = () => { tx.value = b.dataset.q + (b.dataset.q.endsWith(":") ? "\n" : ""); tx.focus(); tx.oninput(); if (!b.dataset.q.endsWith(":")) $("#kQs").click(); });
@@ -2205,7 +2219,7 @@ async function renderKursUstoz(d){
     ch.insertAdjacentHTML("beforeend", kMsg("user", q) + `<div class="kmsg a ktyping" id="kTy"><i></i><i></i><i></i></div>`); tx.value = ""; tx.oninput();
     window.scrollTo(0, document.body.scrollHeight);
     const sb = $("#kQs"); sb.disabled = true; ch.dataset.busy = "1"; const ext = auto; auto = null;
-    try { const r = await kAskStream(q, $("#kTy"), document.scrollingElement, ext); const t = $("#kTy"); if (t) t.removeAttribute("id"); const lf = $("#kLeft"); if (lf) lf.textContent = `Bugun yana ${r.left} ta savol · 🪙 mini mashqlarni to‘g‘ri yeching`; if (r.coins && r.coins.got) coinToast(r.coins); MEM.clear(); ls.set("oila_lw", Date.now()); const c1 = $("#kClr"); if (c1) c1.style.display = ""; }
+    try { const pk = aiPick(), r = await kAskStream(q, $("#kTy"), document.scrollingElement, { ...(ext || {}), ai:pk.id }); if (r.who) { const sm = document.querySelector(".kuh small"); if (sm) sm.textContent = `Javob berdi: ${r.who}`; if (pk.id && r.who_id !== pk.id) toast(`${pk.name} hozir band — ${r.who} javob berdi`); } const t = $("#kTy"); if (t) t.removeAttribute("id"); const lf = $("#kLeft"); if (lf) lf.textContent = `Bugun yana ${r.left} ta savol · 🪙 mini mashqlarni to‘g‘ri yeching`; if (r.coins && r.coins.got) coinToast(r.coins); MEM.clear(); ls.set("oila_lw", Date.now()); const c1 = $("#kClr"); if (c1) c1.style.display = ""; }
     catch(e){ const t = $("#kTy"); if (t) t.remove(); toast(e.message); }
     finally { sb.disabled = false; delete ch.dataset.busy; }
   };

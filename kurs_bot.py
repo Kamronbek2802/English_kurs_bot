@@ -1025,7 +1025,7 @@ async def _notify(bot: Bot, uid: int, text: str, kb=None):
 # Darslar kodda emas — kurs/<kalit>/ papkasidagi JSON fayllarda: plan.json (to'liq reja) va w01.json, w02.json ... (kunlik darslar).
 # Keyingi oy darslari tayyor bo'lsa — shu papkaga yangi fayl qo'shiladi, kod o'zgarmaydi.
 KURS_DIR = Path(__file__).parent / "kurs"
-AI.setup()               # 🤖 SI xizmatlari navbati (ai_xizmat.py): Claude → Groq → Cloudflare → OpenRouter → Gemini, kaliti borlari
+AI.setup()               # 🤖 SI xizmatlari navbati (ai_xizmat.py): Claude → Groq → Cloudflare → OpenRouter → Z.ai → Gemini, kaliti borlari
 KURS_AI_DAY = int(os.getenv("KURS_AI_DAY") or (2 if AI.free_only() else 8))          # kuniga Writing/Speaking tekshiruvi (har kishiga)
 KURS_ASK_DAY = int(os.getenv("KURS_ASK_DAY") or (5 if AI.free_only() else 20))        # kuniga ustozga savol; tekin limitlar hammaga umumiy — shuning uchun kam
 SRS_STEPS = (1, 2, 4, 7, 15, 30)      # so'z takrorlash oraliqlari (kun)
@@ -2409,6 +2409,8 @@ async def f_kurs_ask(request, body):
                               + (" AND id<?" if bf > 0 else "") + " ORDER BY id DESC LIMIT 31", uid, key, *([bf] if bf > 0 else []))
         items = [{**r, "text": tutor_clean(r["text"])} for r in reversed(rows[:30])]          # 31-qator — yuqorida yana bormi
         return {"items": items, "more": len(rows) > 30, "left": max(0, KURS_ASK_DAY + await ask_extra(uid, key) - await kurs_ai_used(uid, "user")), "ai": ai_for(uid), "free": AI.has_free()}
+    if body.get("ais"):                # 🤖 AI ro'yxati — holati har safar yangi (GET keshlanadi)
+        return {"ais": AI.choices()}
     if body.get("clear"):
         await db.execute("DELETE FROM kurs_chat WHERE user_id=? AND course=? AND role IN ('user', 'assistant')", uid, key)
         return {"ok": True}
@@ -2534,6 +2536,7 @@ async def f_kurs_ask_stream(request):
         await ask_check(uid, key, q)
         sysm, msgs, last_a = await ask_prepare(uid, key, c, enr, q, body.get("lg"))
         mx = 1600 if body.get("lg") else 1200
+        pick = str(body.get("ai") or "")[:60] or None          # tanlangan AI; band bo'lsa — navbatdagisi
     except FamError as e:
         return web.json_response({"error": str(e)}, status=getattr(e, "status", 400))
     except Exception:
@@ -2544,7 +2547,7 @@ async def f_kurs_ask_stream(request):
     full, sent, usage = "", 0, {}
     try:
         await ai_day()
-        async for ch in AI.stream(sysm, msgs, mx, usage):
+        async for ch in AI.stream(sysm, msgs, mx, usage, pick):
             full += ch
             vis = full.split("[[")[0]                     # texnik belgilar ([[EX]], [[SCORE]]) ko'rsatilmaydi
             if vis.endswith("["):
@@ -2556,7 +2559,7 @@ async def f_kurs_ask_stream(request):
             raise FamError("SI bo‘sh javob qaytardi — qayta urinib ko‘ring.", 502)
         res = await ask_finish(uid, key, c, q, full, usage.get("tok", 0), last_a)
         db.ver += 1                               # GET keshlari yangilansin
-        await resp.write((json.dumps({"done": True, **res}, ensure_ascii=False) + "\n").encode())
+        await resp.write((json.dumps({"done": True, "who": usage.get("who"), "who_id": usage.get("key"), **res}, ensure_ascii=False) + "\n").encode())
     except (FamError, AI.AIError) as e:
         await resp.write((json.dumps({"error": str(e)}, ensure_ascii=False) + "\n").encode())
     except Exception as e:
