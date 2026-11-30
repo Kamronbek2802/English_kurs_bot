@@ -1025,6 +1025,23 @@ async def _notify(bot: Bot, uid: int, text: str, kb=None):
 # Darslar kodda emas — kurs/<kalit>/ papkasidagi JSON fayllarda: plan.json (to'liq reja) va w01.json, w02.json ... (kunlik darslar).
 # Keyingi oy darslari tayyor bo'lsa — shu papkaga yangi fayl qo'shiladi, kod o'zgarmaydi.
 KURS_DIR = Path(__file__).parent / "kurs"
+AI_KEYS_FILE = Path(os.getenv("AI_KEYS_FILE") or Path(__file__).with_name("ai_keys.json"))   # 🔑 ilovadan kiritilgan kalitlar (git va zaxiraga kirmaydi)
+try:
+    AI.KEYS.update({k: str(v) for k, v in json.loads(AI_KEYS_FILE.read_text(encoding="utf-8")).items() if v})
+except (OSError, ValueError, AttributeError):
+    pass
+
+
+def ai_keys_save(d: dict):
+    tmp = AI_KEYS_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(d, ensure_ascii=False, indent=1), encoding="utf-8")
+    try:
+        os.chmod(tmp, 0o600)
+    except OSError:
+        pass
+    os.replace(tmp, AI_KEYS_FILE)
+
+
 AI.setup()               # 🤖 SI xizmatlari navbati (ai_xizmat.py): Claude → Groq → Cloudflare → OpenRouter → Z.ai → Gemini, kaliti borlari
 KURS_AI_DAY = int(os.getenv("KURS_AI_DAY") or (2 if AI.free_only() else 8))          # kuniga Writing/Speaking tekshiruvi (har kishiga)
 KURS_ASK_DAY = int(os.getenv("KURS_ASK_DAY") or (5 if AI.free_only() else 20))        # kuniga ustozga savol; tekin limitlar hammaga umumiy — shuning uchun kam
@@ -2205,7 +2222,7 @@ async def claude_call(system: str, messages: list, max_tokens=1500, check=None) 
 
 
 def ai_info() -> dict:
-    return {"list": AI.status(), "voice": AI.voice_on(), "ask": KURS_ASK_DAY, "check": KURS_AI_DAY}
+    return {"list": AI.status(), "voice": AI.voice_on(), "ask": KURS_ASK_DAY, "check": KURS_AI_DAY, "keys": AI.keys_info()}
 
 
 def fb_ok(txt) -> bool:
@@ -3931,6 +3948,25 @@ async def f_manage(request, body):
             (_AIOFF.add if body.get("ai_off") else _AIOFF.discard)(t)
             await kv_set("ai_off", json.dumps(sorted(_AIOFF)))
             return {"ok": True}
+        if body.get("ai_key"):                      # 🔑 {ai_key: xizmat, vals: {NOM: kalit}} — sinab, ishlasa saqlanadi; {ai_key, del: true} — ilovadagini o'chirish
+            if not is_admin(uid) or request["mode"] != "admin":
+                raise FamError("SI kalitlarini faqat admin (Admin rejimida) ulaydi.", 403)
+            pid = str(body["ai_key"])
+            if pid not in AI.CONNECT:
+                raise FamError("Bunday xizmat yo‘q.")
+            ks = AI.CONNECT[pid][1]
+            vals = {k: "" for k in ks} if body.get("del") else {k: re.sub(r"\s+", "", str((body.get("vals") or {}).get(k) or ""))[:400] for k in ks}
+            if not body.get("del") and not all(vals.values()):
+                raise FamError("Hamma maydonni to‘ldiring.")
+            try:
+                r = await AI.try_keys(pid, vals, ai_keys_save)
+            except OSError:
+                raise FamError("Kalitni serverga yozib bo‘lmadi.", 500)
+            if not r["ok"]:
+                raise FamError(f"Kalit ishlamadi: {r.get('err') or 'xato'}. Eskisi o‘zgarmadi.")
+            db.ver += 1                               # ilovadagi «SI yoqilgan» belgilari va Panel keshi yangilansin
+            log.info("🔑 SI kaliti %s: %s (admin %s)", "o‘chirildi" if body.get("del") else "ulandi", pid, uid)
+            return {"ok": True, "test": r, "ai": ai_info()}
         if body.get("ai_test"):
             if not is_admin(uid):
                 raise FamError("SI xizmatlarini faqat admin tekshiradi.", 403)

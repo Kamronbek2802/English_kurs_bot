@@ -5327,13 +5327,32 @@ async function ankBox(adm){
     try { await api("/fapi/anketa", { reset:+b.dataset.anr }); MEM.clear(); toast("🔄 Keyingi kirishda qayta so‘raladi"); ankBox(adm); } catch(e){ toast(e.message); } });
 }
 /* 🧠 SI xizmatlari holati (faqat admin): navbat tartibi, bugungi sarf, kim chetda va qachon qaytadi */
-const aiBoxHtml = (a, test) => !a.list.length ? `<div class="empty"><b>Hali kalit ulanmagan</b>Serverdagi .env fayliga GROQ_API_KEY, CLOUDFLARE_API_TOKEN va CLOUDFLARE_ACCOUNT_ID, OPENROUTER_API_KEY yoki GEMINI_API_KEY qo‘yilsa, SI ustoz o‘zi yoqiladi.</div>`
+/* 🔑 Xizmatni ilovaning o‘zidan ulash: kalit olinadigan sahifa, kiritish, server sinab ko‘rib saqlaydi */
+const aiKeysHtml = a => `<div class="card" style="padding:10px 12px;margin-bottom:10px"><b>🔑 Xizmatlarni ulash</b><p class="note" style="margin:2px 0 6px">Kalitni shu yerga qo‘ysangiz, server avval sinab ko‘radi, ishlasa — darhol ulanadi. Kalit faqat serverda saqlanadi, bu yerda oxirgi 4 belgisi ko‘rinadi.</p>
+  ${(a.keys || []).map(k => `<div class="rowx" style="gap:8px;align-items:center"><span style="flex:1;min-width:0"><b style="font-size:14px">${esc(k.name)}</b><br><small class="muted">${k.src ? `✅ ulangan ${esc(k.mask)} · ${k.src === "app" ? "ilovadan" : "server .env da"}` : esc(k.note)}</small></span>
+    <button class="btn ${k.src ? "ghost " : ""}sm" data-aik="${k.id}">${k.src ? "Almashtirish" : "＋ Ulash"}</button>${k.src === "app" ? `<button class="btn ghost sm" data-aid="${k.id}" aria-label="O‘chirish" style="color:var(--bad)">✕</button>` : ""}</div>`).join("")}</div>`;
+function openAiKey(k, post, done){
+  const el = sheet(`<h3><span>🔑 ${esc(k.name)}</span><button data-close aria-label="Yopish">✕</button></h3>
+    <p class="note" style="margin:0 0 8px">${esc(k.note)}</p>
+    <div class="card" style="padding:10px 12px"><b>1.</b> Kalit olish sahifasini oching, ro‘yxatdan o‘ting va yangi kalit (API key) yarating.<br><button class="btn ghost sm" id="akGo" style="margin-top:6px">🌐 ${esc(k.url.replace(/^https:\/\//, "").split("/")[0])} ↗</button></div>
+    <div class="card" style="padding:10px 12px"><b>2.</b> Kalitni nusxalab, shu yerga qo‘ying:
+      ${k.fields.map(f => `<label style="display:block;margin-top:8px"><small class="muted">${f === "CLOUDFLARE_ACCOUNT_ID" ? "Account ID" : f === "CLOUDFLARE_API_TOKEN" ? "API token" : "API kalit"}</small><input data-akf="${f}" autocomplete="off" autocapitalize="off" spellcheck="false" style="width:100%;font-family:monospace" placeholder="${k.src ? "yangi kalit" : "bu yerga qo‘ying"}"></label>`).join("")}</div>
+    <button class="btn" id="akSave" style="width:100%">🔌 Sinab ko‘rib saqlash</button>
+    <p class="note" style="margin-top:6px">Kalitni boshqalarga ko‘rsatmang. Ishlamasa — saqlanmaydi, eskisi o‘zgarmaydi.</p>`, { full:false });
+  $("#akGo").onclick = () => { if (tg && tg.openLink && !DEMO) tg.openLink(k.url); else window.open(k.url, "_blank"); };
+  $("#akSave").onclick = async () => { const vals = {}; el.querySelectorAll("[data-akf]").forEach(i => vals[i.dataset.akf] = i.value.trim());
+    if (Object.values(vals).some(v => !v)) return toast("Kalitni qo‘ying");
+    const b = $("#akSave"); b.disabled = true; b.textContent = "⏳ Sinab ko‘rilmoqda…";
+    try { const r = await post({ ai_key:k.id, vals }); closeSheet(); toast(`✅ ${k.name} ulandi · ${(r.test.ms / 1000).toFixed(1)} s`); done(r); }
+    catch(e){ b.disabled = false; b.textContent = "🔌 Sinab ko‘rib saqlash"; } };
+}
+const aiBoxHtml = (a, test) => aiKeysHtml(a) + (!a.list.length ? `<div class="empty"><b>Hali hech qaysi xizmat ulanmagan</b>Yuqoridan bittasini ulang — Groq yoki OpenRouter tekin va karta so‘ramaydi. Shundan keyin SI ustoz o‘zi yoqiladi.</div>`
   : `<p class="note" style="margin:0 2px 8px">Navbat yuqoridan pastga: birining limiti tugasa yoki javob bermasa, keyingisi ishlaydi. Har a’zoga kuniga ${a.ask} ta savol, ${a.check} ta tekshiruv. Ovozni tinglash: ${a.voice ? "yoqilgan" : "o‘chiq"}.</p>`
   + a.list.map((p, i) => { const t = (test || []).find(x => x.id === p.id), free = p.models.some(m => !m.why);
     return `<div class="card" style="padding:10px 12px;margin-bottom:8px"><div style="display:flex;justify-content:space-between;gap:8px"><b>${i + 1}. ${esc(p.name)}${p.free ? "" : " · pullik"}</b><span>${free ? "🟢 tayyor" : "⏳ kutilmoqda"}</span></div>
       ${p.models.map(m => `<div class="rowx" style="font-size:13px"><span style="overflow-wrap:anywhere">${esc(m.m)}${m.why ? `<br><small style="color:var(--bad)">${esc(m.why)} · ${m.min > 90 ? `${Math.round(m.min / 60)} soatdan` : `${m.min} daqiqadan`} keyin</small>` : ""}</span><small class="muted" style="white-space:nowrap">✓ ${m.ok}${m.err ? ` · ✕ ${m.err}` : ""}${m.tok ? ` · ${nf(m.tok)} token` : ""}</small></div>`).join("")}
       ${t ? `<p class="note" style="margin:6px 0 0;color:${t.ok ? "var(--ok-ink)" : "var(--bad)"}">${t.ok ? `✓ ishlayapti · ${(t.ms / 1000).toFixed(1)} s` : `✕ ${esc(t.err)}`}</p>` : ""}</div>`; }).join("")
-  + `<button class="btn" id="aiTest" style="width:100%">🔌 Hammasini tekshirish</button><p class="note" style="margin-top:6px">Har xizmatga bittadan qisqa so‘rov yuboriladi. Sonlar — bugungi.</p>`;
+  + `<button class="btn" id="aiTest" style="width:100%">🔌 Hammasini tekshirish</button><p class="note" style="margin-top:6px">Har xizmatga bittadan qisqa so‘rov yuboriladi. Sonlar — bugungi.</p>`);
 /* 📊 Panel (admin rejimi; har mazmun — alohida bo‘lim, bitta tugma): statistika, e’lon, yangi a’zo xabari; admin uchun — video/audio va tanga sozlamalari */
 async function renderPanel(){
   const d = await api("/fapi/manage"), adm = d.me === "admin";
@@ -5394,8 +5413,13 @@ async function renderPanel(){
   $("#pBkNow").onclick = async () => { const b = $("#pBkNow"); b.disabled = true; try { const r = await post({ backup_now:true }); toast(r.sent ? "📥 Zaxira Telegram’ga yuborildi" : "Yuborib bo‘lmadi"); } catch(e){} finally { b.disabled = false; } };
   const bc = $("#pBkCh"); if (bc) bc.onclick = () => { haptic(); openBkChan(d.chan, post); };
   api("/fapi/feedback?st=new").then(f => { const n = $("#pFbN"); if (n) n.innerHTML = f.new ? `<b style="color:var(--bad)">${f.new} ta yangi</b> · ${f.done} ta ko‘rilgan` : `Yangi yo‘q · ${f.done} ta ko‘rilgan`; }).catch(() => {});
-  const aiBind = () => { const t = $("#aiTest"); if (t) t.onclick = async () => { t.disabled = true; t.textContent = "⏳ Tekshirilmoqda…";
-    try { const r = await post({ ai_test:true }); $("#aiBox").innerHTML = aiBoxHtml(r.ai, r.test); aiBind(); } catch(e){ t.disabled = false; t.textContent = "🔌 Hammasini tekshirish"; } }; };
+  const aiBind = () => { const ai0 = (aiBind.a || d.ai), re = r => { aiBind.a = r.ai; $("#aiBox").innerHTML = aiBoxHtml(r.ai, r.test ? [r.test] : null); aiBind(); };
+    document.querySelectorAll("[data-aik]").forEach(b => b.onclick = () => { haptic(); openAiKey(ai0.keys.find(k => k.id === b.dataset.aik), post, re); });
+    document.querySelectorAll("[data-aid]").forEach(b => b.onclick = async () => { const k = ai0.keys.find(x => x.id === b.dataset.aid);
+      if (!await confirmBox(`${k.name} kaliti o‘chirilsinmi? Bu xizmat ishlamay qoladi${k.id === "groq" || k.id === "openrouter" ? " (server .env da kaliti bo‘lsa — o‘sha ishlaydi)" : ""}.`)) return;
+      try { re(await post({ ai_key:k.id, del:true }, "Kalit o‘chirildi")); } catch(e){} });
+    const t = $("#aiTest"); if (t) t.onclick = async () => { t.disabled = true; t.textContent = "⏳ Tekshirilmoqda…";
+    try { const r = await post({ ai_test:true }); aiBind.a = r.ai; $("#aiBox").innerHTML = aiBoxHtml(r.ai, r.test); aiBind(); } catch(e){ t.disabled = false; t.textContent = "🔌 Hammasini tekshirish"; } }; };
   aiBind();
   ankBox(adm);
   const pv = $("#pVid"); if (pv) pv.onclick = () => { haptic(); kVideoList().catch(e => toast(e.message)); };

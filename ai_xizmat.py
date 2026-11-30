@@ -25,8 +25,37 @@ class AIError(Exception):
         self.status = status
 
 
+KEYS: dict = {}          # 🔑 admin ilovadan kiritgan kalitlar (ai_keys.json) — .env dagidan ustun
+
+
 def _env(k, d=""):
-    return (os.getenv(k) or d).strip()
+    return (KEYS.get(k) or os.getenv(k) or d).strip()
+
+
+# 🔑 Ilovadan ulash: xizmat -> (nomi, kalit nomlari, kalit olinadigan sahifa, izoh)
+CONNECT = {
+    "groq": ("Groq", ["GROQ_API_KEY"], "https://console.groq.com/keys", "Tekin: GPT-OSS 120B, Qwen; ovozni ham tinglaydi"),
+    "openrouter": ("OpenRouter", ["OPENROUTER_API_KEY"], "https://openrouter.ai/keys", "Tekin «:free» modellar: ERNIE, Particle, Nemotron, Gemma"),
+    "zai": ("Z.ai", ["ZAI_API_KEY"], "https://z.ai/manage-apikey/apikey-list", "Tekin GLM-4.7-Flash"),
+    "cloudflare": ("Cloudflare Workers AI", ["CLOUDFLARE_ACCOUNT_ID", "CLOUDFLARE_API_TOKEN"], "https://dash.cloudflare.com/profile/api-tokens",
+                   "Kuniga 10 000 neuron tekin. Token «Workers AI» ruxsati bilan; Account ID — bosh sahifada"),
+    "gemini": ("Google Gemini", ["GEMINI_API_KEY"], "https://aistudio.google.com/app/apikey", "Ovoz va talaffuz bahosi; Yevropa serverida tekini ishlamasligi mumkin"),
+    "anthropic": ("Claude", ["ANTHROPIC_API_KEY"], "https://console.anthropic.com/settings/keys", "Pullik, eng sifatli"),
+}
+
+
+def _mask(v):
+    return "…" + v[-4:] if len(v) > 8 else "•••"
+
+
+def keys_info() -> list:
+    """Panel uchun: qaysi xizmat ulangan va kalit qayerda (ilova / server). Kalitning o'zi berilmaydi."""
+    out = []
+    for pid, (name, ks, url, note) in CONNECT.items():
+        src = "app" if all(KEYS.get(k) for k in ks) else "server" if all((os.getenv(k) or "").strip() for k in ks) else None
+        out.append({"id": pid, "name": name, "fields": ks, "url": url, "note": note, "src": src,
+                    "mask": _mask(_env(ks[-1])) if src else "", "on": pid in P})
+    return out
 
 
 def _models(pid, default):
@@ -448,26 +477,56 @@ def status() -> list:
     return out
 
 
+async def try_keys(pid, vals: dict, save) -> dict:
+    """Yangi kalitni sinab ko'radi: ishlasa — save(KEYS) bilan saqlanadi, ishlamasa — eskisi qoladi. vals da bo'sh qiymat — o'chirish."""
+    old = dict(KEYS)
+    for k, v in vals.items():
+        if v:
+            KEYS[k] = v
+        else:
+            KEYS.pop(k, None)
+    setup()
+    if not any(vals.values()):
+        save(dict(KEYS))
+        return {"ok": True}
+    if pid not in P:
+        KEYS.clear(); KEYS.update(old); setup()
+        return {"ok": False, "err": "kalit to‘liq emas"}
+    _cool.pop(pid, None)
+    for m in P[pid]["models"]:
+        _cool.pop(f"{pid}|{m}", None)
+    r = await _one(pid)
+    if r["ok"]:
+        save(dict(KEYS))
+    else:
+        KEYS.clear(); KEYS.update(old); setup()
+    return r
+
+
+async def _one(pid):
+    p, err = P[pid], ""
+    async with aiohttp.ClientSession(trust_env=True) as s:
+        for m in p["models"]:
+            url, h, b = _request(pid, m, "Reply with one word.", [{"role": "user", "content": "Say OK"}], 200, False)
+            t0 = time.time()
+            try:
+                async with s.post(url, headers=h, json=b, timeout=aiohttp.ClientTimeout(total=25)) as r:
+                    raw = await r.text()
+                    if r.status == 200 and '"error":{' not in raw.replace(" ", "")[:200]:
+                        _cool.pop(pid, None)
+                        _cool.pop(f"{pid}|{m}", None)
+                        _count(f"{pid}|{m}", True, 30)
+                        return {"id": pid, "name": p["name"], "ok": True, "m": m, "ms": round((time.time() - t0) * 1000)}
+                    _fail(pid, m, r.status if r.status != 200 else 502, r.headers, raw)
+            except (aiohttp.ClientError, asyncio.TimeoutError) as e:
+                _fail(pid, m, 0, {}, type(e).__name__)
+            c = _blocked(pid, f"{pid}|{m}")
+            err = REASON.get(c[1], c[1]) if c else "so‘rov qabul qilinmadi"
+            if c and c[1] in ("kalit", "pul", "hudud"):
+                break                                    # kalit butun xizmatga yaramaydi — boshqa modelni sinash shart emas
+    return {"id": pid, "name": p["name"], "ok": False, "err": err}
+
+
 async def test() -> list:
     """Har xizmatga bittadan qisqa so'rov (chetga olingan bo'lsa ham) — kalit ishlayaptimi."""
-    async def one(pid):
-        p, err = P[pid], ""
-        async with aiohttp.ClientSession(trust_env=True) as s:
-            for m in p["models"]:
-                url, h, b = _request(pid, m, "Reply with one word.", [{"role": "user", "content": "Say OK"}], 200, False)
-                t0 = time.time()
-                try:
-                    async with s.post(url, headers=h, json=b, timeout=aiohttp.ClientTimeout(total=25)) as r:
-                        raw = await r.text()
-                        if r.status == 200 and '"error":{' not in raw.replace(" ", "")[:200]:
-                            _cool.pop(pid, None)
-                            _cool.pop(f"{pid}|{m}", None)
-                            _count(f"{pid}|{m}", True, 30)
-                            return {"id": pid, "name": p["name"], "ok": True, "m": m, "ms": round((time.time() - t0) * 1000)}
-                        _fail(pid, m, r.status if r.status != 200 else 502, r.headers, raw)
-                except (aiohttp.ClientError, asyncio.TimeoutError) as e:
-                    _fail(pid, m, 0, {}, type(e).__name__)
-                c = _blocked(pid, f"{pid}|{m}")
-                err = REASON.get(c[1], c[1]) if c else "so‘rov qabul qilinmadi"
-        return {"id": pid, "name": p["name"], "ok": False, "err": err}
-    return list(await asyncio.gather(*(one(x) for x in list(P))))
+    return list(await asyncio.gather(*(_one(x) for x in list(P))))
