@@ -24,6 +24,8 @@ from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 from zoneinfo import ZoneInfo
 
 from aiohttp import web
+
+import ai_xizmat as AI
 from aiogram import Bot, Dispatcher, F, Router
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ChatType, ParseMode
@@ -842,31 +844,6 @@ def pron_take(uid, pid):
     return x[1]
 
 
-async def gemini_audio(mime: str, b64: str) -> dict:
-    import aiohttp
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
-    payload = {"contents": [{"parts": [{"text": GEM_PROMPT}, {"inline_data": {"mime_type": mime, "data": b64}}]}],
-               "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}
-    try:
-        async with aiohttp.ClientSession(trust_env=True, timeout=aiohttp.ClientTimeout(total=60)) as s:
-            async with s.post(url, params={"key": GEMINI_KEY}, json=payload) as r:
-                j = await r.json(content_type=None)
-                if r.status != 200:
-                    log.warning("Gemini xatosi %s: %s", r.status, str((j or {}).get("error", {}).get("message", ""))[:200])
-                    raise FamError("Ovozni tinglash xizmati hozir javob bermadi — birozdan keyin qayta urinib ko‘ring yoki klaviatura mikrofonidan foydalaning.", 502)
-    except FamError:
-        raise
-    except Exception as e:
-        log.warning("Gemini ulanmadi: %s", type(e).__name__)
-        raise FamError("Ovozni tinglash xizmati bilan aloqa bo‘lmadi — internetni tekshiring yoki klaviatura mikrofonidan foydalaning.", 502)
-    try:
-        txt = "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"])
-    except (KeyError, IndexError, TypeError):
-        txt = ""
-    out = _jparse(txt) or {}
-    return out
-
-
 @api
 async def f_kurs_speak(request, body):
     """{c, audio: base64, mime} → {transcript, pron, pid}. Keyin kurs/answer yoki kurs/mock ga text + pid yuboriladi."""
@@ -875,7 +852,7 @@ async def f_kurs_speak(request, body):
     kurs_get(key)
     if not await kurs_enr(uid, key):
         raise FamError("Avval kursga yoziling.", 403)
-    if not (GEMINI_KEY and ANTHROPIC_KEY):
+    if not AI.voice_on():
         raise FamError("Ovozli tekshiruv hozircha yoqilmagan — klaviatura mikrofonidan foydalaning.", 503)
     b64 = str(body.get("audio") or "")
     mime = str(body.get("mime") or "audio/webm").split(";")[0].strip().lower()
@@ -890,7 +867,7 @@ async def f_kurs_speak(request, body):
     if used >= GEM_DAY:
         raise FamError(f"Bugungi ovozli tekshiruvlar tugadi ({GEM_DAY} ta). Klaviatura mikrofonidan foydalaning.")
     await kv_set(dk, str(used + 1))
-    out = await gemini_audio(mime, b64)
+    out = await ai_run(AI.hear(mime, b64, GEM_PROMPT, _jparse))
     tr = str(out.get("transcript") or "").strip()[:8000]
     if not tr:
         raise FamError("Yozuvda inglizcha nutq eshitilmadi — qayta yozib ko‘ring.")
@@ -1040,12 +1017,9 @@ async def _notify(bot: Bot, uid: int, text: str, kb=None):
 # Darslar kodda emas — kurs/<kalit>/ papkasidagi JSON fayllarda: plan.json (to'liq reja) va w01.json, w02.json ... (kunlik darslar).
 # Keyingi oy darslari tayyor bo'lsa — shu papkaga yangi fayl qo'shiladi, kod o'zgarmaydi.
 KURS_DIR = Path(__file__).parent / "kurs"
-KURS_MODEL = (os.getenv("KURS_MODEL") or os.getenv("COACH_MODEL") or "claude-sonnet-5-5").strip()
-ANTHROPIC_KEY = (os.getenv("ANTHROPIC_API_KEY") or "").strip()
-GEMINI_KEY = (os.getenv("GEMINI_API_KEY") or "").strip()
-GEMINI_MODEL = (os.getenv("GEMINI_MODEL") or "gemini-2.5-flash").strip()
-KURS_AI_DAY = int(os.getenv("KURS_AI_DAY") or 8)          # kuniga Writing/Speaking tekshiruvi (har kishiga)
-KURS_ASK_DAY = int(os.getenv("KURS_ASK_DAY") or 20)        # kuniga ustozga savol
+AI.setup()               # 🤖 SI xizmatlari navbati (ai_xizmat.py): Claude → Groq → Cloudflare → OpenRouter → Gemini, kaliti borlari
+KURS_AI_DAY = int(os.getenv("KURS_AI_DAY") or (2 if AI.free_only() else 8))          # kuniga Writing/Speaking tekshiruvi (har kishiga)
+KURS_ASK_DAY = int(os.getenv("KURS_ASK_DAY") or (5 if AI.free_only() else 20))        # kuniga ustozga savol; tekin limitlar hammaga umumiy — shuning uchun kam
 SRS_STEPS = (1, 2, 4, 7, 15, 30)      # so'z takrorlash oraliqlari (kun)
 QUIZ_KINDS = ("vocab", "grammar", "reading", "listening", "review")
 FREE_KINDS = ("writing", "speaking")
@@ -1415,7 +1389,7 @@ async def f_kurs(request, body):
     res = {"courses": [{"key": k, "title": v["plan"]["title"], "icon": v["plan"].get("icon") or "🇬🇧"} for k, v in _kurs.items()], "key": key,
            "lang": kurs_lang(key), "place": bool(c.get("place")), "days_total": plan.get("days") or len(plan["weeks"]) * 7, "title": plan["title"], "goal": plan["goal"],
            "from_band": plan.get("from_band"), "plan_start": plan["start"], "plan_end": plan["end"], "minutes": plan.get("minutes", 120),
-           "ai": bool(ANTHROPIC_KEY) and kurs_lang(key) == "en", "gem": bool(GEMINI_KEY and ANTHROPIC_KEY) and kurs_lang(key) == "en", "enrolled": bool(enr),
+           "ai": AI.on() and kurs_lang(key) == "en", "free": AI.has_free(), "gem": AI.voice_on() and kurs_lang(key) == "en", "enrolled": bool(enr),
            "wcards": await wcard_counts(uid, key) if enr else None, "kmin_today": await app_time_sec(uid, d_iso(today()), "kurs") // 60 if enr else 0}
     prog = await kurs_prog(uid, key) if enr else {}
     res["sum"] = kurs_summary(c, prog, enr)
@@ -1532,8 +1506,8 @@ async def f_kurs_day(request, body):
         blocks.append(x)
     w = c["plan"]["weeks"][(n - 1) // 7] if (n - 1) // 7 < len(c["plan"]["weeks"]) else None
     return {"n": n, "title": L["title"], "focus": L.get("focus"), "week": w and {"n": w["n"], "topic": w["topic"]}, "test": n % 7 == 0 and kurs_lang(key) == "en", "lang": kurs_lang(key),
-            "blocks": blocks, "prev": n - 1 if n > 1 else None, "next": n + 1 if (n + 1) in c["days"] else None, "ai": bool(ANTHROPIC_KEY) and kurs_lang(key) == "en",
-            "gem": bool(GEMINI_KEY and ANTHROPIC_KEY) and kurs_lang(key) == "en",
+            "blocks": blocks, "prev": n - 1 if n > 1 else None, "next": n + 1 if (n + 1) in c["days"] else None, "ai": AI.on() and kurs_lang(key) == "en", "free": AI.has_free(),
+            "gem": AI.voice_on() and kurs_lang(key) == "en",
             "video": await vid_info(uid, key, n), "video_slot": n in vid_days(key).values(), "video_edit": await vid_can_edit(uid, key)}
 
 
@@ -2174,27 +2148,79 @@ async def kurs_ai_used(uid, kind) -> int:
     return int((r or {}).get("n") or 0)
 
 
-async def claude_call(system: str, messages: list, max_tokens=1500) -> tuple:
-    import aiohttp
-    if not ANTHROPIC_KEY:
-        raise FamError("🧑‍🏫 SI ustoz tez orada ishga tushadi.", 503)
+_AIU = {"d": None}
+
+
+async def ai_day():
+    """Bugungi SI hisobi: kun almashsa — yangidan, qayta ishga tushganda — kv'dan."""
+    d = d_iso(today())
+    if _AIU["d"] != d:
+        _AIU["d"] = d
+        AI.USE.clear()
+        try:
+            AI.USE.update(json.loads(await kv_get(f"aiuse:{d}") or "{}"))
+        except ValueError:
+            pass
+
+
+async def ai_save():
     try:
-        async with aiohttp.ClientSession(trust_env=True, timeout=aiohttp.ClientTimeout(total=90)) as s:
-            async with s.post("https://api.anthropic.com/v1/messages",
-                              headers={"x-api-key": ANTHROPIC_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                              json={"model": KURS_MODEL, "max_tokens": max_tokens, "system": system, "messages": messages}) as r:
-                j = await r.json(content_type=None)
-                if r.status != 200:
-                    log.warning("Kurs SI xatosi %s: %s", r.status, str(j)[:300])
-                    raise FamError("SI hozir javob bermadi — birozdan keyin qayta urinib ko‘ring.", 502)
-    except FamError:
-        raise
-    except Exception as e:
-        log.warning("Kurs SI ulanmadi: %s", e)
-        raise FamError("SI bilan aloqa bo‘lmadi — internet yoki kalitni tekshiring.", 502)
-    txt = "".join(x.get("text", "") for x in j.get("content", []) if x.get("type") == "text").strip()
-    u = j.get("usage") or {}
-    return txt, int(u.get("input_tokens") or 0) + int(u.get("output_tokens") or 0)
+        await kv_set(f"aiuse:{_AIU['d']}", json.dumps(AI.USE), quiet=True)
+        old = d_iso(today() - timedelta(days=30))
+        for k in [k for k in await kv_like("aiuse:") if k[6:] < old]:
+            await kv_del(k)
+    except Exception:
+        log.warning("SI hisobi yozilmadi", exc_info=True)
+
+
+async def ai_run(coro):
+    await ai_day()
+    try:
+        return await coro
+    except AI.AIError as e:
+        raise FamError(str(e), e.status)
+    finally:
+        await ai_save()
+
+
+async def claude_call(system: str, messages: list, max_tokens=1500, check=None) -> tuple:
+    """(matn, token) — qaysi xizmat javob berishini ai_xizmat tanlaydi."""
+    return await ai_run(AI.complete(system, messages, max_tokens, check))
+
+
+def ai_info() -> dict:
+    return {"list": AI.status(), "voice": AI.voice_on(), "ask": KURS_ASK_DAY, "check": KURS_AI_DAY}
+
+
+def fb_ok(txt) -> bool:
+    """Writing/Speaking bahosi: JSON, ball 0–9 oralig'ida."""
+    f = _jparse(txt)
+    try:
+        return isinstance(f, dict) and 0 <= float(f.get("band")) <= 9
+    except (TypeError, ValueError):
+        return False
+
+
+def fb_norm(txt):
+    """Har xil modellar javobini ilova kutgan ko'rinishga keltiradi."""
+    f = _jparse(txt)
+    if not isinstance(f, dict):
+        return None
+
+    def num(v):
+        try:
+            v = float(v)
+        except (TypeError, ValueError):
+            return None
+        return max(0.0, min(9.0, round(v * 2) / 2)) if v == v else None
+    cr = f.get("criteria") if isinstance(f.get("criteria"), dict) else {}
+    good = f.get("good") if isinstance(f.get("good"), list) else [f["good"]] if f.get("good") else []
+    fix = f.get("fix") if isinstance(f.get("fix"), list) else []
+    return {"band": num(f.get("band")), "criteria": {k: num(cr[k]) for k in ("TA", "CC", "LR", "GRA", "FC", "P") if num(cr.get(k)) is not None},
+            "good": [str(x)[:400] for x in good][:5],
+            "fix": [{k: str(x.get(k) or "")[:400] for k in ("wrong", "right", "why", "cat")} for x in fix
+                    if isinstance(x, dict) and x.get("wrong") and x.get("right")][:10],
+            "better": str(f.get("better") or "")[:6000], "next": str(f.get("next") or "")[:600]}
 
 
 # Speaking: javob telefon klaviaturasi mikrofoni (diktovka) bilan matnga aylantirilgan
@@ -2287,8 +2313,8 @@ async def f_kurs_answer(request, body):
         else:
             crit, extra = speak_crit(pron_take(uid, body.get("pid")))
             prompt = f"QUESTIONS (IELTS Speaking Part {b.get('part') or 1}):\n" + "\n".join(b.get("qs") or []) + f"\n\nTRANSCRIPT OF THE LEARNER'S ANSWER:\n{text}"
-        txt, tok = await claude_call(KURS_CHECK_SYS.format(extra=extra, crit=crit), [{"role": "user", "content": prompt}], 2000)
-        fb = _jparse(txt)
+        txt, tok = await claude_call(KURS_CHECK_SYS.format(extra=extra, crit=crit), [{"role": "user", "content": prompt}], 2000, fb_ok)
+        fb = fb_norm(txt)
         if not fb:
             raise FamError("SI javobini o‘qib bo‘lmadi — qayta urinib ko‘ring.", 502)
         try:
@@ -2365,7 +2391,7 @@ async def f_kurs_ask(request, body):
         rows = await db.fetch("SELECT id, role, text, at FROM kurs_chat WHERE user_id=? AND course=? AND role IN ('user', 'assistant')"
                               + (" AND id<?" if bf > 0 else "") + " ORDER BY id DESC LIMIT 31", uid, key, *([bf] if bf > 0 else []))
         items = [{**r, "text": tutor_clean(r["text"])} for r in reversed(rows[:30])]          # 31-qator — yuqorida yana bormi
-        return {"items": items, "more": len(rows) > 30, "left": max(0, KURS_ASK_DAY + await ask_extra(uid, key) - await kurs_ai_used(uid, "user")), "ai": bool(ANTHROPIC_KEY)}
+        return {"items": items, "more": len(rows) > 30, "left": max(0, KURS_ASK_DAY + await ask_extra(uid, key) - await kurs_ai_used(uid, "user")), "ai": AI.on(), "free": AI.has_free()}
     if body.get("clear"):
         await db.execute("DELETE FROM kurs_chat WHERE user_id=? AND course=? AND role IN ('user', 'assistant')", uid, key)
         return {"ok": True}
@@ -2425,7 +2451,8 @@ async def ask_prepare(uid, key, c, enr, q, lg=None):
     s = kurs_summary(c, prog, enr)
     st = await kurs_stats(uid, key, c)
     L = c["days"].get(s["cur"]) or {}
-    sysm = KURS_TUTOR_SYS.format(name=member_name(uid), goal=c["plan"]["goal"], target=enr["target"], start_band=c["plan"].get("from_band", ""),
+    sysm = KURS_TUTOR_SYS.format(name="o‘quvchi" if AI.has_free() else member_name(uid),          # tekin xizmatlarga ism yuborilmaydi
+                                 goal=c["plan"]["goal"], target=enr["target"], start_band=c["plan"].get("from_band", ""),
                                  exam=enr["exam"], day=s["cur"], title=L.get("title", ""),
                                  stats=json.dumps({"aniqlik_%": st["acc"], "savol_turlari_%": {k: v["pct"] for k, v in st["qtypes"].items()},
                                                    "haftalik_testlar": st["tests"][-3:], "writing_band": st["writing_band"]}, ensure_ascii=False))
@@ -2459,36 +2486,6 @@ async def ask_finish(uid, key, c, q, txt, tok, last_a) -> dict:
             await coin(uid, key, "tutor", f"tx:{last_a['id']}", amt, f"🧑‍🏫 Ustoz mashqi: {k}/{n_} to‘g‘ri", got)
             await coin_after(uid, key, c, None, got)
     return {"ok": True, "answer": tutor_clean(txt), "coins": await coins_out(uid, key, got), "left": max(0, KURS_ASK_DAY + await ask_extra(uid, key) - await kurs_ai_used(uid, "user"))}
-
-
-async def claude_stream(system: str, messages: list, max_tokens=1200, usage: dict = None):
-    """Claude javobini bo'lak-bo'lak (stream) beradi."""
-    import aiohttp
-    if not ANTHROPIC_KEY:
-        raise FamError("🧑‍🏫 SI ustoz tez orada ishga tushadi.", 503)
-    async with aiohttp.ClientSession(trust_env=True, timeout=aiohttp.ClientTimeout(total=120, sock_read=60)) as ses:
-        async with ses.post("https://api.anthropic.com/v1/messages",
-                            headers={"x-api-key": ANTHROPIC_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                            json={"model": KURS_MODEL, "max_tokens": max_tokens, "system": system, "messages": messages, "stream": True}) as r:
-            if r.status != 200:
-                log.warning("Kurs SI stream xatosi %s: %s", r.status, (await r.text())[:300])
-                raise FamError("SI hozir javob bermadi — birozdan keyin qayta urinib ko‘ring.", 502)
-            async for raw in r.content:
-                line = raw.decode("utf-8", "ignore").strip()
-                if not line.startswith("data:"):
-                    continue
-                try:
-                    ev = json.loads(line[5:].strip())
-                except ValueError:
-                    continue
-                t = ev.get("type")
-                if t == "content_block_delta" and (ev.get("delta") or {}).get("type") == "text_delta":
-                    yield ev["delta"].get("text") or ""
-                elif t in ("message_start", "message_delta") and usage is not None:
-                    u = (ev.get("message") or {}).get("usage") or ev.get("usage") or {}
-                    usage["tok"] = usage.get("tok", 0) + int(u.get("input_tokens") or 0) + int(u.get("output_tokens") or 0)
-                elif t == "error":
-                    raise FamError("SI javobi uzildi — qayta urinib ko‘ring.", 502)
 
 
 def init_uid(request):
@@ -2526,7 +2523,8 @@ async def f_kurs_ask_stream(request):
     await resp.prepare(request)
     full, sent, usage = "", 0, {}
     try:
-        async for ch in claude_stream(sysm, msgs, mx, usage):
+        await ai_day()
+        async for ch in AI.stream(sysm, msgs, mx, usage):
             full += ch
             vis = full.split("[[")[0]                     # texnik belgilar ([[EX]], [[SCORE]]) ko'rsatilmaydi
             if vis.endswith("["):
@@ -2539,11 +2537,13 @@ async def f_kurs_ask_stream(request):
         res = await ask_finish(uid, key, c, q, full, usage.get("tok", 0), last_a)
         db.ver += 1                               # GET keshlari yangilansin
         await resp.write((json.dumps({"done": True, **res}, ensure_ascii=False) + "\n").encode())
-    except FamError as e:
+    except (FamError, AI.AIError) as e:
         await resp.write((json.dumps({"error": str(e)}, ensure_ascii=False) + "\n").encode())
     except Exception as e:
         log.warning("Ustoz oqimi uzildi: %s", e)
         await resp.write((json.dumps({"error": "SI bilan aloqa uzildi — qayta urinib ko‘ring."}, ensure_ascii=False) + "\n").encode())
+    finally:
+        await ai_save()
     await resp.write_eof()
     return resp
 
@@ -2932,8 +2932,8 @@ async def kurs_check_ai(kind: str, task: str, data, text: str, words: int, part=
     else:
         crit, extra = speak_crit(pron)
         prompt = f"QUESTIONS (IELTS Speaking{f' Part {part}' if part else ''}):\n{task}\n\nTRANSCRIPT OF THE LEARNER'S ANSWER:\n{text}"
-    txt, tok = await claude_call(KURS_CHECK_SYS.format(extra=extra, crit=crit), [{"role": "user", "content": prompt}], 2200)
-    fb = _jparse(txt)
+    txt, tok = await claude_call(KURS_CHECK_SYS.format(extra=extra, crit=crit), [{"role": "user", "content": prompt}], 2200, fb_ok)
+    fb = fb_norm(txt)
     if not fb:
         raise FamError("SI javobini o‘qib bo‘lmadi — qayta urinib ko‘ring.", 502)
     try:
@@ -2971,7 +2971,7 @@ async def f_kurs_mock(request, body):
                     "band": rows[p]["band"] if rows.get(p) else None, "limit": MOCK_LIMIT[p]} for p in MOCK_PARTS}
     if request.method == "GET":
         part = request.query.get("part")
-        out = {"n": n, "title": m["title"], "parts": state(), "ai": bool(ANTHROPIC_KEY), "gem": bool(GEMINI_KEY and ANTHROPIC_KEY)}
+        out = {"n": n, "title": m["title"], "parts": state(), "ai": AI.on(), "gem": AI.voice_on()}
         if part in MOCK_PARTS and rows.get(part):
             r = rows[part]
             out["content"] = mock_public(m, part, bool(r["finished"]))
@@ -3765,6 +3765,14 @@ async def f_manage(request, body):
                 raise FamError("Bot ulanmagan.")
             r = await backup_send(bot, [uid], ["qo‘lda"])
             return {"ok": True, "sent": r}
+        if body.get("ai_test"):
+            if not is_admin(uid):
+                raise FamError("SI xizmatlarini faqat admin tekshiradi.", 403)
+            if time.time() - _AIU.get("t", 0) < 20:
+                raise FamError("Hozirgina tekshirildi — 20 soniyadan keyin qayta urinib ko‘ring.")
+            _AIU["t"] = time.time()
+            r = await ai_run(AI.test())
+            return {"ok": True, "test": r, "ai": ai_info()}
         if body.get("chan_now") or body.get("chan_off"):
             if not is_admin(uid):
                 raise FamError("Zaxira kanalini faqat admin boshqaradi.", 403)
@@ -3816,7 +3824,9 @@ async def f_manage(request, body):
                       "ref": member_name(m["ref"]) if m.get("ref") else "", "banned": bool(m.get("blocked")), "kicked": m.get("blocked") == 2, "hidden": u in _HID, "role": staff_role(u),
                       "act": act.get(u), "lvl": lvl_of(xps.get(u, 0))["n"],
                       "enrolled": u in enr, "day": p.get("day"), "lesson_at": (p.get("at") or "")[:10], **pres_one(u)})
-    return {"items": items, "me": staff_role(uid), "notify": uid not in _MUTE, "busy": _BCAST["run"], "backup": uid not in _BKM,
+    if is_admin(uid):
+        await ai_day()
+    return {"ai": ai_info() if is_admin(uid) else None, "items": items, "me": staff_role(uid), "notify": uid not in _MUTE, "busy": _BCAST["run"], "backup": uid not in _BKM,
             "backup_at": BK_AT, "backup_last": await kv_get("bk_last") or "", "chan": await bkc_info() if is_admin(uid) else None}
 
 
@@ -6770,7 +6780,7 @@ async def f_bquiz(request, body):
         people = [uid] + ([person] if person != uid else [])
         return {"items": items, "done": len(done), "coins": await coin_balance(uid, ""), "perfect": sum(1 for x in done if x["best"] == x["n"]),
                 "avg": round(100 * sum(x["best"] / x["n"] for x in done) / len(done)) if done else None, "user": person, "me": person == uid,
-                "people": [{"id": x, "name": member_name(x)} for x in people], "drafts": drafts, "ai": bool(ANTHROPIC_KEY), "gen_left": await bq_gen_left(),
+                "people": [{"id": x, "name": member_name(x)} for x in people], "drafts": drafts, "ai": AI.on(), "gen_left": await bq_gen_left(),
                 "rules": "Birinchi urinish: har to‘g‘ri javob — 1 🪙, 18+ to‘g‘ri — +5, hammasi to‘g‘ri — +10. Qayta yechib natijani yaxshilasangiz — har yangi to‘g‘ri javob uchun 1 🪙 (kuniga 80 gacha). O‘zingiz tuzgan testga tanga berilmaydi.",
                 "admin": adm_on(request, uid)}
     qz = bq_get(body.get("b"))
@@ -6826,7 +6836,7 @@ async def f_bquiz_gen(request, body):
     if len(text) < 600:
         raise FamError("Matn juda qisqa — kamida 1 sahifa (600+ belgi) konspekt yoki parcha qo‘ying.")
     text = text[:60000]
-    if not ANTHROPIC_KEY:
+    if not AI.on():
         raise FamError("SI testi tez orada ishga tushadi. Hozircha testni qo‘lda tuzishingiz mumkin.", 503)
     if await bq_gen_left() <= 0:
         raise FamError(f"Bugungi SI test limiti ({BQ_GEN_DAY} ta) tugadi — ertaga yana urinib ko‘ring.")

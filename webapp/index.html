@@ -1567,7 +1567,7 @@ function recBind(root, tx, onText){
       pr.innerHTML = `<div class="kprc"><b>🗣 Talaffuz${P.band_estimate != null ? ` · ~${bandTxt(P.band_estimate)}` : ""}</b>
         ${(P.issues || []).length ? `<ul>${P.issues.map(x => `<li><b data-nolat lang="en">${esc(x.word || "")}</b>${x.heard ? ` <span class="muted" data-nolat lang="en">(«${esc(x.heard)}» bo‘lib eshitildi)</span>` : ""}${x.tip ? ` — ${esc(x.tip)}` : ""}</li>`).join("")}</ul>` : `<p class="note" style="margin:4px 0 0">Jiddiy talaffuz xatosi topilmadi 👍</p>`}
         ${P.fluency_notes ? `<p class="note" style="margin:4px 0 0">${esc(P.fluency_notes)}</p>` : ""}
-        <p class="note" style="margin:6px 0 0">Matn javob maydoniga qo‘shildi. Endi «SI tekshirsin» / «Topshirish» — baho talaffuz (P) bilan chiqadi.</p></div>`;
+        <p class="note" style="margin:6px 0 0">Matn javob maydoniga qo‘shildi. Endi «SI tekshirsin» / «Topshirish» — baho ${r.pron ? "talaffuz (P) bilan" : "talaffuzsiz, faqat matn bo‘yicha"} chiqadi.</p></div>`;
       acts.hidden = true; toast("✓ Matnga aylantirildi"); if (onText) onText(r);
     } catch(e){ toast(e.message); }
     finally { b.disabled = false; b.textContent = "📤 Matnga aylantirish va talaffuzni baholash"; }
@@ -2183,6 +2183,7 @@ async function renderKursUstoz(d){
     <div class="kchat kpage" id="kCh">${uchHtml()}</div>
     <div class="kchips">${["Iltimos, Ustoz, mini mashq bering!", "Ustoz, bugungi grammatikani tushuntirib bera olasizmi?", "Ustoz, inshoimni tekshirib bering, iltimos:", "Ustoz, keyingi qadamim qanday bo‘lishi kerak?"].map(q => `<button data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>
     <div class="kcomp"><textarea id="kQx" rows="1" maxlength="1500" placeholder="Savol yozing…"></textarea><button id="kQs" aria-label="Yuborish">➤</button></div>
+    ${A.free ? `<p class="note" style="margin:6px 2px 0">ℹ️ Javobni tekin SI xizmatlari beradi, matndan o‘qitishda foydalanishi mumkin — shaxsiy ma’lumot yozmang. Xato javob ham bo‘lishi mumkin.</p>` : ""}
     <p class="note" style="margin:6px 2px 0" id="kLeft">Bugun yana ${A.left} ta savol · 🪙 mini mashqlarni to‘g‘ri yeching</p>`;
   kBackBind();
   const ch = $("#kCh"), tx = $("#kQx"); let auto = null; window.scrollTo(0, document.body.scrollHeight); uchBind();
@@ -2667,6 +2668,7 @@ function kFree(L, b){
     <div class="kwc"><span id="kWc">0 so‘z</span>${R ? `<span>✓ topshirilgan</span>` : ""}</div>
     ${!W && L.gem ? recUI("kRec", true) : ""}
     <div class="acts" style="margin-top:8px">${L.ai ? `<button class="btn" id="kAi">🤖 SI tekshirsin</button>` : ""}<button class="btn ${L.ai ? "ghost" : ""}" id="kDone">${W ? "Topshirish" : "Gapirdim ✓"}</button></div>
+    ${L.ai && L.free ? `<p class="note" style="margin:6px 2px 0">ℹ️ Matn va ovoz tekin SI xizmatlariga yuboriladi (o‘qitishda ishlatilishi mumkin) — shaxsiy ma’lumot qo‘shmang. Ball taxminiy.</p>` : ""}
     ${L.ai ? "" : `<p class="note" style="margin:6px 2px 0">SI tekshiruvi hozircha o‘chiq. Topshirgandan keyin namunaviy javob va tekshiruv ro‘yxati ochiladi.</p>`}
     <div id="kFb">${R && R.feedback ? kFbHtml(R.feedback, b) : ""}</div>
     ${R ? kModel(b) : `<p class="note" style="margin:10px 2px 0">🔒 Namunaviy javob topshirgandan keyin ochiladi — avval o‘zingiz yozing.</p>`}`;
@@ -5286,6 +5288,14 @@ function openBkChan(c, post){
   on("#bcGo", () => { const t = window.Telegram && Telegram.WebApp; t && t.openTelegramLink ? t.openTelegramLink(c.link) : window.open(c.link); });
   on("#bcOff", async () => { if (!await confirmBox("Kanal uzilsinmi? Undagi fayl qoladi, lekin yangilanmaydi.")) return; try { await post({ chan_off:true }, "Kanal uzildi"); closeSheet(); renderPanel(); } catch(e){} });
 }
+/* 🧠 SI xizmatlari holati (faqat admin): navbat tartibi, bugungi sarf, kim chetda va qachon qaytadi */
+const aiBoxHtml = (a, test) => !a.list.length ? `<div class="empty"><b>Hali kalit ulanmagan</b>Serverdagi .env fayliga GROQ_API_KEY, CLOUDFLARE_API_TOKEN va CLOUDFLARE_ACCOUNT_ID, OPENROUTER_API_KEY yoki GEMINI_API_KEY qo‘yilsa, SI ustoz o‘zi yoqiladi.</div>`
+  : `<p class="note" style="margin:0 2px 8px">Navbat yuqoridan pastga: birining limiti tugasa yoki javob bermasa, keyingisi ishlaydi. Har a’zoga kuniga ${a.ask} ta savol, ${a.check} ta tekshiruv. Ovozni tinglash: ${a.voice ? "yoqilgan" : "o‘chiq"}.</p>`
+  + a.list.map((p, i) => { const t = (test || []).find(x => x.id === p.id), free = p.models.some(m => !m.why);
+    return `<div class="card" style="padding:10px 12px;margin-bottom:8px"><div style="display:flex;justify-content:space-between;gap:8px"><b>${i + 1}. ${esc(p.name)}${p.free ? "" : " · pullik"}</b><span>${free ? "🟢 tayyor" : "⏳ kutilmoqda"}</span></div>
+      ${p.models.map(m => `<div class="rowx" style="font-size:13px"><span style="overflow-wrap:anywhere">${esc(m.m)}${m.why ? `<br><small style="color:var(--bad)">${esc(m.why)} · ${m.min > 90 ? `${Math.round(m.min / 60)} soatdan` : `${m.min} daqiqadan`} keyin</small>` : ""}</span><small class="muted" style="white-space:nowrap">✓ ${m.ok}${m.err ? ` · ✕ ${m.err}` : ""}${m.tok ? ` · ${nf(m.tok)} token` : ""}</small></div>`).join("")}
+      ${t ? `<p class="note" style="margin:6px 0 0;color:${t.ok ? "var(--ok-ink)" : "var(--bad)"}">${t.ok ? `✓ ishlayapti · ${(t.ms / 1000).toFixed(1)} s` : `✕ ${esc(t.err)}`}</p>` : ""}</div>`; }).join("")
+  + `<button class="btn" id="aiTest" style="width:100%">🔌 Hammasini tekshirish</button><p class="note" style="margin-top:6px">Har xizmatga bittadan qisqa so‘rov yuboriladi. Sonlar — bugungi.</p>`;
 /* 📊 Panel (admin rejimi; har mazmun — alohida bo‘lim, bitta tugma): statistika, e’lon, yangi a’zo xabari; admin uchun — video/audio va tanga sozlamalari */
 async function renderPanel(){
   const d = await api("/fapi/manage"), adm = d.me === "admin";
@@ -5294,7 +5304,7 @@ async function renderPanel(){
   const PS = [["stat", "📊", "Statistika", `${d.items.length} a’zo · ${on} ta hozir ilovada`], ["xabar", "📣", "Xabarlar", "E’lon, yangi a’zo xabari, hafta natijalari"],
     ["zaxira", "🗄", "Zaxira nusxa", ch && ch.err ? `<b style="color:var(--bad)">⚠️ kanal yangilanmayapti</b>` : `Kunlik nusxa${ch ? ` · kanal ${ch.on ? "ulangan" : "ulanmagan"}` : ""}`],
     ["kitob", "📚", "Kitoblar", adm ? "Ustoz tavsiyasi, a’zolar testlari" : "A’zolar testlari nazorati"], ["fb", "💬", "Murojaatlar", `<span id="pFbN">Taklif va shikoyatlar</span>`],
-    ...(adm ? [["kontent", "⚙️", "Kontent va sozlamalar", "Video va audio, tangalar"]] : []), ["buyruq", "🤖", "Botdagi buyruqlar", "Bot chatida yoziladigan buyruqlar"]];
+    ...(adm && d.ai ? [["ai", "🧠", "SI xizmatlari", !d.ai.list.length ? "kalit ulanmagan" : `${d.ai.list.length} ta xizmat · ${d.ai.list.filter(x => x.models.some(m => !m.why)).length} tasi tayyor`]] : []), ...(adm ? [["kontent", "⚙️", "Kontent va sozlamalar", "Video va audio, tangalar"]] : []), ["buyruq", "🤖", "Botdagi buyruqlar", "Bot chatida yoziladigan buyruqlar"]];
   $("#app").innerHTML = header("Panel", adm ? "Admin boshqaruvi" : "Menejer boshqaruvi") + `
     <div class="list" id="pMenu">${PS.map(([k, ic, t, m]) => `<button class="item" ${k === "fb" ? `id="pFb"` : `data-ps="${k}"`} style="width:100%;text-align:left"><span style="font-size:22px;width:30px;text-align:center">${ic}</span><div class="body"><div class="t">${t}</div><div class="meta">${m}</div></div><span class="muted">›</span></button>`).join("")}</div>
     <button class="btn ghost sm" id="pBack" hidden>‹ Panel</button>
@@ -5317,6 +5327,7 @@ async function renderPanel(){
     ${adm ? `<section data-psec="kontent" hidden><h2>⚙️ Kontent va sozlamalar</h2><div class="list">
       <button class="item" id="pVid" style="width:100%;text-align:left"><span style="font-size:22px">🎬</span><div class="body"><div class="t">Video darslar va audio</div><div class="meta">Kanal postlari, havolalar, audio fayllar holati</div></div><span class="muted">›</span></button>
       <button class="item" id="pCoin" style="width:100%;text-align:left"><span style="font-size:22px">🪙</span><div class="body"><div class="t">Tanga sozlamalari</div><div class="meta">Bo‘limlar bo‘yicha tanga miqdori</div></div><span class="muted">›</span></button></div></section>` : ""}
+    ${adm && d.ai ? `<section data-psec="ai" hidden><h2>🧠 SI xizmatlari</h2><div id="aiBox">${aiBoxHtml(d.ai)}</div></section>` : ""}
     <section data-psec="buyruq" hidden><h2>🤖 Botdagi buyruqlar</h2><div class="list">${[["/stat", "Qisqa statistika"], ["/menejer", "Shu panelni ochish"], ["/zaxira", "Zaxira nusxani hozir olish"], ...(adm ? [["/skan", "Kanaldagi eski video va audiolarni ulash"]] : [])].map(([c, t]) => `<div class="item"><div class="body"><div class="t">${c}</div><div class="meta">${t}</div></div></div>`).join("")}</div></section>`;
   bindHeader();
   const pShow = k => { S.pSec = k || null; $("#pMenu").hidden = !!k; $("#pBack").hidden = !k; document.querySelectorAll("[data-psec]").forEach(x => x.hidden = x.dataset.psec !== k); };
@@ -5344,6 +5355,9 @@ async function renderPanel(){
   $("#pBkNow").onclick = async () => { const b = $("#pBkNow"); b.disabled = true; try { const r = await post({ backup_now:true }); toast(r.sent ? "📥 Zaxira Telegram’ga yuborildi" : "Yuborib bo‘lmadi"); } catch(e){} finally { b.disabled = false; } };
   const bc = $("#pBkCh"); if (bc) bc.onclick = () => { haptic(); openBkChan(d.chan, post); };
   api("/fapi/feedback?st=new").then(f => { const n = $("#pFbN"); if (n) n.innerHTML = f.new ? `<b style="color:var(--bad)">${f.new} ta yangi</b> · ${f.done} ta ko‘rilgan` : `Yangi yo‘q · ${f.done} ta ko‘rilgan`; }).catch(() => {});
+  const aiBind = () => { const t = $("#aiTest"); if (t) t.onclick = async () => { t.disabled = true; t.textContent = "⏳ Tekshirilmoqda…";
+    try { const r = await post({ ai_test:true }); $("#aiBox").innerHTML = aiBoxHtml(r.ai, r.test); aiBind(); } catch(e){ t.disabled = false; t.textContent = "🔌 Hammasini tekshirish"; } }; };
+  aiBind();
   const pv = $("#pVid"); if (pv) pv.onclick = () => { haptic(); kVideoList().catch(e => toast(e.message)); };
   const pc = $("#pCoin"); if (pc) pc.onclick = () => { haptic(); kCoins("mgr").catch(e => toast(e.message)); };
 }
