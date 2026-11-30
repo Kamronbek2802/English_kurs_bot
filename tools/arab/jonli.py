@@ -18,8 +18,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 SRC, OUT = Path(sys.argv[1]), Path(__file__).parent.parent.parent / "kurs" / "arab365" / "audio"
 SR, GAP = 22050, 0.25
 # harakatsiz yozuvi boshqacha ham o'qiladigan so'zlar: yozuv faqat nomi harakatli bo'lsa olinadi
-AMBIG = set("عالم ذهب درس رجل سكر جد ولد دار قلب حبل خاتم مدرسة نعم كتاب أب أم كلب ملك علم كتب جمل حجر قمر شجر عنب ورقة ظل".split())
-REJECT = set("ضيف صديق غرفة ساعة طريق ذهب".split())          # paketga yig'ilgach qayta tekshiruvda tanilmagan yoki odam eshitib rad etgan so'zlar
+AMBIG = set("عالم ذهب درس رجل سكر جد ولد دار قلب حبل خاتم مدرسة نعم كتاب أب أم كلب ملك علم كتب جمل حجر قمر شجر عنب ورقة ظل سهل".split())
+REJECT = set("ضيف صديق غرفة ساعة طريق ذهب مدرسة فراشة".split())          # paketga yig'ilgach qayta tekshiruvda tanilmagan yoki odam eshitib rad etgan so'zlar
 D = re.compile("[ً-ْٰـ]")
 cand = json.loads((SRC / "cand.json").read_text(encoding="utf-8"))
 H = json.loads(Path(sys.argv[2]).read_text(encoding="utf-8"))
@@ -35,7 +35,7 @@ for h in H:
     bare = D.sub("", h["w"])
     if not h["same"] or h["clash"] or bare in REJECT or h["act"] < 0.16 or h["snr"] < 35 or h["clip"] > 0.01 or (h["lp"] or -9) < -1.05:
         continue
-    if bare in AMBIG and not h["harakat"] or good[sp(h["file"])] / tot[sp(h["file"])] < 0.3:
+    if bare in AMBIG and not h["harakat"] or good[sp(h["file"])] / tot[sp(h["file"])] < 0.25:
         continue
     k = (RANK.get(h["lic"], 1), -h["lp"])
     if h["w"] not in pick or k < pick[h["w"]][0]:
