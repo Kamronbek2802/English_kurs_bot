@@ -373,7 +373,7 @@ async def out_coins(uid, courses) -> list:
         c = r["course"]
         if c not in courses:
             if c in K._kurs and r["kind"] not in ("bquiz", "read", "lugat"):
-                continue                          # oila botida yo'q kursniki (arab)
+                continue                          # oila botida yo'q kursniki (arab, turk)
             c = "coin"
         ref = str(r["ref"] or "")
         if not ref or ref.startswith(("fin:", "tx:")):

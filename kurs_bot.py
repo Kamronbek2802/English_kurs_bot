@@ -1116,7 +1116,7 @@ _AR_LET = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "
 
 def _norm_ans(s) -> str:
     s = _AR_MARK.sub("", str(s or "")).translate(_AR_LET)          # arabcha: harakatsiz va hamzasiz yozilgani ham to'g'ri
-    s = str(s or "").lower().replace("’", "'").replace("‘", "'").strip()
+    s = s.replace("İ", "i").lower().replace("ı", "i").replace("’", "'").replace("‘", "'").strip()
     s = re.sub(r"[^\w' ]+", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
     return re.sub(r"^(the|a|an) ", "", s)
@@ -1126,7 +1126,7 @@ def ans_ok(q: dict, given) -> bool:
     if given is None or str(given).strip() == "":
         return False
     if q.get("t") in ("mcq", "tfng", "ynng"):
-        return str(given).strip().upper() == str(q["a"]).strip().upper()
+        return str(given).strip().casefold() == str(q["a"]).strip().casefold()          # upper() emas: turkcha «ı» va «i» ikkalasi ham «I» bo'lib qolardi
     g = _norm_ans(given)
     return any(g == _norm_ans(a) for a in str(q["a"]).split("|"))
 
@@ -4000,18 +4000,21 @@ def duel_lg(course) -> str:
     return kurs_lang(course) if course in _kurs else "en"
 
 
-def duel_ar_qs(pool: list, seed: int) -> list:
-    """🕌 Arab dueli: ma'no, arabchasini top, eshitib top va o'qilishi — aralash."""
+LG_DUEL = {"ar": ("🕌", "Arab", "arab", "Arabchasini"), "tr": ("🇹🇷", "Turk", "turk", "Turkchasini")}      # alohida dueli bor kurslar
+
+
+def duel_self_qs(pool: list, seed: int, lg: str) -> list:
+    """🕌 Arab / 🇹🇷 turk dueli: ma'no, so'zini top, eshitib top va (arabda o'qilishi, turkchada eshitib ma'nosi) — aralash."""
     import random
     rnd = random.Random(seed)
     words = rnd.sample(pool, min(DUEL_N, len(pool)))
-    kinds = [("meaning", "uzar", "listen", "tr")[i % 4] for i in range(len(words))]
+    kinds = [("meaning", "uzar", "listen", "tr" if lg == "ar" else "hear")[i % 4] for i in range(len(words))]
     rnd.shuffle(kinds)
     qs = []
     for w, k in zip(words, kinds):
         if k == "tr" and (not w["pos"] or len({x["pos"] for x in pool if x["pos"]}) < 4):
             k = "meaning"
-        f = {"meaning": "uz", "tr": "pos"}.get(k, "w")
+        f = {"meaning": "uz", "hear": "uz", "tr": "pos"}.get(k, "w")
         others = sorted({x[f] for x in pool if x[f] and x[f] != w[f] and x["uz"] != w["uz"]})
         opts = rnd.sample(others, min(3, len(others))) + [w[f]]
         rnd.shuffle(opts)
@@ -4019,11 +4022,12 @@ def duel_ar_qs(pool: list, seed: int) -> list:
         if k == "meaning":
             q.update({"pos": w["pos"], "tag": "🔤 Ma’nosini toping"})
         elif k == "uzar":
-            q.update({"w": w["uz"], "tag": "📝 Arabchasini toping"})
+            q.update({"w": w["uz"], "tag": f"📝 {LG_DUEL[lg][3]} toping"})
         elif k == "tr":
             q.update({"tag": "🗣 Qanday o‘qiladi?"})
         else:
-            q.update({"w": "🎧 Tinglang va toping", "tag": "🎧 Eshitib toping", "say": w["w"], "pk": f"ar{(w['day'] - 1) // 14 + 1:02d}", "alt": w["uz"]})
+            q.update({"w": "🎧 Tinglang va toping", "tag": "🎧 Eshitib ma’nosini toping" if k == "hear" else "🎧 Eshitib toping", "say": w["w"], "pk": f"{lg}{(w['day'] - 1) // 14 + 1:02d}",
+                      "alt": w["w"] if k == "hear" else w["uz"]})
         qs.append(q)
     return qs
 
@@ -4812,13 +4816,14 @@ async def f_kurs_duel(request, body):
     if not await kurs_enr(uid, key):
         raise FamError("Avval kursga yoziling.", 403)
     sp = duel_opp(uid, request.query.get("vs") or body.get("vs"))
-    ar, who = kurs_lang(key) == "ar", None
-    if ar:                                               # 🕌 raqib faqat shu kursda o'qiyotganlardan
+    lg, who = kurs_lang(key), None
+    ld = LG_DUEL.get(lg)
+    if ld:                                               # 🕌 raqib faqat shu kursda o'qiyotganlardan
         st_ = {r["user_id"] for r in await db.fetch("SELECT user_id FROM kurs_enroll WHERE course=?", key)}
         who = [x for x in friends_of(uid) if x in st_ and can_meet(uid, x)]
         sp = sp if sp in who else (who[0] if who else None)
         if not sp:
-            raise FamError("Arab dueli uchun raqib kerak — do‘stingiz ham arab kursiga yozilsin.")
+            raise FamError(f"{ld[1]} dueli uchun raqib kerak — do‘stingiz ham {ld[2]} kursiga yozilsin.")
     if not sp or not await kurs_enr(sp, key):
         raise FamError(f"Duel uchun {member_name(sp) if sp else 'raqibingiz'} ham kursga yozilishi kerak.")
 
@@ -4826,10 +4831,10 @@ async def f_kurs_duel(request, body):
         pool = await duel_pool(c, key, uid, sp)
         if len(pool) < 5:
             raise FamError("Duel uchun so‘zlar hali yetarli emas.")
-        return duel_ar_qs(pool, seed) if ar else duel_make_qs(pool, seed)
-    x = await duel_api(request, body, uid, sp, key, key, mk, note="🕌 Arab tili so‘zlari" if ar else "", who=who)
-    if ar and request.method == "GET" and not request.query.get("m") and not request.query.get("lite"):
-        R, N = await elo_table(lg="ar")
+        return duel_self_qs(pool, seed, lg) if ld else duel_make_qs(pool, seed)
+    x = await duel_api(request, body, uid, sp, key, key, mk, note=f"{ld[0]} {ld[1]} tili so‘zlari" if ld else "", who=who)
+    if ld and request.method == "GET" and not request.query.get("m") and not request.query.get("lite"):
+        R, N = await elo_table(lg=lg)
         x["board"] = [{"id": m, "name": member_name(m), "r": round(R[m]), "n": N[m], "lvl": elo_lvl(R[m])}
                       for m in sorted((m for m in R if m == uid or can_see(uid, m)), key=lambda m: -R[m])[:10]]
     return x
@@ -5603,7 +5608,7 @@ async def f_duel_inbox(request, body):
         x = duel_pub(m, d, uid, t)
         cf = x.get("cfg") or {}
         items.append({"id": m["id"], "state": m["state"], "mode": m["mode"], "mode_t": x["mode_t"], "from_name": x["from_name"], "op_name": x["op_name"],
-                      "mine": x["mine"], "label": cf.get("label") or (f"📚 {x['book']}" if x.get("book") else "") or ("🕌 Arab tili dueli" if duel_lg(m["course"]) == "ar" else ""), "warn": cf.get("warn"),
+                      "mine": x["mine"], "label": cf.get("label") or (f"📚 {x['book']}" if x.get("book") else "") or (f"{LG_DUEL[duel_lg(m['course'])][0]} {LG_DUEL[duel_lg(m['course'])][1]} tili dueli" if duel_lg(m["course"]) in LG_DUEL else ""), "warn": cf.get("warn"),
                       "expires": x.get("expires"), "view": duel_view(m["course"]), "course": m["course"], "says": x.get("says")})
     return {"now": t, "items": items}
 

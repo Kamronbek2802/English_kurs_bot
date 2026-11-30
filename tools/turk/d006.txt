@@ -1,0 +1,55 @@
+# Sonlar 0–10 | 0 dan 10 gacha sanaysiz, yosh va telefon raqamini aytasiz.
+@explain
+[[sıfır]] — 0
+[[bir]] — 1, [[iki]] — 2, [[üç]] — 3, [[dört]] — 4, [[beş]] — 5
+[[altı]] — 6, [[yedi]] — 7, [[sekiz]] — 8, [[dokuz]] — 9, [[on]] — 10
+
+O‘zbekchaga juda yaqin, faqat talaffuz farqli. Farqiga e’tibor bering: olti — [[altı]], yetti — [[yedi]], to‘qqiz — [[dokuz]].
+
+**Sondan keyin ko‘plik qo‘shimchasi qo‘yilmaydi** (o‘zbekchadagidek):
+[[üç kitap]] — uch(ta) kitob, [[beş öğrenci]] — besh(ta) o‘quvchi.
+«-ta» kerak emas; [[tane]] — «dona»: [[iki tane elma]] — ikki dona olma.
+
+**Nechta?** — [[Kaç?]]
+[[Kaç kitap?]] — Nechta kitob?
+[[Kaç yaşındasın?]] — Necha yoshdasan?
+[[On yaşındayım.]] — O‘n yoshdaman.
+[[Telefon numaran kaç?]] — Telefon raqaming nechchi?
+
+[[Kaç]] — «qoch» emas, **necha**!
+@q [[yedi]] — nechchi? | 7 | 6 | 8 | 2 = [[yedi]] — yetti.
+@q «9» turkchada qaysi? | dokuz | sekiz | doksan | otuz = [[dokuz]] — to‘qqiz.
+@q «Uchta kitob» qaysi? | üç kitap | üç kitaplar | üçta kitap | kitap üç = Sondan keyin ko‘plik yo‘q: [[üç kitap]].
+@q [[Kaç yaşındasın?]] — ma’nosi? | Necha yoshdasan? | Qayerdasan? | Isming nima? | Nechta kitob? = [[kaç]] — necha, [[yaş]] — yosh.
+@q [[İki]] + [[üç]] nechchi bo‘ladi? | beş | dört | altı | bir = 2 + 3 — [[beş]].
+@q [[kaç]] — ma’nosi? | necha, nechta | qoch | qachon | qayer = [[Kaç kitap?]] — Nechta kitob?
+@g «Olti» — turkcha yozing: ___ | altı = [[altı]]
+@g «O‘n yoshdaman»: ___ yaşındayım. | on = [[On yaşındayım.]]
+@w kaç | necha, nechta | Kaç kitap var? | Nechta kitob bor? | 🔢
+@w kitap | kitob | Üç kitap var. | Uchta kitob bor | 📖
+@w elma | olma | Beş elma var. | Beshta olma bor | 🍎
+@w tane | dona, ta | İki tane elma. | Ikki dona olma | ☝️
+@w yaş | yosh | On yaşındayım. | O‘n yoshdaman | 🎂
+@w telefon | telefon | Telefon numaran kaç? | Telefon raqaming nechchi? | 📱
+@w numara | raqam | Bu numara kaç? | Bu raqam nechchi? | #️⃣
+@read — Merhaba! Adın ne?
+— Benim adım Elif.
+— Kaç yaşındasın?
+— Dokuz yaşındayım. Sen kaç yaşındasın?
+— Ben on yaşındayım.
+— Kaç kitap var?
+— Yedi kitap var.
+@rq Elif necha yoshda? | 9 | 10 | 7 | 8 = [[Dokuz yaşındayım.]]
+@rq Nechta kitob bor? | 7 | 9 | 10 | 6 = [[Yedi kitap var.]]
+@rq Kim kattaroq? | Elif bilan suhbatlashayotgan kishi | Elif | ikkalasi teng | aytilmagan = 10 yosh va 9 yosh.
+@listen Raqamlar
+A: Kaç elma var?
+B: Sekiz elma var.
+A: Telefon numaran kaç?
+B: Sıfır beş üç iki.
+A: Kaç yaşındasın?
+B: Altı yaşındayım.
+@lq [2] Nechta olma bor? | 8 | 7 | 9 | 6 = [[Sekiz elma var.]]
+@lq [4] Qaysi raqam aytildi? | 0532 | 0523 | 0432 | 0352 = [[Sıfır beş üç iki.]]
+@lq [6] Bola necha yoshda? | 6 | 7 | 8 | 5 = [[Altı yaşındayım.]]
+@write Yozing: Mening ismim Elif. To‘qqiz yoshdaman. Uchta kitob bor. | Benim adım Elif. Dokuz yaşındayım. Üç kitap var. | 7
