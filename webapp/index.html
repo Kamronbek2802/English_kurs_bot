@@ -1788,13 +1788,15 @@ const HD = { src:"mix", game:"mix", b:null, pick:"unit", lb:null, us:[], tp:"", 
 const hdWarnHtml = m => { const w = m.cfg && m.cfg.warn; if (!w) return "";
   return `<p class="hdwarn">⚠️ ${w.all === 1 ? `Siz bu unitdan hali ${w.pass || 50}% ishlamagansiz` : `Siz ${w.n} ta qismni hali ${w.pass || 50}% ishlamagansiz`}: ${esc(w.names.join(", "))}${w.n > 3 ? " …" : ""}. Shunda ham qabul qilasizmi?</p>`; };
 function hdGo(src, b, u){ Object.assign(HD, { src, game:src === "gram" ? "gram" : "mix", pick:"unit", lb:b, us:u ? [`${b}:${u}`] : [], tp:"", want:u ? `${b}:${u}` : null, back:"lugat" });
+  HD.tab = S.tab === "lugat" ? "lugat" : null;          // «Darsliklar» bo'limidan — Duel bo'limida ochiladi (u yashirilgan bo'lsa, Kursda), «‹» qaytaradi
+  if (HD.tab) S.tab = TABS_().some(t => t[0] === "duel") ? "duel" : "kurs";
   S.lgDuel = null; S.kView = "hduel"; haptic(); render(); window.scrollTo(0, 0); }
 const hdReq = () => { const lg = HD.src === "lugat" || HD.src === "gram";
   return { src:HD.src, game:HD.game, b:HD.src === "book" && HD.b != null ? HD.b : "", us:lg && HD.pick === "unit" ? HD.us.join(",") : "",
     tp:lg && HD.pick === "topic" ? HD.tp : "", ds:HD.src === "kurs" ? HD.ds.join(",") : "", n:HD.n, lv:HD.lv }; };
 const DSRC_H = { book:true, get:() => `/fapi/hduel?src=${HD.src}&game=${HD.game}${dvq()}`, post:"/fapi/hduel",
   body:() => ({ ...hdReq(), ...dvb() }),
-  getM:() => S.hdM, setM:v => { S.hdM = v; }, alive:() => S.tab === "kurs" && S.kView === "hduel" };
+  getM:() => S.hdM, setM:v => { S.hdM = v; }, alive:() => S.tab === "kurs" && S.kView === "hduel" || S.tab === "duel" && kEn() };
 const hdCls = (me, op, P) => op >= P ? (me >= P ? "g" : "y") : me >= P ? "b" : "n";     // 🟢 ikkalasi · 🟡 raqib · 🔵 siz · ⚪ hech kim
 const hdKind = () => HD.src === "gram" ? 2 : 1;                                // unit bayrog'i: 1 — so'zlar, 2 — grammatika
 /* raqibga qarab endi mumkin bo'lmagan tanlovlar tozalanadi */
@@ -1956,7 +1958,7 @@ async function renderHDuel(fetch = true){
     loc(); });
   const hl = $("[data-hl]"); if (hl) hl.onclick = () => { HD.lock = !HD.lock; loc(); };
   document.querySelectorAll("[data-hall]").forEach(b => b.onclick = () => { HD.us = b.dataset.hall === "both" ? (HD._all || []).slice() : []; haptic(); loc(); });
-  if (HD.back) { const kb = $("#kvBack"); if (kb) kb.onclick = () => { const bk = HD.back; HD.back = null; dStop(); haptic(); S.kView = bk; if (LG.u) lgOpen(LG.b, LG.u); else render(); window.scrollTo(0, 0); }; }
+  if (HD.back && (!HD.tab || S.kView === "hduel")) { const kb = $("#kvBack"); if (kb) kb.onclick = () => { const bk = HD.back; HD.back = null; dStop(); haptic(); S.kView = HD.tab ? null : bk; if (HD.tab) { S.tab = HD.tab; HD.tab = null; drawNav(); } if (LG.u) lgOpen(LG.b, LG.u); else render(); window.scrollTo(0, 0); }; }
   const wk = $("#hdWeak"); if (wk) wk.onclick = () => { haptic();
     if (HD.src === "kurs") HD.ds = mineW.map(w => +w.rk.slice(2)); else { HD.pick = "unit"; HD.us = mineW.map(w => w.rk); }
     hdClean(L); if (!(HD.src === "kurs" ? HD.ds : HD.us).length) toast("Bu manbada zaif joylaringiz yo‘q");
@@ -1983,7 +1985,7 @@ async function renderHDuel(fetch = true){
   document.querySelectorAll("[data-dno]").forEach(b => b.onclick = async () => { await act({ action:"decline", match:+b.dataset.dno }); renderHDuel(); });
   document.querySelectorAll("[data-dpl]").forEach(b => b.onclick = async () => { if (!await okWarn(+b.dataset.dpl)) return; dAsyncPlay(+b.dataset.dpl); });
   const sig = JSON.stringify(L.open.map(m => [m.id, m.state, !!m.op_fin]));
-  dLoop(async () => { if (S.kView !== "hduel" || S.hdM) return dStop(); if (Date.now() % 2000 > 1000) return;
+  dLoop(async () => { if (S.kView !== "hduel" && S.tab !== "duel" || S.hdM) return dStop(); if (Date.now() % 2000 > 1000) return;
     try { const j = await dGet("&lite=1", DPO); const lv = j.open.find(m => m.state === "live");
       if (lv) { S.hdM = lv.id; dStop(); haptic("heavy"); return renderHDuel(); }
       if (JSON.stringify(j.open.map(m => [m.id, m.state, !!m.op_fin])) !== sig) { dStop(); renderHDuel(); } } catch(e){} }, 1000);
