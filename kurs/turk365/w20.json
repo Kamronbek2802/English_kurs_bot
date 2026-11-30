@@ -2087,6 +2087,20 @@
       "pic": "🧑‍🔧"
      },
      {
+      "w": "testere",
+      "pos": "",
+      "uz": "arra",
+      "ex": "Babam testereyle tahtayı kesti. — Otam arra bilan taxtani kesdi",
+      "pic": "🪚"
+     },
+     {
+      "w": "tutkal",
+      "pos": "",
+      "uz": "yelim",
+      "ex": "Kırık sandalyeyi tutkalla yapıştırdım. — Singan stulni yelim bilan yopishtirdim",
+      "pic": "🧴"
+     },
+     {
       "w": "boyamak",
       "pos": "",
       "uz": "bo‘yamoq",
@@ -2125,12 +2139,25 @@
     "qs": [
      {
       "t": "mcq",
+      "q": "[[tavan]] — ma’nosi?",
+      "opts": [
+       "stul",
+       "shift",
+       "katta ko‘cha",
+       "ko‘l"
+      ],
+      "a": "shift",
+      "why": "[[Salonun tavanı çok yüksek.]] — Zalning shifti juda baland.",
+      "say": "tavan"
+     },
+     {
+      "t": "mcq",
       "q": "«shift» turkchada qaysi?",
       "opts": [
-       "belgesel",
-       "çizgili",
-       "bulmak",
-       "tavan"
+       "çivi",
+       "hemen",
+       "tavan",
+       "beri"
       ],
       "a": "tavan",
       "why": "[[Salonun tavanı çok yüksek.]] — Zalning shifti juda baland.",
@@ -2138,168 +2165,12 @@
      },
      {
       "t": "mcq",
-      "q": "[[tamirci]] — ma’nosi?",
-      "opts": [
-       "quvnoq",
-       "lira (pul birligi)",
-       "usta (ta’mirchi)",
-       "ertak"
-      ],
-      "a": "usta (ta’mirchi)",
-      "why": "[[Tamirci musluğa baktı.]] — Usta jo‘mrakka qaradi.",
-      "say": "tamirci"
-     },
-     {
-      "t": "mcq",
-      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
-      "opts": [
-       "shift",
-       "dush qabul qilmoq",
-       "o‘zbek",
-       "gripp"
-      ],
-      "a": "shift",
-      "why": "[[tavan]] — shift.",
-      "say": "tavan"
-     },
-     {
-      "t": "mcq",
-      "q": "«supurgi, changyutgich» turkchada qaysi?",
-      "opts": [
-       "sağ",
-       "süpürge",
-       "kulaklık",
-       "şarkı"
-      ],
-      "a": "süpürge",
-      "why": "[[Süpürgeyle yerleri temizledim.]] — Supurgi bilan yerlarni tozaladim.",
-      "sayA": "süpürge"
-     },
-     {
-      "t": "mcq",
-      "q": "[[süpürge]] — ma’nosi?",
-      "opts": [
-       "so‘ramoq",
-       "hayron",
-       "supurgi, changyutgich",
-       "daqiqa"
-      ],
-      "a": "supurgi, changyutgich",
-      "why": "[[Süpürgeyle yerleri temizledim.]] — Supurgi bilan yerlarni tozaladim.",
-      "say": "süpürge"
-     },
-     {
-      "t": "mcq",
-      "q": "«lampochka» turkchada qaysi?",
-      "opts": [
-       "temiz",
-       "ampul",
-       "müze",
-       "beden"
-      ],
-      "a": "ampul",
-      "why": "[[Koridordaki ampul yanmıyor.]] — Koridordagi lampochka yonmayapti.",
-      "sayA": "ampul"
-     },
-     {
-      "t": "mcq",
-      "q": "«usta (ta’mirchi)» turkchada qaysi?",
-      "opts": [
-       "başlamak",
-       "niçin",
-       "yoğun",
-       "tamirci"
-      ],
-      "a": "tamirci",
-      "why": "[[Tamirci musluğa baktı.]] — Usta jo‘mrakka qaradi.",
-      "sayA": "tamirci"
-     },
-     {
-      "t": "mcq",
-      "q": "«mebel» turkchada qaysi?",
-      "opts": [
-       "anıt",
-       "mobilya",
-       "dal",
-       "diz"
-      ],
-      "a": "mobilya",
-      "why": "[[Mobilyalar yarın gelecek.]] — Mebellar ertaga keladi.",
-      "sayA": "mobilya"
-     },
-     {
-      "t": "mcq",
-      "q": "[[boyamak]] — ma’nosi?",
-      "opts": [
-       "bo‘yamoq",
-       "sumka",
-       "pochta",
-       "teatr"
-      ],
-      "a": "bo‘yamoq",
-      "why": "[[Odamı maviye boyadım.]] — Xonamni ko‘kka bo‘yadim.",
-      "say": "boyamak"
-     },
-     {
-      "t": "mcq",
-      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
-      "opts": [
-       "mebel",
-       "o‘xshamoq",
-       "kiymoq",
-       "balkon"
-      ],
-      "a": "mebel",
-      "why": "[[mobilya]] — mebel.",
-      "say": "mobilya"
-     },
-     {
-      "t": "mcq",
-      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
-      "opts": [
-       "usta (ta’mirchi)",
-       "lug‘at",
-       "xohlamoq, so‘ramoq",
-       "do‘kon, magazin"
-      ],
-      "a": "usta (ta’mirchi)",
-      "why": "[[tamirci]] — usta (ta’mirchi).",
-      "say": "tamirci"
-     },
-     {
-      "t": "mcq",
-      "q": "[[tavan]] — ma’nosi?",
-      "opts": [
-       "shift",
-       "yelka",
-       "non",
-       "mashina"
-      ],
-      "a": "shift",
-      "why": "[[Salonun tavanı çok yüksek.]] — Zalning shifti juda baland.",
-      "say": "tavan"
-     },
-     {
-      "t": "mcq",
-      "q": "«bo‘yamoq» turkchada qaysi?",
-      "opts": [
-       "horoz",
-       "boyamak",
-       "telefon",
-       "fırın"
-      ],
-      "a": "boyamak",
-      "why": "[[Odamı maviye boyadım.]] — Xonamni ko‘kka bo‘yadim.",
-      "sayA": "boyamak"
-     },
-     {
-      "t": "mcq",
       "q": "[[ampul]] — ma’nosi?",
       "opts": [
-       "stul",
-       "ko‘l",
+       "nega, nima uchun",
        "lampochka",
-       "katta ko‘cha"
+       "boshlamoq, boshlanmoq",
+       "tig‘iz, band"
       ],
       "a": "lampochka",
       "why": "[[Koridordaki ampul yanmıyor.]] — Koridordagi lampochka yonmayapti.",
@@ -2307,12 +2178,25 @@
      },
      {
       "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qon",
+       "fabrika, zavod",
+       "vokzal, stansiya",
+       "bo‘yamoq"
+      ],
+      "a": "bo‘yamoq",
+      "why": "[[boyamak]] — bo‘yamoq.",
+      "say": "boyamak"
+     },
+     {
+      "t": "mcq",
       "q": "[[mobilya]] — ma’nosi?",
       "opts": [
-       "tushuntirmoq (yo‘lni)",
+       "so‘ramoq",
        "mebel",
-       "yog‘moq",
-       "olma"
+       "hayron",
+       "daqiqa"
       ],
       "a": "mebel",
       "why": "[[Mobilyalar yarın gelecek.]] — Mebellar ertaga keladi.",
@@ -2323,13 +2207,195 @@
       "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
       "opts": [
        "supurgi, changyutgich",
-       "yoqtirmoq",
-       "latifa",
-       "kompyuter"
+       "haydovchi",
+       "oltmish",
+       "sotmoq"
       ],
       "a": "supurgi, changyutgich",
       "why": "[[süpürge]] — supurgi, changyutgich.",
       "say": "süpürge"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tutkal]] — ma’nosi?",
+      "opts": [
+       "yelim",
+       "non",
+       "qo‘l (yelkadan bilakkacha)",
+       "mashina"
+      ],
+      "a": "yelim",
+      "why": "[[Kırık sandalyeyi tutkalla yapıştırdım.]] — Singan stulni yelim bilan yopishtirdim.",
+      "say": "tutkal"
+     },
+     {
+      "t": "mcq",
+      "q": "[[süpürge]] — ma’nosi?",
+      "opts": [
+       "supurgi, changyutgich",
+       "novvoyxona; pech",
+       "xo‘roz",
+       "telefon"
+      ],
+      "a": "supurgi, changyutgich",
+      "why": "[[Süpürgeyle yerleri temizledim.]] — Supurgi bilan yerlarni tozaladim.",
+      "say": "süpürge"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tamirci]] — ma’nosi?",
+      "opts": [
+       "usta (ta’mirchi)",
+       "lira (pul birligi)",
+       "ertak",
+       "quvnoq"
+      ],
+      "a": "usta (ta’mirchi)",
+      "why": "[[Tamirci musluğa baktı.]] — Usta jo‘mrakka qaradi.",
+      "say": "tamirci"
+     },
+     {
+      "t": "mcq",
+      "q": "«mebel» turkchada qaysi?",
+      "opts": [
+       "öğretmen",
+       "mobilya",
+       "duş almak",
+       "ayak"
+      ],
+      "a": "mobilya",
+      "why": "[[Mobilyalar yarın gelecek.]] — Mebellar ertaga keladi.",
+      "sayA": "mobilya"
+     },
+     {
+      "t": "mcq",
+      "q": "[[testere]] — ma’nosi?",
+      "opts": [
+       "sumka",
+       "teatr",
+       "arra",
+       "pochta"
+      ],
+      "a": "arra",
+      "why": "[[Babam testereyle tahtayı kesti.]] — Otam arra bilan taxtani kesdi.",
+      "say": "testere"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "oyoq (sondan to‘piqqacha)",
+       "lampochka",
+       "sharf",
+       "ajoyib, zo‘r"
+      ],
+      "a": "lampochka",
+      "why": "[[ampul]] — lampochka.",
+      "say": "ampul"
+     },
+     {
+      "t": "mcq",
+      "q": "«bo‘yamoq» turkchada qaysi?",
+      "opts": [
+       "boyamak",
+       "kulaklık",
+       "sağ",
+       "şarkı"
+      ],
+      "a": "boyamak",
+      "why": "[[Odamı maviye boyadım.]] — Xonamni ko‘kka bo‘yadim.",
+      "sayA": "boyamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mebel",
+       "ertaga",
+       "olg‘a siljimoq, rivojlanmoq",
+       "baho; eslatma"
+      ],
+      "a": "mebel",
+      "why": "[[mobilya]] — mebel.",
+      "say": "mobilya"
+     },
+     {
+      "t": "mcq",
+      "q": "«usta (ta’mirchi)» turkchada qaysi?",
+      "opts": [
+       "bulmak",
+       "tamirci",
+       "belgesel",
+       "çizgili"
+      ],
+      "a": "tamirci",
+      "why": "[[Tamirci musluğa baktı.]] — Usta jo‘mrakka qaradi.",
+      "sayA": "tamirci"
+     },
+     {
+      "t": "mcq",
+      "q": "«yelim» turkchada qaysi?",
+      "opts": [
+       "beden",
+       "tutkal",
+       "temiz",
+       "müze"
+      ],
+      "a": "tutkal",
+      "why": "[[Kırık sandalyeyi tutkalla yapıştırdım.]] — Singan stulni yelim bilan yopishtirdim.",
+      "sayA": "tutkal"
+     },
+     {
+      "t": "mcq",
+      "q": "«lampochka» turkchada qaysi?",
+      "opts": [
+       "grip",
+       "fıkra",
+       "ampul",
+       "Özbek"
+      ],
+      "a": "ampul",
+      "why": "[[Koridordaki ampul yanmıyor.]] — Koridordagi lampochka yonmayapti.",
+      "sayA": "ampul"
+     },
+     {
+      "t": "mcq",
+      "q": "«supurgi, changyutgich» turkchada qaysi?",
+      "opts": [
+       "bilgisayar",
+       "istemek",
+       "süpürge",
+       "hoşlanmak"
+      ],
+      "a": "süpürge",
+      "why": "[[Süpürgeyle yerleri temizledim.]] — Supurgi bilan yerlarni tozaladim.",
+      "sayA": "süpürge"
+     },
+     {
+      "t": "mcq",
+      "q": "«arra» turkchada qaysi?",
+      "opts": [
+       "anıt",
+       "dal",
+       "diz",
+       "testere"
+      ],
+      "a": "testere",
+      "why": "[[Babam testereyle tahtayı kesti.]] — Otam arra bilan taxtani kesdi.",
+      "sayA": "testere"
+     },
+     {
+      "t": "mcq",
+      "q": "[[boyamak]] — ma’nosi?",
+      "opts": [
+       "bo‘yamoq",
+       "olma",
+       "yog‘moq",
+       "tushuntirmoq (yo‘lni)"
+      ],
+      "a": "bo‘yamoq",
+      "why": "[[Odamı maviye boyadım.]] — Xonamni ko‘kka bo‘yadim.",
+      "say": "boyamak"
      }
     ]
    },
@@ -2371,10 +2437,10 @@
       "t": "mcq",
       "q": "Yotoqxona qaysi rangda bo‘ldi?",
       "opts": [
-       "oq",
+       "yashil",
        "ko‘k",
-       "sariq",
-       "yashil"
+       "oq",
+       "sariq"
       ],
       "a": "ko‘k",
       "why": "[[Salon sarı, yatak odası mavi oldu.]]",
@@ -2398,10 +2464,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Banyonun tavanından su akıyor.",
        "Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız.",
-       "Duvarı da boyamak gerek mi?",
-       "Buyurun, sorun nedir?"
+       "Evet, bir merdiven lazım.",
+       "Buyurun, sorun nedir?",
+       "Yeni bir boru lazım. Bugün değiştirmeliyim."
       ],
       "a": "Buyurun, sorun nedir?",
       "why": "[[Buyurun, sorun nedir?]]",
@@ -2411,9 +2477,9 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
+       "Yeni bir boru lazım. Bugün değiştirmeliyim.",
+       "Evet, bir merdiven lazım.",
        "Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız.",
-       "Komşudan alacağım.",
-       "Buyurun, sorun nedir?",
        "Banyonun tavanından su akıyor."
       ],
       "a": "Banyonun tavanından su akıyor.",
@@ -2424,10 +2490,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Duvarı da boyamak gerek mi?",
-       "Evet, bir merdiven lazım.",
-       "Komşudan alacağım.",
-       "Yeni bir boru lazım. Bugün değiştirmeliyim."
+       "Buyurun, sorun nedir?",
+       "Banyonun tavanından su akıyor.",
+       "Yeni bir boru lazım. Bugün değiştirmeliyim.",
+       "Peki. Size başka bir şey lazım mı?"
       ],
       "a": "Yeni bir boru lazım. Bugün değiştirmeliyim.",
       "why": "[[Yeni bir boru lazım. Bugün değiştirmeliyim.]]",
@@ -2437,10 +2503,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Peki. Size başka bir şey lazım mı?",
-       "Buyurun, sorun nedir?",
+       "Komşudan alacağım.",
        "Duvarı da boyamak gerek mi?",
-       "Evet, bir merdiven lazım."
+       "Peki. Size başka bir şey lazım mı?",
+       "Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız."
       ],
       "a": "Duvarı da boyamak gerek mi?",
       "why": "[[Duvarı da boyamak gerek mi?]]",
@@ -2450,10 +2516,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
+       "Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız.",
        "Banyonun tavanından su akıyor.",
-       "Peki. Size başka bir şey lazım mı?",
        "Evet, bir merdiven lazım.",
-       "Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız."
+       "Duvarı da boyamak gerek mi?"
       ],
       "a": "Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız.",
       "why": "[[Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız.]]",
@@ -2463,10 +2529,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Yeni bir boru lazım. Bugün değiştirmeliyim.",
-       "Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız.",
+       "Komşudan alacağım.",
        "Peki. Size başka bir şey lazım mı?",
-       "Buyurun, sorun nedir?"
+       "Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız.",
+       "Evet, bir merdiven lazım."
       ],
       "a": "Peki. Size başka bir şey lazım mı?",
       "why": "[[Peki. Size başka bir şey lazım mı?]]",
@@ -2477,8 +2543,8 @@
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
        "Evet, bir merdiven lazım.",
-       "Komşudan alacağım.",
        "Yeni bir boru lazım. Bugün değiştirmeliyim.",
+       "Duvarı da boyamak gerek mi?",
        "Banyonun tavanından su akıyor."
       ],
       "a": "Evet, bir merdiven lazım.",
@@ -2489,10 +2555,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
+       "Evet, bir merdiven lazım.",
+       "Duvarı da boyamak gerek mi?",
        "Komşudan alacağım.",
-       "Peki. Size başka bir şey lazım mı?",
-       "Hayır, ona gerek yok. Ama iki saat su kullanmamalısınız.",
-       "Banyonun tavanından su akıyor."
+       "Peki. Size başka bir şey lazım mı?"
       ],
       "a": "Komşudan alacağım.",
       "why": "[[Komşudan alacağım.]]",
@@ -2502,10 +2568,10 @@
       "t": "mcq",
       "q": "Suv qayerdan oqyapti?",
       "opts": [
-       "derazadan",
-       "oshxona jo‘mragidan",
+       "hammom shiftidan",
        "devordan",
-       "hammom shiftidan"
+       "derazadan",
+       "oshxona jo‘mragidan"
       ],
       "a": "hammom shiftidan",
       "why": "[[Banyonun tavanından su akıyor.]]",
@@ -2515,10 +2581,10 @@
       "t": "mcq",
       "q": "Necha soat suv ishlatmaslik kerak?",
       "opts": [
-       "3",
        "1",
+       "2",
        "5",
-       "2"
+       "3"
       ],
       "a": "2",
       "why": "[[Ama iki saat su kullanmamalısınız.]]",
@@ -2528,10 +2594,10 @@
       "t": "mcq",
       "q": "Ustaga nima kerak?",
       "opts": [
-       "mix",
        "bo‘yoq",
+       "bolg‘a",
        "narvon",
-       "bolg‘a"
+       "mix"
       ],
       "a": "narvon",
       "why": "[[Evet, bir merdiven lazım.]]",
@@ -3354,6 +3420,13 @@
       "pic": "🥺"
      },
      {
+      "w": "hayal etmek",
+      "pos": "",
+      "uz": "tasavvur qilmoq, orzu qilmoq",
+      "ex": "Büyük bir ev hayal etmek kolay, yapmak zor. — Katta uyni tasavvur qilish oson, qurish qiyin",
+      "pic": "💭"
+     },
+     {
       "w": "günlük",
       "pos": "",
       "uz": "kundalik (daftar); kunlik",
@@ -3378,64 +3451,25 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "q": "[[unutulmaz]] — ma’nosi?",
       "opts": [
-       "yosh",
-       "oq",
-       "tig‘iz, band",
-       "faxr, g‘urur"
+       "sayohat, sayr",
+       "unutilmas",
+       "orasida",
+       "mehmon"
       ],
-      "a": "faxr, g‘urur",
-      "why": "[[gurur]] — faxr, g‘urur.",
-      "say": "gurur"
-     },
-     {
-      "t": "mcq",
-      "q": "«kundalik (daftar); kunlik» turkchada qaysi?",
-      "opts": [
-       "ev sahibi",
-       "kule",
-       "isim",
-       "günlük"
-      ],
-      "a": "günlük",
-      "why": "[[Her gece günlüğüme yazıyorum.]] — Har kecha kundaligimga yozaman.",
-      "sayA": "günlük"
-     },
-     {
-      "t": "mcq",
-      "q": "«faxr, g‘urur» turkchada qaysi?",
-      "opts": [
-       "fotoğraf",
-       "fabrika",
-       "gurur",
-       "siyah"
-      ],
-      "a": "gurur",
-      "why": "[[Seninle gurur duyuyorum.]] — Sen bilan faxrlanaman.",
-      "sayA": "gurur"
-     },
-     {
-      "t": "mcq",
-      "q": "[[albüm]] — ma’nosi?",
-      "opts": [
-       "keyingi, oldimizdagi",
-       "odatda",
-       "albom",
-       "sovqotmoq"
-      ],
-      "a": "albom",
-      "why": "[[Eski albümü dolaptan çıkardım.]] — Eski albomni shkafdan chiqardim.",
-      "say": "albüm"
+      "a": "unutilmas",
+      "why": "[[Unutulmaz bir yaz oldu.]] — Unutilmas yoz bo‘ldi.",
+      "say": "unutulmaz"
      },
      {
       "t": "mcq",
       "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "yordam",
-       "sabzi",
-       "qaysi",
-       "unutilmas"
+       "javob",
+       "unutilmas",
+       "pushti",
+       "tanishmoq"
       ],
       "a": "unutilmas",
       "why": "[[unutulmaz]] — unutilmas.",
@@ -3443,16 +3477,29 @@
      },
      {
       "t": "mcq",
-      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "q": "«faxr, g‘urur» turkchada qaysi?",
       "opts": [
-       "xotira",
-       "katta",
-       "asal oyi",
-       "yo‘l harakati, tirbandlik"
+       "boya",
+       "gurur",
+       "doktor",
+       "hastane"
       ],
-      "a": "xotira",
-      "why": "[[anı]] — xotira.",
-      "say": "anı"
+      "a": "gurur",
+      "why": "[[Seninle gurur duyuyorum.]] — Sen bilan faxrlanaman.",
+      "sayA": "gurur"
+     },
+     {
+      "t": "mcq",
+      "q": "[[günlük]] — ma’nosi?",
+      "opts": [
+       "kundalik (daftar); kunlik",
+       "sabzi",
+       "yarashmoq",
+       "maysa"
+      ],
+      "a": "kundalik (daftar); kunlik",
+      "why": "[[Her gece günlüğüme yazıyorum.]] — Har kecha kundaligimga yozaman.",
+      "say": "günlük"
      },
      {
       "t": "mcq",
@@ -3469,77 +3516,38 @@
      },
      {
       "t": "mcq",
-      "q": "[[veda]] — ma’nosi?",
+      "q": "[[hayal etmek]] — ma’nosi?",
       "opts": [
-       "yigirma",
-       "vidolashuv, xayrlashuv",
-       "bermoq",
-       "palto"
+       "ko‘krak",
+       "tasavvur qilmoq, orzu qilmoq",
+       "yangi",
+       "oldin, avval"
       ],
-      "a": "vidolashuv, xayrlashuv",
-      "why": "[[Veda günü herkes ağladı.]] — Vidolashuv kuni hamma yig‘ladi.",
-      "say": "veda"
+      "a": "tasavvur qilmoq, orzu qilmoq",
+      "why": "[[Büyük bir ev hayal etmek kolay, yapmak zor.]] — Katta uyni tasavvur qilish oson, qurish qiyin.",
+      "say": "hayal etmek"
      },
      {
       "t": "mcq",
-      "q": "«sog‘inmoq» turkchada qaysi?",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "reçel",
-       "fotoğraf",
-       "alışkanlık",
-       "özlemek"
+       "yordam",
+       "qaysi",
+       "katta",
+       "kundalik (daftar); kunlik"
       ],
-      "a": "özlemek",
-      "why": "[[Köyümüzü çok özledim.]] — Qishlog‘imizni juda sog‘indim.",
-      "sayA": "özlemek"
-     },
-     {
-      "t": "mcq",
-      "q": "«albom» turkchada qaysi?",
-      "opts": [
-       "buluşma",
-       "albüm",
-       "vize",
-       "kim"
-      ],
-      "a": "albüm",
-      "why": "[[Eski albümü dolaptan çıkardım.]] — Eski albomni shkafdan chiqardim.",
-      "sayA": "albüm"
-     },
-     {
-      "t": "mcq",
-      "q": "[[gurur]] — ma’nosi?",
-      "opts": [
-       "yarashmoq",
-       "sabzi",
-       "faxr, g‘urur",
-       "maysa"
-      ],
-      "a": "faxr, g‘urur",
-      "why": "[[Seninle gurur duyuyorum.]] — Sen bilan faxrlanaman.",
-      "say": "gurur"
-     },
-     {
-      "t": "mcq",
-      "q": "[[unutulmaz]] — ma’nosi?",
-      "opts": [
-       "salom",
-       "sun’iy intellekt",
-       "unutilmas",
-       "topshirmoq"
-      ],
-      "a": "unutilmas",
-      "why": "[[Unutulmaz bir yaz oldu.]] — Unutilmas yoz bo‘ldi.",
-      "say": "unutulmaz"
+      "a": "kundalik (daftar); kunlik",
+      "why": "[[günlük]] — kundalik (daftar); kunlik.",
+      "say": "günlük"
      },
      {
       "t": "mcq",
       "q": "«xotira» turkchada qaysi?",
       "opts": [
-       "konuk",
-       "gezi",
+       "buluşma",
        "anı",
-       "arasında"
+       "vize",
+       "kim"
       ],
       "a": "anı",
       "why": "[[Bu en güzel anım.]] — Bu eng go‘zal xotiram.",
@@ -3547,51 +3555,25 @@
      },
      {
       "t": "mcq",
-      "q": "«unutilmas» turkchada qaysi?",
+      "q": "«kundalik (daftar); kunlik» turkchada qaysi?",
       "opts": [
        "prova",
-       "ödev",
-       "unutulmaz",
-       "coğrafya"
+       "coğrafya",
+       "günlük",
+       "ödev"
       ],
-      "a": "unutulmaz",
-      "why": "[[Unutulmaz bir yaz oldu.]] — Unutilmas yoz bo‘ldi.",
-      "sayA": "unutulmaz"
-     },
-     {
-      "t": "mcq",
-      "q": "[[özlemek]] — ma’nosi?",
-      "opts": [
-       "sog‘inmoq",
-       "yosh, navqiron",
-       "yer usti o‘tish yo‘li",
-       "menyu"
-      ],
-      "a": "sog‘inmoq",
-      "why": "[[Köyümüzü çok özledim.]] — Qishlog‘imizni juda sog‘indim.",
-      "say": "özlemek"
-     },
-     {
-      "t": "mcq",
-      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
-      "opts": [
-       "biroz",
-       "til",
-       "albom",
-       "ehtiyot bo‘lmoq, e’tibor bermoq"
-      ],
-      "a": "albom",
-      "why": "[[albüm]] — albom.",
-      "say": "albüm"
+      "a": "günlük",
+      "why": "[[Her gece günlüğüme yazıyorum.]] — Har kecha kundaligimga yozaman.",
+      "sayA": "günlük"
      },
      {
       "t": "mcq",
       "q": "«vidolashuv, xayrlashuv» turkchada qaysi?",
       "opts": [
-       "yaşamak",
+       "fotoğraf",
+       "alışkanlık",
        "veda",
-       "uyku",
-       "çizme"
+       "reçel"
       ],
       "a": "veda",
       "why": "[[Veda günü herkes ağladı.]] — Vidolashuv kuni hamma yig‘ladi.",
@@ -3599,16 +3581,133 @@
      },
      {
       "t": "mcq",
-      "q": "[[günlük]] — ma’nosi?",
+      "q": "[[özlemek]] — ma’nosi?",
       "opts": [
-       "oldin, avval",
-       "ko‘krak",
-       "yangi",
-       "kundalik (daftar); kunlik"
+       "menyu",
+       "yosh, navqiron",
+       "sog‘inmoq",
+       "yer usti o‘tish yo‘li"
       ],
-      "a": "kundalik (daftar); kunlik",
-      "why": "[[Her gece günlüğüme yazıyorum.]] — Har kecha kundaligimga yozaman.",
-      "say": "günlük"
+      "a": "sog‘inmoq",
+      "why": "[[Köyümüzü çok özledim.]] — Qishlog‘imizni juda sog‘indim.",
+      "say": "özlemek"
+     },
+     {
+      "t": "mcq",
+      "q": "«albom» turkchada qaysi?",
+      "opts": [
+       "uyku",
+       "yaşamak",
+       "albüm",
+       "çizme"
+      ],
+      "a": "albüm",
+      "why": "[[Eski albümü dolaptan çıkardım.]] — Eski albomni shkafdan chiqardim.",
+      "sayA": "albüm"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "faxr, g‘urur",
+       "takrorlamoq",
+       "muzlatkich",
+       "sabzi"
+      ],
+      "a": "faxr, g‘urur",
+      "why": "[[gurur]] — faxr, g‘urur.",
+      "say": "gurur"
+     },
+     {
+      "t": "mcq",
+      "q": "[[albüm]] — ma’nosi?",
+      "opts": [
+       "odatda",
+       "keyingi, oldimizdagi",
+       "albom",
+       "sovqotmoq"
+      ],
+      "a": "albom",
+      "why": "[[Eski albümü dolaptan çıkardım.]] — Eski albomni shkafdan chiqardim.",
+      "say": "albüm"
+     },
+     {
+      "t": "mcq",
+      "q": "[[veda]] — ma’nosi?",
+      "opts": [
+       "palto",
+       "vidolashuv, xayrlashuv",
+       "bermoq",
+       "yigirma"
+      ],
+      "a": "vidolashuv, xayrlashuv",
+      "why": "[[Veda günü herkes ağladı.]] — Vidolashuv kuni hamma yig‘ladi.",
+      "say": "veda"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "biroz",
+       "asal oyi",
+       "yo‘l harakati, tirbandlik",
+       "xotira"
+      ],
+      "a": "xotira",
+      "why": "[[anı]] — xotira.",
+      "say": "anı"
+     },
+     {
+      "t": "mcq",
+      "q": "«sog‘inmoq» turkchada qaysi?",
+      "opts": [
+       "isim",
+       "ev sahibi",
+       "özlemek",
+       "kule"
+      ],
+      "a": "özlemek",
+      "why": "[[Köyümüzü çok özledim.]] — Qishlog‘imizni juda sog‘indim.",
+      "sayA": "özlemek"
+     },
+     {
+      "t": "mcq",
+      "q": "«tasavvur qilmoq, orzu qilmoq» turkchada qaysi?",
+      "opts": [
+       "fotoğraf",
+       "siyah",
+       "fabrika",
+       "hayal etmek"
+      ],
+      "a": "hayal etmek",
+      "why": "[[Büyük bir ev hayal etmek kolay, yapmak zor.]] — Katta uyni tasavvur qilish oson, qurish qiyin.",
+      "sayA": "hayal etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«unutilmas» turkchada qaysi?",
+      "opts": [
+       "sorun",
+       "beyaz",
+       "albüm",
+       "unutulmaz"
+      ],
+      "a": "unutulmaz",
+      "why": "[[Unutulmaz bir yaz oldu.]] — Unutilmas yoz bo‘ldi.",
+      "sayA": "unutulmaz"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gurur]] — ma’nosi?",
+      "opts": [
+       "topshirmoq",
+       "sun’iy intellekt",
+       "salom",
+       "faxr, g‘urur"
+      ],
+      "a": "faxr, g‘urur",
+      "why": "[[Seninle gurur duyuyorum.]] — Sen bilan faxrlanaman.",
+      "say": "gurur"
      }
     ]
    },
@@ -3624,9 +3723,9 @@
       "t": "mcq",
       "q": "Sardor shkafdan nima topdi?",
       "opts": [
-       "eski telefon",
-       "eski albom",
        "eski kundalik",
+       "eski albom",
+       "eski telefon",
        "xat"
       ],
       "a": "eski kundalik",
@@ -3637,10 +3736,10 @@
       "t": "mcq",
       "q": "Murat qayerga ko‘chgan?",
       "opts": [
-       "Ankaraga",
-       "Samarqandga",
        "Toshkentga",
-       "Izmirga"
+       "Ankaraga",
+       "Izmirga",
+       "Samarqandga"
       ],
       "a": "Izmirga",
       "why": "[[Murat geçen yıl İzmir’e taşındı]]",
@@ -3650,10 +3749,10 @@
       "t": "mcq",
       "q": "Ular yozda nima qilishadi?",
       "opts": [
-       "Film ko‘rishadi.",
-       "Kundalik yozishadi.",
        "Imtihon topshirishadi.",
-       "Dengizga tushib, tog‘ga chiqishadi."
+       "Film ko‘rishadi.",
+       "Dengizga tushib, tog‘ga chiqishadi.",
+       "Kundalik yozishadi."
       ],
       "a": "Dengizga tushib, tog‘ga chiqishadi.",
       "why": "[[Denize gireceğiz, dağa çıkacağız.]]",
@@ -3679,8 +3778,8 @@
       "opts": [
        "Anneanne, bu fotoğraftaki kız kim?",
        "Hayır ama göreceğiz. Unutulmaz bir macera olacak!",
-       "Çok güzeldin! Neredeydiniz?",
-       "Küçük bir köyde. O köyü çok özledim."
+       "Yazın seninle köye gideceğiz, söz!",
+       "Çok güzeldin! Neredeydiniz?"
       ],
       "a": "Anneanne, bu fotoğraftaki kız kim?",
       "why": "[[Anneanne, bu fotoğraftaki kız kim?]]",
@@ -3690,10 +3789,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Gerçekten mi? Evimiz şimdi kimin, biliyor musun?",
+       "O benim, on sekiz yaşındaydım.",
+       "Anneanne, bu fotoğraftaki kız kim?",
        "Çok güzeldin! Neredeydiniz?",
-       "Küçük bir köyde. O köyü çok özledim.",
-       "O benim, on sekiz yaşındaydım."
+       "Hayır ama göreceğiz. Unutulmaz bir macera olacak!"
       ],
       "a": "O benim, on sekiz yaşındaydım.",
       "why": "[[O benim, on sekiz yaşındaydım.]]",
@@ -3704,9 +3803,9 @@
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
        "Çok güzeldin! Neredeydiniz?",
-       "Anneanne, bu fotoğraftaki kız kim?",
        "Yazın seninle köye gideceğiz, söz!",
-       "Gerçekten mi? Evimiz şimdi kimin, biliyor musun?"
+       "Hayır ama göreceğiz. Unutulmaz bir macera olacak!",
+       "Küçük bir köyde. O köyü çok özledim."
       ],
       "a": "Çok güzeldin! Neredeydiniz?",
       "why": "[[Çok güzeldin! Neredeydiniz?]]",
@@ -3716,10 +3815,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Küçük bir köyde. O köyü çok özledim.",
-       "Çok güzeldin! Neredeydiniz?",
+       "Gerçekten mi? Evimiz şimdi kimin, biliyor musun?",
        "O benim, on sekiz yaşındaydım.",
-       "Gerçekten mi? Evimiz şimdi kimin, biliyor musun?"
+       "Hayır ama göreceğiz. Unutulmaz bir macera olacak!",
+       "Küçük bir köyde. O köyü çok özledim."
       ],
       "a": "Küçük bir köyde. O köyü çok özledim.",
       "why": "[[Küçük bir köyde. O köyü çok özledim.]]",
@@ -3729,10 +3828,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Yazın seninle köye gideceğiz, söz!",
        "O benim, on sekiz yaşındaydım.",
-       "Hayır ama göreceğiz. Unutulmaz bir macera olacak!",
-       "Küçük bir köyde. O köyü çok özledim."
+       "Yazın seninle köye gideceğiz, söz!",
+       "Anneanne, bu fotoğraftaki kız kim?",
+       "Hayır ama göreceğiz. Unutulmaz bir macera olacak!"
       ],
       "a": "Yazın seninle köye gideceğiz, söz!",
       "why": "[[Yazın seninle köye gideceğiz, söz!]]",
@@ -3742,10 +3841,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Gerçekten mi? Evimiz şimdi kimin, biliyor musun?",
-       "Hayır ama göreceğiz. Unutulmaz bir macera olacak!",
+       "Anneanne, bu fotoğraftaki kız kim?",
        "Çok güzeldin! Neredeydiniz?",
-       "Küçük bir köyde. O köyü çok özledim."
+       "Küçük bir köyde. O köyü çok özledim.",
+       "Gerçekten mi? Evimiz şimdi kimin, biliyor musun?"
       ],
       "a": "Gerçekten mi? Evimiz şimdi kimin, biliyor musun?",
       "why": "[[Gerçekten mi? Evimiz şimdi kimin, biliyor musun?]]",
@@ -3755,10 +3854,10 @@
       "t": "mcq",
       "q": "Eshitgan gapingiz qaysi?",
       "opts": [
-       "Anneanne, bu fotoğraftaki kız kim?",
-       "Yazın seninle köye gideceğiz, söz!",
-       "Çok güzeldin! Neredeydiniz?",
-       "Hayır ama göreceğiz. Unutulmaz bir macera olacak!"
+       "Gerçekten mi? Evimiz şimdi kimin, biliyor musun?",
+       "O benim, on sekiz yaşındaydım.",
+       "Hayır ama göreceğiz. Unutulmaz bir macera olacak!",
+       "Küçük bir köyde. O köyü çok özledim."
       ],
       "a": "Hayır ama göreceğiz. Unutulmaz bir macera olacak!",
       "why": "[[Hayır ama göreceğiz. Unutulmaz bir macera olacak!]]",
@@ -3768,10 +3867,10 @@
       "t": "mcq",
       "q": "Suratda buvi necha yoshda edi?",
       "opts": [
-       "16",
+       "8",
        "18",
-       "28",
-       "8"
+       "16",
+       "28"
       ],
       "a": "18",
       "why": "[[O benim, on sekiz yaşındaydım.]]",
@@ -3781,10 +3880,10 @@
       "t": "mcq",
       "q": "U nimani sog‘ingan?",
       "opts": [
-       "dengizni",
+       "qishloqni",
        "shaharni",
-       "maktabni",
-       "qishloqni"
+       "dengizni",
+       "maktabni"
       ],
       "a": "qishloqni",
       "why": "[[O köyü çok özledim.]]",
@@ -3794,10 +3893,10 @@
       "t": "mcq",
       "q": "Nimaga va’da berildi?",
       "opts": [
-       "yangi albom olishga",
        "uy olishga",
+       "surat chizishga",
        "yozda qishloqqa borishga",
-       "surat chizishga"
+       "yangi albom olishga"
       ],
       "a": "yozda qishloqqa borishga",
       "why": "[[Yazın seninle köye gideceğiz, söz!]]",
@@ -3949,11 +4048,11 @@
     "min": 12,
     "words": [
      {
-      "w": "günlük",
+      "w": "veda",
       "pos": "",
-      "uz": "kundalik (daftar); kunlik",
-      "ex": "Her gece günlüğüme yazıyorum. — Har kecha kundaligimga yozaman",
-      "pic": "📔"
+      "uz": "vidolashuv, xayrlashuv",
+      "ex": "Veda günü herkes ağladı. — Vidolashuv kuni hamma yig‘ladi",
+      "pic": "👋"
      },
      {
       "w": "zarf",
@@ -3963,11 +4062,11 @@
       "pic": "✉️"
      },
      {
-      "w": "ampul",
+      "w": "tavan",
       "pos": "",
-      "uz": "lampochka",
-      "ex": "Koridordaki ampul yanmıyor. — Koridordagi lampochka yonmayapti",
-      "pic": "💡"
+      "uz": "shift",
+      "ex": "Salonun tavanı çok yüksek. — Zalning shifti juda baland",
+      "pic": "⬆️"
      },
      {
       "w": "uçuş",
@@ -3975,6 +4074,13 @@
       "uz": "reys, parvoz",
       "ex": "Uçuşumuz sabah yedide. — Reysimiz ertalab yettida",
       "pic": "🛫"
+     },
+     {
+      "w": "albüm",
+      "pos": "",
+      "uz": "albom",
+      "ex": "Eski albümü dolaptan çıkardım. — Eski albomni shkafdan chiqardim",
+      "pic": "📷"
      },
      {
       "w": "indirmek",
@@ -3998,11 +4104,11 @@
       "pic": "🦁"
      },
      {
-      "w": "servis yapmak",
+      "w": "tarif",
       "pos": "",
-      "uz": "dasturxonga tortmoq",
-      "ex": "Çorbayı sıcak servis yaptık. — Sho‘rvani issiq tortdik",
-      "pic": "🍟"
+      "uz": "retsept (taom)",
+      "ex": "Bu tarif anneannemden. — Bu retsept buvimdan",
+      "pic": "📜"
      },
      {
       "w": "gümrük",
@@ -4012,11 +4118,11 @@
       "pic": "🛃"
      },
      {
-      "w": "süpürge",
+      "w": "mobilya",
       "pos": "",
-      "uz": "supurgi, changyutgich",
-      "ex": "Süpürgeyle yerleri temizledim. — Supurgi bilan yerlarni tozaladim",
-      "pic": "🧹"
+      "uz": "mebel",
+      "ex": "Mobilyalar yarın gelecek. — Mebellar ertaga keladi",
+      "pic": "🛋️"
      },
      {
       "w": "biniş kartı",
@@ -4038,24 +4144,82 @@
       "uz": "qo‘nish, tushish",
       "ex": "İniş yirmi dakika sonra olacak. — Qo‘nish yigirma daqiqadan keyin bo‘ladi",
       "pic": "🛬"
-     },
-     {
-      "w": "pilot",
-      "pos": "",
-      "uz": "uchuvchi",
-      "ex": "Pilot bizimle konuştu. — Uchuvchi biz bilan gaplashdi",
-      "pic": "👨‍✈️"
      }
     ],
     "qs": [
      {
       "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "patnis",
+       "minmoq, chiqmoq (transportga)",
+       "endi, ortiq",
+       "qo‘nish, tushish"
+      ],
+      "a": "qo‘nish, tushish",
+      "why": "[[iniş]] — qo‘nish, tushish.",
+      "say": "iniş"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sumka",
+       "oshpaz",
+       "to‘lov qog‘ozi, hisob",
+       "apelsin"
+      ],
+      "a": "to‘lov qog‘ozi, hisob",
+      "why": "[[fatura]] — to‘lov qog‘ozi, hisob.",
+      "say": "fatura"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tarif]] — ma’nosi?",
+      "opts": [
+       "tez",
+       "shar (havo shari)",
+       "sviter",
+       "retsept (taom)"
+      ],
+      "a": "retsept (taom)",
+      "why": "[[Bu tarif anneannemden.]] — Bu retsept buvimdan.",
+      "say": "tarif"
+     },
+     {
+      "t": "mcq",
+      "q": "«mebel» turkchada qaysi?",
+      "opts": [
+       "kalem",
+       "zayıf",
+       "mobilya",
+       "yol"
+      ],
+      "a": "mobilya",
+      "why": "[[Mobilyalar yarın gelecek.]] — Mebellar ertaga keladi.",
+      "sayA": "mobilya"
+     },
+     {
+      "t": "mcq",
+      "q": "[[iniş]] — ma’nosi?",
+      "opts": [
+       "ovqat",
+       "aktyor, o‘yinchi",
+       "qo‘nish, tushish",
+       "do‘st, o‘rtoq"
+      ],
+      "a": "qo‘nish, tushish",
+      "why": "[[İniş yirmi dakika sonra olacak.]] — Qo‘nish yigirma daqiqadan keyin bo‘ladi.",
+      "say": "iniş"
+     },
+     {
+      "t": "mcq",
       "q": "[[tamirci]] — ma’nosi?",
       "opts": [
-       "ming",
+       "afzal ko‘rmoq",
        "usta (ta’mirchi)",
-       "yo‘lovchi",
-       "afzal ko‘rmoq"
+       "kundalik (daftar); kunlik",
+       "yo‘lovchi"
       ],
       "a": "usta (ta’mirchi)",
       "why": "[[Tamirci musluğa baktı.]] — Usta jo‘mrakka qaradi.",
@@ -4063,180 +4227,89 @@
      },
      {
       "t": "mcq",
-      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "q": "[[zarf]] — ma’nosi?",
       "opts": [
-       "endi, ortiq",
-       "minmoq, chiqmoq (transportga)",
-       "albom",
-       "konvert"
+       "er-xotin",
+       "deraza",
+       "konvert",
+       "peshtaxta, rasta"
       ],
       "a": "konvert",
-      "why": "[[zarf]] — konvert.",
+      "why": "[[Mektubu zarfa koydum.]] — Xatni konvertga soldim.",
       "say": "zarf"
      },
      {
       "t": "mcq",
-      "q": "[[pilot]] — ma’nosi?",
+      "q": "[[tavan]] — ma’nosi?",
       "opts": [
-       "javob bermoq",
-       "lug‘at",
-       "taqvim, kalendar",
-       "uchuvchi"
+       "(ko‘ngil) aynimoq, loyqalanmoq",
+       "shift",
+       "kuyov",
+       "marshrutka"
       ],
-      "a": "uchuvchi",
-      "why": "[[Pilot bizimle konuştu.]] — Uchuvchi biz bilan gaplashdi.",
-      "say": "pilot"
+      "a": "shift",
+      "why": "[[Salonun tavanı çok yüksek.]] — Zalning shifti juda baland.",
+      "say": "tavan"
      },
      {
       "t": "mcq",
-      "q": "«to‘lov qog‘ozi, hisob» turkchada qaysi?",
+      "q": "«qo‘nish, tushish» turkchada qaysi?",
       "opts": [
+       "iniş",
+       "şık",
        "balayı",
-       "kulaklık",
-       "fatura",
-       "yemek"
+       "birazdan"
       ],
-      "a": "fatura",
-      "why": "[[Telefon faturası çok yüksekti.]] — Telefon hisobi juda katta edi.",
-      "sayA": "fatura"
+      "a": "iniş",
+      "why": "[[İniş yirmi dakika sonra olacak.]] — Qo‘nish yigirma daqiqadan keyin bo‘ladi.",
+      "sayA": "iniş"
      },
      {
       "t": "mcq",
-      "q": "[[gurur]] — ma’nosi?",
+      "q": "«shift» turkchada qaysi?",
       "opts": [
-       "shar (havo shari)",
-       "tuz",
-       "faxr, g‘urur",
-       "o‘qimoq"
-      ],
-      "a": "faxr, g‘urur",
-      "why": "[[Seninle gurur duyuyorum.]] — Sen bilan faxrlanaman.",
-      "say": "gurur"
-     },
-     {
-      "t": "mcq",
-      "q": "«uchuvchi» turkchada qaysi?",
-      "opts": [
-       "yardım",
-       "pilot",
-       "yakında",
+       "her zaman",
+       "teşekkür ederim",
+       "vitrin",
        "tavan"
       ],
-      "a": "pilot",
-      "why": "[[Pilot bizimle konuştu.]] — Uchuvchi biz bilan gaplashdi.",
-      "sayA": "pilot"
+      "a": "tavan",
+      "why": "[[Salonun tavanı çok yüksek.]] — Zalning shifti juda baland.",
+      "sayA": "tavan"
      },
      {
       "t": "mcq",
-      "q": "[[indirmek]] — ma’nosi?",
+      "q": "«yuklab olmoq, tushirmoq» turkchada qaysi?",
       "opts": [
-       "sen",
-       "qayerga",
-       "yuklab olmoq, tushirmoq",
-       "tomosha, namoyish"
+       "dinlemek",
+       "eylül",
+       "tuz",
+       "indirmek"
       ],
-      "a": "yuklab olmoq, tushirmoq",
+      "a": "indirmek",
       "why": "[[Yeni bir film indirdim.]] — Yangi film yuklab oldim.",
-      "say": "indirmek"
+      "sayA": "indirmek"
      },
      {
       "t": "mcq",
-      "q": "«bojxona» turkchada qaysi?",
+      "q": "«samolyotga chiqish taloni» turkchada qaysi?",
       "opts": [
-       "yol",
-       "gümrük",
-       "bulaşık",
-       "şişe"
+       "hemşire",
+       "kırmızı",
+       "tane",
+       "biniş kartı"
       ],
-      "a": "gümrük",
-      "why": "[[Gümrükte uzun süre bekledik.]] — Bojxonada uzoq kutdik.",
-      "sayA": "gümrük"
-     },
-     {
-      "t": "mcq",
-      "q": "[[süpürge]] — ma’nosi?",
-      "opts": [
-       "supurgi, changyutgich",
-       "tortmoq",
-       "limon",
-       "meva-sabzavot do‘koni"
-      ],
-      "a": "supurgi, changyutgich",
-      "why": "[[Süpürgeyle yerleri temizledim.]] — Supurgi bilan yerlarni tozaladim.",
-      "say": "süpürge"
-     },
-     {
-      "t": "mcq",
-      "q": "[[ampul]] — ma’nosi?",
-      "opts": [
-       "sigaret",
-       "yo‘q (mavjud emas)",
-       "vidolashuv, xayrlashuv",
-       "lampochka"
-      ],
-      "a": "lampochka",
-      "why": "[[Koridordaki ampul yanmıyor.]] — Koridordagi lampochka yonmayapti.",
-      "say": "ampul"
-     },
-     {
-      "t": "mcq",
-      "q": "«lampochka» turkchada qaysi?",
-      "opts": [
-       "banka",
-       "bıkmak",
-       "gürültü",
-       "ampul"
-      ],
-      "a": "ampul",
-      "why": "[[Koridordaki ampul yanmıyor.]] — Koridordagi lampochka yonmayapti.",
-      "sayA": "ampul"
-     },
-     {
-      "t": "mcq",
-      "q": "«usta (ta’mirchi)» turkchada qaysi?",
-      "opts": [
-       "kol",
-       "sırt",
-       "bahçe",
-       "tamirci"
-      ],
-      "a": "tamirci",
-      "why": "[[Tamirci musluğa baktı.]] — Usta jo‘mrakka qaradi.",
-      "sayA": "tamirci"
-     },
-     {
-      "t": "mcq",
-      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
-      "opts": [
-       "yo‘qotmoq",
-       "bolg‘a",
-       "lug‘at",
-       "lampochka"
-      ],
-      "a": "lampochka",
-      "why": "[[ampul]] — lampochka.",
-      "say": "ampul"
-     },
-     {
-      "t": "mcq",
-      "q": "«faxr, g‘urur» turkchada qaysi?",
-      "opts": [
-       "gişe",
-       "yetmiş",
-       "gurur",
-       "manzara"
-      ],
-      "a": "gurur",
-      "why": "[[Seninle gurur duyuyorum.]] — Sen bilan faxrlanaman.",
-      "sayA": "gurur"
+      "a": "biniş kartı",
+      "why": "[[Biniş kartım çantamda.]] — Chiqish talonim sumkamda.",
+      "sayA": "biniş kartı"
      },
      {
       "t": "mcq",
       "q": "«konvert» turkchada qaysi?",
       "opts": [
-       "teşekkür ederim",
-       "dayı",
-       "her zaman",
+       "cevap vermek",
+       "karşısında",
+       "eğlenceli",
        "zarf"
       ],
       "a": "zarf",
@@ -4245,115 +4318,37 @@
      },
      {
       "t": "mcq",
-      "q": "[[günlük]] — ma’nosi?",
+      "q": "[[albüm]] — ma’nosi?",
       "opts": [
-       "peshtaxta, rasta",
-       "deraza",
-       "kundalik (daftar); kunlik",
-       "er-xotin"
+       "tish",
+       "uddalamoq, erishmoq",
+       "albom",
+       "piyoz"
       ],
-      "a": "kundalik (daftar); kunlik",
-      "why": "[[Her gece günlüğüme yazıyorum.]] — Har kecha kundaligimga yozaman.",
-      "say": "günlük"
+      "a": "albom",
+      "why": "[[Eski albümü dolaptan çıkardım.]] — Eski albomni shkafdan chiqardim.",
+      "say": "albüm"
      },
      {
       "t": "mcq",
-      "q": "[[gümrük]] — ma’nosi?",
+      "q": "[[veda]] — ma’nosi?",
       "opts": [
-       "uchrashuv, suhbat",
-       "sayyora",
-       "qor",
-       "bojxona"
+       "holsiz",
+       "qanday",
+       "yodlamoq",
+       "vidolashuv, xayrlashuv"
       ],
-      "a": "bojxona",
-      "why": "[[Gümrükte uzun süre bekledik.]] — Bojxonada uzoq kutdik.",
-      "say": "gümrük"
-     },
-     {
-      "t": "mcq",
-      "q": "[[zarf]] — ma’nosi?",
-      "opts": [
-       "konvert",
-       "kuyov",
-       "marshrutka",
-       "(ko‘ngil) aynimoq, loyqalanmoq"
-      ],
-      "a": "konvert",
-      "why": "[[Mektubu zarfa koydum.]] — Xatni konvertga soldim.",
-      "say": "zarf"
-     },
-     {
-      "t": "mcq",
-      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
-      "opts": [
-       "itarmoq",
-       "uyg‘onmoq",
-       "foydali",
-       "kundalik (daftar); kunlik"
-      ],
-      "a": "kundalik (daftar); kunlik",
-      "why": "[[günlük]] — kundalik (daftar); kunlik.",
-      "say": "günlük"
-     },
-     {
-      "t": "mcq",
-      "q": "«supurgi, changyutgich» turkchada qaysi?",
-      "opts": [
-       "zayıf",
-       "hemşire",
-       "kalem",
-       "süpürge"
-      ],
-      "a": "süpürge",
-      "why": "[[Süpürgeyle yerleri temizledim.]] — Supurgi bilan yerlarni tozaladim.",
-      "sayA": "süpürge"
-     },
-     {
-      "t": "mcq",
-      "q": "«kundalik (daftar); kunlik» turkchada qaysi?",
-      "opts": [
-       "eğlenceli",
-       "karşısında",
-       "vitrin",
-       "günlük"
-      ],
-      "a": "günlük",
-      "why": "[[Her gece günlüğüme yazıyorum.]] — Har kecha kundaligimga yozaman.",
-      "sayA": "günlük"
-     },
-     {
-      "t": "mcq",
-      "q": "«samolyotga chiqish taloni» turkchada qaysi?",
-      "opts": [
-       "kırmızı",
-       "tane",
-       "biniş kartı",
-       "mutlu"
-      ],
-      "a": "biniş kartı",
-      "why": "[[Biniş kartım çantamda.]] — Chiqish talonim sumkamda.",
-      "sayA": "biniş kartı"
-     },
-     {
-      "t": "mcq",
-      "q": "«yuklab olmoq, tushirmoq» turkchada qaysi?",
-      "opts": [
-       "eylül",
-       "gümrük",
-       "indirmek",
-       "tuz"
-      ],
-      "a": "indirmek",
-      "why": "[[Yeni bir film indirdim.]] — Yangi film yuklab oldim.",
-      "sayA": "indirmek"
+      "a": "vidolashuv, xayrlashuv",
+      "why": "[[Veda günü herkes ağladı.]] — Vidolashuv kuni hamma yig‘ladi.",
+      "say": "veda"
      },
      {
       "t": "mcq",
       "q": "[[biniş kartı]] — ma’nosi?",
       "opts": [
-       "samolyotga chiqish taloni",
+       "tortmoq",
        "apelsin",
-       "ilgari, avvallari",
+       "samolyotga chiqish taloni",
        "aholi soni, aholi"
       ],
       "a": "samolyotga chiqish taloni",
@@ -4362,64 +4357,129 @@
      },
      {
       "t": "mcq",
-      "q": "«qo‘nish, tushish» turkchada qaysi?",
+      "q": "«usta (ta’mirchi)» turkchada qaysi?",
       "opts": [
-       "şık",
-       "birazdan",
-       "gezegen",
-       "iniş"
+       "kol",
+       "gümrük",
+       "sırt",
+       "tamirci"
       ],
-      "a": "iniş",
-      "why": "[[İniş yirmi dakika sonra olacak.]] — Qo‘nish yigirma daqiqadan keyin bo‘ladi.",
-      "sayA": "iniş"
+      "a": "tamirci",
+      "why": "[[Tamirci musluğa baktı.]] — Usta jo‘mrakka qaradi.",
+      "sayA": "tamirci"
      },
      {
       "t": "mcq",
-      "q": "«dasturxonga tortmoq» turkchada qaysi?",
+      "q": "«vidolashuv, xayrlashuv» turkchada qaysi?",
+      "opts": [
+       "veda",
+       "yarın",
+       "sözlük",
+       "takvim"
+      ],
+      "a": "veda",
+      "why": "[[Veda günü herkes ağladı.]] — Vidolashuv kuni hamma yig‘ladi.",
+      "sayA": "veda"
+     },
+     {
+      "t": "mcq",
+      "q": "«retsept (taom)» turkchada qaysi?",
       "opts": [
        "hemşire",
-       "genellikle",
+       "yetmiş",
        "yaz",
-       "servis yapmak"
+       "tarif"
       ],
-      "a": "servis yapmak",
-      "why": "[[Çorbayı sıcak servis yaptık.]] — Sho‘rvani issiq tortdik.",
-      "sayA": "servis yapmak"
+      "a": "tarif",
+      "why": "[[Bu tarif anneannemden.]] — Bu retsept buvimdan.",
+      "sayA": "tarif"
      },
      {
       "t": "mcq",
-      "q": "[[iniş]] — ma’nosi?",
+      "q": "«albom» turkchada qaysi?",
       "opts": [
-       "do‘st, o‘rtoq",
-       "ovqat",
-       "ertaga",
-       "qo‘nish, tushish"
+       "gürültü",
+       "ayran",
+       "balon",
+       "albüm"
       ],
-      "a": "qo‘nish, tushish",
-      "why": "[[İniş yirmi dakika sonra olacak.]] — Qo‘nish yigirma daqiqadan keyin bo‘ladi.",
-      "say": "iniş"
+      "a": "albüm",
+      "why": "[[Eski albümü dolaptan çıkardım.]] — Eski albomni shkafdan chiqardim.",
+      "sayA": "albüm"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mobilya]] — ma’nosi?",
+      "opts": [
+       "limon",
+       "qor",
+       "meva-sabzavot do‘koni",
+       "mebel"
+      ],
+      "a": "mebel",
+      "why": "[[Mobilyalar yarın gelecek.]] — Mebellar ertaga keladi.",
+      "say": "mobilya"
+     },
+     {
+      "t": "mcq",
+      "q": "«bojxona» turkchada qaysi?",
+      "opts": [
+       "genellikle",
+       "bulaşık",
+       "gümrük",
+       "şişe"
+      ],
+      "a": "gümrük",
+      "why": "[[Gümrükte uzun süre bekledik.]] — Bojxonada uzoq kutdik.",
+      "sayA": "gümrük"
      },
      {
       "t": "mcq",
       "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
       "opts": [
        "qiziqarli, quvnoq",
-       "faxr, g‘urur",
-       "qovurmoq",
-       "siyohrang, binafsharang"
+       "siyohrang, binafsharang",
+       "yuklab olmoq, tushirmoq",
+       "qovurmoq"
       ],
-      "a": "faxr, g‘urur",
-      "why": "[[gurur]] — faxr, g‘urur.",
-      "say": "gurur"
+      "a": "yuklab olmoq, tushirmoq",
+      "why": "[[indirmek]] — yuklab olmoq, tushirmoq.",
+      "say": "indirmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[fatura]] — ma’nosi?",
+      "opts": [
+       "to‘lov qog‘ozi, hisob",
+       "ilgari, avvallari",
+       "cho‘ntak",
+       "eski"
+      ],
+      "a": "to‘lov qog‘ozi, hisob",
+      "why": "[[Telefon faturası çok yüksekti.]] — Telefon hisobi juda katta edi.",
+      "say": "fatura"
+     },
+     {
+      "t": "mcq",
+      "q": "«to‘lov qog‘ozi, hisob» turkchada qaysi?",
+      "opts": [
+       "yemek",
+       "mutlu",
+       "kulaklık",
+       "fatura"
+      ],
+      "a": "fatura",
+      "why": "[[Telefon faturası çok yüksekti.]] — Telefon hisobi juda katta edi.",
+      "sayA": "fatura"
      },
      {
       "t": "mcq",
       "q": "«reys, parvoz» turkchada qaysi?",
       "opts": [
-       "balon",
-       "uçuş",
-       "dinlemek",
-       "ayran"
+       "dayı",
+       "bıkmak",
+       "banka",
+       "uçuş"
       ],
       "a": "uçuş",
       "why": "[[Uçuşumuz sabah yedide.]] — Reysimiz ertalab yettida.",
@@ -4427,25 +4487,25 @@
      },
      {
       "t": "mcq",
-      "q": "[[servis yapmak]] — ma’nosi?",
+      "q": "[[gurur]] — ma’nosi?",
       "opts": [
-       "sviter",
-       "tez",
-       "dasturxonga tortmoq",
-       "ko‘cha"
+       "ming",
+       "tuz",
+       "o‘qimoq",
+       "faxr, g‘urur"
       ],
-      "a": "dasturxonga tortmoq",
-      "why": "[[Çorbayı sıcak servis yaptık.]] — Sho‘rvani issiq tortdik.",
-      "say": "servis yapmak"
+      "a": "faxr, g‘urur",
+      "why": "[[Seninle gurur duyuyorum.]] — Sen bilan faxrlanaman.",
+      "say": "gurur"
      },
      {
       "t": "mcq",
       "q": "[[uçuş]] — ma’nosi?",
       "opts": [
-       "tish",
-       "uddalamoq, erishmoq",
+       "xotira",
        "reys, parvoz",
-       "piyoz"
+       "yo‘q (mavjud emas)",
+       "sigaret"
       ],
       "a": "reys, parvoz",
       "why": "[[Uçuşumuz sabah yedide.]] — Reysimiz ertalab yettida.",
@@ -4453,16 +4513,55 @@
      },
      {
       "t": "mcq",
-      "q": "[[fatura]] — ma’nosi?",
+      "q": "[[indirmek]] — ma’nosi?",
       "opts": [
-       "aktyor, o‘yinchi",
-       "to‘lov qog‘ozi, hisob",
-       "cho‘ntak",
-       "eski"
+       "tomosha, namoyish",
+       "yuklab olmoq, tushirmoq",
+       "sen",
+       "qayerga"
       ],
-      "a": "to‘lov qog‘ozi, hisob",
-      "why": "[[Telefon faturası çok yüksekti.]] — Telefon hisobi juda katta edi.",
-      "say": "fatura"
+      "a": "yuklab olmoq, tushirmoq",
+      "why": "[[Yeni bir film indirdim.]] — Yangi film yuklab oldim.",
+      "say": "indirmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gümrük]] — ma’nosi?",
+      "opts": [
+       "ko‘cha",
+       "sayyora",
+       "bojxona",
+       "uchrashuv, suhbat"
+      ],
+      "a": "bojxona",
+      "why": "[[Gümrükte uzun süre bekledik.]] — Bojxonada uzoq kutdik.",
+      "say": "gümrük"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bolg‘a",
+       "lug‘at",
+       "konvert",
+       "yo‘qotmoq"
+      ],
+      "a": "konvert",
+      "why": "[[zarf]] — konvert.",
+      "say": "zarf"
+     },
+     {
+      "t": "mcq",
+      "q": "«faxr, g‘urur» turkchada qaysi?",
+      "opts": [
+       "gişe",
+       "gurur",
+       "manzara",
+       "bahçe"
+      ],
+      "a": "gurur",
+      "why": "[[Seninle gurur duyuyorum.]] — Sen bilan faxrlanaman.",
+      "sayA": "gurur"
      }
     ]
    },
