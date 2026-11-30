@@ -8395,10 +8395,32 @@ def build_app() -> web.Application:
         except Exception:
             pass
     app.on_startup.append(on_start)
+    app.on_shutdown.append(stop_guard)
     app.on_cleanup.append(on_stop)
     return app
 
 
+STOP_GRACE = 5           # to'xtashda ochiq so'rovlarga (sekin audio yuklash, Ustoz oqimi) shuncha soniya beriladi
+STOP_HARD = 20           # shundan keyin ham chiqmasa — qayerda qotgani jurnalga yoziladi va jarayon o'zi tugaydi (systemd 90 s kutmasin)
+
+
+async def stop_guard(_app):
+    """⏹ Deploy/qayta ishga tushirish: bazaga har yozuv darhol commit qilinadi, shuning uchun majburiy chiqish ma'lumotni buzmaydi."""
+    import faulthandler
+    import threading
+    log.info("⏹ To‘xtash boshlandi")
+
+    def hard():
+        log.warning("⏹ %s s da to‘xtamadi — qotgan joylar quyida, jarayon majburan tugatiladi", STOP_HARD)
+        try:
+            faulthandler.dump_traceback(all_threads=True)
+        finally:
+            os._exit(0)
+    t = threading.Timer(STOP_HARD, hard)
+    t.daemon = True
+    t.start()
+
+
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
-    web.run_app(build_app(), host="0.0.0.0", port=int(os.getenv("PORT") or 8080))
+    web.run_app(build_app(), host="0.0.0.0", port=int(os.getenv("PORT") or 8080), shutdown_timeout=STOP_GRACE)
