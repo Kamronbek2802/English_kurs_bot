@@ -1007,7 +1007,8 @@ html.wd .sheet:not(.full) .grab{display:none}
 html.wd .sheet.full{left:calc(var(--rw) + var(--sal));z-index:23}html.wd .sheet.full .pn{width:100%;max-width:none;padding-left:max(24px,calc(50% - 440px));padding-right:max(24px,calc(50% - 440px))}
 html.wd .sheet.full .pn>h3{margin-left:0;margin-right:0;padding-left:0;padding-right:0}
 html.wd .ikb{left:calc(var(--rw) + var(--sal))}
-html.wd.shfull #wdL{visibility:hidden}
+@media (min-width:860px){html.dk .sheet,html.dk .sheet.full,html.dk .ikb{left:var(--mx)}html.dk .sheet:not(.full) .pn{width:min(480px,100%)}}
+@media (max-width:859px){html.wd.shfull #wdL{visibility:hidden}}
 html.wd .seg{max-width:640px}html.wd .seg.sub{max-width:none}
 html.wd #wdBig,#wdBig{align-items:center;justify-content:center;gap:8px;width:100%;margin:8px 0 2px;padding:10px;border-radius:14px;background:var(--me-soft);color:var(--me-ink);font-weight:600;font-size:14px}
 #wdBig.show{display:flex}
@@ -5727,7 +5728,7 @@ setTimeout(hideSplash, 9000);   // har ehtimolga qarshi: tarmoq osilib qolsa ham
 
 /* ---------- 💻📱 Keng ekran: kompyuter va planshet (chapda menyu, yonida shu bo'lim ro'yxati, o'rtada sahifa) ----------
    Kenglikka qarab o'zi almashadi; Sozlamalar → «Ko'rinish»da shu qurilma uchun tanlanadi (kurs_layout: auto | phone | desk). Oila ilovasidan ko'chirilgan. */
-const WIDE = { mode:"", heads:[], subs:[], go:[] };
+const WIDE = { mode:"", heads:[], subs:[], go:[], mem:{}, cur:null };
 const wdPref = () => { try { return localStorage.getItem("kurs_layout") || "auto"; } catch(e){ return "auto"; } };
 const wdMode = () => { const p = wdPref(), w = window.innerWidth;
   if (p === "phone" || w < 700) return "";
@@ -5752,6 +5753,47 @@ function wdApply(){
   wdDraw();
 }
 function wdDraw(){ if (WIDE.mode !== "dk") return; clearTimeout(WIDE._t); WIDE._t = setTimeout(wdPaint, 60); }
+/* 📌 Bo'lim menyusi ichki sahifada va to'liq oynada ham turadi: bosh sahifada ko'rilgani eslab qolinadi, bosilganda o'sha yerga qaytib tugma bosiladi */
+const WD_KURS = [["#kOpen","▶ Darsni boshlash"],["#kMini","⚡ Mini dars"],["#kGame","🧩 So‘z o‘yini"],["#kSrs","🔁 So‘z takrorlash"],["#kMist","📕 Xatolar"],["[data-kv=mock]","📝 Mock test"],["[data-kv=hduel]","🏟 Duel markazi"],["[data-kv=duel]","⚔️ Duel"],["[data-kv=ustoz]","🧑‍🏫 Ustoz"],["#kTalk","🗣 Gaplashish kuni"],["[data-kv=lugat]","📚 Qo‘shimcha darsliklar"],["[data-kv=tree]","🎯 Maqsad daraxti"],["#kVids","🎬 Video darslar"],["#kRep","📤 Ustozga yuborish"],["#kNot","🔔 Eslatmalar"],["#kSet","⚙️ Kurs sozlamalari"]];
+const wdCap = t => { t = t.replace(/^[^\p{L}\d]+/u, "").trim(); return t === t.toUpperCase() ? t.charAt(0) + t.slice(1).toLowerCase() : t; };
+const wdKey = () => S.tab + (S.tab === "kurs" ? ":" + (S.kc || "") : "");
+const wdIn = () => S.tab === "kurs" ? !!(S.kDay || S.kMock || S.kView) : S.tab === "lugat" || S.tab === "books" || S.tab === "panel";
+function wdMenu(){
+  const A = $("#app"), K0 = wdKey(), has = q => A.querySelector(q); let l = null;
+  if (S.tab === "kurs" && has("#kMini")) l = WD_KURS.filter(x => has(x[0]));
+  else if (S.tab === "lugat" && has("#lgGo")) l = [["#lgGo","▶ Davom etish"],["#lgSrs","🔁 Takrorlash"],["#lgDuel","⚔️ " + has("#lgDuel b").textContent.trim()]];
+  else if (S.tab === "books" && has(".mtl[data-bk]")) l = [...(has("#bkRead") ? [["#bkRead","📖 Bugungi mutolaa"]] : []), ...[...A.querySelectorAll(".mtl[data-bk]")].map(x => [`.mtl[data-bk="${x.dataset.bk}"]`, (x.querySelector(":scope > i") || {}).textContent + " " + wdCap(((x.querySelector("span").firstChild || {}).textContent || "").split("·")[0])])];
+  else if (S.tab === "panel" && has("#pMenu")) l = [...A.querySelectorAll("#pMenu .item")].map(x => [x.id ? "#" + x.id : `[data-ps="${x.dataset.ps}"]`, x.querySelector("span").textContent.trim() + " " + x.querySelector(".t").textContent.trim()]);
+  if (l) { WIDE.mem[K0] = l; return l; }
+  if (!wdIn()) return [];
+  return WIDE.mem[K0] || (S.tab === "kurs" && kEn() ? WD_KURS : []);
+}
+function wdCur(){
+  if (S.tab === "kurs" && !$("#sheet")) { if (S.kDay) return "#kOpen"; if (S.kMock) return "[data-kv=mock]"; if (S.kView) return `[data-kv=${S.kView}]`; return ""; }
+  return WIDE.cur && WIDE.cur[0] === wdKey() && ($("#sheet") || !wdHome()) ? WIDE.cur[1] : "";
+}
+const wdHome = () => { const A = $("#app"); return S.tab === "kurs" ? !!A.querySelector("#kMini") : S.tab === "books" ? !!A.querySelector(".mtl[data-bk]") : S.tab === "panel" ? !S.pSec : !!A.querySelector("#lgGo"); };
+/* ochiq oynani o'z «✕» tugmasi bilan yopadi (tozalash ishlari bajarilsin); yozilgan matn, jonli duel yoki mock bo'lsa — avval so'raydi */
+async function wdLeave(){
+  const el = $("#sheet"), inp = [...document.querySelectorAll(el ? "#sheet textarea" : "#app textarea")].some(t => t.value.trim() && t.value !== t.defaultValue);
+  if ((inp || $("#kdT") || S.kPart) && !await confirmBox("Boshlagan ishingiz tugamagan. Baribir chiqasizmi?")) return false;
+  for (let i = 0; i < 5 && $("#sheet"); i++) { const x = document.querySelector("#sheet [data-close]"); x && i < 4 ? x.click() : closeSheet(); await new Promise(r => setTimeout(r, 60)); }
+  return !$("#sheet");
+}
+async function wdGo(q){
+  const id = WIDE.gid = (WIDE.gid || 0) + 1, key = wdKey(), find = () => { const e = $("#app").querySelector(q); return e && (e.offsetParent || S.tab === "panel") ? e : null; };
+  if (!await wdLeave() || id !== WIDE.gid) return;
+  if (!wdHome()) { if (S.kPart) clearInterval(K.mtm);
+    S.kDay = S.kMock = S.kPart = S.kView = S.kOpenBlk = null; S.bkTab = S.bkBook = S.bkRead = S.bkDuel = null;
+    if (S.tab === "panel") S.pSec = null;
+    await render(); }
+  for (let i = 0; i < 60; i++) {
+    if (id !== WIDE.gid || key !== wdKey()) return;
+    const e = wdHome() && find(); if (e) { WIDE.cur = [key, q]; e.click(); window.scrollTo(0, 0); wdDraw(); return; }
+    await new Promise(r => setTimeout(r, 100));
+  }
+  toast("Bu bo‘lim hozir ochilmadi");
+}
 /* chap ro'yxat: bo'lim ichidagi sahifalar (o'sha tugmalarning o'zi bosiladi), tez o'tish tugmalari va sahifadagi sarlavhalar */
 function wdPaint(){
   const L = $("#wdL"), A = $("#app"); if (WIDE.mode !== "dk" || !L || !A || !S.me) return;
@@ -5764,21 +5806,18 @@ function wdPaint(){
   WIDE.heads = [...A.querySelectorAll("h2, h3, .sec-h, .sect, .shd, .card > b.s, .bkm > b.s")].filter(h => h.offsetParent && !h.closest("button,.sheet,details:not([open])")).map(h => [h, clean(h)]).filter(x => x[1].length > 2 && x[1].length < 60).slice(0, 18);
   const h1 = A.querySelector(".hdr h1");
   let h = `<div class="wdt">${tab[1]} ${esc(tab[2])}</div>` + (h1 && h1.textContent.trim() !== tab[2] ? `<div class="wds">${esc(h1.textContent.trim())}</div>` : `<div class="wds"></div>`);
-  if (WIDE.subs.length) h += WIDE.subs.map((b, i) => `<button data-wds="${i}" class="${b.getAttribute("aria-pressed") === "true" ? "on" : ""}">${esc(b.textContent.trim())}</button>`).join("");
-  WIDE.go = [];
-  const add = (el, t, scroll) => { t = (t || "").replace(/\s+/g, " ").trim(); if (el && el.offsetParent && t) WIDE.go.push([el, t, scroll]); };
-  const bk = [...A.querySelectorAll(".bpbar .ico, :scope > .back")].find(x => x.offsetParent);
-  if (!WIDE.subs.length) {
-    if (bk) add(bk, "‹ Orqaga");
-    else if (S.tab === "kurs") [["#kOpen","▶ Darsni boshlash"],["#kMini","⚡ Mini dars"],["#kGame","🧩 So‘z o‘yini"],["#kSrs","🔁 So‘z takrorlash"],["#kMist","📕 Xatolar"],["[data-kv=mock]","📝 Mock test"],["[data-kv=hduel]","🏟 Duel markazi"],["[data-kv=duel]","⚔️ Duel"],["[data-kv=ustoz]","🧑‍🏫 Ustoz"],["#kTalk","🗣 Gaplashish kuni"],["[data-kv=tree]","🎯 Maqsad daraxti"],["#kVids","🎬 Video darslar"],["#kNot","🔔 Eslatmalar"],["#kSet","⚙️ Kurs sozlamalari"]].forEach(([q, t]) => add(A.querySelector(q), t));
-  }
-  if (WIDE.go.length) h += WIDE.go.map((x, i) => `<button data-wdg="${i}">${esc(x[1])}</button>`).join("");
+  const bk = [...A.querySelectorAll(".bpbar .ico, :scope > .back, :scope > .kback")].find(x => x.offsetParent), M = wdMenu(), cur = wdCur();
+  WIDE.go = bk && !(S.tab === "panel" && M.length) ? [[bk, "‹ Orqaga"]] : [];
+  h += WIDE.go.map((x, i) => `<button data-wdg="${i}">${esc(x[1])}</button>`).join("");
+  h += M.map((x, i) => `<button data-wdm="${i}" class="${x[0] === cur ? "on" : ""}"${x[0] === cur ? ' aria-current="true"' : ""}>${esc(x[1])}</button>`).join("");
+  if (WIDE.subs.length) h += (M.length ? `<div class="wdh">Shu bo‘limda</div>` : "") + WIDE.subs.map((b, i) => `<button data-wds="${i}" class="${b.getAttribute("aria-pressed") === "true" ? "on" : ""}">${esc(b.textContent.trim())}</button>`).join("");
   if (WIDE.heads.length > 1) h += `<div class="wdh">Shu sahifada</div>` + WIDE.heads.map((x, i) => `<button class="sm" data-wdh="${i}">${esc(x[1])}</button>`).join("");
-  if (!WIDE.subs.length && !WIDE.go.length && WIDE.heads.length < 2) h += `<div class="wdh">Bo‘limlar</div>` + TABS_().map(t => `<button data-wdt="${t[0]}" class="${t[0] === S.tab ? "on" : ""}">${t[1]} ${esc(t[2])}</button>`).join("");
+  if (!WIDE.subs.length && !WIDE.go.length && !M.length && WIDE.heads.length < 2) h += `<div class="wdh">Bo‘limlar</div>` + TABS_().map(t => `<button data-wdt="${t[0]}" class="${t[0] === S.tab ? "on" : ""}">${t[1]} ${esc(t[2])}</button>`).join("");
   if (L._h !== h) {
     const y = L.scrollTop; L.innerHTML = h; L._h = h; L.scrollTop = y;
     L.querySelectorAll("[data-wds]").forEach(b => b.onclick = () => { const x = WIDE.subs[+b.dataset.wds]; if (x && x.isConnected) { x.click(); window.scrollTo(0, 0); } });
-    L.querySelectorAll("[data-wdg]").forEach(b => b.onclick = () => { const x = WIDE.go[+b.dataset.wdg]; if (!x || !x[0].isConnected) return; x[2] ? window.scrollTo({ top:(x[0].closest(".card, section") || x[0]).getBoundingClientRect().top + scrollY - 16, behavior:"smooth" }) : x[0].click(); });
+    L.querySelectorAll("[data-wdg]").forEach(b => b.onclick = async () => { const x = WIDE.go[+b.dataset.wdg]; if (x && await wdLeave() && x[0].isConnected) x[0].click(); });
+    L.querySelectorAll("[data-wdm]").forEach(b => b.onclick = () => { const x = wdMenu()[+b.dataset.wdm]; if (x) wdGo(x[0]); });
     L.querySelectorAll("[data-wdh]").forEach(b => b.onclick = () => { const x = WIDE.heads[+b.dataset.wdh]; if (x && x[0].isConnected) window.scrollTo({ top:x[0].getBoundingClientRect().top + scrollY - 16, behavior:"smooth" }); });
     L.querySelectorAll("[data-wdt]").forEach(b => b.onclick = () => { const n = document.querySelector(`#nav [data-t="${b.dataset.wdt}"]`); if (n) n.click(); });
   }
@@ -5786,8 +5825,13 @@ function wdPaint(){
 window.addEventListener("resize", () => { clearTimeout(WIDE._r); WIDE._r = setTimeout(wdApply, 120); });
 document.addEventListener("keydown", e => { if (e.key !== "Escape" || !WIDE.mode || !$("#sheet") || $("#sheet").classList.contains("full")) return;
   const a = document.activeElement; if (a && /INPUT|TEXTAREA|SELECT/.test(a.tagName)) { a.blur(); return; } closeSheet(); });
-new MutationObserver(wdDraw).observe($("#app"), { childList:true, subtree:true, attributes:true, attributeFilter:["aria-pressed"] });
+new MutationObserver(wdDraw).observe($("#app"), { childList:true, subtree:true, attributes:true, attributeFilter:["aria-pressed", "hidden"] });
 new MutationObserver(wdDraw).observe($("#nav"), { childList:true });
+new MutationObserver(wdDraw).observe(document.body, { childList:true });
+document.addEventListener("click", e => { if (WIDE.mode !== "dk" || !e.target.closest) return;
+  const n = e.target.closest("#nav [data-t]");
+  if (n && $("#sheet") && !WIDE.nav) { e.stopPropagation(); e.preventDefault(); wdLeave().then(ok => { if (!ok) return; const x = document.querySelector(`#nav [data-t="${n.dataset.t}"]`); WIDE.nav = 1; if (x) x.click(); WIDE.nav = 0; }); return; }
+  if (e.target.closest("#app")) { const m = wdMenu().find(x => e.target.closest(x[0])); if (m) WIDE.cur = [wdKey(), m[0]]; } }, true);
 const wdPrefHtml = () => window.innerWidth < 700 && wdPref() === "auto" ? "" : `<span class="lbl">💻 Ko‘rinish</span><div class="seg" role="group" aria-label="Ko‘rinish">${[["auto","Avtomatik"],["phone","Telefon"],["desk","Keng (kompyuter, planshet)"]].map(([k, l]) => `<button type="button" data-wdp="${k}" aria-pressed="${wdPref() === k}">${l}</button>`).join("")}</div><p class="note" style="margin-top:4px">Avtomatik: ekran kengligiga qarab o‘zi tanlanadi. Tanlov shu qurilmada saqlanadi.</p>`;
 document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-wdp]"); if (!b) return;
   try { localStorage.setItem("kurs_layout", b.dataset.wdp); } catch(x){}
