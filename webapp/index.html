@@ -5746,7 +5746,7 @@ function wdApply(){
     if (!m) { document.querySelectorAll(".wdmir").forEach(x => x.classList.remove("wdmir")); navH(); }
     const L = $("#wdL"); if (L) L._h = null;
   }
-  const big = $("#wdBig"), show = m !== "dk" && pc && wdPref() !== "phone" && window.innerWidth >= 560;
+  const big = $("#wdBig"), show = m !== "dk" && pc && wdPref() !== "phone";
   if (show && !big) { const b = document.createElement("button"); b.id = "wdBig"; b.className = "show"; b.innerHTML = WD_FS + "Keng ekranda ochish"; b.onclick = wdFull; $("#app").before(b); }
   else if (!show && big) big.remove();
   wdDraw();
