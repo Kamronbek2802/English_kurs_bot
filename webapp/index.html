@@ -363,7 +363,7 @@ details > summary.note{padding-block:8px}
 .kwords{display:grid;gap:6px;margin-bottom:6px}
 .kw{background:var(--sheet);border:1px solid var(--line);border-radius:12px;padding:8px 11px}.kw b{font-size:15px}.kw i{color:var(--ink-3);font-size:12px}
 .kw span{display:block;font-size:13.5px;color:var(--me-ink);margin-top:1px}.kw em{display:block;font-size:13px;color:var(--ink-2);margin-top:2px}
-.ksay{font-size:14px;padding:0 4px;vertical-align:1px}
+.ksay{font-size:14px;padding:0 4px;vertical-align:1px}.ksay[hidden]{display:none}#kJon a{color:inherit;text-decoration:underline}
 .ktext{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font:15px/1.6 Georgia,"Times New Roman",serif;margin-bottom:6px}
 .ktext p+p{margin-top:10px}.ktext h4{font:600 18px/1.3 var(--display);margin-bottom:10px}
 .ktimer{margin:0 0 8px}.ktimer button{font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--sheet);border:1px solid var(--line);font-variant-numeric:tabular-nums}
@@ -2442,7 +2442,22 @@ async function arSayBind(el){
   if (!kArab()) return;
   el.querySelectorAll("[data-ars]").forEach(b => b.onclick = e => { e.stopPropagation(); haptic(); arSay(b.dataset.ars); });
   try { await audInit(); } catch(e){}
+  jonBind(el);
   el.querySelectorAll(".kexp bdi, .kwhy bdi").forEach(b => { const t = audNorm(b.textContent); if (!audFind("male", t)) return; b.classList.add("ars"); b.onclick = () => { haptic(); arSay(t); }; });
+}
+/* 🗣 Jonli odam ovozi (ar00 paketi, Wikimedia Commons): faqat yozuvi bor so‘zda chiqadi; muallif va litsenziya ko‘rsatiladi */
+function jonBind(el){
+  const J = AUD.idx.ar00, box = el.querySelector("#kJon"); if (!box || !J || !J.clips || !J.src) return;
+  const seen = [];
+  el.querySelectorAll("[data-jon]").forEach(b => { const k = audNorm(b.dataset.jon); if (!J.clips[`jonli|${k}`] || !J.src[k]) return;
+    b.hidden = false; seen.push(k); b.onclick = e => { e.stopPropagation(); haptic(); say([{ t:k, v:"jonli" }], 1); }; });
+  if (!seen.length) return;
+  const url = u => /^https?:\/\//.test(u || "") ? esc(u) : "";
+  const a = (u, t) => url(u) ? `<a href="${url(u)}" data-ext>${t}</a>` : t;
+  box.innerHTML = `<p class="note">🔊 — kurs ovozi, 🗣 — jonli odam ovozi (so‘z oxiridagi tanvin aytilmasligi mumkin).</p>
+    <details class="kdet"><summary>🗣 Ovoz mualliflari</summary><div>${seen.map(k => { const s = J.src[k]; return `<p><bdi dir="rtl">${esc(k)}</bdi> — ${esc(s.by)}, ${a(s.lu, esc(s.lic))} · ${a(s.page, "manba")}</p>`; }).join("")}
+    <p class="note">Yozuvlar Wikimedia Commons’dan olingan: boshi va oxiri qirqilgan, balandligi tekislangan. O‘zgartirilgan yozuvlar ham o‘sha litsenziya asosida tarqatiladi.</p></div></details>`;
+  box.querySelectorAll("[data-ext]").forEach(x => x.onclick = e => { e.preventDefault(); if (tg && tg.openLink && !DEMO) tg.openLink(x.href); else window.open(x.href, "_blank"); });
 }
 function openBlock(L, i){
   const b = L.blocks[i];
@@ -2451,7 +2466,7 @@ function openBlock(L, i){
   if (b.tip) body += `<div class="ktip">💡 ${kmd(b.tip)}</div>`;
   if (b.kind === "vocab" || b.kind === "review") {
     if (b.task_uz) body += `<p class="kuz">${kmd(b.task_uz)}</p>`;
-    body += `<div class="kwords">${(b.words || []).map(w => `<div class="kw"><div><b data-nolat lang="en">${esc(w.w)}</b>${w.pos ? ` <i data-nolat>${esc(w.pos)}</i>` : ""} <button class="ksay" data-say="${esc(w.w)}" aria-label="Talaffuz">🔊</button></div><span>${esc(w.uz)}</span><em data-nolat lang="en">${esc(w.ex)}</em></div>`).join("")}</div>`;
+    body += `<div class="kwords">${(b.words || []).map(w => `<div class="kw"><div><b data-nolat lang="en">${esc(w.w)}</b>${w.pos ? ` <i data-nolat>${esc(w.pos)}</i>` : ""} <button class="ksay" data-say="${esc(w.w)}" aria-label="Talaffuz">🔊</button>${kArab() ? `<button class="ksay kjon" data-jon="${esc(w.w)}" aria-label="Jonli ovoz" hidden>🗣</button>` : ""}</div><span>${esc(w.uz)}</span><em data-nolat lang="en">${esc(w.ex)}</em></div>`).join("")}</div>${kArab() ? `<div id="kJon"></div>` : ""}`;
   }
   if (b.kind === "grammar") body += (b.explain ? `<div class="kexp">${kmd(b.explain)}</div>` : "") + arLetters(b.letters);
   if (b.kind === "reading") body += `<div class="ktimer" id="kTm"><button id="kTs">⏱ ${b.min} daqiqa — boshlash</button></div><div class="ktext" data-nolat lang="en">${esc(b.text).split(/\n\n+/).map((p, j) => j === 0 && !kArab() && p.split(" ").length < 12 && !/[.?!]$/.test(p) ? `<h4>${p}</h4>` : `<p>${p.replace(/\n/g, "<br>")}</p>`).join("")}</div>`;
