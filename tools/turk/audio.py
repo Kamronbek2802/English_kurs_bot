@@ -66,7 +66,7 @@ for n, texts in packs.items():
         w.setsampwidth(2)
         w.setframerate(sr)
         w.writeframes(bytes(pcm))
-    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "48k", "-movflags", "+faststart", str(wav.with_suffix(".m4a"))], check=True)
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "32k", "-movflags", "+faststart", str(wav.with_suffix(".m4a"))], check=True)
     wav.unlink()
     (K / "audio" / f"{name}.json").write_text(json.dumps({"file": f"{name}.m4a", "sr": sr, "gap": GAP, "duration": round(len(pcm) / 2 / sr, 3), "voices": {"male": "tr_TR-dfki-medium"},
                                                         "key": "<female|male>|<text>", "clips": clips}, ensure_ascii=False), encoding="utf-8", newline="\n")

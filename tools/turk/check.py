@@ -10,7 +10,7 @@ import build as B  # noqa: E402
 
 a, b = int(sys.argv[1]), int(sys.argv[2])
 # diniy mavzu yo'q (foydalanuvchi talabi)
-REL = re.compile(r"\b(allah|namaz|cami|camiye|camide|ramazan|oruç|dua|kuran|imam|günah|cennet|cehennem|hac|ezan|maşallah|inşallah|bismillah|masjid|namoz|ro‘za|alloh)\b", re.I)
+REL = re.compile(r"\b(allah|namaz|camii|ramazan|oruç|dua|kuran-ı|imam|günah|cennet|cehennem|hac|ezan|maşallah|inşallah|bismillah|masjid|namoz|ro‘za|alloh)\b", re.I)
 BAD = re.compile("[а-яА-ЯқғўҳҚҒЎҲ]")
 err, seen = [], {}
 for n in range(a, b + 1):

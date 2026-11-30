@@ -1,0 +1,4779 @@
+[
+ {
+  "day": 29,
+  "title": "Nerede? Evde — -de, -da, -te, -ta",
+  "focus": "Kim yoki nima qayerda ekanini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Nerede? Evde — -de, -da, -te, -ta",
+    "min": 12,
+    "explain": "O‘zbekcha **-da** turkchada to‘rt xil bo‘ladi:\n\noxirgi unli **a, ı, o, u**: oddiy so‘zdan keyin **-da**, jarangsiz undoshdan keyin **-ta**\noxirgi unli **e, i, ö, ü**: oddiy so‘zdan keyin **-de**, jarangsiz undoshdan keyin **-te**\n\n[[okulda]] — maktabda, [[masada]] — stolda, [[banyoda]] — vannaxonada\n[[evde]] — uyda, [[bahçede]] — bog‘da, [[şehirde]] — shaharda\n[[kitapta]] — kitobda, [[parkta]] — parkda, [[sokakta]] — ko‘chada\n[[markette]] — do‘konda, [[işte]] — ishda\n\n**Jarangsiz undoshlar:** f, s, t, k, ç, ş, h, p. Ular bitta so‘zda turadi: **f**ı**st**ı**kç**ı **ş**a**h**a**p**.\nBu yerda yumshash yo‘q: kitap → [[kitapta]], mutfak → [[mutfakta]] («mutfağda» — xato).\n\n**Gap qolipi:** kim/nima + qayerda\n[[Annem mutfakta.]] — Onam oshxonada. [[Kitap nerede? Kitap masada.]]\n[[Parkta çocuklar var.]] — Parkda bolalar bor. [[Bu sokakta otel yok.]]\n\n⚠️ **de/da** «ham» ma’nosida alohida yoziladi, -te/-ta bo‘lmaydi: [[Ali de evde.]] — Ali ham uyda.\n⚠️ [[sokak]] — ko‘cha, [[durak]] — bekat; [[saat]] istisno: [[saatte]] (e bilan).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Öğretmen okul___.]]",
+      "opts": [
+       "ta",
+       "da",
+       "de",
+       "te"
+      ],
+      "a": "da",
+      "why": "u — qalin, l — jarangli: [[Öğretmen okulda.]]",
+      "sayA": "Öğretmen okulda."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Çocuklar park___.]]",
+      "opts": [
+       "ta",
+       "de",
+       "te",
+       "da"
+      ],
+      "a": "ta",
+      "why": "a — qalin, k — jarangsiz: [[Çocuklar parkta.]]",
+      "sayA": "Çocuklar parkta."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Babam iş___.]]",
+      "opts": [
+       "te",
+       "ta",
+       "da",
+       "de"
+      ],
+      "a": "te",
+      "why": "i — ingichka, ş — jarangsiz: [[Babam işte.]]",
+      "sayA": "Babam işte."
+     },
+     {
+      "t": "mcq",
+      "q": "«Parkda mushuklar bor»:",
+      "opts": [
+       "Parkta kediler var.",
+       "Park kedilerde var.",
+       "Parkda kediler var.",
+       "Parkte kediler var."
+      ],
+      "a": "Parkta kediler var.",
+      "why": "[[Parkta kediler var.]]",
+      "sayA": "Parkta kediler var."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ali de evde.]] — ma’nosi?",
+      "opts": [
+       "Ali uyda emas.",
+       "Ali ham uyda.",
+       "Alining uyi bor.",
+       "Ali va men uydamiz."
+      ],
+      "a": "Ali ham uyda.",
+      "why": "Birinchi «de» alohida yozilgan — «ham».",
+      "say": "Ali de evde."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi so‘z to‘g‘ri yozilgan?",
+      "opts": [
+       "mutfakda",
+       "mutfakta",
+       "mutfakte",
+       "mutfağda"
+      ],
+      "a": "mutfakta",
+      "why": "[[mutfakta]]: k jarangsiz, a qalin.",
+      "sayA": "mutfakta"
+     },
+     {
+      "t": "gap",
+      "q": "«Onam uyda»: Annem ___.",
+      "a": "evde",
+      "why": "[[Annem evde.]]",
+      "sayA": "Annem evde."
+     },
+     {
+      "t": "gap",
+      "q": "«Ko‘chada» — turkcha yozing: ___",
+      "a": "sokakta",
+      "why": "[[sokakta]]",
+      "sayA": "sokakta"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "hastane",
+      "pos": "",
+      "uz": "kasalxona",
+      "ex": "Doktor hastanede. — Shifokor kasalxonada",
+      "pic": "🏥"
+     },
+     {
+      "w": "park",
+      "pos": "",
+      "uz": "park",
+      "ex": "Parkta çok ağaç var. — Parkda ko‘p daraxt bor",
+      "pic": "🌳"
+     },
+     {
+      "w": "lokanta",
+      "pos": "",
+      "uz": "ovqatxona",
+      "ex": "Lokantada boş masa var mı? — Ovqatxonada bo‘sh stol bormi?",
+      "pic": "🍽️"
+     },
+     {
+      "w": "market",
+      "pos": "",
+      "uz": "do‘kon, market",
+      "ex": "Markette süt yok. — Do‘konda sut yo‘q",
+      "pic": "🛒"
+     },
+     {
+      "w": "sokak",
+      "pos": "",
+      "uz": "ko‘cha",
+      "ex": "Sokakta iki araba var. — Ko‘chada ikkita mashina bor",
+      "pic": "🛣️"
+     },
+     {
+      "w": "otel",
+      "pos": "",
+      "uz": "mehmonxona (otel)",
+      "ex": "Otelde kaç oda var? — Mehmonxonada nechta xona bor?",
+      "pic": "🏨"
+     },
+     {
+      "w": "şimdi",
+      "pos": "",
+      "uz": "hozir",
+      "ex": "Babam şimdi işte. — Otam hozir ishda",
+      "pic": "🕐"
+     },
+     {
+      "w": "durak",
+      "pos": "",
+      "uz": "bekat",
+      "ex": "Durakta kim var? — Bekatda kim bor?",
+      "pic": "🚏"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[şimdi]] — ma’nosi?",
+      "opts": [
+       "kasal",
+       "gilam",
+       "hozir",
+       "katta"
+      ],
+      "a": "hozir",
+      "why": "[[Babam şimdi işte.]] — Otam hozir ishda.",
+      "say": "şimdi"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qalam, ruchka",
+       "bekat",
+       "amaki",
+       "muhandis"
+      ],
+      "a": "bekat",
+      "why": "[[durak]] — bekat.",
+      "say": "durak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[market]] — ma’nosi?",
+      "opts": [
+       "arzon",
+       "do‘kon, market",
+       "vannaxona",
+       "tun, kecha"
+      ],
+      "a": "do‘kon, market",
+      "why": "[[Markette süt yok.]] — Do‘konda sut yo‘q.",
+      "say": "market"
+     },
+     {
+      "t": "mcq",
+      "q": "«bekat» turkchada qaysi?",
+      "opts": [
+       "para",
+       "anne",
+       "durak",
+       "anahtar"
+      ],
+      "a": "durak",
+      "why": "[[Durakta kim var?]] — Bekatda kim bor?.",
+      "sayA": "durak"
+     },
+     {
+      "t": "mcq",
+      "q": "«kasalxona» turkchada qaysi?",
+      "opts": [
+       "hastane",
+       "yorgun",
+       "kısa",
+       "evet"
+      ],
+      "a": "hastane",
+      "why": "[[Doktor hastanede.]] — Shifokor kasalxonada.",
+      "sayA": "hastane"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hastane]] — ma’nosi?",
+      "opts": [
+       "o‘g‘il",
+       "bor",
+       "kechqurun",
+       "kasalxona"
+      ],
+      "a": "kasalxona",
+      "why": "[[Doktor hastanede.]] — Shifokor kasalxonada.",
+      "say": "hastane"
+     },
+     {
+      "t": "mcq",
+      "q": "[[otel]] — ma’nosi?",
+      "opts": [
+       "mehmonxona (otel)",
+       "savol",
+       "hayvon",
+       "qishloq"
+      ],
+      "a": "mehmonxona (otel)",
+      "why": "[[Otelde kaç oda var?]] — Mehmonxonada nechta xona bor?.",
+      "say": "otel"
+     },
+     {
+      "t": "mcq",
+      "q": "«hozir» turkchada qaysi?",
+      "opts": [
+       "cüzdan",
+       "aile",
+       "büyükanne",
+       "şimdi"
+      ],
+      "a": "şimdi",
+      "why": "[[Babam şimdi işte.]] — Otam hozir ishda.",
+      "sayA": "şimdi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sokak]] — ma’nosi?",
+      "opts": [
+       "quloq",
+       "oq",
+       "shifokor",
+       "ko‘cha"
+      ],
+      "a": "ko‘cha",
+      "why": "[[Sokakta iki araba var.]] — Ko‘chada ikkita mashina bor.",
+      "say": "sokak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[lokanta]] — ma’nosi?",
+      "opts": [
+       "ovqatxona",
+       "bola",
+       "qahva",
+       "oshxona"
+      ],
+      "a": "ovqatxona",
+      "why": "[[Lokantada boş masa var mı?]] — Ovqatxonada bo‘sh stol bormi?.",
+      "say": "lokanta"
+     },
+     {
+      "t": "mcq",
+      "q": "[[park]] — ma’nosi?",
+      "opts": [
+       "qalam, ruchka",
+       "park",
+       "ko‘z",
+       "nima"
+      ],
+      "a": "park",
+      "why": "[[Parkta çok ağaç var.]] — Parkda ko‘p daraxt bor.",
+      "say": "park"
+     },
+     {
+      "t": "mcq",
+      "q": "«park» turkchada qaysi?",
+      "opts": [
+       "park",
+       "teyze",
+       "resim",
+       "saç"
+      ],
+      "a": "park",
+      "why": "[[Parkta çok ağaç var.]] — Parkda ko‘p daraxt bor.",
+      "sayA": "park"
+     },
+     {
+      "t": "mcq",
+      "q": "«do‘kon, market» turkchada qaysi?",
+      "opts": [
+       "göz",
+       "market",
+       "gözlük",
+       "çok"
+      ],
+      "a": "market",
+      "why": "[[Markette süt yok.]] — Do‘konda sut yo‘q.",
+      "sayA": "market"
+     },
+     {
+      "t": "mcq",
+      "q": "«mehmonxona (otel)» turkchada qaysi?",
+      "opts": [
+       "otel",
+       "iyi",
+       "lamba",
+       "telefon"
+      ],
+      "a": "otel",
+      "why": "[[Otelde kaç oda var?]] — Mehmonxonada nechta xona bor?.",
+      "sayA": "otel"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘yinchoq",
+       "park",
+       "charchagan",
+       "stol"
+      ],
+      "a": "park",
+      "why": "[[park]] — park.",
+      "say": "park"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘cha» turkchada qaysi?",
+      "opts": [
+       "saat",
+       "sokak",
+       "benimki",
+       "güzel"
+      ],
+      "a": "sokak",
+      "why": "[[Sokakta iki araba var.]] — Ko‘chada ikkita mashina bor.",
+      "sayA": "sokak"
+     },
+     {
+      "t": "mcq",
+      "q": "«ovqatxona» turkchada qaysi?",
+      "opts": [
+       "kapı",
+       "şehir",
+       "şemsiye",
+       "lokanta"
+      ],
+      "a": "lokanta",
+      "why": "[[Lokantada boş masa var mı?]] — Ovqatxonada bo‘sh stol bormi?.",
+      "sayA": "lokanta"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ovqatxona",
+       "parda",
+       "kechqurun",
+       "rahmat (tashakkur)"
+      ],
+      "a": "ovqatxona",
+      "why": "[[lokanta]] — ovqatxona.",
+      "say": "lokanta"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sumka",
+       "yosh",
+       "kasalxona",
+       "O‘zbekiston"
+      ],
+      "a": "kasalxona",
+      "why": "[[hastane]] — kasalxona.",
+      "say": "hastane"
+     },
+     {
+      "t": "mcq",
+      "q": "[[durak]] — ma’nosi?",
+      "opts": [
+       "bekat",
+       "suv",
+       "katta",
+       "tun, kecha"
+      ],
+      "a": "bekat",
+      "why": "[[Durakta kim var?]] — Bekatda kim bor?.",
+      "say": "durak"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bugün hava güzel. Bizim aile nerede?\nBabam şimdi işte. O, büyük bir otelde aşçı.\nAnnem hastanede. Annem doktor.\nAblam markette, dedem bahçede.\nKardeşim nerede? Parkta, arkadaşları da orada.\nEvde kim var? Evde büyükannem ve kedimiz var.\nBen de evde. Elimde kitap, masada çay var. Harika!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Otasi qayerda ishlaydi?",
+      "opts": [
+       "maktabda",
+       "do‘konda",
+       "kasalxonada",
+       "mehmonxonada"
+      ],
+      "a": "mehmonxonada",
+      "why": "[[O, büyük bir otelde aşçı.]]",
+      "sayA": "O, büyük bir otelde aşçı."
+     },
+     {
+      "t": "mcq",
+      "q": "Bobosi qayerda?",
+      "opts": [
+       "parkda",
+       "do‘konda",
+       "bog‘da",
+       "oshxonada"
+      ],
+      "a": "bog‘da",
+      "why": "[[Ablam markette, dedem bahçede.]]",
+      "sayA": "Ablam markette, dedem bahçede."
+     },
+     {
+      "t": "mcq",
+      "q": "Parkda kimlar bor?",
+      "opts": [
+       "opasi va onasi",
+       "faqat mushuk",
+       "bobosi va buvisi",
+       "ukasi va uning do‘stlari"
+      ],
+      "a": "ukasi va uning do‘stlari",
+      "why": "[[Parkta, arkadaşları da orada.]]",
+      "sayA": "Parkta, arkadaşları da orada."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Hamma qayerda?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Merhaba Elif! Annen evde mi?\nB: Hayır, annem markette.\nA: Baban da orada mı?\nB: Hayır, babam şimdi işte.\nA: Can nerede?\nB: Can parkta. Köpeğimiz de parkta.\nA: Evde kim var?\nB: Evde büyükannem var.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Merhaba Elif! Annen evde mi?",
+       "Hayır, annem markette.",
+       "Can parkta. Köpeğimiz de parkta.",
+       "Baban da orada mı?"
+      ],
+      "a": "Merhaba Elif! Annen evde mi?",
+      "why": "[[Merhaba Elif! Annen evde mi?]]",
+      "say": "Merhaba Elif! Annen evde mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Baban da orada mı?",
+       "Evde kim var?",
+       "Hayır, annem markette.",
+       "Can nerede?"
+      ],
+      "a": "Hayır, annem markette.",
+      "why": "[[Hayır, annem markette.]]",
+      "say": "Hayır, annem markette."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Can parkta. Köpeğimiz de parkta.",
+       "Merhaba Elif! Annen evde mi?",
+       "Hayır, annem markette.",
+       "Baban da orada mı?"
+      ],
+      "a": "Baban da orada mı?",
+      "why": "[[Baban da orada mı?]]",
+      "say": "Baban da orada mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Merhaba Elif! Annen evde mi?",
+       "Evde büyükannem var.",
+       "Baban da orada mı?",
+       "Hayır, babam şimdi işte."
+      ],
+      "a": "Hayır, babam şimdi işte.",
+      "why": "[[Hayır, babam şimdi işte.]]",
+      "say": "Hayır, babam şimdi işte."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Merhaba Elif! Annen evde mi?",
+       "Can nerede?",
+       "Hayır, babam şimdi işte.",
+       "Evde büyükannem var."
+      ],
+      "a": "Can nerede?",
+      "why": "[[Can nerede?]]",
+      "say": "Can nerede?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Can parkta. Köpeğimiz de parkta.",
+       "Can nerede?",
+       "Hayır, babam şimdi işte.",
+       "Evde büyükannem var."
+      ],
+      "a": "Can parkta. Köpeğimiz de parkta.",
+      "why": "[[Can parkta. Köpeğimiz de parkta.]]",
+      "say": "Can parkta. Köpeğimiz de parkta."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Baban da orada mı?",
+       "Hayır, babam şimdi işte.",
+       "Can nerede?",
+       "Evde kim var?"
+      ],
+      "a": "Evde kim var?",
+      "why": "[[Evde kim var?]]",
+      "say": "Evde kim var?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evde kim var?",
+       "Hayır, babam şimdi işte.",
+       "Merhaba Elif! Annen evde mi?",
+       "Evde büyükannem var."
+      ],
+      "a": "Evde büyükannem var.",
+      "why": "[[Evde büyükannem var.]]",
+      "say": "Evde büyükannem var."
+     },
+     {
+      "t": "mcq",
+      "q": "Elifning onasi qayerda?",
+      "opts": [
+       "parkda",
+       "uyda",
+       "ishda",
+       "do‘konda"
+      ],
+      "a": "do‘konda",
+      "why": "[[Hayır, annem markette.]]",
+      "say": "Hayır, annem markette."
+     },
+     {
+      "t": "mcq",
+      "q": "It qayerda?",
+      "opts": [
+       "bog‘da",
+       "ko‘chada",
+       "parkda",
+       "uyda"
+      ],
+      "a": "parkda",
+      "why": "[[Köpeğimiz de parkta.]]",
+      "say": "Can parkta. Köpeğimiz de parkta."
+     },
+     {
+      "t": "mcq",
+      "q": "Uyda kim bor?",
+      "opts": [
+       "Can",
+       "buvisi",
+       "hech kim",
+       "otasi"
+      ],
+      "a": "buvisi",
+      "why": "[[Evde büyükannem var.]]",
+      "say": "Evde kim var? Evde büyükannem var."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Oilangizdan uch kishi va o‘zingizning narsangiz qayerda ekanini yozing (4 gap).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 11,
+    "min_words": 11,
+    "model": "Babam şimdi işte. Annem evde. Kardeşim okulda. Telefonum masada. Bahçede bir kedi var.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30,
+  "title": "Bende, evimde, Ankara’da",
+  "focus": "Egalik qo‘shimchasi va olmoshga -de qo‘shib gapirasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Bende, evimde, Ankara’da",
+    "min": 12,
+    "explain": "**Olmoshlar + de:**\n[[bende]] — menda, [[sende]] — senda, [[onda]] — unda\n[[bizde]] — bizda, [[sizde]] — sizda, [[onlarda]] — ularda\n[[bunda]] — bunda, [[kimde]] — kimda\n\n**Egalik + de:**\n[[evimde]] — uyimda, [[odanda]] — xonangda, [[sınıfımızda]] — sinfimizda, [[ülkenizde]] — mamlakatingizda\n**«Uning»** shaklida oraga **n** kiradi: [[evinde]] — uyida, [[arabasında]] — mashinasida, [[cebinde]] — cho‘ntagida\n\nShuning uchun [[evinde]] ikki ma’noli: [[senin evinde]] (evin + de) va [[onun evinde]] (evi + n + de).\nO‘zbekchada «uyida» — n yo‘q; turkchada **n** ni unutmang.\nBirikmada ham shunday: [[yatak odasında]] — yotoqxonada, [[okul bahçesinde]] — maktab hovlisida.\n\n**Atoqli ot** — apostrof bilan: [[Ankara’da]], [[Türkiye’de]], [[Taşkent’te]], [[Paris’te]], [[Özbekistan’da]]\n\n**Kimda?** [[Anahtar kimde?]] — Kalit kimda? [[Anahtar bende.]] — Kalit menda (yonimda).\n⚠️ [[bende var]] — «yonimda bor», [[benim arabam var]] — «mashinam bor (egasiman)».\n⚠️ el → [[elimde]] (qo‘limda): [[el]] — qo‘l, «xalq» emas. cep → [[cebimde]] (cho‘ntagimda).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Anahtar ben___.]]",
+      "opts": [
+       "de",
+       "ta",
+       "da",
+       "te"
+      ],
+      "a": "de",
+      "why": "[[Anahtar bende.]]",
+      "sayA": "Anahtar bende."
+     },
+     {
+      "t": "mcq",
+      "q": "«Uning mashinasida» — qaysi biri?",
+      "opts": [
+       "onun arabasnda",
+       "onun arabada",
+       "onun arabasıda",
+       "onun arabasında"
+      ],
+      "a": "onun arabasında",
+      "why": "Uchinchi shaxsda n kiradi: [[onun arabasında]].",
+      "sayA": "onun arabasında"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Teyzem Taşkent’___.]]",
+      "opts": [
+       "ta",
+       "te",
+       "de",
+       "da"
+      ],
+      "a": "te",
+      "why": "e — ingichka, t — jarangsiz: [[Teyzem Taşkent’te.]]",
+      "sayA": "Teyzem Taşkent’te."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Kimde kalem var?]] — ma’nosi?",
+      "opts": [
+       "Qalam qayerda?",
+       "Qalam kimniki?",
+       "Kimda qalam bor?",
+       "Kim qalam?"
+      ],
+      "a": "Kimda qalam bor?",
+      "why": "[[kimde]] — kimda.",
+      "say": "Kimde kalem var?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Halı yatak odası___.]]",
+      "opts": [
+       "da",
+       "sında",
+       "de",
+       "nda"
+      ],
+      "a": "nda",
+      "why": "Birikma ham n oladi: [[Halı yatak odasında.]]",
+      "sayA": "Halı yatak odasında."
+     },
+     {
+      "t": "mcq",
+      "q": "«Sening xonangda» — qaysi biri?",
+      "opts": [
+       "senin odanda",
+       "senin odada",
+       "senin odanta",
+       "senin odamda"
+      ],
+      "a": "senin odanda",
+      "why": "oda + n + da: [[senin odanda]].",
+      "sayA": "senin odanda"
+     },
+     {
+      "t": "gap",
+      "q": "«Bizda non bor»: ___ ekmek var.",
+      "a": "bizde",
+      "why": "[[Bizde ekmek var.]]",
+      "sayA": "Bizde ekmek var."
+     },
+     {
+      "t": "gap",
+      "q": "«Kitob uning uyida» (ev): Kitap onun ___.",
+      "a": "evinde",
+      "why": "[[Kitap onun evinde.]]",
+      "sayA": "Kitap onun evinde."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "cep",
+      "pos": "",
+      "uz": "cho‘ntak",
+      "ex": "Cebimde para yok. — Cho‘ntagimda pul yo‘q",
+      "pic": "👖"
+     },
+     {
+      "w": "el",
+      "pos": "",
+      "uz": "qo‘l (kaft)",
+      "ex": "Elinde ne var? — Qo‘lingda nima bor?",
+      "pic": "✋"
+     },
+     {
+      "w": "fotoğraf",
+      "pos": "",
+      "uz": "fotosurat",
+      "ex": "Fotoğrafta kim var? — Suratda kim bor?",
+      "pic": "📷"
+     },
+     {
+      "w": "harita",
+      "pos": "",
+      "uz": "xarita",
+      "ex": "Haritada bu köy yok. — Xaritada bu qishloq yo‘q",
+      "pic": "🗺️"
+     },
+     {
+      "w": "valiz",
+      "pos": "",
+      "uz": "chamadon",
+      "ex": "Valizimde iki kitap var. — Chamadonimda ikkita kitob bor",
+      "pic": "🧳"
+     },
+     {
+      "w": "pasaport",
+      "pos": "",
+      "uz": "pasport",
+      "ex": "Pasaportun nerede? — Pasporting qayerda?",
+      "pic": "🛂"
+     },
+     {
+      "w": "çekmece",
+      "pos": "",
+      "uz": "tortma",
+      "ex": "Kalemler çekmecede. — Qalamlar tortmada",
+      "pic": "🗄️"
+     },
+     {
+      "w": "raf",
+      "pos": "",
+      "uz": "javon, tokcha",
+      "ex": "Bu rafta üç defter var. — Bu tokchada uchta daftar bor",
+      "pic": "📚"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qo‘l (kaft)",
+       "uy",
+       "men",
+       "ko‘z"
+      ],
+      "a": "qo‘l (kaft)",
+      "why": "[[el]] — qo‘l (kaft).",
+      "say": "el"
+     },
+     {
+      "t": "mcq",
+      "q": "[[pasaport]] — ma’nosi?",
+      "opts": [
+       "bog‘, hovli",
+       "tuxum",
+       "charchagan",
+       "pasport"
+      ],
+      "a": "pasport",
+      "why": "[[Pasaportun nerede?]] — Pasporting qayerda?.",
+      "say": "pasaport"
+     },
+     {
+      "t": "mcq",
+      "q": "[[harita]] — ma’nosi?",
+      "opts": [
+       "xarita",
+       "xola",
+       "tun, kecha",
+       "stul"
+      ],
+      "a": "xarita",
+      "why": "[[Haritada bu köy yok.]] — Xaritada bu qishloq yo‘q.",
+      "say": "harita"
+     },
+     {
+      "t": "mcq",
+      "q": "[[valiz]] — ma’nosi?",
+      "opts": [
+       "tuz",
+       "chamadon",
+       "xola",
+       "keng"
+      ],
+      "a": "chamadon",
+      "why": "[[Valizimde iki kitap var.]] — Chamadonimda ikkita kitob bor.",
+      "say": "valiz"
+     },
+     {
+      "t": "mcq",
+      "q": "[[raf]] — ma’nosi?",
+      "opts": [
+       "javon, tokcha",
+       "xona",
+       "bu yerda",
+       "cho‘ntak"
+      ],
+      "a": "javon, tokcha",
+      "why": "[[Bu rafta üç defter var.]] — Bu tokchada uchta daftar bor.",
+      "say": "raf"
+     },
+     {
+      "t": "mcq",
+      "q": "[[el]] — ma’nosi?",
+      "opts": [
+       "qo‘l (kaft)",
+       "to‘p",
+       "vaqt",
+       "yosh"
+      ],
+      "a": "qo‘l (kaft)",
+      "why": "[[Elinde ne var?]] — Qo‘lingda nima bor?.",
+      "say": "el"
+     },
+     {
+      "t": "mcq",
+      "q": "[[fotoğraf]] — ma’nosi?",
+      "opts": [
+       "sariq",
+       "fotosurat",
+       "emas",
+       "quloq"
+      ],
+      "a": "fotosurat",
+      "why": "[[Fotoğrafta kim var?]] — Suratda kim bor?.",
+      "say": "fotoğraf"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘l (kaft)» turkchada qaysi?",
+      "opts": [
+       "cep",
+       "pahalı",
+       "arkadaş",
+       "el"
+      ],
+      "a": "el",
+      "why": "[[Elinde ne var?]] — Qo‘lingda nima bor?.",
+      "sayA": "el"
+     },
+     {
+      "t": "mcq",
+      "q": "[[cep]] — ma’nosi?",
+      "opts": [
+       "biroz",
+       "ota",
+       "cho‘ntak",
+       "emas"
+      ],
+      "a": "cho‘ntak",
+      "why": "[[Cebimde para yok.]] — Cho‘ntagimda pul yo‘q.",
+      "say": "cep"
+     },
+     {
+      "t": "mcq",
+      "q": "«fotosurat» turkchada qaysi?",
+      "opts": [
+       "fotoğraf",
+       "ne",
+       "hepimiz",
+       "dayı"
+      ],
+      "a": "fotoğraf",
+      "why": "[[Fotoğrafta kim var?]] — Suratda kim bor?.",
+      "sayA": "fotoğraf"
+     },
+     {
+      "t": "mcq",
+      "q": "«chamadon» turkchada qaysi?",
+      "opts": [
+       "yeşil",
+       "valiz",
+       "ben",
+       "değil"
+      ],
+      "a": "valiz",
+      "why": "[[Valizimde iki kitap var.]] — Chamadonimda ikkita kitob bor.",
+      "sayA": "valiz"
+     },
+     {
+      "t": "mcq",
+      "q": "«javon, tokcha» turkchada qaysi?",
+      "opts": [
+       "raf",
+       "hayır",
+       "dil",
+       "masa"
+      ],
+      "a": "raf",
+      "why": "[[Bu rafta üç defter var.]] — Bu tokchada uchta daftar bor.",
+      "sayA": "raf"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "javon, tokcha",
+       "meniki",
+       "muzlatkich",
+       "arzon"
+      ],
+      "a": "javon, tokcha",
+      "why": "[[raf]] — javon, tokcha.",
+      "say": "raf"
+     },
+     {
+      "t": "mcq",
+      "q": "«pasport» turkchada qaysi?",
+      "opts": [
+       "kedi",
+       "abla",
+       "pasaport",
+       "gün"
+      ],
+      "a": "pasaport",
+      "why": "[[Pasaportun nerede?]] — Pasporting qayerda?.",
+      "sayA": "pasaport"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hamyon",
+       "tuz",
+       "meniki",
+       "cho‘ntak"
+      ],
+      "a": "cho‘ntak",
+      "why": "[[cep]] — cho‘ntak.",
+      "say": "cep"
+     },
+     {
+      "t": "mcq",
+      "q": "[[çekmece]] — ma’nosi?",
+      "opts": [
+       "Turkiya",
+       "cho‘ntak",
+       "ism",
+       "tortma"
+      ],
+      "a": "tortma",
+      "why": "[[Kalemler çekmecede.]] — Qalamlar tortmada.",
+      "say": "çekmece"
+     },
+     {
+      "t": "mcq",
+      "q": "«cho‘ntak» turkchada qaysi?",
+      "opts": [
+       "yeşil",
+       "cep",
+       "şehir",
+       "teyze"
+      ],
+      "a": "cep",
+      "why": "[[Cebimde para yok.]] — Cho‘ntagimda pul yo‘q.",
+      "sayA": "cep"
+     },
+     {
+      "t": "mcq",
+      "q": "«xarita» turkchada qaysi?",
+      "opts": [
+       "harita",
+       "para",
+       "bunlar",
+       "geniş"
+      ],
+      "a": "harita",
+      "why": "[[Haritada bu köy yok.]] — Xaritada bu qishloq yo‘q.",
+      "sayA": "harita"
+     },
+     {
+      "t": "mcq",
+      "q": "«tortma» turkchada qaysi?",
+      "opts": [
+       "su",
+       "araba",
+       "çekmece",
+       "defter"
+      ],
+      "a": "çekmece",
+      "why": "[[Kalemler çekmecede.]] — Qalamlar tortmada.",
+      "sayA": "çekmece"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shakar",
+       "tortma",
+       "ism",
+       "choy"
+      ],
+      "a": "tortma",
+      "why": "[[çekmece]] — tortma.",
+      "say": "çekmece"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Sardor otelde, ama odasının anahtarı yok!\nCebinde cüzdan var, telefon var, anahtar yok.\nÇantasında harita ve şemsiye var. Orada da yok.\nValizinde pasaport, fotoğraf ve kitaplar var. Anahtar yok.\n— Selin, odamın anahtarı sende mi?\n— Hayır, bende değil. Elinde ne var?\n— Elimde mi? Elimde… Anahtar elimde!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Sardor nima qidiryapti?",
+      "opts": [
+       "xonasining kalitini",
+       "hamyonini",
+       "xaritani",
+       "pasportini"
+      ],
+      "a": "xonasining kalitini",
+      "why": "[[ama odasının anahtarı yok!]]",
+      "sayA": "ama odasının anahtarı yok!"
+     },
+     {
+      "t": "mcq",
+      "q": "Uning sumkasida nima bor?",
+      "opts": [
+       "hamyon va telefon",
+       "xarita va soyabon",
+       "hech narsa",
+       "pasport va kitob"
+      ],
+      "a": "xarita va soyabon",
+      "why": "[[Çantasında harita ve şemsiye var.]]",
+      "sayA": "Çantasında harita ve şemsiye var."
+     },
+     {
+      "t": "mcq",
+      "q": "Kalit qayerda ekan?",
+      "opts": [
+       "chamadonida",
+       "o‘zining qo‘lida",
+       "cho‘ntagida",
+       "Selinda"
+      ],
+      "a": "o‘zining qo‘lida",
+      "why": "[[Anahtar elimde!]]",
+      "sayA": "Anahtar elimde!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Pasport kimda?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Murat, pasaportlar nerede?\nB: Benim pasaportum cebimde.\nA: Zeynep’in pasaportu da sende mi?\nB: Hayır, onun pasaportu Zeynep’in çantasında.\nA: Biletler kimde?\nB: Biletler bende, çekmecede değil.\nA: Harita?\nB: Harita telefonumda var.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Murat, pasaportlar nerede?",
+       "Harita telefonumda var.",
+       "Harita?",
+       "Biletler bende, çekmecede değil."
+      ],
+      "a": "Murat, pasaportlar nerede?",
+      "why": "[[Murat, pasaportlar nerede?]]",
+      "say": "Murat, pasaportlar nerede?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Murat, pasaportlar nerede?",
+       "Biletler kimde?",
+       "Benim pasaportum cebimde.",
+       "Biletler bende, çekmecede değil."
+      ],
+      "a": "Benim pasaportum cebimde.",
+      "why": "[[Benim pasaportum cebimde.]]",
+      "say": "Benim pasaportum cebimde."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Harita?",
+       "Harita telefonumda var.",
+       "Biletler bende, çekmecede değil.",
+       "Zeynep’in pasaportu da sende mi?"
+      ],
+      "a": "Zeynep’in pasaportu da sende mi?",
+      "why": "[[Zeynep’in pasaportu da sende mi?]]",
+      "say": "Zeynep’in pasaportu da sende mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hayır, onun pasaportu Zeynep’in çantasında.",
+       "Harita telefonumda var.",
+       "Benim pasaportum cebimde.",
+       "Harita?"
+      ],
+      "a": "Hayır, onun pasaportu Zeynep’in çantasında.",
+      "why": "[[Hayır, onun pasaportu Zeynep’in çantasında.]]",
+      "say": "Hayır, onun pasaportu Zeynep’in çantasında."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Zeynep’in pasaportu da sende mi?",
+       "Biletler bende, çekmecede değil.",
+       "Hayır, onun pasaportu Zeynep’in çantasında.",
+       "Biletler kimde?"
+      ],
+      "a": "Biletler kimde?",
+      "why": "[[Biletler kimde?]]",
+      "say": "Biletler kimde?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Harita telefonumda var.",
+       "Harita?",
+       "Biletler bende, çekmecede değil.",
+       "Benim pasaportum cebimde."
+      ],
+      "a": "Biletler bende, çekmecede değil.",
+      "why": "[[Biletler bende, çekmecede değil.]]",
+      "say": "Biletler bende, çekmecede değil."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Benim pasaportum cebimde.",
+       "Hayır, onun pasaportu Zeynep’in çantasında.",
+       "Zeynep’in pasaportu da sende mi?",
+       "Harita?"
+      ],
+      "a": "Harita?",
+      "why": "[[Harita?]]",
+      "say": "Harita?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Biletler kimde?",
+       "Harita telefonumda var.",
+       "Harita?",
+       "Murat, pasaportlar nerede?"
+      ],
+      "a": "Harita telefonumda var.",
+      "why": "[[Harita telefonumda var.]]",
+      "say": "Harita telefonumda var."
+     },
+     {
+      "t": "mcq",
+      "q": "Muratning pasporti qayerda?",
+      "opts": [
+       "uyda",
+       "sumkasida",
+       "tortmada",
+       "cho‘ntagida"
+      ],
+      "a": "cho‘ntagida",
+      "why": "[[Benim pasaportum cebimde.]]",
+      "say": "Benim pasaportum cebimde."
+     },
+     {
+      "t": "mcq",
+      "q": "Zeynepning pasporti qayerda?",
+      "opts": [
+       "Muratning cho‘ntagida",
+       "mehmonxonada",
+       "chamadonda",
+       "Zeynepning o‘z sumkasida"
+      ],
+      "a": "Zeynepning o‘z sumkasida",
+      "why": "[[Hayır, onun pasaportu Zeynep’in çantasında.]]",
+      "say": "Hayır, onun pasaportu Zeynep’in çantasında."
+     },
+     {
+      "t": "mcq",
+      "q": "Chiptalar kimda?",
+      "opts": [
+       "hech kimda",
+       "Muratda",
+       "savol berganda",
+       "Zeynepda"
+      ],
+      "a": "Muratda",
+      "why": "[[Biletler bende, çekmecede değil.]]",
+      "say": "Biletler kimde? Biletler bende, çekmecede değil."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Cho‘ntagimda pul yo‘q. Kalit menda. Qo‘lingda nima bor? Fotosurat uning sumkasida.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 11,
+    "min_words": 11,
+    "model": "Cebimde para yok. Anahtar bende. Elinde ne var? Fotoğraf onun çantasında.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 31,
+  "title": "İçinde, üstünde, altında",
+  "focus": "Narsa nimaning ichida, ustida, ostida ekanini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: İçinde, üstünde, altında",
+    "min": 12,
+    "explain": "O‘zbekchadagidek ikki bo‘lakli: **stol-ning ust-i-da** — [[masanın üstünde]].\n\n**1-bo‘lak — «-ning»** (Ali’nin dagi kabi):\nundoshdan keyin **-ın / -in / -un / -ün**: [[evin]], [[kitabın]], [[okulun]]\nunlidan keyin **-nın / -nin / -nun / -nün**: [[masanın]], [[bahçenin]], [[kutunun]], [[ütünün]]\nYumshash bor: yatak → [[yatağın]], dolap → [[dolabın]], bardak → [[bardağın]]\n\n**2-bo‘lak — joy so‘zi + (s)i + n + de:**\niç → [[içinde]] — ichida, üst → [[üstünde]] — ustida, alt → [[altında]] — ostida\n\n[[Kalem kutunun içinde.]] — Qalam quti ichida.\n[[Kedi yatağın altında.]] — Mushuk karavot ostida.\n[[Tabaklar masanın üstünde.]] — Likopchalar stol ustida.\n[[Yatağın üstünde yastık var.]] — Karavot ustida yostiq bor.\n[[Bardağın içinde ne var?]] — Stakan ichida nima bor?\n\n**-de yetarli bo‘lsa:** [[masada]] va [[masanın üstünde]] ko‘pincha bir xil; [[dolapta]] — [[dolabın içinde]].\n\n⚠️ [[su]] istisno: [[suyun içinde]] — suv ichida. ⚠️ [[bardak]] — stakan, [[tabak]] — likopcha, tarelka.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Kedi masa___ altında.]]",
+      "opts": [
+       "nın",
+       "nin",
+       "nun",
+       "ın"
+      ],
+      "a": "nın",
+      "why": "Unlidan keyin n: [[Kedi masanın altında.]]",
+      "sayA": "Kedi masanın altında."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Kalem kutu___ içinde.]]",
+      "opts": [
+       "nun",
+       "nin",
+       "nın",
+       "un"
+      ],
+      "a": "nun",
+      "why": "u → nun: [[Kalem kutunun içinde.]]",
+      "sayA": "Kalem kutunun içinde."
+     },
+     {
+      "t": "mcq",
+      "q": "«Karavot ustida»:",
+      "opts": [
+       "yatak üstünda",
+       "yatağın üstüde",
+       "yatağın üstünde",
+       "yatakın üstünde"
+      ],
+      "a": "yatağın üstünde",
+      "why": "k → ğ va n: [[yatağın üstünde]].",
+      "sayA": "yatağın üstünde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Top sandalyenin alt___.]]",
+      "opts": [
+       "da",
+       "ında",
+       "ıda",
+       "inde"
+      ],
+      "a": "ında",
+      "why": "altı + n + da: [[Top sandalyenin altında.]]",
+      "sayA": "Top sandalyenin altında."
+     },
+     {
+      "t": "mcq",
+      "q": "[[dolabın içinde]] — ma’nosi?",
+      "opts": [
+       "shkaf ostida",
+       "shkafdan",
+       "shkaf ichida",
+       "shkaf ustida"
+      ],
+      "a": "shkaf ichida",
+      "why": "[[içinde]] — ichida.",
+      "say": "dolabın içinde"
+     },
+     {
+      "t": "mcq",
+      "q": "Savatning ichida olmalar bor — qaysi gap to‘g‘ri?",
+      "opts": [
+       "Sepet içide elmalar var.",
+       "Sepetin içi elmalar var.",
+       "Sepetnin içinde elmalar var.",
+       "Sepetin içinde elmalar var."
+      ],
+      "a": "Sepetin içinde elmalar var.",
+      "why": "[[Sepetin içinde elmalar var.]]",
+      "sayA": "Sepetin içinde elmalar var."
+     },
+     {
+      "t": "gap",
+      "q": "«Kitob ustida» (kitap): ___ üstünde",
+      "a": "kitabın|kitabin",
+      "why": "p → b: [[kitabın üstünde]].",
+      "sayA": "kitabın üstünde"
+     },
+     {
+      "t": "gap",
+      "q": "«Stol ostida»: masanın ___",
+      "a": "altında|altinda",
+      "why": "[[masanın altında]]",
+      "sayA": "masanın altında"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "içinde",
+      "pos": "",
+      "uz": "ichida",
+      "ex": "Çanta dolabın içinde. — Sumka shkaf ichida",
+      "pic": "📥"
+     },
+     {
+      "w": "üstünde",
+      "pos": "",
+      "uz": "ustida",
+      "ex": "Tabak masanın üstünde. — Likopcha stol ustida",
+      "pic": "⬆️"
+     },
+     {
+      "w": "altında",
+      "pos": "",
+      "uz": "ostida",
+      "ex": "Köpek ağacın altında. — It daraxt ostida",
+      "pic": "⬇️"
+     },
+     {
+      "w": "kutu",
+      "pos": "",
+      "uz": "quti",
+      "ex": "Kutunun içinde ne var? — Quti ichida nima bor?",
+      "pic": "📦"
+     },
+     {
+      "w": "bardak",
+      "pos": "",
+      "uz": "stakan",
+      "ex": "Bardakta su var. — Stakanda suv bor",
+      "pic": "🥛"
+     },
+     {
+      "w": "tabak",
+      "pos": "",
+      "uz": "likopcha, tarelka",
+      "ex": "Tabakta iki yumurta var. — Likopchada ikkita tuxum bor",
+      "pic": "🍽️"
+     },
+     {
+      "w": "sepet",
+      "pos": "",
+      "uz": "savat",
+      "ex": "Sepette kırmızı elmalar var. — Savatda qizil olmalar bor",
+      "pic": "🧺"
+     },
+     {
+      "w": "yastık",
+      "pos": "",
+      "uz": "yostiq",
+      "ex": "Yastığım beyaz ve temiz. — Yostig‘im oq va toza",
+      "pic": "🛏️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«stakan» turkchada qaysi?",
+      "opts": [
+       "bahçe",
+       "süt",
+       "bardak",
+       "salon"
+      ],
+      "a": "bardak",
+      "why": "[[Bardakta su var.]] — Stakanda suv bor.",
+      "sayA": "bardak"
+     },
+     {
+      "t": "mcq",
+      "q": "«ustida» turkchada qaysi?",
+      "opts": [
+       "nerede",
+       "aşçı",
+       "bilet",
+       "üstünde"
+      ],
+      "a": "üstünde",
+      "why": "[[Tabak masanın üstünde.]] — Likopcha stol ustida.",
+      "sayA": "üstünde"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "quti",
+       "likopcha, tarelka",
+       "gilam",
+       "suv"
+      ],
+      "a": "likopcha, tarelka",
+      "why": "[[tabak]] — likopcha, tarelka.",
+      "say": "tabak"
+     },
+     {
+      "t": "mcq",
+      "q": "«ichida» turkchada qaysi?",
+      "opts": [
+       "banyo",
+       "içinde",
+       "lokanta",
+       "kahve"
+      ],
+      "a": "içinde",
+      "why": "[[Çanta dolabın içinde.]] — Sumka shkaf ichida.",
+      "sayA": "içinde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yastık]] — ma’nosi?",
+      "opts": [
+       "yostiq",
+       "shakar",
+       "ostida",
+       "do‘st, o‘rtoq"
+      ],
+      "a": "yostiq",
+      "why": "[[Yastığım beyaz ve temiz.]] — Yostig‘im oq va toza.",
+      "say": "yastık"
+     },
+     {
+      "t": "mcq",
+      "q": "[[içinde]] — ma’nosi?",
+      "opts": [
+       "xona",
+       "sut",
+       "ichida",
+       "buvi"
+      ],
+      "a": "ichida",
+      "why": "[[Çanta dolabın içinde.]] — Sumka shkaf ichida.",
+      "say": "içinde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[altında]] — ma’nosi?",
+      "opts": [
+       "bizning",
+       "yangi",
+       "ostida",
+       "cho‘ntak"
+      ],
+      "a": "ostida",
+      "why": "[[Köpek ağacın altında.]] — It daraxt ostida.",
+      "say": "altında"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "quti",
+       "bobo",
+       "issiq",
+       "havo, ob-havo"
+      ],
+      "a": "quti",
+      "why": "[[kutu]] — quti.",
+      "say": "kutu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tabak]] — ma’nosi?",
+      "opts": [
+       "likopcha, tarelka",
+       "buvi",
+       "hozir",
+       "o‘yinchoq"
+      ],
+      "a": "likopcha, tarelka",
+      "why": "[[Tabakta iki yumurta var.]] — Likopchada ikkita tuxum bor.",
+      "say": "tabak"
+     },
+     {
+      "t": "mcq",
+      "q": "«savat» turkchada qaysi?",
+      "opts": [
+       "yatak",
+       "sepet",
+       "burada",
+       "mutlu"
+      ],
+      "a": "sepet",
+      "why": "[[Sepette kırmızı elmalar var.]] — Savatda qizil olmalar bor.",
+      "sayA": "sepet"
+     },
+     {
+      "t": "mcq",
+      "q": "«ostida» turkchada qaysi?",
+      "opts": [
+       "top",
+       "biraz",
+       "sepet",
+       "altında"
+      ],
+      "a": "altında",
+      "why": "[[Köpek ağacın altında.]] — It daraxt ostida.",
+      "sayA": "altında"
+     },
+     {
+      "t": "mcq",
+      "q": "[[üstünde]] — ma’nosi?",
+      "opts": [
+       "suv",
+       "ustida",
+       "uzun",
+       "sizning"
+      ],
+      "a": "ustida",
+      "why": "[[Tabak masanın üstünde.]] — Likopcha stol ustida.",
+      "say": "üstünde"
+     },
+     {
+      "t": "mcq",
+      "q": "«yostiq» turkchada qaysi?",
+      "opts": [
+       "yastık",
+       "evet",
+       "yeşil",
+       "Özbek"
+      ],
+      "a": "yastık",
+      "why": "[[Yastığım beyaz ve temiz.]] — Yostig‘im oq va toza.",
+      "sayA": "yastık"
+     },
+     {
+      "t": "mcq",
+      "q": "«quti» turkchada qaysi?",
+      "opts": [
+       "su",
+       "aşçı",
+       "merhaba",
+       "kutu"
+      ],
+      "a": "kutu",
+      "why": "[[Kutunun içinde ne var?]] — Quti ichida nima bor?.",
+      "sayA": "kutu"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xarita",
+       "ko‘zgu",
+       "shakarsiz",
+       "ustida"
+      ],
+      "a": "ustida",
+      "why": "[[üstünde]] — ustida.",
+      "say": "üstünde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kutu]] — ma’nosi?",
+      "opts": [
+       "quti",
+       "ism",
+       "qari, keksa",
+       "sumka"
+      ],
+      "a": "quti",
+      "why": "[[Kutunun içinde ne var?]] — Quti ichida nima bor?.",
+      "say": "kutu"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "uy",
+       "yostiq",
+       "mehmonxona (otel)",
+       "sho‘r, tuzli"
+      ],
+      "a": "yostiq",
+      "why": "[[yastık]] — yostiq.",
+      "say": "yastık"
+     },
+     {
+      "t": "mcq",
+      "q": "«likopcha, tarelka» turkchada qaysi?",
+      "opts": [
+       "tabak",
+       "süt",
+       "mutlu",
+       "altında"
+      ],
+      "a": "tabak",
+      "why": "[[Tabakta iki yumurta var.]] — Likopchada ikkita tuxum bor.",
+      "sayA": "tabak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sepet]] — ma’nosi?",
+      "opts": [
+       "savat",
+       "xayrli tong",
+       "suv",
+       "yaxshi"
+      ],
+      "a": "savat",
+      "why": "[[Sepette kırmızı elmalar var.]] — Savatda qizil olmalar bor.",
+      "say": "sepet"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bardak]] — ma’nosi?",
+      "opts": [
+       "maktab",
+       "stakan",
+       "qari, keksa",
+       "buvi"
+      ],
+      "a": "stakan",
+      "why": "[[Bardakta su var.]] — Stakanda suv bor.",
+      "say": "bardak"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bizim kedimiz Pamuk çok akıllı. Ama şimdi nerede?\nYatağın altında mı? Hayır, orada toplar var.\nDolabın içinde mi? Dolabın içinde yastıklar var, kedi yok.\nMasanın üstünde mi? Masanın üstünde tabak ve bardak var.\nTabakta balık yok! Balık nerede?\nKutunun içinde kim var? Pamuk!\nBalık da kutunun içinde. Pamuk şimdi çok mutlu.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Karavot ostida nima bor?",
+      "opts": [
+       "to‘plar",
+       "yostiqlar",
+       "mushuk",
+       "quti"
+      ],
+      "a": "to‘plar",
+      "why": "[[Yatağın altında mı? Hayır, orada toplar var.]]",
+      "sayA": "Yatağın altında mı? Hayır, orada toplar var."
+     },
+     {
+      "t": "mcq",
+      "q": "Likopchada nima yo‘q?",
+      "opts": [
+       "baliq",
+       "stakan",
+       "non",
+       "suv"
+      ],
+      "a": "baliq",
+      "why": "[[Tabakta balık yok!]]",
+      "sayA": "Tabakta balık yok!"
+     },
+     {
+      "t": "mcq",
+      "q": "Pamuk qayerda ekan?",
+      "opts": [
+       "karavot ostida",
+       "quti ichida",
+       "stol ustida",
+       "shkaf ichida"
+      ],
+      "a": "quti ichida",
+      "why": "[[Kutunun içinde kim var? Pamuk!]]",
+      "sayA": "Kutunun içinde kim var? Pamuk!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ko‘zoynagim qani?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Dede, gözlüğün nerede?\nB: Masanın üstünde değil. Çantanın içinde de yok.\nA: Yastığın altında mı?\nB: Yastığın altında telefonum var.\nA: Koltuğun altında ne var?\nB: Orada bir kutu var, içinde kalemler var.\nA: Dede, gözlük başının üstünde!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Dede, gözlük başının üstünde!",
+       "Koltuğun altında ne var?",
+       "Dede, gözlüğün nerede?",
+       "Orada bir kutu var, içinde kalemler var."
+      ],
+      "a": "Dede, gözlüğün nerede?",
+      "why": "[[Dede, gözlüğün nerede?]]",
+      "say": "Dede, gözlüğün nerede?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yastığın altında mı?",
+       "Masanın üstünde değil. Çantanın içinde de yok.",
+       "Dede, gözlük başının üstünde!",
+       "Orada bir kutu var, içinde kalemler var."
+      ],
+      "a": "Masanın üstünde değil. Çantanın içinde de yok.",
+      "why": "[[Masanın üstünde değil. Çantanın içinde de yok.]]",
+      "say": "Masanın üstünde değil. Çantanın içinde de yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Masanın üstünde değil. Çantanın içinde de yok.",
+       "Yastığın altında mı?",
+       "Yastığın altında telefonum var.",
+       "Koltuğun altında ne var?"
+      ],
+      "a": "Yastığın altında mı?",
+      "why": "[[Yastığın altında mı?]]",
+      "say": "Yastığın altında mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Dede, gözlük başının üstünde!",
+       "Masanın üstünde değil. Çantanın içinde de yok.",
+       "Dede, gözlüğün nerede?",
+       "Yastığın altında telefonum var."
+      ],
+      "a": "Yastığın altında telefonum var.",
+      "why": "[[Yastığın altında telefonum var.]]",
+      "say": "Yastığın altında telefonum var."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yastığın altında telefonum var.",
+       "Dede, gözlük başının üstünde!",
+       "Koltuğun altında ne var?",
+       "Dede, gözlüğün nerede?"
+      ],
+      "a": "Koltuğun altında ne var?",
+      "why": "[[Koltuğun altında ne var?]]",
+      "say": "Koltuğun altında ne var?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Koltuğun altında ne var?",
+       "Dede, gözlüğün nerede?",
+       "Orada bir kutu var, içinde kalemler var.",
+       "Yastığın altında telefonum var."
+      ],
+      "a": "Orada bir kutu var, içinde kalemler var.",
+      "why": "[[Orada bir kutu var, içinde kalemler var.]]",
+      "say": "Orada bir kutu var, içinde kalemler var."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Masanın üstünde değil. Çantanın içinde de yok.",
+       "Dede, gözlük başının üstünde!",
+       "Yastığın altında telefonum var.",
+       "Yastığın altında mı?"
+      ],
+      "a": "Dede, gözlük başının üstünde!",
+      "why": "[[Dede, gözlük başının üstünde!]]",
+      "say": "Dede, gözlük başının üstünde!"
+     },
+     {
+      "t": "mcq",
+      "q": "Yostiq ostida nima bor?",
+      "opts": [
+       "kalit",
+       "ko‘zoynak",
+       "telefon",
+       "quti"
+      ],
+      "a": "telefon",
+      "why": "[[Yastığın altında telefonum var.]]",
+      "say": "Yastığın altında telefonum var."
+     },
+     {
+      "t": "mcq",
+      "q": "Qutida nima bor?",
+      "opts": [
+       "hech narsa",
+       "telefon",
+       "qalamlar",
+       "ko‘zoynak"
+      ],
+      "a": "qalamlar",
+      "why": "[[içinde kalemler var]]",
+      "say": "Orada bir kutu var, içinde kalemler var."
+     },
+     {
+      "t": "mcq",
+      "q": "Ko‘zoynak qayerda ekan?",
+      "opts": [
+       "kreslo ostida",
+       "stol ustida",
+       "sumka ichida",
+       "bobosining boshida"
+      ],
+      "a": "bobosining boshida",
+      "why": "[[Dede, gözlük başının üstünde!]]",
+      "say": "Dede, gözlük başının üstünde!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Xonangizdagi 4 narsa qayerda turganini yozing (ustida, ichida, ostida).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 11,
+    "min_words": 11,
+    "model": "Telefonum masanın üstünde. Kitaplar dolabın içinde. Top yatağın altında. Yatağın üstünde yastık var.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 32,
+  "title": "Önünde, arkasında, yanında, arasında, karşısında",
+  "focus": "Joyni boshqa joyga nisbatan ko‘rsatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Önünde, arkasında, yanında, arasında, karşısında",
+    "min": 12,
+    "explain": "**Yana beshta joy so‘zi** (qolip o‘sha: -ning + joy so‘zi):\nön → [[önünde]] — oldida, arka → [[arkasında]] — orqasida\nyan → [[yanında]] — yonida, ara → [[arasında]] — orasida\nkarşı → [[karşısında]] — qarshisida, ro‘parasida\n\n[[Okulun önünde durak var.]] — Maktab oldida bekat bor.\n[[Evin arkasında bahçe var.]] — Uy orqasida bog‘ bor.\n[[Eczane bankanın yanında.]] — Dorixona bank yonida.\n[[Postane parkın karşısında.]] — Pochta park ro‘parasida.\n\n**Ikki narsa orasida** — o‘rtada [[ile]] (va/bilan): [[Eczane, banka ile okul arasında.]] — Dorixona bank bilan maktab orasida.\nBu yerda oldingi so‘zlar «-ning» olmaydi.\n\n**Odamlar bilan** egalik o‘zgaradi:\n[[yanımda]] — yonimda, [[yanında]] — yoningda, [[yanımızda]] — yonimizda\n[[önümde]] — oldimda, [[arkamda]] — orqamda, [[karşımızda]] — ro‘paramizda\n[[Ali yanımda.]] — Ali yonimda. [[Arkanda kim var?]] — Orqangda kim bor?\n\n⚠️ [[ön]] — old tomon, **on** esa o‘n (son): [[on]]. ⚠️ [[karşı]] — ro‘para; «qarshi» ma’nosi ham bor.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Durak okulun ön___.]]",
+      "opts": [
+       "üde",
+       "ünte",
+       "inde",
+       "ünde"
+      ],
+      "a": "ünde",
+      "why": "önü + n + de: [[Durak okulun önünde.]]",
+      "sayA": "Durak okulun önünde."
+     },
+     {
+      "t": "mcq",
+      "q": "«Bank yonida»:",
+      "opts": [
+       "bankanın yanda",
+       "bankanın yanıda",
+       "banka yanında mı",
+       "bankanın yanında"
+      ],
+      "a": "bankanın yanında",
+      "why": "[[bankanın yanında]]",
+      "sayA": "bankanın yanında"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bahçe evin arka___.]]",
+      "opts": [
+       "nda",
+       "sında",
+       "sıda",
+       "ında"
+      ],
+      "a": "sında",
+      "why": "arka + sı + n + da: [[Bahçe evin arkasında.]]",
+      "sayA": "Bahçe evin arkasında."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ev okul ile park ___.]] (orasida)",
+      "opts": [
+       "arkasında",
+       "yanında",
+       "arasında",
+       "karşısında"
+      ],
+      "a": "arasında",
+      "why": "[[arasında]] — orasida.",
+      "sayA": "Ev okul ile park arasında."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ali yanımda.]] — ma’nosi?",
+      "opts": [
+       "Ali yoningda.",
+       "Ali yonimizda.",
+       "Ali yonimda.",
+       "Ali ro‘paramda."
+      ],
+      "a": "Ali yonimda.",
+      "why": "-ım — mening.",
+      "say": "Ali yanımda."
+     },
+     {
+      "t": "mcq",
+      "q": "«Orqangda kim bor?»:",
+      "opts": [
+       "Arkanızda ne var?",
+       "Arkamda kim var?",
+       "Arkanda kim var?",
+       "Arkada kim yok?"
+      ],
+      "a": "Arkanda kim var?",
+      "why": "[[Arkanda kim var?]]",
+      "sayA": "Arkanda kim var?"
+     },
+     {
+      "t": "gap",
+      "q": "«Uy oldida» (ev): evin ___",
+      "a": "önünde|onunde",
+      "why": "[[evin önünde]]",
+      "sayA": "evin önünde"
+     },
+     {
+      "t": "gap",
+      "q": "«Maktab ro‘parasida»: okulun ___",
+      "a": "karşısında|karsisinda",
+      "why": "[[okulun karşısında]]",
+      "sayA": "okulun karşısında"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "önünde",
+      "pos": "",
+      "uz": "oldida",
+      "ex": "Araba evin önünde. — Mashina uy oldida",
+      "pic": "🚗"
+     },
+     {
+      "w": "arkasında",
+      "pos": "",
+      "uz": "orqasida",
+      "ex": "Kapının arkasında kim var? — Eshik orqasida kim bor?",
+      "pic": "🚪"
+     },
+     {
+      "w": "yanında",
+      "pos": "",
+      "uz": "yonida",
+      "ex": "Yatağın yanında lamba var. — Karavot yonida chiroq bor",
+      "pic": "💡"
+     },
+     {
+      "w": "arasında",
+      "pos": "",
+      "uz": "orasida",
+      "ex": "Park, otel ile okul arasında. — Park mehmonxona bilan maktab orasida",
+      "pic": "↔️"
+     },
+     {
+      "w": "karşısında",
+      "pos": "",
+      "uz": "ro‘parasida",
+      "ex": "Market okulun karşısında. — Do‘kon maktab ro‘parasida",
+      "pic": "🏪"
+     },
+     {
+      "w": "banka",
+      "pos": "",
+      "uz": "bank",
+      "ex": "Banka şimdi boş. — Bank hozir bo‘sh",
+      "pic": "🏦"
+     },
+     {
+      "w": "eczane",
+      "pos": "",
+      "uz": "dorixona",
+      "ex": "Eczane hastanenin yanında. — Dorixona kasalxona yonida",
+      "pic": "💊"
+     },
+     {
+      "w": "postane",
+      "pos": "",
+      "uz": "pochta",
+      "ex": "Bu mahallede postane yok. — Bu mahallada pochta yo‘q",
+      "pic": "📮"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«yonida» turkchada qaysi?",
+      "opts": [
+       "yanında",
+       "elma",
+       "yok",
+       "temiz"
+      ],
+      "a": "yanında",
+      "why": "[[Yatağın yanında lamba var.]] — Karavot yonida chiroq bor.",
+      "sayA": "yanında"
+     },
+     {
+      "t": "mcq",
+      "q": "[[banka]] — ma’nosi?",
+      "opts": [
+       "qari, keksa",
+       "bank",
+       "uka, singil",
+       "kim"
+      ],
+      "a": "bank",
+      "why": "[[Banka şimdi boş.]] — Bank hozir bo‘sh.",
+      "say": "banka"
+     },
+     {
+      "t": "mcq",
+      "q": "«orqasida» turkchada qaysi?",
+      "opts": [
+       "göz",
+       "arkasında",
+       "öğrenci",
+       "pahalı"
+      ],
+      "a": "arkasında",
+      "why": "[[Kapının arkasında kim var?]] — Eshik orqasida kim bor?.",
+      "sayA": "arkasında"
+     },
+     {
+      "t": "mcq",
+      "q": "[[eczane]] — ma’nosi?",
+      "opts": [
+       "dorixona",
+       "meniki",
+       "kasalxona",
+       "do‘st, o‘rtoq"
+      ],
+      "a": "dorixona",
+      "why": "[[Eczane hastanenin yanında.]] — Dorixona kasalxona yonida.",
+      "say": "eczane"
+     },
+     {
+      "t": "mcq",
+      "q": "[[arkasında]] — ma’nosi?",
+      "opts": [
+       "kasalxona",
+       "bog‘, hovli",
+       "limon",
+       "orqasida"
+      ],
+      "a": "orqasida",
+      "why": "[[Kapının arkasında kim var?]] — Eshik orqasida kim bor?.",
+      "say": "arkasında"
+     },
+     {
+      "t": "mcq",
+      "q": "«ro‘parasida» turkchada qaysi?",
+      "opts": [
+       "kısa",
+       "karşısında",
+       "merhaba",
+       "tabak"
+      ],
+      "a": "karşısında",
+      "why": "[[Market okulun karşısında.]] — Do‘kon maktab ro‘parasida.",
+      "sayA": "karşısında"
+     },
+     {
+      "t": "mcq",
+      "q": "[[önünde]] — ma’nosi?",
+      "opts": [
+       "oldida",
+       "xarita",
+       "sariq",
+       "baland"
+      ],
+      "a": "oldida",
+      "why": "[[Araba evin önünde.]] — Mashina uy oldida.",
+      "say": "önünde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[karşısında]] — ma’nosi?",
+      "opts": [
+       "stul",
+       "ro‘parasida",
+       "iltimos",
+       "orqasida"
+      ],
+      "a": "ro‘parasida",
+      "why": "[[Market okulun karşısında.]] — Do‘kon maktab ro‘parasida.",
+      "say": "karşısında"
+     },
+     {
+      "t": "mcq",
+      "q": "[[postane]] — ma’nosi?",
+      "opts": [
+       "pochta",
+       "stakan",
+       "bular",
+       "yosh, navqiron"
+      ],
+      "a": "pochta",
+      "why": "[[Bu mahallede postane yok.]] — Bu mahallada pochta yo‘q.",
+      "say": "postane"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sumka",
+       "pochta",
+       "non",
+       "fotosurat"
+      ],
+      "a": "pochta",
+      "why": "[[postane]] — pochta.",
+      "say": "postane"
+     },
+     {
+      "t": "mcq",
+      "q": "«pochta» turkchada qaysi?",
+      "opts": [
+       "postane",
+       "yüksek",
+       "çekmece",
+       "selam"
+      ],
+      "a": "postane",
+      "why": "[[Bu mahallede postane yok.]] — Bu mahallada pochta yo‘q.",
+      "sayA": "postane"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yanında]] — ma’nosi?",
+      "opts": [
+       "deraza",
+       "yonida",
+       "gilam",
+       "qanday"
+      ],
+      "a": "yonida",
+      "why": "[[Yatağın yanında lamba var.]] — Karavot yonida chiroq bor.",
+      "say": "yanında"
+     },
+     {
+      "t": "mcq",
+      "q": "«bank» turkchada qaysi?",
+      "opts": [
+       "temiz",
+       "banka",
+       "nerede",
+       "selam"
+      ],
+      "a": "banka",
+      "why": "[[Banka şimdi boş.]] — Bank hozir bo‘sh.",
+      "sayA": "banka"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "stakan",
+       "stul",
+       "oldida",
+       "deraza"
+      ],
+      "a": "oldida",
+      "why": "[[önünde]] — oldida.",
+      "say": "önünde"
+     },
+     {
+      "t": "mcq",
+      "q": "«oldida» turkchada qaysi?",
+      "opts": [
+       "önünde",
+       "renkli",
+       "üstünde",
+       "burada"
+      ],
+      "a": "önünde",
+      "why": "[[Araba evin önünde.]] — Mashina uy oldida.",
+      "sayA": "önünde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[arasında]] — ma’nosi?",
+      "opts": [
+       "necha, nechta",
+       "vaqt",
+       "orasida",
+       "yangi"
+      ],
+      "a": "orasida",
+      "why": "[[Park, otel ile okul arasında.]] — Park mehmonxona bilan maktab orasida.",
+      "say": "arasında"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shakarsiz",
+       "bank",
+       "dona, ta",
+       "gul"
+      ],
+      "a": "bank",
+      "why": "[[banka]] — bank.",
+      "say": "banka"
+     },
+     {
+      "t": "mcq",
+      "q": "«dorixona» turkchada qaysi?",
+      "opts": [
+       "eczane",
+       "iş",
+       "yok",
+       "bahçe"
+      ],
+      "a": "eczane",
+      "why": "[[Eczane hastanenin yanında.]] — Dorixona kasalxona yonida.",
+      "sayA": "eczane"
+     },
+     {
+      "t": "mcq",
+      "q": "«orasida» turkchada qaysi?",
+      "opts": [
+       "yaşlı",
+       "şekersiz",
+       "arasında",
+       "beyaz"
+      ],
+      "a": "arasında",
+      "why": "[[Park, otel ile okul arasında.]] — Park mehmonxona bilan maktab orasida.",
+      "sayA": "arasında"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bola",
+       "o‘quvchi, talaba",
+       "orqasida",
+       "mehmonxona, zal"
+      ],
+      "a": "orqasida",
+      "why": "[[arkasında]] — orqasida.",
+      "say": "arkasında"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bizim sokak küçük ama çok güzel.\nEvimizin önünde iki büyük ağaç, arkasında yeşil bir bahçe var.\nEvimizin yanında Murat Amca’nın marketi var.\nMarketin karşısında postane ve banka var.\nBanka ile postane arasında küçük bir lokanta var.\nLokantanın önünde bugün de üç kedi var. Onlar da müşteri!\nEczane nerede? Eczane bizim sokakta değil, hastanenin yanında.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Uyning orqasida nima bor?",
+      "opts": [
+       "ikkita daraxt",
+       "yashil bog‘",
+       "pochta",
+       "do‘kon"
+      ],
+      "a": "yashil bog‘",
+      "why": "[[arkasında yeşil bir bahçe var]]",
+      "sayA": "arkasında yeşil bir bahçe var"
+     },
+     {
+      "t": "mcq",
+      "q": "Ovqatxona qayerda?",
+      "opts": [
+       "do‘kon yonida",
+       "bank bilan pochta orasida",
+       "kasalxona oldida",
+       "uy orqasida"
+      ],
+      "a": "bank bilan pochta orasida",
+      "why": "[[Banka ile postane arasında küçük bir lokanta var.]]",
+      "sayA": "Banka ile postane arasında küçük bir lokanta var."
+     },
+     {
+      "t": "mcq",
+      "q": "Dorixona qayerda?",
+      "opts": [
+       "bank ichida",
+       "shu ko‘chada",
+       "do‘kon ro‘parasida",
+       "kasalxona yonida"
+      ],
+      "a": "kasalxona yonida",
+      "why": "[[Eczane bizim sokakta değil, hastanenin yanında.]]",
+      "sayA": "Eczane bizim sokakta değil, hastanenin yanında."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Dorixona qayerda?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Affedersiniz, eczane nerede?\nB: Eczane bankanın yanında.\nA: Banka nerede?\nB: Banka otelin karşısında.\nA: Otelin önünde durak var mı?\nB: Evet, var. Durağın arkasında da park var.\nA: Teşekkür ederim.\nB: Rica ederim, iyi günler!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Banka otelin karşısında.",
+       "Eczane bankanın yanında.",
+       "Affedersiniz, eczane nerede?",
+       "Otelin önünde durak var mı?"
+      ],
+      "a": "Affedersiniz, eczane nerede?",
+      "why": "[[Affedersiniz, eczane nerede?]]",
+      "say": "Affedersiniz, eczane nerede?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Banka nerede?",
+       "Eczane bankanın yanında.",
+       "Affedersiniz, eczane nerede?",
+       "Rica ederim, iyi günler!"
+      ],
+      "a": "Eczane bankanın yanında.",
+      "why": "[[Eczane bankanın yanında.]]",
+      "say": "Eczane bankanın yanında."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Teşekkür ederim.",
+       "Banka nerede?",
+       "Banka otelin karşısında.",
+       "Eczane bankanın yanında."
+      ],
+      "a": "Banka nerede?",
+      "why": "[[Banka nerede?]]",
+      "say": "Banka nerede?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Banka otelin karşısında.",
+       "Rica ederim, iyi günler!",
+       "Affedersiniz, eczane nerede?",
+       "Teşekkür ederim."
+      ],
+      "a": "Banka otelin karşısında.",
+      "why": "[[Banka otelin karşısında.]]",
+      "say": "Banka otelin karşısında."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Otelin önünde durak var mı?",
+       "Banka otelin karşısında.",
+       "Teşekkür ederim.",
+       "Banka nerede?"
+      ],
+      "a": "Otelin önünde durak var mı?",
+      "why": "[[Otelin önünde durak var mı?]]",
+      "say": "Otelin önünde durak var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Teşekkür ederim.",
+       "Otelin önünde durak var mı?",
+       "Evet, var. Durağın arkasında da park var.",
+       "Eczane bankanın yanında."
+      ],
+      "a": "Evet, var. Durağın arkasında da park var.",
+      "why": "[[Evet, var. Durağın arkasında da park var.]]",
+      "say": "Evet, var. Durağın arkasında da park var."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Eczane bankanın yanında.",
+       "Banka nerede?",
+       "Otelin önünde durak var mı?",
+       "Teşekkür ederim."
+      ],
+      "a": "Teşekkür ederim.",
+      "why": "[[Teşekkür ederim.]]",
+      "say": "Teşekkür ederim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Otelin önünde durak var mı?",
+       "Teşekkür ederim.",
+       "Banka nerede?",
+       "Rica ederim, iyi günler!"
+      ],
+      "a": "Rica ederim, iyi günler!",
+      "why": "[[Rica ederim, iyi günler!]]",
+      "say": "Rica ederim, iyi günler!"
+     },
+     {
+      "t": "mcq",
+      "q": "Dorixona qayerda?",
+      "opts": [
+       "mehmonxona ichida",
+       "park oldida",
+       "bank yonida",
+       "bank orqasida"
+      ],
+      "a": "bank yonida",
+      "why": "[[Eczane bankanın yanında.]]",
+      "say": "Eczane bankanın yanında."
+     },
+     {
+      "t": "mcq",
+      "q": "Bank qayerda?",
+      "opts": [
+       "mehmonxona ro‘parasida",
+       "mehmonxona yonida",
+       "park ichida",
+       "bekat orqasida"
+      ],
+      "a": "mehmonxona ro‘parasida",
+      "why": "[[Banka otelin karşısında.]]",
+      "say": "Banka otelin karşısında."
+     },
+     {
+      "t": "mcq",
+      "q": "Bekat orqasida nima bor?",
+      "opts": [
+       "mehmonxona",
+       "bank",
+       "dorixona",
+       "park"
+      ],
+      "a": "park",
+      "why": "[[Durağın arkasında da park var.]]",
+      "say": "Evet, var. Durağın arkasında da park var."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyingiz atrofida nimalar borligini yozing: oldida, orqasida, yonida, ro‘parasida (4 gap).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 12,
+    "min_words": 12,
+    "model": "Evimizin önünde bir ağaç var. Arkasında bahçe var. Yanında market var. Karşısında okul var.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 33,
+  "title": "Evdeyim, okulda değilim",
+  "focus": "Qayerda ekaningizni shaxs qo‘shimchasi bilan aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Evdeyim, okulda değilim",
+    "min": 12,
+    "explain": "**-de + shaxs** (o‘zbekcha «uydaman» kabi). -de unli bilan tugagani uchun «men» va «biz» da **y** kiradi:\n\n[[Ben evdeyim.]] — Men uydaman. [[Sen evdesin.]] [[O evde.]]\n[[Biz evdeyiz.]] [[Siz evdesiniz.]] [[Onlar evdeler.]] (yoki [[Onlar evde.]])\n\nQalin unlida: [[okuldayım]], [[okuldasın]], [[okulda]], [[okuldayız]], [[okuldasınız]]\nJarangsizdan keyin: [[parktayım]], [[işteyiz]], [[markettesin]]\n\n**Inkor — değil:** [[Evde değilim.]] — Uyda emasman. [[Okulda değiliz.]] [[Ali işte değil.]]\n**Savol — mi:** [[Evde misin?]] — Uydamisan? [[Parkta mısınız?]] [[Ali okulda mı?]]\n**Qayerda?** [[Neredesin?]] — Qayerdasan? [[Neredesiniz?]] — Qayerdasiz?\n\n**yok bilan:** [[Ali evde yok.]] — Ali uyda yo‘q (bor-yo‘qligi). [[Ali evde değil.]] — Ali uyda emas. Ikkalasi ham to‘g‘ri.\n\n[[Tatildeyim.]] — Ta’tildaman. [[Toplantıdayım.]] — Majlisdaman. [[Yoldayım.]] — Yo‘ldaman.\n[[Yurt dışında]] — chet elda. [[Köydeyiz.]] — Qishloqdamiz.\n\n⚠️ [[tatil]] — ta’til ham, bayram dam olish kuni ham. ⚠️ [[işte]] — «ishda» va «mana»: [[İşte anahtar!]] — Mana kalit!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Ben şimdi okulda___.]]",
+      "opts": [
+       "ım",
+       "yim",
+       "yım",
+       "yum"
+      ],
+      "a": "yım",
+      "why": "Unlidan keyin y, a → ı: [[Ben şimdi okuldayım.]]",
+      "sayA": "Ben şimdi okuldayım."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Biz işte___.]]",
+      "opts": [
+       "iz",
+       "yiz",
+       "yız",
+       "siniz"
+      ],
+      "a": "yiz",
+      "why": "e → i: [[Biz işteyiz.]]",
+      "sayA": "Biz işteyiz."
+     },
+     {
+      "t": "mcq",
+      "q": "«Uydamisan?»:",
+      "opts": [
+       "Evde misin?",
+       "Evdesin mi?",
+       "Evde mi sen var?",
+       "Evin misin?"
+      ],
+      "a": "Evde misin?",
+      "why": "[[Evde misin?]]",
+      "sayA": "Evde misin?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Men parkda emasman»:",
+      "opts": [
+       "Parkta yokum değil.",
+       "Parktayım yok.",
+       "Parkta değilim.",
+       "Parktayım değil."
+      ],
+      "a": "Parkta değilim.",
+      "why": "[[Parkta değilim.]]",
+      "sayA": "Parkta değilim."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Neredesiniz?]] — ma’nosi?",
+      "opts": [
+       "Qayerliksiz?",
+       "Qayerdasan?",
+       "Qayerga?",
+       "Qayerdasiz?"
+      ],
+      "a": "Qayerdasiz?",
+      "why": "[[Neredesiniz?]] — Qayerdasiz?",
+      "say": "Neredesiniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[İşte anahtar!]] — ma’nosi?",
+      "opts": [
+       "Kalit yo‘q!",
+       "Kalit ishda.",
+       "Mana kalit!",
+       "Bu kalitmi?"
+      ],
+      "a": "Mana kalit!",
+      "why": "Bu yerda [[işte]] — «mana».",
+      "say": "İşte anahtar!"
+     },
+     {
+      "t": "gap",
+      "q": "«Yo‘ldaman»: ___",
+      "a": "yoldayım|yoldayim",
+      "why": "[[Yoldayım.]]",
+      "sayA": "Yoldayım."
+     },
+     {
+      "t": "gap",
+      "q": "«Biz uyda emasmiz»: Biz evde ___.",
+      "a": "değiliz|degiliz",
+      "why": "[[Biz evde değiliz.]]",
+      "sayA": "Biz evde değiliz."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "dışarıda",
+      "pos": "",
+      "uz": "tashqarida",
+      "ex": "Çocuklar dışarıda. — Bolalar tashqarida",
+      "pic": "🌤️"
+     },
+     {
+      "w": "içeride",
+      "pos": "",
+      "uz": "ichkarida",
+      "ex": "Annem içeride. — Onam ichkarida",
+      "pic": "🏠"
+     },
+     {
+      "w": "üniversite",
+      "pos": "",
+      "uz": "universitet",
+      "ex": "Ağabeyim üniversitede. — Akam universitetda",
+      "pic": "🎓"
+     },
+     {
+      "w": "kütüphane",
+      "pos": "",
+      "uz": "kutubxona",
+      "ex": "Kütüphanede misin? — Kutubxonadamisan?",
+      "pic": "📚"
+     },
+     {
+      "w": "toplantı",
+      "pos": "",
+      "uz": "majlis",
+      "ex": "Şimdi toplantıdayım. — Hozir majlisdaman",
+      "pic": "👥"
+     },
+     {
+      "w": "tatil",
+      "pos": "",
+      "uz": "ta’til",
+      "ex": "Biz tatildeyiz. — Biz ta’tildamiz",
+      "pic": "🏖️"
+     },
+     {
+      "w": "yol",
+      "pos": "",
+      "uz": "yo‘l",
+      "ex": "Murat şimdi yolda. — Murat hozir yo‘lda",
+      "pic": "🛤️"
+     },
+     {
+      "w": "fabrika",
+      "pos": "",
+      "uz": "fabrika, zavod",
+      "ex": "Babam fabrikada mühendis. — Otam zavodda muhandis",
+      "pic": "🏭"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«fabrika, zavod» turkchada qaysi?",
+      "opts": [
+       "fabrika",
+       "genç",
+       "renkli",
+       "dayı"
+      ],
+      "a": "fabrika",
+      "why": "[[Babam fabrikada mühendis.]] — Otam zavodda muhandis.",
+      "sayA": "fabrika"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "keng",
+       "parda",
+       "fabrika, zavod",
+       "ko‘z"
+      ],
+      "a": "fabrika, zavod",
+      "why": "[[fabrika]] — fabrika, zavod.",
+      "say": "fabrika"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kutubxona",
+       "yo‘l",
+       "ichkarida",
+       "sut"
+      ],
+      "a": "ichkarida",
+      "why": "[[içeride]] — ichkarida.",
+      "say": "içeride"
+     },
+     {
+      "t": "mcq",
+      "q": "«universitet» turkchada qaysi?",
+      "opts": [
+       "postane",
+       "üniversite",
+       "evet",
+       "oyuncak"
+      ],
+      "a": "üniversite",
+      "why": "[[Ağabeyim üniversitede.]] — Akam universitetda.",
+      "sayA": "üniversite"
+     },
+     {
+      "t": "mcq",
+      "q": "[[toplantı]] — ma’nosi?",
+      "opts": [
+       "yosh",
+       "majlis",
+       "salom",
+       "aka"
+      ],
+      "a": "majlis",
+      "why": "[[Şimdi toplantıdayım.]] — Hozir majlisdaman.",
+      "say": "toplantı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yol]] — ma’nosi?",
+      "opts": [
+       "ustida",
+       "gul",
+       "yo‘l",
+       "rahmat (tashakkur)"
+      ],
+      "a": "yo‘l",
+      "why": "[[Murat şimdi yolda.]] — Murat hozir yo‘lda.",
+      "say": "yol"
+     },
+     {
+      "t": "mcq",
+      "q": "«kutubxona» turkchada qaysi?",
+      "opts": [
+       "var",
+       "lokanta",
+       "Türk",
+       "kütüphane"
+      ],
+      "a": "kütüphane",
+      "why": "[[Kütüphanede misin?]] — Kutubxonadamisan?.",
+      "sayA": "kütüphane"
+     },
+     {
+      "t": "mcq",
+      "q": "[[üniversite]] — ma’nosi?",
+      "opts": [
+       "tog‘",
+       "ha",
+       "universitet",
+       "xarita"
+      ],
+      "a": "universitet",
+      "why": "[[Ağabeyim üniversitede.]] — Akam universitetda.",
+      "say": "üniversite"
+     },
+     {
+      "t": "mcq",
+      "q": "«tashqarida» turkchada qaysi?",
+      "opts": [
+       "kulak",
+       "siyah",
+       "dışarıda",
+       "bilet"
+      ],
+      "a": "dışarıda",
+      "why": "[[Çocuklar dışarıda.]] — Bolalar tashqarida.",
+      "sayA": "dışarıda"
+     },
+     {
+      "t": "mcq",
+      "q": "[[dışarıda]] — ma’nosi?",
+      "opts": [
+       "dorixona",
+       "tashqarida",
+       "qayerlik",
+       "ko‘rishguncha"
+      ],
+      "a": "tashqarida",
+      "why": "[[Çocuklar dışarıda.]] — Bolalar tashqarida.",
+      "say": "dışarıda"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tatil]] — ma’nosi?",
+      "opts": [
+       "kim",
+       "men",
+       "ta’til",
+       "shahar"
+      ],
+      "a": "ta’til",
+      "why": "[[Biz tatildeyiz.]] — Biz ta’tildamiz.",
+      "say": "tatil"
+     },
+     {
+      "t": "mcq",
+      "q": "«majlis» turkchada qaysi?",
+      "opts": [
+       "harika",
+       "toplantı",
+       "numara",
+       "banka"
+      ],
+      "a": "toplantı",
+      "why": "[[Şimdi toplantıdayım.]] — Hozir majlisdaman.",
+      "sayA": "toplantı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "majlis",
+       "tog‘",
+       "haydovchi",
+       "stakan"
+      ],
+      "a": "majlis",
+      "why": "[[toplantı]] — majlis.",
+      "say": "toplantı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ko‘zoynak",
+       "universitet",
+       "xayrli tong",
+       "baxtli, xursand"
+      ],
+      "a": "universitet",
+      "why": "[[üniversite]] — universitet.",
+      "say": "üniversite"
+     },
+     {
+      "t": "mcq",
+      "q": "«ta’til» turkchada qaysi?",
+      "opts": [
+       "akşam",
+       "cüzdan",
+       "tatil",
+       "şekerli"
+      ],
+      "a": "tatil",
+      "why": "[[Biz tatildeyiz.]] — Biz ta’tildamiz.",
+      "sayA": "tatil"
+     },
+     {
+      "t": "mcq",
+      "q": "«ichkarida» turkchada qaysi?",
+      "opts": [
+       "içeride",
+       "ağabey",
+       "çekmece",
+       "yol"
+      ],
+      "a": "içeride",
+      "why": "[[Annem içeride.]] — Onam ichkarida.",
+      "sayA": "içeride"
+     },
+     {
+      "t": "mcq",
+      "q": "[[fabrika]] — ma’nosi?",
+      "opts": [
+       "kun",
+       "fabrika, zavod",
+       "quti",
+       "soch"
+      ],
+      "a": "fabrika, zavod",
+      "why": "[[Babam fabrikada mühendis.]] — Otam zavodda muhandis.",
+      "say": "fabrika"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kütüphane]] — ma’nosi?",
+      "opts": [
+       "rangli",
+       "kutubxona",
+       "to‘p",
+       "xola"
+      ],
+      "a": "kutubxona",
+      "why": "[[Kütüphanede misin?]] — Kutubxonadamisan?.",
+      "say": "kütüphane"
+     },
+     {
+      "t": "mcq",
+      "q": "[[içeride]] — ma’nosi?",
+      "opts": [
+       "issiq",
+       "cho‘ntak",
+       "shakarsiz",
+       "ichkarida"
+      ],
+      "a": "ichkarida",
+      "why": "[[Annem içeride.]] — Onam ichkarida.",
+      "say": "içeride"
+     },
+     {
+      "t": "mcq",
+      "q": "«yo‘l» turkchada qaysi?",
+      "opts": [
+       "Türkiye",
+       "yol",
+       "şimdi",
+       "Türk"
+      ],
+      "a": "yol",
+      "why": "[[Murat şimdi yolda.]] — Murat hozir yo‘lda.",
+      "sayA": "yol"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "— Alo, Nodira! Neredesin?\n— Kütüphanedeyim. Sen neredesin?\n— Ben dışarıdayım, kütüphanenin önündeyim!\n— Harika! Ben içerideyim, kapının yanındayım.\n— Elif de yanında mı?\n— Hayır, Elif burada değil. O, üniversitede.\n— Emre nerede?\n— Emre yolda. Annesi ve babası tatilde, evleri boş.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Nodira qayerda?",
+      "opts": [
+       "universitetda",
+       "kutubxona oldida",
+       "kutubxona ichida",
+       "yo‘lda"
+      ],
+      "a": "kutubxona ichida",
+      "why": "[[Ben içerideyim]]",
+      "sayA": "Ben içerideyim"
+     },
+     {
+      "t": "mcq",
+      "q": "Elif qayerda?",
+      "opts": [
+       "uyda",
+       "kutubxonada",
+       "tashqarida",
+       "universitetda"
+      ],
+      "a": "universitetda",
+      "why": "[[O, üniversitede.]]",
+      "sayA": "O, üniversitede."
+     },
+     {
+      "t": "mcq",
+      "q": "Kim ta’tilda?",
+      "opts": [
+       "Nodira",
+       "Elif",
+       "Emrening ota-onasi",
+       "Emre"
+      ],
+      "a": "Emrening ota-onasi",
+      "why": "[[Annesi ve babası tatilde]]",
+      "sayA": "Annesi ve babası tatilde"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Telefonda",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Alo, Can, evde misin?\nB: Hayır, evde değilim. İşteyim.\nA: Toplantıda mısın?\nB: Hayır, toplantıda değilim.\nA: Biz senin evinin önündeyiz!\nB: Öyle mi? Annem evde, kardeşim de içeride.\nA: Sen yolda mısın?\nB: Evet, şimdi yoldayım! Beş dakika!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hayır, evde değilim. İşteyim.",
+       "Hayır, toplantıda değilim.",
+       "Alo, Can, evde misin?",
+       "Sen yolda mısın?"
+      ],
+      "a": "Alo, Can, evde misin?",
+      "why": "[[Alo, Can, evde misin?]]",
+      "say": "Alo, Can, evde misin?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hayır, evde değilim. İşteyim.",
+       "Sen yolda mısın?",
+       "Toplantıda mısın?",
+       "Öyle mi? Annem evde, kardeşim de içeride."
+      ],
+      "a": "Hayır, evde değilim. İşteyim.",
+      "why": "[[Hayır, evde değilim. İşteyim.]]",
+      "say": "Hayır, evde değilim. İşteyim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, şimdi yoldayım! Beş dakika!",
+       "Alo, Can, evde misin?",
+       "Toplantıda mısın?",
+       "Öyle mi? Annem evde, kardeşim de içeride."
+      ],
+      "a": "Toplantıda mısın?",
+      "why": "[[Toplantıda mısın?]]",
+      "say": "Toplantıda mısın?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Biz senin evinin önündeyiz!",
+       "Hayır, evde değilim. İşteyim.",
+       "Sen yolda mısın?",
+       "Hayır, toplantıda değilim."
+      ],
+      "a": "Hayır, toplantıda değilim.",
+      "why": "[[Hayır, toplantıda değilim.]]",
+      "say": "Hayır, toplantıda değilim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Biz senin evinin önündeyiz!",
+       "Evet, şimdi yoldayım! Beş dakika!",
+       "Öyle mi? Annem evde, kardeşim de içeride.",
+       "Alo, Can, evde misin?"
+      ],
+      "a": "Biz senin evinin önündeyiz!",
+      "why": "[[Biz senin evinin önündeyiz!]]",
+      "say": "Biz senin evinin önündeyiz!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Alo, Can, evde misin?",
+       "Öyle mi? Annem evde, kardeşim de içeride.",
+       "Sen yolda mısın?",
+       "Toplantıda mısın?"
+      ],
+      "a": "Öyle mi? Annem evde, kardeşim de içeride.",
+      "why": "[[Öyle mi? Annem evde, kardeşim de içeride.]]",
+      "say": "Öyle mi? Annem evde, kardeşim de içeride."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sen yolda mısın?",
+       "Alo, Can, evde misin?",
+       "Toplantıda mısın?",
+       "Evet, şimdi yoldayım! Beş dakika!"
+      ],
+      "a": "Sen yolda mısın?",
+      "why": "[[Sen yolda mısın?]]",
+      "say": "Sen yolda mısın?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öyle mi? Annem evde, kardeşim de içeride.",
+       "Biz senin evinin önündeyiz!",
+       "Hayır, evde değilim. İşteyim.",
+       "Evet, şimdi yoldayım! Beş dakika!"
+      ],
+      "a": "Evet, şimdi yoldayım! Beş dakika!",
+      "why": "[[Evet, şimdi yoldayım! Beş dakika!]]",
+      "say": "Evet, şimdi yoldayım! Beş dakika!"
+     },
+     {
+      "t": "mcq",
+      "q": "Can qayerda?",
+      "opts": [
+       "uyda",
+       "yo‘lda",
+       "majlisda",
+       "ishda"
+      ],
+      "a": "ishda",
+      "why": "[[Hayır, evde değilim. İşteyim.]]",
+      "say": "Hayır, evde değilim. İşteyim."
+     },
+     {
+      "t": "mcq",
+      "q": "Mehmonlar qayerda?",
+      "opts": [
+       "yo‘lda",
+       "Canning uyi oldida",
+       "majlisda",
+       "ishxonada"
+      ],
+      "a": "Canning uyi oldida",
+      "why": "[[Biz senin evinin önündeyiz!]]",
+      "say": "Biz senin evinin önündeyiz!"
+     },
+     {
+      "t": "mcq",
+      "q": "Canning uyida kim bor?",
+      "opts": [
+       "otasi va onasi",
+       "hech kim",
+       "faqat onasi",
+       "onasi va ukasi"
+      ],
+      "a": "onasi va ukasi",
+      "why": "[[Annem evde, kardeşim de içeride.]]",
+      "say": "Öyle mi? Annem evde, kardeşim de içeride."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Telefonda yozing: Men hozir kutubxonadaman. Uyda emasman. Sen qayerdasan? Ali ishda, biz yo‘ldamiz.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 11,
+    "min_words": 11,
+    "model": "Ben şimdi kütüphanedeyim. Evde değilim. Sen neredesin? Ali işte, biz yoldayız.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 34,
+  "title": "Sağda, solda, ikkinchi qavat: -daki",
+  "focus": "Yo‘nalish ko‘rsatasiz va «…dagi» birikmasini ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Sağda, solda, ikkinchi qavat: -daki",
+    "min": 12,
+    "explain": "**Tomonlar:** [[sağda]] — o‘ngda, [[solda]] — chapda, [[ortada]] — o‘rtada, [[köşede]] — burchakda\n[[sağ tarafta]] — o‘ng tomonda, [[sol tarafta]] — chap tomonda\n[[yukarıda]] — yuqorida, [[aşağıda]] — pastda, [[uzakta]] — uzoqda\n\n[[Evin sağında]] — uyning o‘ngida, [[okulun solunda]] — maktabning chapida, [[odanın ortasında]] — xonaning o‘rtasida\n\n**-deki (…dagi).** -de ga **-ki** qo‘shilsa, otni aniqlaydi. O‘zbekcha «-dagi»:\n[[masadaki kitap]] — stoldagi kitob, [[evdeki kedi]] — uydagi mushuk\n[[sağdaki kapı]] — o‘ngdagi eshik, [[köşedeki banka]] — burchakdagi bank\n[[parktaki çocuklar]] — parkdagi bolalar, [[fotoğraftaki kız]] — suratdagi qiz\n**-ki o‘zgarmaydi** (qalin unlida ham ki) va **birga** yoziladi.\n\nOtsiz ham ishlatiladi: [[sağdaki]] — o‘ngdagisi: [[Sağdaki benim, soldaki senin.]]\n\n**Farq:** [[Kitap masada.]] — Kitob stolda (gap). [[masadaki kitap]] — stoldagi kitob (birikma).\n\n[[kat]] — qavat: [[Bu binada beş kat var.]] [[alt kat]] — pastki qavat, [[üst kat]] — yuqori qavat\n\n⚠️ [[sağ]] — o‘ng (tirik ma’nosi ham bor). ⚠️ [[köşe]] — burchak, «ko‘cha» emas! Ko‘cha — [[sokak]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[köşe]] — ma’nosi?",
+      "opts": [
+       "ko‘prik",
+       "qo‘shni",
+       "ko‘cha",
+       "burchak"
+      ],
+      "a": "burchak",
+      "why": "Aldamchi so‘z: ko‘cha — [[sokak]].",
+      "say": "köşe"
+     },
+     {
+      "t": "mcq",
+      "q": "«Stoldagi kitob»:",
+      "opts": [
+       "masada kitap",
+       "masaki kitap",
+       "kitabın masası",
+       "masadaki kitap"
+      ],
+      "a": "masadaki kitap",
+      "why": "[[masadaki kitap]]",
+      "sayA": "masadaki kitap"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Park___ ağaçlar çok güzel.]] (parkdagi)",
+      "opts": [
+       "daki",
+       "da ki",
+       "taki",
+       "teki"
+      ],
+      "a": "taki",
+      "why": "k jarangsiz: [[Parktaki ağaçlar çok güzel.]]",
+      "sayA": "Parktaki ağaçlar çok güzel."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Banyo sağda mı? Hayır, ___.]] (chapda)",
+      "opts": [
+       "ortada",
+       "köşede",
+       "sağda",
+       "solda"
+      ],
+      "a": "solda",
+      "why": "[[solda]] — chapda.",
+      "sayA": "Banyo sağda mı? Hayır, solda."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi birikma to‘g‘ri?",
+      "opts": [
+       "evde ki kedi",
+       "evki kedi",
+       "evdeki kedi",
+       "evdekı kedi"
+      ],
+      "a": "evdeki kedi",
+      "why": "-ki birga va o‘zgarmaydi: [[evdeki kedi]].",
+      "sayA": "evdeki kedi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Sağdaki ev bizim.]] — ma’nosi?",
+      "opts": [
+       "Bizning uyimiz o‘ngda emas.",
+       "O‘ngdagi uy bizniki.",
+       "Chapdagi uy bizniki.",
+       "Uyimiz sog‘lom."
+      ],
+      "a": "O‘ngdagi uy bizniki.",
+      "why": "[[sağdaki ev]] — o‘ngdagi uy.",
+      "say": "Sağdaki ev bizim."
+     },
+     {
+      "t": "gap",
+      "q": "«Chapda» — turkcha yozing: ___",
+      "a": "solda",
+      "why": "[[solda]]",
+      "sayA": "solda"
+     },
+     {
+      "t": "gap",
+      "q": "«Uydagi mushuk»: ___ kedi",
+      "a": "evdeki",
+      "why": "[[evdeki kedi]]",
+      "sayA": "evdeki kedi"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "sağ",
+      "pos": "",
+      "uz": "o‘ng",
+      "ex": "Sağda bir eczane var. — O‘ngda dorixona bor",
+      "pic": "➡️"
+     },
+     {
+      "w": "sol",
+      "pos": "",
+      "uz": "chap",
+      "ex": "Sol tarafta park var. — Chap tomonda park bor",
+      "pic": "⬅️"
+     },
+     {
+      "w": "köşe",
+      "pos": "",
+      "uz": "burchak",
+      "ex": "Köşede bir lamba var. — Burchakda chiroq bor",
+      "pic": "📐"
+     },
+     {
+      "w": "orta",
+      "pos": "",
+      "uz": "o‘rta",
+      "ex": "Masa odanın ortasında. — Stol xonaning o‘rtasida",
+      "pic": "🎯"
+     },
+     {
+      "w": "kat",
+      "pos": "",
+      "uz": "qavat",
+      "ex": "Üst katta kim var? — Yuqori qavatda kim bor?",
+      "pic": "🏬"
+     },
+     {
+      "w": "bina",
+      "pos": "",
+      "uz": "bino",
+      "ex": "Bu binada asansör yok. — Bu binoda lift yo‘q",
+      "pic": "🏢"
+     },
+     {
+      "w": "asansör",
+      "pos": "",
+      "uz": "lift",
+      "ex": "Asansör solda. — Lift chapda",
+      "pic": "🛗"
+     },
+     {
+      "w": "merdiven",
+      "pos": "",
+      "uz": "zinapoya",
+      "ex": "Merdivenin altında kutular var. — Zinapoya ostida qutilar bor",
+      "pic": "🪜"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[merdiven]] — ma’nosi?",
+      "opts": [
+       "shifokor",
+       "zinapoya",
+       "bog‘, hovli",
+       "sumka"
+      ],
+      "a": "zinapoya",
+      "why": "[[Merdivenin altında kutular var.]] — Zinapoya ostida qutilar bor.",
+      "say": "merdiven"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘rta» turkchada qaysi?",
+      "opts": [
+       "orta",
+       "içinde",
+       "valiz",
+       "durak"
+      ],
+      "a": "orta",
+      "why": "[[Masa odanın ortasında.]] — Stol xonaning o‘rtasida.",
+      "sayA": "orta"
+     },
+     {
+      "t": "mcq",
+      "q": "«qavat» turkchada qaysi?",
+      "opts": [
+       "fotoğraf",
+       "sandalye",
+       "mutlu",
+       "kat"
+      ],
+      "a": "kat",
+      "why": "[[Üst katta kim var?]] — Yuqori qavatda kim bor?.",
+      "sayA": "kat"
+     },
+     {
+      "t": "mcq",
+      "q": "[[orta]] — ma’nosi?",
+      "opts": [
+       "o‘rta",
+       "sariq",
+       "qiz",
+       "dars"
+      ],
+      "a": "o‘rta",
+      "why": "[[Masa odanın ortasında.]] — Stol xonaning o‘rtasida.",
+      "say": "orta"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘ng» turkchada qaysi?",
+      "opts": [
+       "perde",
+       "sol",
+       "şoför",
+       "sağ"
+      ],
+      "a": "sağ",
+      "why": "[[Sağda bir eczane var.]] — O‘ngda dorixona bor.",
+      "sayA": "sağ"
+     },
+     {
+      "t": "mcq",
+      "q": "«zinapoya» turkchada qaysi?",
+      "opts": [
+       "merdiven",
+       "ucuz",
+       "kulak",
+       "numara"
+      ],
+      "a": "merdiven",
+      "why": "[[Merdivenin altında kutular var.]] — Zinapoya ostida qutilar bor.",
+      "sayA": "merdiven"
+     },
+     {
+      "t": "mcq",
+      "q": "[[asansör]] — ma’nosi?",
+      "opts": [
+       "choy",
+       "lift",
+       "so‘z, va’da",
+       "tashqarida"
+      ],
+      "a": "lift",
+      "why": "[[Asansör solda.]] — Lift chapda.",
+      "say": "asansör"
+     },
+     {
+      "t": "mcq",
+      "q": "«lift» turkchada qaysi?",
+      "opts": [
+       "limon",
+       "asansör",
+       "herkes",
+       "doktor"
+      ],
+      "a": "asansör",
+      "why": "[[Asansör solda.]] — Lift chapda.",
+      "sayA": "asansör"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "amma",
+       "o‘ng",
+       "aqlli",
+       "quloq"
+      ],
+      "a": "o‘ng",
+      "why": "[[sağ]] — o‘ng.",
+      "say": "sağ"
+     },
+     {
+      "t": "mcq",
+      "q": "[[köşe]] — ma’nosi?",
+      "opts": [
+       "burchak",
+       "salom (yaqinlarga)",
+       "to‘p",
+       "bekat"
+      ],
+      "a": "burchak",
+      "why": "[[Köşede bir lamba var.]] — Burchakda chiroq bor.",
+      "say": "köşe"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bina]] — ma’nosi?",
+      "opts": [
+       "ustida",
+       "raqam",
+       "necha, nechta",
+       "bino"
+      ],
+      "a": "bino",
+      "why": "[[Bu binada asansör yok.]] — Bu binoda lift yo‘q.",
+      "say": "bina"
+     },
+     {
+      "t": "mcq",
+      "q": "«chap» turkchada qaysi?",
+      "opts": [
+       "teşekkür ederim",
+       "sol",
+       "sen",
+       "ad"
+      ],
+      "a": "sol",
+      "why": "[[Sol tarafta park var.]] — Chap tomonda park bor.",
+      "sayA": "sol"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kat]] — ma’nosi?",
+      "opts": [
+       "dars",
+       "turk",
+       "qalam, ruchka",
+       "qavat"
+      ],
+      "a": "qavat",
+      "why": "[[Üst katta kim var?]] — Yuqori qavatda kim bor?.",
+      "say": "kat"
+     },
+     {
+      "t": "mcq",
+      "q": "«burchak» turkchada qaysi?",
+      "opts": [
+       "ayna",
+       "yaşlı",
+       "ben",
+       "köşe"
+      ],
+      "a": "köşe",
+      "why": "[[Köşede bir lamba var.]] — Burchakda chiroq bor.",
+      "sayA": "köşe"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sol]] — ma’nosi?",
+      "opts": [
+       "amaki",
+       "opa",
+       "tuz",
+       "chap"
+      ],
+      "a": "chap",
+      "why": "[[Sol tarafta park var.]] — Chap tomonda park bor.",
+      "say": "sol"
+     },
+     {
+      "t": "mcq",
+      "q": "«bino» turkchada qaysi?",
+      "opts": [
+       "aile",
+       "kahve",
+       "kimin",
+       "bina"
+      ],
+      "a": "bina",
+      "why": "[[Bu binada asansör yok.]] — Bu binoda lift yo‘q.",
+      "sayA": "bina"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sağ]] — ma’nosi?",
+      "opts": [
+       "sho‘r, tuzli",
+       "o‘ng",
+       "bular",
+       "choy"
+      ],
+      "a": "o‘ng",
+      "why": "[[Sağda bir eczane var.]] — O‘ngda dorixona bor.",
+      "say": "sağ"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qavat",
+       "choy",
+       "opa",
+       "qiz"
+      ],
+      "a": "qavat",
+      "why": "[[kat]] — qavat.",
+      "say": "kat"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yorug‘lik, chiroq",
+       "qishloq",
+       "juda, ko‘p",
+       "burchak"
+      ],
+      "a": "burchak",
+      "why": "[[köşe]] — burchak.",
+      "say": "köşe"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qimmat",
+       "zinapoya",
+       "qari, keksa",
+       "sumka"
+      ],
+      "a": "zinapoya",
+      "why": "[[merdiven]] — zinapoya.",
+      "say": "merdiven"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bizim bina köşede, parkın karşısında. Binada altı kat var.\nAlt katta bir market ve bir eczane var.\nGirişte sağda asansör, solda merdiven var.\nBizim evimiz üst katta. Kapısı mavi.\nKarşıdaki ev Ayşe Teyze’nin. Onun kapısı kırmızı.\nYandaki evde kim var? Orada bir öğrenci var, adı Deniz.\nEvdeki küçük oda benim: ortasında mavi bir halı, köşesinde büyük bir lamba var.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Zinapoya qayerda?",
+      "opts": [
+       "o‘rtada",
+       "o‘ngda",
+       "chapda",
+       "orqada"
+      ],
+      "a": "chapda",
+      "why": "[[Girişte sağda asansör, solda merdiven var.]]",
+      "sayA": "Girişte sağda asansör, solda merdiven var."
+     },
+     {
+      "t": "mcq",
+      "q": "Ro‘paradagi uy kimniki?",
+      "opts": [
+       "bobosiniki",
+       "Denizniki",
+       "do‘konchiniki",
+       "Ayşe xolaniki"
+      ],
+      "a": "Ayşe xolaniki",
+      "why": "[[Karşıdaki ev Ayşe Teyze’nin.]]",
+      "sayA": "Karşıdaki ev Ayşe Teyze’nin."
+     },
+     {
+      "t": "mcq",
+      "q": "Xonaning o‘rtasida nima bor?",
+      "opts": [
+       "stol",
+       "ko‘k gilam",
+       "katta chiroq",
+       "karavot"
+      ],
+      "a": "ko‘k gilam",
+      "why": "[[ortasında mavi bir halı]]",
+      "sayA": "ortasında mavi bir halı"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yo‘l ko‘rsatish",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Affedersiniz, Doktor Emre’nin odası nerede?\nB: Üst katta. Sağdaki oda.\nA: Asansör var mı?\nB: Evet, asansör köşede, merdivenin yanında.\nA: Kapıdaki adam kim?\nB: O, Doktor Emre. Şimdi odasında değil, burada!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Affedersiniz, Doktor Emre’nin odası nerede?",
+       "Asansör var mı?",
+       "O, Doktor Emre. Şimdi odasında değil, burada!",
+       "Evet, asansör köşede, merdivenin yanında."
+      ],
+      "a": "Affedersiniz, Doktor Emre’nin odası nerede?",
+      "why": "[[Affedersiniz, Doktor Emre’nin odası nerede?]]",
+      "say": "Affedersiniz, Doktor Emre’nin odası nerede?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "O, Doktor Emre. Şimdi odasında değil, burada!",
+       "Evet, asansör köşede, merdivenin yanında.",
+       "Üst katta. Sağdaki oda.",
+       "Asansör var mı?"
+      ],
+      "a": "Üst katta. Sağdaki oda.",
+      "why": "[[Üst katta. Sağdaki oda.]]",
+      "say": "Üst katta. Sağdaki oda."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, asansör köşede, merdivenin yanında.",
+       "Kapıdaki adam kim?",
+       "Asansör var mı?",
+       "O, Doktor Emre. Şimdi odasında değil, burada!"
+      ],
+      "a": "Asansör var mı?",
+      "why": "[[Asansör var mı?]]",
+      "say": "Asansör var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Asansör var mı?",
+       "Evet, asansör köşede, merdivenin yanında.",
+       "O, Doktor Emre. Şimdi odasında değil, burada!",
+       "Kapıdaki adam kim?"
+      ],
+      "a": "Evet, asansör köşede, merdivenin yanında.",
+      "why": "[[Evet, asansör köşede, merdivenin yanında.]]",
+      "say": "Evet, asansör köşede, merdivenin yanında."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kapıdaki adam kim?",
+       "O, Doktor Emre. Şimdi odasında değil, burada!",
+       "Evet, asansör köşede, merdivenin yanında.",
+       "Asansör var mı?"
+      ],
+      "a": "Kapıdaki adam kim?",
+      "why": "[[Kapıdaki adam kim?]]",
+      "say": "Kapıdaki adam kim?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Asansör var mı?",
+       "O, Doktor Emre. Şimdi odasında değil, burada!",
+       "Kapıdaki adam kim?",
+       "Evet, asansör köşede, merdivenin yanında."
+      ],
+      "a": "O, Doktor Emre. Şimdi odasında değil, burada!",
+      "why": "[[O, Doktor Emre. Şimdi odasında değil, burada!]]",
+      "say": "O, Doktor Emre. Şimdi odasında değil, burada!"
+     },
+     {
+      "t": "mcq",
+      "q": "Shifokorning xonasi qayerda?",
+      "opts": [
+       "yuqori qavatda, o‘ngda",
+       "yuqori qavatda, chapda",
+       "burchakda",
+       "pastki qavatda"
+      ],
+      "a": "yuqori qavatda, o‘ngda",
+      "why": "[[Üst katta. Sağdaki oda.]]",
+      "say": "Üst katta. Sağdaki oda."
+     },
+     {
+      "t": "mcq",
+      "q": "Lift qayerda?",
+      "opts": [
+       "zinapoya yonida",
+       "yuqori qavatda",
+       "eshik oldida",
+       "xona ichida"
+      ],
+      "a": "zinapoya yonida",
+      "why": "[[Evet, asansör köşede, merdivenin yanında.]]",
+      "say": "Evet, asansör köşede, merdivenin yanında."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshikdagi odam kim?",
+      "opts": [
+       "bemor",
+       "o‘qituvchi",
+       "shifokor Emre",
+       "qo‘shni"
+      ],
+      "a": "shifokor Emre",
+      "why": "[[O, Doktor Emre.]]",
+      "say": "Kapıdaki adam kim? O, Doktor Emre. Şimdi odasında değil, burada!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Binongiz yoki uyingizni tasvirlang: o‘ngda, chapda nima bor, kim qaysi uyda (4 gap).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 12,
+    "min_words": 12,
+    "model": "Bizim bina beş katlı. Girişte sağda asansör var. Solda merdiven var. Karşıdaki ev amcamın.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 35,
+  "title": "5-hafta takrori",
+  "focus": "-de, joy so‘zlari, evdeyim va -daki ni mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 5-hafta takrori",
+    "min": 12,
+    "explain": "**O‘rin kelishigi:** [[evde]], [[okulda]], [[işte]], [[parkta]]; atoqli ot: [[Ankara’da]], [[Taşkent’te]]\n**Jarangsizlar:** f s t k ç ş h p → -te / -ta.\n**Egalik bilan:** [[evimde]], [[evinde]], [[arabasında]] (3-shaxsda **n**)\n**Olmosh:** [[bende]], [[sende]], [[onda]], [[bizde]], [[sizde]], [[onlarda]], [[kimde]]\n\n**Joy so‘zlari:** -ning + joy so‘zi\n[[masanın üstünde]], [[kutunun içinde]], [[yatağın altında]]\n[[evin önünde]], [[evin arkasında]], [[bankanın yanında]], [[okulun karşısında]], [[banka ile otel arasında]]\n\n**Shaxs:** [[evdeyim]], [[evdesin]], [[evde]], [[evdeyiz]], [[evdesiniz]], [[evdeler]]\n**Inkor va savol:** [[Evde değilim.]] [[Evde misin?]] [[Neredesin?]]\n**-dagi:** [[masadaki kitap]], [[sağdaki kapı]]\n\n**Aldamchi so‘zlar:** [[köşe]] — burchak, [[sokak]] — ko‘cha, [[sağ]] — o‘ng, [[el]] — qo‘l, [[işte]] — ishda / mana, [[tabak]] — likopcha.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Kitap raf___.]]",
+      "opts": [
+       "da",
+       "de",
+       "ta",
+       "te"
+      ],
+      "a": "ta",
+      "why": "f jarangsiz, a qalin: [[Kitap rafta.]]",
+      "sayA": "Kitap rafta."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Para onun cebi___.]]",
+      "opts": [
+       "inde",
+       "te",
+       "de",
+       "nde"
+      ],
+      "a": "nde",
+      "why": "3-shaxsda n: [[Para onun cebinde.]]",
+      "sayA": "Para onun cebinde."
+     },
+     {
+      "t": "mcq",
+      "q": "«Maktabning orqasida»:",
+      "opts": [
+       "okulun arkada",
+       "okulu arkasında",
+       "okulnun arkasında",
+       "okulun arkasında"
+      ],
+      "a": "okulun arkasında",
+      "why": "[[okulun arkasında]]",
+      "sayA": "okulun arkasında"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Biz kütüphanede___.]]",
+      "opts": [
+       "yiz",
+       "yız",
+       "siniz",
+       "iz"
+      ],
+      "a": "yiz",
+      "why": "[[Biz kütüphanedeyiz.]]",
+      "sayA": "Biz kütüphanedeyiz."
+     },
+     {
+      "t": "mcq",
+      "q": "«Siz ishdamisiz?»:",
+      "opts": [
+       "İşte mısınız?",
+       "İş misiniz?",
+       "İştesiniz mi?",
+       "İşte misiniz?"
+      ],
+      "a": "İşte misiniz?",
+      "why": "[[İşte misiniz?]]",
+      "sayA": "İşte misiniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap xato?",
+      "opts": [
+       "Anahtar bende.",
+       "Anahtar kimde?",
+       "Anahtar onde.",
+       "Anahtar bizde."
+      ],
+      "a": "Anahtar onde.",
+      "why": "To‘g‘risi: [[Anahtar onda.]]",
+      "sayA": "Anahtar onda."
+     },
+     {
+      "t": "mcq",
+      "q": "[[köşedeki eczane]] — ma’nosi?",
+      "opts": [
+       "burchakdagi dorixona",
+       "ko‘chadagi dorixona",
+       "dorixonadagi burchak",
+       "dorixona burchakda"
+      ],
+      "a": "burchakdagi dorixona",
+      "why": "[[köşedeki]] — burchakdagi.",
+      "say": "köşedeki eczane"
+     },
+     {
+      "t": "gap",
+      "q": "«Stakan ichida» (bardak): ___ içinde",
+      "a": "bardağın|bardagin",
+      "why": "k → ğ: [[bardağın içinde]].",
+      "sayA": "bardağın içinde"
+     },
+     {
+      "t": "gap",
+      "q": "«Men Taşkentdaman» (apostrof bilan): ___",
+      "a": "Taşkent’teyim|Taşkent'teyim|Taşkentteyim|Taskent’teyim|Taskent'teyim|Taskentteyim",
+      "why": "[[Taşkent’teyim.]]",
+      "sayA": "Taşkent’teyim."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "şimdi",
+      "pos": "",
+      "uz": "hozir",
+      "ex": "Babam şimdi işte. — Otam hozir ishda",
+      "pic": "🕐"
+     },
+     {
+      "w": "eczane",
+      "pos": "",
+      "uz": "dorixona",
+      "ex": "Eczane hastanenin yanında. — Dorixona kasalxona yonida",
+      "pic": "💊"
+     },
+     {
+      "w": "arasında",
+      "pos": "",
+      "uz": "orasida",
+      "ex": "Park, otel ile okul arasında. — Park mehmonxona bilan maktab orasida",
+      "pic": "↔️"
+     },
+     {
+      "w": "lokanta",
+      "pos": "",
+      "uz": "ovqatxona",
+      "ex": "Lokantada boş masa var mı? — Ovqatxonada bo‘sh stol bormi?",
+      "pic": "🍽️"
+     },
+     {
+      "w": "bardak",
+      "pos": "",
+      "uz": "stakan",
+      "ex": "Bardakta su var. — Stakanda suv bor",
+      "pic": "🥛"
+     },
+     {
+      "w": "pasaport",
+      "pos": "",
+      "uz": "pasport",
+      "ex": "Pasaportun nerede? — Pasporting qayerda?",
+      "pic": "🛂"
+     },
+     {
+      "w": "içinde",
+      "pos": "",
+      "uz": "ichida",
+      "ex": "Çanta dolabın içinde. — Sumka shkaf ichida",
+      "pic": "📥"
+     },
+     {
+      "w": "sol",
+      "pos": "",
+      "uz": "chap",
+      "ex": "Sol tarafta park var. — Chap tomonda park bor",
+      "pic": "⬅️"
+     },
+     {
+      "w": "yastık",
+      "pos": "",
+      "uz": "yostiq",
+      "ex": "Yastığım beyaz ve temiz. — Yostig‘im oq va toza",
+      "pic": "🛏️"
+     },
+     {
+      "w": "fabrika",
+      "pos": "",
+      "uz": "fabrika, zavod",
+      "ex": "Babam fabrikada mühendis. — Otam zavodda muhandis",
+      "pic": "🏭"
+     },
+     {
+      "w": "kütüphane",
+      "pos": "",
+      "uz": "kutubxona",
+      "ex": "Kütüphanede misin? — Kutubxonadamisan?",
+      "pic": "📚"
+     },
+     {
+      "w": "park",
+      "pos": "",
+      "uz": "park",
+      "ex": "Parkta çok ağaç var. — Parkda ko‘p daraxt bor",
+      "pic": "🌳"
+     },
+     {
+      "w": "market",
+      "pos": "",
+      "uz": "do‘kon, market",
+      "ex": "Markette süt yok. — Do‘konda sut yo‘q",
+      "pic": "🛒"
+     },
+     {
+      "w": "cep",
+      "pos": "",
+      "uz": "cho‘ntak",
+      "ex": "Cebimde para yok. — Cho‘ntagimda pul yo‘q",
+      "pic": "👖"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[park]] — ma’nosi?",
+      "opts": [
+       "ostida",
+       "sumka",
+       "park",
+       "quloq"
+      ],
+      "a": "park",
+      "why": "[[Parkta çok ağaç var.]] — Parkda ko‘p daraxt bor.",
+      "say": "park"
+     },
+     {
+      "t": "mcq",
+      "q": "«ichida» turkchada qaysi?",
+      "opts": [
+       "merhaba",
+       "anahtar",
+       "içinde",
+       "kalem"
+      ],
+      "a": "içinde",
+      "why": "[[Çanta dolabın içinde.]] — Sumka shkaf ichida.",
+      "sayA": "içinde"
+     },
+     {
+      "t": "mcq",
+      "q": "«park» turkchada qaysi?",
+      "opts": [
+       "park",
+       "Özbek",
+       "market",
+       "beyaz"
+      ],
+      "a": "park",
+      "why": "[[Parkta çok ağaç var.]] — Parkda ko‘p daraxt bor.",
+      "sayA": "park"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ichida",
+       "ko‘k",
+       "kalit",
+       "bola"
+      ],
+      "a": "ichida",
+      "why": "[[içinde]] — ichida.",
+      "say": "içinde"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "aka",
+       "chap",
+       "shakarli, shirin",
+       "juda, ko‘p"
+      ],
+      "a": "chap",
+      "why": "[[sol]] — chap.",
+      "say": "sol"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "do‘kon, market",
+       "rangli",
+       "shkaf",
+       "xola"
+      ],
+      "a": "do‘kon, market",
+      "why": "[[market]] — do‘kon, market.",
+      "say": "market"
+     },
+     {
+      "t": "mcq",
+      "q": "«dorixona» turkchada qaysi?",
+      "opts": [
+       "var",
+       "yeşil",
+       "eczane",
+       "halı"
+      ],
+      "a": "eczane",
+      "why": "[[Eczane hastanenin yanında.]] — Dorixona kasalxona yonida.",
+      "sayA": "eczane"
+     },
+     {
+      "t": "mcq",
+      "q": "«do‘kon, market» turkchada qaysi?",
+      "opts": [
+       "valiz",
+       "market",
+       "doktor",
+       "az"
+      ],
+      "a": "market",
+      "why": "[[Markette süt yok.]] — Do‘konda sut yo‘q.",
+      "sayA": "market"
+     },
+     {
+      "t": "mcq",
+      "q": "[[fabrika]] — ma’nosi?",
+      "opts": [
+       "lekin, ammo",
+       "o‘qituvchi",
+       "javon, tokcha",
+       "fabrika, zavod"
+      ],
+      "a": "fabrika, zavod",
+      "why": "[[Babam fabrikada mühendis.]] — Otam zavodda muhandis.",
+      "say": "fabrika"
+     },
+     {
+      "t": "mcq",
+      "q": "«hozir» turkchada qaysi?",
+      "opts": [
+       "şimdi",
+       "hayır",
+       "pencere",
+       "yeşil"
+      ],
+      "a": "şimdi",
+      "why": "[[Babam şimdi işte.]] — Otam hozir ishda.",
+      "sayA": "şimdi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sol]] — ma’nosi?",
+      "opts": [
+       "chap",
+       "ko‘cha",
+       "dona, ta",
+       "qayerda"
+      ],
+      "a": "chap",
+      "why": "[[Sol tarafta park var.]] — Chap tomonda park bor.",
+      "say": "sol"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kütüphane]] — ma’nosi?",
+      "opts": [
+       "shifokor",
+       "ichida",
+       "kutubxona",
+       "ostida"
+      ],
+      "a": "kutubxona",
+      "why": "[[Kütüphanede misin?]] — Kutubxonadamisan?.",
+      "say": "kütüphane"
+     },
+     {
+      "t": "mcq",
+      "q": "«cho‘ntak» turkchada qaysi?",
+      "opts": [
+       "dede",
+       "hangi",
+       "sizin",
+       "cep"
+      ],
+      "a": "cep",
+      "why": "[[Cebimde para yok.]] — Cho‘ntagimda pul yo‘q.",
+      "sayA": "cep"
+     },
+     {
+      "t": "mcq",
+      "q": "[[cep]] — ma’nosi?",
+      "opts": [
+       "vannaxona",
+       "o‘ng",
+       "cho‘ntak",
+       "choy"
+      ],
+      "a": "cho‘ntak",
+      "why": "[[Cebimde para yok.]] — Cho‘ntagimda pul yo‘q.",
+      "say": "cep"
+     },
+     {
+      "t": "mcq",
+      "q": "«orasida» turkchada qaysi?",
+      "opts": [
+       "arasında",
+       "hastane",
+       "var",
+       "çocuk"
+      ],
+      "a": "arasında",
+      "why": "[[Park, otel ile okul arasında.]] — Park mehmonxona bilan maktab orasida.",
+      "sayA": "arasında"
+     },
+     {
+      "t": "mcq",
+      "q": "[[şimdi]] — ma’nosi?",
+      "opts": [
+       "oq",
+       "tog‘a",
+       "hammamiz",
+       "hozir"
+      ],
+      "a": "hozir",
+      "why": "[[Babam şimdi işte.]] — Otam hozir ishda.",
+      "say": "şimdi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[market]] — ma’nosi?",
+      "opts": [
+       "ustida",
+       "katta",
+       "do‘kon, market",
+       "meniki"
+      ],
+      "a": "do‘kon, market",
+      "why": "[[Markette süt yok.]] — Do‘konda sut yo‘q.",
+      "say": "market"
+     },
+     {
+      "t": "mcq",
+      "q": "«chap» turkchada qaysi?",
+      "opts": [
+       "kız",
+       "sol",
+       "şekersiz",
+       "dar"
+      ],
+      "a": "sol",
+      "why": "[[Sol tarafta park var.]] — Chap tomonda park bor.",
+      "sayA": "sol"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yastık]] — ma’nosi?",
+      "opts": [
+       "chap",
+       "ko‘zgu",
+       "kasal",
+       "yostiq"
+      ],
+      "a": "yostiq",
+      "why": "[[Yastığım beyaz ve temiz.]] — Yostig‘im oq va toza.",
+      "say": "yastık"
+     },
+     {
+      "t": "mcq",
+      "q": "[[içinde]] — ma’nosi?",
+      "opts": [
+       "ichida",
+       "qayerda",
+       "fotosurat",
+       "turk"
+      ],
+      "a": "ichida",
+      "why": "[[Çanta dolabın içinde.]] — Sumka shkaf ichida.",
+      "say": "içinde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[pasaport]] — ma’nosi?",
+      "opts": [
+       "pasport",
+       "sut",
+       "it",
+       "ajoyib, zo‘r"
+      ],
+      "a": "pasport",
+      "why": "[[Pasaportun nerede?]] — Pasporting qayerda?.",
+      "say": "pasaport"
+     },
+     {
+      "t": "mcq",
+      "q": "[[arasında]] — ma’nosi?",
+      "opts": [
+       "orasida",
+       "qiz",
+       "savol",
+       "chamadon"
+      ],
+      "a": "orasida",
+      "why": "[[Park, otel ile okul arasında.]] — Park mehmonxona bilan maktab orasida.",
+      "say": "arasında"
+     },
+     {
+      "t": "mcq",
+      "q": "«fabrika, zavod» turkchada qaysi?",
+      "opts": [
+       "sorun",
+       "fabrika",
+       "saç",
+       "aşçı"
+      ],
+      "a": "fabrika",
+      "why": "[[Babam fabrikada mühendis.]] — Otam zavodda muhandis.",
+      "sayA": "fabrika"
+     },
+     {
+      "t": "mcq",
+      "q": "«ovqatxona» turkchada qaysi?",
+      "opts": [
+       "lokanta",
+       "güzel",
+       "komşu",
+       "elma"
+      ],
+      "a": "lokanta",
+      "why": "[[Lokantada boş masa var mı?]] — Ovqatxonada bo‘sh stol bormi?.",
+      "sayA": "lokanta"
+     },
+     {
+      "t": "mcq",
+      "q": "«yostiq» turkchada qaysi?",
+      "opts": [
+       "kardeş",
+       "hasta",
+       "lokanta",
+       "yastık"
+      ],
+      "a": "yastık",
+      "why": "[[Yastığım beyaz ve temiz.]] — Yostig‘im oq va toza.",
+      "sayA": "yastık"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bardak]] — ma’nosi?",
+      "opts": [
+       "ichkarida",
+       "bekat",
+       "parda",
+       "stakan"
+      ],
+      "a": "stakan",
+      "why": "[[Bardakta su var.]] — Stakanda suv bor.",
+      "say": "bardak"
+     },
+     {
+      "t": "mcq",
+      "q": "«kutubxona» turkchada qaysi?",
+      "opts": [
+       "küçük",
+       "kütüphane",
+       "kitap",
+       "sarı"
+      ],
+      "a": "kütüphane",
+      "why": "[[Kütüphanede misin?]] — Kutubxonadamisan?.",
+      "sayA": "kütüphane"
+     },
+     {
+      "t": "mcq",
+      "q": "«pasport» turkchada qaysi?",
+      "opts": [
+       "uzun",
+       "pasaport",
+       "asansör",
+       "şimdi"
+      ],
+      "a": "pasaport",
+      "why": "[[Pasaportun nerede?]] — Pasporting qayerda?.",
+      "sayA": "pasaport"
+     },
+     {
+      "t": "mcq",
+      "q": "[[eczane]] — ma’nosi?",
+      "opts": [
+       "yo‘q (mavjud emas)",
+       "iltimos",
+       "dorixona",
+       "dona, ta"
+      ],
+      "a": "dorixona",
+      "why": "[[Eczane hastanenin yanında.]] — Dorixona kasalxona yonida.",
+      "say": "eczane"
+     },
+     {
+      "t": "mcq",
+      "q": "[[lokanta]] — ma’nosi?",
+      "opts": [
+       "xarita",
+       "sumka",
+       "ovqatxona",
+       "qalam, ruchka"
+      ],
+      "a": "ovqatxona",
+      "why": "[[Lokantada boş masa var mı?]] — Ovqatxonada bo‘sh stol bormi?.",
+      "say": "lokanta"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "opa",
+       "park",
+       "fabrika, zavod",
+       "o‘ng"
+      ],
+      "a": "fabrika, zavod",
+      "why": "[[fabrika]] — fabrika, zavod.",
+      "say": "fabrika"
+     },
+     {
+      "t": "mcq",
+      "q": "«stakan» turkchada qaysi?",
+      "opts": [
+       "masa örtüsü",
+       "Türk",
+       "bardak",
+       "lütfen"
+      ],
+      "a": "bardak",
+      "why": "[[Bardakta su var.]] — Stakanda suv bor.",
+      "sayA": "bardak"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bugün evdeyim, ama ailem evde değil.\nBabam fabrikada, annem hastanede, ağabeyim üniversitede.\nTelefonum yanımda, çayım masanın üstünde. Kedimiz yatağın altında.\nPenceremin önünde büyük bir ağaç var. Ağaçtaki kuşlar çok güzel.\nKarşıdaki binada arkadaşım Emre var. O da evde.\nSokağımızda bir banka, bir eczane ve bir lokanta var.\nLokanta, banka ile eczane arasında. Önünde kırmızı masalar var.\n— Emre, dışarıda mısın?\n— Evet, lokantanın önündeyim. Sen neredesin?\n— Ben de yoldayım!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Akasi qayerda?",
+      "opts": [
+       "ovqatxonada",
+       "kasalxonada",
+       "zavodda",
+       "universitetda"
+      ],
+      "a": "universitetda",
+      "why": "[[ağabeyim üniversitede]]",
+      "sayA": "ağabeyim üniversitede"
+     },
+     {
+      "t": "mcq",
+      "q": "Mushuk qayerda?",
+      "opts": [
+       "deraza oldida",
+       "stol ustida",
+       "daraxtda",
+       "karavot ostida"
+      ],
+      "a": "karavot ostida",
+      "why": "[[Kedimiz yatağın altında.]]",
+      "sayA": "Kedimiz yatağın altında."
+     },
+     {
+      "t": "mcq",
+      "q": "Ovqatxona qayerda?",
+      "opts": [
+       "bino ichida",
+       "bank bilan dorixona orasida",
+       "dorixona orqasida",
+       "park ro‘parasida"
+      ],
+      "a": "bank bilan dorixona orasida",
+      "why": "[[Lokanta, banka ile eczane arasında.]]",
+      "sayA": "Lokanta, banka ile eczane arasında."
+     },
+     {
+      "t": "mcq",
+      "q": "Emre oxirida qayerda?",
+      "opts": [
+       "bankda",
+       "uyda",
+       "ovqatxona oldida",
+       "yo‘lda"
+      ],
+      "a": "ovqatxona oldida",
+      "why": "[[Evet, lokantanın önündeyim.]]",
+      "sayA": "Evet, lokantanın önündeyim."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yangi shahar",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Selam Selin! Neredesin, Ankara’da mısın?\nB: Hayır, şimdi İzmir’deyim. Tatildeyiz.\nA: Otelin nerede?\nB: Otel parkın karşısında, postanenin yanında.\nA: Odan güzel mi?\nB: Evet, üst katta. Odamda iki yatak ve bir balkon var.\nA: Pasaportun yanında mı?\nB: Yanımda değil, oteldeki dolabın içinde.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Pasaportun yanında mı?",
+       "Evet, üst katta. Odamda iki yatak ve bir balkon var.",
+       "Selam Selin! Neredesin, Ankara’da mısın?",
+       "Otelin nerede?"
+      ],
+      "a": "Selam Selin! Neredesin, Ankara’da mısın?",
+      "why": "[[Selam Selin! Neredesin, Ankara’da mısın?]]",
+      "say": "Selam Selin! Neredesin, Ankara’da mısın?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Selam Selin! Neredesin, Ankara’da mısın?",
+       "Evet, üst katta. Odamda iki yatak ve bir balkon var.",
+       "Otelin nerede?",
+       "Hayır, şimdi İzmir’deyim. Tatildeyiz."
+      ],
+      "a": "Hayır, şimdi İzmir’deyim. Tatildeyiz.",
+      "why": "[[Hayır, şimdi İzmir’deyim. Tatildeyiz.]]",
+      "say": "Hayır, şimdi İzmir’deyim. Tatildeyiz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Odan güzel mi?",
+       "Otelin nerede?",
+       "Evet, üst katta. Odamda iki yatak ve bir balkon var.",
+       "Yanımda değil, oteldeki dolabın içinde."
+      ],
+      "a": "Otelin nerede?",
+      "why": "[[Otelin nerede?]]",
+      "say": "Otelin nerede?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yanımda değil, oteldeki dolabın içinde.",
+       "Selam Selin! Neredesin, Ankara’da mısın?",
+       "Odan güzel mi?",
+       "Otel parkın karşısında, postanenin yanında."
+      ],
+      "a": "Otel parkın karşısında, postanenin yanında.",
+      "why": "[[Otel parkın karşısında, postanenin yanında.]]",
+      "say": "Otel parkın karşısında, postanenin yanında."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, üst katta. Odamda iki yatak ve bir balkon var.",
+       "Odan güzel mi?",
+       "Otel parkın karşısında, postanenin yanında.",
+       "Otelin nerede?"
+      ],
+      "a": "Odan güzel mi?",
+      "why": "[[Odan güzel mi?]]",
+      "say": "Odan güzel mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, üst katta. Odamda iki yatak ve bir balkon var.",
+       "Odan güzel mi?",
+       "Yanımda değil, oteldeki dolabın içinde.",
+       "Otel parkın karşısında, postanenin yanında."
+      ],
+      "a": "Evet, üst katta. Odamda iki yatak ve bir balkon var.",
+      "why": "[[Evet, üst katta. Odamda iki yatak ve bir balkon var.]]",
+      "say": "Evet, üst katta. Odamda iki yatak ve bir balkon var."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Odan güzel mi?",
+       "Hayır, şimdi İzmir’deyim. Tatildeyiz.",
+       "Pasaportun yanında mı?",
+       "Evet, üst katta. Odamda iki yatak ve bir balkon var."
+      ],
+      "a": "Pasaportun yanında mı?",
+      "why": "[[Pasaportun yanında mı?]]",
+      "say": "Pasaportun yanında mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, üst katta. Odamda iki yatak ve bir balkon var.",
+       "Selam Selin! Neredesin, Ankara’da mısın?",
+       "Yanımda değil, oteldeki dolabın içinde.",
+       "Otel parkın karşısında, postanenin yanında."
+      ],
+      "a": "Yanımda değil, oteldeki dolabın içinde.",
+      "why": "[[Yanımda değil, oteldeki dolabın içinde.]]",
+      "say": "Yanımda değil, oteldeki dolabın içinde."
+     },
+     {
+      "t": "mcq",
+      "q": "Selin qayerda?",
+      "opts": [
+       "İzmirda",
+       "Ankarada",
+       "ishda",
+       "uyda"
+      ],
+      "a": "İzmirda",
+      "why": "[[Hayır, şimdi İzmir’deyim.]]",
+      "say": "Hayır, şimdi İzmir’deyim. Tatildeyiz."
+     },
+     {
+      "t": "mcq",
+      "q": "Mehmonxona qayerda?",
+      "opts": [
+       "bank yonida",
+       "park ro‘parasida",
+       "pochta orqasida",
+       "park ichida"
+      ],
+      "a": "park ro‘parasida",
+      "why": "[[Otel parkın karşısında, postanenin yanında.]]",
+      "say": "Otel parkın karşısında, postanenin yanında."
+     },
+     {
+      "t": "mcq",
+      "q": "Pasporti qayerda?",
+      "opts": [
+       "mehmonxonadagi shkafda",
+       "uyida",
+       "yonida",
+       "sumkasida"
+      ],
+      "a": "mehmonxonadagi shkafda",
+      "why": "[[Yanımda değil, oteldeki dolabın içinde.]]",
+      "say": "Yanımda değil, oteldeki dolabın içinde."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "O‘zingiz hozir qayerdasiz, oilangiz qayerda, uyingiz nimaning yonida — 5–6 gap yozing.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 14,
+    "min_words": 14,
+    "model": "Ben şimdi evdeyim. Babam işte, annem mutfakta. Kardeşim okulda değil, parkta. Evimiz okulun yanında. Evin önünde bahçe var. Masadaki kitap benim.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

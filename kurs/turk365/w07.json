@@ -1,0 +1,4789 @@
+[
+ {
+  "day": 43,
+  "title": "Nereye? Okula — -(y)e, -(y)a",
+  "focus": "Qayerga ekanini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Nereye? Okula — -(y)e, -(y)a",
+    "min": 12,
+    "explain": "O‘zbekcha **-ga / -ka / -qa** — turkchada **-e / -a**:\noxirgi unli **a, ı, o, u** → **-a**; **e, i, ö, ü** → **-e**\n\n[[okula]] — maktabga, [[parka]] — parkka, [[yola]] — yo‘lga\n[[eve]] — uyga, [[markete]] — do‘konga, [[işe]] — ishga\n\n**Unlidan keyin y:** araba → [[arabaya]], bahçe → [[bahçeye]], sinema → [[sinemaya]], banyo → [[banyoya]]\n**Yumshash** (unli qo‘shiladi!): kitap → [[kitaba]], ağaç → [[ağaca]], mutfak → [[mutfağa]], sokak → [[sokağa]], çocuk → [[çocuğa]]\n**i tushadi:** şehir → [[şehre]], isim → [[isme]]\n\nSolishtiring: [[mutfakta]] (oshxonada — yumshamaydi), [[mutfağa]] (oshxonaga — yumshaydi).\n\n**Nereye?** — qayerga? [[Nereye, Ali?]] — [[Okula.]]\n[[buraya]] — bu yerga, [[oraya]] — u yerga, [[şuraya]] — ana u yerga\n[[Bu yol nereye?]] — Bu yo‘l qayerga? [[Bu otobüs parka.]] — Bu avtobus parkka (boradi). [[Haydi eve!]] — Qani, uyga!\n\n**Fe’lning lug‘at shakli -mek / -mak** (-moq): [[gitmek]] — ketmoq, bormoq. [[lazım]] — kerak (lozim):\n[[Okula gitmek lazım.]] — Maktabga borish kerak. [[Eve gitmek kolay.]] — Uyga borish oson.\n\n⚠️ saat → [[saate]] (ingichka). su → [[suya]]. ⚠️ [[yola]] — yo‘lga, [[yolda]] — yo‘lda.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Nereye? Okul___.]]",
+      "opts": [
+       "e",
+       "a",
+       "ya",
+       "da"
+      ],
+      "a": "a",
+      "why": "u — qalin: [[okula]].",
+      "sayA": "Nereye? Okula."
+     },
+     {
+      "t": "mcq",
+      "q": "[[sinema]] + «-ga» qanday bo‘ladi?",
+      "opts": [
+       "sinemaye",
+       "sinemaa",
+       "sinemaya",
+       "sinemada"
+      ],
+      "a": "sinemaya",
+      "why": "Unlidan keyin y, a → ya: [[sinemaya]].",
+      "say": "sinema"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mutfak]] + «-ga» qanday bo‘ladi?",
+      "opts": [
+       "mutfaka",
+       "mutfağa",
+       "mutfağe",
+       "mutfakya"
+      ],
+      "a": "mutfağa",
+      "why": "k → ğ: [[mutfağa]].",
+      "say": "mutfak"
+     },
+     {
+      "t": "mcq",
+      "q": "«Shaharga» — turkchada:",
+      "opts": [
+       "şehre",
+       "şehirye",
+       "şehire",
+       "şehra"
+      ],
+      "a": "şehre",
+      "why": "i tushadi: [[şehre]].",
+      "sayA": "şehre"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu yol nereye?]] — ma’nosi?",
+      "opts": [
+       "Bu yo‘l qayerda?",
+       "Bu yo‘l qayerga?",
+       "Bu qanaqa yo‘l?",
+       "Bu yo‘l kimniki?"
+      ],
+      "a": "Bu yo‘l qayerga?",
+      "why": "[[nereye]] — qayerga.",
+      "say": "Bu yol nereye?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Uyga borish kerak»:",
+      "opts": [
+       "Eve gitmek lazım.",
+       "Eva gitmek lazım.",
+       "Evde gitmek lazım.",
+       "Evye gitmek lazım."
+      ],
+      "a": "Eve gitmek lazım.",
+      "why": "[[Eve gitmek lazım.]]",
+      "sayA": "Eve gitmek lazım."
+     },
+     {
+      "t": "gap",
+      "q": "«Bog‘ga» (bahçe): ___",
+      "a": "bahçeye|bahceye",
+      "why": "[[bahçeye]]",
+      "sayA": "bahçeye"
+     },
+     {
+      "t": "gap",
+      "q": "«Ishga» — turkcha yozing: ___",
+      "a": "işe|ise",
+      "why": "[[işe]]",
+      "sayA": "işe"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "nereye",
+      "pos": "",
+      "uz": "qayerga",
+      "ex": "Nereye bu valiz? — Bu chamadon qayerga?",
+      "pic": "❓"
+     },
+     {
+      "w": "gitmek",
+      "pos": "",
+      "uz": "bormoq, ketmoq",
+      "ex": "Parka gitmek güzel. — Parkka borish yaxshi",
+      "pic": "🚶"
+     },
+     {
+      "w": "lazım",
+      "pos": "",
+      "uz": "kerak",
+      "ex": "Markete gitmek lazım. — Do‘konga borish kerak",
+      "pic": "❗"
+     },
+     {
+      "w": "sinema",
+      "pos": "",
+      "uz": "kino, kinoteatr",
+      "ex": "Sinemaya iki bilet, lütfen. — Kinoga ikkita chipta, iltimos",
+      "pic": "🎬"
+     },
+     {
+      "w": "tiyatro",
+      "pos": "",
+      "uz": "teatr",
+      "ex": "Tiyatroya gitmek zor değil. — Teatrga borish qiyin emas",
+      "pic": "🎭"
+     },
+     {
+      "w": "müze",
+      "pos": "",
+      "uz": "muzey",
+      "ex": "Müzeye giriş ucuz. — Muzeyga kirish arzon",
+      "pic": "🏛️"
+     },
+     {
+      "w": "ofis",
+      "pos": "",
+      "uz": "ofis",
+      "ex": "Ofise gitmek lazım. — Ofisga borish kerak",
+      "pic": "🏢"
+     },
+     {
+      "w": "bakkal",
+      "pos": "",
+      "uz": "baqqol, kichik do‘kon",
+      "ex": "Bakkala gitmek kolay. — Baqqolga borish oson",
+      "pic": "🏪"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«teatr» turkchada qaysi?",
+      "opts": [
+       "soru",
+       "tiyatro",
+       "sen",
+       "sağ"
+      ],
+      "a": "tiyatro",
+      "why": "[[Tiyatroya gitmek zor değil.]] — Teatrga borish qiyin emas.",
+      "sayA": "tiyatro"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "gul",
+       "ko‘zgu",
+       "bormoq, ketmoq",
+       "havo, ob-havo"
+      ],
+      "a": "bormoq, ketmoq",
+      "why": "[[gitmek]] — bormoq, ketmoq.",
+      "say": "gitmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[müze]] — ma’nosi?",
+      "opts": [
+       "muzey",
+       "dars",
+       "shakarsiz",
+       "raqam"
+      ],
+      "a": "muzey",
+      "why": "[[Müzeye giriş ucuz.]] — Muzeyga kirish arzon.",
+      "say": "müze"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nereye]] — ma’nosi?",
+      "opts": [
+       "zinapoya",
+       "havo, ob-havo",
+       "qayerga",
+       "shakarli, shirin"
+      ],
+      "a": "qayerga",
+      "why": "[[Nereye bu valiz?]] — Bu chamadon qayerga?.",
+      "say": "nereye"
+     },
+     {
+      "t": "mcq",
+      "q": "«muzey» turkchada qaysi?",
+      "opts": [
+       "sayfa",
+       "köşe",
+       "kaç",
+       "müze"
+      ],
+      "a": "müze",
+      "why": "[[Müzeye giriş ucuz.]] — Muzeyga kirish arzon.",
+      "sayA": "müze"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "baqqol, kichik do‘kon",
+       "qayerga",
+       "toza",
+       "sentabr"
+      ],
+      "a": "baqqol, kichik do‘kon",
+      "why": "[[bakkal]] — baqqol, kichik do‘kon.",
+      "say": "bakkal"
+     },
+     {
+      "t": "mcq",
+      "q": "«kino, kinoteatr» turkchada qaysi?",
+      "opts": [
+       "mutlu",
+       "sinema",
+       "görüşürüz",
+       "halı"
+      ],
+      "a": "sinema",
+      "why": "[[Sinemaya iki bilet, lütfen.]] — Kinoga ikkita chipta, iltimos.",
+      "sayA": "sinema"
+     },
+     {
+      "t": "mcq",
+      "q": "«baqqol, kichik do‘kon» turkchada qaysi?",
+      "opts": [
+       "sayfa",
+       "seksen",
+       "bakkal",
+       "lütfen"
+      ],
+      "a": "bakkal",
+      "why": "[[Bakkala gitmek kolay.]] — Baqqolga borish oson.",
+      "sayA": "bakkal"
+     },
+     {
+      "t": "mcq",
+      "q": "«kerak» turkchada qaysi?",
+      "opts": [
+       "lazım",
+       "para",
+       "buzdolabı",
+       "sayı"
+      ],
+      "a": "lazım",
+      "why": "[[Markete gitmek lazım.]] — Do‘konga borish kerak.",
+      "sayA": "lazım"
+     },
+     {
+      "t": "mcq",
+      "q": "«bormoq, ketmoq» turkchada qaysi?",
+      "opts": [
+       "oğul",
+       "gitmek",
+       "masa",
+       "tabak"
+      ],
+      "a": "gitmek",
+      "why": "[[Parka gitmek güzel.]] — Parkka borish yaxshi.",
+      "sayA": "gitmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«qayerga» turkchada qaysi?",
+      "opts": [
+       "mavi",
+       "hayvan",
+       "nereye",
+       "sen"
+      ],
+      "a": "nereye",
+      "why": "[[Nereye bu valiz?]] — Bu chamadon qayerga?.",
+      "sayA": "nereye"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sinema]] — ma’nosi?",
+      "opts": [
+       "muzlatkich",
+       "kino, kinoteatr",
+       "mashina",
+       "sentabr"
+      ],
+      "a": "kino, kinoteatr",
+      "why": "[[Sinemaya iki bilet, lütfen.]] — Kinoga ikkita chipta, iltimos.",
+      "say": "sinema"
+     },
+     {
+      "t": "mcq",
+      "q": "[[lazım]] — ma’nosi?",
+      "opts": [
+       "yigirma",
+       "sentabr",
+       "kerak",
+       "hamma"
+      ],
+      "a": "kerak",
+      "why": "[[Markete gitmek lazım.]] — Do‘konga borish kerak.",
+      "say": "lazım"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gitmek]] — ma’nosi?",
+      "opts": [
+       "ism",
+       "limon",
+       "bormoq, ketmoq",
+       "o‘quvchi, talaba"
+      ],
+      "a": "bormoq, ketmoq",
+      "why": "[[Parka gitmek güzel.]] — Parkka borish yaxshi.",
+      "say": "gitmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "lift",
+       "ofis",
+       "to‘qson",
+       "poyga, musobaqa"
+      ],
+      "a": "ofis",
+      "why": "[[ofis]] — ofis.",
+      "say": "ofis"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tiyatro]] — ma’nosi?",
+      "opts": [
+       "teatr",
+       "savat",
+       "xona",
+       "kasalxona"
+      ],
+      "a": "teatr",
+      "why": "[[Tiyatroya gitmek zor değil.]] — Teatrga borish qiyin emas.",
+      "say": "tiyatro"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bakkal]] — ma’nosi?",
+      "opts": [
+       "cho‘ntak",
+       "sho‘r, tuzli",
+       "umuman, hech",
+       "baqqol, kichik do‘kon"
+      ],
+      "a": "baqqol, kichik do‘kon",
+      "why": "[[Bakkala gitmek kolay.]] — Baqqolga borish oson.",
+      "say": "bakkal"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bet, sahifa",
+       "kino, kinoteatr",
+       "nechanchi",
+       "kimning, kimniki"
+      ],
+      "a": "kino, kinoteatr",
+      "why": "[[sinema]] — kino, kinoteatr.",
+      "say": "sinema"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ofis]] — ma’nosi?",
+      "opts": [
+       "ofis",
+       "chiroyli, yaxshi",
+       "tor",
+       "sumka"
+      ],
+      "a": "ofis",
+      "why": "[[Ofise gitmek lazım.]] — Ofisga borish kerak.",
+      "say": "ofis"
+     },
+     {
+      "t": "mcq",
+      "q": "«ofis» turkchada qaysi?",
+      "opts": [
+       "iş",
+       "az",
+       "ofis",
+       "baba"
+      ],
+      "a": "ofis",
+      "why": "[[Ofise gitmek lazım.]] — Ofisga borish kerak.",
+      "sayA": "ofis"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bugün cumartesi. Saat dokuz. Herkes nereye?\nBabam ofise! Evet, cumartesi günü de iş var.\nAnnem müzeye, orada yeni resimler var.\nAğabeyim tiyatroya, cebinde iki bilet var. İkinci bilet kimin? Bilmece!\nAblam markete, kardeşim parka.\nKedimiz mutfağa! Orada süt var.\nYa ben? Yatağa! Yatağa gitmek de lazım, çok yorgunum.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Onasi qayerga boradi?",
+      "opts": [
+       "ofisga",
+       "teatrga",
+       "muzeyga",
+       "do‘konga"
+      ],
+      "a": "muzeyga",
+      "why": "[[Annem müzeye]]",
+      "sayA": "Annem müzeye"
+     },
+     {
+      "t": "mcq",
+      "q": "Akasida nima bor?",
+      "opts": [
+       "yangi rasmlar",
+       "sut",
+       "ikkita chipta",
+       "ish"
+      ],
+      "a": "ikkita chipta",
+      "why": "[[cebinde iki bilet var]]",
+      "sayA": "cebinde iki bilet var"
+     },
+     {
+      "t": "mcq",
+      "q": "Hikoya qiluvchi qayerga boradi?",
+      "opts": [
+       "parkka",
+       "oshxonaga",
+       "ishga",
+       "karavotga (yotishga)"
+      ],
+      "a": "karavotga (yotishga)",
+      "why": "[[Ya ben? Yatağa!]]",
+      "sayA": "Ya ben? Yatağa!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Qayerga?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Günaydın Can! Nereye?\nB: Okula. Sen nereye, Elif?\nA: Ben bakkala. Evde ekmek yok.\nB: Akşam ne var?\nA: Akşam saat yedide sinemada yeni bir film var!\nB: Harika! Ama bilet lazım.\nA: Sorun yok, bende iki bilet var.\nB: Peki, akşam görüşürüz!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki, akşam görüşürüz!",
+       "Akşam ne var?",
+       "Günaydın Can! Nereye?",
+       "Ben bakkala. Evde ekmek yok."
+      ],
+      "a": "Günaydın Can! Nereye?",
+      "why": "[[Günaydın Can! Nereye?]]",
+      "say": "Günaydın Can! Nereye?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Harika! Ama bilet lazım.",
+       "Okula. Sen nereye, Elif?",
+       "Peki, akşam görüşürüz!",
+       "Ben bakkala. Evde ekmek yok."
+      ],
+      "a": "Okula. Sen nereye, Elif?",
+      "why": "[[Okula. Sen nereye, Elif?]]",
+      "say": "Okula. Sen nereye, Elif?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Günaydın Can! Nereye?",
+       "Peki, akşam görüşürüz!",
+       "Sorun yok, bende iki bilet var.",
+       "Ben bakkala. Evde ekmek yok."
+      ],
+      "a": "Ben bakkala. Evde ekmek yok.",
+      "why": "[[Ben bakkala. Evde ekmek yok.]]",
+      "say": "Ben bakkala. Evde ekmek yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ben bakkala. Evde ekmek yok.",
+       "Sorun yok, bende iki bilet var.",
+       "Akşam saat yedide sinemada yeni bir film var!",
+       "Akşam ne var?"
+      ],
+      "a": "Akşam ne var?",
+      "why": "[[Akşam ne var?]]",
+      "say": "Akşam ne var?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Akşam ne var?",
+       "Akşam saat yedide sinemada yeni bir film var!",
+       "Sorun yok, bende iki bilet var.",
+       "Peki, akşam görüşürüz!"
+      ],
+      "a": "Akşam saat yedide sinemada yeni bir film var!",
+      "why": "[[Akşam saat yedide sinemada yeni bir film var!]]",
+      "say": "Akşam saat yedide sinemada yeni bir film var!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Akşam saat yedide sinemada yeni bir film var!",
+       "Sorun yok, bende iki bilet var.",
+       "Günaydın Can! Nereye?",
+       "Harika! Ama bilet lazım."
+      ],
+      "a": "Harika! Ama bilet lazım.",
+      "why": "[[Harika! Ama bilet lazım.]]",
+      "say": "Harika! Ama bilet lazım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Okula. Sen nereye, Elif?",
+       "Günaydın Can! Nereye?",
+       "Sorun yok, bende iki bilet var.",
+       "Peki, akşam görüşürüz!"
+      ],
+      "a": "Sorun yok, bende iki bilet var.",
+      "why": "[[Sorun yok, bende iki bilet var.]]",
+      "say": "Sorun yok, bende iki bilet var."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Akşam saat yedide sinemada yeni bir film var!",
+       "Akşam ne var?",
+       "Harika! Ama bilet lazım.",
+       "Peki, akşam görüşürüz!"
+      ],
+      "a": "Peki, akşam görüşürüz!",
+      "why": "[[Peki, akşam görüşürüz!]]",
+      "say": "Peki, akşam görüşürüz!"
+     },
+     {
+      "t": "mcq",
+      "q": "Can qayerga ketyapti?",
+      "opts": [
+       "uyga",
+       "maktabga",
+       "kinoga",
+       "baqqolga"
+      ],
+      "a": "maktabga",
+      "why": "[[Okula. Sen nereye, Elif?]]",
+      "say": "Okula. Sen nereye, Elif?"
+     },
+     {
+      "t": "mcq",
+      "q": "Elifga nima kerak?",
+      "opts": [
+       "sut",
+       "kitob",
+       "chipta",
+       "non"
+      ],
+      "a": "non",
+      "why": "[[Ben bakkala. Evde ekmek yok.]]",
+      "say": "Ben bakkala. Evde ekmek yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Kino soat nechada?",
+      "opts": [
+       "8 da",
+       "7 da",
+       "2 da",
+       "6 da"
+      ],
+      "a": "7 da",
+      "why": "[[Akşam saat yedide sinemada yeni bir film var!]]",
+      "say": "Akşam saat yedide sinemada yeni bir film var!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu yo‘l qayerga? Maktabga. Do‘konga borish kerak. Uyga borish oson, shaharga borish qiyin.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 12,
+    "min_words": 12,
+    "model": "Bu yol nereye? Okula. Markete gitmek lazım. Eve gitmek kolay, şehre gitmek zor.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 44,
+  "title": "Bana, sana, anneme",
+  "focus": "Kimga ekanini aytasiz: olmosh va egalik bilan.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Bana, sana, anneme",
+    "min": 12,
+    "explain": "**Olmoshlar + -ga:**\n[[bana]] — menga, [[sana]] — senga (ben, sen o‘zgaradi: «bene» — xato!)\n[[ona]] — unga, [[buna]] — bunga, [[şuna]] — ana shunga\n[[bize]] — bizga, [[size]] — sizga, [[onlara]] — ularga\n[[kime]] — kimga, [[neye]] — nimaga, [[herkese]] — hammaga\n\n**Egalik + -e/-a:**\n[[anneme]] — onamga, [[evime]] — uyimga, [[odana]] — xonangga\n[[okulumuza]] — maktabimizga, [[ailenize]] — oilangizga\n**«Uning»** shaklida yana **n**: [[evine]] — uyiga, [[annesine]] — onasiga, [[arabasına]] — mashinasiga\nBirikmada ham: [[yatak odasına]] — yotoqxonaga, [[okul bahçesine]] — maktab hovlisiga\n\n**Atoqli ot** apostrof bilan: [[Ali’ye]] — Aliga, [[Murat’a]] — Muratga, [[Ankara’ya]] — Ankaraga, [[Elif’e]]. Yozuvda yumshamaydi: [[Zeynep’e]].\n\n**Kimga nima:** [[Bu hediye sana.]] — Bu sovg‘a senga. [[Kime mektup var?]] — Kimga xat bor?\n[[Bana iki bilet lazım.]] — Menga ikkita chipta kerak. [[Size bir çay?]] — Sizga bir choy?\n[[Herkese selam!]] — Hammaga salom! [[Annene selam.]] — Onangga salom ayt.\n\n⚠️ [[misafir]] — mehmon, «musofir» emas! ⚠️ [[mektup]] — xat. ⚠️ [[ona]] — unga («ona» — [[anne]]).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Menga» — turkchada:",
+      "opts": [
+       "benim",
+       "bene",
+       "bende",
+       "bana"
+      ],
+      "a": "bana",
+      "why": "[[bana]] — menga.",
+      "sayA": "bana"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ona]] — ma’nosi?",
+      "opts": [
+       "o‘nga",
+       "ona",
+       "onam",
+       "unga"
+      ],
+      "a": "unga",
+      "why": "Aldamchi so‘z: ona — [[anne]], [[ona]] — unga.",
+      "say": "ona"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu hediye anne___.]] (onamga)",
+      "opts": [
+       "ye",
+       "me",
+       "ne",
+       "mde"
+      ],
+      "a": "me",
+      "why": "anne + m + e: [[Bu hediye anneme.]]",
+      "sayA": "Bu hediye anneme."
+     },
+     {
+      "t": "mcq",
+      "q": "«Uning uyiga»:",
+      "opts": [
+       "onun eve",
+       "onun evinde",
+       "onun eviye",
+       "onun evine"
+      ],
+      "a": "onun evine",
+      "why": "3-shaxsda n: [[onun evine]].",
+      "sayA": "onun evine"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu mesaj Ali’___.]] (Aliga)",
+      "opts": [
+       "de",
+       "ye",
+       "e",
+       "ya"
+      ],
+      "a": "ye",
+      "why": "Unlidan keyin y: [[Bu mesaj Ali’ye.]]",
+      "sayA": "Bu mesaj Ali’ye."
+     },
+     {
+      "t": "mcq",
+      "q": "[[misafir]] — ma’nosi?",
+      "opts": [
+       "mehmon",
+       "yo‘lovchi",
+       "qo‘shni",
+       "musofir"
+      ],
+      "a": "mehmon",
+      "why": "Aldamchi so‘z: [[misafir]] — mehmon.",
+      "say": "misafir"
+     },
+     {
+      "t": "gap",
+      "q": "«Senga» — turkcha yozing: ___",
+      "a": "sana",
+      "why": "[[sana]]",
+      "sayA": "sana"
+     },
+     {
+      "t": "gap",
+      "q": "«Hammaga salom!»: ___ selam!",
+      "a": "herkese",
+      "why": "[[Herkese selam!]]",
+      "sayA": "Herkese selam!"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "hediye",
+      "pos": "",
+      "uz": "sovg‘a",
+      "ex": "Bu hediye sana. — Bu sovg‘a senga",
+      "pic": "🎁"
+     },
+     {
+      "w": "mesaj",
+      "pos": "",
+      "uz": "xabar (SMS)",
+      "ex": "Bana yeni mesaj var mı? — Menga yangi xabar bormi?",
+      "pic": "💬"
+     },
+     {
+      "w": "mektup",
+      "pos": "",
+      "uz": "xat",
+      "ex": "Bu mektup dedeme. — Bu xat bobomga",
+      "pic": "✉️"
+     },
+     {
+      "w": "davetiye",
+      "pos": "",
+      "uz": "taklifnoma",
+      "ex": "Size bir davetiye var. — Sizga bitta taklifnoma bor",
+      "pic": "💌"
+     },
+     {
+      "w": "misafir",
+      "pos": "",
+      "uz": "mehmon",
+      "ex": "Misafire çay lazım. — Mehmonga choy kerak",
+      "pic": "🙋"
+     },
+     {
+      "w": "haber",
+      "pos": "",
+      "uz": "xabar, yangilik",
+      "ex": "Sana iyi bir haberim var. — Senga yaxshi xabarim bor",
+      "pic": "📰"
+     },
+     {
+      "w": "bebek",
+      "pos": "",
+      "uz": "chaqaloq, go‘dak",
+      "ex": "Bebeğe süt lazım. — Chaqaloqqa sut kerak",
+      "pic": "👶"
+     },
+     {
+      "w": "torun",
+      "pos": "",
+      "uz": "nevara",
+      "ex": "Bu oyuncak torunuma. — Bu o‘yinchoq nevaramga",
+      "pic": "🧒"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«taklifnoma» turkchada qaysi?",
+      "opts": [
+       "büyükanne",
+       "dede",
+       "ders",
+       "davetiye"
+      ],
+      "a": "davetiye",
+      "why": "[[Size bir davetiye var.]] — Sizga bitta taklifnoma bor.",
+      "sayA": "davetiye"
+     },
+     {
+      "t": "mcq",
+      "q": "«xabar, yangilik» turkchada qaysi?",
+      "opts": [
+       "meslek",
+       "araba",
+       "haber",
+       "anne"
+      ],
+      "a": "haber",
+      "why": "[[Sana iyi bir haberim var.]] — Senga yaxshi xabarim bor.",
+      "sayA": "haber"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "uchinchi",
+       "shakar",
+       "xat",
+       "ertaga"
+      ],
+      "a": "xat",
+      "why": "[[mektup]] — xat.",
+      "say": "mektup"
+     },
+     {
+      "t": "mcq",
+      "q": "«chaqaloq, go‘dak» turkchada qaysi?",
+      "opts": [
+       "sol",
+       "bebek",
+       "cuma",
+       "güzel"
+      ],
+      "a": "bebek",
+      "why": "[[Bebeğe süt lazım.]] — Chaqaloqqa sut kerak.",
+      "sayA": "bebek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[misafir]] — ma’nosi?",
+      "opts": [
+       "mehmon",
+       "muzlatkich",
+       "roppa-rosa, to‘liq",
+       "ajoyib, zo‘r"
+      ],
+      "a": "mehmon",
+      "why": "[[Misafire çay lazım.]] — Mehmonga choy kerak.",
+      "say": "misafir"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bebek]] — ma’nosi?",
+      "opts": [
+       "chaqaloq, go‘dak",
+       "salom (yaqinlarga)",
+       "baland",
+       "orqasida"
+      ],
+      "a": "chaqaloq, go‘dak",
+      "why": "[[Bebeğe süt lazım.]] — Chaqaloqqa sut kerak.",
+      "say": "bebek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nevara",
+       "katta",
+       "pasport",
+       "salom (yaqinlarga)"
+      ],
+      "a": "nevara",
+      "why": "[[torun]] — nevara.",
+      "say": "torun"
+     },
+     {
+      "t": "mcq",
+      "q": "«sovg‘a» turkchada qaysi?",
+      "opts": [
+       "mesaj",
+       "hayır",
+       "hediye",
+       "kapı"
+      ],
+      "a": "hediye",
+      "why": "[[Bu hediye sana.]] — Bu sovg‘a senga.",
+      "sayA": "hediye"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bola",
+       "xabar, yangilik",
+       "rahmat (tashakkur)",
+       "u yerda"
+      ],
+      "a": "xabar, yangilik",
+      "why": "[[haber]] — xabar, yangilik.",
+      "say": "haber"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mesaj]] — ma’nosi?",
+      "opts": [
+       "likopcha, tarelka",
+       "xabar (SMS)",
+       "bola",
+       "xola"
+      ],
+      "a": "xabar (SMS)",
+      "why": "[[Bana yeni mesaj var mı?]] — Menga yangi xabar bormi?.",
+      "say": "mesaj"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hediye]] — ma’nosi?",
+      "opts": [
+       "oshpaz",
+       "sovg‘a",
+       "to‘rtinchi",
+       "zinapoya"
+      ],
+      "a": "sovg‘a",
+      "why": "[[Bu hediye sana.]] — Bu sovg‘a senga.",
+      "say": "hediye"
+     },
+     {
+      "t": "mcq",
+      "q": "«nevara» turkchada qaysi?",
+      "opts": [
+       "bin",
+       "sıra",
+       "torun",
+       "Türk"
+      ],
+      "a": "torun",
+      "why": "[[Bu oyuncak torunuma.]] — Bu o‘yinchoq nevaramga.",
+      "sayA": "torun"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mektup]] — ma’nosi?",
+      "opts": [
+       "chamadon",
+       "sen",
+       "ish",
+       "xat"
+      ],
+      "a": "xat",
+      "why": "[[Bu mektup dedeme.]] — Bu xat bobomga.",
+      "say": "mektup"
+     },
+     {
+      "t": "mcq",
+      "q": "[[davetiye]] — ma’nosi?",
+      "opts": [
+       "ism",
+       "taklifnoma",
+       "soniya",
+       "oy"
+      ],
+      "a": "taklifnoma",
+      "why": "[[Size bir davetiye var.]] — Sizga bitta taklifnoma bor.",
+      "say": "davetiye"
+     },
+     {
+      "t": "mcq",
+      "q": "«xabar (SMS)» turkchada qaysi?",
+      "opts": [
+       "elma",
+       "milyon",
+       "banka",
+       "mesaj"
+      ],
+      "a": "mesaj",
+      "why": "[[Bana yeni mesaj var mı?]] — Menga yangi xabar bormi?.",
+      "sayA": "mesaj"
+     },
+     {
+      "t": "mcq",
+      "q": "[[torun]] — ma’nosi?",
+      "opts": [
+       "kun",
+       "nevara",
+       "raqam",
+       "soniya"
+      ],
+      "a": "nevara",
+      "why": "[[Bu oyuncak torunuma.]] — Bu o‘yinchoq nevaramga.",
+      "say": "torun"
+     },
+     {
+      "t": "mcq",
+      "q": "«mehmon» turkchada qaysi?",
+      "opts": [
+       "misafir",
+       "çok",
+       "tarih",
+       "top"
+      ],
+      "a": "misafir",
+      "why": "[[Misafire çay lazım.]] — Mehmonga choy kerak.",
+      "sayA": "misafir"
+     },
+     {
+      "t": "mcq",
+      "q": "«xat» turkchada qaysi?",
+      "opts": [
+       "mektup",
+       "cumartesi",
+       "teyze",
+       "yetmiş"
+      ],
+      "a": "mektup",
+      "why": "[[Bu mektup dedeme.]] — Bu xat bobomga.",
+      "sayA": "mektup"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "soniya",
+       "tor",
+       "arzon",
+       "chaqaloq, go‘dak"
+      ],
+      "a": "chaqaloq, go‘dak",
+      "why": "[[bebek]] — chaqaloq, go‘dak.",
+      "say": "bebek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[haber]] — ma’nosi?",
+      "opts": [
+       "tuz",
+       "xabar, yangilik",
+       "ertaga",
+       "cho‘ntak"
+      ],
+      "a": "xabar, yangilik",
+      "why": "[[Sana iyi bir haberim var.]] — Senga yaxshi xabarim bor.",
+      "say": "haber"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bugün dedem evde. Valizinin içinde hediyeler var!\n— Bu kitap Elif’e, bu oyuncak Can’a.\n— Dede, bana ne var?\n— Sana yeni bir top var, torunum. Annene de güzel bir çanta.\n— Babama?\n— Babana bir saat. Bebeğe de küçük bir ayı!\n— Peki büyükanneme?\n— Ona bir mektup ve kırmızı çiçekler var.\nBüyükannem şimdi çok mutlu. Çiçekler de mektup da çok güzel!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Elifga nima bor?",
+      "opts": [
+       "to‘p",
+       "o‘yinchoq",
+       "kitob",
+       "sumka"
+      ],
+      "a": "kitob",
+      "why": "[[Bu kitap Elif’e]]",
+      "sayA": "Bu kitap Elif’e"
+     },
+     {
+      "t": "mcq",
+      "q": "Soat kimga?",
+      "opts": [
+       "chaqaloqqa",
+       "otasiga",
+       "buvisiga",
+       "onasiga"
+      ],
+      "a": "otasiga",
+      "why": "[[Babana bir saat.]]",
+      "sayA": "Babana bir saat."
+     },
+     {
+      "t": "mcq",
+      "q": "Buvisiga nima bor?",
+      "opts": [
+       "xat va gullar",
+       "sumka",
+       "soat va xat",
+       "faqat gullar"
+      ],
+      "a": "xat va gullar",
+      "why": "[[Ona bir mektup ve kırmızı çiçekler var.]]",
+      "sayA": "Ona bir mektup ve kırmızı çiçekler var."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Sovg‘a kimga?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Nodira, bu hediye kime?\nB: Anneme. Bugün onun doğum günü.\nA: Bu kırmızı davetiye kime?\nB: Sana! Akşam saat altıda bizim evimize.\nA: Teşekkür ederim! Ablama da davetiye var mı?\nB: Tabii, size iki davetiye.\nA: Annene bizden selam!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Teşekkür ederim! Ablama da davetiye var mı?",
+       "Nodira, bu hediye kime?",
+       "Sana! Akşam saat altıda bizim evimize.",
+       "Bu kırmızı davetiye kime?"
+      ],
+      "a": "Nodira, bu hediye kime?",
+      "why": "[[Nodira, bu hediye kime?]]",
+      "say": "Nodira, bu hediye kime?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Nodira, bu hediye kime?",
+       "Anneme. Bugün onun doğum günü.",
+       "Sana! Akşam saat altıda bizim evimize.",
+       "Teşekkür ederim! Ablama da davetiye var mı?"
+      ],
+      "a": "Anneme. Bugün onun doğum günü.",
+      "why": "[[Anneme. Bugün onun doğum günü.]]",
+      "say": "Anneme. Bugün onun doğum günü."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Nodira, bu hediye kime?",
+       "Annene bizden selam!",
+       "Tabii, size iki davetiye.",
+       "Bu kırmızı davetiye kime?"
+      ],
+      "a": "Bu kırmızı davetiye kime?",
+      "why": "[[Bu kırmızı davetiye kime?]]",
+      "say": "Bu kırmızı davetiye kime?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Nodira, bu hediye kime?",
+       "Tabii, size iki davetiye.",
+       "Anneme. Bugün onun doğum günü.",
+       "Sana! Akşam saat altıda bizim evimize."
+      ],
+      "a": "Sana! Akşam saat altıda bizim evimize.",
+      "why": "[[Sana! Akşam saat altıda bizim evimize.]]",
+      "say": "Sana! Akşam saat altıda bizim evimize."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tabii, size iki davetiye.",
+       "Teşekkür ederim! Ablama da davetiye var mı?",
+       "Anneme. Bugün onun doğum günü.",
+       "Bu kırmızı davetiye kime?"
+      ],
+      "a": "Teşekkür ederim! Ablama da davetiye var mı?",
+      "why": "[[Teşekkür ederim! Ablama da davetiye var mı?]]",
+      "say": "Teşekkür ederim! Ablama da davetiye var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bu kırmızı davetiye kime?",
+       "Tabii, size iki davetiye.",
+       "Teşekkür ederim! Ablama da davetiye var mı?",
+       "Sana! Akşam saat altıda bizim evimize."
+      ],
+      "a": "Tabii, size iki davetiye.",
+      "why": "[[Tabii, size iki davetiye.]]",
+      "say": "Tabii, size iki davetiye."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Nodira, bu hediye kime?",
+       "Teşekkür ederim! Ablama da davetiye var mı?",
+       "Tabii, size iki davetiye.",
+       "Annene bizden selam!"
+      ],
+      "a": "Annene bizden selam!",
+      "why": "[[Annene bizden selam!]]",
+      "say": "Annene bizden selam!"
+     },
+     {
+      "t": "mcq",
+      "q": "Sovg‘a kimga?",
+      "opts": [
+       "do‘stiga",
+       "onasiga",
+       "opasiga",
+       "buvisiga"
+      ],
+      "a": "onasiga",
+      "why": "[[Anneme. Bugün onun doğum günü.]]",
+      "say": "Anneme. Bugün onun doğum günü."
+     },
+     {
+      "t": "mcq",
+      "q": "Taklifnoma qachonga?",
+      "opts": [
+       "kechki yettiga",
+       "ertangi kunga",
+       "tushga",
+       "kechki oltiga"
+      ],
+      "a": "kechki oltiga",
+      "why": "[[Sana! Akşam saat altıda bizim evimize.]]",
+      "say": "Sana! Akşam saat altıda bizim evimize."
+     },
+     {
+      "t": "mcq",
+      "q": "Nechta taklifnoma bor?",
+      "opts": [
+       "uchta",
+       "bitta",
+       "ikkita",
+       "oltita"
+      ],
+      "a": "ikkita",
+      "why": "[[Tabii, size iki davetiye.]]",
+      "say": "Tabii, size iki davetiye."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu sovg‘a onamga, bu xat senga. Menga ikkita chipta kerak. Aliga xabar bor. Hammaga salom!",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 12,
+    "min_words": 12,
+    "model": "Bu hediye anneme, bu mektup sana. Bana iki bilet lazım. Ali’ye haber var. Herkese selam!",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 45,
+  "title": "Eve yakın, sınava hazır",
+  "focus": "-e talab qiladigan so‘zlarni ishlatasiz: yakın, kadar, göre, karşı, hazır.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Eve yakın, sınava hazır",
+    "min": 12,
+    "explain": "Ba’zi so‘zlar o‘zidan oldin **-e / -a** talab qiladi:\n\n[[yakın]] — yaqin: [[Okul eve yakın.]] — Maktab uyga yaqin.\n[[kadar]] — -gacha: [[saat beşe kadar]] — soat beshgacha, [[yarına kadar]] — ertagacha, [[parka kadar]] — parkkacha\n[[göre]] — -ga ko‘ra, fikricha: [[bana göre]] — menimcha, [[sana göre]] — seningcha, [[haritaya göre]] — xaritaga ko‘ra\n[[doğru]] — tomonga: [[denize doğru]] — dengiz tomonga; alohida «to‘g‘ri» ma’nosi ham bor: [[Bu doğru.]]\n[[karşı]] — qarshi, -ga nisbatan: [[soğuğa karşı]] — sovuqqa qarshi\n\n**Sifatlar:**\n[[hazır]] — tayyor: [[Sınava hazırım.]] — Imtihonga tayyorman. [[Hazır mısın?]] — Tayyormisan?\n[[faydalı]] — foydali: [[Süt çocuğa faydalı.]] [[zararlı]] — zararli\n[[meraklı]] — qiziquvchan: [[Müziğe meraklıyım.]] — Musiqaga qiziqaman.\n\n**-e kadar vaqt va joyda:** [[Ders ona kadar.]] — Dars o‘ngacha. [[Altıya kadar ofisteyim.]] — Oltigacha ofisdaman.\nSonlar: [[üçe]], [[dörde]] (t → d), [[beşe]], [[altıya]], [[yediye]], [[sekize]], [[dokuza]], [[ona]]\n\n⚠️ [[hazır]] — **tayyor**, «hozir» emas! Hozir — [[şimdi]]. ⚠️ [[ona]] — «unga» ham, «o‘nga» ham.\n⚠️ [[merak]] — qiziqish; [[meraklı]] — qiziquvchan.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[hazır]] — ma’nosi?",
+      "opts": [
+       "hozircha",
+       "tayyor",
+       "hamma",
+       "hozir"
+      ],
+      "a": "tayyor",
+      "why": "Aldamchi so‘z: hozir — [[şimdi]].",
+      "say": "hazır"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Okul ev___ yakın.]]",
+      "opts": [
+       "in",
+       "a",
+       "e",
+       "de"
+      ],
+      "a": "e",
+      "why": "yakın so‘zi -e talab qiladi: [[Okul eve yakın.]]",
+      "sayA": "Okul eve yakın."
+     },
+     {
+      "t": "mcq",
+      "q": "«Menimcha»:",
+      "opts": [
+       "bende göre",
+       "bene göre",
+       "bana göre",
+       "benim göre"
+      ],
+      "a": "bana göre",
+      "why": "[[bana göre]]",
+      "sayA": "bana göre"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Saat ___ kadar işteyim.]] (to‘rtgacha)",
+      "opts": [
+       "dörte",
+       "dörde",
+       "dördü",
+       "dörtte"
+      ],
+      "a": "dörde",
+      "why": "t → d: [[dörde kadar]].",
+      "sayA": "Saat dörde kadar işteyim."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Sınav___ hazır mısın?]]",
+      "opts": [
+       "da",
+       "a",
+       "e",
+       "ya"
+      ],
+      "a": "a",
+      "why": "a — qalin: [[Sınava hazır mısın?]]",
+      "sayA": "Sınava hazır mısın?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Müziğe meraklıyım.]] — ma’nosi?",
+      "opts": [
+       "Musiqaga qarshiman.",
+       "Musiqaga qiziqaman.",
+       "Musiqachiman.",
+       "Musiqadan charchaganman."
+      ],
+      "a": "Musiqaga qiziqaman.",
+      "why": "[[meraklı]] — qiziquvchan, qiziqadi.",
+      "say": "Müziğe meraklıyım."
+     },
+     {
+      "t": "gap",
+      "q": "«Parkkacha»: parka ___",
+      "a": "kadar",
+      "why": "[[parka kadar]]",
+      "sayA": "parka kadar"
+     },
+     {
+      "t": "gap",
+      "q": "«Soat oltigacha» (altı): saat ___ kadar",
+      "a": "altıya|altiya",
+      "why": "[[saat altıya kadar]]",
+      "sayA": "saat altıya kadar"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "yakın",
+      "pos": "",
+      "uz": "yaqin",
+      "ex": "Durak eve çok yakın. — Bekat uyga juda yaqin",
+      "pic": "📍"
+     },
+     {
+      "w": "kadar",
+      "pos": "",
+      "uz": "-gacha; qadar",
+      "ex": "Saat üçe kadar okuldayım. — Soat uchgacha maktabdaman",
+      "pic": "⏳"
+     },
+     {
+      "w": "hazır",
+      "pos": "",
+      "uz": "tayyor",
+      "ex": "Yemek masada, hazır! — Ovqat stolda, tayyor!",
+      "pic": "✅"
+     },
+     {
+      "w": "göre",
+      "pos": "",
+      "uz": "-ga ko‘ra",
+      "ex": "Bana göre bu film güzel. — Menimcha, bu film yaxshi",
+      "pic": "💭"
+     },
+     {
+      "w": "sınav",
+      "pos": "",
+      "uz": "imtihon",
+      "ex": "Yarın zor bir sınav var. — Ertaga qiyin imtihon bor",
+      "pic": "📝"
+     },
+     {
+      "w": "faydalı",
+      "pos": "",
+      "uz": "foydali",
+      "ex": "Elma herkese faydalı. — Olma hammaga foydali",
+      "pic": "🍏"
+     },
+     {
+      "w": "zararlı",
+      "pos": "",
+      "uz": "zararli",
+      "ex": "Şeker çocuğa zararlı. — Shakar bolaga zararli",
+      "pic": "🚫"
+     },
+     {
+      "w": "meraklı",
+      "pos": "",
+      "uz": "qiziquvchan",
+      "ex": "Deniz tarihe meraklı. — Deniz tarixga qiziqadi",
+      "pic": "🔍"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[meraklı]] — ma’nosi?",
+      "opts": [
+       "qiziquvchan",
+       "qavat",
+       "yashil",
+       "biroz"
+      ],
+      "a": "qiziquvchan",
+      "why": "[[Deniz tarihe meraklı.]] — Deniz tarixga qiziqadi.",
+      "say": "meraklı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kadar]] — ma’nosi?",
+      "opts": [
+       "-gacha; qadar",
+       "fabrika, zavod",
+       "shanba",
+       "mahalla"
+      ],
+      "a": "-gacha; qadar",
+      "why": "[[Saat üçe kadar okuldayım.]] — Soat uchgacha maktabdaman.",
+      "say": "kadar"
+     },
+     {
+      "t": "mcq",
+      "q": "«yaqin» turkchada qaysi?",
+      "opts": [
+       "ders",
+       "yakın",
+       "sol",
+       "ama"
+      ],
+      "a": "yakın",
+      "why": "[[Durak eve çok yakın.]] — Bekat uyga juda yaqin.",
+      "sayA": "yakın"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "aqlli",
+       "bormoq, ketmoq",
+       "pasport",
+       "imtihon"
+      ],
+      "a": "imtihon",
+      "why": "[[sınav]] — imtihon.",
+      "say": "sınav"
+     },
+     {
+      "t": "mcq",
+      "q": "«qiziquvchan» turkchada qaysi?",
+      "opts": [
+       "Özbek",
+       "meraklı",
+       "hangi",
+       "evet"
+      ],
+      "a": "meraklı",
+      "why": "[[Deniz tarihe meraklı.]] — Deniz tarixga qiziqadi.",
+      "sayA": "meraklı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hazır]] — ma’nosi?",
+      "opts": [
+       "tayyor",
+       "qo‘shni",
+       "daraxt",
+       "-gacha; qadar"
+      ],
+      "a": "tayyor",
+      "why": "[[Yemek masada, hazır!]] — Ovqat stolda, tayyor!.",
+      "say": "hazır"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sınav]] — ma’nosi?",
+      "opts": [
+       "oshxona",
+       "yetmish",
+       "sizning",
+       "imtihon"
+      ],
+      "a": "imtihon",
+      "why": "[[Yarın zor bir sınav var.]] — Ertaga qiyin imtihon bor.",
+      "say": "sınav"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yakın]] — ma’nosi?",
+      "opts": [
+       "qahva",
+       "yaqin",
+       "bank",
+       "cho‘ntak"
+      ],
+      "a": "yaqin",
+      "why": "[[Durak eve çok yakın.]] — Bekat uyga juda yaqin.",
+      "say": "yakın"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "orasida",
+       "toza",
+       "shkaf",
+       "yaqin"
+      ],
+      "a": "yaqin",
+      "why": "[[yakın]] — yaqin.",
+      "say": "yakın"
+     },
+     {
+      "t": "mcq",
+      "q": "[[göre]] — ma’nosi?",
+      "opts": [
+       "rasm",
+       "-ga ko‘ra",
+       "bor",
+       "ish"
+      ],
+      "a": "-ga ko‘ra",
+      "why": "[[Bana göre bu film güzel.]] — Menimcha, bu film yaxshi.",
+      "say": "göre"
+     },
+     {
+      "t": "mcq",
+      "q": "«-gacha; qadar» turkchada qaysi?",
+      "opts": [
+       "hafta",
+       "lazım",
+       "kadar",
+       "tiyatro"
+      ],
+      "a": "kadar",
+      "why": "[[Saat üçe kadar okuldayım.]] — Soat uchgacha maktabdaman.",
+      "sayA": "kadar"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "arzon",
+       "shkaf",
+       "bog‘, hovli",
+       "-gacha; qadar"
+      ],
+      "a": "-gacha; qadar",
+      "why": "[[kadar]] — -gacha; qadar.",
+      "say": "kadar"
+     },
+     {
+      "t": "mcq",
+      "q": "«-ga ko‘ra» turkchada qaysi?",
+      "opts": [
+       "yumurta",
+       "ben",
+       "sayfa",
+       "göre"
+      ],
+      "a": "göre",
+      "why": "[[Bana göre bu film güzel.]] — Menimcha, bu film yaxshi.",
+      "sayA": "göre"
+     },
+     {
+      "t": "mcq",
+      "q": "[[zararlı]] — ma’nosi?",
+      "opts": [
+       "million",
+       "umuman, hech",
+       "emas",
+       "zararli"
+      ],
+      "a": "zararli",
+      "why": "[[Şeker çocuğa zararlı.]] — Shakar bolaga zararli.",
+      "say": "zararlı"
+     },
+     {
+      "t": "mcq",
+      "q": "«tayyor» turkchada qaysi?",
+      "opts": [
+       "Türkiye",
+       "hazır",
+       "tuz",
+       "yetmiş"
+      ],
+      "a": "hazır",
+      "why": "[[Yemek masada, hazır!]] — Ovqat stolda, tayyor!.",
+      "sayA": "hazır"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "orasida",
+       "buvi",
+       "zararli",
+       "savat"
+      ],
+      "a": "zararli",
+      "why": "[[zararlı]] — zararli.",
+      "say": "zararlı"
+     },
+     {
+      "t": "mcq",
+      "q": "«zararli» turkchada qaysi?",
+      "opts": [
+       "çok",
+       "zararlı",
+       "mühendis",
+       "hava"
+      ],
+      "a": "zararlı",
+      "why": "[[Şeker çocuğa zararlı.]] — Shakar bolaga zararli.",
+      "sayA": "zararlı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[faydalı]] — ma’nosi?",
+      "opts": [
+       "ustida",
+       "mehmonxona (otel)",
+       "ko‘k",
+       "foydali"
+      ],
+      "a": "foydali",
+      "why": "[[Elma herkese faydalı.]] — Olma hammaga foydali.",
+      "say": "faydalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«imtihon» turkchada qaysi?",
+      "opts": [
+       "sınav",
+       "günaydın",
+       "bilgisayar",
+       "ders"
+      ],
+      "a": "sınav",
+      "why": "[[Yarın zor bir sınav var.]] — Ertaga qiyin imtihon bor.",
+      "sayA": "sınav"
+     },
+     {
+      "t": "mcq",
+      "q": "«foydali» turkchada qaysi?",
+      "opts": [
+       "mayıs",
+       "faydalı",
+       "postane",
+       "orada"
+      ],
+      "a": "faydalı",
+      "why": "[[Elma herkese faydalı.]] — Olma hammaga foydali.",
+      "sayA": "faydalı"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Yarın büyük sınav var. Emre sınava hazır mı?\nSaat ona kadar kütüphanede, saat ikiye kadar sınıfta.\nMasasında yüz sayfa var, ama Emre sekizinci sayfada!\nBana göre Emre çalışkan, ama telefona çok yakın.\nTelefonda oyunlar var; oyunlar sınava faydalı değil, zararlı.\nAnnesine göre de sorun telefon: telefon şimdi mutfakta, buzdolabının üstünde.\nAkşama kadar kitap, sonra yatak. Emre sınava hazır!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Emre soat nechagacha kutubxonada?",
+      "opts": [
+       "10 gacha",
+       "12 gacha",
+       "8 gacha",
+       "2 gacha"
+      ],
+      "a": "10 gacha",
+      "why": "[[Saat ona kadar kütüphanede]]",
+      "sayA": "Saat ona kadar kütüphanede"
+     },
+     {
+      "t": "mcq",
+      "q": "Emre nechanchi betda?",
+      "opts": [
+       "80-",
+       "18-",
+       "100-",
+       "8-"
+      ],
+      "a": "8-",
+      "why": "[[ama Emre sekizinci sayfada!]]",
+      "sayA": "ama Emre sekizinci sayfada!"
+     },
+     {
+      "t": "mcq",
+      "q": "Telefon hozir qayerda?",
+      "opts": [
+       "stol ustida",
+       "cho‘ntakda",
+       "muzlatkich ustida",
+       "kutubxonada"
+      ],
+      "a": "muzlatkich ustida",
+      "why": "[[telefon şimdi mutfakta, buzdolabının üstünde]]",
+      "sayA": "telefon şimdi mutfakta, buzdolabının üstünde"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yangi uy",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Selin, yeni evin işine yakın mı?\nB: Evet, çok yakın. Ofise kadar on dakika.\nA: Markete yakın mı?\nB: Market karşıda, denize doğru bir park da var.\nA: Sana göre ev nasıl?\nB: Bana göre harika! Sadece odam küçük.\nA: Akşam evde misin?\nB: Evet, dokuza kadar evdeyim.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Akşam evde misin?",
+       "Sana göre ev nasıl?",
+       "Market karşıda, denize doğru bir park da var.",
+       "Selin, yeni evin işine yakın mı?"
+      ],
+      "a": "Selin, yeni evin işine yakın mı?",
+      "why": "[[Selin, yeni evin işine yakın mı?]]",
+      "say": "Selin, yeni evin işine yakın mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sana göre ev nasıl?",
+       "Evet, çok yakın. Ofise kadar on dakika.",
+       "Markete yakın mı?",
+       "Selin, yeni evin işine yakın mı?"
+      ],
+      "a": "Evet, çok yakın. Ofise kadar on dakika.",
+      "why": "[[Evet, çok yakın. Ofise kadar on dakika.]]",
+      "say": "Evet, çok yakın. Ofise kadar on dakika."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Akşam evde misin?",
+       "Markete yakın mı?",
+       "Evet, dokuza kadar evdeyim.",
+       "Selin, yeni evin işine yakın mı?"
+      ],
+      "a": "Markete yakın mı?",
+      "why": "[[Markete yakın mı?]]",
+      "say": "Markete yakın mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, çok yakın. Ofise kadar on dakika.",
+       "Evet, dokuza kadar evdeyim.",
+       "Bana göre harika! Sadece odam küçük.",
+       "Market karşıda, denize doğru bir park da var."
+      ],
+      "a": "Market karşıda, denize doğru bir park da var.",
+      "why": "[[Market karşıda, denize doğru bir park da var.]]",
+      "say": "Market karşıda, denize doğru bir park da var."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Selin, yeni evin işine yakın mı?",
+       "Evet, dokuza kadar evdeyim.",
+       "Sana göre ev nasıl?",
+       "Bana göre harika! Sadece odam küçük."
+      ],
+      "a": "Sana göre ev nasıl?",
+      "why": "[[Sana göre ev nasıl?]]",
+      "say": "Sana göre ev nasıl?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bana göre harika! Sadece odam küçük.",
+       "Evet, çok yakın. Ofise kadar on dakika.",
+       "Selin, yeni evin işine yakın mı?",
+       "Evet, dokuza kadar evdeyim."
+      ],
+      "a": "Bana göre harika! Sadece odam küçük.",
+      "why": "[[Bana göre harika! Sadece odam küçük.]]",
+      "say": "Bana göre harika! Sadece odam küçük."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bana göre harika! Sadece odam küçük.",
+       "Akşam evde misin?",
+       "Selin, yeni evin işine yakın mı?",
+       "Sana göre ev nasıl?"
+      ],
+      "a": "Akşam evde misin?",
+      "why": "[[Akşam evde misin?]]",
+      "say": "Akşam evde misin?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sana göre ev nasıl?",
+       "Evet, çok yakın. Ofise kadar on dakika.",
+       "Evet, dokuza kadar evdeyim.",
+       "Bana göre harika! Sadece odam küçük."
+      ],
+      "a": "Evet, dokuza kadar evdeyim.",
+      "why": "[[Evet, dokuza kadar evdeyim.]]",
+      "say": "Evet, dokuza kadar evdeyim."
+     },
+     {
+      "t": "mcq",
+      "q": "Ofisgacha qancha?",
+      "opts": [
+       "9 daqiqa",
+       "2 daqiqa",
+       "10 daqiqa",
+       "20 daqiqa"
+      ],
+      "a": "10 daqiqa",
+      "why": "[[Ofise kadar on dakika.]]",
+      "say": "Evet, çok yakın. Ofise kadar on dakika."
+     },
+     {
+      "t": "mcq",
+      "q": "Selinning fikricha uy qanday?",
+      "opts": [
+       "ajoyib",
+       "juda katta",
+       "yomon",
+       "qimmat"
+      ],
+      "a": "ajoyib",
+      "why": "[[Bana göre harika! Sadece odam küçük.]]",
+      "say": "Bana göre harika! Sadece odam küçük."
+     },
+     {
+      "t": "mcq",
+      "q": "Selin nechagacha uyda?",
+      "opts": [
+       "9 gacha",
+       "10 gacha",
+       "8 gacha",
+       "6 gacha"
+      ],
+      "a": "9 gacha",
+      "why": "[[Evet, dokuza kadar evdeyim.]]",
+      "say": "Evet, dokuza kadar evdeyim."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Maktab uyga yaqin. Menimcha, dars foydali. Imtihonga tayyorman. Soat uchgacha kutubxonadaman.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 11,
+    "min_words": 11,
+    "model": "Okul eve yakın. Bana göre ders faydalı. Sınava hazırım. Saat üçe kadar kütüphanedeyim.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 46,
+  "title": "Nereden? Evden — -den, -dan, -ten, -tan",
+  "focus": "Qayerdan ekanini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Nereden? Evden — -den, -dan, -ten, -tan",
+    "min": 12,
+    "explain": "O‘zbekcha **-dan** — turkchada to‘rt xil (-de dagi qoida):\noxirgi unli **a, ı, o, u** → **-dan**, jarangsizdan keyin **-tan**\noxirgi unli **e, i, ö, ü** → **-den**, jarangsizdan keyin **-ten**\n\n[[okuldan]] — maktabdan, [[evden]] — uydan, [[arabadan]] — mashinadan\n[[parktan]] — parkdan, [[işten]] — ishdan, [[ağaçtan]] — daraxtdan, [[sokaktan]] — ko‘chadan\nYumshash **yo‘q**: kitap → [[kitaptan]], mutfak → [[mutfaktan]].\n\n**Olmoshlar:** [[benden]], [[senden]], [[ondan]], [[bizden]], [[sizden]], [[onlardan]], [[kimden]], [[neden]]\n**Egalik:** [[evimden]] — uyimdan, [[annenden]] — onangdan; uning: **n** bilan [[evinden]], [[arabasından]]\n**Atoqli ot:** [[Ankara’dan]], [[Taşkent’ten]], [[Murat’tan]], [[Türkiye’den]]\n\n**Qayerdan?** [[Nereden?]] [[Bu mektup nereden?]] — Bu xat qayerdan? [[İzmir’den.]]\n[[Kimden?]] — Kimdan? [[Bu hediye kimden?]] [[Annemden.]]\n[[buradan]] — bu yerdan, [[oradan]] — u yerdan\n\n**Uzoq:** [[Evden uzaktayım.]] — Uydan uzoqdaman. [[Okul buradan uzak.]] — Maktab bu yerdan uzoq.\n**Narsaning bir qismi / tarkibi:** [[öğrencilerden biri]] — o‘quvchilardan biri\n\n⚠️ [[neden]] — «nimadan» va ko‘pincha **«nega»**: [[Neden buradasın?]] — Nega bu yerdasan? ⚠️ [[yolcu]] — yo‘lovchi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Bu mektup Taşkent’___.]] (Taşkentdan)",
+      "opts": [
+       "ten",
+       "den",
+       "dan",
+       "tan"
+      ],
+      "a": "ten",
+      "why": "e — ingichka, t — jarangsiz: [[Bu mektup Taşkent’ten.]]",
+      "sayA": "Bu mektup Taşkent’ten."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Evim iş___ uzak.]] (ishdan)",
+      "opts": [
+       "tan",
+       "ten",
+       "den",
+       "dan"
+      ],
+      "a": "ten",
+      "why": "i — ingichka, ş — jarangsiz: [[Evim işten uzak.]]",
+      "sayA": "Evim işten uzak."
+     },
+     {
+      "t": "mcq",
+      "q": "«Bu sovg‘a kimdan?»:",
+      "opts": [
+       "Bu hediye kimde?",
+       "Bu hediye kimin?",
+       "Bu hediye kime?",
+       "Bu hediye kimden?"
+      ],
+      "a": "Bu hediye kimden?",
+      "why": "[[kimden]] — kimdan.",
+      "sayA": "kimden"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Neden buradasın?]] — ma’nosi?",
+      "opts": [
+       "Nega bu yerdasan?",
+       "Nimadasan?",
+       "Qachon bu yerdasan?",
+       "Qayerdansan?"
+      ],
+      "a": "Nega bu yerdasan?",
+      "why": "[[neden]] — nega.",
+      "say": "Neden buradasın?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Uning mashinasidan»:",
+      "opts": [
+       "onun arabasıdan",
+       "onun arabasından",
+       "onun arabasına",
+       "onun arabadan"
+      ],
+      "a": "onun arabasından",
+      "why": "3-shaxsda n: [[onun arabasından]].",
+      "sayA": "onun arabasından"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mutfak]] + «-dan» qanday bo‘ladi?",
+      "opts": [
+       "mutfağdan",
+       "mutfakten",
+       "mutfaktan",
+       "mutfakdan"
+      ],
+      "a": "mutfaktan",
+      "why": "Yumshash yo‘q, k — jarangsiz: [[mutfaktan]].",
+      "say": "mutfak"
+     },
+     {
+      "t": "gap",
+      "q": "«Qayerdan?» — turkcha yozing: ___",
+      "a": "nereden",
+      "why": "[[nereden]]",
+      "sayA": "nereden"
+     },
+     {
+      "t": "gap",
+      "q": "«Uydan» — turkcha yozing: ___",
+      "a": "evden",
+      "why": "[[evden]]",
+      "sayA": "evden"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "nereden",
+      "pos": "",
+      "uz": "qayerdan",
+      "ex": "Bu haber nereden? — Bu xabar qayerdan?",
+      "pic": "❓"
+     },
+     {
+      "w": "uçak",
+      "pos": "",
+      "uz": "samolyot",
+      "ex": "Uçakta yüz yolcu var. — Samolyotda yuz yo‘lovchi bor",
+      "pic": "✈️"
+     },
+     {
+      "w": "tren",
+      "pos": "",
+      "uz": "poyezd",
+      "ex": "Ankara’dan tren kaçta? — Ankaradan poyezd soat nechada?",
+      "pic": "🚆"
+     },
+     {
+      "w": "istasyon",
+      "pos": "",
+      "uz": "vokzal, stansiya",
+      "ex": "İstasyon evden çok uzak. — Vokzal uydan juda uzoq",
+      "pic": "🚉"
+     },
+     {
+      "w": "havaalanı",
+      "pos": "",
+      "uz": "aeroport",
+      "ex": "Havaalanı şehirden uzakta. — Aeroport shahardan uzoqda",
+      "pic": "🛫"
+     },
+     {
+      "w": "yolcu",
+      "pos": "",
+      "uz": "yo‘lovchi",
+      "ex": "Bu yolcu İzmir’den. — Bu yo‘lovchi Izmirdan",
+      "pic": "🧳"
+     },
+     {
+      "w": "cevap",
+      "pos": "",
+      "uz": "javob",
+      "ex": "Ali’den cevap var mı? — Alidan javob bormi?",
+      "pic": "💬"
+     },
+     {
+      "w": "uzak",
+      "pos": "",
+      "uz": "uzoq",
+      "ex": "Köyümüz şehirden uzak. — Qishlog‘imiz shahardan uzoq",
+      "pic": "🛣️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[uzak]] — ma’nosi?",
+      "opts": [
+       "sen",
+       "uzoq",
+       "kutubxona",
+       "erta"
+      ],
+      "a": "uzoq",
+      "why": "[[Köyümüz şehirden uzak.]] — Qishlog‘imiz shahardan uzoq.",
+      "say": "uzak"
+     },
+     {
+      "t": "mcq",
+      "q": "«javob» turkchada qaysi?",
+      "opts": [
+       "el",
+       "banyo",
+       "cevap",
+       "postane"
+      ],
+      "a": "cevap",
+      "why": "[[Ali’den cevap var mı?]] — Alidan javob bormi?.",
+      "sayA": "cevap"
+     },
+     {
+      "t": "mcq",
+      "q": "«samolyot» turkchada qaysi?",
+      "opts": [
+       "bilgisayar",
+       "uçak",
+       "köşe",
+       "sayı"
+      ],
+      "a": "uçak",
+      "why": "[[Uçakta yüz yolcu var.]] — Samolyotda yuz yo‘lovchi bor.",
+      "sayA": "uçak"
+     },
+     {
+      "t": "mcq",
+      "q": "«aeroport» turkchada qaysi?",
+      "opts": [
+       "vakit",
+       "bunlar",
+       "limon",
+       "havaalanı"
+      ],
+      "a": "havaalanı",
+      "why": "[[Havaalanı şehirden uzakta.]] — Aeroport shahardan uzoqda.",
+      "sayA": "havaalanı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yolcu]] — ma’nosi?",
+      "opts": [
+       "dars",
+       "suv",
+       "ming",
+       "yo‘lovchi"
+      ],
+      "a": "yo‘lovchi",
+      "why": "[[Bu yolcu İzmir’den.]] — Bu yo‘lovchi Izmirdan.",
+      "say": "yolcu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[havaalanı]] — ma’nosi?",
+      "opts": [
+       "quloq",
+       "aeroport",
+       "muzey",
+       "yo‘lovchi"
+      ],
+      "a": "aeroport",
+      "why": "[[Havaalanı şehirden uzakta.]] — Aeroport shahardan uzoqda.",
+      "say": "havaalanı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "muhandis",
+       "uzoq",
+       "dorixona",
+       "til"
+      ],
+      "a": "uzoq",
+      "why": "[[uzak]] — uzoq.",
+      "say": "uzak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tren]] — ma’nosi?",
+      "opts": [
+       "javon, tokcha",
+       "o‘qituvchi",
+       "salom (yaqinlarga)",
+       "poyezd"
+      ],
+      "a": "poyezd",
+      "why": "[[Ankara’dan tren kaçta?]] — Ankaradan poyezd soat nechada?.",
+      "say": "tren"
+     },
+     {
+      "t": "mcq",
+      "q": "«qayerdan» turkchada qaysi?",
+      "opts": [
+       "bunlar",
+       "temmuz",
+       "son",
+       "nereden"
+      ],
+      "a": "nereden",
+      "why": "[[Bu haber nereden?]] — Bu xabar qayerdan?.",
+      "sayA": "nereden"
+     },
+     {
+      "t": "mcq",
+      "q": "«vokzal, stansiya» turkchada qaysi?",
+      "opts": [
+       "faydalı",
+       "bilgisayar",
+       "istasyon",
+       "pasaport"
+      ],
+      "a": "istasyon",
+      "why": "[[İstasyon evden çok uzak.]] — Vokzal uydan juda uzoq.",
+      "sayA": "istasyon"
+     },
+     {
+      "t": "mcq",
+      "q": "«yo‘lovchi» turkchada qaysi?",
+      "opts": [
+       "mektup",
+       "tane",
+       "bebek",
+       "yolcu"
+      ],
+      "a": "yolcu",
+      "why": "[[Bu yolcu İzmir’den.]] — Bu yo‘lovchi Izmirdan.",
+      "sayA": "yolcu"
+     },
+     {
+      "t": "mcq",
+      "q": "«poyezd» turkchada qaysi?",
+      "opts": [
+       "mahalle",
+       "tren",
+       "son",
+       "sayfa"
+      ],
+      "a": "tren",
+      "why": "[[Ankara’dan tren kaçta?]] — Ankaradan poyezd soat nechada?.",
+      "sayA": "tren"
+     },
+     {
+      "t": "mcq",
+      "q": "«uzoq» turkchada qaysi?",
+      "opts": [
+       "dördüncü",
+       "valiz",
+       "uzak",
+       "kulak"
+      ],
+      "a": "uzak",
+      "why": "[[Köyümüz şehirden uzak.]] — Qishlog‘imiz shahardan uzoq.",
+      "sayA": "uzak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kompyuter",
+       "mahalla",
+       "aeroport",
+       "bekat"
+      ],
+      "a": "aeroport",
+      "why": "[[havaalanı]] — aeroport.",
+      "say": "havaalanı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[istasyon]] — ma’nosi?",
+      "opts": [
+       "vokzal, stansiya",
+       "xola",
+       "nima",
+       "bola"
+      ],
+      "a": "vokzal, stansiya",
+      "why": "[[İstasyon evden çok uzak.]] — Vokzal uydan juda uzoq.",
+      "say": "istasyon"
+     },
+     {
+      "t": "mcq",
+      "q": "[[uçak]] — ma’nosi?",
+      "opts": [
+       "tug‘ilgan kun",
+       "samolyot",
+       "toza",
+       "iltimos"
+      ],
+      "a": "samolyot",
+      "why": "[[Uçakta yüz yolcu var.]] — Samolyotda yuz yo‘lovchi bor.",
+      "say": "uçak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "fotosurat",
+       "yostiq",
+       "shakar",
+       "qayerdan"
+      ],
+      "a": "qayerdan",
+      "why": "[[nereden]] — qayerdan.",
+      "say": "nereden"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "raqam",
+       "seshanba",
+       "bank",
+       "vokzal, stansiya"
+      ],
+      "a": "vokzal, stansiya",
+      "why": "[[istasyon]] — vokzal, stansiya.",
+      "say": "istasyon"
+     },
+     {
+      "t": "mcq",
+      "q": "[[cevap]] — ma’nosi?",
+      "opts": [
+       "javob",
+       "mashina",
+       "juda, ko‘p",
+       "teatr"
+      ],
+      "a": "javob",
+      "why": "[[Ali’den cevap var mı?]] — Alidan javob bormi?.",
+      "say": "cevap"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nereden]] — ma’nosi?",
+      "opts": [
+       "qayerdan",
+       "yanvar",
+       "qayerga",
+       "yostiq"
+      ],
+      "a": "qayerdan",
+      "why": "[[Bu haber nereden?]] — Bu xabar qayerdan?.",
+      "say": "nereden"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Havaalanındayım. Burada her ülkeden insan var!\nSolumdaki yolcu Türkiye’den, adı Deniz. Sağımdaki yolcu Paris’ten.\nÖnümde büyük bir aile var: anne, baba ve dört çocuk. Onlar Semerkant’tan.\nÇocuklardan biri bana çok yakın, elinde bir oyuncak uçak.\n— Uçak nereden, küçük?\n— Dedemden! Dedem pilot.\nTelefonumda iki mesaj var: biri annemden, biri Elif’ten. Uçağım saat üçte.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "O‘ng tomondagi yo‘lovchi qayerdan?",
+      "opts": [
+       "Turkiyadan",
+       "Izmirdan",
+       "Parijdan",
+       "Samarqanddan"
+      ],
+      "a": "Parijdan",
+      "why": "[[Sağımdaki yolcu Paris’ten.]]",
+      "sayA": "Sağımdaki yolcu Paris’ten."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘yinchoq samolyot kimdan?",
+      "opts": [
+       "onasidan",
+       "otasidan",
+       "bobosidan",
+       "Elifdan"
+      ],
+      "a": "bobosidan",
+      "why": "[[Dedemden! Dedem pilot.]]",
+      "sayA": "Dedemden! Dedem pilot."
+     },
+     {
+      "t": "mcq",
+      "q": "Xabarlar kimdan?",
+      "opts": [
+       "faqat Elifdan",
+       "otasidan va bobosidan",
+       "Denizdan",
+       "onasidan va Elifdan"
+      ],
+      "a": "onasidan va Elifdan",
+      "why": "[[biri annemden, biri Elif’ten]]",
+      "sayA": "biri annemden, biri Elif’ten"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Vokzalda",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: İyi günler, Ankara’dan tren kaçta burada?\nB: Ankara’dan saat dört buçukta. Yolcunuz kim?\nA: Yolcum teyzem. Yolda bir sorun var mı?\nB: Sorun yok, tren yolda.\nA: İstasyondan şehre taksi var mı?\nB: Var, kapının önünde. Şehir buradan uzak değil.\nA: Teşekkürler!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yolcum teyzem. Yolda bir sorun var mı?",
+       "Sorun yok, tren yolda.",
+       "İyi günler, Ankara’dan tren kaçta burada?",
+       "Var, kapının önünde. Şehir buradan uzak değil."
+      ],
+      "a": "İyi günler, Ankara’dan tren kaçta burada?",
+      "why": "[[İyi günler, Ankara’dan tren kaçta burada?]]",
+      "say": "İyi günler, Ankara’dan tren kaçta burada?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sorun yok, tren yolda.",
+       "Ankara’dan saat dört buçukta. Yolcunuz kim?",
+       "İyi günler, Ankara’dan tren kaçta burada?",
+       "Teşekkürler!"
+      ],
+      "a": "Ankara’dan saat dört buçukta. Yolcunuz kim?",
+      "why": "[[Ankara’dan saat dört buçukta. Yolcunuz kim?]]",
+      "say": "Ankara’dan saat dört buçukta. Yolcunuz kim?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ankara’dan saat dört buçukta. Yolcunuz kim?",
+       "Var, kapının önünde. Şehir buradan uzak değil.",
+       "Yolcum teyzem. Yolda bir sorun var mı?",
+       "İyi günler, Ankara’dan tren kaçta burada?"
+      ],
+      "a": "Yolcum teyzem. Yolda bir sorun var mı?",
+      "why": "[[Yolcum teyzem. Yolda bir sorun var mı?]]",
+      "say": "Yolcum teyzem. Yolda bir sorun var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Teşekkürler!",
+       "Ankara’dan saat dört buçukta. Yolcunuz kim?",
+       "Sorun yok, tren yolda.",
+       "İyi günler, Ankara’dan tren kaçta burada?"
+      ],
+      "a": "Sorun yok, tren yolda.",
+      "why": "[[Sorun yok, tren yolda.]]",
+      "say": "Sorun yok, tren yolda."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "İstasyondan şehre taksi var mı?",
+       "Sorun yok, tren yolda.",
+       "İyi günler, Ankara’dan tren kaçta burada?",
+       "Yolcum teyzem. Yolda bir sorun var mı?"
+      ],
+      "a": "İstasyondan şehre taksi var mı?",
+      "why": "[[İstasyondan şehre taksi var mı?]]",
+      "say": "İstasyondan şehre taksi var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Var, kapının önünde. Şehir buradan uzak değil.",
+       "Ankara’dan saat dört buçukta. Yolcunuz kim?",
+       "İyi günler, Ankara’dan tren kaçta burada?",
+       "Sorun yok, tren yolda."
+      ],
+      "a": "Var, kapının önünde. Şehir buradan uzak değil.",
+      "why": "[[Var, kapının önünde. Şehir buradan uzak değil.]]",
+      "say": "Var, kapının önünde. Şehir buradan uzak değil."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "İyi günler, Ankara’dan tren kaçta burada?",
+       "Yolcum teyzem. Yolda bir sorun var mı?",
+       "Var, kapının önünde. Şehir buradan uzak değil.",
+       "Teşekkürler!"
+      ],
+      "a": "Teşekkürler!",
+      "why": "[[Teşekkürler!]]",
+      "say": "Teşekkürler!"
+     },
+     {
+      "t": "mcq",
+      "q": "Poyezd soat nechada keladi?",
+      "opts": [
+       "14.00",
+       "4.30",
+       "5.30",
+       "4.00"
+      ],
+      "a": "4.30",
+      "why": "[[Ankara’dan saat dört buçukta.]]",
+      "say": "Ankara’dan saat dört buçukta. Yolcunuz kim?"
+     },
+     {
+      "t": "mcq",
+      "q": "Yo‘lovchi kim?",
+      "opts": [
+       "xolasi",
+       "buvisi",
+       "do‘sti",
+       "onasi"
+      ],
+      "a": "xolasi",
+      "why": "[[Yolcum teyzem.]]",
+      "say": "Yolcum teyzem. Yolda bir sorun var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Shahar vokzaldan uzoqmi?",
+      "opts": [
+       "juda uzoq",
+       "aytilmagan",
+       "bir soatlik yo‘l",
+       "uzoq emas"
+      ],
+      "a": "uzoq emas",
+      "why": "[[Şehir buradan uzak değil.]]",
+      "say": "Var, kapının önünde. Şehir buradan uzak değil."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu xat qayerdan? Ankaradan. Bu sovg‘a do‘stimdan. Uyim shahardan uzoq. Nega bu yerdasan?",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 11,
+    "min_words": 11,
+    "model": "Bu mektup nereden? Ankara’dan. Bu hediye arkadaşımdan. Evim şehirden uzak. Neden buradasın?",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 47,
+  "title": "Dersten sonra, sabahtan akşama kadar",
+  "focus": "Oldin, keyin, -dan beri, -dan -gacha deb vaqt aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Dersten sonra, sabahtan akşama kadar",
+    "min": 12,
+    "explain": "**-den talab qiladigan so‘zlar:**\n[[önce]] — oldin: [[dersten önce]] — darsdan oldin, [[yemekten önce]] — ovqatdan oldin\n[[sonra]] — keyin: [[dersten sonra]] — darsdan keyin, [[saat beşten sonra]] — soat beshdan keyin\n[[beri]] — beri: [[sabahtan beri]] — ertalabdan beri, [[pazartesiden beri]] — dushanbadan beri\n[[başka]] — boshqa: [[benden başka]] — mendan boshqa\n\n**Miqdor bilan -den kerak emas:**\n[[iki gün önce]] — ikki kun oldin, [[beş dakika sonra]] — besh daqiqadan keyin\nFarq: [[saat beşten sonra]] (beshdan keyin) — [[beş saat sonra]] (besh soatdan keyin).\n\n**-den … -e kadar** — -dan … -gacha:\n[[sabahtan akşama kadar]] — ertalabdan kechgacha\n[[dokuzdan beşe kadar]] — to‘qqizdan beshgacha\n[[pazartesiden cumaya kadar]] — dushanbadan jumagacha\n[[evden okula kadar]] — uydan maktabgacha\nSonlar: [[birden]], [[ikiden]], [[üçten]], [[dörtten]], [[beşten]], [[altıdan]], [[ondan]]\n\n**Ish vaqti:** [[açık]] — ochiq, [[kapalı]] — yopiq: [[Banka beşe kadar açık.]] [[Müze pazartesi günü kapalı.]]\n\n**Yolg‘iz:** [[önce]] — avval, [[sonra]] — keyin: [[Önce ders, sonra oyun.]] — Avval dars, keyin o‘yin.\n\n⚠️ [[açık]] — ochiq, och emas (och — [[aç]]). ⚠️ [[kahvaltı]] — nonushta (kahve + altı: qahvadan oldin).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Ders___ sonra evdeyim.]] (darsdan)",
+      "opts": [
+       "e",
+       "ten",
+       "te",
+       "den"
+      ],
+      "a": "ten",
+      "why": "s — jarangsiz: [[Dersten sonra evdeyim.]]",
+      "sayA": "Dersten sonra evdeyim."
+     },
+     {
+      "t": "mcq",
+      "q": "«Besh daqiqadan keyin»:",
+      "opts": [
+       "beş dakikaya sonra",
+       "beş dakikadan sonra kadar",
+       "beş dakika sonra",
+       "dakika beşten sonra"
+      ],
+      "a": "beş dakika sonra",
+      "why": "Miqdor bilan -den kerak emas."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Market dokuzdan ona ___ açık.]]",
+      "opts": [
+       "sonra",
+       "beri",
+       "kadar",
+       "önce"
+      ],
+      "a": "kadar",
+      "why": "-den … -e kadar: [[Market dokuzdan ona kadar açık.]]",
+      "sayA": "Market dokuzdan ona kadar açık."
+     },
+     {
+      "t": "mcq",
+      "q": "[[sabahtan beri]] — ma’nosi?",
+      "opts": [
+       "ertalabgacha",
+       "har ertalab",
+       "ertalabdan beri",
+       "ertalabdan oldin"
+      ],
+      "a": "ertalabdan beri",
+      "why": "[[beri]] — beri.",
+      "say": "sabahtan beri"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kapalı]] so‘zining qarama-qarshisi:",
+      "opts": [
+       "temiz",
+       "açık",
+       "geç",
+       "dolu"
+      ],
+      "a": "açık",
+      "why": "[[kapalı]] — yopiq, [[açık]] — ochiq.",
+      "say": "kapalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«Ovqatdan oldin»:",
+      "opts": [
+       "yemekten sonra",
+       "yemekte önce",
+       "yemeğe önce",
+       "yemekten önce"
+      ],
+      "a": "yemekten önce",
+      "why": "[[yemekten önce]]",
+      "sayA": "yemekten önce"
+     },
+     {
+      "t": "gap",
+      "q": "«Darsdan keyin»: dersten ___",
+      "a": "sonra",
+      "why": "[[dersten sonra]]",
+      "sayA": "dersten sonra"
+     },
+     {
+      "t": "gap",
+      "q": "«Ikki kun oldin»: iki gün ___",
+      "a": "önce|once",
+      "why": "[[iki gün önce]]",
+      "sayA": "iki gün önce"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "önce",
+      "pos": "",
+      "uz": "oldin, avval",
+      "ex": "Yemekten önce su faydalı. — Ovqatdan oldin suv foydali",
+      "pic": "⏮️"
+     },
+     {
+      "w": "sonra",
+      "pos": "",
+      "uz": "keyin",
+      "ex": "Beş dakika sonra oradayım. — Besh daqiqadan keyin u yerdaman",
+      "pic": "⏭️"
+     },
+     {
+      "w": "beri",
+      "pos": "",
+      "uz": "beri",
+      "ex": "Pazartesiden beri hastayım. — Dushanbadan beri kasalman",
+      "pic": "📆"
+     },
+     {
+      "w": "kahvaltı",
+      "pos": "",
+      "uz": "nonushta",
+      "ex": "Kahvaltı saat yedide. — Nonushta soat yettida",
+      "pic": "🍳"
+     },
+     {
+      "w": "yemek",
+      "pos": "",
+      "uz": "ovqat",
+      "ex": "Yemek hazır mı? — Ovqat tayyormi?",
+      "pic": "🍲"
+     },
+     {
+      "w": "mola",
+      "pos": "",
+      "uz": "tanaffus",
+      "ex": "Dersten sonra mola var. — Darsdan keyin tanaffus bor",
+      "pic": "☕"
+     },
+     {
+      "w": "açık",
+      "pos": "",
+      "uz": "ochiq",
+      "ex": "Eczane gece de açık. — Dorixona tunda ham ochiq",
+      "pic": "🔓"
+     },
+     {
+      "w": "kapalı",
+      "pos": "",
+      "uz": "yopiq",
+      "ex": "Banka pazar günü kapalı. — Bank yakshanba kuni yopiq",
+      "pic": "🔒"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[kahvaltı]] — ma’nosi?",
+      "opts": [
+       "likopcha, tarelka",
+       "daftar",
+       "opa",
+       "nonushta"
+      ],
+      "a": "nonushta",
+      "why": "[[Kahvaltı saat yedide.]] — Nonushta soat yettida.",
+      "say": "kahvaltı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sonra]] — ma’nosi?",
+      "opts": [
+       "qizil",
+       "bank",
+       "to‘qson",
+       "keyin"
+      ],
+      "a": "keyin",
+      "why": "[[Beş dakika sonra oradayım.]] — Besh daqiqadan keyin u yerdaman.",
+      "say": "sonra"
+     },
+     {
+      "t": "mcq",
+      "q": "[[beri]] — ma’nosi?",
+      "opts": [
+       "orasida",
+       "kishi",
+       "beri",
+       "may"
+      ],
+      "a": "beri",
+      "why": "[[Pazartesiden beri hastayım.]] — Dushanbadan beri kasalman.",
+      "say": "beri"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yemek]] — ma’nosi?",
+      "opts": [
+       "bog‘, hovli",
+       "ovqat",
+       "amaki",
+       "hafta"
+      ],
+      "a": "ovqat",
+      "why": "[[Yemek hazır mı?]] — Ovqat tayyormi?.",
+      "say": "yemek"
+     },
+     {
+      "t": "mcq",
+      "q": "«ochiq» turkchada qaysi?",
+      "opts": [
+       "açık",
+       "temmuz",
+       "şoför",
+       "merdiven"
+      ],
+      "a": "açık",
+      "why": "[[Eczane gece de açık.]] — Dorixona tunda ham ochiq.",
+      "sayA": "açık"
+     },
+     {
+      "t": "mcq",
+      "q": "«keyin» turkchada qaysi?",
+      "opts": [
+       "sonra",
+       "kırmızı",
+       "göz",
+       "orta"
+      ],
+      "a": "sonra",
+      "why": "[[Beş dakika sonra oradayım.]] — Besh daqiqadan keyin u yerdaman.",
+      "sayA": "sonra"
+     },
+     {
+      "t": "mcq",
+      "q": "[[açık]] — ma’nosi?",
+      "opts": [
+       "baland",
+       "juma",
+       "ochiq",
+       "birinchi"
+      ],
+      "a": "ochiq",
+      "why": "[[Eczane gece de açık.]] — Dorixona tunda ham ochiq.",
+      "say": "açık"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "til",
+       "shanba",
+       "chiroq",
+       "beri"
+      ],
+      "a": "beri",
+      "why": "[[beri]] — beri.",
+      "say": "beri"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "oldin, avval",
+       "soniya",
+       "amma",
+       "eski"
+      ],
+      "a": "oldin, avval",
+      "why": "[[önce]] — oldin, avval.",
+      "say": "önce"
+     },
+     {
+      "t": "mcq",
+      "q": "«oldin, avval» turkchada qaysi?",
+      "opts": [
+       "kutu",
+       "haber",
+       "önce",
+       "kapı"
+      ],
+      "a": "önce",
+      "why": "[[Yemekten önce su faydalı.]] — Ovqatdan oldin suv foydali.",
+      "sayA": "önce"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kapalı]] — ma’nosi?",
+      "opts": [
+       "yopiq",
+       "stakan",
+       "uy",
+       "turk"
+      ],
+      "a": "yopiq",
+      "why": "[[Banka pazar günü kapalı.]] — Bank yakshanba kuni yopiq.",
+      "say": "kapalı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mola]] — ma’nosi?",
+      "opts": [
+       "ertaga",
+       "tanaffus",
+       "stakan",
+       "qizil"
+      ],
+      "a": "tanaffus",
+      "why": "[[Dersten sonra mola var.]] — Darsdan keyin tanaffus bor.",
+      "say": "mola"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yigirma",
+       "orasida",
+       "o‘qituvchi",
+       "keyin"
+      ],
+      "a": "keyin",
+      "why": "[[sonra]] — keyin.",
+      "say": "sonra"
+     },
+     {
+      "t": "mcq",
+      "q": "«beri» turkchada qaysi?",
+      "opts": [
+       "beri",
+       "banyo",
+       "köy",
+       "davetiye"
+      ],
+      "a": "beri",
+      "why": "[[Pazartesiden beri hastayım.]] — Dushanbadan beri kasalman.",
+      "sayA": "beri"
+     },
+     {
+      "t": "mcq",
+      "q": "«tanaffus» turkchada qaysi?",
+      "opts": [
+       "mola",
+       "kitap",
+       "bilet",
+       "yakın"
+      ],
+      "a": "mola",
+      "why": "[[Dersten sonra mola var.]] — Darsdan keyin tanaffus bor.",
+      "sayA": "mola"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ovqat",
+       "ustida",
+       "oz, kam",
+       "oq"
+      ],
+      "a": "ovqat",
+      "why": "[[yemek]] — ovqat.",
+      "say": "yemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[önce]] — ma’nosi?",
+      "opts": [
+       "yil",
+       "yopiq",
+       "xarita",
+       "oldin, avval"
+      ],
+      "a": "oldin, avval",
+      "why": "[[Yemekten önce su faydalı.]] — Ovqatdan oldin suv foydali.",
+      "say": "önce"
+     },
+     {
+      "t": "mcq",
+      "q": "«yopiq» turkchada qaysi?",
+      "opts": [
+       "raf",
+       "elma",
+       "dakika",
+       "kapalı"
+      ],
+      "a": "kapalı",
+      "why": "[[Banka pazar günü kapalı.]] — Bank yakshanba kuni yopiq.",
+      "sayA": "kapalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«nonushta» turkchada qaysi?",
+      "opts": [
+       "banyo",
+       "kahvaltı",
+       "aile",
+       "çarşamba"
+      ],
+      "a": "kahvaltı",
+      "why": "[[Kahvaltı saat yedide.]] — Nonushta soat yettida.",
+      "sayA": "kahvaltı"
+     },
+     {
+      "t": "mcq",
+      "q": "«ovqat» turkchada qaysi?",
+      "opts": [
+       "resim",
+       "sıcak",
+       "ödev",
+       "yemek"
+      ],
+      "a": "yemek",
+      "why": "[[Yemek hazır mı?]] — Ovqat tayyormi?.",
+      "sayA": "yemek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Kapıdaki yazı:\nKütüphanemiz pazartesiden cumaya kadar sabah dokuzdan akşam yediye kadar açık.\nCumartesi günü ondan üçe kadar açık, pazar günü kapalı.\nÖğle molası on ikiden bire kadar.\nNodira saat on ikide kapının önünde. Kapı kapalı!\n— Bir saat sonra açık. Peki, önce yemek!\nKarşıda küçük bir lokanta var. Yemekten sonra kütüphane.\nNodira sabahtan beri aç; çorba ve ekmek ona çok lazım.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Shanba kuni kutubxona qachon ochiq?",
+      "opts": [
+       "yopiq",
+       "9 dan 7 gacha",
+       "10 dan 3 gacha",
+       "12 dan 1 gacha"
+      ],
+      "a": "10 dan 3 gacha",
+      "why": "[[Cumartesi günü ondan üçe kadar açık]]",
+      "sayA": "Cumartesi günü ondan üçe kadar açık"
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira kelganda nega eshik yopiq?",
+      "opts": [
+       "juda erta",
+       "yakshanba",
+       "juda kech",
+       "tushlik tanaffusi"
+      ],
+      "a": "tushlik tanaffusi",
+      "why": "[[Öğle molası on ikiden bire kadar.]]",
+      "sayA": "Öğle molası on ikiden bire kadar."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira avval qayerga boradi?",
+      "opts": [
+       "ovqatxonaga",
+       "maktabga",
+       "kutubxonaga",
+       "uyga"
+      ],
+      "a": "ovqatxonaga",
+      "why": "[[Peki, önce yemek!]]",
+      "sayA": "Peki, önce yemek!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ish vaqti",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: İyi günler, müze saat kaça kadar açık?\nB: Altıya kadar açık efendim.\nA: Pazar günü de açık mı?\nB: Evet, ama pazartesi günü kapalı.\nA: Öğleden sonra boş bilet var mı?\nB: Saat üçten sonra var.\nA: Çok güzel! Yemekten sonra oradayız.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çok güzel! Yemekten sonra oradayız.",
+       "İyi günler, müze saat kaça kadar açık?",
+       "Pazar günü de açık mı?",
+       "Öğleden sonra boş bilet var mı?"
+      ],
+      "a": "İyi günler, müze saat kaça kadar açık?",
+      "why": "[[İyi günler, müze saat kaça kadar açık?]]",
+      "say": "İyi günler, müze saat kaça kadar açık?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Altıya kadar açık efendim.",
+       "İyi günler, müze saat kaça kadar açık?",
+       "Öğleden sonra boş bilet var mı?",
+       "Pazar günü de açık mı?"
+      ],
+      "a": "Altıya kadar açık efendim.",
+      "why": "[[Altıya kadar açık efendim.]]",
+      "say": "Altıya kadar açık efendim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Altıya kadar açık efendim.",
+       "Evet, ama pazartesi günü kapalı.",
+       "Saat üçten sonra var.",
+       "Pazar günü de açık mı?"
+      ],
+      "a": "Pazar günü de açık mı?",
+      "why": "[[Pazar günü de açık mı?]]",
+      "say": "Pazar günü de açık mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öğleden sonra boş bilet var mı?",
+       "Evet, ama pazartesi günü kapalı.",
+       "Pazar günü de açık mı?",
+       "Altıya kadar açık efendim."
+      ],
+      "a": "Evet, ama pazartesi günü kapalı.",
+      "why": "[[Evet, ama pazartesi günü kapalı.]]",
+      "say": "Evet, ama pazartesi günü kapalı."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Saat üçten sonra var.",
+       "Pazar günü de açık mı?",
+       "Öğleden sonra boş bilet var mı?",
+       "Çok güzel! Yemekten sonra oradayız."
+      ],
+      "a": "Öğleden sonra boş bilet var mı?",
+      "why": "[[Öğleden sonra boş bilet var mı?]]",
+      "say": "Öğleden sonra boş bilet var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Saat üçten sonra var.",
+       "Evet, ama pazartesi günü kapalı.",
+       "Öğleden sonra boş bilet var mı?",
+       "Altıya kadar açık efendim."
+      ],
+      "a": "Saat üçten sonra var.",
+      "why": "[[Saat üçten sonra var.]]",
+      "say": "Saat üçten sonra var."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Pazar günü de açık mı?",
+       "Çok güzel! Yemekten sonra oradayız.",
+       "Öğleden sonra boş bilet var mı?",
+       "Evet, ama pazartesi günü kapalı."
+      ],
+      "a": "Çok güzel! Yemekten sonra oradayız.",
+      "why": "[[Çok güzel! Yemekten sonra oradayız.]]",
+      "say": "Çok güzel! Yemekten sonra oradayız."
+     },
+     {
+      "t": "mcq",
+      "q": "Muzey nechagacha ochiq?",
+      "opts": [
+       "3 gacha",
+       "7 gacha",
+       "6 gacha",
+       "5 gacha"
+      ],
+      "a": "6 gacha",
+      "why": "[[Altıya kadar açık efendim.]]",
+      "say": "Altıya kadar açık efendim."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi kuni yopiq?",
+      "opts": [
+       "hech qaysi",
+       "yakshanba",
+       "shanba",
+       "dushanba"
+      ],
+      "a": "dushanba",
+      "why": "[[Evet, ama pazartesi günü kapalı.]]",
+      "say": "Evet, ama pazartesi günü kapalı."
+     },
+     {
+      "t": "mcq",
+      "q": "Chiptalar qachon bor?",
+      "opts": [
+       "ertalab",
+       "soat uchdan keyin",
+       "soat oltidan keyin",
+       "soat uchgacha"
+      ],
+      "a": "soat uchdan keyin",
+      "why": "[[Saat üçten sonra var.]]",
+      "say": "Saat üçten sonra var."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Maktab yoki do‘kon ish vaqtini yozing: qachondan qachongacha ochiq, tanaffus, darsdan keyin (4 gap).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 14,
+    "min_words": 14,
+    "model": "Okul sekizden ikiye kadar açık. Mola saat onda. Dersten sonra basketbol var. Pazar günü okul kapalı.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 48,
+  "title": "Evden istasyona — safar va transport",
+  "focus": "-de, -e, -den ni farqlab, yo‘l haqida gapirasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Evden istasyona — safar va transport",
+    "min": 12,
+    "explain": "**Uch kelishik yonma-yon:**\n**-e** (qayerga?) [[eve]], [[okula]], [[parka]], [[Ankara’ya]]\n**-de** (qayerda?) [[evde]], [[okulda]], [[parkta]], [[Ankara’da]]\n**-den** (qayerdan?) [[evden]], [[okuldan]], [[parktan]], [[Ankara’dan]]\n\n**Yumshash faqat -e da:** [[sokağa]] — [[sokakta]] — [[sokaktan]]\n**Egalik (uning):** [[evine]] — [[evinde]] — [[evinden]]\n**Olmosh:** [[bana]] — [[bende]] — [[benden]]; [[ona]] — [[onda]] — [[ondan]]\n**Savol:** [[nereye]] — [[nerede]] — [[nereden]]; [[kime]] — [[kimde]] — [[kimden]]\n\n**Yo‘l:** [[Ankara’dan İzmir’e kaç saat?]] — Ankaradan Izmirga necha soat?\n[[Evden okula on dakika.]] [[Taşkent’ten İstanbul’a uçak var mı?]]\n[[İzmir’e bir bilet, lütfen.]] [[Gidiş dönüş mü?]] — Borish-kelishmi? [[Sadece gidiş.]] — Faqat borish.\n[[Kalkış saat kaçta?]] — Jo‘nash soat nechada? [[Kalkış yeri]] — jo‘nash joyi\n\n**Transport:** [[otobüs]], [[metro]], [[tren]], [[uçak]], [[gemi]], [[taksi]], [[bisiklet]]\n[[Otobüse binmek]] — avtobusga minmoq, [[otobüsten inmek]] — avtobusdan tushmoq (lug‘at shakli)\n\n⚠️ [[gidiş]] — borish, [[dönüş]] — qaytish. ⚠️ [[İyi yolculuklar!]] — Oq yo‘l!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Taşkent’ten İstanbul’___ uçak var.]] (Istanbulga)",
+      "opts": [
+       "a",
+       "ya",
+       "da",
+       "dan"
+      ],
+      "a": "a",
+      "why": "[[Taşkent’ten İstanbul’a uçak var.]]",
+      "sayA": "Taşkent’ten İstanbul’a uçak var."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Şimdi sokak___ çocuk yok.]] (ko‘chada)",
+      "opts": [
+       "a",
+       "ta",
+       "da",
+       "tan"
+      ],
+      "a": "ta",
+      "why": "k — jarangsiz: [[Şimdi sokakta çocuk yok.]]",
+      "sayA": "Şimdi sokakta çocuk yok."
+     },
+     {
+      "t": "mcq",
+      "q": "«Uning uyidan»:",
+      "opts": [
+       "onun eviden",
+       "onun evine",
+       "onun evinden",
+       "onun evden"
+      ],
+      "a": "onun evinden",
+      "why": "[[onun evinden]]",
+      "sayA": "onun evinden"
+     },
+     {
+      "t": "mcq",
+      "q": "[[İyi yolculuklar!]] — qachon aytiladi?",
+      "opts": [
+       "ovqatdan oldin",
+       "tongda uyg‘onganda",
+       "uyga mehmon kelganda",
+       "kimdir safarga ketayotganda"
+      ],
+      "a": "kimdir safarga ketayotganda",
+      "why": "«Oq yo‘l!» ma’nosida.",
+      "say": "İyi yolculuklar!"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Gidiş dönüş mü?]] — ma’nosi?",
+      "opts": [
+       "Qayerga borish?",
+       "Qachon qaytish?",
+       "Borish-kelishmi?",
+       "Faqat borishmi?"
+      ],
+      "a": "Borish-kelishmi?",
+      "why": "[[gidiş]] — borish, [[dönüş]] — qaytish.",
+      "say": "Gidiş dönüş mü?"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi qator to‘g‘ri?",
+      "opts": [
+       "nereye, nerede, nereden",
+       "nerede, nereye, kimde",
+       "nereya, nereda, neredan",
+       "nerye, nerde, nerten"
+      ],
+      "a": "nereye, nerede, nereden",
+      "why": "-ga, -da, -dan tartibida."
+     },
+     {
+      "t": "gap",
+      "q": "«Mendan» — turkcha yozing: ___",
+      "a": "benden",
+      "why": "[[benden]]",
+      "sayA": "benden"
+     },
+     {
+      "t": "gap",
+      "q": "«Izmirga bitta chipta» (apostrof bilan): ___ bir bilet",
+      "a": "İzmir’e|İzmir'e|İzmire|Izmir’e|Izmir'e|Izmire",
+      "why": "[[İzmir’e bir bilet]]",
+      "sayA": "İzmir’e bir bilet"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "otobüs",
+      "pos": "",
+      "uz": "avtobus",
+      "ex": "Otobüs durakta. — Avtobus bekatda",
+      "pic": "🚌"
+     },
+     {
+      "w": "metro",
+      "pos": "",
+      "uz": "metro",
+      "ex": "Metro bize çok yakın. — Metro bizga juda yaqin",
+      "pic": "🚇"
+     },
+     {
+      "w": "taksi",
+      "pos": "",
+      "uz": "taksi",
+      "ex": "Havaalanından taksi pahalı. — Aeroportdan taksi qimmat",
+      "pic": "🚕"
+     },
+     {
+      "w": "gemi",
+      "pos": "",
+      "uz": "kema",
+      "ex": "Gemide yüz elli kişi var. — Kemada yuz ellik kishi bor",
+      "pic": "🚢"
+     },
+     {
+      "w": "yolculuk",
+      "pos": "",
+      "uz": "sayohat, safar",
+      "ex": "Yolculuk dört saat. — Safar to‘rt soat",
+      "pic": "🧳"
+     },
+     {
+      "w": "gidiş",
+      "pos": "",
+      "uz": "borish",
+      "ex": "Gidiş bileti kaç lira? — Borish chiptasi necha lira?",
+      "pic": "➡️"
+     },
+     {
+      "w": "dönüş",
+      "pos": "",
+      "uz": "qaytish",
+      "ex": "Dönüş pazar günü. — Qaytish yakshanba kuni",
+      "pic": "↩️"
+     },
+     {
+      "w": "kalkış",
+      "pos": "",
+      "uz": "jo‘nash, uchish",
+      "ex": "Kalkış saat sekizde. — Jo‘nash soat sakkizda",
+      "pic": "🛫"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mushuk",
+       "borish",
+       "iltimos",
+       "hayvon"
+      ],
+      "a": "borish",
+      "why": "[[gidiş]] — borish.",
+      "say": "gidiş"
+     },
+     {
+      "t": "mcq",
+      "q": "«avtobus» turkchada qaysi?",
+      "opts": [
+       "pazartesi",
+       "otobüs",
+       "gün",
+       "yeşil"
+      ],
+      "a": "otobüs",
+      "why": "[[Otobüs durakta.]] — Avtobus bekatda.",
+      "sayA": "otobüs"
+     },
+     {
+      "t": "mcq",
+      "q": "«sayohat, safar» turkchada qaysi?",
+      "opts": [
+       "dördüncü",
+       "sandalye",
+       "yolculuk",
+       "sen"
+      ],
+      "a": "yolculuk",
+      "why": "[[Yolculuk dört saat.]] — Safar to‘rt soat.",
+      "sayA": "yolculuk"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kompyuter",
+       "velosiped",
+       "ming",
+       "sayohat, safar"
+      ],
+      "a": "sayohat, safar",
+      "why": "[[yolculuk]] — sayohat, safar.",
+      "say": "yolculuk"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaytish» turkchada qaysi?",
+      "opts": [
+       "görüşürüz",
+       "mühendis",
+       "dönüş",
+       "akşam"
+      ],
+      "a": "dönüş",
+      "why": "[[Dönüş pazar günü.]] — Qaytish yakshanba kuni.",
+      "sayA": "dönüş"
+     },
+     {
+      "t": "mcq",
+      "q": "«taksi» turkchada qaysi?",
+      "opts": [
+       "taksi",
+       "gözlük",
+       "göz",
+       "mektup"
+      ],
+      "a": "taksi",
+      "why": "[[Havaalanından taksi pahalı.]] — Aeroportdan taksi qimmat.",
+      "sayA": "taksi"
+     },
+     {
+      "t": "mcq",
+      "q": "«kema» turkchada qaysi?",
+      "opts": [
+       "nereye",
+       "iş",
+       "ilk",
+       "gemi"
+      ],
+      "a": "gemi",
+      "why": "[[Gemide yüz elli kişi var.]] — Kemada yuz ellik kishi bor.",
+      "sayA": "gemi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yolculuk]] — ma’nosi?",
+      "opts": [
+       "iltimos",
+       "sayohat, safar",
+       "javon, tokcha",
+       "yopiq"
+      ],
+      "a": "sayohat, safar",
+      "why": "[[Yolculuk dört saat.]] — Safar to‘rt soat.",
+      "say": "yolculuk"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gidiş]] — ma’nosi?",
+      "opts": [
+       "shakarsiz",
+       "eski",
+       "borish",
+       "tog‘a"
+      ],
+      "a": "borish",
+      "why": "[[Gidiş bileti kaç lira?]] — Borish chiptasi necha lira?.",
+      "say": "gidiş"
+     },
+     {
+      "t": "mcq",
+      "q": "[[taksi]] — ma’nosi?",
+      "opts": [
+       "ko‘zoynak",
+       "taksi",
+       "choy",
+       "son (raqam)"
+      ],
+      "a": "taksi",
+      "why": "[[Havaalanından taksi pahalı.]] — Aeroportdan taksi qimmat.",
+      "say": "taksi"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "teatr",
+       "juma",
+       "likopcha, tarelka",
+       "kema"
+      ],
+      "a": "kema",
+      "why": "[[gemi]] — kema.",
+      "say": "gemi"
+     },
+     {
+      "t": "mcq",
+      "q": "«borish» turkchada qaysi?",
+      "opts": [
+       "öğle",
+       "gidiş",
+       "nereye",
+       "kız"
+      ],
+      "a": "gidiş",
+      "why": "[[Gidiş bileti kaç lira?]] — Borish chiptasi necha lira?.",
+      "sayA": "gidiş"
+     },
+     {
+      "t": "mcq",
+      "q": "[[metro]] — ma’nosi?",
+      "opts": [
+       "baxtli, xursand",
+       "emas",
+       "metro",
+       "rang"
+      ],
+      "a": "metro",
+      "why": "[[Metro bize çok yakın.]] — Metro bizga juda yaqin.",
+      "say": "metro"
+     },
+     {
+      "t": "mcq",
+      "q": "«metro» turkchada qaysi?",
+      "opts": [
+       "çiçek",
+       "metro",
+       "sarı",
+       "tiyatro"
+      ],
+      "a": "metro",
+      "why": "[[Metro bize çok yakın.]] — Metro bizga juda yaqin.",
+      "sayA": "metro"
+     },
+     {
+      "t": "mcq",
+      "q": "[[dönüş]] — ma’nosi?",
+      "opts": [
+       "ustida",
+       "mamlakat",
+       "borish",
+       "qaytish"
+      ],
+      "a": "qaytish",
+      "why": "[[Dönüş pazar günü.]] — Qaytish yakshanba kuni.",
+      "say": "dönüş"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gemi]] — ma’nosi?",
+      "opts": [
+       "kema",
+       "nevara",
+       "kech",
+       "qayerdan"
+      ],
+      "a": "kema",
+      "why": "[[Gemide yüz elli kişi var.]] — Kemada yuz ellik kishi bor.",
+      "say": "gemi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[otobüs]] — ma’nosi?",
+      "opts": [
+       "sayohat, safar",
+       "avtobus",
+       "lift",
+       "zinapoya"
+      ],
+      "a": "avtobus",
+      "why": "[[Otobüs durakta.]] — Avtobus bekatda.",
+      "say": "otobüs"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qayerlik",
+       "oshxona",
+       "oyoq",
+       "avtobus"
+      ],
+      "a": "avtobus",
+      "why": "[[otobüs]] — avtobus.",
+      "say": "otobüs"
+     },
+     {
+      "t": "mcq",
+      "q": "«jo‘nash, uchish» turkchada qaysi?",
+      "opts": [
+       "kalkış",
+       "tuz",
+       "şimdi",
+       "kat"
+      ],
+      "a": "kalkış",
+      "why": "[[Kalkış saat sekizde.]] — Jo‘nash soat sakkizda.",
+      "sayA": "kalkış"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kalkış]] — ma’nosi?",
+      "opts": [
+       "jo‘nash, uchish",
+       "o‘qituvchi",
+       "it",
+       "sumka"
+      ],
+      "a": "jo‘nash, uchish",
+      "why": "[[Kalkış saat sekizde.]] — Jo‘nash soat sakkizda.",
+      "say": "kalkış"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Cuma günü Taşkent’ten İstanbul’a yolculuk var!\nKalkış sabah yedide, uçak yaklaşık beş saat havada.\nHavaalanından otele metro var, taksi çok pahalı.\nOtelimiz denize yakın. Otelden denize beş dakika.\nCumartesi günü gemi günü: sabahtan akşama kadar denizdeyiz.\nDönüş ne zaman? Salı günü, saat on bir buçukta.\nValizim hazır, pasaportum çantamda. Bana iyi yolculuklar!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Uchish soat nechada?",
+      "opts": [
+       "9 da",
+       "5 da",
+       "7 da",
+       "11.30 da"
+      ],
+      "a": "7 da",
+      "why": "[[Kalkış sabah yedide]]",
+      "sayA": "Kalkış sabah yedide"
+     },
+     {
+      "t": "mcq",
+      "q": "Aeroportdan mehmonxonaga nima arzonroq?",
+      "opts": [
+       "kema",
+       "avtobus",
+       "taksi",
+       "metro"
+      ],
+      "a": "metro",
+      "why": "[[Havaalanından otele metro var, taksi çok pahalı.]]",
+      "sayA": "Havaalanından otele metro var, taksi çok pahalı."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaytish qaysi kuni?",
+      "opts": [
+       "seshanba",
+       "juma",
+       "yakshanba",
+       "shanba"
+      ],
+      "a": "seshanba",
+      "why": "[[Salı günü, saat on bir buçukta.]]",
+      "sayA": "Salı günü, saat on bir buçukta."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Chipta kassasida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: İyi günler, İzmir’e bir bilet, lütfen.\nB: Gidiş dönüş mü?\nA: Evet. Gidiş cuma günü, dönüş pazar günü.\nB: Cuma günü kalkış saat dokuzda.\nA: Yolculuk kaç saat?\nB: Buradan İzmir’e altı saat. Dört yüz lira.\nA: Peki, istasyona metro var mı?\nB: Var, durak karşıda. İyi yolculuklar!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki, istasyona metro var mı?",
+       "Evet. Gidiş cuma günü, dönüş pazar günü.",
+       "Cuma günü kalkış saat dokuzda.",
+       "İyi günler, İzmir’e bir bilet, lütfen."
+      ],
+      "a": "İyi günler, İzmir’e bir bilet, lütfen.",
+      "why": "[[İyi günler, İzmir’e bir bilet, lütfen.]]",
+      "say": "İyi günler, İzmir’e bir bilet, lütfen."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet. Gidiş cuma günü, dönüş pazar günü.",
+       "İyi günler, İzmir’e bir bilet, lütfen.",
+       "Gidiş dönüş mü?",
+       "Cuma günü kalkış saat dokuzda."
+      ],
+      "a": "Gidiş dönüş mü?",
+      "why": "[[Gidiş dönüş mü?]]",
+      "say": "Gidiş dönüş mü?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yolculuk kaç saat?",
+       "İyi günler, İzmir’e bir bilet, lütfen.",
+       "Evet. Gidiş cuma günü, dönüş pazar günü.",
+       "Peki, istasyona metro var mı?"
+      ],
+      "a": "Evet. Gidiş cuma günü, dönüş pazar günü.",
+      "why": "[[Evet. Gidiş cuma günü, dönüş pazar günü.]]",
+      "say": "Evet. Gidiş cuma günü, dönüş pazar günü."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Cuma günü kalkış saat dokuzda.",
+       "İyi günler, İzmir’e bir bilet, lütfen.",
+       "Evet. Gidiş cuma günü, dönüş pazar günü.",
+       "Yolculuk kaç saat?"
+      ],
+      "a": "Cuma günü kalkış saat dokuzda.",
+      "why": "[[Cuma günü kalkış saat dokuzda.]]",
+      "say": "Cuma günü kalkış saat dokuzda."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Cuma günü kalkış saat dokuzda.",
+       "Yolculuk kaç saat?",
+       "Gidiş dönüş mü?",
+       "Buradan İzmir’e altı saat. Dört yüz lira."
+      ],
+      "a": "Yolculuk kaç saat?",
+      "why": "[[Yolculuk kaç saat?]]",
+      "say": "Yolculuk kaç saat?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Var, durak karşıda. İyi yolculuklar!",
+       "İyi günler, İzmir’e bir bilet, lütfen.",
+       "Cuma günü kalkış saat dokuzda.",
+       "Buradan İzmir’e altı saat. Dört yüz lira."
+      ],
+      "a": "Buradan İzmir’e altı saat. Dört yüz lira.",
+      "why": "[[Buradan İzmir’e altı saat. Dört yüz lira.]]",
+      "say": "Buradan İzmir’e altı saat. Dört yüz lira."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Buradan İzmir’e altı saat. Dört yüz lira.",
+       "Var, durak karşıda. İyi yolculuklar!",
+       "Cuma günü kalkış saat dokuzda.",
+       "Peki, istasyona metro var mı?"
+      ],
+      "a": "Peki, istasyona metro var mı?",
+      "why": "[[Peki, istasyona metro var mı?]]",
+      "say": "Peki, istasyona metro var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet. Gidiş cuma günü, dönüş pazar günü.",
+       "Var, durak karşıda. İyi yolculuklar!",
+       "Cuma günü kalkış saat dokuzda.",
+       "Buradan İzmir’e altı saat. Dört yüz lira."
+      ],
+      "a": "Var, durak karşıda. İyi yolculuklar!",
+      "why": "[[Var, durak karşıda. İyi yolculuklar!]]",
+      "say": "Var, durak karşıda. İyi yolculuklar!"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaytish qachon?",
+      "opts": [
+       "juma",
+       "yakshanba",
+       "shanba",
+       "dushanba"
+      ],
+      "a": "yakshanba",
+      "why": "[[Gidiş cuma günü, dönüş pazar günü.]]",
+      "say": "Evet. Gidiş cuma günü, dönüş pazar günü."
+     },
+     {
+      "t": "mcq",
+      "q": "Yo‘l necha soat?",
+      "opts": [
+       "6",
+       "4",
+       "9",
+       "5"
+      ],
+      "a": "6",
+      "why": "[[Buradan İzmir’e altı saat. Dört yüz lira.]]",
+      "say": "Buradan İzmir’e altı saat. Dört yüz lira."
+     },
+     {
+      "t": "mcq",
+      "q": "Bekat qayerda?",
+      "opts": [
+       "uzoqda",
+       "orqada",
+       "ro‘parada",
+       "vokzal ichida"
+      ],
+      "a": "ro‘parada",
+      "why": "[[Var, durak karşıda.]]",
+      "say": "Var, durak karşıda. İyi yolculuklar!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Safar haqida yozing: qayerdan qayerga, necha soat, jo‘nash qachon, qaytish qachon (4 gap).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 11,
+    "min_words": 11,
+    "model": "Taşkent’ten İstanbul’a uçak var. Yolculuk beş saat. Kalkış sabah yedide. Dönüş pazar günü.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 49,
+  "title": "7-hafta takrori",
+  "focus": "-e, -den, -de, kadar, sonra va sayohat so‘zlarini mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 7-hafta takrori",
+    "min": 12,
+    "explain": "**-e / -a (qayerga):** [[eve]], [[okula]], [[arabaya]], [[mutfağa]], [[şehre]], [[Ali’ye]]\n**-den / -dan / -ten / -tan (qayerdan):** [[evden]], [[okuldan]], [[işten]], [[parktan]], [[Murat’tan]]\n**-de / -da / -te / -ta (qayerda):** [[evde]], [[okulda]], [[işte]], [[parkta]]\n\n**Olmoshlar:** [[bana]], [[sana]], [[ona]], [[bize]], [[size]], [[onlara]]\n[[benden]], [[senden]], [[ondan]], [[bizden]], [[sizden]], [[onlardan]]\n**Egalik:** [[evime]], [[evine]], [[evinden]] (3-shaxsda **n**)\n\n**-e bilan:** [[yakın]], [[kadar]], [[göre]], [[hazır]], [[faydalı]], [[zararlı]], [[meraklı]]\n**-den bilan:** [[önce]], [[sonra]], [[beri]], [[uzak]]\n**-dan … -gacha:** [[sabahtan akşama kadar]], [[dokuzdan beşe kadar]]\n**Miqdor:** [[iki gün önce]], [[beş dakika sonra]]\n**Kerak:** [[Eve gitmek lazım.]] [[Bana bilet lazım.]]\n\n**Aldamchi so‘zlar:** [[hazır]] — tayyor, [[misafir]] — mehmon, [[ona]] — unga, [[neden]] — nega, [[açık]] — ochiq.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Ev ___ çok yakın.]] (daraxtga)",
+      "opts": [
+       "ağaçe",
+       "ağaça",
+       "ağaca",
+       "ağaçta"
+      ],
+      "a": "ağaca",
+      "why": "ç → c: [[Ev ağaca çok yakın.]]",
+      "sayA": "Ev ağaca çok yakın."
+     },
+     {
+      "t": "mcq",
+      "q": "«Uning onasiga»:",
+      "opts": [
+       "onun annesiye",
+       "onun annesine",
+       "onun annene",
+       "onun anneye"
+      ],
+      "a": "onun annesine",
+      "why": "3-shaxsda n: [[onun annesine]].",
+      "sayA": "onun annesine"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Cuma___ sonra tatil var.]] (jumadan)",
+      "opts": [
+       "tan",
+       "da",
+       "ya",
+       "dan"
+      ],
+      "a": "dan",
+      "why": "[[Cumadan sonra tatil var.]]",
+      "sayA": "Cumadan sonra tatil var."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bana göre film güzel.]] — ma’nosi?",
+      "opts": [
+       "Menga yaxshi film kerak.",
+       "Film menga qarab turibdi.",
+       "Menimcha, film yaxshi.",
+       "Film men haqimda."
+      ],
+      "a": "Menimcha, film yaxshi.",
+      "why": "[[bana göre]] — menimcha.",
+      "say": "Bana göre film güzel."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ertalabdan kechgacha»:",
+      "opts": [
+       "sabahtan akşama kadar",
+       "sabahta akşama kadar",
+       "sabahtan akşamdan kadar",
+       "sabaha akşamdan kadar"
+      ],
+      "a": "sabahtan akşama kadar",
+      "why": "-den … -e kadar."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap xato?",
+      "opts": [
+       "Bu mesaj bana.",
+       "Bu mesaj benden.",
+       "Bu mesaj bende.",
+       "Bu mesaj bene."
+      ],
+      "a": "Bu mesaj bene.",
+      "why": "To‘g‘risi: [[Bu mesaj bana.]]",
+      "sayA": "Bu mesaj bana."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ev bu ___ uzak.]] (ko‘chadan)",
+      "opts": [
+       "sokağdan",
+       "sokakten",
+       "sokaktan",
+       "sokakdan"
+      ],
+      "a": "sokaktan",
+      "why": "Yumshash yo‘q, k — jarangsiz: [[Ev bu sokaktan uzak.]]",
+      "sayA": "Ev bu sokaktan uzak."
+     },
+     {
+      "t": "gap",
+      "q": "«Imtihonga tayyorman»: Sınava ___.",
+      "a": "hazırım|hazirim",
+      "why": "[[Sınava hazırım.]]",
+      "sayA": "Sınava hazırım."
+     },
+     {
+      "t": "gap",
+      "q": "«Ovqatdan keyin»: ___ sonra",
+      "a": "yemekten",
+      "why": "[[yemekten sonra]]",
+      "sayA": "yemekten sonra"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "metro",
+      "pos": "",
+      "uz": "metro",
+      "ex": "Metro bize çok yakın. — Metro bizga juda yaqin",
+      "pic": "🚇"
+     },
+     {
+      "w": "meraklı",
+      "pos": "",
+      "uz": "qiziquvchan",
+      "ex": "Deniz tarihe meraklı. — Deniz tarixga qiziqadi",
+      "pic": "🔍"
+     },
+     {
+      "w": "beri",
+      "pos": "",
+      "uz": "beri",
+      "ex": "Pazartesiden beri hastayım. — Dushanbadan beri kasalman",
+      "pic": "📆"
+     },
+     {
+      "w": "faydalı",
+      "pos": "",
+      "uz": "foydali",
+      "ex": "Elma herkese faydalı. — Olma hammaga foydali",
+      "pic": "🍏"
+     },
+     {
+      "w": "müze",
+      "pos": "",
+      "uz": "muzey",
+      "ex": "Müzeye giriş ucuz. — Muzeyga kirish arzon",
+      "pic": "🏛️"
+     },
+     {
+      "w": "kapalı",
+      "pos": "",
+      "uz": "yopiq",
+      "ex": "Banka pazar günü kapalı. — Bank yakshanba kuni yopiq",
+      "pic": "🔒"
+     },
+     {
+      "w": "misafir",
+      "pos": "",
+      "uz": "mehmon",
+      "ex": "Misafire çay lazım. — Mehmonga choy kerak",
+      "pic": "🙋"
+     },
+     {
+      "w": "uçak",
+      "pos": "",
+      "uz": "samolyot",
+      "ex": "Uçakta yüz yolcu var. — Samolyotda yuz yo‘lovchi bor",
+      "pic": "✈️"
+     },
+     {
+      "w": "gidiş",
+      "pos": "",
+      "uz": "borish",
+      "ex": "Gidiş bileti kaç lira? — Borish chiptasi necha lira?",
+      "pic": "➡️"
+     },
+     {
+      "w": "yakın",
+      "pos": "",
+      "uz": "yaqin",
+      "ex": "Durak eve çok yakın. — Bekat uyga juda yaqin",
+      "pic": "📍"
+     },
+     {
+      "w": "göre",
+      "pos": "",
+      "uz": "-ga ko‘ra",
+      "ex": "Bana göre bu film güzel. — Menimcha, bu film yaxshi",
+      "pic": "💭"
+     },
+     {
+      "w": "otobüs",
+      "pos": "",
+      "uz": "avtobus",
+      "ex": "Otobüs durakta. — Avtobus bekatda",
+      "pic": "🚌"
+     },
+     {
+      "w": "dönüş",
+      "pos": "",
+      "uz": "qaytish",
+      "ex": "Dönüş pazar günü. — Qaytish yakshanba kuni",
+      "pic": "↩️"
+     },
+     {
+      "w": "gemi",
+      "pos": "",
+      "uz": "kema",
+      "ex": "Gemide yüz elli kişi var. — Kemada yuz ellik kishi bor",
+      "pic": "🚢"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[göre]] — ma’nosi?",
+      "opts": [
+       "yo‘q (inkor javob)",
+       "baxtli, xursand",
+       "rangli",
+       "-ga ko‘ra"
+      ],
+      "a": "-ga ko‘ra",
+      "why": "[[Bana göre bu film güzel.]] — Menimcha, bu film yaxshi.",
+      "say": "göre"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "avtobus",
+       "sut",
+       "xabar, yangilik",
+       "yopiq"
+      ],
+      "a": "avtobus",
+      "why": "[[otobüs]] — avtobus.",
+      "say": "otobüs"
+     },
+     {
+      "t": "mcq",
+      "q": "[[uçak]] — ma’nosi?",
+      "opts": [
+       "samolyot",
+       "hafta",
+       "bino",
+       "limon"
+      ],
+      "a": "samolyot",
+      "why": "[[Uçakta yüz yolcu var.]] — Samolyotda yuz yo‘lovchi bor.",
+      "say": "uçak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kapalı]] — ma’nosi?",
+      "opts": [
+       "roppa-rosa, to‘liq",
+       "shakarsiz",
+       "gul",
+       "yopiq"
+      ],
+      "a": "yopiq",
+      "why": "[[Banka pazar günü kapalı.]] — Bank yakshanba kuni yopiq.",
+      "say": "kapalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«metro» turkchada qaysi?",
+      "opts": [
+       "metro",
+       "davetiye",
+       "dil",
+       "yarın"
+      ],
+      "a": "metro",
+      "why": "[[Metro bize çok yakın.]] — Metro bizga juda yaqin.",
+      "sayA": "metro"
+     },
+     {
+      "t": "mcq",
+      "q": "«qiziquvchan» turkchada qaysi?",
+      "opts": [
+       "anahtar",
+       "meraklı",
+       "gitmek",
+       "ad"
+      ],
+      "a": "meraklı",
+      "why": "[[Deniz tarihe meraklı.]] — Deniz tarixga qiziqadi.",
+      "sayA": "meraklı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[beri]] — ma’nosi?",
+      "opts": [
+       "parda",
+       "beri",
+       "eshik",
+       "ofis"
+      ],
+      "a": "beri",
+      "why": "[[Pazartesiden beri hastayım.]] — Dushanbadan beri kasalman.",
+      "say": "beri"
+     },
+     {
+      "t": "mcq",
+      "q": "«borish» turkchada qaysi?",
+      "opts": [
+       "dakika",
+       "gidiş",
+       "dördüncü",
+       "arkadaş"
+      ],
+      "a": "gidiş",
+      "why": "[[Gidiş bileti kaç lira?]] — Borish chiptasi necha lira?.",
+      "sayA": "gidiş"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gidiş]] — ma’nosi?",
+      "opts": [
+       "borish",
+       "tug‘ilgan kun",
+       "taksi",
+       "muammo"
+      ],
+      "a": "borish",
+      "why": "[[Gidiş bileti kaç lira?]] — Borish chiptasi necha lira?.",
+      "say": "gidiş"
+     },
+     {
+      "t": "mcq",
+      "q": "[[misafir]] — ma’nosi?",
+      "opts": [
+       "chorak",
+       "mehmon",
+       "oldida",
+       "opa"
+      ],
+      "a": "mehmon",
+      "why": "[[Misafire çay lazım.]] — Mehmonga choy kerak.",
+      "say": "misafir"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qaytish",
+       "tortma",
+       "gilam",
+       "kimning, kimniki"
+      ],
+      "a": "qaytish",
+      "why": "[[dönüş]] — qaytish.",
+      "say": "dönüş"
+     },
+     {
+      "t": "mcq",
+      "q": "«yopiq» turkchada qaysi?",
+      "opts": [
+       "cep",
+       "merhaba",
+       "saniye",
+       "kapalı"
+      ],
+      "a": "kapalı",
+      "why": "[[Banka pazar günü kapalı.]] — Bank yakshanba kuni yopiq.",
+      "sayA": "kapalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«muzey» turkchada qaysi?",
+      "opts": [
+       "baba",
+       "müze",
+       "doğum günü",
+       "yeşil"
+      ],
+      "a": "müze",
+      "why": "[[Müzeye giriş ucuz.]] — Muzeyga kirish arzon.",
+      "sayA": "müze"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gemi]] — ma’nosi?",
+      "opts": [
+       "yigirma",
+       "hamma",
+       "kema",
+       "yakshanba; bozor"
+      ],
+      "a": "kema",
+      "why": "[[Gemide yüz elli kişi var.]] — Kemada yuz ellik kishi bor.",
+      "say": "gemi"
+     },
+     {
+      "t": "mcq",
+      "q": "«mehmon» turkchada qaysi?",
+      "opts": [
+       "ışık",
+       "yaşlı",
+       "misafir",
+       "saniye"
+      ],
+      "a": "misafir",
+      "why": "[[Misafire çay lazım.]] — Mehmonga choy kerak.",
+      "sayA": "misafir"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaytish» turkchada qaysi?",
+      "opts": [
+       "içinde",
+       "nereden",
+       "dönüş",
+       "sandalye"
+      ],
+      "a": "dönüş",
+      "why": "[[Dönüş pazar günü.]] — Qaytish yakshanba kuni.",
+      "sayA": "dönüş"
+     },
+     {
+      "t": "mcq",
+      "q": "«beri» turkchada qaysi?",
+      "opts": [
+       "beri",
+       "kuş",
+       "bizim",
+       "şoför"
+      ],
+      "a": "beri",
+      "why": "[[Pazartesiden beri hastayım.]] — Dushanbadan beri kasalman.",
+      "sayA": "beri"
+     },
+     {
+      "t": "mcq",
+      "q": "«avtobus» turkchada qaysi?",
+      "opts": [
+       "otobüs",
+       "teşekkür ederim",
+       "sinema",
+       "ayna"
+      ],
+      "a": "otobüs",
+      "why": "[[Otobüs durakta.]] — Avtobus bekatda.",
+      "sayA": "otobüs"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yakın]] — ma’nosi?",
+      "opts": [
+       "yaqin",
+       "soch",
+       "maktab",
+       "tog‘a"
+      ],
+      "a": "yaqin",
+      "why": "[[Durak eve çok yakın.]] — Bekat uyga juda yaqin.",
+      "say": "yakın"
+     },
+     {
+      "t": "mcq",
+      "q": "[[otobüs]] — ma’nosi?",
+      "opts": [
+       "tog‘a",
+       "ota",
+       "yashil",
+       "avtobus"
+      ],
+      "a": "avtobus",
+      "why": "[[Otobüs durakta.]] — Avtobus bekatda.",
+      "say": "otobüs"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "fabrika, zavod",
+       "samolyot",
+       "qizil",
+       "mehmon"
+      ],
+      "a": "mehmon",
+      "why": "[[misafir]] — mehmon.",
+      "say": "misafir"
+     },
+     {
+      "t": "mcq",
+      "q": "[[müze]] — ma’nosi?",
+      "opts": [
+       "muzey",
+       "ichida",
+       "bino",
+       "oyoq"
+      ],
+      "a": "muzey",
+      "why": "[[Müzeye giriş ucuz.]] — Muzeyga kirish arzon.",
+      "say": "müze"
+     },
+     {
+      "t": "mcq",
+      "q": "[[meraklı]] — ma’nosi?",
+      "opts": [
+       "qiziquvchan",
+       "yonida",
+       "-ga ko‘ra",
+       "ro‘parasida"
+      ],
+      "a": "qiziquvchan",
+      "why": "[[Deniz tarihe meraklı.]] — Deniz tarixga qiziqadi.",
+      "say": "meraklı"
+     },
+     {
+      "t": "mcq",
+      "q": "«yaqin» turkchada qaysi?",
+      "opts": [
+       "içeride",
+       "yakın",
+       "sağ",
+       "evet"
+      ],
+      "a": "yakın",
+      "why": "[[Durak eve çok yakın.]] — Bekat uyga juda yaqin.",
+      "sayA": "yakın"
+     },
+     {
+      "t": "mcq",
+      "q": "«foydali» turkchada qaysi?",
+      "opts": [
+       "kişi",
+       "oyuncak",
+       "faydalı",
+       "park"
+      ],
+      "a": "faydalı",
+      "why": "[[Elma herkese faydalı.]] — Olma hammaga foydali.",
+      "sayA": "faydalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«samolyot» turkchada qaysi?",
+      "opts": [
+       "uçak",
+       "açık",
+       "şoför",
+       "geç"
+      ],
+      "a": "uçak",
+      "why": "[[Uçakta yüz yolcu var.]] — Samolyotda yuz yo‘lovchi bor.",
+      "sayA": "uçak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tush payti",
+       "gilam",
+       "yopiq",
+       "xayrli tong"
+      ],
+      "a": "yopiq",
+      "why": "[[kapalı]] — yopiq.",
+      "say": "kapalı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[dönüş]] — ma’nosi?",
+      "opts": [
+       "chorak",
+       "qaytish",
+       "metro",
+       "muzlatkich"
+      ],
+      "a": "qaytish",
+      "why": "[[Dönüş pazar günü.]] — Qaytish yakshanba kuni.",
+      "say": "dönüş"
+     },
+     {
+      "t": "mcq",
+      "q": "«kema» turkchada qaysi?",
+      "opts": [
+       "gemi",
+       "sonra",
+       "isim",
+       "herkes"
+      ],
+      "a": "gemi",
+      "why": "[[Gemide yüz elli kişi var.]] — Kemada yuz ellik kishi bor.",
+      "sayA": "gemi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[metro]] — ma’nosi?",
+      "opts": [
+       "qo‘shni",
+       "tog‘",
+       "soyabon",
+       "metro"
+      ],
+      "a": "metro",
+      "why": "[[Metro bize çok yakın.]] — Metro bizga juda yaqin.",
+      "say": "metro"
+     },
+     {
+      "t": "mcq",
+      "q": "[[faydalı]] — ma’nosi?",
+      "opts": [
+       "qayerdan",
+       "foydali",
+       "chiroyli, yaxshi",
+       "xayrli tong"
+      ],
+      "a": "foydali",
+      "why": "[[Elma herkese faydalı.]] — Olma hammaga foydali.",
+      "say": "faydalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«-ga ko‘ra» turkchada qaysi?",
+      "opts": [
+       "kitap",
+       "hayvan",
+       "göre",
+       "postane"
+      ],
+      "a": "göre",
+      "why": "[[Bana göre bu film güzel.]] — Menimcha, bu film yaxshi.",
+      "sayA": "göre"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Merhaba, ben Ayşe. Evim şehirden uzakta, küçük bir köyde.\nKöyden şehre otobüs var: sabah altıdan akşam dokuza kadar.\nEvden durağa beş dakika, duraktan okula kırk dakika.\nOkuldan sonra kütüphaneye, sonra büyükanneme gitmek güzel.\nBüyükannemin evi okula çok yakın. Onun evinden okula iki dakika!\nBana göre onun çorbası harika. Çorbadan sonra çay ve şeker de var.\nBugün büyükanneme bir hediyem var: ablamdan bir mektup.\nAblam pazartesiden beri Ankara’da, üniversitede.\nMektup kısa: «Herkese selam! Cuma günü sizdeyim!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Avtobus nechagacha yuradi?",
+      "opts": [
+       "kechki 9 gacha",
+       "tungi 12 gacha",
+       "kechki 6 gacha",
+       "kechki 7 gacha"
+      ],
+      "a": "kechki 9 gacha",
+      "why": "[[sabah altıdan akşam dokuza kadar]]",
+      "sayA": "sabah altıdan akşam dokuza kadar"
+     },
+     {
+      "t": "mcq",
+      "q": "Buvisining uyi qayerda?",
+      "opts": [
+       "bekatga uzoq",
+       "maktabga yaqin",
+       "qishloqda",
+       "Ankarada"
+      ],
+      "a": "maktabga yaqin",
+      "why": "[[Büyükannemin evi okula çok yakın.]]",
+      "sayA": "Büyükannemin evi okula çok yakın."
+     },
+     {
+      "t": "mcq",
+      "q": "Xat kimdan?",
+      "opts": [
+       "onasidan",
+       "opasidan",
+       "o‘qituvchidan",
+       "buvisidan"
+      ],
+      "a": "opasidan",
+      "why": "[[ablamdan bir mektup]]",
+      "sayA": "ablamdan bir mektup"
+     },
+     {
+      "t": "mcq",
+      "q": "Opasi qachondan beri Ankarada?",
+      "opts": [
+       "bir yildan",
+       "kechadan",
+       "jumadan",
+       "dushanbadan"
+      ],
+      "a": "dushanbadan",
+      "why": "[[Ablam pazartesiden beri Ankara’da]]",
+      "sayA": "Ablam pazartesiden beri Ankara’da"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Safar oldidan",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Emre, valizin hazır mı?\nB: Evet, hazır. Pasaportum da cebimde.\nA: Evden havaalanına kaç dakika?\nB: Kırk dakika. Taksi pahalı ama metro ucuz.\nA: Kalkış kaçta?\nB: Saat ikide. Ama on ikiye kadar oraya gitmek lazım.\nA: Bu çanta kime?\nB: Amcama. İçinde annemden hediyeler var.\nA: Amcana bizden selam! İyi yolculuklar!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evden havaalanına kaç dakika?",
+       "Saat ikide. Ama on ikiye kadar oraya gitmek lazım.",
+       "Emre, valizin hazır mı?",
+       "Amcana bizden selam! İyi yolculuklar!"
+      ],
+      "a": "Emre, valizin hazır mı?",
+      "why": "[[Emre, valizin hazır mı?]]",
+      "say": "Emre, valizin hazır mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Saat ikide. Ama on ikiye kadar oraya gitmek lazım.",
+       "Kalkış kaçta?",
+       "Kırk dakika. Taksi pahalı ama metro ucuz.",
+       "Evet, hazır. Pasaportum da cebimde."
+      ],
+      "a": "Evet, hazır. Pasaportum da cebimde.",
+      "why": "[[Evet, hazır. Pasaportum da cebimde.]]",
+      "say": "Evet, hazır. Pasaportum da cebimde."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bu çanta kime?",
+       "Amcama. İçinde annemden hediyeler var.",
+       "Amcana bizden selam! İyi yolculuklar!",
+       "Evden havaalanına kaç dakika?"
+      ],
+      "a": "Evden havaalanına kaç dakika?",
+      "why": "[[Evden havaalanına kaç dakika?]]",
+      "say": "Evden havaalanına kaç dakika?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kırk dakika. Taksi pahalı ama metro ucuz.",
+       "Emre, valizin hazır mı?",
+       "Kalkış kaçta?",
+       "Amcana bizden selam! İyi yolculuklar!"
+      ],
+      "a": "Kırk dakika. Taksi pahalı ama metro ucuz.",
+      "why": "[[Kırk dakika. Taksi pahalı ama metro ucuz.]]",
+      "say": "Kırk dakika. Taksi pahalı ama metro ucuz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kalkış kaçta?",
+       "Evden havaalanına kaç dakika?",
+       "Saat ikide. Ama on ikiye kadar oraya gitmek lazım.",
+       "Evet, hazır. Pasaportum da cebimde."
+      ],
+      "a": "Kalkış kaçta?",
+      "why": "[[Kalkış kaçta?]]",
+      "say": "Kalkış kaçta?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Saat ikide. Ama on ikiye kadar oraya gitmek lazım.",
+       "Kırk dakika. Taksi pahalı ama metro ucuz.",
+       "Evet, hazır. Pasaportum da cebimde.",
+       "Evden havaalanına kaç dakika?"
+      ],
+      "a": "Saat ikide. Ama on ikiye kadar oraya gitmek lazım.",
+      "why": "[[Saat ikide. Ama on ikiye kadar oraya gitmek lazım.]]",
+      "say": "Saat ikide. Ama on ikiye kadar oraya gitmek lazım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bu çanta kime?",
+       "Evet, hazır. Pasaportum da cebimde.",
+       "Amcama. İçinde annemden hediyeler var.",
+       "Kırk dakika. Taksi pahalı ama metro ucuz."
+      ],
+      "a": "Bu çanta kime?",
+      "why": "[[Bu çanta kime?]]",
+      "say": "Bu çanta kime?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Saat ikide. Ama on ikiye kadar oraya gitmek lazım.",
+       "Amcama. İçinde annemden hediyeler var.",
+       "Bu çanta kime?",
+       "Kalkış kaçta?"
+      ],
+      "a": "Amcama. İçinde annemden hediyeler var.",
+      "why": "[[Amcama. İçinde annemden hediyeler var.]]",
+      "say": "Amcama. İçinde annemden hediyeler var."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kırk dakika. Taksi pahalı ama metro ucuz.",
+       "Kalkış kaçta?",
+       "Amcana bizden selam! İyi yolculuklar!",
+       "Amcama. İçinde annemden hediyeler var."
+      ],
+      "a": "Amcana bizden selam! İyi yolculuklar!",
+      "why": "[[Amcana bizden selam! İyi yolculuklar!]]",
+      "say": "Amcana bizden selam! İyi yolculuklar!"
+     },
+     {
+      "t": "mcq",
+      "q": "Emrening pasporti qayerda?",
+      "opts": [
+       "sumkada",
+       "cho‘ntagida",
+       "chamadonda",
+       "taksida"
+      ],
+      "a": "cho‘ntagida",
+      "why": "[[Pasaportum da cebimde.]]",
+      "say": "Evet, hazır. Pasaportum da cebimde."
+     },
+     {
+      "t": "mcq",
+      "q": "Nechagacha aeroportga borish kerak?",
+      "opts": [
+       "2 gacha",
+       "12 gacha",
+       "4 gacha",
+       "10 gacha"
+      ],
+      "a": "12 gacha",
+      "why": "[[Ama on ikiye kadar oraya gitmek lazım.]]",
+      "say": "Saat ikide. Ama on ikiye kadar oraya gitmek lazım."
+     },
+     {
+      "t": "mcq",
+      "q": "Sumka kimga?",
+      "opts": [
+       "onasiga",
+       "o‘ziga",
+       "do‘stiga",
+       "amakisiga"
+      ],
+      "a": "amakisiga",
+      "why": "[[Amcama. İçinde annemden hediyeler var.]]",
+      "say": "Bu çanta kime? Amcama. İçinde annemden hediyeler var."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyingizdan maktabgacha (ishgacha) yo‘l va kuningiz haqida 5–6 gap yozing: -dan, -ga, keyin, -gacha.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Evim okula yakın. Evden okula on dakika. Dersler sekizden ikiye kadar. Dersten sonra kütüphaneye gitmek lazım. Saat beşten sonra evdeyim. Akşam anneme bir hediyem var.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]
