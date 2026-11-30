@@ -1,10 +1,13 @@
-"""🔗 Oila boti → shu bot: kurs, lug'at va kitob natijalarini qabul qilish (bir tomonlama).
+"""🔗 Oila boti ⇄ shu bot: kurs, lug'at va kitob natijalari (ikki tomonlama; so'rovni doim oila boti yuboradi).
 
 Himoya: admin /oila_ulash bilan olgan tasodifiy kalit (bazada faqat sha256 saqlanadi); kalit ko'pi bilan ikki kishiga
 bog'lanadi (birinchi kelgan ID lar) va faqat shu botga kirgan a'zolarga yozadi.
 oila_imp — qaysi qator oxirgi marta qanday kelgani: bir xil qator qayta kelsa, hech narsa o'zgarmaydi.
+Orqaga (pull): shu yerda oila_imp dagidan farq qiladigan qatorlar asosi (hash) bilan qaytariladi; oila boti o'z qatori
+shu asosga teng bo'lsagina qabul qiladi. Shu yerda o'chirilgani (tuzatilgan xatolardan tashqari) oila botida qoladi.
 """
 import asyncio
+import collections
 import hashlib
 import hmac
 import json
@@ -22,6 +25,10 @@ K = None                 # kurs_bot moduli
 KEY, IDS = "oila_key", "oila_ids"
 MAX_IDS = 2
 _lock = asyncio.Lock()
+_out: dict = {}          # (uid, jadval, kalit) -> oila botiga oxirgi berilgan qator hash'i (aks-sado shu yerdagi yangiroq natijani bosmasin)
+_outb: dict = {}         # (uid, kitob raqami) -> oila botiga oxirgi berilgan maydonlar va jurnal
+_boot = secrets.token_hex(4)
+PULL_CHARS = 1_500_000
 _ready = [False]
 
 TABLES = {
@@ -80,6 +87,14 @@ async def put_coin(uid, r: dict, known, x):
     if type(r["amount"]) is not int or not 0 < r["amount"] <= 1000:
         return x
     ref = r["ref"]
+    if ref and str(ref).startswith("kurs-"):              # shu botning o'z tangasi oila botidan qaytdi
+        ref = str(ref)[5:]
+        if ref.startswith("c:"):
+            return "="
+        return "=" + ref
+    if ref and await K.db.fetchrow("SELECT 1 AS x FROM kurs_coins WHERE user_id=? AND ref=? AND at=? AND kind=? AND amount=?",
+                                   uid, ref, r["at"], r["kind"], r["amount"]):
+        return "=" + ref
     if ref and str(ref).startswith(("fin:", "tx:")):      # kitob va suhbat raqamlari ikki bazada boshqa-boshqa
         ref = "oila-" + str(ref)
     if ref and await K.db.fetchrow("SELECT 1 AS x FROM kurs_coins WHERE user_id=? AND ref=?", uid, ref):
@@ -181,17 +196,23 @@ async def put_book(uid, r: dict, x):
     else:
         bid = b["id"]
         n = {c: r[c] for c in BOOK_COLS if c != "created_at" and r[c] != p["f"].get(c)} if p else join_book(b, r)
+        out = _outb.get((uid, bid)) or {"f": {}, "log": {}}
+        if p:
+            n = {c: v for c, v in n.items() if c not in out["f"] or out["f"][c] != v}        # o'zimiz bergan qiymat qaytdi
         n = {c: v for c, v in n.items() if b[c] != v}
         if n:
             await ex(f"UPDATE books SET {', '.join(c + '=?' for c in n)} WHERE id=?", *n.values(), bid)
     was = p or {"log": {}, "q": [], "s": []}
     log = {d: pg for d, pg in r["log"]}
+    olog = (_outb.get((uid, bid)) or {"log": {}})["log"] if b and p else {}
     have = {y["day"]: y["page"] for y in await K.db.fetch("SELECT day, page FROM book_log WHERE book_id=?", bid)}
     for d, pg in log.items():
+        if olog.get(d) == pg and d in have:
+            continue
         if (was["log"].get(d) != pg if p else pg > have.get(d, -1)) and have.get(d) != pg:
             await ex("INSERT INTO book_log(book_id, day, page) VALUES(?, ?, ?) ON CONFLICT(book_id, day) DO UPDATE SET page=excluded.page", bid, d, pg)
     for d in was["log"]:
-        if d not in log:
+        if d not in log and olog.get(d, 0) is not None:
             await ex("DELETE FROM book_log WHERE book_id=? AND day=?", bid, d)
     qs = {y["text"] for y in await K.db.fetch("SELECT text FROM book_quotes WHERE book_id=?", bid)}
     for text, page, at in r["quotes"]:
@@ -209,10 +230,11 @@ async def put_book(uid, r: dict, x):
     for day, at in was["s"]:
         if [day, at] not in s_now:
             await ex("DELETE FROM book_session WHERE book_id=? AND day=? AND at=?", bid, day, at)
+    _outb.pop((uid, bid), None)
     return json.dumps({"id": bid, "n": K.book_key(r["title"]), "f": {c: r[c] for c in BOOK_COLS}, "log": log, "q": q_now, "s": s_now}, ensure_ascii=False)
 
 
-async def drop(uid, t, k, x):
+async def drop(uid, t, k, x, h=None):
     """Oila botida o'chirilgan qator shu yerda ham o'chadi."""
     if t == "books":
         bid = bref(x)["id"] if x else 0
@@ -226,12 +248,15 @@ async def drop(uid, t, k, x):
         v = dict(zip(keys, json.loads(k[:k.rindex("]") + 1])))      # «…]#2» — aynan bir xil yozuvning ikkinchisi
         if t == "kurs_coins":
             if x:                                 # '=ref' — shu yerga yozilgan; None — bu tanga shu yerda oldindan bor edi
-                await ex("DELETE FROM kurs_coins WHERE id = (SELECT MAX(id) FROM kurs_coins WHERE user_id=? AND at=? AND kind=? AND amount=? AND COALESCE(ref, '')=?)",
-                         uid, v["at"], v["kind"], v["amount"], x[1:])
+                await ex("DELETE FROM kurs_coins WHERE id = (SELECT id FROM kurs_coins WHERE user_id=? AND at=? AND kind=? AND amount=? AND COALESCE(ref, '')=? "
+                         "ORDER BY CASE WHEN course=? THEN 0 ELSE 1 END, id DESC LIMIT 1)", uid, v["at"], v["kind"], v["amount"], x[1:], v["course"])
         else:
             pk = keys if t == "book_quiz_try" else PK.get(t, keys)
             w = " AND ".join(f"{c}=?" if v[c] is not None else f"{c} IS NULL" for c in pk)
-            await ex(f"DELETE FROM {t} WHERE user_id=? AND {w}", uid, *(v[c] for c in pk if v[c] is not None))
+            al = keys + TABLES[t][1]
+            now = await K.db.fetchrow(f"SELECT {', '.join(al)} FROM {t} WHERE user_id=? AND {w}", uid, *(v[c] for c in pk)) if t == "kurs_mist" else None
+            if not now or _h([now[c] for c in al]) == h:             # shu yerda qaytadan qilingan xato o'chmasin
+                await ex(f"DELETE FROM {t} WHERE user_id=? AND {w}", uid, *(v[c] for c in pk if v[c] is not None))
     await ex("DELETE FROM oila_imp WHERE user_id=? AND t=? AND k=?", uid, t, k)
 
 
@@ -268,7 +293,8 @@ async def take(uid, t, rows, gone, keep) -> int:
             r = dict(zip(al, row))
             if t != "kurs_coins" and "course" in r and r["course"] not in K._kurs:
                 continue                          # bu botda yo'q kurs
-            x = await put(uid, t, r, y["h"] if y else None, x)
+            if t == "kurs_coins" or _out.pop((uid, t, k), None) != h:
+                x = await put(uid, t, r, y["h"] if y else None, x)
         await mark(uid, t, k, h, x)
         n += 1
     if gone or keep:
@@ -278,8 +304,143 @@ async def take(uid, t, rows, gone, keep) -> int:
             log.warning("oila_sync: %s da %s/%s qator yo'q — o'chirilmadi", t, len(lost), len(led))
             lost = []
         for k in dict.fromkeys([*(str(k) for k in gone or [] if str(k) in led), *lost]):
-            await drop(uid, t, k, led[k]["x"])
+            await drop(uid, t, k, led[k]["x"], led[k]["h"])
     return n
+
+
+def _js(x) -> str:
+    return json.dumps(x, ensure_ascii=False, default=str)
+
+
+def _same(a, b) -> bool:
+    return (a or None) == (b or None)
+
+
+async def out_rows(uid, t, courses) -> list:
+    """Oila botidagi (oila_imp) holatdan farq qiladigan qatorlar: [{"k", "base" — oila qatorining hash'i yoki None, "row"} | {"k", "base", "del"}]."""
+    led = {y["k"]: y["h"] for y in await K.db.fetch("SELECT k, h, x FROM oila_imp WHERE user_id=? AND t=?", uid, t)}
+    out = []
+    if t == "kvseen":
+        pre = f"kvseen:{uid}:"
+        return [{"k": k[len(pre):], "base": None, "row": [k[len(pre):], v]} for k, v in sorted((await K.kv_like(pre)).items())
+                if k[len(pre):] not in led and k[len(pre):].split(":")[0] in courses]
+    keys, cols = TABLES[t]
+    al = keys + cols
+    cond = " AND finished IS NOT NULL" if t == "kurs_mock" else ""
+    rows = await K.db.fetch(f"SELECT {', '.join(al)} FROM {t} WHERE user_id=?{cond}", uid)
+    srs = {(v[0], v[2]): k for k in led for v in (json.loads(k),)} if t == "lugat_srs" else {}
+    have = set()
+    for r in rows:
+        if "course" in r and r["course"] not in courses:
+            continue
+        if t in ("book_quiz", "book_quiz_try") and " · #" in (r["book"] or ""):
+            continue                              # a'zolar tuzgan test — raqami faqat shu botda ma'noli
+        k = _js([r[c] for c in keys])
+        if k in have:
+            continue
+        have.add(k)
+        if t == "lugat_srs" and srs.get((r["b"], r["w"]), k) != k:
+            continue
+        if t == "book_quiz_try" and k in led:
+            continue
+        row = [r[c] for c in al]
+        if led.get(k) != _h(row):
+            out.append({"k": k, "base": led.get(k), "row": row})
+    if t == "kurs_mist":                          # shu yerda tuzatilgan xato oila botida ham o'chadi (kursdan chiqilgan bo'lsa — yo'q)
+        enr = {y["course"] for y in await K.db.fetch("SELECT course FROM kurs_enroll WHERE user_id=?", uid)} & set(courses)
+        out += [{"k": k, "base": h, "del": 1} for k, h in led.items() if k not in have and json.loads(k)[0] in enr]
+    return out
+
+
+async def out_coins(uid, courses) -> list:
+    """Faqat shu botda kurs, lug'at va kitob uchun ishlab topilgan, oila botida hali yo'q tangalar."""
+    mine, sent = collections.Counter(), set()
+    for y in await K.db.fetch("SELECT k, h, x FROM oila_imp WHERE user_id=? AND t='kurs_coins'", uid):
+        v = dict(zip(TABLES["kurs_coins"][0], json.loads(y["k"][:y["k"].rindex("]") + 1])))
+        if v["ref"]:
+            sent.add(str(v["ref"]))
+        if y["x"] and not str(v["ref"] or "").startswith("kurs-"):
+            mine[(v["at"], v["kind"], y["x"][1:], v["amount"])] += 1          # oila botidan kelgan (yoki ikkalasida bitta) tanga
+    ok = set(K.XP_KINDS) - set(K.COIN_GROUPS["game"])
+    out = []
+    for r in await K.db.fetch("SELECT * FROM kurs_coins WHERE user_id=? AND amount>0 ORDER BY id", uid):
+        key = (r["at"], r["kind"], r["ref"] or "", r["amount"])
+        if mine[key]:
+            mine[key] -= 1
+            continue
+        if r["kind"] not in ok:
+            continue
+        c = r["course"]
+        if c not in courses:
+            if c in K._kurs and r["kind"] not in ("bquiz", "read", "lugat"):
+                continue                          # oila botida yo'q kursniki (arab)
+            c = "coin"
+        ref = str(r["ref"] or "")
+        if not ref or ref.startswith(("fin:", "tx:")):
+            ref = "kurs-" + (ref or f"c:{r['id']}")
+        if ref in sent:
+            continue
+        out.append({"k": ref, "base": None, "row": [c, r["at"], r["d"], r["kind"], ref, r["amount"], r["note"]]})
+    return out
+
+
+async def out_books(uid) -> list:
+    led = {}
+    for y in await K.db.fetch("SELECT k, h, x FROM oila_imp WHERE user_id=? AND t='books'", uid):
+        if y["x"]:
+            p = bref(y["x"])
+            led[p["id"]] = (y["k"], p)
+    kids = {"log": {}, "q": {}, "s": {}}
+    for n, sql in (("log", "SELECT l.book_id, l.day, l.page FROM book_log l JOIN books b ON b.id = l.book_id WHERE b.user_id=? ORDER BY l.day"),
+                   ("q", "SELECT q.book_id, q.text, q.page, q.created_at FROM book_quotes q JOIN books b ON b.id = q.book_id WHERE b.user_id=? ORDER BY q.id"),
+                   ("s", "SELECT s.book_id, s.day, s.minutes, s.pages, s.at FROM book_session s JOIN books b ON b.id = s.book_id WHERE b.user_id=? ORDER BY s.id")):
+        for r in await K.db.fetch(sql, uid):
+            kids[n].setdefault(r["book_id"], []).append([v for c, v in r.items() if c != "book_id"])
+    out = []
+    for b in await K.db.fetch("SELECT * FROM books WHERE user_id=? ORDER BY id", uid):
+        bid = b["id"]
+        log_, qs, ss = (kids[n].get(bid, []) for n in ("log", "q", "s"))
+        if bid not in led:
+            out.append({"k": None, "new": {**{c: b[c] for c in BOOK_COLS}, "log": log_, "quotes": qs, "sess": ss}})
+            continue
+        k, p = led[bid]
+        f = {c: [p["f"].get(c), b[c]] for c in BOOK_COLS if c != "created_at" and not _same(b[c], p["f"].get(c))}
+        if "title" in f and K.book_key(b["title"]) == p["n"]:
+            f.pop("title")
+        have = {d: pg for d, pg in log_}
+        lg = {d: [p["log"].get(d), have.get(d)] for d in sorted({*have, *p["log"]}) if have.get(d) != p["log"].get(d)}
+        qt, sk = {y[0] for y in qs}, [[y[0], y[3]] for y in ss]
+        e = {"set": f, "log": lg, "q_add": [y for y in qs if y[0] not in p["q"]], "q_del": [y for y in p["q"] if y not in qt],
+             "s_add": [y for y in ss if [y[0], y[3]] not in p["s"]], "s_del": [y for y in p["s"] if y not in sk]}
+        e = {a: v for a, v in e.items() if v}
+        if e:
+            out.append({"k": k, "bid": bid, **e})
+    return out
+
+
+async def pull(uid, body) -> dict:
+    """Oila boti so'raydi: {"pull": 1, "courses": [...], "ver": oxirgi versiya, "skip": n} → {"ver", "rows": [[jadval, yozuv]], "next": n|None}."""
+    courses = [c for c in body.get("courses") or [] if c in K._kurs]
+    tabs = [*TABLES, "books", "book_log", "book_quotes", "book_session", "oila_imp", "kv"]
+    ver = _boot + _h([K.db._tv.get(t, 0) for t in tabs] + courses)
+    if body.get("ver") == ver:
+        return {"ok": True, "ver": ver, "rows": [], "next": None}
+    al = []
+    for t in TABLES:
+        al += [(t, e) for e in (await out_coins(uid, courses) if t == "kurs_coins" else await out_rows(uid, t, courses))]
+    al += [("books", e) for e in await out_books(uid)] + [("kvseen", e) for e in await out_rows(uid, "kvseen", courses)]
+    i, size, rows = max(0, int(body.get("skip") or 0)), 0, []
+    while i < len(al) and (not rows or size < PULL_CHARS):
+        t, e = al[i]
+        if t == "books":
+            if e.get("bid"):
+                _outb[(uid, e["bid"])] = {"f": {c: v[1] for c, v in e.get("set", {}).items()}, "log": {d: v[1] for d, v in e.get("log", {}).items()}}
+        elif "row" in e and t not in ("kurs_coins", "kvseen"):
+            _out[(uid, t, e["k"])] = _h(e["row"])
+        rows.append([t, e])
+        size += len(_js(e))
+        i += 1
+    return {"ok": True, "ver": ver, "rows": rows, "next": i if i < len(al) else None}
 
 
 async def api_sync(request):
@@ -307,6 +468,8 @@ async def api_sync(request):
         t = body.get("t")
         if not ok:
             return web.json_response({"ok": False})
+        if body.get("pull"):
+            return web.json_response(await pull(ids[0], body), dumps=_js)
         if t not in TABLES and t not in ("books", "kvseen"):
             raise web.HTTPBadRequest(text="table")
         try:
