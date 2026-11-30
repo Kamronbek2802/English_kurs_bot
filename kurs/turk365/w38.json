@@ -1,0 +1,4896 @@
+[
+ {
+  "day": 260,
+  "title": "Ne söyledi? — -diğini söylemek",
+  "focus": "Birovning gapini «…ganini aytdi» deb yetkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Ne söyledi? — -diğini söylemek",
+    "min": 12,
+    "explain": "**Ko‘chirma → o‘zlashtirma gap.** O‘zbekchada: «Keldim» dedi → kelganini aytdi. Turkchada xuddi shunday:\n\n**o‘zak + -dik + egalik + -(n)i + söylemek**\nAli: «[[Geldim.]]» → [[Ali geldiğini söyledi.]] — Ali kelganini aytdi.\n\n**Shaxslar (gelmek):** [[geldiğimi]], [[geldiğini]], [[geldiğini]], [[geldiğimizi]], [[geldiğinizi]], [[geldiklerini]]\n**Uyg‘unlik:** [[aldığını]], [[gördüğünü]], [[okuduğunu]]; jarangsizdan keyin t: [[gittiğini]], [[yaptığını]], [[konuştuğunu]]\n**Inkor:** [[gelmediğini]], [[yapmadığını]]\n\n**Muhim:** -dik hozirgi, o‘tgan va keng zamonni birdek beradi:\n«Çalışıyorum» → [[Çalıştığını söyledi.]] — Ishlayotganini aytdi.\n«Çalıştım» → [[Çalıştığını söyledi.]] — Ishlaganini aytdi.\n«Çalışırım» → [[Çalıştığını söyledi.]] — Ishlashini aytdi.\n\n**Ega boshqa bo‘lsa — qaratqich -in:**\n[[Elif, Can’ın geldiğini söyledi.]] — Elif Can kelganini aytdi.\n[[Sardor, yasayı okuduğumuzu biliyor.]] — Sardor qonunni o‘qiganimizni biladi.\n\n**Olmosh o‘zgaradi:** «Seni gördüm» → [[Beni gördüğünü söyledi.]] — Meni ko‘rganini aytdi.\n⚠️ [[geldiğini]] — ham «kelganingni», ham «kelganini». Farqi kerak bo‘lsa: [[senin geldiğini]], [[onun geldiğini]].\n⚠️ Aldamchi: [[yasa]] va [[kanun]] — qonun; [[yasak]] — taqiq; [[madde]] — qonun bandi (modda). [[hak]] — huquq ham.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Elif: «Kuralları okudum.» → [[Elif kuralları oku___ söyledi.]]",
+      "opts": [
+       "duğumu",
+       "duğunu",
+       "duğunuzu",
+       "diğini"
+      ],
+      "a": "duğunu",
+      "why": "u → -duğu + nu: [[Elif kuralları okuduğunu söyledi.]]",
+      "sayA": "Elif kuralları okuduğunu söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Can: «Toplantıya gitmedim.» → [[Can toplantıya git___ söyledi.]]",
+      "opts": [
+       "mediğimi",
+       "tiğini",
+       "medikleri",
+       "mediğini"
+      ],
+      "a": "mediğini",
+      "why": "Inkor: [[gitmediğini]].",
+      "sayA": "Can toplantıya gitmediğini söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "«Elif Can kelganini aytdi»:",
+      "opts": [
+       "Elif, Can’ın geldiğini söyledi.",
+       "Elif, Can geldiğimi söyledi.",
+       "Elif, Can’a geldiği söyledi.",
+       "Elif, Can’ı geldiğini söyledi."
+      ],
+      "a": "Elif, Can’ın geldiğini söyledi.",
+      "why": "Ega qaratqichda: [[Can’ın geldiğini]].",
+      "sayA": "Can’ın geldiğini"
+     },
+     {
+      "t": "mcq",
+      "q": "Murat: «Seni gördüm.» (menga) →",
+      "opts": [
+       "Murat beni gördüğümü söyledi.",
+       "Murat seni gördüğünü söyledi.",
+       "Murat beni gördüğünü söyledi.",
+       "Murat onu gördüğünü söyledi."
+      ],
+      "a": "Murat beni gördüğünü söyledi.",
+      "why": "seni → [[beni]]; Murat ko‘rgan → [[gördüğünü]].",
+      "sayA": "beni"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Öğrenciler haklarını bil___ söylediler.]] (bilishlarini)",
+      "opts": [
+       "dıklarını",
+       "diğimizi",
+       "dikleri",
+       "diklerini"
+      ],
+      "a": "diklerini",
+      "why": "onlar, i → -diklerini: [[Öğrenciler haklarını bildiklerini söylediler.]]",
+      "sayA": "Öğrenciler haklarını bildiklerini söylediler."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Nodira çalıştığını söyledi.]] — Nodira aslida nima degan bo‘lishi **mumkin emas**?",
+      "opts": [
+       "«Çalışırım.»",
+       "«Çalışıyorum.»",
+       "«Çalıştım.»",
+       "«Çalışacağım.»"
+      ],
+      "a": "«Çalışacağım.»",
+      "why": "Kelasi zamon uchun -dik ishlatilmaydi.",
+      "say": "Nodira çalıştığını söyledi."
+     },
+     {
+      "t": "gap",
+      "q": "Ali: «Yasayı biliyorum.» → Ali yasayı ___ söyledi.",
+      "a": "bildiğini|bildigini",
+      "why": "[[Ali yasayı bildiğini söyledi.]]",
+      "sayA": "Ali yasayı bildiğini söyledi."
+     },
+     {
+      "t": "gap",
+      "q": "Biz: «Kurala uyduk.» → Kurala ___ söyledik.",
+      "a": "uyduğumuzu|uydugumuzu",
+      "why": "Biz → -duğumuzu: [[Kurala uyduğumuzu söyledik.]]",
+      "sayA": "Kurala uyduğumuzu söyledik."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "anayasa",
+      "pos": "",
+      "uz": "konstitutsiya",
+      "ex": "Anayasa en temel yasadır. — Konstitutsiya eng asosiy qonundir",
+      "pic": "📖"
+     },
+     {
+      "w": "yükümlülük",
+      "pos": "",
+      "uz": "majburiyat",
+      "ex": "Her hakkın bir yükümlülüğü vardır. — Har huquqning bir majburiyati bor",
+      "pic": "⚖️"
+     },
+     {
+      "w": "ihlal etmek",
+      "pos": "",
+      "uz": "buzmoq (qoida, huquqni)",
+      "ex": "Sürücü hız kuralını ihlal etti. — Haydovchi tezlik qoidasini buzdi",
+      "pic": "🚫"
+     },
+     {
+      "w": "yürürlüğe girmek",
+      "pos": "",
+      "uz": "kuchga kirmoq",
+      "ex": "Yeni kural pazartesi yürürlüğe girecek. — Yangi qoida dushanba kuni kuchga kiradi",
+      "pic": "📆"
+     },
+     {
+      "w": "hukuk devleti",
+      "pos": "",
+      "uz": "huquqiy davlat",
+      "ex": "Hukuk devletinde herkes yasaya uyar. — Huquqiy davlatda hamma qonunga bo‘ysunadi",
+      "pic": "🏛️"
+     },
+     {
+      "w": "yaptırım",
+      "pos": "",
+      "uz": "jazo chorasi, sanksiya",
+      "ex": "Kuralın bir yaptırımı olmalıdır. — Qoidaning jazo chorasi bo‘lishi kerak",
+      "pic": "🔨"
+     },
+     {
+      "w": "bağlayıcı",
+      "pos": "",
+      "uz": "majburiy kuchga ega",
+      "ex": "Bu karar herkes için bağlayıcıdır. — Bu qaror hamma uchun majburiy",
+      "pic": "🔗"
+     },
+     {
+      "w": "adalet",
+      "pos": "",
+      "uz": "adolat",
+      "ex": "Herkes için adalet istiyoruz. — Hamma uchun adolat istaymiz",
+      "pic": "🏛️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sayohat, sayr",
+       "davr, asr",
+       "konstitutsiya",
+       "bo‘shatmoq"
+      ],
+      "a": "konstitutsiya",
+      "why": "[[anayasa]] — konstitutsiya.",
+      "say": "anayasa"
+     },
+     {
+      "t": "mcq",
+      "q": "«majburiy kuchga ega» turkchada qaysi?",
+      "opts": [
+       "bağlayıcı",
+       "Türk",
+       "önlemek",
+       "vermek"
+      ],
+      "a": "bağlayıcı",
+      "why": "[[Bu karar herkes için bağlayıcıdır.]] — Bu qaror hamma uchun majburiy.",
+      "sayA": "bağlayıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "raqobat",
+       "aytib bermoq",
+       "huquqiy davlat",
+       "peshtaxta, rasta"
+      ],
+      "a": "huquqiy davlat",
+      "why": "[[hukuk devleti]] — huquqiy davlat.",
+      "say": "hukuk devleti"
+     },
+     {
+      "t": "mcq",
+      "q": "«huquqiy davlat» turkchada qaysi?",
+      "opts": [
+       "eski",
+       "hukuk devleti",
+       "göğüs",
+       "kararsız"
+      ],
+      "a": "hukuk devleti",
+      "why": "[[Hukuk devletinde herkes yasaya uyar.]] — Huquqiy davlatda hamma qonunga bo‘ysunadi.",
+      "sayA": "hukuk devleti"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yaptırım]] — ma’nosi?",
+      "opts": [
+       "musiqachi",
+       "jazo chorasi, sanksiya",
+       "lift",
+       "tanlamoq"
+      ],
+      "a": "jazo chorasi, sanksiya",
+      "why": "[[Kuralın bir yaptırımı olmalıdır.]] — Qoidaning jazo chorasi bo‘lishi kerak.",
+      "say": "yaptırım"
+     },
+     {
+      "t": "mcq",
+      "q": "[[adalet]] — ma’nosi?",
+      "opts": [
+       "bosh rol",
+       "sabr",
+       "pochta markasi",
+       "adolat"
+      ],
+      "a": "adolat",
+      "why": "[[Herkes için adalet istiyoruz.]] — Hamma uchun adolat istaymiz.",
+      "say": "adalet"
+     },
+     {
+      "t": "mcq",
+      "q": "«adolat» turkchada qaysi?",
+      "opts": [
+       "beslenmek",
+       "defter",
+       "adalet",
+       "küçük"
+      ],
+      "a": "adalet",
+      "why": "[[Herkes için adalet istiyoruz.]] — Hamma uchun adolat istaymiz.",
+      "sayA": "adalet"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "eng avval",
+       "universitet o‘qituvchisi",
+       "sahna orti",
+       "adolat"
+      ],
+      "a": "adolat",
+      "why": "[[adalet]] — adolat.",
+      "say": "adalet"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yükümlülük]] — ma’nosi?",
+      "opts": [
+       "qizil",
+       "jazo, jarima",
+       "stol",
+       "majburiyat"
+      ],
+      "a": "majburiyat",
+      "why": "[[Her hakkın bir yükümlülüğü vardır.]] — Har huquqning bir majburiyati bor.",
+      "say": "yükümlülük"
+     },
+     {
+      "t": "mcq",
+      "q": "«kuchga kirmoq» turkchada qaysi?",
+      "opts": [
+       "birden",
+       "yürürlüğe girmek",
+       "yaymak",
+       "belediye"
+      ],
+      "a": "yürürlüğe girmek",
+      "why": "[[Yeni kural pazartesi yürürlüğe girecek.]] — Yangi qoida dushanba kuni kuchga kiradi.",
+      "sayA": "yürürlüğe girmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ihlal etmek]] — ma’nosi?",
+      "opts": [
+       "jazo, jarima",
+       "buzmoq (qoida, huquqni)",
+       "yarmarka, ko‘rgazma",
+       "rasm"
+      ],
+      "a": "buzmoq (qoida, huquqni)",
+      "why": "[[Sürücü hız kuralını ihlal etti.]] — Haydovchi tezlik qoidasini buzdi.",
+      "say": "ihlal etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "matbuot xodimi",
+       "buzmoq (qoida, huquqni)",
+       "elchi",
+       "qora"
+      ],
+      "a": "buzmoq (qoida, huquqni)",
+      "why": "[[ihlal etmek]] — buzmoq (qoida, huquqni).",
+      "say": "ihlal etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hukuk devleti]] — ma’nosi?",
+      "opts": [
+       "huquqiy davlat",
+       "uyqusizlik",
+       "bo‘lib to‘lash ulushi",
+       "ko‘z yugurtirmoq"
+      ],
+      "a": "huquqiy davlat",
+      "why": "[[Hukuk devletinde herkes yasaya uyar.]] — Huquqiy davlatda hamma qonunga bo‘ysunadi.",
+      "say": "hukuk devleti"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yürürlüğe girmek]] — ma’nosi?",
+      "opts": [
+       "chiqmoq",
+       "sport kiyimi, forma",
+       "kuchga kirmoq",
+       "imperiya"
+      ],
+      "a": "kuchga kirmoq",
+      "why": "[[Yeni kural pazartesi yürürlüğe girecek.]] — Yangi qoida dushanba kuni kuchga kiradi.",
+      "say": "yürürlüğe girmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bağlayıcı]] — ma’nosi?",
+      "opts": [
+       "san’at",
+       "majburiy kuchga ega",
+       "yoz",
+       "xo‘roz"
+      ],
+      "a": "majburiy kuchga ega",
+      "why": "[[Bu karar herkes için bağlayıcıdır.]] — Bu qaror hamma uchun majburiy.",
+      "say": "bağlayıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "«jazo chorasi, sanksiya» turkchada qaysi?",
+      "opts": [
+       "şaşkın",
+       "yaptırım",
+       "kopya çekmek",
+       "sadık"
+      ],
+      "a": "yaptırım",
+      "why": "[[Kuralın bir yaptırımı olmalıdır.]] — Qoidaning jazo chorasi bo‘lishi kerak.",
+      "sayA": "yaptırım"
+     },
+     {
+      "t": "mcq",
+      "q": "[[anayasa]] — ma’nosi?",
+      "opts": [
+       "koinot, fazo",
+       "yolg‘on",
+       "ishontirmoq, ko‘ndirmoq",
+       "konstitutsiya"
+      ],
+      "a": "konstitutsiya",
+      "why": "[[Anayasa en temel yasadır.]] — Konstitutsiya eng asosiy qonundir.",
+      "say": "anayasa"
+     },
+     {
+      "t": "mcq",
+      "q": "«majburiyat» turkchada qaysi?",
+      "opts": [
+       "emin",
+       "yükümlülük",
+       "köşe",
+       "çini"
+      ],
+      "a": "yükümlülük",
+      "why": "[[Her hakkın bir yükümlülüğü vardır.]] — Har huquqning bir majburiyati bor.",
+      "sayA": "yükümlülük"
+     },
+     {
+      "t": "mcq",
+      "q": "«konstitutsiya» turkchada qaysi?",
+      "opts": [
+       "aşı",
+       "anayasa",
+       "tepsi",
+       "şarkı"
+      ],
+      "a": "anayasa",
+      "why": "[[Anayasa en temel yasadır.]] — Konstitutsiya eng asosiy qonundir.",
+      "sayA": "anayasa"
+     },
+     {
+      "t": "mcq",
+      "q": "«buzmoq (qoida, huquqni)» turkchada qaysi?",
+      "opts": [
+       "ihlal etmek",
+       "iğne",
+       "genellikle",
+       "ıslak"
+      ],
+      "a": "ihlal etmek",
+      "why": "[[Sürücü hız kuralını ihlal etti.]] — Haydovchi tezlik qoidasini buzdi.",
+      "sayA": "ihlal etmek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Sınıfın Anayasası\nÖğretmen Deniz Bey, yılın ilk dersinde öğrencilerine ilginç bir teklifte bulundu. Bu yıl sınıfın kurallarını kendisi yazmak istemedi: Tahtaya büyük harflerle «Sınıf Anayasası» yazdı ve tebeşiri öğrencilere uzattı.\nÖnce herkes çok sevindi. Can, en önemli maddenin «Ödev yoktur» olduğuna inandı. Elif ise ödev olmadan hiçbir şey öğrenmediğini söyledi. Murat, geçen yıl herkesin aynı anda konuştuğunu ve bu yüzden kimsenin kimseyi duymadığını anlattı. Böylece ilk madde ortaya çıktı: «Konuşan kişinin sözü kesilmez.»\nUzun bir tartışmanın ardından on madde yazıldı. Deniz Bey maddeleri okudu ve bir şeyin unutulduğunu söyledi. «Haklarınızı yazdınız,» dedi, «ama yükümlülüklerinizi yazmadınız. Ayrıca bir madde ihlal edilirse ne olacak?» Sınıf yine düşündü. Zeynep, kuralı ihlal eden kişinin herkese bir şiir okumasını önerdi. Bu yaptırım gülerek kabul edildi.\nAnayasa ertesi gün yürürlüğe girdi. Üç hafta boyunca kimse ceza almadı. Dördüncü hafta, derse geç gelen biri kapıda durdu: Bu kişi Deniz Bey’di. Otobüsün bozulduğunu söyledi. Öğrenciler kuralın herkes için bağlayıcı olduğunu hatırlattılar. Deniz Bey gülümsedi ve sınıfın ortasında güzel bir şiir okudu. O gün herkes eşitliğin ne demek olduğunu öğrendi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Deniz Bey o‘quvchilarga nimani taklif qildi?",
+      "opts": [
+       "davlat qonunini yodlashni",
+       "uy vazifasini bekor qilishni",
+       "sinf qoidalarini o‘zlari yozishni",
+       "she’r yodlashni"
+      ],
+      "a": "sinf qoidalarini o‘zlari yozishni",
+      "why": "[[tebeşiri öğrencilere uzattı]]",
+      "sayA": "tebeşiri öğrencilere uzattı"
+     },
+     {
+      "t": "mcq",
+      "q": "Murat nimani aytdi?",
+      "opts": [
+       "avtobus buzilganini",
+       "uy vazifasi ko‘pligini",
+       "hech kim kelmaganini",
+       "o‘tgan yili hamma bir vaqtda gapirganini"
+      ],
+      "a": "o‘tgan yili hamma bir vaqtda gapirganini",
+      "why": "[[herkesin aynı anda konuştuğunu]]",
+      "sayA": "herkesin aynı anda konuştuğunu"
+     },
+     {
+      "t": "mcq",
+      "q": "Qoidani buzgan odam nima qiladi?",
+      "opts": [
+       "she’r o‘qiydi",
+       "sinfni yig‘ishtiradi",
+       "uy vazifasi yozadi",
+       "jarima to‘laydi"
+      ],
+      "a": "she’r o‘qiydi",
+      "why": "[[kuralı ihlal eden kişinin herkese bir şiir okumasını]]",
+      "sayA": "kuralı ihlal eden kişinin herkese bir şiir okumasını"
+     },
+     {
+      "t": "mcq",
+      "q": "To‘rtinchi haftada kim kech keldi?",
+      "opts": [
+       "o‘qituvchi",
+       "Can",
+       "Zeynep",
+       "Murat"
+      ],
+      "a": "o‘qituvchi",
+      "why": "[[Bu kişi Deniz Bey’di.]]",
+      "sayA": "Bu kişi Deniz Bey’di."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Hadlar va huquqlar",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Nodira, dünkü hukuk seminerine gittin mi, uzman neler anlattı?\nB: Gittim, çok yararlıydı. Anayasanın bütün yasaların üstünde yer aldığını söyledi.\nA: Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum.\nB: Evet, her öğrencinin düşüncesini rahatça anlatma hakkı bulunduğunu anlattı.\nA: Ya yükümlülükler, sadece haklardan mı konuştular bütün gün?\nB: Hayır, hak ile yükümlülüğün birlikte yürüdüğünü, birini istiyorsak ötekini de unutmamamız gerektiğini söyledi.\nA: Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana.\nB: Doğru, tam yedi soru sordum; uzman sonunda bana bir kitap hediye etti.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Nodira, dünkü hukuk seminerine gittin mi, uzman neler anlattı?",
+       "Ya yükümlülükler, sadece haklardan mı konuştular bütün gün?",
+       "Hayır, hak ile yükümlülüğün birlikte yürüdüğünü, birini istiyorsak ötekini de unutmamamız gerektiğini söyledi.",
+       "Doğru, tam yedi soru sordum; uzman sonunda bana bir kitap hediye etti."
+      ],
+      "a": "Nodira, dünkü hukuk seminerine gittin mi, uzman neler anlattı?",
+      "why": "[[Nodira, dünkü hukuk seminerine gittin mi, uzman neler anlattı?]]",
+      "say": "Nodira, dünkü hukuk seminerine gittin mi, uzman neler anlattı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ya yükümlülükler, sadece haklardan mı konuştular bütün gün?",
+       "Gittim, çok yararlıydı. Anayasanın bütün yasaların üstünde yer aldığını söyledi.",
+       "Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana.",
+       "Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum."
+      ],
+      "a": "Gittim, çok yararlıydı. Anayasanın bütün yasaların üstünde yer aldığını söyledi.",
+      "why": "[[Gittim, çok yararlıydı. Anayasanın bütün yasaların üstünde yer aldığını söyledi.]]",
+      "say": "Gittim, çok yararlıydı. Anayasanın bütün yasaların üstünde yer aldığını söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ya yükümlülükler, sadece haklardan mı konuştular bütün gün?",
+       "Hayır, hak ile yükümlülüğün birlikte yürüdüğünü, birini istiyorsak ötekini de unutmamamız gerektiğini söyledi.",
+       "Gittim, çok yararlıydı. Anayasanın bütün yasaların üstünde yer aldığını söyledi.",
+       "Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum."
+      ],
+      "a": "Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum.",
+      "why": "[[Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum.]]",
+      "say": "Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana.",
+       "Hayır, hak ile yükümlülüğün birlikte yürüdüğünü, birini istiyorsak ötekini de unutmamamız gerektiğini söyledi.",
+       "Doğru, tam yedi soru sordum; uzman sonunda bana bir kitap hediye etti.",
+       "Evet, her öğrencinin düşüncesini rahatça anlatma hakkı bulunduğunu anlattı."
+      ],
+      "a": "Evet, her öğrencinin düşüncesini rahatça anlatma hakkı bulunduğunu anlattı.",
+      "why": "[[Evet, her öğrencinin düşüncesini rahatça anlatma hakkı bulunduğunu anlattı.]]",
+      "say": "Evet, her öğrencinin düşüncesini rahatça anlatma hakkı bulunduğunu anlattı."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, her öğrencinin düşüncesini rahatça anlatma hakkı bulunduğunu anlattı.",
+       "Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana.",
+       "Ya yükümlülükler, sadece haklardan mı konuştular bütün gün?",
+       "Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum."
+      ],
+      "a": "Ya yükümlülükler, sadece haklardan mı konuştular bütün gün?",
+      "why": "[[Ya yükümlülükler, sadece haklardan mı konuştular bütün gün?]]",
+      "say": "Ya yükümlülükler, sadece haklardan mı konuştular bütün gün?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum.",
+       "Doğru, tam yedi soru sordum; uzman sonunda bana bir kitap hediye etti.",
+       "Hayır, hak ile yükümlülüğün birlikte yürüdüğünü, birini istiyorsak ötekini de unutmamamız gerektiğini söyledi.",
+       "Gittim, çok yararlıydı. Anayasanın bütün yasaların üstünde yer aldığını söyledi."
+      ],
+      "a": "Hayır, hak ile yükümlülüğün birlikte yürüdüğünü, birini istiyorsak ötekini de unutmamamız gerektiğini söyledi.",
+      "why": "[[Hayır, hak ile yükümlülüğün birlikte yürüdüğünü, birini istiyorsak ötekini de unutmamamız gerektiğini söyledi.]]",
+      "say": "Hayır, hak ile yükümlülüğün birlikte yürüdüğünü, birini istiyorsak ötekini de unutmamamız gerektiğini söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum.",
+       "Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana.",
+       "Nodira, dünkü hukuk seminerine gittin mi, uzman neler anlattı?",
+       "Evet, her öğrencinin düşüncesini rahatça anlatma hakkı bulunduğunu anlattı."
+      ],
+      "a": "Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana.",
+      "why": "[[Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana.]]",
+      "say": "Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Doğru, tam yedi soru sordum; uzman sonunda bana bir kitap hediye etti.",
+       "Ya yükümlülükler, sadece haklardan mı konuştular bütün gün?",
+       "Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana.",
+       "Peki öğrenci hakları konusunda bir şey söyledi mi, en çok onu merak ediyorum."
+      ],
+      "a": "Doğru, tam yedi soru sordum; uzman sonunda bana bir kitap hediye etti.",
+      "why": "[[Doğru, tam yedi soru sordum; uzman sonunda bana bir kitap hediye etti.]]",
+      "say": "Doğru, tam yedi soru sordum; uzman sonunda bana bir kitap hediye etti."
+     },
+     {
+      "t": "mcq",
+      "q": "Mutaxassis konstitutsiya haqida nima dedi?",
+      "opts": [
+       "barcha qonunlardan ustun turishini",
+       "juda uzunligini",
+       "o‘zgarmasligini",
+       "yangi yozilganini"
+      ],
+      "a": "barcha qonunlardan ustun turishini",
+      "why": "[[Anayasanın bütün yasaların üstünde yer aldığını söyledi.]]",
+      "say": "Gittim, çok yararlıydı. Anayasanın bütün yasaların üstünde yer aldığını söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Huquq va majburiyat haqida nima deyildi?",
+      "opts": [
+       "alohidaligi",
+       "bir xilligi",
+       "bir-biriga ziddligi",
+       "birga yurishi"
+      ],
+      "a": "birga yurishi",
+      "why": "[[hak ile yükümlülüğün birlikte yürüdüğünü]]",
+      "say": "Hayır, hak ile yükümlülüğün birlikte yürüdüğünü, birini istiyorsak ötekini de unutmamamız gerektiğini söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira nechta savol berdi?",
+      "opts": [
+       "hech qancha",
+       "bitta",
+       "o‘nta",
+       "yettita"
+      ],
+      "a": "yettita",
+      "why": "[[tam yedi soru sordum]]",
+      "say": "Ne güzel. Can, seminerde senin çok soru sorduğunu söyledi bana. Doğru, tam yedi soru sordum; uzman sonunda bana bir kitap hediye etti."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Maktabingiz yoki ishxonangizdagi qoidalar haqida kim nima deganini yozing (80+ so‘z): kamida 5 marta -diğini söylemek.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Geçen hafta okulumuzda kurallar üzerine bir toplantı yapıldı. Müdür, derslere zamanında gelmeyen öğrencilerin sayısının arttığını söyledi. Elif, sabah otobüslerin çok geç geldiğini anlattı. Murat ise evden her gün erken çıktığını, ama yolda trafik yüzünden geç kaldığını söyledi. Öğretmenimiz, telefonların derste dikkatimizi dağıttığını söyledi. Ben telefonumu derste kapattığımı söyledim. Bazı öğrenciler kütüphanede yüksek sesle konuşulduğunu anlattılar. Nodira, kuralları hep birlikte yazdığımızı hatırlattı. Sonunda herkes kurallara uyulması gerektiğini söyledi. Toplantı çok yararlı geçti, çünkü herkes düşüncesini rahatça anlattı. Yeni kurallar gelecek hafta yürürlüğe girecek.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 261,
+  "title": "Olduğunu söyledi: ot-kesimli gap",
+  "focus": "«…ekanini, borligini, yo‘qligini» aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Olduğunu söyledi: ot-kesimli gap",
+    "min": 12,
+    "explain": "Kesim fe’l emas, ot/sifat, **var/yok** bo‘lsa — **olmak** yordamga keladi.\n\n**Ot / sifat → olduğunu** (o‘zbekcha «ekanini»):\nCan: «Haklıyım.» → [[Can haklı olduğunu söyledi.]] — Can haq ekanini aytdi.\n«Bu sözleşme geçersiz.» → [[Sözleşmenin geçersiz olduğunu söyledi.]] — Shartnoma yaroqsiz ekanini aytdi.\n**değil → olmadığını:** [[Haklı olmadığını söyledi.]] — Haq emasligini aytdi.\n\n**Shaxslar:** [[haklı olduğumu]], [[haklı olduğunu]], [[haklı olduğumuzu]], [[haklı olduğunuzu]], [[haklı olduklarını]]\n\n**var → olduğunu, yok → olmadığını:**\n«Vaktim var.» → [[Vaktinin olduğunu söyledi.]] — Vaqti borligini aytdi.\n«Param yok.» → [[Parasının olmadığını söyledi.]] — Puli yo‘qligini aytdi.\n**Var bu yerda g‘oyib bo‘ladi:** «vaktinin var olduğunu» demaymiz.\n\n**O‘rin-joy:** «Fiş çantada.» → [[Fişin çantada olduğunu söyledi.]] — Chek sumkada ekanini aytdi.\n**Otga ham:** «O, avukat.» → [[Onun avukat olduğunu söyledi.]]\n\n**Qaratqichli ega qayerda?** Yangi ega → -in bilan: [[ürünün bozuk olduğunu]]. Aytuvchining o‘zi → ega tushadi: [[yorgun olduğunu]].\n\n⚠️ Aldamchi: [[iade]] — qaytarish; [[fiş]] — chek; [[ayıplı]] — nuqsonli («aybli» emas! aybdor — [[suçlu]]); [[taraf]] — tomon (shartnomada).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Can: «Haklıyım.» → [[Can haklı ___ söyledi.]]",
+      "opts": [
+       "olduğumu",
+       "olduğunu",
+       "olduklarını",
+       "olduğu"
+      ],
+      "a": "olduğunu",
+      "why": "U → [[haklı olduğunu]].",
+      "sayA": "Can haklı olduğunu söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Satıcı: «Fişiniz yok.» (menga) → [[Satıcı fişimin ___ söyledi.]]",
+      "opts": [
+       "değildiğini",
+       "olduğunu",
+       "yok olduğunu",
+       "olmadığını"
+      ],
+      "a": "olmadığını",
+      "why": "yok → [[olmadığını]].",
+      "sayA": "Satıcı fişimin olmadığını söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "«Men haq ekanimni aytdim»:",
+      "opts": [
+       "Haklı olduğunu söyledim.",
+       "Haklıyım olduğu söyledim.",
+       "Haklılığım olmadım söyledim.",
+       "Haklı olduğumu söyledim."
+      ],
+      "a": "Haklı olduğumu söyledim.",
+      "why": "Men → [[olduğumu]].",
+      "sayA": "olduğumu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Avukat, sözleşme___ geçersiz olduğunu söyledi.]]",
+      "opts": [
+       "nin",
+       "ye",
+       "nde",
+       "yi"
+      ],
+      "a": "nin",
+      "why": "Ega qaratqichda: [[sözleşmenin]].",
+      "sayA": "Avukat, sözleşmenin geçersiz olduğunu söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "[[ayıplı ürün]] — ma’nosi?",
+      "opts": [
+       "taqiqlangan mol",
+       "nuqsonli mahsulot",
+       "aybdor sotuvchi",
+       "arzon mahsulot"
+      ],
+      "a": "nuqsonli mahsulot",
+      "why": "Aldamchi: [[ayıplı]] — nuqsonli.",
+      "say": "ayıplı ürün"
+     },
+     {
+      "t": "mcq",
+      "q": "Elif: «Suçlu değilim.» →",
+      "opts": [
+       "Elif suçlu olmadığını söyledi.",
+       "Elif suçlu olduğunu söylemedi.",
+       "Elif suçsuz olmadığını söyledi.",
+       "Elif suçlu değil olduğunu söyledi."
+      ],
+      "a": "Elif suçlu olmadığını söyledi.",
+      "why": "değil → [[olmadığını]].",
+      "sayA": "olmadığını"
+     },
+     {
+      "t": "gap",
+      "q": "Murat: «Garanti belgesi çekmecede.» → Murat, garanti belgesinin çekmecede ___ söyledi.",
+      "a": "olduğunu|oldugunu",
+      "why": "[[Murat, garanti belgesinin çekmecede olduğunu söyledi.]]",
+      "sayA": "Murat, garanti belgesinin çekmecede olduğunu söyledi."
+     },
+     {
+      "t": "gap",
+      "q": "Biz: «Memnun değiliz.» → Memnun ___ söyledik.",
+      "a": "olmadığımızı|olmadigimizi",
+      "why": "[[Memnun olmadığımızı söyledik.]]",
+      "sayA": "Memnun olmadığımızı söyledik."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "cayma hakkı",
+      "pos": "",
+      "uz": "(xariddan) voz kechish huquqi",
+      "ex": "İnternet alışverişinde cayma hakkınız var. — Internet xaridida voz kechish huquqingiz bor",
+      "pic": "🔙"
+     },
+     {
+      "w": "kefil",
+      "pos": "",
+      "uz": "kafil",
+      "ex": "Kira sözleşmesinde bir kefil istediler. — Ijara shartnomasida kafil so‘rashdi",
+      "pic": "🧑‍🤝‍🧑"
+     },
+     {
+      "w": "ayıplı ürün",
+      "pos": "",
+      "uz": "nuqsonli mahsulot",
+      "ex": "Mağaza ayıplı ürünü geri aldı. — Do‘kon nuqsonli mahsulotni qaytarib oldi",
+      "pic": "🧩"
+     },
+     {
+      "w": "iade etmek",
+      "pos": "",
+      "uz": "qaytarib bermoq",
+      "ex": "Ayakkabıyı iki gün sonra iade ettim. — Poyabzalni ikki kundan keyin qaytardim",
+      "pic": "↩️"
+     },
+     {
+      "w": "garanti belgesi",
+      "pos": "",
+      "uz": "kafolat hujjati",
+      "ex": "Garanti belgesini sakın atmayın. — Kafolat hujjatini aslo tashlamang",
+      "pic": "🛡️"
+     },
+     {
+      "w": "kusurlu",
+      "pos": "",
+      "uz": "nuqsonli, kamchilikli",
+      "ex": "Kusurlu malı hemen değiştirdiler. — Nuqsonli molni darhol almashtirishdi",
+      "pic": "🧩"
+     },
+     {
+      "w": "geçersiz",
+      "pos": "",
+      "uz": "yaroqsiz, kuchga ega emas",
+      "ex": "İmzasız belge geçersizdir. — Imzosiz hujjat yaroqsizdir",
+      "pic": "❌"
+     },
+     {
+      "w": "tazminat",
+      "pos": "",
+      "uz": "tovon puli, kompensatsiya",
+      "ex": "Şirket yolculara tazminat ödedi. — Shirkat yo‘lovchilarga tovon to‘ladi",
+      "pic": "💶"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«kafil» turkchada qaysi?",
+      "opts": [
+       "kefil",
+       "kasap",
+       "yok",
+       "fark etmek"
+      ],
+      "a": "kefil",
+      "why": "[[Kira sözleşmesinde bir kefil istediler.]] — Ijara shartnomasida kafil so‘rashdi.",
+      "sayA": "kefil"
+     },
+     {
+      "t": "mcq",
+      "q": "«nuqsonli mahsulot» turkchada qaysi?",
+      "opts": [
+       "kırılmak",
+       "damar",
+       "elbette",
+       "ayıplı ürün"
+      ],
+      "a": "ayıplı ürün",
+      "why": "[[Mağaza ayıplı ürünü geri aldı.]] — Do‘kon nuqsonli mahsulotni qaytarib oldi.",
+      "sayA": "ayıplı ürün"
+     },
+     {
+      "t": "mcq",
+      "q": "[[garanti belgesi]] — ma’nosi?",
+      "opts": [
+       "kafolat hujjati",
+       "non",
+       "yodlamoq",
+       "aytmoq"
+      ],
+      "a": "kafolat hujjati",
+      "why": "[[Garanti belgesini sakın atmayın.]] — Kafolat hujjatini aslo tashlamang.",
+      "say": "garanti belgesi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ayıplı ürün]] — ma’nosi?",
+      "opts": [
+       "juma",
+       "sho‘x, to‘polonchi",
+       "nuqsonli mahsulot",
+       "tutun"
+      ],
+      "a": "nuqsonli mahsulot",
+      "why": "[[Mağaza ayıplı ürünü geri aldı.]] — Do‘kon nuqsonli mahsulotni qaytarib oldi.",
+      "say": "ayıplı ürün"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaytarib bermoq» turkchada qaysi?",
+      "opts": [
+       "iade etmek",
+       "kütüphane",
+       "yeni",
+       "yönetmek"
+      ],
+      "a": "iade etmek",
+      "why": "[[Ayakkabıyı iki gün sonra iade ettim.]] — Poyabzalni ikki kundan keyin qaytardim.",
+      "sayA": "iade etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«kafolat hujjati» turkchada qaysi?",
+      "opts": [
+       "uyarınca",
+       "garanti belgesi",
+       "kıta",
+       "tuzlu"
+      ],
+      "a": "garanti belgesi",
+      "why": "[[Garanti belgesini sakın atmayın.]] — Kafolat hujjatini aslo tashlamang.",
+      "sayA": "garanti belgesi"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shakarsiz",
+       "qalpoq, shapka",
+       "mahsulot",
+       "nuqsonli mahsulot"
+      ],
+      "a": "nuqsonli mahsulot",
+      "why": "[[ayıplı ürün]] — nuqsonli mahsulot.",
+      "say": "ayıplı ürün"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kefil]] — ma’nosi?",
+      "opts": [
+       "orol",
+       "kafil",
+       "kutib olmoq",
+       "ta’mirlamoq (tarixiy obidani)"
+      ],
+      "a": "kafil",
+      "why": "[[Kira sözleşmesinde bir kefil istediler.]] — Ijara shartnomasida kafil so‘rashdi.",
+      "say": "kefil"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kurtka, kostyum usti",
+       "hamshira",
+       "kafil",
+       "mebel"
+      ],
+      "a": "kafil",
+      "why": "[[kefil]] — kafil.",
+      "say": "kefil"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dazmollamoq",
+       "bakteriya",
+       "yaroqsiz, kuchga ega emas",
+       "bodring"
+      ],
+      "a": "yaroqsiz, kuchga ega emas",
+      "why": "[[geçersiz]] — yaroqsiz, kuchga ega emas.",
+      "say": "geçersiz"
+     },
+     {
+      "t": "mcq",
+      "q": "«tovon puli, kompensatsiya» turkchada qaysi?",
+      "opts": [
+       "tazminat",
+       "enkaz",
+       "konser",
+       "ihtimal"
+      ],
+      "a": "tazminat",
+      "why": "[[Şirket yolculara tazminat ödedi.]] — Shirkat yo‘lovchilarga tovon to‘ladi.",
+      "sayA": "tazminat"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nuqsonli, kamchilikli",
+       "kuy, musiqa asari",
+       "shoshilmoq",
+       "qayiq"
+      ],
+      "a": "nuqsonli, kamchilikli",
+      "why": "[[kusurlu]] — nuqsonli, kamchilikli.",
+      "say": "kusurlu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[geçersiz]] — ma’nosi?",
+      "opts": [
+       "yaroqsiz, kuchga ega emas",
+       "kurtak, g‘uncha",
+       "ishdan bo‘shamoq (o‘zi)",
+       "xazina (ko‘milgan)"
+      ],
+      "a": "yaroqsiz, kuchga ega emas",
+      "why": "[[İmzasız belge geçersizdir.]] — Imzosiz hujjat yaroqsizdir.",
+      "say": "geçersiz"
+     },
+     {
+      "t": "mcq",
+      "q": "«(xariddan) voz kechish huquqi» turkchada qaysi?",
+      "opts": [
+       "cayma hakkı",
+       "temiz",
+       "altını çizmek",
+       "dokumak"
+      ],
+      "a": "cayma hakkı",
+      "why": "[[İnternet alışverişinde cayma hakkınız var.]] — Internet xaridida voz kechish huquqingiz bor.",
+      "sayA": "cayma hakkı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[iade etmek]] — ma’nosi?",
+      "opts": [
+       "qaytarib bermoq",
+       "taramoq",
+       "yordam",
+       "imkonsiz"
+      ],
+      "a": "qaytarib bermoq",
+      "why": "[[Ayakkabıyı iki gün sonra iade ettim.]] — Poyabzalni ikki kundan keyin qaytardim.",
+      "say": "iade etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«yaroqsiz, kuchga ega emas» turkchada qaysi?",
+      "opts": [
+       "başlamak",
+       "biniş",
+       "geçersiz",
+       "kuzen"
+      ],
+      "a": "geçersiz",
+      "why": "[[İmzasız belge geçersizdir.]] — Imzosiz hujjat yaroqsizdir.",
+      "sayA": "geçersiz"
+     },
+     {
+      "t": "mcq",
+      "q": "«nuqsonli, kamchilikli» turkchada qaysi?",
+      "opts": [
+       "süslemek",
+       "barınak",
+       "kusurlu",
+       "cümle"
+      ],
+      "a": "kusurlu",
+      "why": "[[Kusurlu malı hemen değiştirdiler.]] — Nuqsonli molni darhol almashtirishdi.",
+      "sayA": "kusurlu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[cayma hakkı]] — ma’nosi?",
+      "opts": [
+       "xola",
+       "(xariddan) voz kechish huquqi",
+       "yetmish",
+       "ijtimoiy"
+      ],
+      "a": "(xariddan) voz kechish huquqi",
+      "why": "[[İnternet alışverişinde cayma hakkınız var.]] — Internet xaridida voz kechish huquqingiz bor.",
+      "say": "cayma hakkı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tazminat]] — ma’nosi?",
+      "opts": [
+       "tovon puli, kompensatsiya",
+       "kelishuv, bitim",
+       "ayiq",
+       "dars qoldirish"
+      ],
+      "a": "tovon puli, kompensatsiya",
+      "why": "[[Şirket yolculara tazminat ödedi.]] — Shirkat yo‘lovchilarga tovon to‘ladi.",
+      "say": "tazminat"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kusurlu]] — ma’nosi?",
+      "opts": [
+       "orqa",
+       "nuqsonli, kamchilikli",
+       "haqiqat; haqiqiy",
+       "chamadon"
+      ],
+      "a": "nuqsonli, kamchilikli",
+      "why": "[[Kusurlu malı hemen değiştirdiler.]] — Nuqsonli molni darhol almashtirishdi.",
+      "say": "kusurlu"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Konuşan Saat\nAyşe Hanım internetten «akıllı» bir duvar saati satın aldı. Reklamda saatin zamanı sesli söylediği, hava durumunu bildirdiği ve tamamen sessiz olduğu yazılıydı. Ayşe Hanım, hem konuşan hem sessiz bir saatin nasıl mümkün olduğunu merak etti ama yine de sipariş verdi.\nSaat geldi. İlk gece tam üçte bağırdı: «Günaydın! Hava güneşli!» Ertesi gün Ayşe Hanım şirketi aradı ve ürünün ayıplı olduğunu söyledi. Görevli, saatin bozuk olmadığını, yalnızca Brezilya saatine göre çalıştığını anlattı. Ayşe Hanım Brezilya’da yaşamadığını söyledi ve saati iade etmek istedi. Görevli bu kez iade süresinin üç gün olduğunu ileri sürdü.\nAyşe Hanım’ın avukat bir komşusu vardı. Komşusu sözleşmeyi dikkatle okudu ve o maddenin geçersiz olduğunu söyledi: İnternetten alınan ürünlerde tüketicinin on dört gün içinde cayma hakkı vardı. Ayrıca faturanın ve garanti belgesinin hazır olduğunu görünce çok sevindi.\nAyşe Hanım kısa bir dilekçe yazdı. İki gün sonra şirketten özür mektubu geldi; parasının hesabında olduğunu bildirdiler. Saati de geri istemediler. Şimdi saat komşu avukatın bürosunda asılı. Geceleri boş odada «Günaydın!» diye bağırıyor, ama bundan kimsenin şikâyeti yok.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Reklamada soat haqida nima yozilgan edi?",
+      "opts": [
+       "faqat Braziliya vaqtini aytadi",
+       "faqat jimjit",
+       "musiqa chaladi",
+       "ham gapiradi, ham jimjit"
+      ],
+      "a": "ham gapiradi, ham jimjit",
+      "why": "[[tamamen sessiz olduğu yazılıydı]]",
+      "sayA": "tamamen sessiz olduğu yazılıydı"
+     },
+     {
+      "t": "mcq",
+      "q": "Xodim soat haqida nima dedi?",
+      "opts": [
+       "eskiligini",
+       "buzilganini",
+       "sotilmasligini",
+       "Braziliya vaqtida ishlashini"
+      ],
+      "a": "Braziliya vaqtida ishlashini",
+      "why": "[[yalnızca Brezilya saatine göre çalıştığını]]",
+      "sayA": "yalnızca Brezilya saatine göre çalıştığını"
+     },
+     {
+      "t": "mcq",
+      "q": "Advokat qo‘shni nimani aniqladi?",
+      "opts": [
+       "chek yo‘qligini",
+       "Ayşe xonim nohaqligini",
+       "shartnoma bandi yaroqsizligini",
+       "soat arzonligini"
+      ],
+      "a": "shartnoma bandi yaroqsizligini",
+      "why": "[[o maddenin geçersiz olduğunu söyledi]]",
+      "sayA": "o maddenin geçersiz olduğunu söyledi"
+     },
+     {
+      "t": "mcq",
+      "q": "Soat hozir qayerda?",
+      "opts": [
+       "Braziliyada",
+       "Ayşe xonimning uyida",
+       "advokatning idorasida",
+       "shirkatda"
+      ],
+      "a": "advokatning idorasida",
+      "why": "[[Şimdi saat komşu avukatın bürosunda asılı.]]",
+      "sayA": "Şimdi saat komşu avukatın bürosunda asılı."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Do‘konda qaytarish",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: İyi günler, dün sizden aldığım bu ütünün bozuk olduğunu fark ettim.\nB: Geçmiş olsun efendim, ürünü satın alırken faturanızı aldınız mı?\nA: Evet, faturam da garanti belgem de burada, buyurun bakın.\nB: Teşekkürler. Teknik servis, düğmenin kırık olduğunu ama garantinin bunu kapsadığını söylüyor.\nA: Ben tamir istemiyorum; tüketicinin yeni ürün isteme hakkının olduğunu biliyorum.\nB: Haklısınız, ancak bu modelin şu anda depoda olmadığını söylemek zorundayım.\nA: O hâlde paramı geri almak istiyorum, bunun da mümkün olduğunu okudum.\nB: Elbette mümkün, iade işleminiz on dakika içinde tamamlanacaktır.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Elbette mümkün, iade işleminiz on dakika içinde tamamlanacaktır.",
+       "İyi günler, dün sizden aldığım bu ütünün bozuk olduğunu fark ettim.",
+       "Evet, faturam da garanti belgem de burada, buyurun bakın.",
+       "Haklısınız, ancak bu modelin şu anda depoda olmadığını söylemek zorundayım."
+      ],
+      "a": "İyi günler, dün sizden aldığım bu ütünün bozuk olduğunu fark ettim.",
+      "why": "[[İyi günler, dün sizden aldığım bu ütünün bozuk olduğunu fark ettim.]]",
+      "say": "İyi günler, dün sizden aldığım bu ütünün bozuk olduğunu fark ettim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Geçmiş olsun efendim, ürünü satın alırken faturanızı aldınız mı?",
+       "Teşekkürler. Teknik servis, düğmenin kırık olduğunu ama garantinin bunu kapsadığını söylüyor.",
+       "Evet, faturam da garanti belgem de burada, buyurun bakın.",
+       "İyi günler, dün sizden aldığım bu ütünün bozuk olduğunu fark ettim."
+      ],
+      "a": "Geçmiş olsun efendim, ürünü satın alırken faturanızı aldınız mı?",
+      "why": "[[Geçmiş olsun efendim, ürünü satın alırken faturanızı aldınız mı?]]",
+      "say": "Geçmiş olsun efendim, ürünü satın alırken faturanızı aldınız mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "O hâlde paramı geri almak istiyorum, bunun da mümkün olduğunu okudum.",
+       "Evet, faturam da garanti belgem de burada, buyurun bakın.",
+       "Teşekkürler. Teknik servis, düğmenin kırık olduğunu ama garantinin bunu kapsadığını söylüyor.",
+       "İyi günler, dün sizden aldığım bu ütünün bozuk olduğunu fark ettim."
+      ],
+      "a": "Evet, faturam da garanti belgem de burada, buyurun bakın.",
+      "why": "[[Evet, faturam da garanti belgem de burada, buyurun bakın.]]",
+      "say": "Evet, faturam da garanti belgem de burada, buyurun bakın."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ben tamir istemiyorum; tüketicinin yeni ürün isteme hakkının olduğunu biliyorum.",
+       "Elbette mümkün, iade işleminiz on dakika içinde tamamlanacaktır.",
+       "Geçmiş olsun efendim, ürünü satın alırken faturanızı aldınız mı?",
+       "Teşekkürler. Teknik servis, düğmenin kırık olduğunu ama garantinin bunu kapsadığını söylüyor."
+      ],
+      "a": "Teşekkürler. Teknik servis, düğmenin kırık olduğunu ama garantinin bunu kapsadığını söylüyor.",
+      "why": "[[Teşekkürler. Teknik servis, düğmenin kırık olduğunu ama garantinin bunu kapsadığını söylüyor.]]",
+      "say": "Teşekkürler. Teknik servis, düğmenin kırık olduğunu ama garantinin bunu kapsadığını söylüyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ben tamir istemiyorum; tüketicinin yeni ürün isteme hakkının olduğunu biliyorum.",
+       "Evet, faturam da garanti belgem de burada, buyurun bakın.",
+       "O hâlde paramı geri almak istiyorum, bunun da mümkün olduğunu okudum.",
+       "Teşekkürler. Teknik servis, düğmenin kırık olduğunu ama garantinin bunu kapsadığını söylüyor."
+      ],
+      "a": "Ben tamir istemiyorum; tüketicinin yeni ürün isteme hakkının olduğunu biliyorum.",
+      "why": "[[Ben tamir istemiyorum; tüketicinin yeni ürün isteme hakkının olduğunu biliyorum.]]",
+      "say": "Ben tamir istemiyorum; tüketicinin yeni ürün isteme hakkının olduğunu biliyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Teşekkürler. Teknik servis, düğmenin kırık olduğunu ama garantinin bunu kapsadığını söylüyor.",
+       "Geçmiş olsun efendim, ürünü satın alırken faturanızı aldınız mı?",
+       "İyi günler, dün sizden aldığım bu ütünün bozuk olduğunu fark ettim.",
+       "Haklısınız, ancak bu modelin şu anda depoda olmadığını söylemek zorundayım."
+      ],
+      "a": "Haklısınız, ancak bu modelin şu anda depoda olmadığını söylemek zorundayım.",
+      "why": "[[Haklısınız, ancak bu modelin şu anda depoda olmadığını söylemek zorundayım.]]",
+      "say": "Haklısınız, ancak bu modelin şu anda depoda olmadığını söylemek zorundayım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Haklısınız, ancak bu modelin şu anda depoda olmadığını söylemek zorundayım.",
+       "Elbette mümkün, iade işleminiz on dakika içinde tamamlanacaktır.",
+       "O hâlde paramı geri almak istiyorum, bunun da mümkün olduğunu okudum.",
+       "Evet, faturam da garanti belgem de burada, buyurun bakın."
+      ],
+      "a": "O hâlde paramı geri almak istiyorum, bunun da mümkün olduğunu okudum.",
+      "why": "[[O hâlde paramı geri almak istiyorum, bunun da mümkün olduğunu okudum.]]",
+      "say": "O hâlde paramı geri almak istiyorum, bunun da mümkün olduğunu okudum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, faturam da garanti belgem de burada, buyurun bakın.",
+       "Geçmiş olsun efendim, ürünü satın alırken faturanızı aldınız mı?",
+       "Elbette mümkün, iade işleminiz on dakika içinde tamamlanacaktır.",
+       "Haklısınız, ancak bu modelin şu anda depoda olmadığını söylemek zorundayım."
+      ],
+      "a": "Elbette mümkün, iade işleminiz on dakika içinde tamamlanacaktır.",
+      "why": "[[Elbette mümkün, iade işleminiz on dakika içinde tamamlanacaktır.]]",
+      "say": "Elbette mümkün, iade işleminiz on dakika içinde tamamlanacaktır."
+     },
+     {
+      "t": "mcq",
+      "q": "Xaridor nimani payqadi?",
+      "opts": [
+       "dazmol buzuq ekanini",
+       "chek yo‘qligini",
+       "kafolat tugaganini",
+       "dazmol qimmatligini"
+      ],
+      "a": "dazmol buzuq ekanini",
+      "why": "[[bu ütünün bozuk olduğunu fark ettim]]",
+      "say": "İyi günler, dün sizden aldığım bu ütünün bozuk olduğunu fark ettim."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega dazmolni almashtirib bo‘lmaydi?",
+      "opts": [
+       "kafolat tugagan",
+       "chek yo‘q",
+       "bu model omborda yo‘q",
+       "usta kelmagan"
+      ],
+      "a": "bu model omborda yo‘q",
+      "why": "[[bu modelin şu anda depoda olmadığını]]",
+      "say": "Haklısınız, ancak bu modelin şu anda depoda olmadığını söylemek zorundayım."
+     },
+     {
+      "t": "mcq",
+      "q": "Pul qachon qaytariladi?",
+      "opts": [
+       "o‘n daqiqada",
+       "ertaga",
+       "bir haftada",
+       "qaytarilmaydi"
+      ],
+      "a": "o‘n daqiqada",
+      "why": "[[iade işleminiz on dakika içinde tamamlanacaktır]]",
+      "say": "Elbette mümkün, iade işleminiz on dakika içinde tamamlanacaktır."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Sotib olgan buyumingiz nuqsonli chiqqani va sotuvchi bilan suhbatingiz haqida yozing (80+ so‘z): olduğunu, olmadığını.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Geçen ay pazardaki büyük mağazadan bir kulaklık satın aldım. Eve gelince sol tarafının bozuk olduğunu fark ettim. Ertesi gün mağazaya gittim ve ürünün ayıplı olduğunu söyledim. Satıcı önce kulaklığın bozuk olmadığını, benim telefonumun eski olduğunu ileri sürdü. Ben telefonumun yeni olduğunu söyledim ve faturayı gösterdim. Satıcı bu kez garanti belgesinin gerekli olduğunu söyledi. Şanslıydım, belge çantamdaydı. Mağaza müdürü geldi, benim haklı olduğumu ve tüketicinin ürünü iade edebildiğini söyledi. Kulaklığı iade ettim ve paramı geri aldım. O günden beri faturaları atmıyorum, çünkü onların ne kadar önemli olduğunu biliyorum.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 262,
+  "title": "Geleceğini söyledi: -(y)eceğini",
+  "focus": "Kelasi zamondagi gapni «…ajagini, …ishini» deb yetkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Geleceğini söyledi: -(y)eceğini",
+    "min": 12,
+    "explain": "Asl gap kelasi zamonda bo‘lsa — **-(y)ecek + egalik + -(n)i**; k → ğ:\n\nAli: «Geleceğim.» → [[Ali geleceğini söyledi.]] — Ali kelishini (kelajagini) aytdi.\n\n**Shaxslar:** [[geleceğimi]], [[geleceğini]], [[geleceğini]], [[geleceğimizi]], [[geleceğinizi]], [[geleceklerini]] (onlar: k qoladi)\n**Uyg‘unlik:** [[yapacağını]], [[okuyacağını]], [[göreceğini]]; t → d: [[gideceğini]]; torayish: [[diyeceğini]], [[yiyeceğini]]\n**Inkor:** [[gelmeyeceğini]], [[yapmayacağını]]\n**Ot-kesim:** «Hazır olacağım.» → [[Hazır olacağını söyledi.]]\n\n**Juftlik — eng muhim farq:**\n[[Geldiğini söyledi.]] — Kelganini (kelayotganini) aytdi.\n[[Geleceğini söyledi.]] — Kelishini (hali kelmagan) aytdi.\n\n**Zamon bosh gapga bog‘liq emas:** [[Geleceğini söylüyor.]] [[Geleceğini söyledi.]] [[Geleceğini söyleyecek.]]\n\n**Boshqa ega:** [[Avukat, davanın uzun süreceğini düşünüyor.]] — Advokat ish uzoq davom etadi, deb o‘ylaydi.\n**Payt so‘zlari ko‘chadi:** «Yarın geleceğim.» → [[Ertesi gün geleceğini söyledi.]] «Bugün» → [[o gün]], «dün» → [[bir gün önce]], «burada» → [[orada]].\n\n⚠️ O‘zbekcha «kelishini aytdi»ni [[gelmesini söyledi]] deb tarjima qilmang — u «kelsin, dedi» bo‘ladi (263–264-kunlarda).\n⚠️ Aldamchi: [[dava]] — sud ishi («davo» emas); [[savunma]] — himoya nutqi; [[tanık]] — guvoh; [[karar]] — qaror, hukm.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ali: «Yarın geleceğim.» → [[Ali ertesi gün gel___ söyledi.]]",
+      "opts": [
+       "eceğini",
+       "eceğimi",
+       "eceklerini",
+       "diğini"
+      ],
+      "a": "eceğini",
+      "why": "Kelasi, u: [[geleceğini]].",
+      "sayA": "Ali ertesi gün geleceğini söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Tanıklar: «Konuşmayacağız.» → [[Tanıklar konuş___ söylediler.]]",
+      "opts": [
+       "mayacaklarını",
+       "mayacağımızı",
+       "mayacakları",
+       "madıklarını"
+      ],
+      "a": "mayacaklarını",
+      "why": "onlar, inkor: [[konuşmayacaklarını]].",
+      "sayA": "Tanıklar konuşmayacaklarını söylediler."
+     },
+     {
+      "t": "mcq",
+      "q": "Men: «Doğruyu söyleyeceğim.» → [[Doğruyu söyle___ söyledim.]]",
+      "opts": [
+       "yeceğimi",
+       "diğimi",
+       "yecekleri",
+       "yeceğini"
+      ],
+      "a": "yeceğimi",
+      "why": "Men: [[söyleyeceğimi]].",
+      "sayA": "Doğruyu söyleyeceğimi söyledim."
+     },
+     {
+      "t": "mcq",
+      "q": "«Advokat ish uzoq davom etadi, deb o‘ylaydi»:",
+      "opts": [
+       "Avukat, davayı uzun süreceğini düşünüyor.",
+       "Avukat, davanın uzun süreceğini düşünüyor.",
+       "Avukat, dava uzun süreceğimi düşünüyor.",
+       "Avukat, davanın uzun sürdüğünü düşünüyor."
+      ],
+      "a": "Avukat, davanın uzun süreceğini düşünüyor.",
+      "why": "Ega -nın, kelasi -eceği: [[davanın uzun süreceğini]].",
+      "sayA": "davanın uzun süreceğini"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Hâkimin geldiğini söyledi.]] va [[Hâkimin geleceğini söyledi.]] farqi?",
+      "opts": [
+       "ikkalasida ham kelmagan",
+       "birinchisida sudya kelgan, ikkinchisida hali yo‘q",
+       "birinchisida hali kelmagan",
+       "farqi yo‘q"
+      ],
+      "a": "birinchisida sudya kelgan, ikkinchisida hali yo‘q",
+      "why": "-dik — bo‘lgan, -ecek — bo‘ladigan ish.",
+      "say": "Hâkimin geldiğini söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Selin (dün): «Bugün duruşmaya gideceğim.» Bugun qanday yetkazamiz?",
+      "opts": [
+       "Selin o gün duruşmaya gideceğini söyledi.",
+       "Selin o gün duruşmaya gidecekleri söyledi.",
+       "Selin yarın duruşmaya gittiğini söyledi.",
+       "Selin bugün duruşmaya gideceğimi söyledi."
+      ],
+      "a": "Selin o gün duruşmaya gideceğini söyledi.",
+      "why": "«bugün» → [[o gün]].",
+      "sayA": "o gün"
+     },
+     {
+      "t": "gap",
+      "q": "Hâkim: «Karar cuma günü açıklanacak.» → Hâkim, kararın cuma günü ___ söyledi.",
+      "a": "açıklanacağını|aciklanacagini",
+      "why": "[[Hâkim, kararın cuma günü açıklanacağını söyledi.]]",
+      "sayA": "Hâkim, kararın cuma günü açıklanacağını söyledi."
+     },
+     {
+      "t": "gap",
+      "q": "Biz: «İtiraz edeceğiz.» → İtiraz ___ söyledik.",
+      "a": "edeceğimizi|edecegimizi",
+      "why": "Biz: [[İtiraz edeceğimizi söyledik.]]",
+      "sayA": "İtiraz edeceğimizi söyledik."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "dava açmak",
+      "pos": "",
+      "uz": "sudga da’vo qilmoq",
+      "ex": "Şirkete karşı dava açtılar. — Shirkatga qarshi sudga da’vo qilishdi",
+      "pic": "📂"
+     },
+     {
+      "w": "davacı",
+      "pos": "",
+      "uz": "da’vogar",
+      "ex": "Davacı, duruşmaya erken geldi. — Da’vogar sud majlisiga erta keldi",
+      "pic": "🙋"
+     },
+     {
+      "w": "davalı",
+      "pos": "",
+      "uz": "javobgar (suddagi)",
+      "ex": "Davalı suçlamayı kabul etmedi. — Javobgar ayblovni tan olmadi",
+      "pic": "🧍"
+     },
+     {
+      "w": "duruşma",
+      "pos": "",
+      "uz": "sud majlisi",
+      "ex": "Duruşma saat onda başlayacak. — Sud majlisi soat o‘nda boshlanadi",
+      "pic": "🏛️"
+     },
+     {
+      "w": "hâkim",
+      "pos": "",
+      "uz": "sudya",
+      "ex": "Hâkim iki tarafı da dinledi. — Sudya ikkala tomonni ham tingladi",
+      "pic": "👨‍⚖️"
+     },
+     {
+      "w": "savunma",
+      "pos": "",
+      "uz": "himoya, himoya nutqi",
+      "ex": "Avukatın savunması bir saat sürdü. — Advokatning himoya nutqi bir soat davom etdi",
+      "pic": "🛡️"
+     },
+     {
+      "w": "tanıklık etmek",
+      "pos": "",
+      "uz": "guvohlik bermoq",
+      "ex": "Komşumuz mahkemede tanıklık etti. — Qo‘shnimiz sudda guvohlik berdi",
+      "pic": "👁️"
+     },
+     {
+      "w": "temyiz etmek",
+      "pos": "",
+      "uz": "apellyatsiya bermoq (yuqori sudga)",
+      "ex": "Davalı karara karşı temyiz etti. — Javobgar qarorga qarshi apellyatsiya berdi",
+      "pic": "📤"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[tanıklık etmek]] — ma’nosi?",
+      "opts": [
+       "yara",
+       "adolat",
+       "guvohlik bermoq",
+       "asal oyi"
+      ],
+      "a": "guvohlik bermoq",
+      "why": "[[Komşumuz mahkemede tanıklık etti.]] — Qo‘shnimiz sudda guvohlik berdi.",
+      "say": "tanıklık etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "topshirmoq",
+       "uzatmoq",
+       "javobgar (suddagi)",
+       "tog‘a"
+      ],
+      "a": "javobgar (suddagi)",
+      "why": "[[davalı]] — javobgar (suddagi).",
+      "say": "davalı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[davalı]] — ma’nosi?",
+      "opts": [
+       "kayfiyat, rohat",
+       "yugurmoq",
+       "metro",
+       "javobgar (suddagi)"
+      ],
+      "a": "javobgar (suddagi)",
+      "why": "[[Davalı suçlamayı kabul etmedi.]] — Javobgar ayblovni tan olmadi.",
+      "say": "davalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«sud majlisi» turkchada qaysi?",
+      "opts": [
+       "alışkanlık",
+       "bina",
+       "ulaşmak",
+       "duruşma"
+      ],
+      "a": "duruşma",
+      "why": "[[Duruşma saat onda başlayacak.]] — Sud majlisi soat o‘nda boshlanadi.",
+      "sayA": "duruşma"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yerning tortish kuchi",
+       "da’vogar",
+       "yashirinmoq, bekinmoq",
+       "transport almashtirish"
+      ],
+      "a": "da’vogar",
+      "why": "[[davacı]] — da’vogar.",
+      "say": "davacı"
+     },
+     {
+      "t": "mcq",
+      "q": "«javobgar (suddagi)» turkchada qaysi?",
+      "opts": [
+       "oynamak",
+       "kulaklık",
+       "eşitlik",
+       "davalı"
+      ],
+      "a": "davalı",
+      "why": "[[Davalı suçlamayı kabul etmedi.]] — Javobgar ayblovni tan olmadi.",
+      "sayA": "davalı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[davacı]] — ma’nosi?",
+      "opts": [
+       "jarroh",
+       "da’vogar",
+       "kuyov",
+       "sariq"
+      ],
+      "a": "da’vogar",
+      "why": "[[Davacı, duruşmaya erken geldi.]] — Da’vogar sud majlisiga erta keldi.",
+      "say": "davacı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[duruşma]] — ma’nosi?",
+      "opts": [
+       "sud majlisi",
+       "qo‘shnichilik",
+       "darvozabon",
+       "ishqalamoq"
+      ],
+      "a": "sud majlisi",
+      "why": "[[Duruşma saat onda başlayacak.]] — Sud majlisi soat o‘nda boshlanadi.",
+      "say": "duruşma"
+     },
+     {
+      "t": "mcq",
+      "q": "«sudya» turkchada qaysi?",
+      "opts": [
+       "doksan",
+       "hâkim",
+       "kutup",
+       "ilgilenmek"
+      ],
+      "a": "hâkim",
+      "why": "[[Hâkim iki tarafı da dinledi.]] — Sudya ikkala tomonni ham tingladi.",
+      "sayA": "hâkim"
+     },
+     {
+      "t": "mcq",
+      "q": "«da’vogar» turkchada qaysi?",
+      "opts": [
+       "davacı",
+       "park",
+       "soru",
+       "buçuk"
+      ],
+      "a": "davacı",
+      "why": "[[Davacı, duruşmaya erken geldi.]] — Da’vogar sud majlisiga erta keldi.",
+      "sayA": "davacı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[savunma]] — ma’nosi?",
+      "opts": [
+       "kampaniya, aksiya",
+       "barmoq",
+       "hamkasb",
+       "himoya, himoya nutqi"
+      ],
+      "a": "himoya, himoya nutqi",
+      "why": "[[Avukatın savunması bir saat sürdü.]] — Advokatning himoya nutqi bir soat davom etdi.",
+      "say": "savunma"
+     },
+     {
+      "t": "mcq",
+      "q": "[[temyiz etmek]] — ma’nosi?",
+      "opts": [
+       "shift",
+       "apellyatsiya bermoq (yuqori sudga)",
+       "bitiruv",
+       "ho‘l, nam"
+      ],
+      "a": "apellyatsiya bermoq (yuqori sudga)",
+      "why": "[[Davalı karara karşı temyiz etti.]] — Javobgar qarorga qarshi apellyatsiya berdi.",
+      "say": "temyiz etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«apellyatsiya bermoq (yuqori sudga)» turkchada qaysi?",
+      "opts": [
+       "tabak",
+       "ısıtmak",
+       "temyiz etmek",
+       "kargaşa"
+      ],
+      "a": "temyiz etmek",
+      "why": "[[Davalı karara karşı temyiz etti.]] — Javobgar qarorga qarshi apellyatsiya berdi.",
+      "sayA": "temyiz etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "apellyatsiya bermoq (yuqori sudga)",
+       "qit’a",
+       "nechanchi",
+       "homilador"
+      ],
+      "a": "apellyatsiya bermoq (yuqori sudga)",
+      "why": "[[temyiz etmek]] — apellyatsiya bermoq (yuqori sudga).",
+      "say": "temyiz etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«guvohlik bermoq» turkchada qaysi?",
+      "opts": [
+       "öncü",
+       "tanıklık etmek",
+       "eskiden",
+       "kelime hazinesi"
+      ],
+      "a": "tanıklık etmek",
+      "why": "[[Komşumuz mahkemede tanıklık etti.]] — Qo‘shnimiz sudda guvohlik berdi.",
+      "sayA": "tanıklık etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[dava açmak]] — ma’nosi?",
+      "opts": [
+       "chamadon",
+       "sudga da’vo qilmoq",
+       "yangi (ovqat)",
+       "yolg‘on"
+      ],
+      "a": "sudga da’vo qilmoq",
+      "why": "[[Şirkete karşı dava açtılar.]] — Shirkatga qarshi sudga da’vo qilishdi.",
+      "say": "dava açmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hâkim]] — ma’nosi?",
+      "opts": [
+       "sudya",
+       "bormoq, ketmoq",
+       "bet, sahifa",
+       "nechanchi"
+      ],
+      "a": "sudya",
+      "why": "[[Hâkim iki tarafı da dinledi.]] — Sudya ikkala tomonni ham tingladi.",
+      "say": "hâkim"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "taramoq",
+       "yarmarka, ko‘rgazma",
+       "maydon (sport)",
+       "sudya"
+      ],
+      "a": "sudya",
+      "why": "[[hâkim]] — sudya.",
+      "say": "hâkim"
+     },
+     {
+      "t": "mcq",
+      "q": "«himoya, himoya nutqi» turkchada qaysi?",
+      "opts": [
+       "şaşkın",
+       "savunma",
+       "kargo",
+       "teklif"
+      ],
+      "a": "savunma",
+      "why": "[[Avukatın savunması bir saat sürdü.]] — Advokatning himoya nutqi bir soat davom etdi.",
+      "sayA": "savunma"
+     },
+     {
+      "t": "mcq",
+      "q": "«sudga da’vo qilmoq» turkchada qaysi?",
+      "opts": [
+       "ileri",
+       "makale",
+       "çığ",
+       "dava açmak"
+      ],
+      "a": "dava açmak",
+      "why": "[[Şirkete karşı dava açtılar.]] — Shirkatga qarshi sudga da’vo qilishdi.",
+      "sayA": "dava açmak"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Ceviz Ağacı Davası\nKomşu iki çiftçi, Murat ve Emre, yıllarca iyi geçindiler; ta ki Murat’ın ceviz ağacının dalları Emre’nin bahçesine uzanıncaya kadar. Her sonbahar cevizlerin yarısı Emre’nin toprağına düştü. Emre, kendi toprağına düşen cevizleri toplayacağını söyledi. Murat da ağacın kendisine ait olduğunu, tek bir ceviz bile vermeyeceğini söyledi. Sonunda dava açıldı.\nDuruşma günü salon doluydu. Davacı Murat, ağacı dedesinin diktiğini anlattı. Davalı Emre, yaprakları her yıl kendisinin temizlediğini, bundan sonra da temizleyeceğini söyledi. Köyün en yaşlı kadını tanıklık etti: Ağacı diken kişinin aslında iki dede olduğunu, fidanı birlikte aldıklarını anlattı.\nHâkim bir süre düşündü. Sonra, karar vermeden önce ağacı kendi gözüyle göreceğini söyledi. Ertesi gün hep birlikte bahçeye gittiler. Hâkim ağacın gövdesinde, neredeyse silinmiş iki isim buldu: «Ali ve Can, dost kaldıkça.» Bunlar iki komşunun dedeleriydi.\nUzun bir sessizlik oldu. Murat davasını geri alacağını söyledi. Emre de cevizleri her yıl yarı yarıya paylaşacaklarını, yaprakları ise birlikte toplayacaklarını ekledi. Taraflar uzlaştı, dosya kapandı. Hâkim, meslek hayatının en kısa kararını yazdığını söyledi: «Ağaç, dostluğundur.»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Emre yong‘oqlar haqida nima dedi?",
+      "opts": [
+       "yong‘oq kerak emasligini",
+       "daraxtni kesishini",
+       "o‘z yeriga tushganini terishini",
+       "hammasini sotishini"
+      ],
+      "a": "o‘z yeriga tushganini terishini",
+      "why": "[[kendi toprağına düşen cevizleri toplayacağını söyledi]]",
+      "sayA": "kendi toprağına düşen cevizleri toplayacağını söyledi"
+     },
+     {
+      "t": "mcq",
+      "q": "Keksa ayol nimaga guvohlik berdi?",
+      "opts": [
+       "yong‘oq o‘g‘irlanganiga",
+       "daraxtni ikki bobo birga ekkaniga",
+       "Murat haqligiga",
+       "daraxt juda yoshligiga"
+      ],
+      "a": "daraxtni ikki bobo birga ekkaniga",
+      "why": "[[Ağacı diken kişinin aslında iki dede olduğunu]]",
+      "sayA": "Ağacı diken kişinin aslında iki dede olduğunu"
+     },
+     {
+      "t": "mcq",
+      "q": "Sudya qaror oldidan nima qildi?",
+      "opts": [
+       "yong‘oq sanadi",
+       "daraxtni borib ko‘rdi",
+       "guvohni haydadi",
+       "kitob o‘qidi"
+      ],
+      "a": "daraxtni borib ko‘rdi",
+      "why": "[[ağacı kendi gözüyle göreceğini söyledi]]",
+      "sayA": "ağacı kendi gözüyle göreceğini söyledi"
+     },
+     {
+      "t": "mcq",
+      "q": "Ish qanday tugadi?",
+      "opts": [
+       "Murat yutdi",
+       "tomonlar murosaga keldi",
+       "Emre yutdi",
+       "daraxt kesildi"
+      ],
+      "a": "tomonlar murosaga keldi",
+      "why": "[[Taraflar uzlaştı, dosya kapandı.]]",
+      "sayA": "Taraflar uzlaştı, dosya kapandı."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Advokat huzurida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Avukat Hanım, duruşma yarın; hâkimin bana neler soracağını biliyor musunuz?\nB: Büyük ihtimalle olayı sizden dinleyecek. Sadece doğruyu söyleyeceğinizi unutmayın.\nA: Karşı tarafın iki tanık getireceğini duydum, biraz endişeliyim doğrusu.\nB: Endişelenmeyin. Tanıklardan biri gelmeyeceğini bugün telefonla bildirdi.\nA: Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum.\nB: En fazla iki duruşma olacağını düşünüyorum; belki karşı taraf uzlaşmak isteyecek.\nA: Uzlaşma teklif ederlerse ne yapacağımı bilmiyorum, sizce kabul edeyim mi?\nB: Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "En fazla iki duruşma olacağını düşünüyorum; belki karşı taraf uzlaşmak isteyecek.",
+       "Karşı tarafın iki tanık getireceğini duydum, biraz endişeliyim doğrusu.",
+       "Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir.",
+       "Avukat Hanım, duruşma yarın; hâkimin bana neler soracağını biliyor musunuz?"
+      ],
+      "a": "Avukat Hanım, duruşma yarın; hâkimin bana neler soracağını biliyor musunuz?",
+      "why": "[[Avukat Hanım, duruşma yarın; hâkimin bana neler soracağını biliyor musunuz?]]",
+      "say": "Avukat Hanım, duruşma yarın; hâkimin bana neler soracağını biliyor musunuz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Uzlaşma teklif ederlerse ne yapacağımı bilmiyorum, sizce kabul edeyim mi?",
+       "Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum.",
+       "En fazla iki duruşma olacağını düşünüyorum; belki karşı taraf uzlaşmak isteyecek.",
+       "Büyük ihtimalle olayı sizden dinleyecek. Sadece doğruyu söyleyeceğinizi unutmayın."
+      ],
+      "a": "Büyük ihtimalle olayı sizden dinleyecek. Sadece doğruyu söyleyeceğinizi unutmayın.",
+      "why": "[[Büyük ihtimalle olayı sizden dinleyecek. Sadece doğruyu söyleyeceğinizi unutmayın.]]",
+      "say": "Büyük ihtimalle olayı sizden dinleyecek. Sadece doğruyu söyleyeceğinizi unutmayın."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Endişelenmeyin. Tanıklardan biri gelmeyeceğini bugün telefonla bildirdi.",
+       "Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir.",
+       "Karşı tarafın iki tanık getireceğini duydum, biraz endişeliyim doğrusu.",
+       "Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum."
+      ],
+      "a": "Karşı tarafın iki tanık getireceğini duydum, biraz endişeliyim doğrusu.",
+      "why": "[[Karşı tarafın iki tanık getireceğini duydum, biraz endişeliyim doğrusu.]]",
+      "say": "Karşı tarafın iki tanık getireceğini duydum, biraz endişeliyim doğrusu."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Karşı tarafın iki tanık getireceğini duydum, biraz endişeliyim doğrusu.",
+       "Endişelenmeyin. Tanıklardan biri gelmeyeceğini bugün telefonla bildirdi.",
+       "Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir.",
+       "Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum."
+      ],
+      "a": "Endişelenmeyin. Tanıklardan biri gelmeyeceğini bugün telefonla bildirdi.",
+      "why": "[[Endişelenmeyin. Tanıklardan biri gelmeyeceğini bugün telefonla bildirdi.]]",
+      "say": "Endişelenmeyin. Tanıklardan biri gelmeyeceğini bugün telefonla bildirdi."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Uzlaşma teklif ederlerse ne yapacağımı bilmiyorum, sizce kabul edeyim mi?",
+       "Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum.",
+       "Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir.",
+       "Avukat Hanım, duruşma yarın; hâkimin bana neler soracağını biliyor musunuz?"
+      ],
+      "a": "Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum.",
+      "why": "[[Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum.]]",
+      "say": "Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Endişelenmeyin. Tanıklardan biri gelmeyeceğini bugün telefonla bildirdi.",
+       "Uzlaşma teklif ederlerse ne yapacağımı bilmiyorum, sizce kabul edeyim mi?",
+       "En fazla iki duruşma olacağını düşünüyorum; belki karşı taraf uzlaşmak isteyecek.",
+       "Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum."
+      ],
+      "a": "En fazla iki duruşma olacağını düşünüyorum; belki karşı taraf uzlaşmak isteyecek.",
+      "why": "[[En fazla iki duruşma olacağını düşünüyorum; belki karşı taraf uzlaşmak isteyecek.]]",
+      "say": "En fazla iki duruşma olacağını düşünüyorum; belki karşı taraf uzlaşmak isteyecek."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Büyük ihtimalle olayı sizden dinleyecek. Sadece doğruyu söyleyeceğinizi unutmayın.",
+       "Davanın ne kadar süreceğini düşünüyorsunuz, aylarca beklemek istemiyorum.",
+       "Uzlaşma teklif ederlerse ne yapacağımı bilmiyorum, sizce kabul edeyim mi?",
+       "Karşı tarafın iki tanık getireceğini duydum, biraz endişeliyim doğrusu."
+      ],
+      "a": "Uzlaşma teklif ederlerse ne yapacağımı bilmiyorum, sizce kabul edeyim mi?",
+      "why": "[[Uzlaşma teklif ederlerse ne yapacağımı bilmiyorum, sizce kabul edeyim mi?]]",
+      "say": "Uzlaşma teklif ederlerse ne yapacağımı bilmiyorum, sizce kabul edeyim mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Uzlaşma teklif ederlerse ne yapacağımı bilmiyorum, sizce kabul edeyim mi?",
+       "Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir.",
+       "Karşı tarafın iki tanık getireceğini duydum, biraz endişeliyim doğrusu.",
+       "Avukat Hanım, duruşma yarın; hâkimin bana neler soracağını biliyor musunuz?"
+      ],
+      "a": "Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir.",
+      "why": "[[Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir.]]",
+      "say": "Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir."
+     },
+     {
+      "t": "mcq",
+      "q": "Guvohlardan biri nimani bildirdi?",
+      "opts": [
+       "kechikishini",
+       "kelishini",
+       "kelmasligini",
+       "yozma javob berishini"
+      ],
+      "a": "kelmasligini",
+      "why": "[[Tanıklardan biri gelmeyeceğini bugün telefonla bildirdi.]]",
+      "say": "Endişelenmeyin. Tanıklardan biri gelmeyeceğini bugün telefonla bildirdi."
+     },
+     {
+      "t": "mcq",
+      "q": "Advokat nima deb o‘ylaydi?",
+      "opts": [
+       "guvohlar ko‘payadi",
+       "majlis qoldiriladi",
+       "ish bir yil davom etadi",
+       "ko‘pi bilan ikki majlis bo‘ladi"
+      ],
+      "a": "ko‘pi bilan ikki majlis bo‘ladi",
+      "why": "[[En fazla iki duruşma olacağını düşünüyorum]]",
+      "say": "En fazla iki duruşma olacağını düşünüyorum; belki karşı taraf uzlaşmak isteyecek."
+     },
+     {
+      "t": "mcq",
+      "q": "Advokat nima maslahat beradi?",
+      "opts": [
+       "yaxshi taklif bo‘lsa qabul qilishni",
+       "sudga bormaslikni",
+       "murosaga bormaslikni",
+       "ko‘p gapirishni"
+      ],
+      "a": "yaxshi taklif bo‘lsa qabul qilishni",
+      "why": "[[Teklif iyiyse kabul edin.]]",
+      "say": "Teklif iyiyse kabul edin. Bazen iyi bir uzlaşma, uzun bir davadan değerlidir."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Do‘stlaringiz yoki oilangiz a’zolarining rejalarini yetkazing: kim nima qilishini aytdi (80+ so‘z, kamida 6 marta -eceğini).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Dün akşam bütün aile yemekte toplandı ve herkes planlarını anlattı. Ablam Zeynep, gelecek yıl hukuk fakültesine gireceğini söyledi. Babam buna çok sevindi ve ona her konuda yardım edeceğini söyledi. Ağabeyim, yazın Ankara’da bir avukatın yanında çalışacağını anlattı. Annem bu yıl çalışmayacağını, evde dinleneceğini söyledi. Küçük kardeşim Can ise büyüyünce hâkim olacağını ve bütün kavgaları bitireceğini söyledi; hepimiz güldük. Ben de önümüzdeki ay Türkçe sınavına gireceğimi söyledim. Dedem hepimizi dinledi ve planların güzel olduğunu, ama tatilde mutlaka köye geleceğimizi düşündüğünü söyledi. Ona söz verdik: Temmuz ayında hepimiz köyde olacağız.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 263,
+  "title": "Ne sordu? — -ip -mediğini, ne yaptığını sormak",
+  "focus": "Savollarni o‘zlashtirma gapda yetkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Ne sordu? — -ip -mediğini, ne yaptığını sormak",
+    "min": 12,
+    "explain": "**1. Savol so‘zi bor (kim, ne, nerede…):** savol so‘zi joyida qoladi, fe’l -diğini / -eceğini:\n«Nerede oturuyorsun?» → [[Nerede oturduğumu sordu.]] — Qayerda yashashimni so‘radi.\n«Ne yapacaksınız?» → [[Ne yapacağımızı sordu.]] — Nima qilishimizni so‘radi.\n«Bu kim?» → [[Onun kim olduğunu sordu.]] — Uning kimligini so‘radi.\n«Kim geldi?» → [[Kimin geldiğini sordu.]] — Kim kelganini so‘radi (ega -in oladi!).\n\n**2. «mi»li savol: -ip + -mediğini** (…-…maganini):\n«Geldin mi?» → [[Gelip gelmediğimi sordu.]] — Kelgan-kelmaganimni so‘radi.\n«Gelecek misin?» → [[Gelip gelmeyeceğimi sordu.]] — Kelish-kelmasligimni so‘radi.\n[[yapıp yapmadığını]], [[okuyup okumadığını]], [[görüp görmediğini]]: fe’l ikki marta, ikkinchisi inkor.\n\n**Ot va var/yok:** «Hasta mısın?» → [[Hasta olup olmadığımı sordu.]] «Vaktin var mı?» → [[Vaktimin olup olmadığını sordu.]]\n\n**Faqat sormak emas:** [[Geldi mi, bilmiyorum.]] → [[Gelip gelmediğini bilmiyorum.]] [[Nereye gittiğini hatırlamıyorum.]] [[Kimin kazandığını merak ediyorum.]]\n\n**«mi» qolmaydi:** «geldiğini mi sordu» — boshqa ma’no: kelganini so‘radimi?\n⚠️ Savol belgisi ham kerak emas: gap endi darak gap.\n⚠️ Aldamchi: [[ifade]] — ko‘rsatma (tergovda), [[delil]] — dalil, [[şüpheli]] — gumonlanuvchi, [[suç]] — jinoyat, ayb.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Komiser: «Nerede çalışıyorsun?» (menga) → [[Komiser nerede çalış___ sordu.]]",
+      "opts": [
+       "ıp çalışmadığımı",
+       "tığıma",
+       "tığını",
+       "tığımı"
+      ],
+      "a": "tığımı",
+      "why": "Savol so‘zi bor: [[çalıştığımı]].",
+      "sayA": "Komiser nerede çalıştığımı sordu."
+     },
+     {
+      "t": "mcq",
+      "q": "Polis: «Adamı gördün mü?» (menga) → [[Polis adamı ___ sordu.]]",
+      "opts": [
+       "gördüğümü mü",
+       "görüp gördüğümü",
+       "görmeyip görmediğimi",
+       "görüp görmediğimi"
+      ],
+      "a": "görüp görmediğimi",
+      "why": "-ip + inkor: [[görüp görmediğimi]].",
+      "sayA": "Polis adamı görüp görmediğimi sordu."
+     },
+     {
+      "t": "mcq",
+      "q": "«Kim kelganini bilmayman»:",
+      "opts": [
+       "Kimin geldiğini bilmiyorum.",
+       "Kim gelip gelmediğini bilmiyorum.",
+       "Kime geldiğimi bilmiyorum.",
+       "Kimi geldiğini bilmiyorum."
+      ],
+      "a": "Kimin geldiğini bilmiyorum.",
+      "why": "Ega qaratqichda: [[Kimin geldiğini bilmiyorum.]]",
+      "sayA": "Kimin geldiğini bilmiyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Elif: «Yarın gelecek misin?» (menga) →",
+      "opts": [
+       "Elif ertesi gün gelip gelmeyeceğimi sordu.",
+       "Elif ertesi gün gelip gelmediğimi sordu.",
+       "Elif ertesi gün geleceğim mi sordu.",
+       "Elif ertesi gün gelip geleceğini sordu."
+      ],
+      "a": "Elif ertesi gün gelip gelmeyeceğimi sordu.",
+      "why": "Kelasi: [[gelip gelmeyeceğimi]].",
+      "sayA": "gelip gelmeyeceğimi"
+     },
+     {
+      "t": "mcq",
+      "q": "Doktor: «Alerjiniz var mı?» (menga) → [[Doktor alerjimin ___ sordu.]]",
+      "opts": [
+       "olduğunu mu",
+       "olup olacağını",
+       "olup olmadığını",
+       "var olup olmadığını mı"
+      ],
+      "a": "olup olmadığını",
+      "why": "var mı → [[olup olmadığını]].",
+      "sayA": "Doktor alerjimin olup olmadığını sordu."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Saatin kaç olduğunu sordu.]] — asl savol qanday edi?",
+      "opts": [
+       "Saat çalışıyor mu?",
+       "Saat kaç?",
+       "Saat kimin?",
+       "Saatin var mı?"
+      ],
+      "a": "Saat kaç?",
+      "why": "Savol so‘zi saqlanadi: [[kaç]].",
+      "say": "Saatin kaç olduğunu sordu."
+     },
+     {
+      "t": "gap",
+      "q": "«Ali evde mi?» → Ali’nin evde olup ___ bilmiyorum.",
+      "a": "olmadığını|olmadigini",
+      "why": "[[Ali’nin evde olup olmadığını bilmiyorum.]]",
+      "sayA": "Ali’nin evde olup olmadığını bilmiyorum."
+     },
+     {
+      "t": "gap",
+      "q": "«Çantayı nereye koydun?» (menga) → Çantayı nereye ___ sordu.",
+      "a": "koyduğumu|koydugumu",
+      "why": "[[Çantayı nereye koyduğumu sordu.]]",
+      "sayA": "Çantayı nereye koyduğumu sordu."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "ifade vermek",
+      "pos": "",
+      "uz": "ko‘rsatma bermoq",
+      "ex": "Görgü tanığı karakolda ifade verdi. — Guvoh politsiya bo‘limida ko‘rsatma berdi",
+      "pic": "📝"
+     },
+     {
+      "w": "delil",
+      "pos": "",
+      "uz": "dalil, ashyoviy dalil",
+      "ex": "Polis odada yeni bir delil buldu. — Politsiya xonadan yangi dalil topdi",
+      "pic": "🔍"
+     },
+     {
+      "w": "parmak izi",
+      "pos": "",
+      "uz": "barmoq izi",
+      "ex": "Bardakta bir parmak izi bulundu. — Stakanda barmoq izi topildi",
+      "pic": "🖐️"
+     },
+     {
+      "w": "sorgulamak",
+      "pos": "",
+      "uz": "so‘roq qilmoq",
+      "ex": "Dedektif üç kişiyi sorguladı. — Izquvar uch kishini so‘roq qildi",
+      "pic": "💡"
+     },
+     {
+      "w": "itiraf etmek",
+      "pos": "",
+      "uz": "tan olmoq, e’tirof etmoq",
+      "ex": "Çocuk sonunda hatasını itiraf etti. — Bola nihoyat xatosini tan oldi",
+      "pic": "😔"
+     },
+     {
+      "w": "inkâr etmek",
+      "pos": "",
+      "uz": "inkor etmoq",
+      "ex": "Adam her şeyi inkâr etti. — Odam hamma narsani inkor etdi",
+      "pic": "🙅‍♂️"
+     },
+     {
+      "w": "savcı",
+      "pos": "",
+      "uz": "prokuror",
+      "ex": "Savcı dosyayı yeniden inceledi. — Prokuror ishni qayta o‘rganib chiqdi",
+      "pic": "👩‍⚖️"
+     },
+     {
+      "w": "masum",
+      "pos": "",
+      "uz": "begunoh",
+      "ex": "Mahkeme onun masum olduğunu açıkladı. — Sud uning begunoh ekanini e’lon qildi",
+      "pic": "🕊️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«so‘roq qilmoq» turkchada qaysi?",
+      "opts": [
+       "şoför",
+       "kalkış",
+       "inci",
+       "sorgulamak"
+      ],
+      "a": "sorgulamak",
+      "why": "[[Dedektif üç kişiyi sorguladı.]] — Izquvar uch kishini so‘roq qildi.",
+      "sayA": "sorgulamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tushmoq",
+       "soch",
+       "to‘q (qorni)",
+       "barmoq izi"
+      ],
+      "a": "barmoq izi",
+      "why": "[[parmak izi]] — barmoq izi.",
+      "say": "parmak izi"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qutqaruv nimchasi",
+       "juma",
+       "quvur",
+       "ko‘rsatma bermoq"
+      ],
+      "a": "ko‘rsatma bermoq",
+      "why": "[[ifade vermek]] — ko‘rsatma bermoq.",
+      "say": "ifade vermek"
+     },
+     {
+      "t": "mcq",
+      "q": "«begunoh» turkchada qaysi?",
+      "opts": [
+       "hizmete girmek",
+       "abone",
+       "masum",
+       "kilo vermek"
+      ],
+      "a": "masum",
+      "why": "[[Mahkeme onun masum olduğunu açıkladı.]] — Sud uning begunoh ekanini e’lon qildi.",
+      "sayA": "masum"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ifade vermek]] — ma’nosi?",
+      "opts": [
+       "ko‘rsatma bermoq",
+       "suratga olmoq",
+       "(imtihonda) ko‘chirmoq",
+       "galereya"
+      ],
+      "a": "ko‘rsatma bermoq",
+      "why": "[[Görgü tanığı karakolda ifade verdi.]] — Guvoh politsiya bo‘limida ko‘rsatma berdi.",
+      "say": "ifade vermek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "podsho",
+       "qari, keksa",
+       "qamrov, doira",
+       "dalil, ashyoviy dalil"
+      ],
+      "a": "dalil, ashyoviy dalil",
+      "why": "[[delil]] — dalil, ashyoviy dalil.",
+      "say": "delil"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘rsatma bermoq» turkchada qaysi?",
+      "opts": [
+       "beyaz",
+       "ifade vermek",
+       "okyanus",
+       "asla"
+      ],
+      "a": "ifade vermek",
+      "why": "[[Görgü tanığı karakolda ifade verdi.]] — Guvoh politsiya bo‘limida ko‘rsatma berdi.",
+      "sayA": "ifade vermek"
+     },
+     {
+      "t": "mcq",
+      "q": "«dalil, ashyoviy dalil» turkchada qaysi?",
+      "opts": [
+       "göç etmek",
+       "köşe yazarı",
+       "kardeş",
+       "delil"
+      ],
+      "a": "delil",
+      "why": "[[Polis odada yeni bir delil buldu.]] — Politsiya xonadan yangi dalil topdi.",
+      "sayA": "delil"
+     },
+     {
+      "t": "mcq",
+      "q": "[[delil]] — ma’nosi?",
+      "opts": [
+       "baliq tutmoq",
+       "dalil, ashyoviy dalil",
+       "mahsulot",
+       "uyushma, jamiyat (tashkilot)"
+      ],
+      "a": "dalil, ashyoviy dalil",
+      "why": "[[Polis odada yeni bir delil buldu.]] — Politsiya xonadan yangi dalil topdi.",
+      "say": "delil"
+     },
+     {
+      "t": "mcq",
+      "q": "[[masum]] — ma’nosi?",
+      "opts": [
+       "kutubxona",
+       "askar, harbiy",
+       "kvartira",
+       "begunoh"
+      ],
+      "a": "begunoh",
+      "why": "[[Mahkeme onun masum olduğunu açıkladı.]] — Sud uning begunoh ekanini e’lon qildi.",
+      "say": "masum"
+     },
+     {
+      "t": "mcq",
+      "q": "[[savcı]] — ma’nosi?",
+      "opts": [
+       "prokuror",
+       "bormoq, ketmoq",
+       "yaqin do‘st",
+       "bozor (iqtisodiy)"
+      ],
+      "a": "prokuror",
+      "why": "[[Savcı dosyayı yeniden inceledi.]] — Prokuror ishni qayta o‘rganib chiqdi.",
+      "say": "savcı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[parmak izi]] — ma’nosi?",
+      "opts": [
+       "semestr, davr",
+       "taklif",
+       "barmoq izi",
+       "tashabbus, tadbirkorlik loyihasi"
+      ],
+      "a": "barmoq izi",
+      "why": "[[Bardakta bir parmak izi bulundu.]] — Stakanda barmoq izi topildi.",
+      "say": "parmak izi"
+     },
+     {
+      "t": "mcq",
+      "q": "«barmoq izi» turkchada qaysi?",
+      "opts": [
+       "parmak izi",
+       "hava",
+       "ev sahibi",
+       "çini"
+      ],
+      "a": "parmak izi",
+      "why": "[[Bardakta bir parmak izi bulundu.]] — Stakanda barmoq izi topildi.",
+      "sayA": "parmak izi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[itiraf etmek]] — ma’nosi?",
+      "opts": [
+       "tan olmoq, e’tirof etmoq",
+       "burgut",
+       "mix",
+       "kishi"
+      ],
+      "a": "tan olmoq, e’tirof etmoq",
+      "why": "[[Çocuk sonunda hatasını itiraf etti.]] — Bola nihoyat xatosini tan oldi.",
+      "say": "itiraf etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "erimoq",
+       "begunoh",
+       "hazil",
+       "tashqarida"
+      ],
+      "a": "begunoh",
+      "why": "[[masum]] — begunoh.",
+      "say": "masum"
+     },
+     {
+      "t": "mcq",
+      "q": "«inkor etmoq» turkchada qaysi?",
+      "opts": [
+       "yalnızlık",
+       "inkâr etmek",
+       "müfredat",
+       "bakkal"
+      ],
+      "a": "inkâr etmek",
+      "why": "[[Adam her şeyi inkâr etti.]] — Odam hamma narsani inkor etdi.",
+      "sayA": "inkâr etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«prokuror» turkchada qaysi?",
+      "opts": [
+       "fotokopi",
+       "ayakkabı",
+       "savcı",
+       "broşür"
+      ],
+      "a": "savcı",
+      "why": "[[Savcı dosyayı yeniden inceledi.]] — Prokuror ishni qayta o‘rganib chiqdi.",
+      "sayA": "savcı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sorgulamak]] — ma’nosi?",
+      "opts": [
+       "duradgor",
+       "so‘roq qilmoq",
+       "qoshiq",
+       "tunnel"
+      ],
+      "a": "so‘roq qilmoq",
+      "why": "[[Dedektif üç kişiyi sorguladı.]] — Izquvar uch kishini so‘roq qildi.",
+      "say": "sorgulamak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[inkâr etmek]] — ma’nosi?",
+      "opts": [
+       "qaramlik, mukkasidan ketish",
+       "mashina, stanok",
+       "sog‘lom",
+       "inkor etmoq"
+      ],
+      "a": "inkor etmoq",
+      "why": "[[Adam her şeyi inkâr etti.]] — Odam hamma narsani inkor etdi.",
+      "say": "inkâr etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«tan olmoq, e’tirof etmoq» turkchada qaysi?",
+      "opts": [
+       "para",
+       "itiraf etmek",
+       "yüzyıl",
+       "kavurmak"
+      ],
+      "a": "itiraf etmek",
+      "why": "[[Çocuk sonunda hatasını itiraf etti.]] — Bola nihoyat xatosini tan oldi.",
+      "sayA": "itiraf etmek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Kayıp Baklava Dosyası\nApartman yöneticisi Murat Bey, cuma sabahı kapısında boş bir tepsi buldu. Akşam o tepside kırk dilim baklava vardı. Baklavaları kimin yediğini bilmek istedi ve kendi soruşturmasını başlattı.\nÖnce birinci kattaki Zeynep Hanım’ı sorguladı. Ona gece nerede olduğunu, kapının önünden geçip geçmediğini sordu. Zeynep Hanım şeker hastası olduğunu, baklavaya elini bile sürmediğini söyledi. İkinci kattaki öğrenci Can’a baklava sevip sevmediğini sordu. Can, baklavayı çok sevdiğini itiraf etti ama o gece sınava çalıştığını anlattı.\nMurat Bey deliller aradı. Merdivende küçük kırıntılar vardı ve bu iz üçüncü kata kadar uzandı. Orada yaşlı Emre Bey ve köpeği vardı. Murat Bey ona kapıyı açıp açmadığını sordu. Emre Bey gece deliksiz uyuduğunu söyledi. Tam o sırada köpek ortaya çıktı: Ağzı şerbet içindeydi, karnı da davul gibi.\nMurat Bey, köpeğin bunu nasıl yaptığını merak etti. Tepsinin kapağı açıktı. Kapağı kimin açık bıraktığını düşündü, düşündü… Sonra kızardı. Gece son dilimi gizlice yiyen ve kapağı açık bırakan kendisiydi. Soruşturma kapandı. Köpek masum sayılmadı, ama Murat Bey de suç ortağı olduğunu itiraf etmek zorunda kaldı.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Murat Bey nimani bilmoqchi edi?",
+      "opts": [
+       "kim uxlaganini",
+       "it qayerdaligini",
+       "tepsi kimnikiligini",
+       "paxlavani kim yeganini"
+      ],
+      "a": "paxlavani kim yeganini",
+      "why": "[[Baklavaları kimin yediğini bilmek istedi]]",
+      "sayA": "Baklavaları kimin yediğini bilmek istedi"
+     },
+     {
+      "t": "mcq",
+      "q": "Candan nima so‘radi?",
+      "opts": [
+       "eshikni ochgan-ochmaganini",
+       "paxlavani yaxshi ko‘rish-ko‘rmasligini",
+       "qayerda o‘qishini",
+       "iti bor-yo‘qligini"
+      ],
+      "a": "paxlavani yaxshi ko‘rish-ko‘rmasligini",
+      "why": "[[baklava sevip sevmediğini sordu]]",
+      "sayA": "baklava sevip sevmediğini sordu"
+     },
+     {
+      "t": "mcq",
+      "q": "Paxlavani kim yegan ekan?",
+      "opts": [
+       "it (va Murat Beyning o‘zi ham bir bo‘lak)",
+       "Can",
+       "Emre Bey",
+       "Zeynep xonim"
+      ],
+      "a": "it (va Murat Beyning o‘zi ham bir bo‘lak)",
+      "why": "[[Ağzı şerbet içindeydi]]",
+      "sayA": "Ağzı şerbet içindeydi"
+     },
+     {
+      "t": "mcq",
+      "q": "Murat Bey nimani tan oldi?",
+      "opts": [
+       "it uniki ekanini",
+       "sherik ekanini",
+       "uxlab qolganini",
+       "paxlava yo‘qligini"
+      ],
+      "a": "sherik ekanini",
+      "why": "[[suç ortağı olduğunu itiraf etmek zorunda kaldı]]",
+      "sayA": "suç ortağı olduğunu itiraf etmek zorunda kaldı"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Politsiya bo‘limida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Nodira Hanım, komiser size neler sordu, çok uzun sürdü görüşmeniz?\nB: Önce kimliğimin yanımda olup olmadığını, sonra o akşam nerede olduğumu sordu.\nA: Hırsızı görüp görmediğinizi de sormuştur herhâlde?\nB: Sordu tabii. Yüzünü görmediğimi ama kırmızı bir şapkası olduğunu söyledim.\nA: Peki ifadenizi yazılı mı aldılar, imzaladınız mı?\nB: Evet, imzalamadan önce ifademi okuyup okumadığımı iki kez sordular.\nA: Çantanızı bulacaklar mı sizce, komiser bir şey söyledi mi?\nB: Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Nodira Hanım, komiser size neler sordu, çok uzun sürdü görüşmeniz?",
+       "Çantanızı bulacaklar mı sizce, komiser bir şey söyledi mi?",
+       "Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi.",
+       "Evet, imzalamadan önce ifademi okuyup okumadığımı iki kez sordular."
+      ],
+      "a": "Nodira Hanım, komiser size neler sordu, çok uzun sürdü görüşmeniz?",
+      "why": "[[Nodira Hanım, komiser size neler sordu, çok uzun sürdü görüşmeniz?]]",
+      "say": "Nodira Hanım, komiser size neler sordu, çok uzun sürdü görüşmeniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki ifadenizi yazılı mı aldılar, imzaladınız mı?",
+       "Önce kimliğimin yanımda olup olmadığını, sonra o akşam nerede olduğumu sordu.",
+       "Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi.",
+       "Hırsızı görüp görmediğinizi de sormuştur herhâlde?"
+      ],
+      "a": "Önce kimliğimin yanımda olup olmadığını, sonra o akşam nerede olduğumu sordu.",
+      "why": "[[Önce kimliğimin yanımda olup olmadığını, sonra o akşam nerede olduğumu sordu.]]",
+      "say": "Önce kimliğimin yanımda olup olmadığını, sonra o akşam nerede olduğumu sordu."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çantanızı bulacaklar mı sizce, komiser bir şey söyledi mi?",
+       "Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi.",
+       "Önce kimliğimin yanımda olup olmadığını, sonra o akşam nerede olduğumu sordu.",
+       "Hırsızı görüp görmediğinizi de sormuştur herhâlde?"
+      ],
+      "a": "Hırsızı görüp görmediğinizi de sormuştur herhâlde?",
+      "why": "[[Hırsızı görüp görmediğinizi de sormuştur herhâlde?]]",
+      "say": "Hırsızı görüp görmediğinizi de sormuştur herhâlde?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çantanızı bulacaklar mı sizce, komiser bir şey söyledi mi?",
+       "Sordu tabii. Yüzünü görmediğimi ama kırmızı bir şapkası olduğunu söyledim.",
+       "Önce kimliğimin yanımda olup olmadığını, sonra o akşam nerede olduğumu sordu.",
+       "Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi."
+      ],
+      "a": "Sordu tabii. Yüzünü görmediğimi ama kırmızı bir şapkası olduğunu söyledim.",
+      "why": "[[Sordu tabii. Yüzünü görmediğimi ama kırmızı bir şapkası olduğunu söyledim.]]",
+      "say": "Sordu tabii. Yüzünü görmediğimi ama kırmızı bir şapkası olduğunu söyledim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki ifadenizi yazılı mı aldılar, imzaladınız mı?",
+       "Evet, imzalamadan önce ifademi okuyup okumadığımı iki kez sordular.",
+       "Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi.",
+       "Önce kimliğimin yanımda olup olmadığını, sonra o akşam nerede olduğumu sordu."
+      ],
+      "a": "Peki ifadenizi yazılı mı aldılar, imzaladınız mı?",
+      "why": "[[Peki ifadenizi yazılı mı aldılar, imzaladınız mı?]]",
+      "say": "Peki ifadenizi yazılı mı aldılar, imzaladınız mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hırsızı görüp görmediğinizi de sormuştur herhâlde?",
+       "Peki ifadenizi yazılı mı aldılar, imzaladınız mı?",
+       "Evet, imzalamadan önce ifademi okuyup okumadığımı iki kez sordular.",
+       "Nodira Hanım, komiser size neler sordu, çok uzun sürdü görüşmeniz?"
+      ],
+      "a": "Evet, imzalamadan önce ifademi okuyup okumadığımı iki kez sordular.",
+      "why": "[[Evet, imzalamadan önce ifademi okuyup okumadığımı iki kez sordular.]]",
+      "say": "Evet, imzalamadan önce ifademi okuyup okumadığımı iki kez sordular."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çantanızı bulacaklar mı sizce, komiser bir şey söyledi mi?",
+       "Hırsızı görüp görmediğinizi de sormuştur herhâlde?",
+       "Evet, imzalamadan önce ifademi okuyup okumadığımı iki kez sordular.",
+       "Peki ifadenizi yazılı mı aldılar, imzaladınız mı?"
+      ],
+      "a": "Çantanızı bulacaklar mı sizce, komiser bir şey söyledi mi?",
+      "why": "[[Çantanızı bulacaklar mı sizce, komiser bir şey söyledi mi?]]",
+      "say": "Çantanızı bulacaklar mı sizce, komiser bir şey söyledi mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi.",
+       "Nodira Hanım, komiser size neler sordu, çok uzun sürdü görüşmeniz?",
+       "Hırsızı görüp görmediğinizi de sormuştur herhâlde?",
+       "Çantanızı bulacaklar mı sizce, komiser bir şey söyledi mi?"
+      ],
+      "a": "Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi.",
+      "why": "[[Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi.]]",
+      "say": "Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Komissar birinchi nimani so‘radi?",
+      "opts": [
+       "sumkasi rangini",
+       "hujjati yonida bor-yo‘qligini",
+       "ismini",
+       "manzilini"
+      ],
+      "a": "hujjati yonida bor-yo‘qligini",
+      "why": "[[Önce kimliğimin yanımda olup olmadığını]]",
+      "say": "Önce kimliğimin yanımda olup olmadığını, sonra o akşam nerede olduğumu sordu."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira o‘g‘ri haqida nima dedi?",
+      "opts": [
+       "qizil shlyapasi borligini",
+       "mashinasi borligini",
+       "yuzini ko‘rganini",
+       "bo‘yi balandligini"
+      ],
+      "a": "qizil shlyapasi borligini",
+      "why": "[[kırmızı bir şapkası olduğunu söyledim]]",
+      "say": "Sordu tabii. Yüzünü görmediğimi ama kırmızı bir şapkası olduğunu söyledim."
+     },
+     {
+      "t": "mcq",
+      "q": "Komissar nima dedi?",
+      "opts": [
+       "ish yopilganini",
+       "yangi dalil topishganini",
+       "sumka topilganini",
+       "o‘g‘ri tutilganini"
+      ],
+      "a": "yangi dalil topishganini",
+      "why": "[[yeni bir delil bulduklarını]]",
+      "say": "Kesin konuşmadı, yalnız yeni bir delil bulduklarını ve beni arayacaklarını söyledi."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Sizdan intervyu olindi (ish, o‘qish yoki politsiya). Qanday savollar berilganini yetkazing (80+ so‘z): -ip -mediğimi, ne/nerede -diğimi sordu.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Geçen hafta bir kitabevinde iş görüşmesine gittim. Müdür Selin Hanım önce bana adımı ve nerede oturduğumu sordu. Sonra hangi okulda okuduğumu, kaç dil bildiğimi öğrenmek istedi. Daha önce bir mağazada çalışıp çalışmadığımı sordu. Çalışmadığımı söyledim. Bunun üzerine yazın tatile gidip gitmeyeceğimi ve hafta sonları çalışıp çalışamayacağımı sordu. En ilginç soru ise sondaydı: En son hangi kitabı okuduğumu ve kitabın bana ne öğrettiğini sordu. Ona uzun uzun anlattım. Çıkarken ne zaman başlayabileceğimi sordu. Çok sevindim! Eve gelince annem işe alınıp alınmadığımı sordu. Pazartesi günü başlayacağımı söyledim.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 264,
+  "title": "Gelmesini söyledi: -mesini istemek",
+  "focus": "Buyruq, iltimos va taqiqni yetkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Gelmesini söyledi: -mesini istemek",
+    "min": 12,
+    "explain": "Asl gap **buyruq** bo‘lsa — **-me/-ma + egalik + -(n)i**:\n\nMüdür: «Gel.» → [[Müdür gelmemi söyledi.]] — Direktor kelishimni aytdi (kelsin, dedi).\nMemur: «Formu doldurun.» → [[Memur formu doldurmamızı istedi.]] — Xodim blankani to‘ldirishimizni so‘radi.\n\n**Shaxslar:** [[gelmemi]], [[gelmeni]], [[gelmesini]], [[gelmemizi]], [[gelmenizi]], [[gelmelerini]]\n**Inkor — ikkita me:** [[gelmememi]], [[gelmemesini]], [[yapmamamı]], [[yapmamasını]]\n«Geç kalma.» → [[Geç kalmamamı söyledi.]] — Kechikmasligimni aytdi.\n\n**Boshqa ega qaratqichda:** [[Annem, Can’ın ders çalışmasını istiyor.]] — Onam Can dars qilishini xohlaydi.\n\n**Fe’llar:** [[istemek]] — xohlamoq, [[söylemek]] — aytmoq, [[rica etmek]] — iltimos qilmoq, [[önermek]] — taklif qilmoq, [[tavsiye etmek]], [[yasaklamak]] — taqiqlamoq, [[beklemek]] — kutmoq\n**-mesine + fe’l:** [[izin vermek]] — ruxsat bermoq, [[karşı çıkmak]] — qarshi chiqmoq: [[Girmemize izin verdi.]] — Kirishimizga ruxsat berdi.\n\n**Uch xil «söyledi»:**\n[[Geldiğini söyledi.]] — Kelganini aytdi. (darak)\n[[Geleceğini söyledi.]] — Kelishini aytdi. (reja)\n[[Gelmesini söyledi.]] — «Kelsin», dedi. (buyruq)\n\n⚠️ Bir ega bo‘lsa **-mek**: [[Gelmek istiyorum.]] Ikki xil ega bo‘lsa **-mesini**: [[Gelmeni istiyorum.]]\n⚠️ Aldamchi: [[evrak]] — hujjatlar; [[harç]] — davlat boji («harj»dan farqli); [[noter]] — notarius; [[onay]] — tasdiq.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Memur: «İmzala.» (menga) → [[Memur imzala___ söyledi.]]",
+      "opts": [
+       "dığımı",
+       "mayı",
+       "yacağımı",
+       "mamı"
+      ],
+      "a": "mamı",
+      "why": "Buyruq, men: [[imzalamamı]].",
+      "sayA": "Memur imzalamamı söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Noter: «Geç kalmayın.» (bizga) → [[Noter geç kal___ söyledi.]]",
+      "opts": [
+       "madığımızı",
+       "mayacağımızı",
+       "mamızı",
+       "mamamızı"
+      ],
+      "a": "mamamızı",
+      "why": "Inkor + biz: [[kalmamamızı]].",
+      "sayA": "Noter geç kalmamamızı söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "«Onam Can dars qilishini xohlaydi»:",
+      "opts": [
+       "Annem, Can’ın ders çalıştığını istiyor.",
+       "Annem, Can’ı ders çalışmak istiyor.",
+       "Annem, Can’ın ders çalışmasını istiyor.",
+       "Annem, Can ders çalışmamı istiyor."
+      ],
+      "a": "Annem, Can’ın ders çalışmasını istiyor.",
+      "why": "[[Can’ın çalışmasını]].",
+      "sayA": "Can’ın çalışmasını"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Görevli girmemize izin verdi.]] — ma’nosi?",
+      "opts": [
+       "Xodim bizdan oldin kirdi.",
+       "Xodim kirishimizga ruxsat berdi.",
+       "Xodim kirganimizni aytdi.",
+       "Xodim kirishimizni taqiqladi."
+      ],
+      "a": "Xodim kirishimizga ruxsat berdi.",
+      "why": "**-mesine izin vermek** — ruxsat bermoq: [[girmemize izin verdi]].",
+      "say": "Görevli girmemize izin verdi."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap «Kel, dedi» ma’nosida (menga)?",
+      "opts": [
+       "Geleceğimi söyledi.",
+       "Geldiğimi söyledi.",
+       "Gelip gelmediğimi sordu.",
+       "Gelmemi söyledi."
+      ],
+      "a": "Gelmemi söyledi.",
+      "why": "Buyruq → [[gelmemi]].",
+      "sayA": "gelmemi"
+     },
+     {
+      "t": "mcq",
+      "q": "Bir xil ega: «Men notariusga borishni xohlayman»:",
+      "opts": [
+       "Notere gitmemi istiyorum.",
+       "Notere gitmemek söylüyorum.",
+       "Notere gitmek istiyorum.",
+       "Notere gittiğimi istiyorum."
+      ],
+      "a": "Notere gitmek istiyorum.",
+      "why": "Bir ega → -mek: [[Notere gitmek istiyorum.]]",
+      "sayA": "Notere gitmek istiyorum."
+     },
+     {
+      "t": "gap",
+      "q": "Doktor: «Çok su için.» (menga) → Doktor çok su ___ söyledi.",
+      "a": "içmemi|icmemi",
+      "why": "[[Doktor çok su içmemi söyledi.]]",
+      "sayA": "Doktor çok su içmemi söyledi."
+     },
+     {
+      "t": "gap",
+      "q": "Öğretmen: «Konuşmayın.» (bizga) → Öğretmen ___ istedi.",
+      "a": "konuşmamamızı|konusmamamizi",
+      "why": "[[Öğretmen konuşmamamızı istedi.]]",
+      "sayA": "Öğretmen konuşmamamızı istedi."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "noter",
+      "pos": "",
+      "uz": "notarius",
+      "ex": "Noter belgeyi bugün hazırladı. — Notarius hujjatni bugun tayyorladi",
+      "pic": "🖋️"
+     },
+     {
+      "w": "vekâletname",
+      "pos": "",
+      "uz": "ishonchnoma",
+      "ex": "Avukata vekâletname verdik. — Advokatga ishonchnoma berdik",
+      "pic": "📜"
+     },
+     {
+      "w": "onaylamak",
+      "pos": "",
+      "uz": "tasdiqlamoq",
+      "ex": "Müdür dilekçemizi onayladı. — Direktor arizamizni tasdiqladi",
+      "pic": "✔️"
+     },
+     {
+      "w": "mühür",
+      "pos": "",
+      "uz": "muhr",
+      "ex": "Belgeye kırmızı bir mühür basıldı. — Hujjatga qizil muhr bosildi",
+      "pic": "🔏"
+     },
+     {
+      "w": "sıra numarası",
+      "pos": "",
+      "uz": "navbat raqami",
+      "ex": "Girişte bir sıra numarası aldım. — Kirishda navbat raqamini oldim",
+      "pic": "🔢"
+     },
+     {
+      "w": "nüfus müdürlüğü",
+      "pos": "",
+      "uz": "aholini ro‘yxatga olish idorasi",
+      "ex": "Kimlik için nüfus müdürlüğüne gidin. — Shaxsiy guvohnoma uchun ro‘yxat idorasiga boring",
+      "pic": "🏢"
+     },
+     {
+      "w": "ikametgâh belgesi",
+      "pos": "",
+      "uz": "yashash joyi ma’lumotnomasi",
+      "ex": "Okul benden ikametgâh belgesi istedi. — Maktab mendan yashash joyi ma’lumotnomasini so‘radi",
+      "pic": "🏠"
+     },
+     {
+      "w": "nüsha",
+      "pos": "",
+      "uz": "nusxa (hujjatning)",
+      "ex": "Formdan iki nüsha hazırlayın. — Blankadan ikki nusxa tayyorlang",
+      "pic": "📑"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«nusxa (hujjatning)» turkchada qaysi?",
+      "opts": [
+       "zeytin",
+       "dokumak",
+       "genellikle",
+       "nüsha"
+      ],
+      "a": "nüsha",
+      "why": "[[Formdan iki nüsha hazırlayın.]] — Blankadan ikki nusxa tayyorlang.",
+      "sayA": "nüsha"
+     },
+     {
+      "t": "mcq",
+      "q": "«aholini ro‘yxatga olish idorasi» turkchada qaysi?",
+      "opts": [
+       "süt",
+       "merhaba",
+       "son başvuru tarihi",
+       "nüfus müdürlüğü"
+      ],
+      "a": "nüfus müdürlüğü",
+      "why": "[[Kimlik için nüfus müdürlüğüne gidin.]] — Shaxsiy guvohnoma uchun ro‘yxat idorasiga boring.",
+      "sayA": "nüfus müdürlüğü"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "aholini ro‘yxatga olish idorasi",
+       "basseyn, hovuz",
+       "mehmonxona (otel)",
+       "ishlab chiqarmoq"
+      ],
+      "a": "aholini ro‘yxatga olish idorasi",
+      "why": "[[nüfus müdürlüğü]] — aholini ro‘yxatga olish idorasi.",
+      "say": "nüfus müdürlüğü"
+     },
+     {
+      "t": "mcq",
+      "q": "«muhr» turkchada qaysi?",
+      "opts": [
+       "öykü",
+       "ileri",
+       "mühür",
+       "yenilmek"
+      ],
+      "a": "mühür",
+      "why": "[[Belgeye kırmızı bir mühür basıldı.]] — Hujjatga qizil muhr bosildi.",
+      "sayA": "mühür"
+     },
+     {
+      "t": "mcq",
+      "q": "[[noter]] — ma’nosi?",
+      "opts": [
+       "notarius",
+       "uy",
+       "sirpanchiq",
+       "suyak"
+      ],
+      "a": "notarius",
+      "why": "[[Noter belgeyi bugün hazırladı.]] — Notarius hujjatni bugun tayyorladi.",
+      "say": "noter"
+     },
+     {
+      "t": "mcq",
+      "q": "«tasdiqlamoq» turkchada qaysi?",
+      "opts": [
+       "cevap",
+       "onaylamak",
+       "kiracı",
+       "tanık"
+      ],
+      "a": "onaylamak",
+      "why": "[[Müdür dilekçemizi onayladı.]] — Direktor arizamizni tasdiqladi.",
+      "sayA": "onaylamak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[onaylamak]] — ma’nosi?",
+      "opts": [
+       "koinot, fazo",
+       "tasdiqlamoq",
+       "iflos idish-tovoq",
+       "haqiqat; haqiqiy"
+      ],
+      "a": "tasdiqlamoq",
+      "why": "[[Müdür dilekçemizi onayladı.]] — Direktor arizamizni tasdiqladi.",
+      "say": "onaylamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jarlik",
+       "notarius",
+       "ba’zan",
+       "cheksiz"
+      ],
+      "a": "notarius",
+      "why": "[[noter]] — notarius.",
+      "say": "noter"
+     },
+     {
+      "t": "mcq",
+      "q": "«navbat raqami» turkchada qaysi?",
+      "opts": [
+       "sınav kaygısı",
+       "merak etmek",
+       "sulamak",
+       "sıra numarası"
+      ],
+      "a": "sıra numarası",
+      "why": "[[Girişte bir sıra numarası aldım.]] — Kirishda navbat raqamini oldim.",
+      "sayA": "sıra numarası"
+     },
+     {
+      "t": "mcq",
+      "q": "«yashash joyi ma’lumotnomasi» turkchada qaysi?",
+      "opts": [
+       "ikametgâh belgesi",
+       "yemek",
+       "konfeti",
+       "köken"
+      ],
+      "a": "ikametgâh belgesi",
+      "why": "[[Okul benden ikametgâh belgesi istedi.]] — Maktab mendan yashash joyi ma’lumotnomasini so‘radi.",
+      "sayA": "ikametgâh belgesi"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hujjatli film",
+       "xo‘roz",
+       "yashash joyi ma’lumotnomasi",
+       "bank"
+      ],
+      "a": "yashash joyi ma’lumotnomasi",
+      "why": "[[ikametgâh belgesi]] — yashash joyi ma’lumotnomasi.",
+      "say": "ikametgâh belgesi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sıra numarası]] — ma’nosi?",
+      "opts": [
+       "imzolamoq",
+       "sog‘inmoq",
+       "nega, nima uchun",
+       "navbat raqami"
+      ],
+      "a": "navbat raqami",
+      "why": "[[Girişte bir sıra numarası aldım.]] — Kirishda navbat raqamini oldim.",
+      "say": "sıra numarası"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ikametgâh belgesi]] — ma’nosi?",
+      "opts": [
+       "yashash joyi ma’lumotnomasi",
+       "xabar, yangilik",
+       "qor ko‘chkisi",
+       "kontent, mazmun"
+      ],
+      "a": "yashash joyi ma’lumotnomasi",
+      "why": "[[Okul benden ikametgâh belgesi istedi.]] — Maktab mendan yashash joyi ma’lumotnomasini so‘radi.",
+      "say": "ikametgâh belgesi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nüfus müdürlüğü]] — ma’nosi?",
+      "opts": [
+       "aholini ro‘yxatga olish idorasi",
+       "pushaymon bo‘lmoq",
+       "pushti",
+       "boshqotirma"
+      ],
+      "a": "aholini ro‘yxatga olish idorasi",
+      "why": "[[Kimlik için nüfus müdürlüğüne gidin.]] — Shaxsiy guvohnoma uchun ro‘yxat idorasiga boring.",
+      "say": "nüfus müdürlüğü"
+     },
+     {
+      "t": "mcq",
+      "q": "«ishonchnoma» turkchada qaysi?",
+      "opts": [
+       "tava",
+       "hava",
+       "konfeti",
+       "vekâletname"
+      ],
+      "a": "vekâletname",
+      "why": "[[Avukata vekâletname verdik.]] — Advokatga ishonchnoma berdik.",
+      "sayA": "vekâletname"
+     },
+     {
+      "t": "mcq",
+      "q": "[[vekâletname]] — ma’nosi?",
+      "opts": [
+       "lampochka",
+       "konsert",
+       "ta’sir",
+       "ishonchnoma"
+      ],
+      "a": "ishonchnoma",
+      "why": "[[Avukata vekâletname verdik.]] — Advokatga ishonchnoma berdik.",
+      "say": "vekâletname"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nüsha]] — ma’nosi?",
+      "opts": [
+       "bino old tomoni, fasad",
+       "nusxa (hujjatning)",
+       "bosh rol",
+       "ilova (telefon)"
+      ],
+      "a": "nusxa (hujjatning)",
+      "why": "[[Formdan iki nüsha hazırlayın.]] — Blankadan ikki nusxa tayyorlang.",
+      "say": "nüsha"
+     },
+     {
+      "t": "mcq",
+      "q": "«notarius» turkchada qaysi?",
+      "opts": [
+       "çekmek",
+       "noter",
+       "baharat",
+       "risk"
+      ],
+      "a": "noter",
+      "why": "[[Noter belgeyi bugün hazırladı.]] — Notarius hujjatni bugun tayyorladi.",
+      "sayA": "noter"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mühür]] — ma’nosi?",
+      "opts": [
+       "nojo‘ya ta’sir",
+       "muhr",
+       "barvaqt, erta",
+       "ssenariy"
+      ],
+      "a": "muhr",
+      "why": "[[Belgeye kırmızı bir mühür basıldı.]] — Hujjatga qizil muhr bosildi.",
+      "say": "mühür"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "chamadon",
+       "uchrashuvga kelishmoq",
+       "mahalla (qishloq) oqsoqoli",
+       "muhr"
+      ],
+      "a": "muhr",
+      "why": "[[mühür]] — muhr.",
+      "say": "mühür"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Yedi Numaralı Masa\nEmre, yurt dışında okumak için birkaç belge toplamak zorundaydı. İlk gün nüfus müdürlüğüne gitti. Görevli, ikametgâh belgesi getirmesini söyledi. Emre belgeyi aldı, geri döndü. Bu kez başka bir görevli, belgenin iki nüsha olmasını istedi. Emre fotokopi çektirdi. Üçüncü görevli ise nüshaları noterin onaylamasını, sonra harcı yatırıp yedi numaralı masaya gelmesini söyledi.\nNoterde uzun bir sıra vardı. Yanında oturan yaşlı bir amca, Emre’ye sakin olmasını tavsiye etti. «Evlat,» dedi, «benim elimdeki evrakı görüyor musun? Ben buraya altıncı kez geliyorum. İlk gelişimde kızdım, ikincisinde bağırdım. Üçüncüsünde memurdan bütün belgeleri bir kâğıda yazmasını rica ettim. İşte liste.» Amca listeyi Emre’ye verdi ve kopyasını çekmesini söyledi.\nEmre listeyi görünce şaşırdı. Orada tam dokuz belge yazılıydı ve hepsinin bir saatte toplanması mümkündü! Amcaya teşekkür etti, listeyi yanındaki öğrenciye de verdi ve ondan sonrakine vermesini istedi.\nÖğleden sonra yedi numaralı masaya ulaştı. Görevli evrakı inceledi ve her şeyin tam olduğunu söyledi. Emre, listeyi duvara asmasını rica etti. Görevli önce şaşırdı, sonra gülümsedi. Ertesi hafta o liste bütün katların duvarında vardı. Başlığında şöyle yazılıydı: «Boşuna yorulmamanızı isteriz.»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Birinchi xodim nimani aytdi?",
+      "opts": [
+       "ertaga kelishini",
+       "notariusga borishini",
+       "boj to‘lashini",
+       "yashash joyi ma’lumotnomasini olib kelishini"
+      ],
+      "a": "yashash joyi ma’lumotnomasini olib kelishini",
+      "why": "[[ikametgâh belgesi getirmesini söyledi]]",
+      "sayA": "ikametgâh belgesi getirmesini söyledi"
+     },
+     {
+      "t": "mcq",
+      "q": "Keksa amaki Emrega nimani maslahat berdi?",
+      "opts": [
+       "ariza yozishni",
+       "uyga qaytishni",
+       "xotirjam bo‘lishni",
+       "baqirishni"
+      ],
+      "a": "xotirjam bo‘lishni",
+      "why": "[[Emre’ye sakin olmasını tavsiye etti]]",
+      "sayA": "Emre’ye sakin olmasını tavsiye etti"
+     },
+     {
+      "t": "mcq",
+      "q": "Ro‘yxatda nechta hujjat bor edi?",
+      "opts": [
+       "to‘qqizta",
+       "yettita",
+       "oltita",
+       "ikkita"
+      ],
+      "a": "to‘qqizta",
+      "why": "[[tam dokuz belge yazılıydı]]",
+      "sayA": "tam dokuz belge yazılıydı"
+     },
+     {
+      "t": "mcq",
+      "q": "Emre xodimdan nimani iltimos qildi?",
+      "opts": [
+       "nusxa ko‘chirishni",
+       "bojni qaytarishni",
+       "ro‘yxatni devorga osishni",
+       "ishni tezlatishni"
+      ],
+      "a": "ro‘yxatni devorga osishni",
+      "why": "[[Emre, listeyi duvara asmasını rica etti.]]",
+      "sayA": "Emre, listeyi duvara asmasını rica etti."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Notariusda",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Hoş geldiniz, vekâletname için mi geldiniz, kimliğiniz yanınızda mı?\nB: Evet, kardeşim yurt dışında, ev satışını benim yapmamı istiyor.\nA: Anladım. Önce şu formu doldurmanızı ve iki nüsha imzalamanızı rica edeceğim.\nB: Tabii. Arkadaşım bana tercüman getirmemi söyledi, gerçekten gerekli mi?\nA: Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm.\nB: Burada bir madde var, evi kiraya vermeme de izin veriyor mu, anlayamadım.\nA: Hayır, kardeşiniz yalnızca satış yapmanızı istemiş, kiralama bu belgede yok.\nB: Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, kardeşim yurt dışında, ev satışını benim yapmamı istiyor.",
+       "Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum.",
+       "Tabii. Arkadaşım bana tercüman getirmemi söyledi, gerçekten gerekli mi?",
+       "Hoş geldiniz, vekâletname için mi geldiniz, kimliğiniz yanınızda mı?"
+      ],
+      "a": "Hoş geldiniz, vekâletname için mi geldiniz, kimliğiniz yanınızda mı?",
+      "why": "[[Hoş geldiniz, vekâletname için mi geldiniz, kimliğiniz yanınızda mı?]]",
+      "say": "Hoş geldiniz, vekâletname için mi geldiniz, kimliğiniz yanınızda mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, kardeşim yurt dışında, ev satışını benim yapmamı istiyor.",
+       "Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm.",
+       "Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum.",
+       "Tabii. Arkadaşım bana tercüman getirmemi söyledi, gerçekten gerekli mi?"
+      ],
+      "a": "Evet, kardeşim yurt dışında, ev satışını benim yapmamı istiyor.",
+      "why": "[[Evet, kardeşim yurt dışında, ev satışını benim yapmamı istiyor.]]",
+      "say": "Evet, kardeşim yurt dışında, ev satışını benim yapmamı istiyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm.",
+       "Hoş geldiniz, vekâletname için mi geldiniz, kimliğiniz yanınızda mı?",
+       "Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum.",
+       "Anladım. Önce şu formu doldurmanızı ve iki nüsha imzalamanızı rica edeceğim."
+      ],
+      "a": "Anladım. Önce şu formu doldurmanızı ve iki nüsha imzalamanızı rica edeceğim.",
+      "why": "[[Anladım. Önce şu formu doldurmanızı ve iki nüsha imzalamanızı rica edeceğim.]]",
+      "say": "Anladım. Önce şu formu doldurmanızı ve iki nüsha imzalamanızı rica edeceğim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hayır, kardeşiniz yalnızca satış yapmanızı istemiş, kiralama bu belgede yok.",
+       "Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm.",
+       "Tabii. Arkadaşım bana tercüman getirmemi söyledi, gerçekten gerekli mi?",
+       "Anladım. Önce şu formu doldurmanızı ve iki nüsha imzalamanızı rica edeceğim."
+      ],
+      "a": "Tabii. Arkadaşım bana tercüman getirmemi söyledi, gerçekten gerekli mi?",
+      "why": "[[Tabii. Arkadaşım bana tercüman getirmemi söyledi, gerçekten gerekli mi?]]",
+      "say": "Tabii. Arkadaşım bana tercüman getirmemi söyledi, gerçekten gerekli mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, kardeşim yurt dışında, ev satışını benim yapmamı istiyor.",
+       "Anladım. Önce şu formu doldurmanızı ve iki nüsha imzalamanızı rica edeceğim.",
+       "Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm.",
+       "Burada bir madde var, evi kiraya vermeme de izin veriyor mu, anlayamadım."
+      ],
+      "a": "Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm.",
+      "why": "[[Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm.]]",
+      "say": "Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Anladım. Önce şu formu doldurmanızı ve iki nüsha imzalamanızı rica edeceğim.",
+       "Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum.",
+       "Burada bir madde var, evi kiraya vermeme de izin veriyor mu, anlayamadım.",
+       "Tabii. Arkadaşım bana tercüman getirmemi söyledi, gerçekten gerekli mi?"
+      ],
+      "a": "Burada bir madde var, evi kiraya vermeme de izin veriyor mu, anlayamadım.",
+      "why": "[[Burada bir madde var, evi kiraya vermeme de izin veriyor mu, anlayamadım.]]",
+      "say": "Burada bir madde var, evi kiraya vermeme de izin veriyor mu, anlayamadım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hayır, kardeşiniz yalnızca satış yapmanızı istemiş, kiralama bu belgede yok.",
+       "Hoş geldiniz, vekâletname için mi geldiniz, kimliğiniz yanınızda mı?",
+       "Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm.",
+       "Burada bir madde var, evi kiraya vermeme de izin veriyor mu, anlayamadım."
+      ],
+      "a": "Hayır, kardeşiniz yalnızca satış yapmanızı istemiş, kiralama bu belgede yok.",
+      "why": "[[Hayır, kardeşiniz yalnızca satış yapmanızı istemiş, kiralama bu belgede yok.]]",
+      "say": "Hayır, kardeşiniz yalnızca satış yapmanızı istemiş, kiralama bu belgede yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum.",
+       "Hayır, kardeşiniz yalnızca satış yapmanızı istemiş, kiralama bu belgede yok.",
+       "Burada bir madde var, evi kiraya vermeme de izin veriyor mu, anlayamadım.",
+       "Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm."
+      ],
+      "a": "Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum.",
+      "why": "[[Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum.]]",
+      "say": "Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Ukasi undan nimani istaydi?",
+      "opts": [
+       "uyni sotishini",
+       "uyga ko‘chishini",
+       "uyni ta’mirlashini",
+       "uyni ijaraga berishini"
+      ],
+      "a": "uyni sotishini",
+      "why": "[[ev satışını benim yapmamı istiyor]]",
+      "say": "Evet, kardeşim yurt dışında, ev satışını benim yapmamı istiyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Notarius nimani maslahat beradi?",
+      "opts": [
+       "tarjimon olib kelishni",
+       "hujjatni diqqat bilan o‘qishni",
+       "ertaga kelishni",
+       "pul to‘lashni"
+      ],
+      "a": "hujjatni diqqat bilan o‘qishni",
+      "why": "[[yalnız belgeyi dikkatle okumanızı öneririm]]",
+      "say": "Türkçeniz çok iyi, tercümana gerek yok; yalnız belgeyi dikkatle okumanızı öneririm."
+     },
+     {
+      "t": "mcq",
+      "q": "Ukasi ijara haqida nima degan?",
+      "opts": [
+       "ijaraga bermasligini",
+       "ijaraga berishini",
+       "o‘ylab ko‘rishini",
+       "hech narsa demagan"
+      ],
+      "a": "ijaraga bermasligini",
+      "why": "[[kardeşim de zaten kiraya vermememi söyledi]]",
+      "say": "Tamam, kardeşim de zaten kiraya vermememi söyledi. O hâlde hemen imzalıyorum."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kim sizdan nima qilishingizni yoki qilmasligingizni so‘raydi? Ota-ona, o‘qituvchi, do‘st, shifokor… (80+ so‘z, kamida 7 marta -memi / -mememi).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Hayatımda herkes benden bir şey yapmamı istiyor. Annem her sabah odamı toplamamı ve kahvaltı yapmadan çıkmamamı söylüyor. Babam geceleri geç yatmamamı, telefonu da yatağa götürmememi istiyor. Öğretmenim her gün yeni kelimeler öğrenmemi ve yüksek sesle okumamı tavsiye ediyor. Doktorum daha çok su içmemi, daha az şeker yememi öneriyor. Arkadaşım Murat hafta sonu onunla futbol oynamamı istiyor. Küçük kardeşim ise ödevlerini benim yapmamı rica ediyor; tabii kabul etmiyorum. Dedemin isteği en güzeli: Her pazar ona uğramamı ve birlikte çay içmemizi istiyor. Ben de herkesten küçük bir şey istiyorum: Bana bazen boş zaman vermelerini bekliyorum.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 265,
+  "title": "diye sormak, iddia etmek, belli olmak",
+  "focus": "Gapni turli fe’llar va «diye» bilan yetkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: diye sormak, iddia etmek, belli olmak",
+    "min": 12,
+    "explain": "**diye** — «deb». So‘zma-so‘z ko‘chirmani har qanday fe’lga bog‘laydi:\n[[«Kim o?» diye sordu.]] — «Kim u?» deb so‘radi.\n[[«İmdat!» diye bağırdı.]] — «Yordam!» deb baqirdi.\n⚠️ **demek** bilan diye kerak emas: [[«Gel.» dedi.]] («Gel» diye dedi — xato).\n**diye — sabab / niyat:** [[Üşüme diye getirdim.]] — Sovqotmasin deb olib keldim.\n\n**Ko‘chirma gapning boshqa fe’llari (-diğini / -eceğini bilan):**\n[[belirtmek]] — ta’kidlab aytmoq, [[bildirmek]] — xabar bermoq, [[iddia etmek]] — da’vo qilmoq, [[ileri sürmek]] — ilgari surmoq, [[vurgulamak]] — urg‘u bermoq, [[sanmak]] — (xato) o‘ylamoq, [[inkâr etmek]], [[itiraf etmek]], [[kabul etmek]]\n[[Seni evde sandım.]] — Seni uyda deb o‘yladim.\n[[Evde olduğunu sandım.]] — Uyda ekaningni o‘ylabman (xato ekan).\n\n**-diği + sifat / ot («…ligi aniq»), qo‘shimchasi -i bo‘lmaydi:**\n[[Haklı olduğu açık.]] — Haq ekani ochiq.\n[[Geleceği belli.]] — Kelishi aniq.\n[[Kazandığı doğru.]] — Yutgani rost.\n[[Nerede olduğu bilinmiyor.]] — Qayerdaligi noma’lum.\n[[Kuralın değiştiği söyleniyor.]] — Qoida o‘zgargani aytilmoqda (majhul: -i yo‘q!).\n\n**-dığına + fe’l:** [[inanmak]], [[sevinmek]]: [[Masum olduğuna inanıyorum.]] **-dığından + fe’l:** [[emin olmak]], [[şüphelenmek]]: [[Geldiğinden eminim.]]\n\n⚠️ Aldamchi: [[sanmak]] — o‘ylamoq (sanamoq emas: sanamoq — [[saymak]]). [[ceza kesmek]] — jarima yozmoq. [[emsal]] — sudda namuna bo‘lgan ish.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[«Yardım edin!» ___ bağırdı.]]",
+      "opts": [
+       "demek",
+       "deyip dedi",
+       "dedi",
+       "diye"
+      ],
+      "a": "diye",
+      "why": "[[diye bağırdı]] — deb baqirdi.",
+      "sayA": "«Yardım edin!» diye bağırdı."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap xato?",
+      "opts": [
+       "«Gel.» diye dedi.",
+       "«Gel.» dedi.",
+       "«Gel.» diye yazdı.",
+       "«Gel.» diye seslendi."
+      ],
+      "a": "«Gel.» diye dedi.",
+      "why": "demek bilan diye ishlatilmaydi: [[«Gel.» dedi.]]",
+      "sayA": "«Gel.» dedi."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Haklı olduğu___ inanıyorum.]] (ishonaman)",
+      "opts": [
+       "na",
+       "nu",
+       "ndan",
+       "nda"
+      ],
+      "a": "na",
+      "why": "inanmak → -e: [[olduğuna inanıyorum]].",
+      "sayA": "Haklı olduğuna inanıyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Seni evde sandım.]] — ma’nosi?",
+      "opts": [
+       "Seni uyga chaqirdim.",
+       "Seni uyda sanadim.",
+       "Seni uyda ko‘rdim.",
+       "Seni uyda deb o‘yladim."
+      ],
+      "a": "Seni uyda deb o‘yladim.",
+      "why": "Aldamchi: [[sanmak]] — o‘ylamoq.",
+      "say": "Seni evde sandım."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Şüphelinin nerede ___ bilinmiyor.]]",
+      "opts": [
+       "olduğu",
+       "olduğunu",
+       "olduğuna",
+       "olduğundan"
+      ],
+      "a": "olduğu",
+      "why": "Majhul kesim: ega, -nu yo‘q — [[olduğu bilinmiyor]].",
+      "sayA": "Şüphelinin nerede olduğu bilinmiyor."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Doğru söylediğin___ eminim.]] (sen rost aytganingga; emin olmak)",
+      "opts": [
+       "i",
+       "den",
+       "e",
+       "de"
+      ],
+      "a": "den",
+      "why": "emin olmak → -den: [[söylediğinden eminim]].",
+      "sayA": "Doğru söylediğinden eminim."
+     },
+     {
+      "t": "gap",
+      "q": "«Sovqotmasin deb olib keldim» (sen): Üşüme ___ getirdim.",
+      "a": "diye",
+      "why": "[[Üşüme diye getirdim.]]",
+      "sayA": "Üşüme diye getirdim."
+     },
+     {
+      "t": "gap",
+      "q": "«Haq ekani ochiq»: Haklı ___ açık.",
+      "a": "olduğu|oldugu",
+      "why": "[[Haklı olduğu açık.]]",
+      "sayA": "Haklı olduğu açık."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "beyan etmek",
+      "pos": "",
+      "uz": "bayon qilmoq, rasman ma’lum qilmoq",
+      "ex": "Sürücü adresini yanlış beyan etti. — Haydovchi manzilini noto‘g‘ri bayon qildi",
+      "pic": "🗣️"
+     },
+     {
+      "w": "belirtmek",
+      "pos": "",
+      "uz": "ta’kidlab aytmoq",
+      "ex": "Uzman bunun zor olduğunu belirtti. — Mutaxassis bu qiyinligini ta’kidladi",
+      "pic": "📌"
+     },
+     {
+      "w": "vurgulamak",
+      "pos": "",
+      "uz": "urg‘u bermoq",
+      "ex": "Hâkim eşitliğin önemini vurguladı. — Sudya tenglikning ahamiyatiga urg‘u berdi",
+      "pic": "🔦"
+     },
+     {
+      "w": "telif hakkı",
+      "pos": "",
+      "uz": "mualliflik huquqi",
+      "ex": "Bu fotoğrafın telif hakkı bana ait. — Bu suratning mualliflik huquqi menga tegishli",
+      "pic": "©️"
+     },
+     {
+      "w": "kişisel veri",
+      "pos": "",
+      "uz": "shaxsiy ma’lumot",
+      "ex": "Kişisel verilerinizi kimseyle paylaşmayın. — Shaxsiy ma’lumotlaringizni hech kim bilan bo‘lishmang",
+      "pic": "🔐"
+     },
+     {
+      "w": "itiraz etmek",
+      "pos": "",
+      "uz": "e’tiroz bildirmoq",
+      "ex": "Sürücü cezaya itiraz etti. — Haydovchi jarimaga e’tiroz bildirdi",
+      "pic": "✋"
+     },
+     {
+      "w": "ceza kesmek",
+      "pos": "",
+      "uz": "jarima yozmoq",
+      "ex": "Polis hızlı gidene ceza kesti. — Politsiya tez haydaganga jarima yozdi",
+      "pic": "🚓"
+     },
+     {
+      "w": "emsal",
+      "pos": "",
+      "uz": "o‘xshash ish, pretsedent",
+      "ex": "Bu karar yeni davalara emsal oldu. — Bu qaror yangi ishlarga namuna bo‘ldi",
+      "pic": "🗃️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«mualliflik huquqi» turkchada qaysi?",
+      "opts": [
+       "telif hakkı",
+       "madde",
+       "teslim etmek",
+       "hemşire"
+      ],
+      "a": "telif hakkı",
+      "why": "[[Bu fotoğrafın telif hakkı bana ait.]] — Bu suratning mualliflik huquqi menga tegishli.",
+      "sayA": "telif hakkı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bezovta qilmoq",
+       "mualliflik huquqi",
+       "ish suhbati (rasmiy)",
+       "muhtoj"
+      ],
+      "a": "mualliflik huquqi",
+      "why": "[[telif hakkı]] — mualliflik huquqi.",
+      "say": "telif hakkı"
+     },
+     {
+      "t": "mcq",
+      "q": "«urg‘u bermoq» turkchada qaysi?",
+      "opts": [
+       "vurgulamak",
+       "dokumak",
+       "sofra",
+       "kavşak"
+      ],
+      "a": "vurgulamak",
+      "why": "[[Hâkim eşitliğin önemini vurguladı.]] — Sudya tenglikning ahamiyatiga urg‘u berdi.",
+      "sayA": "vurgulamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sarmoya, investitsiya",
+       "urg‘u bermoq",
+       "vaqtincha (olib/berib turish)",
+       "ajralmoq, ketmoq"
+      ],
+      "a": "urg‘u bermoq",
+      "why": "[[vurgulamak]] — urg‘u bermoq.",
+      "say": "vurgulamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sir",
+       "kecha kechqurun",
+       "amaki",
+       "ta’kidlab aytmoq"
+      ],
+      "a": "ta’kidlab aytmoq",
+      "why": "[[belirtmek]] — ta’kidlab aytmoq.",
+      "say": "belirtmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«ta’kidlab aytmoq» turkchada qaysi?",
+      "opts": [
+       "sergilemek",
+       "belirtmek",
+       "eklemek",
+       "bebek"
+      ],
+      "a": "belirtmek",
+      "why": "[[Uzman bunun zor olduğunu belirtti.]] — Mutaxassis bu qiyinligini ta’kidladi.",
+      "sayA": "belirtmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[telif hakkı]] — ma’nosi?",
+      "opts": [
+       "tegmoq",
+       "mualliflik huquqi",
+       "oltin, tilla",
+       "ko‘rik (shifokor)"
+      ],
+      "a": "mualliflik huquqi",
+      "why": "[[Bu fotoğrafın telif hakkı bana ait.]] — Bu suratning mualliflik huquqi menga tegishli.",
+      "say": "telif hakkı"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘xshash ish, pretsedent» turkchada qaysi?",
+      "opts": [
+       "pilav",
+       "emsal",
+       "yaprak",
+       "önce"
+      ],
+      "a": "emsal",
+      "why": "[[Bu karar yeni davalara emsal oldu.]] — Bu qaror yangi ishlarga namuna bo‘ldi.",
+      "sayA": "emsal"
+     },
+     {
+      "t": "mcq",
+      "q": "«bayon qilmoq, rasman ma’lum qilmoq» turkchada qaysi?",
+      "opts": [
+       "vitrin",
+       "kat",
+       "beyan etmek",
+       "harcamak"
+      ],
+      "a": "beyan etmek",
+      "why": "[[Sürücü adresini yanlış beyan etti.]] — Haydovchi manzilini noto‘g‘ri bayon qildi.",
+      "sayA": "beyan etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[vurgulamak]] — ma’nosi?",
+      "opts": [
+       "urg‘u bermoq",
+       "onlayn",
+       "faxr, g‘urur",
+       "yarim orol"
+      ],
+      "a": "urg‘u bermoq",
+      "why": "[[Hâkim eşitliğin önemini vurguladı.]] — Sudya tenglikning ahamiyatiga urg‘u berdi.",
+      "say": "vurgulamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ishtirokchi",
+       "cho‘mich",
+       "masalliq, material",
+       "shaxsiy ma’lumot"
+      ],
+      "a": "shaxsiy ma’lumot",
+      "why": "[[kişisel veri]] — shaxsiy ma’lumot.",
+      "say": "kişisel veri"
+     },
+     {
+      "t": "mcq",
+      "q": "«e’tiroz bildirmoq» turkchada qaysi?",
+      "opts": [
+       "itiraz etmek",
+       "meslektaş",
+       "kubbe",
+       "siyah"
+      ],
+      "a": "itiraz etmek",
+      "why": "[[Sürücü cezaya itiraz etti.]] — Haydovchi jarimaga e’tiroz bildirdi.",
+      "sayA": "itiraz etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[emsal]] — ma’nosi?",
+      "opts": [
+       "balkon",
+       "o‘xshash ish, pretsedent",
+       "marta",
+       "havo, ob-havo"
+      ],
+      "a": "o‘xshash ish, pretsedent",
+      "why": "[[Bu karar yeni davalara emsal oldu.]] — Bu qaror yangi ishlarga namuna bo‘ldi.",
+      "say": "emsal"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ceza kesmek]] — ma’nosi?",
+      "opts": [
+       "jarima yozmoq",
+       "vaqtincha (olib/berib turish)",
+       "fasl",
+       "taklifnoma"
+      ],
+      "a": "jarima yozmoq",
+      "why": "[[Polis hızlı gidene ceza kesti.]] — Politsiya tez haydaganga jarima yozdi.",
+      "say": "ceza kesmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«shaxsiy ma’lumot» turkchada qaysi?",
+      "opts": [
+       "kişisel veri",
+       "ofis",
+       "kiraz",
+       "ipucu"
+      ],
+      "a": "kişisel veri",
+      "why": "[[Kişisel verilerinizi kimseyle paylaşmayın.]] — Shaxsiy ma’lumotlaringizni hech kim bilan bo‘lishmang.",
+      "sayA": "kişisel veri"
+     },
+     {
+      "t": "mcq",
+      "q": "[[beyan etmek]] — ma’nosi?",
+      "opts": [
+       "bayon qilmoq, rasman ma’lum qilmoq",
+       "ko‘rsatmoq",
+       "muzey",
+       "eslamoq"
+      ],
+      "a": "bayon qilmoq, rasman ma’lum qilmoq",
+      "why": "[[Sürücü adresini yanlış beyan etti.]] — Haydovchi manzilini noto‘g‘ri bayon qildi.",
+      "say": "beyan etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«jarima yozmoq» turkchada qaysi?",
+      "opts": [
+       "yara",
+       "ceza kesmek",
+       "manzara",
+       "basın açıklaması"
+      ],
+      "a": "ceza kesmek",
+      "why": "[[Polis hızlı gidene ceza kesti.]] — Politsiya tez haydaganga jarima yozdi.",
+      "sayA": "ceza kesmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[belirtmek]] — ma’nosi?",
+      "opts": [
+       "iliq",
+       "dubulg‘a, kaska",
+       "shisha banka",
+       "ta’kidlab aytmoq"
+      ],
+      "a": "ta’kidlab aytmoq",
+      "why": "[[Uzman bunun zor olduğunu belirtti.]] — Mutaxassis bu qiyinligini ta’kidladi.",
+      "say": "belirtmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[itiraz etmek]] — ma’nosi?",
+      "opts": [
+       "jo‘natma, kuryer xizmati",
+       "yo‘lka, trotuar",
+       "sayohat, sayr",
+       "e’tiroz bildirmoq"
+      ],
+      "a": "e’tiroz bildirmoq",
+      "why": "[[Sürücü cezaya itiraz etti.]] — Haydovchi jarimaga e’tiroz bildirdi.",
+      "say": "itiraz etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kişisel veri]] — ma’nosi?",
+      "opts": [
+       "yangi pishgan simit (kunjutli non)",
+       "shaxsiy ma’lumot",
+       "qiziqmoq, shug‘ullanmoq",
+       "kashshof, yo‘l boshlovchi"
+      ],
+      "a": "shaxsiy ma’lumot",
+      "why": "[[Kişisel verilerinizi kimseyle paylaşmayın.]] — Shaxsiy ma’lumotlaringizni hech kim bilan bo‘lishmang.",
+      "say": "kişisel veri"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Fotoğraf Kimin?\nGenç fotoğrafçı Selin, sabahın beşinde kalkıp Boğaz’da sisin içinden çıkan bir vapurun fotoğrafını çekti. Fotoğrafı internette paylaştı. Üç ay sonra aynı fotoğrafı büyük bir bisküvi kutusunun üstünde gördü. Önce yanlış gördüğünü sandı. Kutuyu eline aldı: Martının kanadındaki küçük leke bile aynıydı.\nSelin şirkete yazdı ve fotoğrafın telif hakkının kendisine ait olduğunu belirtti. Şirket, internetteki her fotoğrafın herkese ait olduğunu iddia etti. Selin buna itiraz etti. Avukatı, paylaşılan bir eserin sahipsiz sayılmadığını vurguladı. Yine de Selin’in o fotoğrafı çektiğinin kanıtlanması gerekliydi.\nDuruşmada hâkim, «Bu fotoğrafın size ait olduğunu nasıl gösterebilirsiniz?» diye sordu. Selin çantasından eski fotoğraf makinesini çıkardı ve merceğini gösterdi. Mercekte küçük bir çizik vardı. Martının kanadındaki lekenin nereden geldiği böylece anlaşıldı: Selin’in çektiği bütün fotoğraflarda, hep aynı yerde aynı leke vardı.\nŞirketin avukatı fotoğrafı izinsiz kullandıklarını kabul etti. Mahkeme, Selin’e tazminat ödenmesine karar verdi; bu karar benzer davalara emsal oldu. Gazeteciler, «Makinenizi tamir ettirecek misiniz?» diye sordular. Selin gülümsedi: «Asla! O çizik benim imzam.»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Selin o‘z suratini qayerda ko‘rdi?",
+      "opts": [
+       "pechenye qutisida",
+       "gazetada",
+       "vaporda",
+       "muzeyda"
+      ],
+      "a": "pechenye qutisida",
+      "why": "[[büyük bir bisküvi kutusunun üstünde gördü]]",
+      "sayA": "büyük bir bisküvi kutusunun üstünde gördü"
+     },
+     {
+      "t": "mcq",
+      "q": "Shirkat nimani da’vo qildi?",
+      "opts": [
+       "Selin surat olmaganini",
+       "surat boshqa ekanini",
+       "suratni sotib olganini",
+       "internetdagi surat hammaniki ekanini"
+      ],
+      "a": "internetdagi surat hammaniki ekanini",
+      "why": "[[internetteki her fotoğrafın herkese ait olduğunu iddia etti]]",
+      "sayA": "internetteki her fotoğrafın herkese ait olduğunu iddia etti"
+     },
+     {
+      "t": "mcq",
+      "q": "Surat Seliniki ekani qanday isbotlandi?",
+      "opts": [
+       "sana orqali",
+       "linzadagi chiziq orqali",
+       "guvoh orqali",
+       "chek orqali"
+      ],
+      "a": "linzadagi chiziq orqali",
+      "why": "[[Mercekte küçük bir çizik vardı.]]",
+      "sayA": "Mercekte küçük bir çizik vardı."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega Selin apparatni tuzattirmaydi?",
+      "opts": [
+       "apparat yangi",
+       "chiziq uning «imzosi»",
+       "pul yo‘q",
+       "usta yo‘q"
+      ],
+      "a": "chiziq uning «imzosi»",
+      "why": "[[O çizik benim imzam.]]",
+      "sayA": "O çizik benim imzam."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Jarima va e’tiroz",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Dün arabama park cezası kesilmiş, ama orada yasak levhası bulunmadığından eminim.\nB: Levhanın olmadığını nasıl kanıtlayacaksın, sadece iddia etmek yetmez ki.\nA: Sokağın fotoğrafını çektim; levhanın ağacın arkasında kaldığı açıkça görülüyor.\nB: Yani levha var ama görünmüyor. O zaman bunu dilekçende özellikle vurgulamalısın.\nA: Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı.\nB: Geçen yıl Ayşe de aynı sokakta ceza almış ve itiraz edip haklı çıkmış.\nA: Öyle mi? O karar benim için emsal olabilir, numarasını hemen sorayım.\nB: Sor tabii. Bir de ağacın budanması gerektiğini belirt, başkaları da ceza yemesin.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Dün arabama park cezası kesilmiş, ama orada yasak levhası bulunmadığından eminim.",
+       "Öyle mi? O karar benim için emsal olabilir, numarasını hemen sorayım.",
+       "Levhanın olmadığını nasıl kanıtlayacaksın, sadece iddia etmek yetmez ki.",
+       "Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı."
+      ],
+      "a": "Dün arabama park cezası kesilmiş, ama orada yasak levhası bulunmadığından eminim.",
+      "why": "[[Dün arabama park cezası kesilmiş, ama orada yasak levhası bulunmadığından eminim.]]",
+      "say": "Dün arabama park cezası kesilmiş, ama orada yasak levhası bulunmadığından eminim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı.",
+       "Levhanın olmadığını nasıl kanıtlayacaksın, sadece iddia etmek yetmez ki.",
+       "Geçen yıl Ayşe de aynı sokakta ceza almış ve itiraz edip haklı çıkmış.",
+       "Sokağın fotoğrafını çektim; levhanın ağacın arkasında kaldığı açıkça görülüyor."
+      ],
+      "a": "Levhanın olmadığını nasıl kanıtlayacaksın, sadece iddia etmek yetmez ki.",
+      "why": "[[Levhanın olmadığını nasıl kanıtlayacaksın, sadece iddia etmek yetmez ki.]]",
+      "say": "Levhanın olmadığını nasıl kanıtlayacaksın, sadece iddia etmek yetmez ki."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sor tabii. Bir de ağacın budanması gerektiğini belirt, başkaları da ceza yemesin.",
+       "Geçen yıl Ayşe de aynı sokakta ceza almış ve itiraz edip haklı çıkmış.",
+       "Sokağın fotoğrafını çektim; levhanın ağacın arkasında kaldığı açıkça görülüyor.",
+       "Levhanın olmadığını nasıl kanıtlayacaksın, sadece iddia etmek yetmez ki."
+      ],
+      "a": "Sokağın fotoğrafını çektim; levhanın ağacın arkasında kaldığı açıkça görülüyor.",
+      "why": "[[Sokağın fotoğrafını çektim; levhanın ağacın arkasında kaldığı açıkça görülüyor.]]",
+      "say": "Sokağın fotoğrafını çektim; levhanın ağacın arkasında kaldığı açıkça görülüyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yani levha var ama görünmüyor. O zaman bunu dilekçende özellikle vurgulamalısın.",
+       "Öyle mi? O karar benim için emsal olabilir, numarasını hemen sorayım.",
+       "Sokağın fotoğrafını çektim; levhanın ağacın arkasında kaldığı açıkça görülüyor.",
+       "Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı."
+      ],
+      "a": "Yani levha var ama görünmüyor. O zaman bunu dilekçende özellikle vurgulamalısın.",
+      "why": "[[Yani levha var ama görünmüyor. O zaman bunu dilekçende özellikle vurgulamalısın.]]",
+      "say": "Yani levha var ama görünmüyor. O zaman bunu dilekçende özellikle vurgulamalısın."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı.",
+       "Levhanın olmadığını nasıl kanıtlayacaksın, sadece iddia etmek yetmez ki.",
+       "Yani levha var ama görünmüyor. O zaman bunu dilekçende özellikle vurgulamalısın.",
+       "Öyle mi? O karar benim için emsal olabilir, numarasını hemen sorayım."
+      ],
+      "a": "Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı.",
+      "why": "[[Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı.]]",
+      "say": "Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sor tabii. Bir de ağacın budanması gerektiğini belirt, başkaları da ceza yemesin.",
+       "Dün arabama park cezası kesilmiş, ama orada yasak levhası bulunmadığından eminim.",
+       "Sokağın fotoğrafını çektim; levhanın ağacın arkasında kaldığı açıkça görülüyor.",
+       "Geçen yıl Ayşe de aynı sokakta ceza almış ve itiraz edip haklı çıkmış."
+      ],
+      "a": "Geçen yıl Ayşe de aynı sokakta ceza almış ve itiraz edip haklı çıkmış.",
+      "why": "[[Geçen yıl Ayşe de aynı sokakta ceza almış ve itiraz edip haklı çıkmış.]]",
+      "say": "Geçen yıl Ayşe de aynı sokakta ceza almış ve itiraz edip haklı çıkmış."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yani levha var ama görünmüyor. O zaman bunu dilekçende özellikle vurgulamalısın.",
+       "Öyle mi? O karar benim için emsal olabilir, numarasını hemen sorayım.",
+       "Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı.",
+       "Geçen yıl Ayşe de aynı sokakta ceza almış ve itiraz edip haklı çıkmış."
+      ],
+      "a": "Öyle mi? O karar benim için emsal olabilir, numarasını hemen sorayım.",
+      "why": "[[Öyle mi? O karar benim için emsal olabilir, numarasını hemen sorayım.]]",
+      "say": "Öyle mi? O karar benim için emsal olabilir, numarasını hemen sorayım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sor tabii. Bir de ağacın budanması gerektiğini belirt, başkaları da ceza yemesin.",
+       "Öyle mi? O karar benim için emsal olabilir, numarasını hemen sorayım.",
+       "Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı.",
+       "Geçen yıl Ayşe de aynı sokakta ceza almış ve itiraz edip haklı çıkmış."
+      ],
+      "a": "Sor tabii. Bir de ağacın budanması gerektiğini belirt, başkaları da ceza yemesin.",
+      "why": "[[Sor tabii. Bir de ağacın budanması gerektiğini belirt, başkaları da ceza yemesin.]]",
+      "say": "Sor tabii. Bir de ağacın budanması gerektiğini belirt, başkaları da ceza yemesin."
+     },
+     {
+      "t": "mcq",
+      "q": "A nimaga amin?",
+      "opts": [
+       "taqiq belgisi yo‘qligiga",
+       "jarima adolatli ekaniga",
+       "politsiya kelmaganiga",
+       "mashina buzuqligiga"
+      ],
+      "a": "taqiq belgisi yo‘qligiga",
+      "why": "[[orada yasak levhası bulunmadığından eminim]]",
+      "say": "Dün arabama park cezası kesilmiş, ama orada yasak levhası bulunmadığından eminim."
+     },
+     {
+      "t": "mcq",
+      "q": "Belgi qayerda ekan?",
+      "opts": [
+       "devorda",
+       "umuman yo‘q",
+       "daraxt ortida",
+       "ko‘cha boshida"
+      ],
+      "a": "daraxt ortida",
+      "why": "[[levhanın ağacın arkasında kaldığı açıkça görülüyor]]",
+      "say": "Sokağın fotoğrafını çektim; levhanın ağacın arkasında kaldığı açıkça görülüyor."
+     },
+     {
+      "t": "mcq",
+      "q": "E’tiroz uchun qancha vaqt bor?",
+      "opts": [
+       "1 oy",
+       "15 kun",
+       "50 kun",
+       "5 kun"
+      ],
+      "a": "15 kun",
+      "why": "[[İtiraz için on beş gününüz var.]]",
+      "say": "Memur bana, «İtiraz için on beş gününüz var.» diye açıkladı."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Adolatsiz jarima, mualliflik huquqi yoki shunga o‘xshash bahsli voqeani yozing: kim nima da’vo qildi, kim e’tiroz bildirdi (80+ so‘z; diye, iddia etmek, belirtmek, vurgulamak, açık/belli).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Arkadaşım Deniz müzik yapıyor ve şarkılarını internette paylaşıyor. Geçen kış bir reklamda kendi melodisini duydu. Önce yanlış duyduğunu sandı, ama melodinin ona ait olduğu açıktı. Şirkete bir mektup yazdı ve izin almadan şarkısını kullandıklarını belirtti. Şirket, melodiyi başka birinden satın aldığını iddia etti. Deniz buna itiraz etti ve notalarını gösterdi. Avukatı, telif hakkının notaları yazan kişiye ait olduğunu vurguladı. Bir gün telefon çaldı: «Uzlaşmak ister misiniz?» diye sordular. Deniz önce şüphelendi, sonra şirketin doğru söylediğine inandı. Taraflar uzlaştı, reklamda Deniz’in adı da yazıldı. Artık herkesin onu tanıdığı belli; konserlerine daha çok kişi geliyor.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 266,
+  "title": "38-hafta takrori: qonun va davlat",
+  "focus": "Ko‘chirma gapning barcha shakllarini birga ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 38-hafta takrori: qonun va davlat",
+    "min": 12,
+    "explain": "**Darak (hozir, o‘tgan, keng):** -diğini — [[Geldiğini söyledi.]] [[Gelmediğini söyledi.]]\n**Darak (kelasi):** -eceğini — [[Geleceğini söyledi.]] [[Gelmeyeceğini söyledi.]]\n**Ot-kesim, var/yok:** [[Haklı olduğunu]], [[haklı olmadığını]], [[parasının olduğunu]], [[vaktinin olmadığını]]\n**Savol so‘zi:** [[Nerede olduğumu sordu.]] [[Kimin geldiğini sordu.]]\n**mi-savol:** [[Gelip gelmediğimi sordu.]] [[Gelip gelmeyeceğimi sordu.]] [[Hasta olup olmadığımı sordu.]]\n**Buyruq:** [[Gelmemi söyledi.]] [[Gelmememi istedi.]] [[Girmemize izin verdi.]]\n**Aynan ko‘chirma:** [[«Gel.» dedi.]] [[«Kim o?» diye sordu.]]\n\n**Egalik jadvali:** -diğimi, -diğini, -diğini, -diğimizi, -diğinizi, -diklerini\n\n**Ega:** boshqa bo‘lsa -in: [[avukatın geldiğini]]. Olmosh va payt ko‘chadi: seni → [[beni]], yarın → [[ertesi gün]], burada → [[orada]].\n\n**Kelishik fe’lga qarab:** [[olduğunu biliyorum]], [[olduğuna inanıyorum]], [[olduğundan eminim]]; majhul va sifat bilan yalang‘och: [[olduğu söyleniyor]], [[olduğu açık]].\n\n**Tanlov:** söylemek — aytmoq, [[belirtmek]] — ta’kidlamoq, [[iddia etmek]] — da’vo qilmoq, [[itiraf etmek]] — tan olmoq, [[inkâr etmek]] — rad etmoq, [[sanmak]] — xato o‘ylamoq.\n\n⚠️ **Aldamchilar:** [[ayıplı]] — nuqsonli, [[dava]] — sud ishi, [[harç]] — davlat boji, [[ifade]] — ko‘rsatma, [[sanmak]] — o‘ylamoq, [[yasak]] — taqiq.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Avukat: «Duruşma ertelendi.» → [[Avukat, duruşmanın ertelen___ söyledi.]]",
+      "opts": [
+       "mesini",
+       "ip",
+       "eceğini",
+       "diğini"
+      ],
+      "a": "diğini",
+      "why": "O‘tgan: [[ertelendiğini]].",
+      "sayA": "Avukat, duruşmanın ertelendiğini söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Hâkim: «Tanık konuşsun.» → [[Hâkim, tanığın konuş___ söyledi.]]",
+      "opts": [
+       "tuğunu",
+       "mayı",
+       "acağını",
+       "masını"
+      ],
+      "a": "masını",
+      "why": "Buyruq: [[konuşmasını]].",
+      "sayA": "Hâkim, tanığın konuşmasını söyledi."
+     },
+     {
+      "t": "mcq",
+      "q": "Memur: «Evrakınız tam mı?» (menga) → [[Memur evrakımın tam ___ sordu.]]",
+      "opts": [
+       "olduğunu mu",
+       "olmasını mı",
+       "olup olmadığını",
+       "olup olduğunu"
+      ],
+      "a": "olup olmadığını",
+      "why": "mi-savol: [[olup olmadığını]].",
+      "sayA": "Memur evrakımın tam olup olmadığını sordu."
+     },
+     {
+      "t": "mcq",
+      "q": "Can: «Buraya yarın geleceğim.» →",
+      "opts": [
+       "Can oraya ertesi gün geleceğimi söyledi.",
+       "Can buraya dün geldiğini söyledi.",
+       "Can oraya ertesi gün geleceğini söyledi.",
+       "Can oraya ertesi gün gelmesini söyledi."
+      ],
+      "a": "Can oraya ertesi gün geleceğini söyledi.",
+      "why": "burası → [[oraya]], yarın → [[ertesi gün]].",
+      "sayA": "oraya"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Kuralın değiş___ söyleniyor.]] (o‘zgargani aytilyapti)",
+      "opts": [
+       "tiğini",
+       "tiği",
+       "tiğine",
+       "tiğinden"
+      ],
+      "a": "tiği",
+      "why": "Majhul kesim: [[değiştiği söyleniyor]].",
+      "sayA": "Kuralın değiştiği söyleniyor."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Beni uyandırmamanı rica ettim.]] — asl gap qaysi?",
+      "opts": [
+       "Beni uyandırdın mı?",
+       "Beni uyandırma lütfen.",
+       "Beni uyandırmadın.",
+       "Beni uyandır lütfen."
+      ],
+      "a": "Beni uyandırma lütfen.",
+      "why": "-mamanı — inkor buyruq.",
+      "say": "Beni uyandırmamanı rica ettim."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Masum olduğu___ inanıyoruz ama kanıt yok.]]",
+      "opts": [
+       "ndan",
+       "nu",
+       "na",
+       "nda"
+      ],
+      "a": "na",
+      "why": "inanmak → -e: [[olduğuna inanıyoruz]].",
+      "sayA": "Masum olduğuna inanıyoruz ama kanıt yok."
+     },
+     {
+      "t": "gap",
+      "q": "Elif: «Sözleşmeyi imzalamadım.» → Elif sözleşmeyi ___ söyledi.",
+      "a": "imzalamadığını|imzalamadigini",
+      "why": "[[Elif sözleşmeyi imzalamadığını söyledi.]]",
+      "sayA": "Elif sözleşmeyi imzalamadığını söyledi."
+     },
+     {
+      "t": "gap",
+      "q": "Öğretmen: «Kuralları okuyun.» (bizga) → Öğretmen kuralları ___ söyledi.",
+      "a": "okumamızı|okumamizi",
+      "why": "[[Öğretmen kuralları okumamızı söyledi.]]",
+      "sayA": "Öğretmen kuralları okumamızı söyledi."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "yaptırım",
+      "pos": "",
+      "uz": "jazo chorasi, sanksiya",
+      "ex": "Kuralın bir yaptırımı olmalıdır. — Qoidaning jazo chorasi bo‘lishi kerak",
+      "pic": "🔨"
+     },
+     {
+      "w": "ikametgâh belgesi",
+      "pos": "",
+      "uz": "yashash joyi ma’lumotnomasi",
+      "ex": "Okul benden ikametgâh belgesi istedi. — Maktab mendan yashash joyi ma’lumotnomasini so‘radi",
+      "pic": "🏠"
+     },
+     {
+      "w": "noter",
+      "pos": "",
+      "uz": "notarius",
+      "ex": "Noter belgeyi bugün hazırladı. — Notarius hujjatni bugun tayyorladi",
+      "pic": "🖋️"
+     },
+     {
+      "w": "geçersiz",
+      "pos": "",
+      "uz": "yaroqsiz, kuchga ega emas",
+      "ex": "İmzasız belge geçersizdir. — Imzosiz hujjat yaroqsizdir",
+      "pic": "❌"
+     },
+     {
+      "w": "parmak izi",
+      "pos": "",
+      "uz": "barmoq izi",
+      "ex": "Bardakta bir parmak izi bulundu. — Stakanda barmoq izi topildi",
+      "pic": "🖐️"
+     },
+     {
+      "w": "yürürlüğe girmek",
+      "pos": "",
+      "uz": "kuchga kirmoq",
+      "ex": "Yeni kural pazartesi yürürlüğe girecek. — Yangi qoida dushanba kuni kuchga kiradi",
+      "pic": "📆"
+     },
+     {
+      "w": "kusurlu",
+      "pos": "",
+      "uz": "nuqsonli, kamchilikli",
+      "ex": "Kusurlu malı hemen değiştirdiler. — Nuqsonli molni darhol almashtirishdi",
+      "pic": "🧩"
+     },
+     {
+      "w": "anayasa",
+      "pos": "",
+      "uz": "konstitutsiya",
+      "ex": "Anayasa en temel yasadır. — Konstitutsiya eng asosiy qonundir",
+      "pic": "📖"
+     },
+     {
+      "w": "cayma hakkı",
+      "pos": "",
+      "uz": "(xariddan) voz kechish huquqi",
+      "ex": "İnternet alışverişinde cayma hakkınız var. — Internet xaridida voz kechish huquqingiz bor",
+      "pic": "🔙"
+     },
+     {
+      "w": "davalı",
+      "pos": "",
+      "uz": "javobgar (suddagi)",
+      "ex": "Davalı suçlamayı kabul etmedi. — Javobgar ayblovni tan olmadi",
+      "pic": "🧍"
+     },
+     {
+      "w": "emsal",
+      "pos": "",
+      "uz": "o‘xshash ish, pretsedent",
+      "ex": "Bu karar yeni davalara emsal oldu. — Bu qaror yangi ishlarga namuna bo‘ldi",
+      "pic": "🗃️"
+     },
+     {
+      "w": "dava açmak",
+      "pos": "",
+      "uz": "sudga da’vo qilmoq",
+      "ex": "Şirkete karşı dava açtılar. — Shirkatga qarshi sudga da’vo qilishdi",
+      "pic": "📂"
+     },
+     {
+      "w": "savcı",
+      "pos": "",
+      "uz": "prokuror",
+      "ex": "Savcı dosyayı yeniden inceledi. — Prokuror ishni qayta o‘rganib chiqdi",
+      "pic": "👩‍⚖️"
+     },
+     {
+      "w": "inkâr etmek",
+      "pos": "",
+      "uz": "inkor etmoq",
+      "ex": "Adam her şeyi inkâr etti. — Odam hamma narsani inkor etdi",
+      "pic": "🙅‍♂️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«sudga da’vo qilmoq» turkchada qaysi?",
+      "opts": [
+       "ihtimal",
+       "pişman",
+       "bilim insanı",
+       "dava açmak"
+      ],
+      "a": "dava açmak",
+      "why": "[[Şirkete karşı dava açtılar.]] — Shirkatga qarshi sudga da’vo qilishdi.",
+      "sayA": "dava açmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[davalı]] — ma’nosi?",
+      "opts": [
+       "barpo etmoq, tashkil etmoq",
+       "javobgar (suddagi)",
+       "bayonnoma",
+       "ozmoq"
+      ],
+      "a": "javobgar (suddagi)",
+      "why": "[[Davalı suçlamayı kabul etmedi.]] — Javobgar ayblovni tan olmadi.",
+      "say": "davalı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[noter]] — ma’nosi?",
+      "opts": [
+       "qora",
+       "rozetka",
+       "chipta",
+       "notarius"
+      ],
+      "a": "notarius",
+      "why": "[[Noter belgeyi bugün hazırladı.]] — Notarius hujjatni bugun tayyorladi.",
+      "say": "noter"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yaptırım]] — ma’nosi?",
+      "opts": [
+       "kech",
+       "ostida",
+       "muzlik",
+       "jazo chorasi, sanksiya"
+      ],
+      "a": "jazo chorasi, sanksiya",
+      "why": "[[Kuralın bir yaptırımı olmalıdır.]] — Qoidaning jazo chorasi bo‘lishi kerak.",
+      "say": "yaptırım"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hayratlanarli, kuchli ta’sirli",
+       "ish e’loni",
+       "aralashmoq, chora ko‘rmoq",
+       "o‘xshash ish, pretsedent"
+      ],
+      "a": "o‘xshash ish, pretsedent",
+      "why": "[[emsal]] — o‘xshash ish, pretsedent.",
+      "say": "emsal"
+     },
+     {
+      "t": "mcq",
+      "q": "[[dava açmak]] — ma’nosi?",
+      "opts": [
+       "sudga da’vo qilmoq",
+       "nishonlamoq, tabriklamoq",
+       "tarvuz",
+       "topishmoq"
+      ],
+      "a": "sudga da’vo qilmoq",
+      "why": "[[Şirkete karşı dava açtılar.]] — Shirkatga qarshi sudga da’vo qilishdi.",
+      "say": "dava açmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[anayasa]] — ma’nosi?",
+      "opts": [
+       "ishqalamoq",
+       "manba ko‘rsatmoq",
+       "konstitutsiya",
+       "dahshatli"
+      ],
+      "a": "konstitutsiya",
+      "why": "[[Anayasa en temel yasadır.]] — Konstitutsiya eng asosiy qonundir.",
+      "say": "anayasa"
+     },
+     {
+      "t": "mcq",
+      "q": "«yaroqsiz, kuchga ega emas» turkchada qaysi?",
+      "opts": [
+       "mağaza",
+       "geçersiz",
+       "satıcı",
+       "el feneri"
+      ],
+      "a": "geçersiz",
+      "why": "[[İmzasız belge geçersizdir.]] — Imzosiz hujjat yaroqsizdir.",
+      "sayA": "geçersiz"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yürürlüğe girmek]] — ma’nosi?",
+      "opts": [
+       "iltimos",
+       "uyg‘onmoq",
+       "kuchga kirmoq",
+       "kiyinish xonasi"
+      ],
+      "a": "kuchga kirmoq",
+      "why": "[[Yeni kural pazartesi yürürlüğe girecek.]] — Yangi qoida dushanba kuni kuchga kiradi.",
+      "say": "yürürlüğe girmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«barmoq izi» turkchada qaysi?",
+      "opts": [
+       "parmak izi",
+       "akıllı",
+       "takım",
+       "çeviri"
+      ],
+      "a": "parmak izi",
+      "why": "[[Bardakta bir parmak izi bulundu.]] — Stakanda barmoq izi topildi.",
+      "sayA": "parmak izi"
+     },
+     {
+      "t": "mcq",
+      "q": "«kuchga kirmoq» turkchada qaysi?",
+      "opts": [
+       "basın",
+       "toplum",
+       "yürürlüğe girmek",
+       "sürü"
+      ],
+      "a": "yürürlüğe girmek",
+      "why": "[[Yeni kural pazartesi yürürlüğe girecek.]] — Yangi qoida dushanba kuni kuchga kiradi.",
+      "sayA": "yürürlüğe girmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«inkor etmoq» turkchada qaysi?",
+      "opts": [
+       "makas",
+       "dizi",
+       "nakış",
+       "inkâr etmek"
+      ],
+      "a": "inkâr etmek",
+      "why": "[[Adam her şeyi inkâr etti.]] — Odam hamma narsani inkor etdi.",
+      "sayA": "inkâr etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[cayma hakkı]] — ma’nosi?",
+      "opts": [
+       "zaytun",
+       "(xariddan) voz kechish huquqi",
+       "batareyka",
+       "yugurmoq"
+      ],
+      "a": "(xariddan) voz kechish huquqi",
+      "why": "[[İnternet alışverişinde cayma hakkınız var.]] — Internet xaridida voz kechish huquqingiz bor.",
+      "say": "cayma hakkı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[savcı]] — ma’nosi?",
+      "opts": [
+       "usta",
+       "gap",
+       "tuval, polotno",
+       "prokuror"
+      ],
+      "a": "prokuror",
+      "why": "[[Savcı dosyayı yeniden inceledi.]] — Prokuror ishni qayta o‘rganib chiqdi.",
+      "say": "savcı"
+     },
+     {
+      "t": "mcq",
+      "q": "«nuqsonli, kamchilikli» turkchada qaysi?",
+      "opts": [
+       "uçmak",
+       "abartılı",
+       "saygısız",
+       "kusurlu"
+      ],
+      "a": "kusurlu",
+      "why": "[[Kusurlu malı hemen değiştirdiler.]] — Nuqsonli molni darhol almashtirishdi.",
+      "sayA": "kusurlu"
+     },
+     {
+      "t": "mcq",
+      "q": "«konstitutsiya» turkchada qaysi?",
+      "opts": [
+       "anayasa",
+       "sona ermek",
+       "dönüm noktası",
+       "söndürmek"
+      ],
+      "a": "anayasa",
+      "why": "[[Anayasa en temel yasadır.]] — Konstitutsiya eng asosiy qonundir.",
+      "sayA": "anayasa"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kompas",
+       "kiyinish xonasi",
+       "orol",
+       "javobgar (suddagi)"
+      ],
+      "a": "javobgar (suddagi)",
+      "why": "[[davalı]] — javobgar (suddagi).",
+      "say": "davalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«notarius» turkchada qaysi?",
+      "opts": [
+       "düzeltmek",
+       "yangın",
+       "noter",
+       "eski"
+      ],
+      "a": "noter",
+      "why": "[[Noter belgeyi bugün hazırladı.]] — Notarius hujjatni bugun tayyorladi.",
+      "sayA": "noter"
+     },
+     {
+      "t": "mcq",
+      "q": "«yashash joyi ma’lumotnomasi» turkchada qaysi?",
+      "opts": [
+       "inatçı",
+       "ikametgâh belgesi",
+       "ölçmek",
+       "sabahleyin"
+      ],
+      "a": "ikametgâh belgesi",
+      "why": "[[Okul benden ikametgâh belgesi istedi.]] — Maktab mendan yashash joyi ma’lumotnomasini so‘radi.",
+      "sayA": "ikametgâh belgesi"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shamol",
+       "notarius",
+       "uchqun",
+       "bo‘lishmoq"
+      ],
+      "a": "notarius",
+      "why": "[[noter]] — notarius.",
+      "say": "noter"
+     },
+     {
+      "t": "mcq",
+      "q": "«javobgar (suddagi)» turkchada qaysi?",
+      "opts": [
+       "davalı",
+       "unutkan",
+       "paten",
+       "altını çizmek"
+      ],
+      "a": "davalı",
+      "why": "[[Davalı suçlamayı kabul etmedi.]] — Javobgar ayblovni tan olmadi.",
+      "sayA": "davalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«prokuror» turkchada qaysi?",
+      "opts": [
+       "durmak",
+       "soyunma odası",
+       "günaydın",
+       "savcı"
+      ],
+      "a": "savcı",
+      "why": "[[Savcı dosyayı yeniden inceledi.]] — Prokuror ishni qayta o‘rganib chiqdi.",
+      "sayA": "savcı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ayiq",
+       "sudga da’vo qilmoq",
+       "ariza topshirmoq, murojaat qilmoq",
+       "aqlli"
+      ],
+      "a": "sudga da’vo qilmoq",
+      "why": "[[dava açmak]] — sudga da’vo qilmoq.",
+      "say": "dava açmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[inkâr etmek]] — ma’nosi?",
+      "opts": [
+       "barg",
+       "inkor etmoq",
+       "mimika, yuz ifodasi",
+       "ha"
+      ],
+      "a": "inkor etmoq",
+      "why": "[[Adam her şeyi inkâr etti.]] — Odam hamma narsani inkor etdi.",
+      "say": "inkâr etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[geçersiz]] — ma’nosi?",
+      "opts": [
+       "yaroqsiz, kuchga ega emas",
+       "dalil, ashyoviy dalil",
+       "kasr",
+       "bahona"
+      ],
+      "a": "yaroqsiz, kuchga ega emas",
+      "why": "[[İmzasız belge geçersizdir.]] — Imzosiz hujjat yaroqsizdir.",
+      "say": "geçersiz"
+     },
+     {
+      "t": "mcq",
+      "q": "«jazo chorasi, sanksiya» turkchada qaysi?",
+      "opts": [
+       "kasap",
+       "makbuz",
+       "yaptırım",
+       "bisiklet"
+      ],
+      "a": "yaptırım",
+      "why": "[[Kuralın bir yaptırımı olmalıdır.]] — Qoidaning jazo chorasi bo‘lishi kerak.",
+      "sayA": "yaptırım"
+     },
+     {
+      "t": "mcq",
+      "q": "[[parmak izi]] — ma’nosi?",
+      "opts": [
+       "kir yuvish vositasi",
+       "barmoq izi",
+       "dubulg‘a, kaska",
+       "chiqmoq"
+      ],
+      "a": "barmoq izi",
+      "why": "[[Bardakta bir parmak izi bulundu.]] — Stakanda barmoq izi topildi.",
+      "say": "parmak izi"
+     },
+     {
+      "t": "mcq",
+      "q": "«(xariddan) voz kechish huquqi» turkchada qaysi?",
+      "opts": [
+       "cayma hakkı",
+       "roket",
+       "yüzyıl",
+       "boğaz"
+      ],
+      "a": "cayma hakkı",
+      "why": "[[İnternet alışverişinde cayma hakkınız var.]] — Internet xaridida voz kechish huquqingiz bor.",
+      "sayA": "cayma hakkı"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘xshash ish, pretsedent» turkchada qaysi?",
+      "opts": [
+       "emsal",
+       "yorum",
+       "binmek",
+       "boşaltmak"
+      ],
+      "a": "emsal",
+      "why": "[[Bu karar yeni davalara emsal oldu.]] — Bu qaror yangi ishlarga namuna bo‘ldi.",
+      "sayA": "emsal"
+     },
+     {
+      "t": "mcq",
+      "q": "[[emsal]] — ma’nosi?",
+      "opts": [
+       "o‘xshash ish, pretsedent",
+       "rahmat (tashakkur)",
+       "duradgor",
+       "bozor, savdo ko‘chasi"
+      ],
+      "a": "o‘xshash ish, pretsedent",
+      "why": "[[Bu karar yeni davalara emsal oldu.]] — Bu qaror yangi ishlarga namuna bo‘ldi.",
+      "say": "emsal"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ikametgâh belgesi]] — ma’nosi?",
+      "opts": [
+       "yarim",
+       "yopiq",
+       "apellyatsiya bermoq (yuqori sudga)",
+       "yashash joyi ma’lumotnomasi"
+      ],
+      "a": "yashash joyi ma’lumotnomasi",
+      "why": "[[Okul benden ikametgâh belgesi istedi.]] — Maktab mendan yashash joyi ma’lumotnomasini so‘radi.",
+      "say": "ikametgâh belgesi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kusurlu]] — ma’nosi?",
+      "opts": [
+       "o‘ng",
+       "suv",
+       "nuqsonli, kamchilikli",
+       "bosh sarlavha, manshet"
+      ],
+      "a": "nuqsonli, kamchilikli",
+      "why": "[[Kusurlu malı hemen değiştirdiler.]] — Nuqsonli molni darhol almashtirishdi.",
+      "say": "kusurlu"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Sahipsiz Cüzdan\nÜniversite öğrencisi Nodira, tramvayda kalın bir cüzdan buldu. İçinde kimlik yoktu; yalnızca oldukça yüksek miktarda para ve bir çocuk resmi vardı. Resimde mavi bir ev ve üç kişi, arkasında ise «Dedeme» yazısı vardı. Nodira ne yapması gerektiğini bilemedi.\nEv arkadaşı Elif, yasaya göre bulunan eşyanın yetkililere teslim edilmesi gerektiğini söyledi. Nodira hemen karakola gitti. Polis, cüzdanı nerede bulduğunu, içinden bir şey alıp almadığını sordu. Nodira hiçbir şeye dokunmadığını söyledi. Polis tutanak hazırladı ve imzalamasını istedi. Sonra da sahibi bir yıl içinde bulunmazsa cüzdanın Nodira’ya ait olabileceğini belirtti.\nAylar geçti. Bir gün karakoldan telefon geldi: Yaşlı bir adam cüzdanın kendisine ait olduğunu iddia etti. Polis, adama cüzdanda ne kadar para bulunduğunu sordu. Adam parayı hatırlamadığını itiraf etti. «Peki, içinde başka ne vardı?» diye sordular. Adamın gözleri doldu. «Torunumun resmi,» dedi, «mavi bir ev. Para önemli değil, siz bana o resmi verin.»\nAdamın doğru söylediği belliydi. Nodira’ya teşekkür etti ve paranın yarısını almasını istedi. Nodira bunu kabul etmedi; yalnızca resmin bir kopyasını rica etti. Bugün o resim Nodira’nın odasında asılı. Soranlara, dünyanın en değerli hukuk belgesinin bu olduğunu söylüyor.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Hamyonda nima bor edi?",
+      "opts": [
+       "pul va bolaning rasmi",
+       "shaxsiy guvohnoma",
+       "xat va kalit",
+       "faqat pul"
+      ],
+      "a": "pul va bolaning rasmi",
+      "why": "[[yüksek miktarda para ve bir çocuk resmi vardı]]",
+      "sayA": "yüksek miktarda para ve bir çocuk resmi vardı"
+     },
+     {
+      "t": "mcq",
+      "q": "Politsiya Nodiradan nimani so‘radi?",
+      "opts": [
+       "rasmni kim chizganini",
+       "qayerda o‘qishini",
+       "nega kech kelganini",
+       "ichidan biror narsa olgan-olmaganini"
+      ],
+      "a": "ichidan biror narsa olgan-olmaganini",
+      "why": "[[içinden bir şey alıp almadığını sordu]]",
+      "sayA": "içinden bir şey alıp almadığını sordu"
+     },
+     {
+      "t": "mcq",
+      "q": "Keksa odam nimani eslay olmadi?",
+      "opts": [
+       "tramvay raqamini",
+       "qancha pul borligini",
+       "rasmda nima borligini",
+       "nabirasining ismini"
+      ],
+      "a": "qancha pul borligini",
+      "why": "[[Adam parayı hatırlamadığını itiraf etti.]]",
+      "sayA": "Adam parayı hatırlamadığını itiraf etti."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira nimani iltimos qildi?",
+      "opts": [
+       "hamyonni",
+       "hech narsani",
+       "pulning yarmini",
+       "rasmning nusxasini"
+      ],
+      "a": "rasmning nusxasini",
+      "why": "[[yalnızca resmin bir kopyasını rica etti]]",
+      "sayA": "yalnızca resmin bir kopyasını rica etti"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yuridik maslahat dasturi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Sayın dinleyiciler, hukuk köşemizde avukat Zeynep Hanım sorularınızı cevaplıyor; ilk soru Murat Bey’den.\nB: Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum.\nA: Murat Bey, sözleşmenizin ne zaman biteceğini ve elinizde bir nüshasının olup olmadığını söyler misiniz?\nB: Sekiz ay sonra bitecek, nüshası da var. Ev sahibim, oğlunun eve taşınacağını söylüyor.\nA: Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim.\nB: Yani şu anda çıkmak zorunda olmadığımı söylüyorsunuz, doğru mu anladım?\nA: Doğru. Size, ev sahibinizle sakince konuşmanızı ve uzlaşmaya çalışmanızı tavsiye ederim.\nB: Çok teşekkür ederim, rahatladım. Bu akşam onu çaya davet edeceğim.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum.",
+       "Sayın dinleyiciler, hukuk köşemizde avukat Zeynep Hanım sorularınızı cevaplıyor; ilk soru Murat Bey’den.",
+       "Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim.",
+       "Doğru. Size, ev sahibinizle sakince konuşmanızı ve uzlaşmaya çalışmanızı tavsiye ederim."
+      ],
+      "a": "Sayın dinleyiciler, hukuk köşemizde avukat Zeynep Hanım sorularınızı cevaplıyor; ilk soru Murat Bey’den.",
+      "why": "[[Sayın dinleyiciler, hukuk köşemizde avukat Zeynep Hanım sorularınızı cevaplıyor; ilk soru Murat Bey’den.]]",
+      "say": "Sayın dinleyiciler, hukuk köşemizde avukat Zeynep Hanım sorularınızı cevaplıyor; ilk soru Murat Bey’den."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çok teşekkür ederim, rahatladım. Bu akşam onu çaya davet edeceğim.",
+       "Yani şu anda çıkmak zorunda olmadığımı söylüyorsunuz, doğru mu anladım?",
+       "Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum.",
+       "Murat Bey, sözleşmenizin ne zaman biteceğini ve elinizde bir nüshasının olup olmadığını söyler misiniz?"
+      ],
+      "a": "Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum.",
+      "why": "[[Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum.]]",
+      "say": "Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yani şu anda çıkmak zorunda olmadığımı söylüyorsunuz, doğru mu anladım?",
+       "Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum.",
+       "Sayın dinleyiciler, hukuk köşemizde avukat Zeynep Hanım sorularınızı cevaplıyor; ilk soru Murat Bey’den.",
+       "Murat Bey, sözleşmenizin ne zaman biteceğini ve elinizde bir nüshasının olup olmadığını söyler misiniz?"
+      ],
+      "a": "Murat Bey, sözleşmenizin ne zaman biteceğini ve elinizde bir nüshasının olup olmadığını söyler misiniz?",
+      "why": "[[Murat Bey, sözleşmenizin ne zaman biteceğini ve elinizde bir nüshasının olup olmadığını söyler misiniz?]]",
+      "say": "Murat Bey, sözleşmenizin ne zaman biteceğini ve elinizde bir nüshasının olup olmadığını söyler misiniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Doğru. Size, ev sahibinizle sakince konuşmanızı ve uzlaşmaya çalışmanızı tavsiye ederim.",
+       "Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim.",
+       "Çok teşekkür ederim, rahatladım. Bu akşam onu çaya davet edeceğim.",
+       "Sekiz ay sonra bitecek, nüshası da var. Ev sahibim, oğlunun eve taşınacağını söylüyor."
+      ],
+      "a": "Sekiz ay sonra bitecek, nüshası da var. Ev sahibim, oğlunun eve taşınacağını söylüyor.",
+      "why": "[[Sekiz ay sonra bitecek, nüshası da var. Ev sahibim, oğlunun eve taşınacağını söylüyor.]]",
+      "say": "Sekiz ay sonra bitecek, nüshası da var. Ev sahibim, oğlunun eve taşınacağını söylüyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sayın dinleyiciler, hukuk köşemizde avukat Zeynep Hanım sorularınızı cevaplıyor; ilk soru Murat Bey’den.",
+       "Çok teşekkür ederim, rahatladım. Bu akşam onu çaya davet edeceğim.",
+       "Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim.",
+       "Murat Bey, sözleşmenizin ne zaman biteceğini ve elinizde bir nüshasının olup olmadığını söyler misiniz?"
+      ],
+      "a": "Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim.",
+      "why": "[[Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim.]]",
+      "say": "Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Doğru. Size, ev sahibinizle sakince konuşmanızı ve uzlaşmaya çalışmanızı tavsiye ederim.",
+       "Murat Bey, sözleşmenizin ne zaman biteceğini ve elinizde bir nüshasının olup olmadığını söyler misiniz?",
+       "Yani şu anda çıkmak zorunda olmadığımı söylüyorsunuz, doğru mu anladım?",
+       "Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim."
+      ],
+      "a": "Yani şu anda çıkmak zorunda olmadığımı söylüyorsunuz, doğru mu anladım?",
+      "why": "[[Yani şu anda çıkmak zorunda olmadığımı söylüyorsunuz, doğru mu anladım?]]",
+      "say": "Yani şu anda çıkmak zorunda olmadığımı söylüyorsunuz, doğru mu anladım?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum.",
+       "Doğru. Size, ev sahibinizle sakince konuşmanızı ve uzlaşmaya çalışmanızı tavsiye ederim.",
+       "Murat Bey, sözleşmenizin ne zaman biteceğini ve elinizde bir nüshasının olup olmadığını söyler misiniz?",
+       "Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim."
+      ],
+      "a": "Doğru. Size, ev sahibinizle sakince konuşmanızı ve uzlaşmaya çalışmanızı tavsiye ederim.",
+      "why": "[[Doğru. Size, ev sahibinizle sakince konuşmanızı ve uzlaşmaya çalışmanızı tavsiye ederim.]]",
+      "say": "Doğru. Size, ev sahibinizle sakince konuşmanızı ve uzlaşmaya çalışmanızı tavsiye ederim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sekiz ay sonra bitecek, nüshası da var. Ev sahibim, oğlunun eve taşınacağını söylüyor.",
+       "Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum.",
+       "Çok teşekkür ederim, rahatladım. Bu akşam onu çaya davet edeceğim.",
+       "Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim."
+      ],
+      "a": "Çok teşekkür ederim, rahatladım. Bu akşam onu çaya davet edeceğim.",
+      "why": "[[Çok teşekkür ederim, rahatladım. Bu akşam onu çaya davet edeceğim.]]",
+      "say": "Çok teşekkür ederim, rahatladım. Bu akşam onu çaya davet edeceğim."
+     },
+     {
+      "t": "mcq",
+      "q": "Uy egasi nimani talab qilyapti?",
+      "opts": [
+       "uyni ta’mirlashni",
+       "ijarani oshirishni",
+       "uyni sotib olishni",
+       "shartnoma tugamay chiqishni"
+      ],
+      "a": "shartnoma tugamay chiqishni",
+      "why": "[[Ev sahibim sözleşme bitmeden evden çıkmamı istiyor]]",
+      "say": "Merhaba. Ev sahibim sözleşme bitmeden evden çıkmamı istiyor, bunun yasal olup olmadığını bilmiyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Advokat nimaga urg‘u berdi?",
+      "opts": [
+       "sudga borish shartligiga",
+       "yozma xabar berish shartligiga",
+       "darhol chiqish kerakligiga",
+       "og‘zaki aytish yetarliligiga"
+      ],
+      "a": "yozma xabar berish shartligiga",
+      "why": "[[bunu yazılı olarak bildirmesi gerektiğini]]",
+      "say": "Yalnızca sözlü olarak söylemesi yetmez; bunu yazılı olarak bildirmesi gerektiğini belirteyim."
+     },
+     {
+      "t": "mcq",
+      "q": "Advokat nimani maslahat berdi?",
+      "opts": [
+       "uydan chiqishni",
+       "sudga berishni",
+       "pul to‘lashni",
+       "murosaga harakat qilishni"
+      ],
+      "a": "murosaga harakat qilishni",
+      "why": "[[uzlaşmaya çalışmanızı tavsiye ederim]]",
+      "say": "Doğru. Size, ev sahibinizle sakince konuşmanızı ve uzlaşmaya çalışmanızı tavsiye ederim."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Biror bahs yoki suhbatni to‘liq yetkazing: kim nima dedi, nima so‘radi, nimani talab qildi, nimani tan oldi (85+ so‘z, ko‘chirma gapning kamida 4 turi).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 85,
+    "min_words": 85,
+    "model": "Geçen pazar apartmanımızda bir toplantı yapıldı. Yönetici Murat Bey, asansörün eski olduğunu ve yakında bozulacağını söyledi. Zeynep Hanım asansörün kaç yıllık olduğunu sordu. Murat Bey yirmi yıllık olduğunu belirtti. Birinci katta oturan Can, asansör kullanmadığını ve para vermeyeceğini söyledi. Yaşlı komşumuz ona hiç merdivenle beşinci kata çıkıp çıkmadığını sordu. Can biraz utandı ve çıkmadığını itiraf etti. Avukat Elif Hanım, sözleşmeye göre herkesin katkı sağlamasının gerektiğini vurguladı. «Peki taksitle ödeyebilir miyiz?» diye sordum. Yönetici bunun mümkün olduğunu söyledi. Sonunda Murat Bey herkesten kâğıdı imzalamasını istedi. Can da imzaladı ve haklı olduğumuzu kabul etti.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

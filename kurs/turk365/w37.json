@@ -1,0 +1,4868 @@
+[
+ {
+  "day": 253,
+  "title": "Gazete dili: -mektedir",
+  "focus": "Gazeta tilidagi «-moqda» shaklini tanib, o‘zingiz tuzasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Gazete dili: -mektedir",
+    "min": 12,
+    "explain": "**-mekte / -makta** — o‘zbekcha «-moqda» ning o‘zi. Kundalik gapda **-iyor**, gazeta, ma’ruza va rasmiy xatda **-mektedir** ishlatiladi.\n\n**Yasalishi:** o‘zak + **-mek/-mak** + **-te/-ta** + **-dir/-dır**\n[[gelmektedir]] — kelmoqda, [[yapmaktadır]] — qilmoqda\n[[görmektedir]] — ko‘rmoqda, [[okumaktadır]] — o‘qimoqda\n[[beklemektedir]] — kutmoqda, [[söylemektedir]] — aytmoqda\n\n**Uyg‘unlik:** e, i, ö, ü → **-mektedir**; a, ı, o, u → **-maktadır**. Unli torayishi yo‘q: [[bekliyor]], lekin [[beklemektedir]].\n\n**Ko‘plik:** [[beklemektedirler]] — kutmoqdalar. Ega ko‘plikda bo‘lsa ham ko‘pincha birlik yetadi.\n**Birinchi shaxs:** [[çalışmaktayım]] — ishlamoqdaman, [[çalışmaktayız]] — ishlamoqdamiz (-dir qo‘shilmaydi).\n\n[[Okur sayısı her yıl artmaktadır.]] — O‘quvchilar soni har yili ortmoqda.\n[[Gazete her sabah on bin adet basılmaktadır.]] — Gazeta har tongda o‘n ming nusxada bosilmoqda.\n[[Uzmanlar bu konuyu yakından izlemektedir.]] — Mutaxassislar bu mavzuni yaqindan kuzatmoqda.\n[[Yeni bir proje üzerinde çalışmaktayız.]] — Yangi loyiha ustida ishlamoqdamiz.\n\n**Solishtiring:** [[Fiyatlar artıyor.]] (suhbat) — [[Fiyatlar artmaktadır.]] (gazeta). Ma’no bir xil, uslub boshqa.\n⚠️ Do‘stingizga «Çay içmekteyim» demang: kulgili eshitiladi. Suhbatda — [[Çay içiyorum.]]\n⚠️ Aldamchi: [[abone]] — obunachi (odam), obuna bo‘lish — [[abone olmak]]. [[basın]] — matbuot, «bosing» ma’nosi ham bor: [[Düğmeye basın.]]",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Dergimiz her ay yayımlan___.]] (nashr etilmoqda)",
+      "opts": [
+       "maktadır",
+       "maktayım",
+       "mektedir",
+       "makdadır"
+      ],
+      "a": "maktadır",
+      "why": "a → -maktadır: [[Dergimiz her ay yayımlanmaktadır.]]",
+      "sayA": "Dergimiz her ay yayımlanmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bilim insanları yeni bir yöntem geliştir___.]]",
+      "opts": [
+       "mektedır",
+       "mekdedir",
+       "maktadır",
+       "mektedir"
+      ],
+      "a": "mektedir",
+      "why": "i → -mektedir: [[Bilim insanları yeni bir yöntem geliştirmektedir.]]",
+      "sayA": "Bilim insanları yeni bir yöntem geliştirmektedir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Fiyatlar artıyor.]] — gazeta uslubida qanday bo‘ladi?",
+      "opts": [
+       "Fiyatlar artmakta mı?",
+       "Fiyatlar artmıştı.",
+       "Fiyatlar artmasıdır.",
+       "Fiyatlar artmaktadır."
+      ],
+      "a": "Fiyatlar artmaktadır.",
+      "why": "-iyor o‘rnida -maktadır: [[Fiyatlar artmaktadır.]]",
+      "say": "Fiyatlar artıyor."
+     },
+     {
+      "t": "mcq",
+      "q": "«Yangi loyiha ustida ishlamoqdamiz» (rasmiy):",
+      "opts": [
+       "Yeni bir proje üzerinde çalışmayız.",
+       "Yeni bir proje üzerinde çalışmaktayız.",
+       "Yeni bir proje üzerinde çalışmaktadır.",
+       "Yeni bir proje üzerinde çalışmaktayım."
+      ],
+      "a": "Yeni bir proje üzerinde çalışmaktayız.",
+      "why": "Biz → -maktayız: [[Yeni bir proje üzerinde çalışmaktayız.]]",
+      "sayA": "Yeni bir proje üzerinde çalışmaktayız."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap do‘st bilan suhbatda g‘alati eshitiladi?",
+      "opts": [
+       "Şu anda simit yiyorum.",
+       "Simit yedin mi?",
+       "Simit yer misin?",
+       "Şu anda simit yemekteyim."
+      ],
+      "a": "Şu anda simit yemekteyim.",
+      "why": "-mekte rasmiy uslubga xos; suhbatda — [[Şu anda simit yiyorum.]]",
+      "sayA": "Şu anda simit yiyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "[[bekliyor]] fe’lining rasmiy shakli:",
+      "opts": [
+       "beklemaktadır",
+       "beklemektedir",
+       "beklimektedir",
+       "bekliyormaktadır"
+      ],
+      "a": "beklemektedir",
+      "why": "-mekte oldida unli toraymaydi: [[beklemektedir]].",
+      "say": "bekliyor"
+     },
+     {
+      "t": "gap",
+      "q": "Uzmanlar sonuçları ___ (kutmoqda, rasmiy, beklemek)",
+      "a": "beklemektedir|beklemektedirler",
+      "why": "[[Uzmanlar sonuçları beklemektedir.]]",
+      "sayA": "Uzmanlar sonuçları beklemektedir."
+     },
+     {
+      "t": "gap",
+      "q": "Okur sayısı her yıl ___ (ortmoqda, rasmiy, artmak)",
+      "a": "artmaktadır|artmaktadir",
+      "why": "[[Okur sayısı her yıl artmaktadır.]]",
+      "sayA": "Okur sayısı her yıl artmaktadır."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "tiraj",
+      "pos": "",
+      "uz": "nusxalar soni, tiraj",
+      "ex": "Gazetenin tirajı her yıl artmaktadır. — Gazetaning tiraji har yili ortmoqda",
+      "pic": "📈"
+     },
+     {
+      "w": "başyazı",
+      "pos": "",
+      "uz": "bosh maqola",
+      "ex": "Bugünkü başyazı eğitimi anlatıyor. — Bugungi bosh maqola ta’lim haqida",
+      "pic": "📰"
+     },
+     {
+      "w": "köşe yazarı",
+      "pos": "",
+      "uz": "gazeta sharhlovchisi, kolumnist",
+      "ex": "Bu köşe yazarı mizahı seviyor. — Bu sharhlovchi hazilni yaxshi ko‘radi",
+      "pic": "✍️"
+     },
+     {
+      "w": "yayın kurulu",
+      "pos": "",
+      "uz": "tahrir hay’ati",
+      "ex": "Yayın kurulu yarın toplanacak. — Tahrir hay’ati ertaga yig‘iladi",
+      "pic": "👥"
+     },
+     {
+      "w": "okur mektubu",
+      "pos": "",
+      "uz": "o‘quvchi xati",
+      "ex": "Okur mektupları son sayfada yer alıyor. — O‘quvchi xatlari oxirgi sahifada joy olgan",
+      "pic": "💌"
+     },
+     {
+      "w": "süreli yayın",
+      "pos": "",
+      "uz": "davriy nashr",
+      "ex": "Kütüphanede süreli yayınlar bölümü var. — Kutubxonada davriy nashrlar bo‘limi bor",
+      "pic": "📚"
+     },
+     {
+      "w": "eğilim",
+      "pos": "",
+      "uz": "moyillik, tendensiya",
+      "ex": "Gençlerde yeni bir eğilim görülmektedir. — Yoshlarda yangi moyillik ko‘rinmoqda",
+      "pic": "📊"
+     },
+     {
+      "w": "gözlemlemek",
+      "pos": "",
+      "uz": "kuzatmoq",
+      "ex": "Uzmanlar bu değişimi dikkatle gözlemlemektedir. — Mutaxassislar bu o‘zgarishni diqqat bilan kuzatmoqda",
+      "pic": "🔭"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[yayın kurulu]] — ma’nosi?",
+      "opts": [
+       "quloq",
+       "bulut",
+       "tahrir hay’ati",
+       "gigiyena"
+      ],
+      "a": "tahrir hay’ati",
+      "why": "[[Yayın kurulu yarın toplanacak.]] — Tahrir hay’ati ertaga yig‘iladi.",
+      "say": "yayın kurulu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[başyazı]] — ma’nosi?",
+      "opts": [
+       "qulupnay",
+       "karavot, yotoq",
+       "uyushma, jamiyat (tashkilot)",
+       "bosh maqola"
+      ],
+      "a": "bosh maqola",
+      "why": "[[Bugünkü başyazı eğitimi anlatıyor.]] — Bugungi bosh maqola ta’lim haqida.",
+      "say": "başyazı"
+     },
+     {
+      "t": "mcq",
+      "q": "«gazeta sharhlovchisi, kolumnist» turkchada qaysi?",
+      "opts": [
+       "beslemek",
+       "turuncu",
+       "köşe yazarı",
+       "eklemek"
+      ],
+      "a": "köşe yazarı",
+      "why": "[[Bu köşe yazarı mizahı seviyor.]] — Bu sharhlovchi hazilni yaxshi ko‘radi.",
+      "sayA": "köşe yazarı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[okur mektubu]] — ma’nosi?",
+      "opts": [
+       "rassom",
+       "banan",
+       "o‘quvchi xati",
+       "qo‘nish, tushish"
+      ],
+      "a": "o‘quvchi xati",
+      "why": "[[Okur mektupları son sayfada yer alıyor.]] — O‘quvchi xatlari oxirgi sahifada joy olgan.",
+      "say": "okur mektubu"
+     },
+     {
+      "t": "mcq",
+      "q": "«kuzatmoq» turkchada qaysi?",
+      "opts": [
+       "kutlamak",
+       "genç",
+       "zam",
+       "gözlemlemek"
+      ],
+      "a": "gözlemlemek",
+      "why": "[[Uzmanlar bu değişimi dikkatle gözlemlemektedir.]] — Mutaxassislar bu o‘zgarishni diqqat bilan kuzatmoqda.",
+      "sayA": "gözlemlemek"
+     },
+     {
+      "t": "mcq",
+      "q": "«davriy nashr» turkchada qaysi?",
+      "opts": [
+       "şüpheli",
+       "vitamin",
+       "süreli yayın",
+       "mağara"
+      ],
+      "a": "süreli yayın",
+      "why": "[[Kütüphanede süreli yayınlar bölümü var.]] — Kutubxonada davriy nashrlar bo‘limi bor.",
+      "sayA": "süreli yayın"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nusxalar soni, tiraj",
+       "hamkorlik",
+       "noaniq",
+       "moyillik, tendensiya"
+      ],
+      "a": "moyillik, tendensiya",
+      "why": "[[eğilim]] — moyillik, tendensiya.",
+      "say": "eğilim"
+     },
+     {
+      "t": "mcq",
+      "q": "[[eğilim]] — ma’nosi?",
+      "opts": [
+       "universitet o‘qituvchisi",
+       "moyillik, tendensiya",
+       "yopishtirmoq",
+       "uy vazifasi"
+      ],
+      "a": "moyillik, tendensiya",
+      "why": "[[Gençlerde yeni bir eğilim görülmektedir.]] — Yoshlarda yangi moyillik ko‘rinmoqda.",
+      "say": "eğilim"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘quvchi xati» turkchada qaysi?",
+      "opts": [
+       "pazarlık",
+       "okur mektubu",
+       "fabrika",
+       "lokanta"
+      ],
+      "a": "okur mektubu",
+      "why": "[[Okur mektupları son sayfada yer alıyor.]] — O‘quvchi xatlari oxirgi sahifada joy olgan.",
+      "sayA": "okur mektubu"
+     },
+     {
+      "t": "mcq",
+      "q": "«nusxalar soni, tiraj» turkchada qaysi?",
+      "opts": [
+       "ambulans",
+       "alıcı",
+       "tiraj",
+       "zafer"
+      ],
+      "a": "tiraj",
+      "why": "[[Gazetenin tirajı her yıl artmaktadır.]] — Gazetaning tiraji har yili ortmoqda.",
+      "sayA": "tiraj"
+     },
+     {
+      "t": "mcq",
+      "q": "«tahrir hay’ati» turkchada qaysi?",
+      "opts": [
+       "yayın kurulu",
+       "nereli",
+       "güzel",
+       "kubbe"
+      ],
+      "a": "yayın kurulu",
+      "why": "[[Yayın kurulu yarın toplanacak.]] — Tahrir hay’ati ertaga yig‘iladi.",
+      "sayA": "yayın kurulu"
+     },
+     {
+      "t": "mcq",
+      "q": "«moyillik, tendensiya» turkchada qaysi?",
+      "opts": [
+       "resim",
+       "eğilim",
+       "taşınmak",
+       "meraklı"
+      ],
+      "a": "eğilim",
+      "why": "[[Gençlerde yeni bir eğilim görülmektedir.]] — Yoshlarda yangi moyillik ko‘rinmoqda.",
+      "sayA": "eğilim"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kuzatmoq",
+       "qo‘shmoq",
+       "basseyn, hovuz",
+       "sotmoq"
+      ],
+      "a": "kuzatmoq",
+      "why": "[[gözlemlemek]] — kuzatmoq.",
+      "say": "gözlemlemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[süreli yayın]] — ma’nosi?",
+      "opts": [
+       "davriy nashr",
+       "amaki",
+       "sim, kabel",
+       "fayl, papka"
+      ],
+      "a": "davriy nashr",
+      "why": "[[Kütüphanede süreli yayınlar bölümü var.]] — Kutubxonada davriy nashrlar bo‘limi bor.",
+      "say": "süreli yayın"
+     },
+     {
+      "t": "mcq",
+      "q": "«bosh maqola» turkchada qaysi?",
+      "opts": [
+       "başyazı",
+       "kilim",
+       "salı",
+       "hukuk"
+      ],
+      "a": "başyazı",
+      "why": "[[Bugünkü başyazı eğitimi anlatıyor.]] — Bugungi bosh maqola ta’lim haqida.",
+      "sayA": "başyazı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ukol, igna",
+       "kulmoq",
+       "marmar",
+       "gazeta sharhlovchisi, kolumnist"
+      ],
+      "a": "gazeta sharhlovchisi, kolumnist",
+      "why": "[[köşe yazarı]] — gazeta sharhlovchisi, kolumnist.",
+      "say": "köşe yazarı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "unashtiruv",
+       "sigaret",
+       "bosh maqola",
+       "cholg‘u asbobi"
+      ],
+      "a": "bosh maqola",
+      "why": "[[başyazı]] — bosh maqola.",
+      "say": "başyazı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tiraj]] — ma’nosi?",
+      "opts": [
+       "o‘quvchi xati",
+       "bir kunlik (sayohat)",
+       "nusxalar soni, tiraj",
+       "bekinmachoq"
+      ],
+      "a": "nusxalar soni, tiraj",
+      "why": "[[Gazetenin tirajı her yıl artmaktadır.]] — Gazetaning tiraji har yili ortmoqda.",
+      "say": "tiraj"
+     },
+     {
+      "t": "mcq",
+      "q": "[[köşe yazarı]] — ma’nosi?",
+      "opts": [
+       "gazeta sharhlovchisi, kolumnist",
+       "zehn, aql",
+       "haqiqat; haqiqiy",
+       "rieltor, uy-joy vositachisi"
+      ],
+      "a": "gazeta sharhlovchisi, kolumnist",
+      "why": "[[Bu köşe yazarı mizahı seviyor.]] — Bu sharhlovchi hazilni yaxshi ko‘radi.",
+      "say": "köşe yazarı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gözlemlemek]] — ma’nosi?",
+      "opts": [
+       "orkestr",
+       "kuzatmoq",
+       "bog‘, hovli",
+       "balkon"
+      ],
+      "a": "kuzatmoq",
+      "why": "[[Uzmanlar bu değişimi dikkatle gözlemlemektedir.]] — Mutaxassislar bu o‘zgarishni diqqat bilan kuzatmoqda.",
+      "say": "gözlemlemek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Küçük Bir Gazetenin Büyük Hikâyesi\nSahil kasabasında yayımlanan «Dalga» gazetesi bu yıl altmışıncı yaşını kutlamaktadır. Gazete, altmış yıldır her cuma sabahı okurlarına ulaşmaktadır. Bugün birçok yerel gazete kapanırken «Dalga» yaşamaya devam etmektedir.\nGazetenin sırrı nedir? Yazı işleri müdürü Zeynep Hanım’a göre cevap basittir: «Büyük gazeteler dünyayı anlatıyor, biz ise sokağı anlatıyoruz.» Gerçekten de gazetenin sayfalarında balıkçıların sorunları, okul tiyatrosu ve mahalle maçları yer bulmaktadır. Köşe yazarı Murat Bey emekli bir kaptandır; her hafta denizden bir hatıra yazmaktadır.\nGazetenin tirajı yalnızca üç bindir, ancak abone sayısı son iki yılda artmaktadır. Uzmanlar bu eğilimi ilgiyle gözlemlemektedir. Çünkü yeni abonelerin yarısından fazlası otuz yaşın altındadır. Gençler, internette okuduktan sonra unuttukları haberler yerine, ellerinde tutabilecekleri bir gazete istemektedir.\nYayın kurulu her salı küçük bir çay bahçesinde toplanmaktadır. Toplantılara isteyen herkes katılabilir. Geçen hafta en ilginç öneri on yaşındaki Can’dan geldi: «Bir sayfayı da kedilere ayırın!» Yayın kurulu bu öneriyi ciddi biçimde düşünmektedir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Dalga» gazetasi qachon chiqadi?",
+      "opts": [
+       "har juma tongida",
+       "har seshanba",
+       "har kuni",
+       "oyda bir marta"
+      ],
+      "a": "har juma tongida",
+      "why": "[[her cuma sabahı okurlarına ulaşmaktadır]]",
+      "sayA": "her cuma sabahı okurlarına ulaşmaktadır"
+     },
+     {
+      "t": "mcq",
+      "q": "Zeynep xonimning fikricha, gazetaning siri nimada?",
+      "opts": [
+       "arzonligida",
+       "rasmlarida",
+       "o‘z ko‘chasini yozishida",
+       "dunyo yangiliklarida"
+      ],
+      "a": "o‘z ko‘chasini yozishida",
+      "why": "[[biz ise sokağı anlatıyoruz]]",
+      "sayA": "biz ise sokağı anlatıyoruz"
+     },
+     {
+      "t": "mcq",
+      "q": "Yangi obunachilar haqida nima deyilgan?",
+      "opts": [
+       "hammasi nafaqaxo‘r",
+       "yarmi baliqchi",
+       "yarmidan ko‘pi 30 yoshdan kichik",
+       "ular kamaymoqda"
+      ],
+      "a": "yarmidan ko‘pi 30 yoshdan kichik",
+      "why": "[[yeni abonelerin yarısından fazlası otuz yaşın altındadır]]",
+      "sayA": "yeni abonelerin yarısından fazlası otuz yaşın altındadır"
+     },
+     {
+      "t": "mcq",
+      "q": "Canning taklifi qanday edi?",
+      "opts": [
+       "bir sahifani mushuklarga ajratish",
+       "narxni tushirish",
+       "gazetani har kuni chiqarish",
+       "toshbaqa haqida yozish"
+      ],
+      "a": "bir sahifani mushuklarga ajratish",
+      "why": "[[Bir sayfayı da kedilere ayırın!]]",
+      "sayA": "Bir sayfayı da kedilere ayırın!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Radio: kitob va gazeta",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Sayın dinleyiciler, bugün konuğumuz gazeteci Elif Hanım, kendisi bizimle okuma alışkanlıkları üzerine konuşacak.\nB: Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır.\nA: Peki bu ilginin sebebi nedir, gençler neden yeniden kâğıda dönüyor?\nB: Çünkü ekrana bakmaktan yoruldular; kâğıt, gözlerini ve zihinlerini dinlendiriyor.\nA: Sizin derginiz de bu eğilimden yararlanıyor mu, yeni aboneleriniz var mı?\nB: Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı.\nA: Gelecek için planlarınız neler, dinleyicilerimiz çok merak ediyor.\nB: Şu anda çocuklar için yeni bir süreli yayın hazırlamaktayız, ilkbaharda çıkacak.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Gelecek için planlarınız neler, dinleyicilerimiz çok merak ediyor.",
+       "Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır.",
+       "Sayın dinleyiciler, bugün konuğumuz gazeteci Elif Hanım, kendisi bizimle okuma alışkanlıkları üzerine konuşacak.",
+       "Çünkü ekrana bakmaktan yoruldular; kâğıt, gözlerini ve zihinlerini dinlendiriyor."
+      ],
+      "a": "Sayın dinleyiciler, bugün konuğumuz gazeteci Elif Hanım, kendisi bizimle okuma alışkanlıkları üzerine konuşacak.",
+      "why": "[[Sayın dinleyiciler, bugün konuğumuz gazeteci Elif Hanım, kendisi bizimle okuma alışkanlıkları üzerine konuşacak.]]",
+      "say": "Sayın dinleyiciler, bugün konuğumuz gazeteci Elif Hanım, kendisi bizimle okuma alışkanlıkları üzerine konuşacak."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Şu anda çocuklar için yeni bir süreli yayın hazırlamaktayız, ilkbaharda çıkacak.",
+       "Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır.",
+       "Gelecek için planlarınız neler, dinleyicilerimiz çok merak ediyor.",
+       "Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı."
+      ],
+      "a": "Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır.",
+      "why": "[[Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır.]]",
+      "say": "Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki bu ilginin sebebi nedir, gençler neden yeniden kâğıda dönüyor?",
+       "Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır.",
+       "Sizin derginiz de bu eğilimden yararlanıyor mu, yeni aboneleriniz var mı?",
+       "Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı."
+      ],
+      "a": "Peki bu ilginin sebebi nedir, gençler neden yeniden kâğıda dönüyor?",
+      "why": "[[Peki bu ilginin sebebi nedir, gençler neden yeniden kâğıda dönüyor?]]",
+      "say": "Peki bu ilginin sebebi nedir, gençler neden yeniden kâğıda dönüyor?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Gelecek için planlarınız neler, dinleyicilerimiz çok merak ediyor.",
+       "Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır.",
+       "Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı.",
+       "Çünkü ekrana bakmaktan yoruldular; kâğıt, gözlerini ve zihinlerini dinlendiriyor."
+      ],
+      "a": "Çünkü ekrana bakmaktan yoruldular; kâğıt, gözlerini ve zihinlerini dinlendiriyor.",
+      "why": "[[Çünkü ekrana bakmaktan yoruldular; kâğıt, gözlerini ve zihinlerini dinlendiriyor.]]",
+      "say": "Çünkü ekrana bakmaktan yoruldular; kâğıt, gözlerini ve zihinlerini dinlendiriyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çünkü ekrana bakmaktan yoruldular; kâğıt, gözlerini ve zihinlerini dinlendiriyor.",
+       "Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır.",
+       "Sizin derginiz de bu eğilimden yararlanıyor mu, yeni aboneleriniz var mı?",
+       "Şu anda çocuklar için yeni bir süreli yayın hazırlamaktayız, ilkbaharda çıkacak."
+      ],
+      "a": "Sizin derginiz de bu eğilimden yararlanıyor mu, yeni aboneleriniz var mı?",
+      "why": "[[Sizin derginiz de bu eğilimden yararlanıyor mu, yeni aboneleriniz var mı?]]",
+      "say": "Sizin derginiz de bu eğilimden yararlanıyor mu, yeni aboneleriniz var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki bu ilginin sebebi nedir, gençler neden yeniden kâğıda dönüyor?",
+       "Şu anda çocuklar için yeni bir süreli yayın hazırlamaktayız, ilkbaharda çıkacak.",
+       "Sizin derginiz de bu eğilimden yararlanıyor mu, yeni aboneleriniz var mı?",
+       "Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı."
+      ],
+      "a": "Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı.",
+      "why": "[[Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı.]]",
+      "say": "Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çünkü ekrana bakmaktan yoruldular; kâğıt, gözlerini ve zihinlerini dinlendiriyor.",
+       "Sayın dinleyiciler, bugün konuğumuz gazeteci Elif Hanım, kendisi bizimle okuma alışkanlıkları üzerine konuşacak.",
+       "Peki bu ilginin sebebi nedir, gençler neden yeniden kâğıda dönüyor?",
+       "Gelecek için planlarınız neler, dinleyicilerimiz çok merak ediyor."
+      ],
+      "a": "Gelecek için planlarınız neler, dinleyicilerimiz çok merak ediyor.",
+      "why": "[[Gelecek için planlarınız neler, dinleyicilerimiz çok merak ediyor.]]",
+      "say": "Gelecek için planlarınız neler, dinleyicilerimiz çok merak ediyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Şu anda çocuklar için yeni bir süreli yayın hazırlamaktayız, ilkbaharda çıkacak.",
+       "Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı.",
+       "Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır.",
+       "Peki bu ilginin sebebi nedir, gençler neden yeniden kâğıda dönüyor?"
+      ],
+      "a": "Şu anda çocuklar için yeni bir süreli yayın hazırlamaktayız, ilkbaharda çıkacak.",
+      "why": "[[Şu anda çocuklar için yeni bir süreli yayın hazırlamaktayız, ilkbaharda çıkacak.]]",
+      "say": "Şu anda çocuklar için yeni bir süreli yayın hazırlamaktayız, ilkbaharda çıkacak."
+     },
+     {
+      "t": "mcq",
+      "q": "Qanday yaxshi xabar bor?",
+      "opts": [
+       "radio yopilmaydi",
+       "kitoblar arzonladi",
+       "yangi gazeta ochildi",
+       "jurnal o‘qiydigan yoshlar ko‘paymoqda"
+      ],
+      "a": "jurnal o‘qiydigan yoshlar ko‘paymoqda",
+      "why": "[[dergi okuyanların sayısı artmaktadır]]",
+      "say": "Teşekkür ederim. Önce güzel bir haber: Gençler arasında dergi okuyanların sayısı artmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "Yoshlar nega qog‘ozga qaytyapti?",
+      "opts": [
+       "o‘qituvchi majburlaydi",
+       "qog‘oz arzon",
+       "internet yo‘q",
+       "ekrandan charchagan"
+      ],
+      "a": "ekrandan charchagan",
+      "why": "[[Çünkü ekrana bakmaktan yoruldular]]",
+      "say": "Çünkü ekrana bakmaktan yoruldular; kâğıt, gözlerini ve zihinlerini dinlendiriyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Elif xonim nima tayyorlayapti?",
+      "opts": [
+       "kitob do‘koni",
+       "bolalar uchun davriy nashr",
+       "kattalar uchun gazeta",
+       "radio dasturi"
+      ],
+      "a": "bolalar uchun davriy nashr",
+      "why": "[[çocuklar için yeni bir süreli yayın hazırlamaktayız]]",
+      "say": "Evet, abone sayımız altı ayda iki kat arttı, tirajımız on bine ulaştı. Gelecek için planlarınız neler, dinleyicilerimiz çok merak ediyor. Şu anda çocuklar için yeni bir süreli yayın hazırlamaktayız, ilkbaharda çıkacak."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Shahringizdagi yoshlarning o‘qish odatlari haqida qisqa gazeta maqolasi yozing (80+ so‘z): kamida 5 marta -mektedir ishlating.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Son yıllarda şehrimizde gençlerin okuma alışkanlıkları değişmektedir. Artık gençlerin büyük bir bölümü haberleri telefondan takip etmektedir. Ancak kâğıt kitaba olan ilgi de yeniden artmaktadır. Şehir kütüphanesinde her cumartesi okuma kulübü toplanmakta ve öğrenciler okudukları kitapları birbirlerine anlatmaktadır. Kütüphane müdürüne göre bu kulübün üye sayısı her ay büyümektedir. Bazı öğrenciler kısa hikâyeler yazmakta, bazıları da küçük bir dergi hazırlamaktadır. Öğretmenler bu eğilimi sevinçle gözlemlemektedir. Çünkü düzenli okuyan bir genç daha iyi düşünmekte ve düşüncelerini daha rahat anlatmaktadır. Biz de bu güzel alışkanlığın büyümesini bekliyoruz.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 254,
+  "title": "Resmî haber: -memektedir, bulunmaktadır",
+  "focus": "Rasmiy inkor, savol va «bor»ning rasmiy shakllarini ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Resmî haber: -memektedir, bulunmaktadır",
+    "min": 12,
+    "explain": "**Inkor:** -me/-ma + mekte + dir: [[gelmemektedir]] — kelmayapti, [[olmamaktadır]] — bo‘lmayapti, [[bilinmemektedir]] — noma’lum (bilinmayapti).\n\n**Savol:** mi ajralib chiqadi, -dir mi ga o‘tadi: [[Sayı artmakta mıdır?]] — Son ortmoqdami? [[Proje devam etmekte midir?]] — Loyiha davom etmoqdami?\n\n**«Bor» rasmiy tilda:**\n[[var]] → [[bulunmaktadır]], [[yer almaktadır]], [[mevcuttur]]\n[[yok]] → [[bulunmamaktadır]], [[mevcut değildir]]\n\n[[Binada iki asansör bulunmaktadır.]] — Binoda ikkita lift mavjud.\n[[Listede adınız yer almamaktadır.]] — Ro‘yxatda ismingiz yo‘q.\n[[Yeterli bilgi mevcut değildir.]] — Yetarli ma’lumot mavjud emas.\n\n**Ot + -dir / -tir:** rasmiy «…dir»: [[Ankara başkenttir.]] [[Giriş ücretsizdir.]] [[Müze pazartesi günleri kapalıdır.]]\nJarangsizdan keyin t: [[yasaktır]], [[açıktır]], [[mevcuttur]].\n\n**O‘zbekcha bilan:** bizda ham «…da joylashgan», «…da mavjud» deyiladi: [[Otel denize yakın bir yerde bulunmaktadır.]]\n\n⚠️ Aldamchi: [[söz konusu]] — «gap mavzusi» emas, «mazkur, gap ketayotgan»: [[söz konusu haber]] — mazkur xabar.\n⚠️ «bulunmak» — topilmoq emas (u ham bor), rasmiy tilda **joylashgan, mavjud bo‘lmoq**.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Olayın nedeni henüz bilin___.]] (noma’lum, inkor)",
+      "opts": [
+       "memektir",
+       "memektedir",
+       "mektedir",
+       "mamaktadır"
+      ],
+      "a": "memektedir",
+      "why": "Inkor: -me + -mektedir: [[Olayın nedeni henüz bilinmemektedir.]]",
+      "sayA": "Olayın nedeni henüz bilinmemektedir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Okulda kütüphane var.]] — rasmiy shakli:",
+      "opts": [
+       "Okulda kütüphane bulmaktadır.",
+       "Okulda kütüphane varmaktadır.",
+       "Okulda kütüphane bulunmamaktadır.",
+       "Okulda kütüphane bulunmaktadır."
+      ],
+      "a": "Okulda kütüphane bulunmaktadır.",
+      "why": "var → [[bulunmaktadır]].",
+      "say": "Okulda kütüphane var."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Çalışmalar devam etmekte ___?]]",
+      "opts": [
+       "midir",
+       "mi",
+       "mudur",
+       "mıdır"
+      ],
+      "a": "midir",
+      "why": "e → [[etmekte midir]]; rasmiy savolda -dir mi ga o‘tadi.",
+      "sayA": "Çalışmalar devam etmekte midir?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Yetarli ma’lumot mavjud emas»:",
+      "opts": [
+       "Yeterli bilgi mevcuttur.",
+       "Yeterli bilgi mevcutmamaktadır.",
+       "Yeterli bilgi mevcut yoktur.",
+       "Yeterli bilgi mevcut değildir."
+      ],
+      "a": "Yeterli bilgi mevcut değildir.",
+      "why": "mevcut — sifat, inkori [[değildir]].",
+      "sayA": "değildir"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu bölümde fotoğraf çekmek yasak___.]]",
+      "opts": [
+       "tır",
+       "tir",
+       "dur",
+       "dır"
+      ],
+      "a": "tır",
+      "why": "Jarangsiz k dan keyin t, a → ı: [[Bu bölümde fotoğraf çekmek yasaktır.]]",
+      "sayA": "Bu bölümde fotoğraf çekmek yasaktır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[söz konusu rapor]] — ma’nosi?",
+      "opts": [
+       "suhbat mavzusi",
+       "og‘zaki hisobot",
+       "so‘zlar ro‘yxati",
+       "mazkur hisobot"
+      ],
+      "a": "mazkur hisobot",
+      "why": "[[söz konusu]] — mazkur, gap ketayotgan.",
+      "say": "söz konusu rapor"
+     },
+     {
+      "t": "gap",
+      "q": "Binada asansör ___ (mavjud emas, rasmiy, bulunmak)",
+      "a": "bulunmamaktadır|bulunmamaktadir",
+      "why": "[[Binada asansör bulunmamaktadır.]]",
+      "sayA": "Binada asansör bulunmamaktadır."
+     },
+     {
+      "t": "gap",
+      "q": "Gazete pazar günleri ___ (chiqmayapti, rasmiy, çıkmak)",
+      "a": "çıkmamaktadır|cikmamaktadir",
+      "why": "[[Gazete pazar günleri çıkmamaktadır.]]",
+      "sayA": "Gazete pazar günleri çıkmamaktadır."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "basın mensubu",
+      "pos": "",
+      "uz": "matbuot xodimi",
+      "ex": "Toplantıya yirmi basın mensubu katıldı. — Yig‘ilishga yigirma matbuot xodimi qatnashdi",
+      "pic": "🎤"
+     },
+     {
+      "w": "kamuoyu",
+      "pos": "",
+      "uz": "jamoatchilik fikri",
+      "ex": "Kamuoyu bu kararı bekliyor. — Jamoatchilik bu qarorni kutyapti",
+      "pic": "🗣️"
+     },
+     {
+      "w": "basın açıklaması",
+      "pos": "",
+      "uz": "matbuotga bayonot",
+      "ex": "Belediye kısa bir basın açıklaması yaptı. — Hokimiyat qisqa bayonot berdi",
+      "pic": "📣"
+     },
+     {
+      "w": "okur kitlesi",
+      "pos": "",
+      "uz": "o‘quvchilar ommasi",
+      "ex": "Derginin geniş bir okur kitlesi var. — Jurnalning keng o‘quvchilar ommasi bor",
+      "pic": "👓"
+     },
+     {
+      "w": "nitelikli",
+      "pos": "",
+      "uz": "sifatli, malakali",
+      "ex": "Nitelikli haber her zaman değerlidir. — Sifatli xabar har doim qadrli",
+      "pic": "🏅"
+     },
+     {
+      "w": "yer almak",
+      "pos": "",
+      "uz": "joy olmoq, qatnashmoq",
+      "ex": "Röportaj ikinci sayfada yer almaktadır. — Suhbat ikkinchi sahifada joy olgan",
+      "pic": "📄"
+     },
+     {
+      "w": "söz konusu",
+      "pos": "",
+      "uz": "mazkur, gap ketayotgan",
+      "ex": "Söz konusu yazı dün yayımlandı. — Mazkur maqola kecha e’lon qilindi",
+      "pic": "👉"
+     },
+     {
+      "w": "mevcut",
+      "pos": "",
+      "uz": "mavjud",
+      "ex": "Arşivde eski sayılar mevcuttur. — Arxivda eski sonlar mavjud",
+      "pic": "🗄️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«mavjud» turkchada qaysi?",
+      "opts": [
+       "mevcut",
+       "kız",
+       "zafer",
+       "iletmek"
+      ],
+      "a": "mevcut",
+      "why": "[[Arşivde eski sayılar mevcuttur.]] — Arxivda eski sonlar mavjud.",
+      "sayA": "mevcut"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘quvchi, talaba",
+       "boqmoq, ovqat bermoq",
+       "mazkur, gap ketayotgan",
+       "boy"
+      ],
+      "a": "mazkur, gap ketayotgan",
+      "why": "[[söz konusu]] — mazkur, gap ketayotgan.",
+      "say": "söz konusu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[okur kitlesi]] — ma’nosi?",
+      "opts": [
+       "o‘quvchilar ommasi",
+       "ro‘yxat",
+       "ombir",
+       "karavot, yotoq"
+      ],
+      "a": "o‘quvchilar ommasi",
+      "why": "[[Derginin geniş bir okur kitlesi var.]] — Jurnalning keng o‘quvchilar ommasi bor.",
+      "say": "okur kitlesi"
+     },
+     {
+      "t": "mcq",
+      "q": "«matbuot xodimi» turkchada qaysi?",
+      "opts": [
+       "mum",
+       "israf",
+       "kaynatmak",
+       "basın mensubu"
+      ],
+      "a": "basın mensubu",
+      "why": "[[Toplantıya yirmi basın mensubu katıldı.]] — Yig‘ilishga yigirma matbuot xodimi qatnashdi.",
+      "sayA": "basın mensubu"
+     },
+     {
+      "t": "mcq",
+      "q": "«joy olmoq, qatnashmoq» turkchada qaysi?",
+      "opts": [
+       "yer almak",
+       "tanışmak",
+       "perşembe",
+       "iyi"
+      ],
+      "a": "yer almak",
+      "why": "[[Röportaj ikinci sayfada yer almaktadır.]] — Suhbat ikkinchi sahifada joy olgan.",
+      "sayA": "yer almak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "joy olmoq, qatnashmoq",
+       "kamsitish",
+       "shoshilinch",
+       "teatr"
+      ],
+      "a": "joy olmoq, qatnashmoq",
+      "why": "[[yer almak]] — joy olmoq, qatnashmoq.",
+      "say": "yer almak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nitelikli]] — ma’nosi?",
+      "opts": [
+       "bahor",
+       "so‘nggi lahzada",
+       "sifatli, malakali",
+       "to‘g‘rilamoq, tuzatmoq"
+      ],
+      "a": "sifatli, malakali",
+      "why": "[[Nitelikli haber her zaman değerlidir.]] — Sifatli xabar har doim qadrli.",
+      "say": "nitelikli"
+     },
+     {
+      "t": "mcq",
+      "q": "[[basın açıklaması]] — ma’nosi?",
+      "opts": [
+       "marmar",
+       "matbuotga bayonot",
+       "-ga ko‘ra",
+       "raqobat"
+      ],
+      "a": "matbuotga bayonot",
+      "why": "[[Belediye kısa bir basın açıklaması yaptı.]] — Hokimiyat qisqa bayonot berdi.",
+      "say": "basın açıklaması"
+     },
+     {
+      "t": "mcq",
+      "q": "«jamoatchilik fikri» turkchada qaysi?",
+      "opts": [
+       "çekmek",
+       "varmak",
+       "kamuoyu",
+       "depozito"
+      ],
+      "a": "kamuoyu",
+      "why": "[[Kamuoyu bu kararı bekliyor.]] — Jamoatchilik bu qarorni kutyapti.",
+      "sayA": "kamuoyu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[basın mensubu]] — ma’nosi?",
+      "opts": [
+       "matbuot xodimi",
+       "tuz",
+       "unutuvchan, parishonxotir",
+       "taklifnoma"
+      ],
+      "a": "matbuot xodimi",
+      "why": "[[Toplantıya yirmi basın mensubu katıldı.]] — Yig‘ilishga yigirma matbuot xodimi qatnashdi.",
+      "say": "basın mensubu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[söz konusu]] — ma’nosi?",
+      "opts": [
+       "begonalashmoq",
+       "uchrashuv (do‘stlar bilan)",
+       "mazkur, gap ketayotgan",
+       "suv"
+      ],
+      "a": "mazkur, gap ketayotgan",
+      "why": "[[Söz konusu yazı dün yayımlandı.]] — Mazkur maqola kecha e’lon qilindi.",
+      "say": "söz konusu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kamuoyu]] — ma’nosi?",
+      "opts": [
+       "dasturxon",
+       "tortmoq",
+       "jamoatchilik fikri",
+       "ishsiz"
+      ],
+      "a": "jamoatchilik fikri",
+      "why": "[[Kamuoyu bu kararı bekliyor.]] — Jamoatchilik bu qarorni kutyapti.",
+      "say": "kamuoyu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mevcut]] — ma’nosi?",
+      "opts": [
+       "begonalashmoq",
+       "qilmoq",
+       "loyiha",
+       "mavjud"
+      ],
+      "a": "mavjud",
+      "why": "[[Arşivde eski sayılar mevcuttur.]] — Arxivda eski sonlar mavjud.",
+      "say": "mevcut"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘quvchilar ommasi",
+       "sirpanchiq",
+       "xavotir, tashvish",
+       "vositachi, yarashtiruvchi"
+      ],
+      "a": "o‘quvchilar ommasi",
+      "why": "[[okur kitlesi]] — o‘quvchilar ommasi.",
+      "say": "okur kitlesi"
+     },
+     {
+      "t": "mcq",
+      "q": "«mazkur, gap ketayotgan» turkchada qaysi?",
+      "opts": [
+       "söz konusu",
+       "beden dili",
+       "dokumak",
+       "yolculuk"
+      ],
+      "a": "söz konusu",
+      "why": "[[Söz konusu yazı dün yayımlandı.]] — Mazkur maqola kecha e’lon qilindi.",
+      "sayA": "söz konusu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yer almak]] — ma’nosi?",
+      "opts": [
+       "ishora, yordamchi maslahat",
+       "taklifnoma",
+       "yolg‘iz",
+       "joy olmoq, qatnashmoq"
+      ],
+      "a": "joy olmoq, qatnashmoq",
+      "why": "[[Röportaj ikinci sayfada yer almaktadır.]] — Suhbat ikkinchi sahifada joy olgan.",
+      "say": "yer almak"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘quvchilar ommasi» turkchada qaysi?",
+      "opts": [
+       "kişi",
+       "okur kitlesi",
+       "muhabir",
+       "biyografi"
+      ],
+      "a": "okur kitlesi",
+      "why": "[[Derginin geniş bir okur kitlesi var.]] — Jurnalning keng o‘quvchilar ommasi bor.",
+      "sayA": "okur kitlesi"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ko‘pincha",
+       "matbuot xodimi",
+       "sham",
+       "raketa"
+      ],
+      "a": "matbuot xodimi",
+      "why": "[[basın mensubu]] — matbuot xodimi.",
+      "say": "basın mensubu"
+     },
+     {
+      "t": "mcq",
+      "q": "«sifatli, malakali» turkchada qaysi?",
+      "opts": [
+       "başarısız",
+       "nitelikli",
+       "orada",
+       "ilk"
+      ],
+      "a": "nitelikli",
+      "why": "[[Nitelikli haber her zaman değerlidir.]] — Sifatli xabar har doim qadrli.",
+      "sayA": "nitelikli"
+     },
+     {
+      "t": "mcq",
+      "q": "«matbuotga bayonot» turkchada qaysi?",
+      "opts": [
+       "basın açıklaması",
+       "satmak",
+       "kuş",
+       "yol ayrımı"
+      ],
+      "a": "basın açıklaması",
+      "why": "[[Belediye kısa bir basın açıklaması yaptı.]] — Hokimiyat qisqa bayonot berdi.",
+      "sayA": "basın açıklaması"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Basın Müzesi Ziyaretçilerini Beklemektedir\nŞehrin eski postane binasında küçük ama ilginç bir müze bulunmaktadır: Basın Müzesi. Müzede yüz yıllık baskı makineleri, ilk radyolar ve binlerce eski gazete yer almaktadır. Müze pazartesi günleri kapalıdır, öğrencilere giriş ücretsizdir.\nMüzenin en değerli parçası, 1920’lerden kalma bir baskı makinesidir. Makine hâlâ çalışmaktadır ve rehber her gün saat üçte ziyaretçiler için bir sayfa basmaktadır. Söz konusu sayfada ziyaretçinin adı manşet olarak yer almaktadır. Çocuklar bu hediyeyi çok sevmektedir.\nMüzenin bir de «Sessiz Oda»sı bulunmaktadır. Bu odada hiçbir eşya mevcut değildir; yalnızca duvarlarda boş çerçeveler asılıdır. Rehbere göre bu çerçeveler, hiçbir zaman yazılmayan haberleri anlatmaktadır: komşusuna yardım eden insanlar, zamanında gelen otobüsler, huzur içinde geçen günler… Çünkü gazetelerde genellikle kötü olaylar yer bulmakta, sıradan iyilikler ise görülmemektedir.\nSessiz Oda’yı kimin düşündüğü bilinmemektedir. Müzenin kayıtlarında bu konuda bilgi bulunmamaktadır. Ancak ziyaretçilerin büyük bir kısmı müzeden çıkarken aynı cümleyi söylemektedir: «En çok o boş odayı sevdim.»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Muzey qayerda joylashgan?",
+      "opts": [
+       "eski pochta binosida",
+       "gazeta binosida",
+       "kutubxonada",
+       "radio markazida"
+      ],
+      "a": "eski pochta binosida",
+      "why": "[[Şehrin eski postane binasında]]",
+      "sayA": "Şehrin eski postane binasında"
+     },
+     {
+      "t": "mcq",
+      "q": "Eski bosma mashina haqida qaysi fikr to‘g‘ri?",
+      "opts": [
+       "sotilgan",
+       "hozir ham ishlaydi",
+       "buzilgan",
+       "faqat rasmi bor"
+      ],
+      "a": "hozir ham ishlaydi",
+      "why": "[[Makine hâlâ çalışmaktadır]]",
+      "sayA": "Makine hâlâ çalışmaktadır"
+     },
+     {
+      "t": "mcq",
+      "q": "«Jim xona»da nima bor?",
+      "opts": [
+       "bo‘sh ramkalar",
+       "baland musiqa",
+       "radiolar",
+       "eski gazetalar"
+      ],
+      "a": "bo‘sh ramkalar",
+      "why": "[[yalnızca duvarlarda boş çerçeveler asılıdır]]",
+      "sayA": "yalnızca duvarlarda boş çerçeveler asılıdır"
+     },
+     {
+      "t": "mcq",
+      "q": "Jim xonani kim o‘ylab topgan?",
+      "opts": [
+       "bir bola",
+       "rehber",
+       "noma’lum",
+       "muzey rahbari"
+      ],
+      "a": "noma’lum",
+      "why": "[[Sessiz Oda’yı kimin düşündüğü bilinmemektedir.]]",
+      "sayA": "Sessiz Oda’yı kimin düşündüğü bilinmemektedir."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Muzey e’loni",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Sayın ziyaretçilerimiz, Basın Müzesi’ne hoş geldiniz; müzemiz üç kattan oluşmaktadır.\nA: Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır.\nA: İkinci kattaki fotoğraf sergisi bugün kapalıdır, çünkü tadilat çalışmaları devam etmektedir.\nA: Salonlarda flaşla fotoğraf çekmek yasaktır, ancak flaşsız çekim serbesttir.\nA: Binamızda asansör mevcut değildir, yardıma ihtiyacınız varsa lütfen görevlilere başvurunuz.\nA: Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz.\nA: Kafemiz bahçede yer almaktadır ve müze kapanıncaya kadar hizmet vermektedir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz.",
+       "İkinci kattaki fotoğraf sergisi bugün kapalıdır, çünkü tadilat çalışmaları devam etmektedir.",
+       "Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır.",
+       "Sayın ziyaretçilerimiz, Basın Müzesi’ne hoş geldiniz; müzemiz üç kattan oluşmaktadır."
+      ],
+      "a": "Sayın ziyaretçilerimiz, Basın Müzesi’ne hoş geldiniz; müzemiz üç kattan oluşmaktadır.",
+      "why": "[[Sayın ziyaretçilerimiz, Basın Müzesi’ne hoş geldiniz; müzemiz üç kattan oluşmaktadır.]]",
+      "say": "Sayın ziyaretçilerimiz, Basın Müzesi’ne hoş geldiniz; müzemiz üç kattan oluşmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır.",
+       "İkinci kattaki fotoğraf sergisi bugün kapalıdır, çünkü tadilat çalışmaları devam etmektedir.",
+       "Sayın ziyaretçilerimiz, Basın Müzesi’ne hoş geldiniz; müzemiz üç kattan oluşmaktadır.",
+       "Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz."
+      ],
+      "a": "Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır.",
+      "why": "[[Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır.]]",
+      "say": "Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "İkinci kattaki fotoğraf sergisi bugün kapalıdır, çünkü tadilat çalışmaları devam etmektedir.",
+       "Binamızda asansör mevcut değildir, yardıma ihtiyacınız varsa lütfen görevlilere başvurunuz.",
+       "Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz.",
+       "Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır."
+      ],
+      "a": "İkinci kattaki fotoğraf sergisi bugün kapalıdır, çünkü tadilat çalışmaları devam etmektedir.",
+      "why": "[[İkinci kattaki fotoğraf sergisi bugün kapalıdır, çünkü tadilat çalışmaları devam etmektedir.]]",
+      "say": "İkinci kattaki fotoğraf sergisi bugün kapalıdır, çünkü tadilat çalışmaları devam etmektedir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Salonlarda flaşla fotoğraf çekmek yasaktır, ancak flaşsız çekim serbesttir.",
+       "Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz.",
+       "Kafemiz bahçede yer almaktadır ve müze kapanıncaya kadar hizmet vermektedir.",
+       "Sayın ziyaretçilerimiz, Basın Müzesi’ne hoş geldiniz; müzemiz üç kattan oluşmaktadır."
+      ],
+      "a": "Salonlarda flaşla fotoğraf çekmek yasaktır, ancak flaşsız çekim serbesttir.",
+      "why": "[[Salonlarda flaşla fotoğraf çekmek yasaktır, ancak flaşsız çekim serbesttir.]]",
+      "say": "Salonlarda flaşla fotoğraf çekmek yasaktır, ancak flaşsız çekim serbesttir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz.",
+       "Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır.",
+       "Kafemiz bahçede yer almaktadır ve müze kapanıncaya kadar hizmet vermektedir.",
+       "Binamızda asansör mevcut değildir, yardıma ihtiyacınız varsa lütfen görevlilere başvurunuz."
+      ],
+      "a": "Binamızda asansör mevcut değildir, yardıma ihtiyacınız varsa lütfen görevlilere başvurunuz.",
+      "why": "[[Binamızda asansör mevcut değildir, yardıma ihtiyacınız varsa lütfen görevlilere başvurunuz.]]",
+      "say": "Binamızda asansör mevcut değildir, yardıma ihtiyacınız varsa lütfen görevlilere başvurunuz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Binamızda asansör mevcut değildir, yardıma ihtiyacınız varsa lütfen görevlilere başvurunuz.",
+       "Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz.",
+       "Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır.",
+       "Kafemiz bahçede yer almaktadır ve müze kapanıncaya kadar hizmet vermektedir."
+      ],
+      "a": "Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz.",
+      "why": "[[Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz.]]",
+      "say": "Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Binamızda asansör mevcut değildir, yardıma ihtiyacınız varsa lütfen görevlilere başvurunuz.",
+       "Sayın ziyaretçilerimiz, Basın Müzesi’ne hoş geldiniz; müzemiz üç kattan oluşmaktadır.",
+       "Kafemiz bahçede yer almaktadır ve müze kapanıncaya kadar hizmet vermektedir.",
+       "Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır."
+      ],
+      "a": "Kafemiz bahçede yer almaktadır ve müze kapanıncaya kadar hizmet vermektedir.",
+      "why": "[[Kafemiz bahçede yer almaktadır ve müze kapanıncaya kadar hizmet vermektedir.]]",
+      "say": "Kafemiz bahçede yer almaktadır ve müze kapanıncaya kadar hizmet vermektedir."
+     },
+     {
+      "t": "mcq",
+      "q": "Radio zali qayerda?",
+      "opts": [
+       "bog‘da",
+       "ikkinchi qavatda",
+       "kirish qavatida",
+       "birinchi qavatda"
+      ],
+      "a": "birinchi qavatda",
+      "why": "[[birinci katta ise radyo salonu bulunmaktadır]]",
+      "say": "Giriş katında eski baskı makineleri, birinci katta ise radyo salonu bulunmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "Suratlar ko‘rgazmasi nega yopiq?",
+      "opts": [
+       "suratlar sotildi",
+       "ta’mirlash davom etmoqda",
+       "chipta tugadi",
+       "dushanba kuni"
+      ],
+      "a": "ta’mirlash davom etmoqda",
+      "why": "[[tadilat çalışmaları devam etmektedir]]",
+      "say": "İkinci kattaki fotoğraf sergisi bugün kapalıdır, çünkü tadilat çalışmaları devam etmektedir."
+     },
+     {
+      "t": "mcq",
+      "q": "Binoda nima yo‘q?",
+      "opts": [
+       "kafe",
+       "ko‘rgazma",
+       "radio",
+       "lift"
+      ],
+      "a": "lift",
+      "why": "[[Binamızda asansör mevcut değildir]]",
+      "say": "Binamızda asansör mevcut değildir, yardıma ihtiyacınız varsa lütfen görevlilere başvurunuz. Saat on beşte giriş katında baskı gösterisi başlayacak, bütün çocukları bekliyoruz."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bir muzey, kutubxona yoki maktab haqida rasmiy tanishtiruv matni yozing (80+ so‘z): bulunmaktadır, yer almaktadır, mevcuttur, -memektedir.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Okulumuz şehrin merkezinde, büyük bir parkın yanında yer almaktadır. Üç katlı binada yirmi dört sınıf, iki laboratuvar ve geniş bir spor salonu bulunmaktadır. Giriş katında zengin bir kütüphane mevcuttur; burada yaklaşık sekiz bin kitap yer almaktadır. Kütüphane hafta içi her gün açıktır, ancak pazar günleri hizmet vermemektedir. Okulda asansör bulunmamaktadır, fakat yeni asansör için çalışmalar devam etmektedir. Öğrencilerimiz haftada iki gün kulüp çalışmalarına katılmaktadır. En çok tiyatro ve robot kulüpleri ilgi görmektedir. Okulun bahçesinde küçük bir sera da mevcuttur ve bu serayı öğrenciler kendileri yönetmektedir. Girişte ziyaretçi kartı almak zorunludur.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 255,
+  "title": "Haber bülteni: -miştir",
+  "focus": "Tugallangan ish haqida rasmiy tilda xabar berasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Haber bülteni: -miştir",
+    "min": 12,
+    "explain": "**-miştir** — rasmiy o‘tgan zamon: ish tugagan, natijasi aniq. Bu yerda «eshitdim, ekan» ma’nosi **yo‘q**!\n\n[[Köprü açılmış.]] — Ko‘prik ochilibdi (eshitdim).\n[[Köprü açılmıştır.]] — Ko‘prik ochildi (rasmiy xabar).\n\n**Yasalishi:** o‘zak + **-miş/-mış/-muş/-müş** + **-tir/-tır/-tur/-tür**\n[[gelmiştir]] — kelgan, [[açılmıştır]] — ochilgan, [[olmuştur]] — bo‘lgan, [[görülmüştür]] — ko‘rilgan\n**Inkor:** [[gelmemiştir]], [[açılmamıştır]], [[olmamıştır]]\n**Savol:** [[Karar alınmış mıdır?]] — Qaror qabul qilinganmi?\n**Biz:** [[almışızdır]] emas! 1-shaxsda odatda -di yoki -miş bulunmaktayız: [[Kararı almış bulunmaktayız.]] — Qarorni qabul qildik.\n\n[[Toplantı saat onda başlamıştır.]] — Yig‘ilish soat o‘nda boshlandi.\n[[Yarışmaya iki yüz öğrenci katılmıştır.]] — Tanlovga ikki yuz o‘quvchi qatnashdi.\n[[Şu ana kadar bir açıklama yapılmamıştır.]] — Shu paytgacha bayonot berilmadi.\n\n**Gazetada odatiy tartib:** nima bo‘ldi — **-miştir**, hozir nima bo‘lyapti — **-mektedir**: [[Yol kapanmıştır, çalışmalar sürmektedir.]]\n\n**Og‘zaki nutqda -miştir = taxmin:** [[Uyumuştur.]] — Uxlagandir. [[Yemek bitmiştir.]] — Ovqat tugagandir.\n⚠️ Aldamchi: [[açıklama]] — bayonot, izoh; [[açık]] — ochiq; [[resmî]] — rasmiy, [[resim]] — rasm.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Yeni müze dün hizmete gir___.]] (kirdi, rasmiy)",
+      "opts": [
+       "miştır",
+       "mıştır",
+       "mişdir",
+       "miştir"
+      ],
+      "a": "miştir",
+      "why": "i → -miş, ş dan keyin t: [[Yeni müze dün hizmete girmiştir.]]",
+      "sayA": "Yeni müze dün hizmete girmiştir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Karar henüz alın___.]] (qabul qilinmadi, rasmiy)",
+      "opts": [
+       "memiştir",
+       "mamıştır",
+       "mıştır değil",
+       "mamışdır"
+      ],
+      "a": "mamıştır",
+      "why": "Inkor, ı → a: [[Karar henüz alınmamıştır.]]",
+      "sayA": "Karar henüz alınmamıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Köprü açılmıştır.]] — gazetada bu nimani bildiradi?",
+      "opts": [
+       "aniq, rasmiy xabar",
+       "mish-mish",
+       "niyat",
+       "shart"
+      ],
+      "a": "aniq, rasmiy xabar",
+      "why": "Gazetada -miştir aniq, tugallangan ishni bildiradi.",
+      "say": "Köprü açılmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Kapıyı açan yok, Ali uyumuştur.]] — suhbatda ma’nosi?",
+      "opts": [
+       "Ali uxlashi kerak.",
+       "Ali uxlamadi.",
+       "Ali uxlayapti (aniq ko‘rdim).",
+       "Ali uxlagandir."
+      ],
+      "a": "Ali uxlagandir.",
+      "why": "Og‘zaki nutqda -miştir — taxmin.",
+      "say": "Kapıyı açan yok, Ali uyumuştur."
+     },
+     {
+      "t": "mcq",
+      "q": "«Seminar muvaffaqiyatli tugadi» (rasmiy):",
+      "opts": [
+       "Seminer başarıyla sona ersin.",
+       "Seminer başarıyla sona ermiştir.",
+       "Seminer başarıyla sona eriyormuş.",
+       "Seminer başarıyla sona ermektir."
+      ],
+      "a": "Seminer başarıyla sona ermiştir.",
+      "why": "[[sona ermek]] — tugamoq: [[sona ermiştir]].",
+      "sayA": "sona ermek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Yarışmaya yüz kişi katılmış ___?]] (rasmiy savol)",
+      "opts": [
+       "mıyım",
+       "midir",
+       "mudur",
+       "mıdır"
+      ],
+      "a": "mıdır",
+      "why": "ı → [[katılmış mıdır]].",
+      "sayA": "Yarışmaya yüz kişi katılmış mıdır?"
+     },
+     {
+      "t": "gap",
+      "q": "Toplantı saat onda ___ (boshlandi, rasmiy, başlamak)",
+      "a": "başlamıştır|baslamistir",
+      "why": "[[Toplantı saat onda başlamıştır.]]",
+      "sayA": "Toplantı saat onda başlamıştır."
+     },
+     {
+      "t": "gap",
+      "q": "Bugüne kadar sorun ___ (bo‘lmadi, rasmiy, olmak)",
+      "a": "olmamıştır|olmamistir",
+      "why": "[[Bugüne kadar sorun olmamıştır.]]",
+      "sayA": "Bugüne kadar sorun olmamıştır."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "basın bülteni",
+      "pos": "",
+      "uz": "matbuot xabari, press-reliz",
+      "ex": "Basın bülteni öğleden sonra yayımlandı. — Press-reliz tushdan keyin e’lon qilindi",
+      "pic": "🗞️"
+     },
+     {
+      "w": "kamu kurumu",
+      "pos": "",
+      "uz": "davlat muassasasi",
+      "ex": "Kamu kurumları yarın kapalıdır. — Davlat muassasalari ertaga yopiq",
+      "pic": "🏛️"
+     },
+     {
+      "w": "ihale",
+      "pos": "",
+      "uz": "tender, kim oshdi savdosi",
+      "ex": "İhaleyi yerli bir şirket kazandı. — Tenderni mahalliy shirkat yutdi",
+      "pic": "📑"
+     },
+     {
+      "w": "temel atmak",
+      "pos": "",
+      "uz": "poydevor qo‘ymoq",
+      "ex": "Yeni hastanenin temeli dün atıldı. — Yangi kasalxonaga kecha poydevor qo‘yildi",
+      "pic": "🧱"
+     },
+     {
+      "w": "hizmete girmek",
+      "pos": "",
+      "uz": "ishga tushmoq, xizmat ko‘rsata boshlamoq",
+      "ex": "Yeni metro hattı hizmete girmiştir. — Yangi metro yo‘nalishi ishga tushdi",
+      "pic": "🚇"
+     },
+     {
+      "w": "açılış töreni",
+      "pos": "",
+      "uz": "ochilish marosimi",
+      "ex": "Açılış töreni meydanda yapılmıştır. — Ochilish marosimi maydonda o‘tkazildi",
+      "pic": "🎀"
+     },
+     {
+      "w": "sona ermek",
+      "pos": "",
+      "uz": "tugamoq, yakunlanmoq",
+      "ex": "Festival dün gece sona ermiştir. — Festival kecha tunda yakunlandi",
+      "pic": "🏁"
+     },
+     {
+      "w": "sergilemek",
+      "pos": "",
+      "uz": "namoyish etmoq, ko‘rgazmaga qo‘ymoq",
+      "ex": "Sanatçılar eserlerini burada sergilemektedir. — San’atkorlar asarlarini shu yerda namoyish etmoqda",
+      "pic": "🖼️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ochilish marosimi",
+       "shift",
+       "bo‘lmoq",
+       "og‘ir"
+      ],
+      "a": "ochilish marosimi",
+      "why": "[[açılış töreni]] — ochilish marosimi.",
+      "say": "açılış töreni"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sergilemek]] — ma’nosi?",
+      "opts": [
+       "qaramlik, mukkasidan ketish",
+       "namoyish etmoq, ko‘rgazmaga qo‘ymoq",
+       "eshik",
+       "shahzoda"
+      ],
+      "a": "namoyish etmoq, ko‘rgazmaga qo‘ymoq",
+      "why": "[[Sanatçılar eserlerini burada sergilemektedir.]] — San’atkorlar asarlarini shu yerda namoyish etmoqda.",
+      "say": "sergilemek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "davriy nashr",
+       "davlat muassasasi",
+       "tayyorlamoq",
+       "rad etmoq, yolg‘on deb e’lon qilmoq"
+      ],
+      "a": "davlat muassasasi",
+      "why": "[[kamu kurumu]] — davlat muassasasi.",
+      "say": "kamu kurumu"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "taklif qilmoq (mehmonga)",
+       "cho‘milish kiyimi",
+       "jamoatchilik fikri",
+       "ishga tushmoq, xizmat ko‘rsata boshlamoq"
+      ],
+      "a": "ishga tushmoq, xizmat ko‘rsata boshlamoq",
+      "why": "[[hizmete girmek]] — ishga tushmoq, xizmat ko‘rsata boshlamoq.",
+      "say": "hizmete girmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«poydevor qo‘ymoq» turkchada qaysi?",
+      "opts": [
+       "temel atmak",
+       "yemek yemek",
+       "depozito",
+       "iş yeri"
+      ],
+      "a": "temel atmak",
+      "why": "[[Yeni hastanenin temeli dün atıldı.]] — Yangi kasalxonaga kecha poydevor qo‘yildi.",
+      "sayA": "temel atmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sona ermek]] — ma’nosi?",
+      "opts": [
+       "tugamoq, yakunlanmoq",
+       "poytaxt",
+       "hurmatsiz, beodob",
+       "yelkan"
+      ],
+      "a": "tugamoq, yakunlanmoq",
+      "why": "[[Festival dün gece sona ermiştir.]] — Festival kecha tunda yakunlandi.",
+      "say": "sona ermek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[açılış töreni]] — ma’nosi?",
+      "opts": [
+       "shim",
+       "ochilish marosimi",
+       "orzu, xayol",
+       "rad etmoq, yolg‘on deb e’lon qilmoq"
+      ],
+      "a": "ochilish marosimi",
+      "why": "[[Açılış töreni meydanda yapılmıştır.]] — Ochilish marosimi maydonda o‘tkazildi.",
+      "say": "açılış töreni"
+     },
+     {
+      "t": "mcq",
+      "q": "«tugamoq, yakunlanmoq» turkchada qaysi?",
+      "opts": [
+       "deney",
+       "sona ermek",
+       "nehir",
+       "ilgilenmek"
+      ],
+      "a": "sona ermek",
+      "why": "[[Festival dün gece sona ermiştir.]] — Festival kecha tunda yakunlandi.",
+      "sayA": "sona ermek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[temel atmak]] — ma’nosi?",
+      "opts": [
+       "qirg‘oq",
+       "murabbo",
+       "poydevor qo‘ymoq",
+       "shar (havo shari)"
+      ],
+      "a": "poydevor qo‘ymoq",
+      "why": "[[Yeni hastanenin temeli dün atıldı.]] — Yangi kasalxonaga kecha poydevor qo‘yildi.",
+      "say": "temel atmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«tender, kim oshdi savdosi» turkchada qaysi?",
+      "opts": [
+       "nerede",
+       "imzalamak",
+       "ihale",
+       "ambulans"
+      ],
+      "a": "ihale",
+      "why": "[[İhaleyi yerli bir şirket kazandı.]] — Tenderni mahalliy shirkat yutdi.",
+      "sayA": "ihale"
+     },
+     {
+      "t": "mcq",
+      "q": "«ochilish marosimi» turkchada qaysi?",
+      "opts": [
+       "doktor",
+       "ağırlıksızlık",
+       "açılış töreni",
+       "şapka"
+      ],
+      "a": "açılış töreni",
+      "why": "[[Açılış töreni meydanda yapılmıştır.]] — Ochilish marosimi maydonda o‘tkazildi.",
+      "sayA": "açılış töreni"
+     },
+     {
+      "t": "mcq",
+      "q": "«matbuot xabari, press-reliz» turkchada qaysi?",
+      "opts": [
+       "ışınlanmak",
+       "iş",
+       "basın bülteni",
+       "teklif"
+      ],
+      "a": "basın bülteni",
+      "why": "[[Basın bülteni öğleden sonra yayımlandı.]] — Press-reliz tushdan keyin e’lon qilindi.",
+      "sayA": "basın bülteni"
+     },
+     {
+      "t": "mcq",
+      "q": "[[basın bülteni]] — ma’nosi?",
+      "opts": [
+       "iltimos qilmoq",
+       "matbuot xabari, press-reliz",
+       "band",
+       "sigaret"
+      ],
+      "a": "matbuot xabari, press-reliz",
+      "why": "[[Basın bülteni öğleden sonra yayımlandı.]] — Press-reliz tushdan keyin e’lon qilindi.",
+      "say": "basın bülteni"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kamu kurumu]] — ma’nosi?",
+      "opts": [
+       "davlat muassasasi",
+       "karton quti, yuk qutisi",
+       "o‘quvchilar ommasi",
+       "balkon"
+      ],
+      "a": "davlat muassasasi",
+      "why": "[[Kamu kurumları yarın kapalıdır.]] — Davlat muassasalari ertaga yopiq.",
+      "say": "kamu kurumu"
+     },
+     {
+      "t": "mcq",
+      "q": "«davlat muassasasi» turkchada qaysi?",
+      "opts": [
+       "gizlice",
+       "kamu kurumu",
+       "kira",
+       "metre"
+      ],
+      "a": "kamu kurumu",
+      "why": "[[Kamu kurumları yarın kapalıdır.]] — Davlat muassasalari ertaga yopiq.",
+      "sayA": "kamu kurumu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hizmete girmek]] — ma’nosi?",
+      "opts": [
+       "ilgari, avvallari",
+       "meros",
+       "maysa",
+       "ishga tushmoq, xizmat ko‘rsata boshlamoq"
+      ],
+      "a": "ishga tushmoq, xizmat ko‘rsata boshlamoq",
+      "why": "[[Yeni metro hattı hizmete girmiştir.]] — Yangi metro yo‘nalishi ishga tushdi.",
+      "say": "hizmete girmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ihale]] — ma’nosi?",
+      "opts": [
+       "viza",
+       "yarashmoq",
+       "tender, kim oshdi savdosi",
+       "izoh, sharh"
+      ],
+      "a": "tender, kim oshdi savdosi",
+      "why": "[[İhaleyi yerli bir şirket kazandı.]] — Tenderni mahalliy shirkat yutdi.",
+      "say": "ihale"
+     },
+     {
+      "t": "mcq",
+      "q": "«namoyish etmoq, ko‘rgazmaga qo‘ymoq» turkchada qaysi?",
+      "opts": [
+       "süslemek",
+       "sergilemek",
+       "rötar",
+       "çocukluk"
+      ],
+      "a": "sergilemek",
+      "why": "[[Sanatçılar eserlerini burada sergilemektedir.]] — San’atkorlar asarlarini shu yerda namoyish etmoqda.",
+      "sayA": "sergilemek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tender, kim oshdi savdosi",
+       "baland",
+       "sham",
+       "aktyor, o‘yinchi"
+      ],
+      "a": "tender, kim oshdi savdosi",
+      "why": "[[ihale]] — tender, kim oshdi savdosi.",
+      "say": "ihale"
+     },
+     {
+      "t": "mcq",
+      "q": "«ishga tushmoq, xizmat ko‘rsata boshlamoq» turkchada qaysi?",
+      "opts": [
+       "martı",
+       "hizmete girmek",
+       "danışman",
+       "tencere"
+      ],
+      "a": "hizmete girmek",
+      "why": "[[Yeni metro hattı hizmete girmiştir.]] — Yangi metro yo‘nalishi ishga tushdi.",
+      "sayA": "hizmete girmek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Eski Un Değirmeni Kültür Merkezi Oldu\nUzun yıllar boş kalan eski un değirmeni, dün düzenlenen açılış töreniyle kültür merkezi olarak hizmete girmiştir. Törene yaklaşık beş yüz kişi katılmıştır.\n1910 yılında yapılan değirmen, 1985’te kapatılmıştır. Bina otuz yıldan uzun bir süre kullanılmamış, çatısı çökmüş, duvarları zarar görmüştür. Beş yıl önce binanın restore edilmesine karar verilmiş ve bir ihale yapılmıştır. İhaleyi kazanan şirket, çalışmaları üç yılda tamamlamıştır.\nMimar Selin Aydın törende kısa bir konuşma yapmıştır. Aydın, çalışmalar sırasında hiçbir eski taşın atılmadığını, hepsinin yeniden kullanıldığını anlatmıştır. Değirmenin büyük çarkı da onarılmış ve girişe yerleştirilmiştir. Çark bugün yine dönmekte, ancak artık un değil, elektrik üretmektedir.\nMerkezde iki sergi salonu, bir tiyatro ve bir kütüphane bulunmaktadır. İlk sergide mahalle sakinlerinin eski fotoğrafları sergilenmektedir. Törenin en duygulu anı da bu salonda yaşanmıştır: Doksan yaşındaki Deniz Dede, bir fotoğrafta değirmende çalışan babasını tanımıştır. «Babam her akşam eve un kokusuyla geldi, bugün o kokuyu yeniden duydum.» demiştir. Merkez, hafta sonuna kadar ücretsiz gezilebilecektir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Bino hozir nimaga aylangan?",
+      "opts": [
+       "maktabga",
+       "mehmonxonaga",
+       "un fabrikasiga",
+       "madaniyat markaziga"
+      ],
+      "a": "madaniyat markaziga",
+      "why": "[[kültür merkezi olarak hizmete girmiştir]]",
+      "sayA": "kültür merkezi olarak hizmete girmiştir"
+     },
+     {
+      "t": "mcq",
+      "q": "Ta’mirlash qancha davom etgan?",
+      "opts": [
+       "o‘ttiz yil",
+       "uch yil",
+       "bir yil",
+       "besh yil"
+      ],
+      "a": "uch yil",
+      "why": "[[çalışmaları üç yılda tamamlamıştır]]",
+      "sayA": "çalışmaları üç yılda tamamlamıştır"
+     },
+     {
+      "t": "mcq",
+      "q": "Katta charx hozir nima qiladi?",
+      "opts": [
+       "un tortadi",
+       "elektr ishlab chiqaradi",
+       "umuman aylanmaydi",
+       "suv ko‘taradi"
+      ],
+      "a": "elektr ishlab chiqaradi",
+      "why": "[[artık un değil, elektrik üretmektedir]]",
+      "sayA": "artık un değil, elektrik üretmektedir"
+     },
+     {
+      "t": "mcq",
+      "q": "Deniz bobo suratda kimni tanidi?",
+      "opts": [
+       "o‘zini",
+       "qo‘shnisini",
+       "otasini",
+       "me’morni"
+      ],
+      "a": "otasini",
+      "why": "[[bir fotoğrafta değirmende çalışan babasını tanımıştır]]",
+      "sayA": "bir fotoğrafta değirmende çalışan babasını tanımıştır"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Radio yangiliklari",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Saat on sekiz, haber bültenine hoş geldiniz; günün öne çıkan haberleriyle karşınızdayız.\nA: Şehrimizin dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir.\nA: Hattın yapımı dört yıl sürmüş, çalışmalarda iki bin kişi görev almıştır.\nA: Üç gün süren uluslararası kısa film festivali dün gece sona ermiştir.\nA: Büyük ödülü Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır.\nA: Kuzeydeki dağ köylerinde yoğun kar nedeniyle okullar bugün açılmamıştır.\nA: Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Şehrimizin dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir.",
+       "Büyük ödülü Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır.",
+       "Saat on sekiz, haber bültenine hoş geldiniz; günün öne çıkan haberleriyle karşınızdayız.",
+       "Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir."
+      ],
+      "a": "Saat on sekiz, haber bültenine hoş geldiniz; günün öne çıkan haberleriyle karşınızdayız.",
+      "why": "[[Saat on sekiz, haber bültenine hoş geldiniz; günün öne çıkan haberleriyle karşınızdayız.]]",
+      "say": "Saat on sekiz, haber bültenine hoş geldiniz; günün öne çıkan haberleriyle karşınızdayız."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Saat on sekiz, haber bültenine hoş geldiniz; günün öne çıkan haberleriyle karşınızdayız.",
+       "Kuzeydeki dağ köylerinde yoğun kar nedeniyle okullar bugün açılmamıştır.",
+       "Şehrimizin dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir.",
+       "Büyük ödülü Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır."
+      ],
+      "a": "Şehrimizin dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir.",
+      "why": "[[Şehrimizin dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir.]]",
+      "say": "Şehrimizin dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hattın yapımı dört yıl sürmüş, çalışmalarda iki bin kişi görev almıştır.",
+       "Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir.",
+       "Şehrimizin dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir.",
+       "Üç gün süren uluslararası kısa film festivali dün gece sona ermiştir."
+      ],
+      "a": "Hattın yapımı dört yıl sürmüş, çalışmalarda iki bin kişi görev almıştır.",
+      "why": "[[Hattın yapımı dört yıl sürmüş, çalışmalarda iki bin kişi görev almıştır.]]",
+      "say": "Hattın yapımı dört yıl sürmüş, çalışmalarda iki bin kişi görev almıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Şehrimizin dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir.",
+       "Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir.",
+       "Hattın yapımı dört yıl sürmüş, çalışmalarda iki bin kişi görev almıştır.",
+       "Üç gün süren uluslararası kısa film festivali dün gece sona ermiştir."
+      ],
+      "a": "Üç gün süren uluslararası kısa film festivali dün gece sona ermiştir.",
+      "why": "[[Üç gün süren uluslararası kısa film festivali dün gece sona ermiştir.]]",
+      "say": "Üç gün süren uluslararası kısa film festivali dün gece sona ermiştir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Saat on sekiz, haber bültenine hoş geldiniz; günün öne çıkan haberleriyle karşınızdayız.",
+       "Kuzeydeki dağ köylerinde yoğun kar nedeniyle okullar bugün açılmamıştır.",
+       "Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir.",
+       "Büyük ödülü Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır."
+      ],
+      "a": "Büyük ödülü Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır.",
+      "why": "[[Büyük ödülü Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır.]]",
+      "say": "Büyük ödülü Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir.",
+       "Üç gün süren uluslararası kısa film festivali dün gece sona ermiştir.",
+       "Kuzeydeki dağ köylerinde yoğun kar nedeniyle okullar bugün açılmamıştır.",
+       "Saat on sekiz, haber bültenine hoş geldiniz; günün öne çıkan haberleriyle karşınızdayız."
+      ],
+      "a": "Kuzeydeki dağ köylerinde yoğun kar nedeniyle okullar bugün açılmamıştır.",
+      "why": "[[Kuzeydeki dağ köylerinde yoğun kar nedeniyle okullar bugün açılmamıştır.]]",
+      "say": "Kuzeydeki dağ köylerinde yoğun kar nedeniyle okullar bugün açılmamıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Üç gün süren uluslararası kısa film festivali dün gece sona ermiştir.",
+       "Saat on sekiz, haber bültenine hoş geldiniz; günün öne çıkan haberleriyle karşınızdayız.",
+       "Büyük ödülü Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır.",
+       "Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir."
+      ],
+      "a": "Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir.",
+      "why": "[[Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir.]]",
+      "say": "Hava durumu: Kar yağışının yarın öğleye kadar etkisini sürdürmesi beklenmektedir."
+     },
+     {
+      "t": "mcq",
+      "q": "Bugun tongda nima bo‘ldi?",
+      "opts": [
+       "festival boshlandi",
+       "ko‘prik yopildi",
+       "yangi metro yo‘nalishi ishga tushdi",
+       "maktab ochildi"
+      ],
+      "a": "yangi metro yo‘nalishi ishga tushdi",
+      "why": "[[dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir]]",
+      "say": "Şehrimizin dördüncü metro hattı bu sabah düzenlenen törenle hizmete girmiştir."
+     },
+     {
+      "t": "mcq",
+      "q": "Bosh sovrinni kim yutdi?",
+      "opts": [
+       "radio boshlovchisi",
+       "turk aktyori",
+       "o‘zbekistonlik rejissyor",
+       "metro quruvchisi"
+      ],
+      "a": "o‘zbekistonlik rejissyor",
+      "why": "[[Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır]]",
+      "say": "Büyük ödülü Özbekistanlı genç yönetmen Sardor Karimov’un filmi kazanmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "Maktablar nega ochilmadi?",
+      "opts": [
+       "ko‘p qor yog‘gani uchun",
+       "festival uchun",
+       "ta’til bo‘lgani uchun",
+       "metro uchun"
+      ],
+      "a": "ko‘p qor yog‘gani uchun",
+      "why": "[[yoğun kar nedeniyle okullar bugün açılmamıştır]]",
+      "say": "Kuzeydeki dağ köylerinde yoğun kar nedeniyle okullar bugün açılmamıştır."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Shahringizda ochilgan yangi joy haqida matbuot xabari yozing (80+ so‘z): ochilish, qurilish tarixi (-miştir) va hozirgi holat (-mektedir).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Şehrimizin en eski sineması, dün akşam düzenlenen açılış töreniyle yeniden hizmete girmiştir. Törene sanatçılar, öğrenciler ve çok sayıda basın mensubu katılmıştır. Sinema 1962 yılında yapılmış, 1998’de kapatılmıştır. Uzun süre boş kalan bina, geçen yıl restore edilmeye başlanmıştır. Çalışmalar on ay sürmüş ve eski koltukların tamamı onarılmıştır. Binanın tarihî görünüşü hiç değiştirilmemiştir. Sinemada şu anda iki salon bulunmaktadır. Küçük salonda çocuk filmleri, büyük salonda ise dünya sinemasından örnekler gösterilmektedir. Giriş katında eski film afişleri sergilenmektedir. İlk gün bütün biletler satılmıştır. Yönetim, öğrencilere indirim yapmaktadır.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 256,
+  "title": "Kim tarafından? — tarafından, -ce",
+  "focus": "Rasmiy xabarda ishni kim qilganini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Kim tarafından? — tarafından, -ce",
+    "min": 12,
+    "explain": "Gazeta majhul nisbatni yaxshi ko‘radi: muhimi — **nima** qilingani. Bajaruvchi kerak bo‘lsa, ikki yo‘l bor.\n\n**1. tarafından** — «…tomonidan» (o‘zbekcha bilan bir xil!):\n[[Rapor uzmanlar tarafından hazırlanmıştır.]] — Hisobot mutaxassislar tomonidan tayyorlandi.\nOlmosh bilan: [[benim tarafımdan]], [[senin tarafından]], [[onun tarafından]], [[bizim tarafımızdan]], [[sizin tarafınızdan]], [[onlar tarafından]]\n\n**2. -ce / -ca / -çe / -ça** — muassasa, rasmiy shaxs: [[yetkililerce]] — mas’ullar tomonidan, [[belediyece]] — shahar hokimiyati tomonidan, [[uzmanlarca]], [[öğretmenlerce]], [[müdürlükçe]]\nEgalikdan keyin **n**: [[ekibimizce]], lekin [[bakanlığınca]], [[müdürlüğünce]].\n\n[[Yangın, itfaiye ekiplerince söndürülmüştür.]] — Yong‘in o‘t o‘chiruvchilar tomonidan o‘chirildi.\n[[Bina, yetkililerce boşaltılmıştır.]] — Bino mas’ullar tomonidan bo‘shatildi.\n[[Soruşturma sürdürülmektedir.]] — Tergov olib borilmoqda (kim — muhim emas).\n\n**Qo‘sh fe’l:** etmek → **edilmek**, yapmak → **yapılmak**: [[tahliye etmek]] → [[tahliye edilmek]]; [[müdahale etmek]] → [[müdahale edilmek]].\n\n**Qachon ishlatilmaydi:** suhbatda «Çay Ali tarafından içildi» emas, [[Çayı Ali içti.]]\n⚠️ Aldamchi: [[yetkili]] — vakolatli, mas’ul; [[etkili]] — ta’sirli. [[müdahale]] — aralashuv, chora ko‘rish (salbiy emas).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Rapor uzmanlar ___ hazırlanmıştır.]]",
+      "opts": [
+       "tarafını",
+       "tarafında",
+       "tarafına",
+       "tarafından"
+      ],
+      "a": "tarafından",
+      "why": "[[uzmanlar tarafından]] — mutaxassislar tomonidan.",
+      "sayA": "Rapor uzmanlar tarafından hazırlanmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Yangın, ekip___ söndürülmüştür.]] (ekiplar tomonidan)",
+      "opts": [
+       "lerden",
+       "lerçe",
+       "lerce",
+       "larca"
+      ],
+      "a": "lerce",
+      "why": "e → -lerce: [[Yangın, ekiplerce söndürülmüştür.]]",
+      "sayA": "Yangın, ekiplerce söndürülmüştür."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu karar bizim ___ alınmıştır.]]",
+      "opts": [
+       "tarafımdan",
+       "tarafından",
+       "tarafımızdan",
+       "tarafınızdan"
+      ],
+      "a": "tarafımızdan",
+      "why": "biz → [[tarafımızdan]].",
+      "sayA": "Bu karar bizim tarafımızdan alınmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "«Bino bo‘shatildi (evakuatsiya qilindi)»:",
+      "opts": [
+       "Bina tahliye edilmiştir.",
+       "Bina tahliye oldurmuştur.",
+       "Bina tahliye yapmıştır.",
+       "Bina tahliye etmiştir."
+      ],
+      "a": "Bina tahliye edilmiştir.",
+      "why": "etmek → [[edilmek]]: [[Bina tahliye edilmiştir.]]",
+      "sayA": "edilmek"
+     },
+     {
+      "t": "mcq",
+      "q": "Suhbatda qaysi gap tabiiy?",
+      "opts": [
+       "Pastayı Elif yaptı.",
+       "Pasta Elif’çe yapılmaktadır.",
+       "Pastanın Elif tarafından yapılması olmuştur.",
+       "Pasta Elif tarafından yapılmıştır."
+      ],
+      "a": "Pastayı Elif yaptı.",
+      "why": "Suhbatda faol nisbat: [[Pastayı Elif yaptı.]]",
+      "sayA": "Pastayı Elif yaptı."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Olaya polis ekiplerince müdahale ___.]] (chora ko‘rildi)",
+      "opts": [
+       "etmiştir",
+       "edinmiştir",
+       "edilmiştir",
+       "edilmektir"
+      ],
+      "a": "edilmiştir",
+      "why": "Majhul: [[müdahale edilmiştir]].",
+      "sayA": "Olaya polis ekiplerince müdahale edilmiştir."
+     },
+     {
+      "t": "gap",
+      "q": "Afiş öğrenciler ___ hazırlandı (tomonidan)",
+      "a": "tarafından|tarafindan",
+      "why": "[[Afiş öğrenciler tarafından hazırlandı.]]",
+      "sayA": "Afiş öğrenciler tarafından hazırlandı."
+     },
+     {
+      "t": "gap",
+      "q": "Yol, yetkili___ kapatılmıştır (mas’ullar tomonidan, -ce bilan; qo‘shimchalarni yozing)",
+      "a": "lerce",
+      "why": "[[Yol, yetkililerce kapatılmıştır.]]",
+      "sayA": "Yol, yetkililerce kapatılmıştır."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "yetkili",
+      "pos": "",
+      "uz": "vakolatli shaxs, mas’ul",
+      "ex": "Yetkililer henüz açıklama yapmadı. — Mas’ullar hali bayonot bermadi",
+      "pic": "🧑‍💼"
+     },
+     {
+      "w": "tutanak",
+      "pos": "",
+      "uz": "bayonnoma",
+      "ex": "Görevli, olayla ilgili tutanak yazdı. — Xodim voqea haqida bayonnoma yozdi",
+      "pic": "📋"
+     },
+     {
+      "w": "görevlendirmek",
+      "pos": "",
+      "uz": "vazifa topshirmoq, tayinlamoq",
+      "ex": "Müdür üç uzman görevlendirdi. — Direktor uch mutaxassisni tayinladi",
+      "pic": "🫡"
+     },
+     {
+      "w": "soruşturma",
+      "pos": "",
+      "uz": "surishtiruv, tergov",
+      "ex": "Olayla ilgili soruşturma devam ediyor. — Voqea bo‘yicha surishtiruv davom etyapti",
+      "pic": "🕵️"
+     },
+     {
+      "w": "tahliye etmek",
+      "pos": "",
+      "uz": "evakuatsiya qilmoq, bo‘shatmoq",
+      "ex": "Ekipler binayı hemen tahliye etti. — Guruhlar binoni darhol bo‘shatdi",
+      "pic": "🚨"
+     },
+     {
+      "w": "söndürmek",
+      "pos": "",
+      "uz": "o‘chirmoq (olovni)",
+      "ex": "Komşular ateşi suyla söndürdü. — Qo‘shnilar olovni suv bilan o‘chirdi",
+      "pic": "🧯"
+     },
+     {
+      "w": "müdahale etmek",
+      "pos": "",
+      "uz": "aralashmoq, chora ko‘rmoq",
+      "ex": "Doktorlar hastaya hızla müdahale etti. — Shifokorlar bemorga tez chora ko‘rdi",
+      "pic": "🚑"
+     },
+     {
+      "w": "can kaybı",
+      "pos": "",
+      "uz": "qurbon (halok bo‘lganlar)",
+      "ex": "Kazada can kaybı olmadı. — Avariyada qurbonlar bo‘lmadi",
+      "pic": "🕊️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«surishtiruv, tergov» turkchada qaysi?",
+      "opts": [
+       "cömert",
+       "saray",
+       "pişman olmak",
+       "soruşturma"
+      ],
+      "a": "soruşturma",
+      "why": "[[Olayla ilgili soruşturma devam ediyor.]] — Voqea bo‘yicha surishtiruv davom etyapti.",
+      "sayA": "soruşturma"
+     },
+     {
+      "t": "mcq",
+      "q": "«aralashmoq, chora ko‘rmoq» turkchada qaysi?",
+      "opts": [
+       "müdahale etmek",
+       "patron",
+       "kargaşa",
+       "ödev"
+      ],
+      "a": "müdahale etmek",
+      "why": "[[Doktorlar hastaya hızla müdahale etti.]] — Shifokorlar bemorga tez chora ko‘rdi.",
+      "sayA": "müdahale etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tahliye etmek]] — ma’nosi?",
+      "opts": [
+       "xushmuomala, odobli",
+       "xona",
+       "evakuatsiya qilmoq, bo‘shatmoq",
+       "yiqilmoq"
+      ],
+      "a": "evakuatsiya qilmoq, bo‘shatmoq",
+      "why": "[[Ekipler binayı hemen tahliye etti.]] — Guruhlar binoni darhol bo‘shatdi.",
+      "say": "tahliye etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«qurbon (halok bo‘lganlar)» turkchada qaysi?",
+      "opts": [
+       "parti",
+       "girişimci",
+       "can kaybı",
+       "yurt dışı"
+      ],
+      "a": "can kaybı",
+      "why": "[[Kazada can kaybı olmadı.]] — Avariyada qurbonlar bo‘lmadi.",
+      "sayA": "can kaybı"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘chirmoq (olovni)» turkchada qaysi?",
+      "opts": [
+       "çanta",
+       "kaygı",
+       "söndürmek",
+       "zengin"
+      ],
+      "a": "söndürmek",
+      "why": "[[Komşular ateşi suyla söndürdü.]] — Qo‘shnilar olovni suv bilan o‘chirdi.",
+      "sayA": "söndürmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[can kaybı]] — ma’nosi?",
+      "opts": [
+       "qurbon (halok bo‘lganlar)",
+       "quti, pachka",
+       "tashimoq, ko‘tarmoq",
+       "o‘qituvchi"
+      ],
+      "a": "qurbon (halok bo‘lganlar)",
+      "why": "[[Kazada can kaybı olmadı.]] — Avariyada qurbonlar bo‘lmadi.",
+      "say": "can kaybı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tutanak]] — ma’nosi?",
+      "opts": [
+       "kitobxon, o‘quvchi (kitob o‘quvchi)",
+       "kuz",
+       "bayonnoma",
+       "bezatmoq"
+      ],
+      "a": "bayonnoma",
+      "why": "[[Görevli, olayla ilgili tutanak yazdı.]] — Xodim voqea haqida bayonnoma yozdi.",
+      "say": "tutanak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[müdahale etmek]] — ma’nosi?",
+      "opts": [
+       "klaviatura",
+       "aralashmoq, chora ko‘rmoq",
+       "sabzavot",
+       "ssenariynavis"
+      ],
+      "a": "aralashmoq, chora ko‘rmoq",
+      "why": "[[Doktorlar hastaya hızla müdahale etti.]] — Shifokorlar bemorga tez chora ko‘rdi.",
+      "say": "müdahale etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[soruşturma]] — ma’nosi?",
+      "opts": [
+       "mazali",
+       "surishtiruv, tergov",
+       "er, turmush o‘rtog‘i",
+       "jamoa"
+      ],
+      "a": "surishtiruv, tergov",
+      "why": "[[Olayla ilgili soruşturma devam ediyor.]] — Voqea bo‘yicha surishtiruv davom etyapti.",
+      "say": "soruşturma"
+     },
+     {
+      "t": "mcq",
+      "q": "«vakolatli shaxs, mas’ul» turkchada qaysi?",
+      "opts": [
+       "yetkili",
+       "postane",
+       "yer almak",
+       "yarı final"
+      ],
+      "a": "yetkili",
+      "why": "[[Yetkililer henüz açıklama yapmadı.]] — Mas’ullar hali bayonot bermadi.",
+      "sayA": "yetkili"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yetkili]] — ma’nosi?",
+      "opts": [
+       "plastmassa",
+       "vakolatli shaxs, mas’ul",
+       "o‘g‘ri",
+       "raketa"
+      ],
+      "a": "vakolatli shaxs, mas’ul",
+      "why": "[[Yetkililer henüz açıklama yapmadı.]] — Mas’ullar hali bayonot bermadi.",
+      "say": "yetkili"
+     },
+     {
+      "t": "mcq",
+      "q": "[[söndürmek]] — ma’nosi?",
+      "opts": [
+       "o‘chirmoq (olovni)",
+       "mehmon",
+       "izquvar",
+       "qahqaha, baland kulgi"
+      ],
+      "a": "o‘chirmoq (olovni)",
+      "why": "[[Komşular ateşi suyla söndürdü.]] — Qo‘shnilar olovni suv bilan o‘chirdi.",
+      "say": "söndürmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qo‘l (yelkadan bilakkacha)",
+       "yolg‘on",
+       "vazifa topshirmoq, tayinlamoq",
+       "gazeta ruknidagi maqola"
+      ],
+      "a": "vazifa topshirmoq, tayinlamoq",
+      "why": "[[görevlendirmek]] — vazifa topshirmoq, tayinlamoq.",
+      "say": "görevlendirmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "seshanba",
+       "batareyka",
+       "sayr, yurish",
+       "surishtiruv, tergov"
+      ],
+      "a": "surishtiruv, tergov",
+      "why": "[[soruşturma]] — surishtiruv, tergov.",
+      "say": "soruşturma"
+     },
+     {
+      "t": "mcq",
+      "q": "«evakuatsiya qilmoq, bo‘shatmoq» turkchada qaysi?",
+      "opts": [
+       "kulaklık",
+       "tutumlu",
+       "aniden",
+       "tahliye etmek"
+      ],
+      "a": "tahliye etmek",
+      "why": "[[Ekipler binayı hemen tahliye etti.]] — Guruhlar binoni darhol bo‘shatdi.",
+      "sayA": "tahliye etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "avvalgi kun",
+       "rasm (tuvaldagi), kartina",
+       "o‘chirmoq (olovni)",
+       "og‘rimoq"
+      ],
+      "a": "o‘chirmoq (olovni)",
+      "why": "[[söndürmek]] — o‘chirmoq (olovni).",
+      "say": "söndürmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«bayonnoma» turkchada qaysi?",
+      "opts": [
+       "tarif etmek",
+       "iş",
+       "tutanak",
+       "sebep"
+      ],
+      "a": "tutanak",
+      "why": "[[Görevli, olayla ilgili tutanak yazdı.]] — Xodim voqea haqida bayonnoma yozdi.",
+      "sayA": "tutanak"
+     },
+     {
+      "t": "mcq",
+      "q": "«vazifa topshirmoq, tayinlamoq» turkchada qaysi?",
+      "opts": [
+       "görevlendirmek",
+       "servis yapmak",
+       "el sanatı",
+       "odaklanmak"
+      ],
+      "a": "görevlendirmek",
+      "why": "[[Müdür üç uzman görevlendirdi.]] — Direktor uch mutaxassisni tayinladi.",
+      "sayA": "görevlendirmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[görevlendirmek]] — ma’nosi?",
+      "opts": [
+       "qoya",
+       "cho‘mich",
+       "ssenariy",
+       "vazifa topshirmoq, tayinlamoq"
+      ],
+      "a": "vazifa topshirmoq, tayinlamoq",
+      "why": "[[Müdür üç uzman görevlendirdi.]] — Direktor uch mutaxassisni tayinladi.",
+      "say": "görevlendirmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "gazeta ruknidagi maqola",
+       "vakolatli shaxs, mas’ul",
+       "o‘ng",
+       "quyosh chiqishi"
+      ],
+      "a": "vakolatli shaxs, mas’ul",
+      "why": "[[yetkili]] — vakolatli shaxs, mas’ul.",
+      "say": "yetkili"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Kütüphanede Korkutan Gece\nMerkez Kütüphanesi’nde dün gece çıkan yangın, itfaiye ekiplerince kısa sürede söndürülmüştür. Olayda can kaybı yaşanmamış, kitapların büyük bölümü kurtarılmıştır.\nEdinilen bilgilere göre yangın, saat yirmi üç sularında depoda başlamıştır. Dumanı ilk gören kişi, karşı apartmanda oturan üniversite öğrencisi Emre olmuştur. Emre hemen itfaiyeyi aramış, ardından kütüphanenin gece görevlisine haber vermiştir. Bina birkaç dakika içinde tahliye edilmiş, sokak polis tarafından trafiğe kapatılmıştır.\nEkipler yangına üç koldan müdahale etmiştir. Bu sırada mahalle sakinleri de boş durmamış, nadir kitaplar onlarca gönüllü tarafından elden ele dışarı taşınmıştır. Kitapların bir kısmı geceyi yakındaki fırında, bir kısmı da kuaförde geçirmiştir.\nYetkililer, yangının eski bir elektrik kablosu yüzünden çıktığını düşünmektedir. Olayla ilgili tutanak hazırlanmış, konuyu incelemesi için iki uzman görevlendirilmiştir. Soruşturma sürdürülmektedir.\nKütüphane müdürü, gönüllülere teşekkür ederken gözyaşlarını tutamamıştır: «Raflarımız yandı ama kitaplarımız yaşıyor.» Kütüphanenin iki hafta içinde yeniden açılması planlanmaktadır. O zamana kadar ödünç kitap isteyenler, adresi artık herkesçe bilinen fırına gidebilir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Yong‘in qayerda boshlangan?",
+      "opts": [
+       "novvoyxonada",
+       "ko‘chada",
+       "omborda",
+       "o‘quv zalida"
+      ],
+      "a": "omborda",
+      "why": "[[saat yirmi üç sularında depoda başlamıştır]]",
+      "sayA": "saat yirmi üç sularında depoda başlamıştır"
+     },
+     {
+      "t": "mcq",
+      "q": "Tutunni birinchi bo‘lib kim ko‘rgan?",
+      "opts": [
+       "tungi qorovul",
+       "direktor",
+       "politsiya",
+       "talaba Emre"
+      ],
+      "a": "talaba Emre",
+      "why": "[[Dumanı ilk gören kişi, karşı apartmanda oturan üniversite öğrencisi Emre olmuştur.]]",
+      "sayA": "Dumanı ilk gören kişi, karşı apartmanda oturan üniversite öğrencisi Emre olmuştur."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodir kitoblarni kim olib chiqqan?",
+      "opts": [
+       "o‘t o‘chiruvchilar",
+       "ko‘ngillilar",
+       "ikki mutaxassis",
+       "politsiya"
+      ],
+      "a": "ko‘ngillilar",
+      "why": "[[nadir kitaplar onlarca gönüllü tarafından elden ele dışarı taşınmıştır]]",
+      "sayA": "nadir kitaplar onlarca gönüllü tarafından elden ele dışarı taşınmıştır"
+     },
+     {
+      "t": "mcq",
+      "q": "Yong‘inning taxminiy sababi nima?",
+      "opts": [
+       "eski elektr simi",
+       "fırın olovi",
+       "sham",
+       "sigaret"
+      ],
+      "a": "eski elektr simi",
+      "why": "[[eski bir elektrik kablosu yüzünden]]",
+      "sayA": "eski bir elektrik kablosu yüzünden"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Guvoh bilan suhbat",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Emre Bey, yangını ilk siz fark ettiniz, o anı anlatır mısınız?\nB: Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm.\nA: Sonra ne yaptınız, itfaiye ne kadar sürede geldi?\nB: Hemen aradım; ekipler tarafından yedi dakikada müdahale edildi, gerçekten çok hızlıydılar.\nA: Kitapların mahalleli tarafından taşındığı doğru mu, kaç kişiydiniz?\nB: Doğru, otuz kırk kişi bir zincir oluşturduk, kitapları elden ele verdik.\nA: En çok hangi an aklınızda kaldı, unutamadığınız bir şey var mı?\nB: Fırıncı amca sıcak simit dağıttı, kimse yorgunluğunu hissetmedi o gece.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm.",
+       "En çok hangi an aklınızda kaldı, unutamadığınız bir şey var mı?",
+       "Emre Bey, yangını ilk siz fark ettiniz, o anı anlatır mısınız?",
+       "Fırıncı amca sıcak simit dağıttı, kimse yorgunluğunu hissetmedi o gece."
+      ],
+      "a": "Emre Bey, yangını ilk siz fark ettiniz, o anı anlatır mısınız?",
+      "why": "[[Emre Bey, yangını ilk siz fark ettiniz, o anı anlatır mısınız?]]",
+      "say": "Emre Bey, yangını ilk siz fark ettiniz, o anı anlatır mısınız?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Doğru, otuz kırk kişi bir zincir oluşturduk, kitapları elden ele verdik.",
+       "En çok hangi an aklınızda kaldı, unutamadığınız bir şey var mı?",
+       "Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm.",
+       "Emre Bey, yangını ilk siz fark ettiniz, o anı anlatır mısınız?"
+      ],
+      "a": "Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm.",
+      "why": "[[Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm.]]",
+      "say": "Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kitapların mahalleli tarafından taşındığı doğru mu, kaç kişiydiniz?",
+       "Sonra ne yaptınız, itfaiye ne kadar sürede geldi?",
+       "Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm.",
+       "En çok hangi an aklınızda kaldı, unutamadığınız bir şey var mı?"
+      ],
+      "a": "Sonra ne yaptınız, itfaiye ne kadar sürede geldi?",
+      "why": "[[Sonra ne yaptınız, itfaiye ne kadar sürede geldi?]]",
+      "say": "Sonra ne yaptınız, itfaiye ne kadar sürede geldi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Fırıncı amca sıcak simit dağıttı, kimse yorgunluğunu hissetmedi o gece.",
+       "Sonra ne yaptınız, itfaiye ne kadar sürede geldi?",
+       "Hemen aradım; ekipler tarafından yedi dakikada müdahale edildi, gerçekten çok hızlıydılar.",
+       "Kitapların mahalleli tarafından taşındığı doğru mu, kaç kişiydiniz?"
+      ],
+      "a": "Hemen aradım; ekipler tarafından yedi dakikada müdahale edildi, gerçekten çok hızlıydılar.",
+      "why": "[[Hemen aradım; ekipler tarafından yedi dakikada müdahale edildi, gerçekten çok hızlıydılar.]]",
+      "say": "Hemen aradım; ekipler tarafından yedi dakikada müdahale edildi, gerçekten çok hızlıydılar."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm.",
+       "Kitapların mahalleli tarafından taşındığı doğru mu, kaç kişiydiniz?",
+       "Hemen aradım; ekipler tarafından yedi dakikada müdahale edildi, gerçekten çok hızlıydılar.",
+       "Sonra ne yaptınız, itfaiye ne kadar sürede geldi?"
+      ],
+      "a": "Kitapların mahalleli tarafından taşındığı doğru mu, kaç kişiydiniz?",
+      "why": "[[Kitapların mahalleli tarafından taşındığı doğru mu, kaç kişiydiniz?]]",
+      "say": "Kitapların mahalleli tarafından taşındığı doğru mu, kaç kişiydiniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "En çok hangi an aklınızda kaldı, unutamadığınız bir şey var mı?",
+       "Fırıncı amca sıcak simit dağıttı, kimse yorgunluğunu hissetmedi o gece.",
+       "Kitapların mahalleli tarafından taşındığı doğru mu, kaç kişiydiniz?",
+       "Doğru, otuz kırk kişi bir zincir oluşturduk, kitapları elden ele verdik."
+      ],
+      "a": "Doğru, otuz kırk kişi bir zincir oluşturduk, kitapları elden ele verdik.",
+      "why": "[[Doğru, otuz kırk kişi bir zincir oluşturduk, kitapları elden ele verdik.]]",
+      "say": "Doğru, otuz kırk kişi bir zincir oluşturduk, kitapları elden ele verdik."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "En çok hangi an aklınızda kaldı, unutamadığınız bir şey var mı?",
+       "Emre Bey, yangını ilk siz fark ettiniz, o anı anlatır mısınız?",
+       "Doğru, otuz kırk kişi bir zincir oluşturduk, kitapları elden ele verdik.",
+       "Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm."
+      ],
+      "a": "En çok hangi an aklınızda kaldı, unutamadığınız bir şey var mı?",
+      "why": "[[En çok hangi an aklınızda kaldı, unutamadığınız bir şey var mı?]]",
+      "say": "En çok hangi an aklınızda kaldı, unutamadığınız bir şey var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Fırıncı amca sıcak simit dağıttı, kimse yorgunluğunu hissetmedi o gece.",
+       "Doğru, otuz kırk kişi bir zincir oluşturduk, kitapları elden ele verdik.",
+       "Hemen aradım; ekipler tarafından yedi dakikada müdahale edildi, gerçekten çok hızlıydılar.",
+       "Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm."
+      ],
+      "a": "Fırıncı amca sıcak simit dağıttı, kimse yorgunluğunu hissetmedi o gece.",
+      "why": "[[Fırıncı amca sıcak simit dağıttı, kimse yorgunluğunu hissetmedi o gece.]]",
+      "say": "Fırıncı amca sıcak simit dağıttı, kimse yorgunluğunu hissetmedi o gece."
+     },
+     {
+      "t": "mcq",
+      "q": "Emre yong‘inni ko‘rganda nima qilayotgan edi?",
+      "opts": [
+       "kitob tashiyotgan edi",
+       "uxlayotgan edi",
+       "imtihonga tayyorlanayotgan edi",
+       "simit yeyayotgan edi"
+      ],
+      "a": "imtihonga tayyorlanayotgan edi",
+      "why": "[[Sınava çalışırken pencereden baktım]]",
+      "say": "Sınava çalışırken pencereden baktım, kütüphanenin arka tarafından duman çıktığını gördüm."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘t o‘chiruvchilar qancha vaqtda kelishdi?",
+      "opts": [
+       "17 daqiqada",
+       "30 daqiqada",
+       "7 daqiqada",
+       "yarim soatda"
+      ],
+      "a": "7 daqiqada",
+      "why": "[[ekipler tarafından yedi dakikada müdahale edildi]]",
+      "say": "Hemen aradım; ekipler tarafından yedi dakikada müdahale edildi, gerçekten çok hızlıydılar."
+     },
+     {
+      "t": "mcq",
+      "q": "Novvoy nima qildi?",
+      "opts": [
+       "suv olib keldi",
+       "kitob sotdi",
+       "politsiyani chaqirdi",
+       "issiq simit tarqatdi"
+      ],
+      "a": "issiq simit tarqatdi",
+      "why": "[[Fırıncı amca sıcak simit dağıttı]]",
+      "say": "Fırıncı amca sıcak simit dağıttı, kimse yorgunluğunu hissetmedi o gece."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Shahringizda bo‘lgan bir voqea (yong‘in, suv toshqini, yo‘qolgan bola topilishi) haqida rasmiy xabar yozing (80+ so‘z): tarafından, -ce, majhul nisbat.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 74,
+    "min_words": 74,
+    "model": "Şehir parkında dün öğleden sonra kaybolan altı yaşındaki Can, iki saat sonra sağlıklı biçimde bulunmuştur. Edinilen bilgilere göre çocuk, göl kenarında ailesinden ayrılmıştır. Annesi durumu hemen park görevlilerine bildirmiş, polis ekiplerince geniş bir arama başlatılmıştır. Parkın bütün kapıları görevliler tarafından kapatılmıştır. Arama çalışmalarına gönüllü gençler de katılmıştır. Küçük Can, ağaçların altında uyurken yaşlı bir bahçıvan tarafından görülmüştür. Çocuk, yetkililerce ailesine teslim edilmiştir. Olayla ilgili bir tutanak hazırlanmıştır. Can’ın annesi herkese teşekkür etmiştir. Uzmanlar, kalabalık yerlerde çocukların yalnız bırakılmamasını önermektedir.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 257,
+  "title": "Resmî bağlaçlar: kapsamında, ilişkin, itibarıyla",
+  "focus": "Rasmiy gaplarni tayyor iboralar bilan bog‘laysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Resmî bağlaçlar: kapsamında, ilişkin, itibarıyla",
+    "min": 12,
+    "explain": "Rasmiy matn «g‘ishtlari» — ko‘makchi so‘zlar:\n\n**kapsamında** — doirasida: [[proje kapsamında]] — loyiha doirasida\n**amacıyla** — maqsadida: [[yardım amacıyla]], [[bilgi vermek amacıyla]]\n**nedeniyle** — sababli: [[kar yağışı nedeniyle]]\n**-e ilişkin** — …ga oid: [[eğitime ilişkin rapor]] — ta’limga oid hisobot\n**-e yönelik** — …ga qaratilgan: [[gençlere yönelik program]]\n**-e göre** — …ga ko‘ra: [[rapora göre]]\n**uyarınca / gereğince** — …ga muvofiq: [[kurallar uyarınca]], [[karar gereğince]]\n**itibarıyla** — …dan e’tiboran, holatiga ko‘ra: [[bugün itibarıyla]], [[1 Mart itibarıyla]]\n**-in ardından** — …dan keyin: [[toplantının ardından]]\n**-mesi üzerine** — …gach, …gani sababli (darhol): [[Yağmurun başlaması üzerine konser ertelendi.]] — Yomg‘ir boshlangach, konsert qoldirildi.\n\n**Suhbat → rasmiy:**\n[[Kar yağdığı için okul kapandı.]] → [[Kar yağışı nedeniyle okul kapatılmıştır.]]\n[[Yardım etmek için geldiler.]] → [[Yardım amacıyla gelmişlerdir.]]\n\n⚠️ **nedeniyle** sabab, **amacıyla** maqsad: «hastalık amacıyla» xato, [[hastalık nedeniyle]] to‘g‘ri.\n⚠️ Aldamchi: [[gerekçe]] — asos, vaj; [[ilişki]] — munosabat, [[ilişkin]] — oid. [[itibar]] — obro‘, lekin [[itibarıyla]] — holatiga ko‘ra.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Yoğun sis ___ uçuşlar iptal edilmiştir.]]",
+      "opts": [
+       "amacıyla",
+       "uyarınca",
+       "kapsamında",
+       "nedeniyle"
+      ],
+      "a": "nedeniyle",
+      "why": "Sabab: [[Yoğun sis nedeniyle uçuşlar iptal edilmiştir.]]",
+      "sayA": "Yoğun sis nedeniyle uçuşlar iptal edilmiştir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Öğrencilere destek olmak ___ bir fon kurulmuştur.]]",
+      "opts": [
+       "itibarıyla",
+       "amacıyla",
+       "ardından",
+       "nedeniyle"
+      ],
+      "a": "amacıyla",
+      "why": "Maqsad: [[destek olmak amacıyla]].",
+      "sayA": "Öğrencilere destek olmak amacıyla bir fon kurulmuştur."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Eğitime ___ rapor dün yayımlanmıştır.]] (ta’limga oid)",
+      "opts": [
+       "üzerine",
+       "ilişkin",
+       "ilişki",
+       "ilişkide"
+      ],
+      "a": "ilişkin",
+      "why": "[[eğitime ilişkin rapor]] — ta’limga oid hisobot.",
+      "sayA": "Eğitime ilişkin rapor dün yayımlanmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "«Bugungi holatga ko‘ra»:",
+      "opts": [
+       "bugünün üzerine",
+       "bugün amacıyla",
+       "bugün uyarınca",
+       "bugün itibarıyla"
+      ],
+      "a": "bugün itibarıyla",
+      "why": "[[bugün itibarıyla]].",
+      "sayA": "bugün itibarıyla"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Yağmurun başlaması ___ maç durduruldu.]] (boshlangach)",
+      "opts": [
+       "kapsamında",
+       "üzerinde",
+       "üzerine",
+       "yönelik"
+      ],
+      "a": "üzerine",
+      "why": "**-ması üzerine** — darhol sabab: [[Yağmurun başlaması üzerine maç durduruldu.]]",
+      "sayA": "Yağmurun başlaması üzerine maç durduruldu."
+     },
+     {
+      "t": "mcq",
+      "q": "[[gençlere yönelik program]] — ma’nosi?",
+      "opts": [
+       "yoshlarga qaratilgan dastur",
+       "yoshlar boshqaradigan dastur",
+       "yoshlarsiz dastur",
+       "yoshlar yozgan dastur"
+      ],
+      "a": "yoshlarga qaratilgan dastur",
+      "why": "[[yönelik]] — …ga qaratilgan.",
+      "say": "gençlere yönelik program"
+     },
+     {
+      "t": "gap",
+      "q": "Proje ___ üç kurs açıldı (doirasida)",
+      "a": "kapsamında|kapsaminda",
+      "why": "[[Proje kapsamında üç kurs açıldı.]]",
+      "sayA": "Proje kapsamında üç kurs açıldı."
+     },
+     {
+      "t": "gap",
+      "q": "Toplantının ___ açıklama yapıldı (dan keyin)",
+      "a": "ardından|ardindan",
+      "why": "[[Toplantının ardından açıklama yapıldı.]]",
+      "sayA": "Toplantının ardından açıklama yapıldı."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "kapsam",
+      "pos": "",
+      "uz": "qamrov, doira",
+      "ex": "Projenin kapsamı oldukça geniştir. — Loyihaning qamrovi ancha keng",
+      "pic": "🧭"
+     },
+     {
+      "w": "gerekçe",
+      "pos": "",
+      "uz": "asos, vaj",
+      "ex": "Kararın gerekçesi açık değildir. — Qarorning asosi aniq emas",
+      "pic": "❓"
+     },
+     {
+      "w": "ilişkin",
+      "pos": "",
+      "uz": "oid, tegishli",
+      "ex": "Sınava ilişkin sorular bekliyoruz. — Imtihonga oid savollarni kutamiz",
+      "pic": "🔗"
+     },
+     {
+      "w": "yönelik",
+      "pos": "",
+      "uz": "qaratilgan",
+      "ex": "Çocuklara yönelik yeni bir site. — Bolalarga qaratilgan yangi sayt",
+      "pic": "🎯"
+     },
+     {
+      "w": "itibarıyla",
+      "pos": "",
+      "uz": "holatiga ko‘ra, dan e’tiboran",
+      "ex": "Yarın itibarıyla yeni kurallar geçerli. — Ertadan e’tiboran yangi qoidalar amalda",
+      "pic": "📅"
+     },
+     {
+      "w": "katkı sağlamak",
+      "pos": "",
+      "uz": "hissa qo‘shmoq",
+      "ex": "Gönüllüler projeye büyük katkı sağladı. — Ko‘ngillilar loyihaga katta hissa qo‘shdi",
+      "pic": "🤝"
+     },
+     {
+      "w": "öncelikli",
+      "pos": "",
+      "uz": "birinchi galdagi, ustuvor",
+      "ex": "Öncelikli konumuz ulaşım sorunudur. — Ustuvor mavzumiz — transport muammosi",
+      "pic": "🥇"
+     },
+     {
+      "w": "uyarınca",
+      "pos": "",
+      "uz": "…ga muvofiq",
+      "ex": "Kurallar uyarınca giriş saat dokuzdadır. — Qoidalarga muvofiq kirish soat to‘qqizda",
+      "pic": "📜"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«qamrov, doira» turkchada qaysi?",
+      "opts": [
+       "kemer",
+       "kapsam",
+       "itiraf",
+       "hangi"
+      ],
+      "a": "kapsam",
+      "why": "[[Projenin kapsamı oldukça geniştir.]] — Loyihaning qamrovi ancha keng.",
+      "sayA": "kapsam"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yönelik]] — ma’nosi?",
+      "opts": [
+       "metr",
+       "karvonsaroy",
+       "qaratilgan",
+       "mamlakat"
+      ],
+      "a": "qaratilgan",
+      "why": "[[Çocuklara yönelik yeni bir site.]] — Bolalarga qaratilgan yangi sayt.",
+      "say": "yönelik"
+     },
+     {
+      "t": "mcq",
+      "q": "«holatiga ko‘ra, dan e’tiboran» turkchada qaysi?",
+      "opts": [
+       "cüzdan",
+       "biniş kartı",
+       "can yeleği",
+       "itibarıyla"
+      ],
+      "a": "itibarıyla",
+      "why": "[[Yarın itibarıyla yeni kurallar geçerli.]] — Ertadan e’tiboran yangi qoidalar amalda.",
+      "sayA": "itibarıyla"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaratilgan» turkchada qaysi?",
+      "opts": [
+       "yönelik",
+       "susmak",
+       "öncelikli",
+       "para üstü"
+      ],
+      "a": "yönelik",
+      "why": "[[Çocuklara yönelik yeni bir site.]] — Bolalarga qaratilgan yangi sayt.",
+      "sayA": "yönelik"
+     },
+     {
+      "t": "mcq",
+      "q": "«…ga muvofiq» turkchada qaysi?",
+      "opts": [
+       "kararlı",
+       "şelale",
+       "uyarınca",
+       "madalya"
+      ],
+      "a": "uyarınca",
+      "why": "[[Kurallar uyarınca giriş saat dokuzdadır.]] — Qoidalarga muvofiq kirish soat to‘qqizda.",
+      "sayA": "uyarınca"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dazmollamoq",
+       "mikrob",
+       "tahrir hay’ati",
+       "qaratilgan"
+      ],
+      "a": "qaratilgan",
+      "why": "[[yönelik]] — qaratilgan.",
+      "say": "yönelik"
+     },
+     {
+      "t": "mcq",
+      "q": "[[uyarınca]] — ma’nosi?",
+      "opts": [
+       "…ga muvofiq",
+       "sport kiyimi, forma",
+       "duradgor",
+       "tovuq"
+      ],
+      "a": "…ga muvofiq",
+      "why": "[[Kurallar uyarınca giriş saat dokuzdadır.]] — Qoidalarga muvofiq kirish soat to‘qqizda.",
+      "say": "uyarınca"
+     },
+     {
+      "t": "mcq",
+      "q": "«asos, vaj» turkchada qaysi?",
+      "opts": [
+       "ata",
+       "taht",
+       "gerekçe",
+       "hanedan"
+      ],
+      "a": "gerekçe",
+      "why": "[[Kararın gerekçesi açık değildir.]] — Qarorning asosi aniq emas.",
+      "sayA": "gerekçe"
+     },
+     {
+      "t": "mcq",
+      "q": "«oid, tegishli» turkchada qaysi?",
+      "opts": [
+       "ilişkin",
+       "fırsat",
+       "el",
+       "okur kitlesi"
+      ],
+      "a": "ilişkin",
+      "why": "[[Sınava ilişkin sorular bekliyoruz.]] — Imtihonga oid savollarni kutamiz.",
+      "sayA": "ilişkin"
+     },
+     {
+      "t": "mcq",
+      "q": "[[katkı sağlamak]] — ma’nosi?",
+      "opts": [
+       "janjal",
+       "aytmoq",
+       "hissa qo‘shmoq",
+       "oshpaz"
+      ],
+      "a": "hissa qo‘shmoq",
+      "why": "[[Gönüllüler projeye büyük katkı sağladı.]] — Ko‘ngillilar loyihaga katta hissa qo‘shdi.",
+      "say": "katkı sağlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kapsam]] — ma’nosi?",
+      "opts": [
+       "qarz",
+       "qamrov, doira",
+       "qaynatmoq",
+       "payqamoq, sezmoq"
+      ],
+      "a": "qamrov, doira",
+      "why": "[[Projenin kapsamı oldukça geniştir.]] — Loyihaning qamrovi ancha keng.",
+      "say": "kapsam"
+     },
+     {
+      "t": "mcq",
+      "q": "[[öncelikli]] — ma’nosi?",
+      "opts": [
+       "itarmoq",
+       "birinchi galdagi, ustuvor",
+       "tashabbus, tadbirkorlik loyihasi",
+       "lift"
+      ],
+      "a": "birinchi galdagi, ustuvor",
+      "why": "[[Öncelikli konumuz ulaşım sorunudur.]] — Ustuvor mavzumiz — transport muammosi.",
+      "say": "öncelikli"
+     },
+     {
+      "t": "mcq",
+      "q": "«birinchi galdagi, ustuvor» turkchada qaysi?",
+      "opts": [
+       "hazine",
+       "öncelikli",
+       "kavşak",
+       "Özbekistan"
+      ],
+      "a": "öncelikli",
+      "why": "[[Öncelikli konumuz ulaşım sorunudur.]] — Ustuvor mavzumiz — transport muammosi.",
+      "sayA": "öncelikli"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qamrov, doira",
+       "nevara",
+       "zaryad",
+       "koshin, chinni naqsh"
+      ],
+      "a": "qamrov, doira",
+      "why": "[[kapsam]] — qamrov, doira.",
+      "say": "kapsam"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gerekçe]] — ma’nosi?",
+      "opts": [
+       "asos, vaj",
+       "tajriba (ilmiy)",
+       "suratga olish (film)",
+       "albatta"
+      ],
+      "a": "asos, vaj",
+      "why": "[[Kararın gerekçesi açık değildir.]] — Qarorning asosi aniq emas.",
+      "say": "gerekçe"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ilişkin]] — ma’nosi?",
+      "opts": [
+       "oid, tegishli",
+       "ishlamoq",
+       "yangi pishgan simit (kunjutli non)",
+       "zarar ko‘rmoq"
+      ],
+      "a": "oid, tegishli",
+      "why": "[[Sınava ilişkin sorular bekliyoruz.]] — Imtihonga oid savollarni kutamiz.",
+      "say": "ilişkin"
+     },
+     {
+      "t": "mcq",
+      "q": "[[itibarıyla]] — ma’nosi?",
+      "opts": [
+       "holatiga ko‘ra, dan e’tiboran",
+       "kema bekati, pristan",
+       "singan",
+       "dengizchi"
+      ],
+      "a": "holatiga ko‘ra, dan e’tiboran",
+      "why": "[[Yarın itibarıyla yeni kurallar geçerli.]] — Ertadan e’tiboran yangi qoidalar amalda.",
+      "say": "itibarıyla"
+     },
+     {
+      "t": "mcq",
+      "q": "«hissa qo‘shmoq» turkchada qaysi?",
+      "opts": [
+       "park",
+       "nehir",
+       "katkı sağlamak",
+       "yoğun"
+      ],
+      "a": "katkı sağlamak",
+      "why": "[[Gönüllüler projeye büyük katkı sağladı.]] — Ko‘ngillilar loyihaga katta hissa qo‘shdi.",
+      "sayA": "katkı sağlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "konvert",
+       "holatiga ko‘ra, dan e’tiboran",
+       "chiqish (joyi)",
+       "afsuski"
+      ],
+      "a": "holatiga ko‘ra, dan e’tiboran",
+      "why": "[[itibarıyla]] — holatiga ko‘ra, dan e’tiboran.",
+      "say": "itibarıyla"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yurak",
+       "uy",
+       "birinchi galdagi, ustuvor",
+       "qiz"
+      ],
+      "a": "birinchi galdagi, ustuvor",
+      "why": "[[öncelikli]] — birinchi galdagi, ustuvor.",
+      "say": "öncelikli"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "«Her Mahalleye Bir Kitaplık» Projesi Başlamıştır\nGençlere okuma alışkanlığı kazandırmak amacıyla hazırlanan «Her Mahalleye Bir Kitaplık» projesi bugün itibarıyla başlamıştır. Proje kapsamında şehrin kırk mahallesine küçük sokak kitaplıkları yerleştirilecektir.\nProjeye ilişkin basın toplantısında konuşan koordinatör Ayşe Demir, kitaplıkların nasıl çalışacağını anlatmıştır. Buna göre isteyen herkes kitaplıktan bir kitap alabilecek, karşılığında başka bir kitap bırakabilecektir. Kayıt ya da kart gerekmemektedir. «Güven, projemizin temelidir.» diyen Demir, toplantının ardından basın mensuplarının sorularını cevaplamıştır.\nBir gazetecinin «Kitaplar çalınırsa ne olacak?» diye sorması üzerine salonda kısa bir sessizlik yaşanmıştır. Demir’in cevabı ise herkesi gülümsetmiştir: «Bir insan kitap çalıyorsa, demek ki okumak istiyor. Amacımız da zaten budur.»\nProjenin öncelikli bölgeleri, kütüphanesi bulunmayan uzak mahallelerdir. Kitaplıklar, meslek lisesi öğrencileri tarafından eski dolaplardan yapılmaktadır. Yağmur ihtimali nedeniyle dolapların kapıları özel bir malzemeyle kaplanmaktadır. Yayınevleri de projeye on bin kitapla katkı sağlamıştır.\nİlk kitaplık, dün akşam istasyonun önüne yerleştirilmiştir. Bu sabah kitaplığın tamamen boşaldığı görülmüştür; ancak öğleye doğru raflar yine dolmuştur, hem de eskisinden daha çok kitapla.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Loyihaning maqsadi nima?",
+      "opts": [
+       "gazeta chiqarish",
+       "kutubxonalarni yopish",
+       "eski shkaflarni sotish",
+       "yoshlarda o‘qish odatini shakllantirish"
+      ],
+      "a": "yoshlarda o‘qish odatini shakllantirish",
+      "why": "[[Gençlere okuma alışkanlığı kazandırmak amacıyla]]",
+      "sayA": "Gençlere okuma alışkanlığı kazandırmak amacıyla"
+     },
+     {
+      "t": "mcq",
+      "q": "Kitob olish uchun nima kerak?",
+      "opts": [
+       "ariza",
+       "karta ham, ro‘yxat ham kerak emas",
+       "pul",
+       "kutubxona kartasi"
+      ],
+      "a": "karta ham, ro‘yxat ham kerak emas",
+      "why": "[[Kayıt ya da kart gerekmemektedir.]]",
+      "sayA": "Kayıt ya da kart gerekmemektedir."
+     },
+     {
+      "t": "mcq",
+      "q": "Demir kitob o‘g‘irlanishi haqida nima dedi?",
+      "opts": [
+       "demak, o‘sha odam o‘qishni istaydi",
+       "kitob qimmat emas",
+       "politsiya chaqiriladi",
+       "eshik qulflanadi"
+      ],
+      "a": "demak, o‘sha odam o‘qishni istaydi",
+      "why": "[[Bir insan kitap çalıyorsa, demek ki okumak istiyor.]]",
+      "sayA": "Bir insan kitap çalıyorsa, demek ki okumak istiyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Shkaflarni kim yasayapti?",
+      "opts": [
+       "jurnalistlar",
+       "nashriyotlar",
+       "kasb-hunar litseyi o‘quvchilari",
+       "hunarmand ustalar"
+      ],
+      "a": "kasb-hunar litseyi o‘quvchilari",
+      "why": "[[meslek lisesi öğrencileri tarafından]]",
+      "sayA": "meslek lisesi öğrencileri tarafından"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Matbuot anjumani",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Sayın basın mensupları, projemize ilişkin bilgi vermek amacıyla bugün sizlerle birlikteyiz.\nB: Ayşe Hanım, proje kapsamında toplam kaç kitaplık yapılacak, hangi mahalleler öncelikli?\nA: Toplam kırk kitaplık yapılacak; kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir.\nB: Kış aylarında yağmur ve kar nedeniyle kitaplar zarar görmeyecek mi?\nA: Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır.\nB: Vatandaşlar projeye nasıl katkı sağlayabilir, evdeki eski kitapları getirebilirler mi?\nA: Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır.",
+       "Sayın basın mensupları, projemize ilişkin bilgi vermek amacıyla bugün sizlerle birlikteyiz.",
+       "Kış aylarında yağmur ve kar nedeniyle kitaplar zarar görmeyecek mi?",
+       "Toplam kırk kitaplık yapılacak; kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir."
+      ],
+      "a": "Sayın basın mensupları, projemize ilişkin bilgi vermek amacıyla bugün sizlerle birlikteyiz.",
+      "why": "[[Sayın basın mensupları, projemize ilişkin bilgi vermek amacıyla bugün sizlerle birlikteyiz.]]",
+      "say": "Sayın basın mensupları, projemize ilişkin bilgi vermek amacıyla bugün sizlerle birlikteyiz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Vatandaşlar projeye nasıl katkı sağlayabilir, evdeki eski kitapları getirebilirler mi?",
+       "Ayşe Hanım, proje kapsamında toplam kaç kitaplık yapılacak, hangi mahalleler öncelikli?",
+       "Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz.",
+       "Sayın basın mensupları, projemize ilişkin bilgi vermek amacıyla bugün sizlerle birlikteyiz."
+      ],
+      "a": "Ayşe Hanım, proje kapsamında toplam kaç kitaplık yapılacak, hangi mahalleler öncelikli?",
+      "why": "[[Ayşe Hanım, proje kapsamında toplam kaç kitaplık yapılacak, hangi mahalleler öncelikli?]]",
+      "say": "Ayşe Hanım, proje kapsamında toplam kaç kitaplık yapılacak, hangi mahalleler öncelikli?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kış aylarında yağmur ve kar nedeniyle kitaplar zarar görmeyecek mi?",
+       "Toplam kırk kitaplık yapılacak; kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir.",
+       "Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır.",
+       "Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz."
+      ],
+      "a": "Toplam kırk kitaplık yapılacak; kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir.",
+      "why": "[[Toplam kırk kitaplık yapılacak; kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir.]]",
+      "say": "Toplam kırk kitaplık yapılacak; kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sayın basın mensupları, projemize ilişkin bilgi vermek amacıyla bugün sizlerle birlikteyiz.",
+       "Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz.",
+       "Kış aylarında yağmur ve kar nedeniyle kitaplar zarar görmeyecek mi?",
+       "Toplam kırk kitaplık yapılacak; kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir."
+      ],
+      "a": "Kış aylarında yağmur ve kar nedeniyle kitaplar zarar görmeyecek mi?",
+      "why": "[[Kış aylarında yağmur ve kar nedeniyle kitaplar zarar görmeyecek mi?]]",
+      "say": "Kış aylarında yağmur ve kar nedeniyle kitaplar zarar görmeyecek mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sayın basın mensupları, projemize ilişkin bilgi vermek amacıyla bugün sizlerle birlikteyiz.",
+       "Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz.",
+       "Vatandaşlar projeye nasıl katkı sağlayabilir, evdeki eski kitapları getirebilirler mi?",
+       "Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır."
+      ],
+      "a": "Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır.",
+      "why": "[[Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır.]]",
+      "say": "Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır.",
+       "Vatandaşlar projeye nasıl katkı sağlayabilir, evdeki eski kitapları getirebilirler mi?",
+       "Sayın basın mensupları, projemize ilişkin bilgi vermek amacıyla bugün sizlerle birlikteyiz.",
+       "Ayşe Hanım, proje kapsamında toplam kaç kitaplık yapılacak, hangi mahalleler öncelikli?"
+      ],
+      "a": "Vatandaşlar projeye nasıl katkı sağlayabilir, evdeki eski kitapları getirebilirler mi?",
+      "why": "[[Vatandaşlar projeye nasıl katkı sağlayabilir, evdeki eski kitapları getirebilirler mi?]]",
+      "say": "Vatandaşlar projeye nasıl katkı sağlayabilir, evdeki eski kitapları getirebilirler mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kış aylarında yağmur ve kar nedeniyle kitaplar zarar görmeyecek mi?",
+       "Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz.",
+       "Toplam kırk kitaplık yapılacak; kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir.",
+       "Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır."
+      ],
+      "a": "Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz.",
+      "why": "[[Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz.]]",
+      "say": "Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi mahallalar birinchi navbatda?",
+      "opts": [
+       "vokzal atrofi",
+       "kutubxonasi yo‘q uzoq mahallalar",
+       "maktab yonidagilar",
+       "markaziy mahallalar"
+      ],
+      "a": "kutubxonasi yo‘q uzoq mahallalar",
+      "why": "[[kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir]]",
+      "say": "Toplam kırk kitaplık yapılacak; kütüphanesi olmayan uzak mahalleler öncelikli bölgelerimizdir."
+     },
+     {
+      "t": "mcq",
+      "q": "Kitoblar yomg‘irdan qanday saqlanadi?",
+      "opts": [
+       "qishda yig‘iladi",
+       "uyga olib ketiladi",
+       "suv o‘tkazmaydigan eshik bilan",
+       "plastik paketda"
+      ],
+      "a": "suv o‘tkazmaydigan eshik bilan",
+      "why": "[[Kapılar su geçirmeyen bir malzemeyle kaplanmıştır]]",
+      "say": "Kapılar su geçirmeyen bir malzemeyle kaplanmıştır, ayrıca her kitaplığın bir gönüllüsü olacaktır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eski kitoblarni qayerga topshirish mumkin?",
+      "opts": [
+       "barcha maktablarga",
+       "nashriyotga",
+       "faqat kutubxonaga",
+       "vokzalga"
+      ],
+      "a": "barcha maktablarga",
+      "why": "[[bugün itibarıyla bütün okullarda kitap kabul edilmektedir]]",
+      "say": "Elbette, bugün itibarıyla bütün okullarda kitap kabul edilmektedir, hepinizi bekliyoruz."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "O‘zingiz o‘ylab topgan ijtimoiy loyiha haqida matbuot xabari yozing (80+ so‘z): kapsamında, amacıyla, nedeniyle, ilişkin, itibarıyla, ardından.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Yaşlılarla gençleri bir araya getirmek amacıyla hazırlanan «Bir Çay Bir Hikâye» projesi 1 Nisan itibarıyla başlamıştır. Proje kapsamında lise öğrencileri her hafta sonu yaşlı komşularını ziyaret etmekte ve onların hatıralarını yazmaktadır. Projeye ilişkin bilgiler okulun sitesinde yer almaktadır. İlk ziyaretin ardından öğrenciler otuz hikâye toplamıştır. Kötü hava nedeniyle geçen haftaki buluşma ertelenmiştir, ancak telefonla görüşmeler yapılmıştır. Hikâyeler yıl sonunda bir kitapta yayımlanacaktır. Gençlere yönelik bu çalışma, mahallede büyük ilgi görmektedir. Öğretmenler ve aileler de projeye katkı sağlamaktadır. Yaşlıların yalnızlığını azaltmak projenin öncelikli hedefidir.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 258,
+  "title": "Manşetler ve üslup: resmî mi, günlük mü?",
+  "focus": "Sarlavhalarni tushunib, matnni uslubdan uslubga o‘girasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Manşetler ve üslup: resmî mi, günlük mü?",
+    "min": 12,
+    "explain": "**Sarlavha tili** qisqa: kesim tushib qoladi, kelishik qo‘shimchasi qoladi.\n[[Trafiğe yeni çözüm]] — Tirbandlikka yangi yechim (topildi)\n[[Öğrencilere müjde]] — O‘quvchilarga xushxabar\n[[Üç günde yüz bin ziyaretçi]] — Uch kunda yuz ming tashrif\n[[Sahilde temizlik zamanı]] — Sohilda tozalik vaqti\n\n**Rasmiy kelasi zamon: -(y)ecektir / -(y)acaktır:** [[Yol pazartesi açılacaktır.]] — Yo‘l dushanba kuni ochiladi. Inkor: [[açılmayacaktır]].\n**Rasmiy zarurat: -melidir / -malıdır:** [[Herkes kurallara uymalıdır.]] — Hamma qoidalarga amal qilishi kerak.\n**Rasmiy imkon: -(y)ebilir + majhul:** [[Biletler internetten alınabilir.]]\n**Rasmiy keng zamon:** [[Arz ederim.]] — (rasmiy xatda) Ma’lum qilaman.\n\n**Uslublar jadvali (bir ma’no — ikki libos):**\n[[Haber doğru çıktı.]] → [[Haberin doğruluğu anlaşılmıştır.]]\n[[Yarın su kesilecek.]] → [[Yarın su kesintisi yapılacaktır.]]\n[[Bilet bitti.]] → [[Biletler tükenmiştir.]]\n[[Daha belli değil.]] → [[Henüz kesinleşmemiştir.]]\n\n**Xabarning ishonchliligi:** [[iddiaya göre]] — aytilishicha, [[edinilen bilgilere göre]] — olingan ma’lumotga ko‘ra, [[kesin olmamakla birlikte]] — aniq bo‘lmasa ham.\n⚠️ Aldamchi: [[müjde]] — xushxabar (muzhda); [[tekzip]] — raddiya; [[abartmak]] — bo‘rttirmoq; [[özlü]] — lo‘nda («o‘zli» emas).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Öğrencilere müjde]] — bu sarlavha nimani bildiradi?",
+      "opts": [
+       "o‘quvchilar haqida shikoyat",
+       "o‘quvchilarga jazo",
+       "o‘quvchilarga vazifa",
+       "o‘quvchilarga xushxabar"
+      ],
+      "a": "o‘quvchilarga xushxabar",
+      "why": "[[müjde]] — xushxabar.",
+      "say": "Öğrencilere müjde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Yol pazartesi günü açıl___.]] (ochiladi, rasmiy)",
+      "opts": [
+       "acaktır",
+       "ecektir",
+       "acakmıştır",
+       "acakdır"
+      ],
+      "a": "acaktır",
+      "why": "a → -acaktır, k dan keyin t: [[Yol pazartesi günü açılacaktır.]]",
+      "sayA": "Yol pazartesi günü açılacaktır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bilet bitti.]] — rasmiy varianti:",
+      "opts": [
+       "Biletler tüketsin.",
+       "Biletler bitiyormuş.",
+       "Bilet kalmadı ya.",
+       "Biletler tükenmiştir."
+      ],
+      "a": "Biletler tükenmiştir.",
+      "why": "Rasmiy: [[Biletler tükenmiştir.]]",
+      "say": "Bilet bitti."
+     },
+     {
+      "t": "mcq",
+      "q": "«Hamma qoidalarga amal qilishi kerak» (rasmiy):",
+      "opts": [
+       "Herkes kurallara uymalıdır.",
+       "Herkes kurallara uymuştur.",
+       "Herkes kurallara uyacak mıdır?",
+       "Herkes kurallara uymaktadır."
+      ],
+      "a": "Herkes kurallara uymalıdır.",
+      "why": "Zarurat: -malıdır — [[Herkes kurallara uymalıdır.]]",
+      "sayA": "Herkes kurallara uymalıdır."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallif xabarga hali to‘liq kafolat bermayapti. Qaysi ibora mos?",
+      "opts": [
+       "kanıtlandığı gibi",
+       "kesinlikle",
+       "şüphesiz",
+       "iddiaya göre"
+      ],
+      "a": "iddiaya göre",
+      "why": "[[iddiaya göre]] — aytilishicha.",
+      "sayA": "iddiaya göre"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap rasmiy uslubda?",
+      "opts": [
+       "Hadi konsere gidelim!",
+       "Konser saat sekizde başlayacaktır.",
+       "Konser sekizde, kaçırma!",
+       "Konser sekizdeymiş ya."
+      ],
+      "a": "Konser saat sekizde başlayacaktır.",
+      "why": "-acaktır — rasmiy kelasi zamon."
+     },
+     {
+      "t": "gap",
+      "q": "Sonuçlar yarın ___ (e’lon qilinadi, rasmiy, açıklanmak)",
+      "a": "açıklanacaktır|aciklanacaktir",
+      "why": "[[Sonuçlar yarın açıklanacaktır.]]",
+      "sayA": "Sonuçlar yarın açıklanacaktır."
+     },
+     {
+      "t": "gap",
+      "q": "Tarih henüz kesinleş___ (aniq bo‘lmadi, rasmiy; qo‘shimchalarni yozing)",
+      "a": "memiştir|memistir",
+      "why": "[[Tarih henüz kesinleşmemiştir.]]",
+      "sayA": "Tarih henüz kesinleşmemiştir."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "çarpıcı",
+      "pos": "",
+      "uz": "hayratlanarli, kuchli ta’sirli",
+      "ex": "Yazının çarpıcı bir başlığı var. — Maqolaning ta’sirli sarlavhasi bor",
+      "pic": "💥"
+     },
+     {
+      "w": "başlık atmak",
+      "pos": "",
+      "uz": "sarlavha qo‘ymoq",
+      "ex": "Editör habere kısa bir başlık attı. — Muharrir xabarga qisqa sarlavha qo‘ydi",
+      "pic": "🔠"
+     },
+     {
+      "w": "tıklama tuzağı",
+      "pos": "",
+      "uz": "klikbeyt, aldamchi sarlavha",
+      "ex": "Bu başlık tam bir tıklama tuzağı. — Bu sarlavha haqiqiy klikbeyt",
+      "pic": "🪤"
+     },
+     {
+      "w": "abartılı",
+      "pos": "",
+      "uz": "bo‘rttirilgan, oshirib yuborilgan",
+      "ex": "Bu başlık biraz abartılı olmuş. — Bu sarlavha biroz bo‘rttirilgan",
+      "pic": "🎈"
+     },
+     {
+      "w": "özlü",
+      "pos": "",
+      "uz": "lo‘nda, mazmunli",
+      "ex": "Kısa ve özlü yazmak zordur. — Qisqa va lo‘nda yozish qiyin",
+      "pic": "✂️"
+     },
+     {
+      "w": "tekzip",
+      "pos": "",
+      "uz": "raddiya",
+      "ex": "Gazete ertesi gün tekzip yayımladı. — Gazeta ertasi kuni raddiya e’lon qildi",
+      "pic": "🚫"
+     },
+     {
+      "w": "kaynak göstermek",
+      "pos": "",
+      "uz": "manba ko‘rsatmoq",
+      "ex": "İyi gazeteci her zaman kaynak gösterir. — Yaxshi jurnalist doim manba ko‘rsatadi",
+      "pic": "✅"
+     },
+     {
+      "w": "tükenmek",
+      "pos": "",
+      "uz": "tugab qolmoq",
+      "ex": "Derginin bütün sayıları tükendi. — Jurnalning barcha sonlari tugadi",
+      "pic": "📦"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[kaynak göstermek]] — ma’nosi?",
+      "opts": [
+       "manba ko‘rsatmoq",
+       "tagiga chizmoq",
+       "ming",
+       "operatsiya"
+      ],
+      "a": "manba ko‘rsatmoq",
+      "why": "[[İyi gazeteci her zaman kaynak gösterir.]] — Yaxshi jurnalist doim manba ko‘rsatadi.",
+      "say": "kaynak göstermek"
+     },
+     {
+      "t": "mcq",
+      "q": "«bo‘rttirilgan, oshirib yuborilgan» turkchada qaysi?",
+      "opts": [
+       "abartılı",
+       "pasaport",
+       "rendelemek",
+       "lira"
+      ],
+      "a": "abartılı",
+      "why": "[[Bu başlık biraz abartılı olmuş.]] — Bu sarlavha biroz bo‘rttirilgan.",
+      "sayA": "abartılı"
+     },
+     {
+      "t": "mcq",
+      "q": "«lo‘nda, mazmunli» turkchada qaysi?",
+      "opts": [
+       "sanatçı",
+       "önümüzdeki",
+       "özlü",
+       "sürahi"
+      ],
+      "a": "özlü",
+      "why": "[[Kısa ve özlü yazmak zordur.]] — Qisqa va lo‘nda yozish qiyin.",
+      "sayA": "özlü"
+     },
+     {
+      "t": "mcq",
+      "q": "«raddiya» turkchada qaysi?",
+      "opts": [
+       "resim",
+       "fırın",
+       "tekzip",
+       "sarımsak"
+      ],
+      "a": "tekzip",
+      "why": "[[Gazete ertesi gün tekzip yayımladı.]] — Gazeta ertasi kuni raddiya e’lon qildi.",
+      "sayA": "tekzip"
+     },
+     {
+      "t": "mcq",
+      "q": "[[başlık atmak]] — ma’nosi?",
+      "opts": [
+       "hissa qo‘shmoq",
+       "me’mor, arxitektor",
+       "sarlavha qo‘ymoq",
+       "orbita"
+      ],
+      "a": "sarlavha qo‘ymoq",
+      "why": "[[Editör habere kısa bir başlık attı.]] — Muharrir xabarga qisqa sarlavha qo‘ydi.",
+      "say": "başlık atmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«sarlavha qo‘ymoq» turkchada qaysi?",
+      "opts": [
+       "duş almak",
+       "başlık atmak",
+       "diş",
+       "şık"
+      ],
+      "a": "başlık atmak",
+      "why": "[[Editör habere kısa bir başlık attı.]] — Muharrir xabarga qisqa sarlavha qo‘ydi.",
+      "sayA": "başlık atmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«hayratlanarli, kuchli ta’sirli» turkchada qaysi?",
+      "opts": [
+       "kule",
+       "yolcu",
+       "çarpıcı",
+       "piyasa"
+      ],
+      "a": "çarpıcı",
+      "why": "[[Yazının çarpıcı bir başlığı var.]] — Maqolaning ta’sirli sarlavhasi bor.",
+      "sayA": "çarpıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[çarpıcı]] — ma’nosi?",
+      "opts": [
+       "hayratlanarli, kuchli ta’sirli",
+       "asal",
+       "sayyora",
+       "jasorat"
+      ],
+      "a": "hayratlanarli, kuchli ta’sirli",
+      "why": "[[Yazının çarpıcı bir başlığı var.]] — Maqolaning ta’sirli sarlavhasi bor.",
+      "say": "çarpıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tükenmek]] — ma’nosi?",
+      "opts": [
+       "piknik, sayr (ovqat bilan)",
+       "vulqon",
+       "tugab qolmoq",
+       "mulk hujjati (kadastr)"
+      ],
+      "a": "tugab qolmoq",
+      "why": "[[Derginin bütün sayıları tükendi.]] — Jurnalning barcha sonlari tugadi.",
+      "say": "tükenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tekzip]] — ma’nosi?",
+      "opts": [
+       "tova",
+       "bolalik",
+       "raddiya",
+       "iste’dod, qobiliyat"
+      ],
+      "a": "raddiya",
+      "why": "[[Gazete ertesi gün tekzip yayımladı.]] — Gazeta ertasi kuni raddiya e’lon qildi.",
+      "say": "tekzip"
+     },
+     {
+      "t": "mcq",
+      "q": "«tugab qolmoq» turkchada qaysi?",
+      "opts": [
+       "çarşamba",
+       "fakülte",
+       "tükenmek",
+       "selam"
+      ],
+      "a": "tükenmek",
+      "why": "[[Derginin bütün sayıları tükendi.]] — Jurnalning barcha sonlari tugadi.",
+      "sayA": "tükenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hushtak",
+       "suhbatlashmoq",
+       "bo‘sh, vaqti bor",
+       "manba ko‘rsatmoq"
+      ],
+      "a": "manba ko‘rsatmoq",
+      "why": "[[kaynak göstermek]] — manba ko‘rsatmoq.",
+      "say": "kaynak göstermek"
+     },
+     {
+      "t": "mcq",
+      "q": "«klikbeyt, aldamchi sarlavha» turkchada qaysi?",
+      "opts": [
+       "sol",
+       "grip",
+       "tartmak",
+       "tıklama tuzağı"
+      ],
+      "a": "tıklama tuzağı",
+      "why": "[[Bu başlık tam bir tıklama tuzağı.]] — Bu sarlavha haqiqiy klikbeyt.",
+      "sayA": "tıklama tuzağı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "raddiya",
+       "sarmoya, investitsiya",
+       "limon",
+       "keyin"
+      ],
+      "a": "raddiya",
+      "why": "[[tekzip]] — raddiya.",
+      "say": "tekzip"
+     },
+     {
+      "t": "mcq",
+      "q": "[[özlü]] — ma’nosi?",
+      "opts": [
+       "lo‘nda, mazmunli",
+       "rahmat (tashakkur)",
+       "cho‘ntak puli",
+       "saxovatli, xayr-ehsonli"
+      ],
+      "a": "lo‘nda, mazmunli",
+      "why": "[[Kısa ve özlü yazmak zordur.]] — Qisqa va lo‘nda yozish qiyin.",
+      "say": "özlü"
+     },
+     {
+      "t": "mcq",
+      "q": "«manba ko‘rsatmoq» turkchada qaysi?",
+      "opts": [
+       "kaynak göstermek",
+       "vitrin",
+       "kulaklık",
+       "fıkra"
+      ],
+      "a": "kaynak göstermek",
+      "why": "[[İyi gazeteci her zaman kaynak gösterir.]] — Yaxshi jurnalist doim manba ko‘rsatadi.",
+      "sayA": "kaynak göstermek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "lo‘nda, mazmunli",
+       "poyga, musobaqa",
+       "sodiq",
+       "hayratlanarli, kuchli ta’sirli"
+      ],
+      "a": "lo‘nda, mazmunli",
+      "why": "[[özlü]] — lo‘nda, mazmunli.",
+      "say": "özlü"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tıklama tuzağı]] — ma’nosi?",
+      "opts": [
+       "nishonlamoq, tabriklamoq",
+       "klikbeyt, aldamchi sarlavha",
+       "skotch (quti uchun)",
+       "platforma"
+      ],
+      "a": "klikbeyt, aldamchi sarlavha",
+      "why": "[[Bu başlık tam bir tıklama tuzağı.]] — Bu sarlavha haqiqiy klikbeyt.",
+      "say": "tıklama tuzağı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[abartılı]] — ma’nosi?",
+      "opts": [
+       "vayrona, xaroba",
+       "lampochka",
+       "bo‘rttirilgan, oshirib yuborilgan",
+       "qariyalar uyi"
+      ],
+      "a": "bo‘rttirilgan, oshirib yuborilgan",
+      "why": "[[Bu başlık biraz abartılı olmuş.]] — Bu sarlavha biroz bo‘rttirilgan.",
+      "say": "abartılı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bo‘rttirilgan, oshirib yuborilgan",
+       "sigaret",
+       "rejalashtirmoq",
+       "jurnal"
+      ],
+      "a": "bo‘rttirilgan, oshirib yuborilgan",
+      "why": "[[abartılı]] — bo‘rttirilgan, oshirib yuborilgan.",
+      "say": "abartılı"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bir Başlığın Yolculuğu\nGenç editör Nodira, haber sitesindeki ilk gününde ekranında kısa bir metin buldu: «Hayvanat bahçesindeki yaşlı kaplumbağa Pamuk, yüz yaşına girmiştir.» Güzel, sakin bir haber. Şef, «Buna bir başlık at.» dedi.\nNodira önce şöyle yazdı: «Kaplumbağa Pamuk yüz yaşında.» Şef başını salladı: «Doğru ama çarpıcı değil.» İkinci deneme: «Yüz yıllık sır!» Şef gülümsedi: «Hangi sır? Okur sırrı arayacak, bulamayınca kızacak.» Üçüncü deneme ise tam bir tıklama tuzağıydı: «Doktorlar şaşkın: Bunu yapan herkes yüz yıl yaşıyor!»\nŞef, Nodira’yı yanına oturttu. «Bak,» dedi, «gazetecilikte üç soru vardır: Doğru mu? Önemli mi? Dürüst mü? Başlık kapıdır. Okur kapıyı açtığında, kapının söz verdiği odayı görmelidir. Abartmak kolaydır, güveni yeniden kazanmak ise yıllar sürer. Haberi doğrulamadan, başlığı özlü hâle getirmeden hiçbir şey yayımlanmamalıdır.»\nNodira biraz düşündü ve son başlığını yazdı: «Yüz yıldır acele etmiyor.» Altına da küçük harflerle ekledi: «Kaplumbağa Pamuk’un doğum günü cumartesi kutlanacaktır.»\nO başlık, ayın en çok okunan başlığı oldu. Cumartesi günü hayvanat bahçesinin biletleri öğleden önce tükendi. Pamuk ise pastasını yemek için hiç acele etmedi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Xabar nima haqida edi?",
+      "opts": [
+       "shifokorlar haqida",
+       "yo‘qolgan toshbaqa haqida",
+       "yuz yillik gazeta haqida",
+       "yuz yoshga kirgan toshbaqa haqida"
+      ],
+      "a": "yuz yoshga kirgan toshbaqa haqida",
+      "why": "[[yaşlı kaplumbağa Pamuk, yüz yaşına girmiştir]]",
+      "sayA": "yaşlı kaplumbağa Pamuk, yüz yaşına girmiştir"
+     },
+     {
+      "t": "mcq",
+      "q": "Uchinchi sarlavha nega yomon edi?",
+      "opts": [
+       "zerikarli edi",
+       "juda rasmiy edi",
+       "klikbeyt edi",
+       "juda qisqa edi"
+      ],
+      "a": "klikbeyt edi",
+      "why": "[[tam bir tıklama tuzağıydı]]",
+      "sayA": "tam bir tıklama tuzağıydı"
+     },
+     {
+      "t": "mcq",
+      "q": "Boshliq sarlavhani nimaga o‘xshatdi?",
+      "opts": [
+       "yo‘lga",
+       "eshikka",
+       "kitobga",
+       "derazaga"
+      ],
+      "a": "eshikka",
+      "why": "[[Başlık kapıdır.]]",
+      "sayA": "Başlık kapıdır."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodiraning oxirgi sarlavhasi qaysi?",
+      "opts": [
+       "«Yüz yıldır acele etmiyor.»",
+       "«Doktorlar şaşkın!»",
+       "«Pamuk kayboldu.»",
+       "«Yüz yıllık sır!»"
+      ],
+      "a": "«Yüz yıldır acele etmiyor.»",
+      "why": "[[Yüz yıldır acele etmiyor.]]",
+      "sayA": "Yüz yıldır acele etmiyor."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Tahririyatda bahs",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Şu başlığa bakar mısın, iddiaya göre şehirde yarın bütün sular kesilecekmiş.\nB: Bu haberi doğruladın mı, yoksa sadece internette mi gördün?\nA: Henüz doğrulamadım ama çok tıklanıyor, hemen yayımlayalım diyorum.\nB: Olmaz. Su idaresini ara, resmî açıklama ne diyor, önce onu öğren.\nA: Aradım… Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır, dediler.\nB: Gördün mü? Abartılı bir başlık atarsak öğleden sonra tekzip yayımlamak zorunda kalırız.\nA: Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.»\nB: Kısa, özlü ve doğru. İşte gazetecilik budur, tebrik ederim.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Henüz doğrulamadım ama çok tıklanıyor, hemen yayımlayalım diyorum.",
+       "Şu başlığa bakar mısın, iddiaya göre şehirde yarın bütün sular kesilecekmiş.",
+       "Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.»",
+       "Kısa, özlü ve doğru. İşte gazetecilik budur, tebrik ederim."
+      ],
+      "a": "Şu başlığa bakar mısın, iddiaya göre şehirde yarın bütün sular kesilecekmiş.",
+      "why": "[[Şu başlığa bakar mısın, iddiaya göre şehirde yarın bütün sular kesilecekmiş.]]",
+      "say": "Şu başlığa bakar mısın, iddiaya göre şehirde yarın bütün sular kesilecekmiş."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.»",
+       "Bu haberi doğruladın mı, yoksa sadece internette mi gördün?",
+       "Aradım… Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır, dediler.",
+       "Şu başlığa bakar mısın, iddiaya göre şehirde yarın bütün sular kesilecekmiş."
+      ],
+      "a": "Bu haberi doğruladın mı, yoksa sadece internette mi gördün?",
+      "why": "[[Bu haberi doğruladın mı, yoksa sadece internette mi gördün?]]",
+      "say": "Bu haberi doğruladın mı, yoksa sadece internette mi gördün?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Aradım… Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır, dediler.",
+       "Henüz doğrulamadım ama çok tıklanıyor, hemen yayımlayalım diyorum.",
+       "Gördün mü? Abartılı bir başlık atarsak öğleden sonra tekzip yayımlamak zorunda kalırız.",
+       "Kısa, özlü ve doğru. İşte gazetecilik budur, tebrik ederim."
+      ],
+      "a": "Henüz doğrulamadım ama çok tıklanıyor, hemen yayımlayalım diyorum.",
+      "why": "[[Henüz doğrulamadım ama çok tıklanıyor, hemen yayımlayalım diyorum.]]",
+      "say": "Henüz doğrulamadım ama çok tıklanıyor, hemen yayımlayalım diyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.»",
+       "Şu başlığa bakar mısın, iddiaya göre şehirde yarın bütün sular kesilecekmiş.",
+       "Henüz doğrulamadım ama çok tıklanıyor, hemen yayımlayalım diyorum.",
+       "Olmaz. Su idaresini ara, resmî açıklama ne diyor, önce onu öğren."
+      ],
+      "a": "Olmaz. Su idaresini ara, resmî açıklama ne diyor, önce onu öğren.",
+      "why": "[[Olmaz. Su idaresini ara, resmî açıklama ne diyor, önce onu öğren.]]",
+      "say": "Olmaz. Su idaresini ara, resmî açıklama ne diyor, önce onu öğren."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Aradım… Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır, dediler.",
+       "Gördün mü? Abartılı bir başlık atarsak öğleden sonra tekzip yayımlamak zorunda kalırız.",
+       "Bu haberi doğruladın mı, yoksa sadece internette mi gördün?",
+       "Şu başlığa bakar mısın, iddiaya göre şehirde yarın bütün sular kesilecekmiş."
+      ],
+      "a": "Aradım… Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır, dediler.",
+      "why": "[[Aradım… Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır, dediler.]]",
+      "say": "Aradım… Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır, dediler."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bu haberi doğruladın mı, yoksa sadece internette mi gördün?",
+       "Gördün mü? Abartılı bir başlık atarsak öğleden sonra tekzip yayımlamak zorunda kalırız.",
+       "Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.»",
+       "Henüz doğrulamadım ama çok tıklanıyor, hemen yayımlayalım diyorum."
+      ],
+      "a": "Gördün mü? Abartılı bir başlık atarsak öğleden sonra tekzip yayımlamak zorunda kalırız.",
+      "why": "[[Gördün mü? Abartılı bir başlık atarsak öğleden sonra tekzip yayımlamak zorunda kalırız.]]",
+      "say": "Gördün mü? Abartılı bir başlık atarsak öğleden sonra tekzip yayımlamak zorunda kalırız."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.»",
+       "Şu başlığa bakar mısın, iddiaya göre şehirde yarın bütün sular kesilecekmiş.",
+       "Gördün mü? Abartılı bir başlık atarsak öğleden sonra tekzip yayımlamak zorunda kalırız.",
+       "Olmaz. Su idaresini ara, resmî açıklama ne diyor, önce onu öğren."
+      ],
+      "a": "Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.»",
+      "why": "[[Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.»]]",
+      "say": "Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.»"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Henüz doğrulamadım ama çok tıklanıyor, hemen yayımlayalım diyorum.",
+       "Olmaz. Su idaresini ara, resmî açıklama ne diyor, önce onu öğren.",
+       "Aradım… Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır, dediler.",
+       "Kısa, özlü ve doğru. İşte gazetecilik budur, tebrik ederim."
+      ],
+      "a": "Kısa, özlü ve doğru. İşte gazetecilik budur, tebrik ederim.",
+      "why": "[[Kısa, özlü ve doğru. İşte gazetecilik budur, tebrik ederim.]]",
+      "say": "Kısa, özlü ve doğru. İşte gazetecilik budur, tebrik ederim."
+     },
+     {
+      "t": "mcq",
+      "q": "B nimani so‘radi?",
+      "opts": [
+       "xabar tekshirilganmi",
+       "xabarni kim yozgan",
+       "sarlavha necha so‘z",
+       "suv qachon keladi"
+      ],
+      "a": "xabar tekshirilganmi",
+      "why": "[[Bu haberi doğruladın mı]]",
+      "say": "Bu haberi doğruladın mı, yoksa sadece internette mi gördün?"
+     },
+     {
+      "t": "mcq",
+      "q": "Aslida nima bo‘ladi?",
+      "opts": [
+       "uch kun suv bo‘lmaydi",
+       "hech narsa bo‘lmaydi",
+       "butun shaharda suv bo‘lmaydi",
+       "ikki ko‘chada uch soat suv bo‘lmaydi"
+      ],
+      "a": "ikki ko‘chada uch soat suv bo‘lmaydi",
+      "why": "[[Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır]]",
+      "say": "Aradım… Yarın yalnızca iki sokakta, üç saatlik bir kesinti yapılacaktır, dediler."
+     },
+     {
+      "t": "mcq",
+      "q": "Yakuniy sarlavha qanday baholandi?",
+      "opts": [
+       "qisqa, lo‘nda va to‘g‘ri",
+       "juda uzun",
+       "zerikarli",
+       "bo‘rttirilgan"
+      ],
+      "a": "qisqa, lo‘nda va to‘g‘ri",
+      "why": "[[Kısa, özlü ve doğru.]]",
+      "say": "Haklısın. O zaman başlık şöyle olsun: «Yarın iki sokakta su kesintisi.». Kısa, özlü ve doğru. İşte gazetecilik budur, tebrik ederim."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bir voqeani oldin do‘stingizga aytgandek (2–3 gap), keyin gazetada yozilgandek (sarlavha va 6+ gap) yozing (80+ so‘z).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Elif, duydun mu? Bizim sokaktaki parkı yenilemişler, harika olmuş! Cumartesi gel, birlikte gidelim. Gazete haberi: «Mahalleye yeşil müjde». Çınar Mahallesi’nde bulunan eski park, dört ay süren çalışmaların ardından yeniden açılmıştır. Parkta iki çocuk oyun alanı, bir basketbol sahası ve yürüyüş yolu yer almaktadır. Edinilen bilgilere göre parka iki yüz ağaç dikilmiştir. Yaşlılara yönelik spor aletleri de mevcuttur. Parkın açılış töreni cumartesi günü saat on birde yapılacaktır. Törende çocuk tiyatrosu sahne alacaktır. Yetkililere göre park akşam ona kadar açık kalacak ve temizliği gönüllüler tarafından yapılacaktır. Herkes parkın kurallarına uymalıdır.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 259,
+  "title": "37-hafta takrori: matbuot tili",
+  "focus": "-mektedir, -miştir va rasmiy uslubni birga ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 37-hafta takrori: matbuot tili",
+    "min": 12,
+    "explain": "**Rasmiy zamonlar jadvali:**\nhozir: [[gelmektedir]], [[yapmaktadır]] · inkor: [[gelmemektedir]] · savol: [[gelmekte midir?]]\no‘tgan: [[gelmiştir]], [[yapılmıştır]] · inkor: [[yapılmamıştır]] · savol: [[yapılmış mıdır?]]\nkelasi: [[gelecektir]], [[yapılacaktır]] · zarurat: [[gelmelidir]], [[yapılmalıdır]]\n1-shaxs: [[çalışmaktayım]], [[çalışmaktayız]]; [[almış bulunmaktayız]]\n\n**Bor / yo‘q:** [[bulunmaktadır]], [[yer almaktadır]], [[mevcuttur]] · [[bulunmamaktadır]], [[mevcut değildir]]\n**Bajaruvchi:** [[uzmanlar tarafından]], [[uzmanlarca]], [[bizim tarafımızdan]]\n**Bog‘lovchilar:** [[proje kapsamında]], [[yardım amacıyla]], [[sis nedeniyle]], [[sınava ilişkin]], [[gençlere yönelik]], [[kurallar uyarınca]], [[bugün itibarıyla]], [[törenin ardından]], [[yağmurun başlaması üzerine]]\n\n**Ikki ma’noli -miştir:** gazetada — aniq ([[Sergi açılmıştır.]]), suhbatda — taxmin ([[Şimdiye kadar gelmiştir.]] — Hozirgacha kelgandir).\n\n**Sarlavha:** [[Trafiğe yeni çözüm]], [[Öğrencilere müjde]]\n**Ishonch darajasi:** [[iddiaya göre]], [[edinilen bilgilere göre]], [[yetkililere göre]]\n\n⚠️ **Aldamchilar:** [[söz konusu]] — mazkur, [[yetkili]] — mas’ul, [[gerekçe]] — asos, [[müjde]] — xushxabar, [[özlü]] — lo‘nda, [[abone]] — obunachi, [[müdahale]] — chora ko‘rish.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Sergide eski haritalar yer al___.]] (hozir, rasmiy)",
+      "opts": [
+       "makdadır",
+       "maktayım",
+       "mektedir",
+       "maktadır"
+      ],
+      "a": "maktadır",
+      "why": "a → [[yer almaktadır]].",
+      "sayA": "Sergide eski haritalar yer almaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Törene bakanlık temsilcileri de katıl___.]] (qatnashdi, rasmiy)",
+      "opts": [
+       "mıştır",
+       "muştur",
+       "miştir",
+       "mışdır"
+      ],
+      "a": "mıştır",
+      "why": "ı → [[katılmıştır]].",
+      "sayA": "Törene bakanlık temsilcileri de katılmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Fırtına ___ feribot seferleri durdurulmuştur.]]",
+      "opts": [
+       "tarafından",
+       "kapsamında",
+       "nedeniyle",
+       "amacıyla"
+      ],
+      "a": "nedeniyle",
+      "why": "Sabab: [[Fırtına nedeniyle feribot seferleri durdurulmuştur.]]",
+      "sayA": "Fırtına nedeniyle feribot seferleri durdurulmuştur."
+     },
+     {
+      "t": "mcq",
+      "q": "«Loyiha muhandislar tomonidan tayyorlandi»:",
+      "opts": [
+       "Proje mühendisler tarafından hazırlanmıştır.",
+       "Proje mühendislere hazırlanmıştır.",
+       "Proje mühendislerden hazırlamıştır.",
+       "Projeyi mühendisler tarafından hazırlamıştır."
+      ],
+      "a": "Proje mühendisler tarafından hazırlanmıştır.",
+      "why": "Majhul + [[tarafından]].",
+      "sayA": "tarafından"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Saat on oldu, çocuklar çoktan uyumuştur.]] — suhbatda ma’nosi?",
+      "opts": [
+       "Bolalar uxlamoqda (rasmiy).",
+       "Bolalar uxlamaydi.",
+       "Bolalar uxlashsin.",
+       "Bolalar allaqachon uxlagandir."
+      ],
+      "a": "Bolalar allaqachon uxlagandir.",
+      "why": "Suhbatda -miştir — taxmin.",
+      "say": "Saat on oldu, çocuklar çoktan uyumuştur."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda uslub aralashib ketgan?",
+      "opts": [
+       "Toplantı onda başladı, gelsene.",
+       "Toplantının saati değiştirilmiştir.",
+       "Ya kanka, toplantı saat onda başlamıştır.",
+       "Toplantı saat onda başlamıştır."
+      ],
+      "a": "Ya kanka, toplantı saat onda başlamıştır.",
+      "why": "Ko‘cha so‘zi va -mıştır birga kelmaydi."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Başvurular 10 Mayıs ___ sona erecektir.]]",
+      "opts": [
+       "yönelik",
+       "itibarıyla",
+       "amacıyla",
+       "uyarınca"
+      ],
+      "a": "itibarıyla",
+      "why": "Sana bilan [[itibarıyla]]: [[10 Mayıs itibarıyla]].",
+      "sayA": "Başvurular 10 Mayıs itibarıyla sona erecektir."
+     },
+     {
+      "t": "gap",
+      "q": "Otelde otopark ___ (mavjud, rasmiy, bulunmak)",
+      "a": "bulunmaktadır|bulunmaktadir",
+      "why": "[[Otelde otopark bulunmaktadır.]]",
+      "sayA": "Otelde otopark bulunmaktadır."
+     },
+     {
+      "t": "gap",
+      "q": "Karar henüz ___ (e’lon qilinmadi, rasmiy, açıklanmak)",
+      "a": "açıklanmamıştır|aciklanmamistir",
+      "why": "[[Karar henüz açıklanmamıştır.]]",
+      "sayA": "Karar henüz açıklanmamıştır."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "abartılı",
+      "pos": "",
+      "uz": "bo‘rttirilgan, oshirib yuborilgan",
+      "ex": "Bu başlık biraz abartılı olmuş. — Bu sarlavha biroz bo‘rttirilgan",
+      "pic": "🎈"
+     },
+     {
+      "w": "yer almak",
+      "pos": "",
+      "uz": "joy olmoq, qatnashmoq",
+      "ex": "Röportaj ikinci sayfada yer almaktadır. — Suhbat ikkinchi sahifada joy olgan",
+      "pic": "📄"
+     },
+     {
+      "w": "başyazı",
+      "pos": "",
+      "uz": "bosh maqola",
+      "ex": "Bugünkü başyazı eğitimi anlatıyor. — Bugungi bosh maqola ta’lim haqida",
+      "pic": "📰"
+     },
+     {
+      "w": "açılış töreni",
+      "pos": "",
+      "uz": "ochilish marosimi",
+      "ex": "Açılış töreni meydanda yapılmıştır. — Ochilish marosimi maydonda o‘tkazildi",
+      "pic": "🎀"
+     },
+     {
+      "w": "tükenmek",
+      "pos": "",
+      "uz": "tugab qolmoq",
+      "ex": "Derginin bütün sayıları tükendi. — Jurnalning barcha sonlari tugadi",
+      "pic": "📦"
+     },
+     {
+      "w": "ihale",
+      "pos": "",
+      "uz": "tender, kim oshdi savdosi",
+      "ex": "İhaleyi yerli bir şirket kazandı. — Tenderni mahalliy shirkat yutdi",
+      "pic": "📑"
+     },
+     {
+      "w": "sona ermek",
+      "pos": "",
+      "uz": "tugamoq, yakunlanmoq",
+      "ex": "Festival dün gece sona ermiştir. — Festival kecha tunda yakunlandi",
+      "pic": "🏁"
+     },
+     {
+      "w": "nitelikli",
+      "pos": "",
+      "uz": "sifatli, malakali",
+      "ex": "Nitelikli haber her zaman değerlidir. — Sifatli xabar har doim qadrli",
+      "pic": "🏅"
+     },
+     {
+      "w": "sergilemek",
+      "pos": "",
+      "uz": "namoyish etmoq, ko‘rgazmaga qo‘ymoq",
+      "ex": "Sanatçılar eserlerini burada sergilemektedir. — San’atkorlar asarlarini shu yerda namoyish etmoqda",
+      "pic": "🖼️"
+     },
+     {
+      "w": "görevlendirmek",
+      "pos": "",
+      "uz": "vazifa topshirmoq, tayinlamoq",
+      "ex": "Müdür üç uzman görevlendirdi. — Direktor uch mutaxassisni tayinladi",
+      "pic": "🫡"
+     },
+     {
+      "w": "kapsam",
+      "pos": "",
+      "uz": "qamrov, doira",
+      "ex": "Projenin kapsamı oldukça geniştir. — Loyihaning qamrovi ancha keng",
+      "pic": "🧭"
+     },
+     {
+      "w": "söz konusu",
+      "pos": "",
+      "uz": "mazkur, gap ketayotgan",
+      "ex": "Söz konusu yazı dün yayımlandı. — Mazkur maqola kecha e’lon qilindi",
+      "pic": "👉"
+     },
+     {
+      "w": "hizmete girmek",
+      "pos": "",
+      "uz": "ishga tushmoq, xizmat ko‘rsata boshlamoq",
+      "ex": "Yeni metro hattı hizmete girmiştir. — Yangi metro yo‘nalishi ishga tushdi",
+      "pic": "🚇"
+     },
+     {
+      "w": "köşe yazarı",
+      "pos": "",
+      "uz": "gazeta sharhlovchisi, kolumnist",
+      "ex": "Bu köşe yazarı mizahı seviyor. — Bu sharhlovchi hazilni yaxshi ko‘radi",
+      "pic": "✍️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[kapsam]] — ma’nosi?",
+      "opts": [
+       "qamrov, doira",
+       "ozmoq",
+       "porsiya",
+       "jurnalist"
+      ],
+      "a": "qamrov, doira",
+      "why": "[[Projenin kapsamı oldukça geniştir.]] — Loyihaning qamrovi ancha keng.",
+      "say": "kapsam"
+     },
+     {
+      "t": "mcq",
+      "q": "«ishga tushmoq, xizmat ko‘rsata boshlamoq» turkchada qaysi?",
+      "opts": [
+       "yoğun",
+       "yer çekimi",
+       "oyuncu",
+       "hizmete girmek"
+      ],
+      "a": "hizmete girmek",
+      "why": "[[Yeni metro hattı hizmete girmiştir.]] — Yangi metro yo‘nalishi ishga tushdi.",
+      "sayA": "hizmete girmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[açılış töreni]] — ma’nosi?",
+      "opts": [
+       "ochilish marosimi",
+       "(imtihonda) ko‘chirmoq",
+       "kuchli",
+       "endi, ortiq"
+      ],
+      "a": "ochilish marosimi",
+      "why": "[[Açılış töreni meydanda yapılmıştır.]] — Ochilish marosimi maydonda o‘tkazildi.",
+      "say": "açılış töreni"
+     },
+     {
+      "t": "mcq",
+      "q": "«vazifa topshirmoq, tayinlamoq» turkchada qaysi?",
+      "opts": [
+       "görevlendirmek",
+       "dokunmak",
+       "boyamak",
+       "salata"
+      ],
+      "a": "görevlendirmek",
+      "why": "[[Müdür üç uzman görevlendirdi.]] — Direktor uch mutaxassisni tayinladi.",
+      "sayA": "görevlendirmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nitelikli]] — ma’nosi?",
+      "opts": [
+       "nasihat, maslahat",
+       "sifatli, malakali",
+       "ozmoq",
+       "tirmashib chiqmoq"
+      ],
+      "a": "sifatli, malakali",
+      "why": "[[Nitelikli haber her zaman değerlidir.]] — Sifatli xabar har doim qadrli.",
+      "say": "nitelikli"
+     },
+     {
+      "t": "mcq",
+      "q": "[[abartılı]] — ma’nosi?",
+      "opts": [
+       "xaridor, mijoz",
+       "gavjum, odam ko‘p",
+       "ko‘ngilli",
+       "bo‘rttirilgan, oshirib yuborilgan"
+      ],
+      "a": "bo‘rttirilgan, oshirib yuborilgan",
+      "why": "[[Bu başlık biraz abartılı olmuş.]] — Bu sarlavha biroz bo‘rttirilgan.",
+      "say": "abartılı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yer almak]] — ma’nosi?",
+      "opts": [
+       "egizak",
+       "joy olmoq, qatnashmoq",
+       "yetkazib berish",
+       "porsiya"
+      ],
+      "a": "joy olmoq, qatnashmoq",
+      "why": "[[Röportaj ikinci sayfada yer almaktadır.]] — Suhbat ikkinchi sahifada joy olgan.",
+      "say": "yer almak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "universitet",
+       "bojxona",
+       "qalin",
+       "gazeta sharhlovchisi, kolumnist"
+      ],
+      "a": "gazeta sharhlovchisi, kolumnist",
+      "why": "[[köşe yazarı]] — gazeta sharhlovchisi, kolumnist.",
+      "say": "köşe yazarı"
+     },
+     {
+      "t": "mcq",
+      "q": "«qamrov, doira» turkchada qaysi?",
+      "opts": [
+       "kapsam",
+       "kurabiye",
+       "çekmece",
+       "dönüş"
+      ],
+      "a": "kapsam",
+      "why": "[[Projenin kapsamı oldukça geniştir.]] — Loyihaning qamrovi ancha keng.",
+      "sayA": "kapsam"
+     },
+     {
+      "t": "mcq",
+      "q": "«tugab qolmoq» turkchada qaysi?",
+      "opts": [
+       "yüz",
+       "barınak",
+       "çevrim içi",
+       "tükenmek"
+      ],
+      "a": "tükenmek",
+      "why": "[[Derginin bütün sayıları tükendi.]] — Jurnalning barcha sonlari tugadi.",
+      "sayA": "tükenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«tender, kim oshdi savdosi» turkchada qaysi?",
+      "opts": [
+       "sanmak",
+       "ihale",
+       "seçenek",
+       "gülümsemek"
+      ],
+      "a": "ihale",
+      "why": "[[İhaleyi yerli bir şirket kazandı.]] — Tenderni mahalliy shirkat yutdi.",
+      "sayA": "ihale"
+     },
+     {
+      "t": "mcq",
+      "q": "«bo‘rttirilgan, oshirib yuborilgan» turkchada qaysi?",
+      "opts": [
+       "gayretli",
+       "saygısız",
+       "abartılı",
+       "kurabiye"
+      ],
+      "a": "abartılı",
+      "why": "[[Bu başlık biraz abartılı olmuş.]] — Bu sarlavha biroz bo‘rttirilgan.",
+      "sayA": "abartılı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[görevlendirmek]] — ma’nosi?",
+      "opts": [
+       "ogohlantirish",
+       "kabina, kiyib ko‘rish xonasi",
+       "muxbir",
+       "vazifa topshirmoq, tayinlamoq"
+      ],
+      "a": "vazifa topshirmoq, tayinlamoq",
+      "why": "[[Müdür üç uzman görevlendirdi.]] — Direktor uch mutaxassisni tayinladi.",
+      "say": "görevlendirmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[köşe yazarı]] — ma’nosi?",
+      "opts": [
+       "chumoli",
+       "kompaniya, shirkat",
+       "gazeta sharhlovchisi, kolumnist",
+       "ta’m didi, ta’b"
+      ],
+      "a": "gazeta sharhlovchisi, kolumnist",
+      "why": "[[Bu köşe yazarı mizahı seviyor.]] — Bu sharhlovchi hazilni yaxshi ko‘radi.",
+      "say": "köşe yazarı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hizmete girmek]] — ma’nosi?",
+      "opts": [
+       "qush",
+       "kechikish",
+       "tikmoq; (ko‘chat) ekmoq",
+       "ishga tushmoq, xizmat ko‘rsata boshlamoq"
+      ],
+      "a": "ishga tushmoq, xizmat ko‘rsata boshlamoq",
+      "why": "[[Yeni metro hattı hizmete girmiştir.]] — Yangi metro yo‘nalishi ishga tushdi.",
+      "say": "hizmete girmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«bosh maqola» turkchada qaysi?",
+      "opts": [
+       "tarih",
+       "katkı sağlamak",
+       "başyazı",
+       "stant"
+      ],
+      "a": "başyazı",
+      "why": "[[Bugünkü başyazı eğitimi anlatıyor.]] — Bugungi bosh maqola ta’lim haqida.",
+      "sayA": "başyazı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[başyazı]] — ma’nosi?",
+      "opts": [
+       "ho‘l, nam",
+       "sabzi",
+       "bahona, uzr",
+       "bosh maqola"
+      ],
+      "a": "bosh maqola",
+      "why": "[[Bugünkü başyazı eğitimi anlatıyor.]] — Bugungi bosh maqola ta’lim haqida.",
+      "say": "başyazı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "fabrika, zavod",
+       "ishonmoq, tayanmoq",
+       "tinch, xotirjam",
+       "tender, kim oshdi savdosi"
+      ],
+      "a": "tender, kim oshdi savdosi",
+      "why": "[[ihale]] — tender, kim oshdi savdosi.",
+      "say": "ihale"
+     },
+     {
+      "t": "mcq",
+      "q": "«sifatli, malakali» turkchada qaysi?",
+      "opts": [
+       "belge",
+       "nitelikli",
+       "okur kitlesi",
+       "tomurcuk"
+      ],
+      "a": "nitelikli",
+      "why": "[[Nitelikli haber her zaman değerlidir.]] — Sifatli xabar har doim qadrli.",
+      "sayA": "nitelikli"
+     },
+     {
+      "t": "mcq",
+      "q": "«tugamoq, yakunlanmoq» turkchada qaysi?",
+      "opts": [
+       "yaş",
+       "hizmet",
+       "sona ermek",
+       "özet"
+      ],
+      "a": "sona ermek",
+      "why": "[[Festival dün gece sona ermiştir.]] — Festival kecha tunda yakunlandi.",
+      "sayA": "sona ermek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sona ermek]] — ma’nosi?",
+      "opts": [
+       "sportchi",
+       "o‘xshamoq",
+       "o‘quvchilar ommasi",
+       "tugamoq, yakunlanmoq"
+      ],
+      "a": "tugamoq, yakunlanmoq",
+      "why": "[[Festival dün gece sona ermiştir.]] — Festival kecha tunda yakunlandi.",
+      "say": "sona ermek"
+     },
+     {
+      "t": "mcq",
+      "q": "«mazkur, gap ketayotgan» turkchada qaysi?",
+      "opts": [
+       "banyo",
+       "birazdan",
+       "açılış töreni",
+       "söz konusu"
+      ],
+      "a": "söz konusu",
+      "why": "[[Söz konusu yazı dün yayımlandı.]] — Mazkur maqola kecha e’lon qilindi.",
+      "sayA": "söz konusu"
+     },
+     {
+      "t": "mcq",
+      "q": "«gazeta sharhlovchisi, kolumnist» turkchada qaysi?",
+      "opts": [
+       "dinlenmek",
+       "benzemek",
+       "meslektaş",
+       "köşe yazarı"
+      ],
+      "a": "köşe yazarı",
+      "why": "[[Bu köşe yazarı mizahı seviyor.]] — Bu sharhlovchi hazilni yaxshi ko‘radi.",
+      "sayA": "köşe yazarı"
+     },
+     {
+      "t": "mcq",
+      "q": "«ochilish marosimi» turkchada qaysi?",
+      "opts": [
+       "açılış töreni",
+       "tıp",
+       "yarımada",
+       "eldiven"
+      ],
+      "a": "açılış töreni",
+      "why": "[[Açılış töreni meydanda yapılmıştır.]] — Ochilish marosimi maydonda o‘tkazildi.",
+      "sayA": "açılış töreni"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qariyalar uyi",
+       "endi, ortiq",
+       "ochilish marosimi",
+       "natija"
+      ],
+      "a": "ochilish marosimi",
+      "why": "[[açılış töreni]] — ochilish marosimi.",
+      "say": "açılış töreni"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sergilemek]] — ma’nosi?",
+      "opts": [
+       "o‘quvchi, talaba",
+       "namoyish etmoq, ko‘rgazmaga qo‘ymoq",
+       "yanvar",
+       "uyqu"
+      ],
+      "a": "namoyish etmoq, ko‘rgazmaga qo‘ymoq",
+      "why": "[[Sanatçılar eserlerini burada sergilemektedir.]] — San’atkorlar asarlarini shu yerda namoyish etmoqda.",
+      "say": "sergilemek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tushmoq",
+       "sifatli, malakali",
+       "yil",
+       "chet el valyutasi"
+      ],
+      "a": "sifatli, malakali",
+      "why": "[[nitelikli]] — sifatli, malakali.",
+      "say": "nitelikli"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ihale]] — ma’nosi?",
+      "opts": [
+       "tender, kim oshdi savdosi",
+       "kelin",
+       "qayiq",
+       "xato"
+      ],
+      "a": "tender, kim oshdi savdosi",
+      "why": "[[İhaleyi yerli bir şirket kazandı.]] — Tenderni mahalliy shirkat yutdi.",
+      "say": "ihale"
+     },
+     {
+      "t": "mcq",
+      "q": "«joy olmoq, qatnashmoq» turkchada qaysi?",
+      "opts": [
+       "cumartesi",
+       "sabahleyin",
+       "dosya",
+       "yer almak"
+      ],
+      "a": "yer almak",
+      "why": "[[Röportaj ikinci sayfada yer almaktadır.]] — Suhbat ikkinchi sahifada joy olgan.",
+      "sayA": "yer almak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tükenmek]] — ma’nosi?",
+      "opts": [
+       "kafolat",
+       "darvozabon",
+       "o‘g‘ri",
+       "tugab qolmoq"
+      ],
+      "a": "tugab qolmoq",
+      "why": "[[Derginin bütün sayıları tükendi.]] — Jurnalning barcha sonlari tugadi.",
+      "say": "tükenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«namoyish etmoq, ko‘rgazmaga qo‘ymoq» turkchada qaysi?",
+      "opts": [
+       "sergilemek",
+       "maalesef",
+       "ayı",
+       "yirmi"
+      ],
+      "a": "sergilemek",
+      "why": "[[Sanatçılar eserlerini burada sergilemektedir.]] — San’atkorlar asarlarini shu yerda namoyish etmoqda.",
+      "sayA": "sergilemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[söz konusu]] — ma’nosi?",
+      "opts": [
+       "jo‘mrak, kran",
+       "yarim",
+       "mazkur, gap ketayotgan",
+       "iltimos qilmoq"
+      ],
+      "a": "mazkur, gap ketayotgan",
+      "why": "[[Söz konusu yazı dün yayımlandı.]] — Mazkur maqola kecha e’lon qilindi.",
+      "say": "söz konusu"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Kaybolan Heykelin Sırrı Çözüldü\nLiman Meydanı’nda bulunan ünlü «Balıkçı» heykeli, geçen pazartesi gecesi ortadan kaybolmuştur. Seksen kiloluk bronz heykelin yokluğu, sabah erken saatlerde temizlik görevlileri tarafından fark edilmiştir. Olay yerinde yalnızca bir çift eski çizme ve üç taze balık bulunmuştur.\nHaberin yayılması üzerine meydan kısa sürede kalabalıklaşmıştır. Sosyal medyada çarpıcı başlıklar atılmış, iddiaya göre heykelin yurt dışına kaçırıldığı bile yazılmıştır. Yetkililer ise kesin bilgi olmadan açıklama yapmamıştır. Olayla ilgili soruşturma başlatılmış, iki uzman görevlendirilmiştir.\nSır, üç gün sonra çözülmüştür. Heykelin, onu altmış yıl önce yapan sanatçının torunu tarafından atölyeye götürüldüğü anlaşılmıştır. Torun Deniz Bey, belediyeye bir ay önce dilekçe vermiş, heykelin çatlayan kolunu ücretsiz onarmak istemiştir. Dilekçe kabul edilmiş, ancak ilgili kâğıt yanlış bir dosyaya konulmuştur. Kısacası ortada bir hırsızlık değil, bir unutkanlık bulunmaktadır.\nPeki ya çizmeler ve balıklar? Deniz Bey’in açıklaması herkesi güldürmüştür: «Meydanı boş bırakmak istemedim. Balıkçı yoksa hiç olmazsa balıkları kalsın, dedim.» Üç balığın akıbeti bilinmemektedir, ancak meydandaki kedilerin oldukça mutlu olduğu gözlemlenmiştir.\nOnarım çalışmaları sürmektedir. Heykel, cumartesi günü düzenlenecek bir törenle yerine yerleştirilecektir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Haykal yo‘qolganini kim payqagan?",
+      "opts": [
+       "politsiya",
+       "tozalash xodimlari",
+       "san’atkor",
+       "baliqchilar"
+      ],
+      "a": "tozalash xodimlari",
+      "why": "[[temizlik görevlileri tarafından fark edilmiştir]]",
+      "sayA": "temizlik görevlileri tarafından fark edilmiştir"
+     },
+     {
+      "t": "mcq",
+      "q": "Haykalni kim olib ketgan edi?",
+      "opts": [
+       "chet elliklar",
+       "san’atkorning nabirasi",
+       "o‘g‘rilar",
+       "ekspertlar"
+      ],
+      "a": "san’atkorning nabirasi",
+      "why": "[[onu altmış yıl önce yapan sanatçının torunu tarafından]]",
+      "sayA": "onu altmış yıl önce yapan sanatçının torunu tarafından"
+     },
+     {
+      "t": "mcq",
+      "q": "Anglashilmovchilik nega yuz berdi?",
+      "opts": [
+       "ariza berilmagan",
+       "Deniz adashgan",
+       "hokimiyat rad etgan",
+       "qog‘oz noto‘g‘ri papkaga qo‘yilgan"
+      ],
+      "a": "qog‘oz noto‘g‘ri papkaga qo‘yilgan",
+      "why": "[[ilgili kâğıt yanlış bir dosyaya konulmuştur]]",
+      "sayA": "ilgili kâğıt yanlış bir dosyaya konulmuştur"
+     },
+     {
+      "t": "mcq",
+      "q": "Baliqlarga nima bo‘lgani haqida nima deyilgan?",
+      "opts": [
+       "dengizga qaytarilgan",
+       "sotilgan",
+       "noma’lum, ammo mushuklar xursand",
+       "muzeyda turibdi"
+      ],
+      "a": "noma’lum, ammo mushuklar xursand",
+      "why": "[[meydandaki kedilerin oldukça mutlu olduğu gözlemlenmiştir]]",
+      "sayA": "meydandaki kedilerin oldukça mutlu olduğu gözlemlenmiştir"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Kechki yangiliklar",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda.\nB: Evet, meydandayım. Onarılan heykel biraz önce düzenlenen törenle yerine yerleştirilmiştir.\nA: Törene ilgi nasıl, meydanda kaç kişi bulunuyor?\nB: Yetkililere göre bine yakın kişi katılmıştır, hâlâ gelenler var, müzik grubu çalmaktadır.\nA: Heykelde bir değişiklik var mı, onarım sırasında neler yapılmıştır?\nB: Çatlayan kol onarılmış, heykelin altına da sanatçının torunu tarafından küçük bir kedi eklenmiştir.\nA: Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir.\nB: Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır.\nA: Güzel bir son olmuş. Teşekkürler Selin, şimdi hava durumuna geçiyoruz.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Heykelde bir değişiklik var mı, onarım sırasında neler yapılmıştır?",
+       "Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır.",
+       "Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir.",
+       "İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda."
+      ],
+      "a": "İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda.",
+      "why": "[[İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda.]]",
+      "say": "İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Heykelde bir değişiklik var mı, onarım sırasında neler yapılmıştır?",
+       "Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir.",
+       "Evet, meydandayım. Onarılan heykel biraz önce düzenlenen törenle yerine yerleştirilmiştir.",
+       "Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır."
+      ],
+      "a": "Evet, meydandayım. Onarılan heykel biraz önce düzenlenen törenle yerine yerleştirilmiştir.",
+      "why": "[[Evet, meydandayım. Onarılan heykel biraz önce düzenlenen törenle yerine yerleştirilmiştir.]]",
+      "say": "Evet, meydandayım. Onarılan heykel biraz önce düzenlenen törenle yerine yerleştirilmiştir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, meydandayım. Onarılan heykel biraz önce düzenlenen törenle yerine yerleştirilmiştir.",
+       "Törene ilgi nasıl, meydanda kaç kişi bulunuyor?",
+       "Çatlayan kol onarılmış, heykelin altına da sanatçının torunu tarafından küçük bir kedi eklenmiştir.",
+       "Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır."
+      ],
+      "a": "Törene ilgi nasıl, meydanda kaç kişi bulunuyor?",
+      "why": "[[Törene ilgi nasıl, meydanda kaç kişi bulunuyor?]]",
+      "say": "Törene ilgi nasıl, meydanda kaç kişi bulunuyor?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır.",
+       "Törene ilgi nasıl, meydanda kaç kişi bulunuyor?",
+       "Yetkililere göre bine yakın kişi katılmıştır, hâlâ gelenler var, müzik grubu çalmaktadır.",
+       "İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda."
+      ],
+      "a": "Yetkililere göre bine yakın kişi katılmıştır, hâlâ gelenler var, müzik grubu çalmaktadır.",
+      "why": "[[Yetkililere göre bine yakın kişi katılmıştır, hâlâ gelenler var, müzik grubu çalmaktadır.]]",
+      "say": "Yetkililere göre bine yakın kişi katılmıştır, hâlâ gelenler var, müzik grubu çalmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Güzel bir son olmuş. Teşekkürler Selin, şimdi hava durumuna geçiyoruz.",
+       "İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda.",
+       "Heykelde bir değişiklik var mı, onarım sırasında neler yapılmıştır?",
+       "Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir."
+      ],
+      "a": "Heykelde bir değişiklik var mı, onarım sırasında neler yapılmıştır?",
+      "why": "[[Heykelde bir değişiklik var mı, onarım sırasında neler yapılmıştır?]]",
+      "say": "Heykelde bir değişiklik var mı, onarım sırasında neler yapılmıştır?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, meydandayım. Onarılan heykel biraz önce düzenlenen törenle yerine yerleştirilmiştir.",
+       "İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda.",
+       "Heykelde bir değişiklik var mı, onarım sırasında neler yapılmıştır?",
+       "Çatlayan kol onarılmış, heykelin altına da sanatçının torunu tarafından küçük bir kedi eklenmiştir."
+      ],
+      "a": "Çatlayan kol onarılmış, heykelin altına da sanatçının torunu tarafından küçük bir kedi eklenmiştir.",
+      "why": "[[Çatlayan kol onarılmış, heykelin altına da sanatçının torunu tarafından küçük bir kedi eklenmiştir.]]",
+      "say": "Çatlayan kol onarılmış, heykelin altına da sanatçının torunu tarafından küçük bir kedi eklenmiştir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Güzel bir son olmuş. Teşekkürler Selin, şimdi hava durumuna geçiyoruz.",
+       "Heykelde bir değişiklik var mı, onarım sırasında neler yapılmıştır?",
+       "İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda.",
+       "Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir."
+      ],
+      "a": "Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir.",
+      "why": "[[Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir.]]",
+      "say": "Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yetkililere göre bine yakın kişi katılmıştır, hâlâ gelenler var, müzik grubu çalmaktadır.",
+       "Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir.",
+       "Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır.",
+       "İyi akşamlar sayın seyirciler, «Balıkçı» heykeliyle ilgili son gelişmeleri aktarıyoruz, muhabirimiz Selin meydanda."
+      ],
+      "a": "Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır.",
+      "why": "[[Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır.]]",
+      "say": "Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yetkililere göre bine yakın kişi katılmıştır, hâlâ gelenler var, müzik grubu çalmaktadır.",
+       "Deniz Bey’e göre kedi, o gece balıkları bekleyen gerçek bekçinin hatırasıdır.",
+       "Güzel bir son olmuş. Teşekkürler Selin, şimdi hava durumuna geçiyoruz.",
+       "Bu kedinin anlamı nedir, izleyicilerimiz merak edecektir."
+      ],
+      "a": "Güzel bir son olmuş. Teşekkürler Selin, şimdi hava durumuna geçiyoruz.",
+      "why": "[[Güzel bir son olmuş. Teşekkürler Selin, şimdi hava durumuna geçiyoruz.]]",
+      "say": "Güzel bir son olmuş. Teşekkürler Selin, şimdi hava durumuna geçiyoruz."
+     },
+     {
+      "t": "mcq",
+      "q": "Hozirgina nima bo‘ldi?",
+      "opts": [
+       "haykal o‘z joyiga qo‘yildi",
+       "marosim qoldirildi",
+       "haykal sotildi",
+       "haykal yo‘qoldi"
+      ],
+      "a": "haykal o‘z joyiga qo‘yildi",
+      "why": "[[törenle yerine yerleştirilmiştir]]",
+      "say": "Evet, meydandayım. Onarılan heykel biraz önce düzenlenen törenle yerine yerleştirilmiştir."
+     },
+     {
+      "t": "mcq",
+      "q": "Marosimga qancha odam kelgan?",
+      "opts": [
+       "yuzga yaqin",
+       "o‘n ming",
+       "mingga yaqin",
+       "aytilmagan"
+      ],
+      "a": "mingga yaqin",
+      "why": "[[bine yakın kişi katılmıştır]]",
+      "say": "Yetkililere göre bine yakın kişi katılmıştır, hâlâ gelenler var, müzik grubu çalmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "Haykalga nima qo‘shildi?",
+      "opts": [
+       "etik",
+       "yangi baliq",
+       "qayiq",
+       "kichik mushuk"
+      ],
+      "a": "kichik mushuk",
+      "why": "[[küçük bir kedi eklenmiştir]]",
+      "say": "Çatlayan kol onarılmış, heykelin altına da sanatçının torunu tarafından küçük bir kedi eklenmiştir."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Ajoyib yoki kulgili bir voqea haqida to‘liq gazeta xabari yozing (sarlavha, voqea, sabab, hozirgi holat, reja; 85+ so‘z).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 85,
+    "min_words": 85,
+    "model": "«Papağan sınıfta ders dinlemektedir». Köy okulunda ilginç bir öğrenci bulunmaktadır: yeşil bir papağan. Edinilen bilgilere göre kuş, iki ay önce açık pencereden sınıfa girmiştir. Öğretmen tarafından dışarı çıkarılmış, ancak ertesi gün yine gelmiştir. Kuşun geri dönmesi üzerine sınıfa küçük bir kafes yerleştirilmiştir; kafesin kapısı hiç kapatılmamaktadır. Papağan şu anda on kelime söylemekte, özellikle «Susun!» kelimesini çok sevmektedir. Öğrencilerin derse ilgisi artmış, okula geç kalanların sayısı azalmıştır. Papağanın sahibi henüz bulunamamıştır. Bu amaçla şehirdeki gazetelere ilan verilmiştir. Sahibi bulunmazsa papağan okulda kalacaktır. Yıl sonunda ona da bir karne hazırlanacaktır.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

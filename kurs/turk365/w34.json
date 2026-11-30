@@ -1,0 +1,4909 @@
+[
+ {
+  "day": 232,
+  "title": "Eğer hastaysan: ot va sifatda shart",
+  "focus": "«Agar kasal bo‘lsang», «vaqting bo‘lsa» deb shart qo‘yasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Eğer hastaysan: ot va sifatda shart",
+    "min": 12,
+    "explain": "**Shart: ise** — o‘zbekcha «bo‘lsa». Odatda so‘zga qo‘shilib yoziladi: **-(y)se / -(y)sa**.\nUndoshdan keyin **-se/-sa**, unlidan keyin **-yse/-ysa**:\n[[doktor]] → [[doktorsa]], [[genç]] → [[gençse]], [[hasta]] → [[hastaysa]], [[iyi]] → [[iyiyse]]\n\n**Shaxslar:**\nmen: [[hastaysam]], [[yorgunsam]]\nsen: [[hastaysan]], [[yorgunsan]]\nu: [[hastaysa]], [[yorgunsa]]\nbiz: [[hastaysak]], [[yorgunsak]]\nsiz: [[hastaysanız]], [[yorgunsanız]]\nular: [[hastalarsa]], [[yorgunlarsa]]\n\n**eğer** — «agar». Kuchaytiradi, lekin majburiy emas (qo‘shimcha esa majburiy!):\n[[Eğer hastaysan evde kal.]] — Agar kasal bo‘lsang, uyda qol.\n[[Hava güzelse laboratuvara yürürüz.]] — Havo yaxshi bo‘lsa, laboratoriyaga piyoda boramiz.\n\n**var / yok / değil:**\n[[Vaktin varsa gel.]] — Vaqting bo‘lsa, kel.\n[[Paran yoksa ben öderim.]] — Puling bo‘lmasa, men to‘layman.\n[[Meşgul değilsen konuşalım.]] — Band bo‘lmasang, gaplashaylik.\n**O‘rin va egalik bilan:** [[Evdeysen ara.]] [[Cevabın doğruysa kazandın.]]\n\nAyri yozilsa ham bo‘ladi: [[hasta ise]], [[genç ise]]. Bu **ise** — «esa» ham: [[Ben okuyorum, o ise uyuyor.]]\n\n⚠️ Aldamchi: [[bilim]] — fan, ilm («bilim» emas; bilim — [[bilgi]]). [[fen]] — tabiiy fanlar.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Hasta___ evde kal.]] (sen)",
+      "opts": [
+       "ysen",
+       "ysam",
+       "san",
+       "ysan"
+      ],
+      "a": "ysan",
+      "why": "Unlidan keyin y, a → -ysan: [[hastaysan]].",
+      "sayA": "Hastaysan evde kal."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Hava güzel___ parka gideriz.]]",
+      "opts": [
+       "se",
+       "ysa",
+       "sa",
+       "yse"
+      ],
+      "a": "se",
+      "why": "Undoshdan keyin, e → -se: [[güzelse]].",
+      "sayA": "Hava güzelse parka gideriz."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Yorgun___ dinlenelim.]] (biz)",
+      "opts": [
+       "sak",
+       "sek",
+       "ysak",
+       "sam"
+      ],
+      "a": "sak",
+      "why": "u → -sa, biz -k: [[yorgunsak]].",
+      "sayA": "Yorgunsak dinlenelim."
+     },
+     {
+      "t": "mcq",
+      "q": "«Vaqting bo‘lsa, kel»:",
+      "opts": [
+       "Vaktin varsa gel.",
+       "Vaktin var gel.",
+       "Vaktin ise var gel.",
+       "Vaktin olarak gel."
+      ],
+      "a": "Vaktin varsa gel.",
+      "why": "[[var]] → [[varsa]].",
+      "sayA": "var"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Paran yoksa ben öderim.]] — ma’nosi?",
+      "opts": [
+       "Puling bo‘lsa, men to‘lamayman.",
+       "Puling yo‘qmi, men to‘layman?",
+       "Puling bo‘lsa, sen to‘la.",
+       "Puling bo‘lmasa, men to‘layman."
+      ],
+      "a": "Puling bo‘lmasa, men to‘layman.",
+      "why": "[[yoksa]] — bo‘lmasa.",
+      "say": "Paran yoksa ben öderim."
+     },
+     {
+      "t": "mcq",
+      "q": "[[bilim]] — ma’nosi?",
+      "opts": [
+       "fan, ilm",
+       "chipta",
+       "bilak",
+       "ta’lim"
+      ],
+      "a": "fan, ilm",
+      "why": "Aldamchi: [[bilim]] — fan, [[bilgi]] — bilim.",
+      "say": "bilim"
+     },
+     {
+      "t": "gap",
+      "q": "«Band bo‘lmasang, gaplashaylik»: Meşgul ___ konuşalım.",
+      "a": "değilsen|değil isen|degilsen|degil isen",
+      "why": "[[Meşgul değilsen konuşalım.]]",
+      "sayA": "Meşgul değilsen konuşalım."
+     },
+     {
+      "t": "gap",
+      "q": "«Siz shifokor bo‘lsangiz» (doktor): ___",
+      "a": "doktorsanız|doktor iseniz|doktorsaniz",
+      "why": "o → -sanız: [[doktorsanız]].",
+      "sayA": "doktorsanız"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "bilim insanı",
+      "pos": "",
+      "uz": "olim",
+      "ex": "Bilim insanları yeni bir gezegen buldu. — Olimlar yangi sayyora topdi",
+      "pic": "🧑‍🔬"
+     },
+     {
+      "w": "mikrop",
+      "pos": "",
+      "uz": "mikrob",
+      "ex": "Kirli ellerde çok mikrop var. — Kir qo‘llarda mikrob ko‘p",
+      "pic": "🧫"
+     },
+     {
+      "w": "mikroskop",
+      "pos": "",
+      "uz": "mikroskop",
+      "ex": "Mikroskopla küçük canlıları gördük. — Mikroskop bilan mayda jonzotlarni ko‘rdik",
+      "pic": "🔬"
+     },
+     {
+      "w": "hücre",
+      "pos": "",
+      "uz": "hujayra",
+      "ex": "Vücudumuzda trilyonlarca hücre var. — Tanamizda trillionlab hujayra bor",
+      "pic": "🦠"
+     },
+     {
+      "w": "virüs",
+      "pos": "",
+      "uz": "virus",
+      "ex": "Grip virüsü kışın çabuk yayılır. — Gripp virusi qishda tez tarqaladi",
+      "pic": "🤧"
+     },
+     {
+      "w": "bakteri",
+      "pos": "",
+      "uz": "bakteriya",
+      "ex": "Bazı bakteriler bize faydalı. — Ba’zi bakteriyalar bizga foydali",
+      "pic": "🧫"
+     },
+     {
+      "w": "bulaşıcı",
+      "pos": "",
+      "uz": "yuqumli",
+      "ex": "Bu hastalık bulaşıcı değil. — Bu kasallik yuqumli emas",
+      "pic": "⚠️"
+     },
+     {
+      "w": "hijyen",
+      "pos": "",
+      "uz": "gigiyena",
+      "ex": "El hijyeni hepimiz için önemli. — Qo‘l gigiyenasi hammamiz uchun muhim",
+      "pic": "🧼"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[bilim insanı]] — ma’nosi?",
+      "opts": [
+       "olim",
+       "karavot, yotoq",
+       "kelajakda, keyinchalik",
+       "sog‘lom"
+      ],
+      "a": "olim",
+      "why": "[[Bilim insanları yeni bir gezegen buldu.]] — Olimlar yangi sayyora topdi.",
+      "say": "bilim insanı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mikroskop]] — ma’nosi?",
+      "opts": [
+       "mikroskop",
+       "kecha kechqurun",
+       "qarz",
+       "jiyan"
+      ],
+      "a": "mikroskop",
+      "why": "[[Mikroskopla küçük canlıları gördük.]] — Mikroskop bilan mayda jonzotlarni ko‘rdik.",
+      "say": "mikroskop"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bulaşıcı]] — ma’nosi?",
+      "opts": [
+       "yuqumli",
+       "supurgi, changyutgich",
+       "qanday",
+       "tajriba (ilmiy)"
+      ],
+      "a": "yuqumli",
+      "why": "[[Bu hastalık bulaşıcı değil.]] — Bu kasallik yuqumli emas.",
+      "say": "bulaşıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "«gigiyena» turkchada qaysi?",
+      "opts": [
+       "hijyen",
+       "kırtasiye",
+       "ceza",
+       "dosya"
+      ],
+      "a": "hijyen",
+      "why": "[[El hijyeni hepimiz için önemli.]] — Qo‘l gigiyenasi hammamiz uchun muhim.",
+      "sayA": "hijyen"
+     },
+     {
+      "t": "mcq",
+      "q": "«mikrob» turkchada qaysi?",
+      "opts": [
+       "nereden",
+       "mikrop",
+       "nehir",
+       "çalışkan"
+      ],
+      "a": "mikrop",
+      "why": "[[Kirli ellerde çok mikrop var.]] — Kir qo‘llarda mikrob ko‘p.",
+      "sayA": "mikrop"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yolg‘iz",
+       "burilish joyi",
+       "hujayra",
+       "sut"
+      ],
+      "a": "hujayra",
+      "why": "[[hücre]] — hujayra.",
+      "say": "hücre"
+     },
+     {
+      "t": "mcq",
+      "q": "[[virüs]] — ma’nosi?",
+      "opts": [
+       "virus",
+       "qaychi",
+       "allergiya",
+       "ombir"
+      ],
+      "a": "virus",
+      "why": "[[Grip virüsü kışın çabuk yayılır.]] — Gripp virusi qishda tez tarqaladi.",
+      "say": "virüs"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sayyoh, sayohatchi",
+       "oila",
+       "bakteriya",
+       "yolg‘on"
+      ],
+      "a": "bakteriya",
+      "why": "[[bakteri]] — bakteriya.",
+      "say": "bakteri"
+     },
+     {
+      "t": "mcq",
+      "q": "«hujayra» turkchada qaysi?",
+      "opts": [
+       "köşe yazısı",
+       "hücre",
+       "rapor",
+       "ata"
+      ],
+      "a": "hücre",
+      "why": "[[Vücudumuzda trilyonlarca hücre var.]] — Tanamizda trillionlab hujayra bor.",
+      "sayA": "hücre"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tegmoq",
+       "syurpriz, kutilmagan sovg‘a",
+       "retsept (taom)",
+       "yuqumli"
+      ],
+      "a": "yuqumli",
+      "why": "[[bulaşıcı]] — yuqumli.",
+      "say": "bulaşıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "«yuqumli» turkchada qaysi?",
+      "opts": [
+       "kuzen",
+       "susmak",
+       "bulaşıcı",
+       "lamba"
+      ],
+      "a": "bulaşıcı",
+      "why": "[[Bu hastalık bulaşıcı değil.]] — Bu kasallik yuqumli emas.",
+      "sayA": "bulaşıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "«virus» turkchada qaysi?",
+      "opts": [
+       "uçak",
+       "virüs",
+       "dudak",
+       "ağır"
+      ],
+      "a": "virüs",
+      "why": "[[Grip virüsü kışın çabuk yayılır.]] — Gripp virusi qishda tez tarqaladi.",
+      "sayA": "virüs"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hijyen]] — ma’nosi?",
+      "opts": [
+       "vitamin",
+       "gigiyena",
+       "odat",
+       "katta ko‘cha"
+      ],
+      "a": "gigiyena",
+      "why": "[[El hijyeni hepimiz için önemli.]] — Qo‘l gigiyenasi hammamiz uchun muhim.",
+      "say": "hijyen"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hücre]] — ma’nosi?",
+      "opts": [
+       "do‘st, o‘rtoq",
+       "hujayra",
+       "sport kiyimi, forma",
+       "ip, kalava ip"
+      ],
+      "a": "hujayra",
+      "why": "[[Vücudumuzda trilyonlarca hücre var.]] — Tanamizda trillionlab hujayra bor.",
+      "say": "hücre"
+     },
+     {
+      "t": "mcq",
+      "q": "«olim» turkchada qaysi?",
+      "opts": [
+       "kütüphane",
+       "bilim insanı",
+       "dürüst",
+       "bacak"
+      ],
+      "a": "bilim insanı",
+      "why": "[[Bilim insanları yeni bir gezegen buldu.]] — Olimlar yangi sayyora topdi.",
+      "sayA": "bilim insanı"
+     },
+     {
+      "t": "mcq",
+      "q": "«bakteriya» turkchada qaysi?",
+      "opts": [
+       "bakteri",
+       "deve",
+       "yaz",
+       "uymak"
+      ],
+      "a": "bakteri",
+      "why": "[[Bazı bakteriler bize faydalı.]] — Ba’zi bakteriyalar bizga foydali.",
+      "sayA": "bakteri"
+     },
+     {
+      "t": "mcq",
+      "q": "«mikroskop» turkchada qaysi?",
+      "opts": [
+       "park",
+       "eldiven",
+       "mühendis",
+       "mikroskop"
+      ],
+      "a": "mikroskop",
+      "why": "[[Mikroskopla küçük canlıları gördük.]] — Mikroskop bilan mayda jonzotlarni ko‘rdik.",
+      "sayA": "mikroskop"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mikrop]] — ma’nosi?",
+      "opts": [
+       "mikrob",
+       "pichoq",
+       "chamasi, aftidan",
+       "viza"
+      ],
+      "a": "mikrob",
+      "why": "[[Kirli ellerde çok mikrop var.]] — Kir qo‘llarda mikrob ko‘p.",
+      "say": "mikrop"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "uyqu",
+       "izdan chiqmoq, uzilib qolmoq",
+       "tez kunda",
+       "mikrob"
+      ],
+      "a": "mikrob",
+      "why": "[[mikrop]] — mikrob.",
+      "say": "mikrop"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bakteri]] — ma’nosi?",
+      "opts": [
+       "kvota, o‘rinlar soni",
+       "topshirmoq",
+       "bakteriya",
+       "qabul xati"
+      ],
+      "a": "bakteriya",
+      "why": "[[Bazı bakteriler bize faydalı.]] — Ba’zi bakteriyalar bizga foydali.",
+      "say": "bakteri"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Ellerinizin temiz olduğundan emin misiniz? Öyleyse bir de mikroskopla bakın!\nBiyoloji öğretmeni Selin Hanım geçen hafta sınıfta küçük bir deney yaptı.\nÜç dilim taze ekmek aldı ve öğrencilere şöyle dedi: «Birinci ekmeğe yıkamadığınız elinizle dokunun. İkincisine sabunla yıkadığınız elinizle dokunun. Üçüncüsüne hiç dokunmayın.»\nSonra ekmekleri ayrı poşetlere koyup kapattı.\n«Ellerimiz temizse ikinci ekmek de temiz kalır,» dedi Ali.\n«Ama masa kirliyse hepsi bozulur,» diye cevap verdi Nodira.\nBir hafta sonra herkes merakla laboratuvara koştu.\nBirinci ekmek yeşil ve siyah lekelerle doluydu. İkincisinde küçücük bir leke vardı. Üçüncüsü ise tertemizdi.\nÖğretmen gülümsedi: «Bakteriler her yerde yaşıyor. Çoğu zararsız, hatta bazıları faydalı. Ama eliniz kirliyse zararlı olanlar da yemeğinize geçer.»\nAli mikroskopla yeşil lekeye bakınca bağırdı: «Burada koca bir orman var!»\nO günden beri sınıfın kapısında bir yazı duruyor: «Açsan önce elini yıka!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Tajriba nima bilan o‘tkazildi?",
+      "opts": [
+       "suv bilan",
+       "non bilan",
+       "olma bilan",
+       "sut bilan"
+      ],
+      "a": "non bilan",
+      "why": "[[Üç dilim taze ekmek aldı]]",
+      "sayA": "Üç dilim taze ekmek aldı"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi non eng ko‘p buzildi?",
+      "opts": [
+       "sovunlangan qo‘l tekkan ikkinchi non",
+       "tegilmagan uchinchi non",
+       "yuvilmagan qo‘l tekkan birinchi non",
+       "hammasi birdek"
+      ],
+      "a": "yuvilmagan qo‘l tekkan birinchi non",
+      "why": "[[Birinci ekmek yeşil ve siyah lekelerle doluydu.]]",
+      "sayA": "Birinci ekmek yeşil ve siyah lekelerle doluydu."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘qituvchi bakteriyalar haqida nima deydi?",
+      "opts": [
+       "hammasi zararli",
+       "ko‘pi zararsiz",
+       "hammasi foydali",
+       "ular faqat qo‘lda yashaydi"
+      ],
+      "a": "ko‘pi zararsiz",
+      "why": "[[Çoğu zararsız, hatta bazıları faydalı.]]",
+      "sayA": "Çoğu zararsız, hatta bazıları faydalı."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshikdagi yozuv kimga qaratilgan?",
+      "opts": [
+       "mehmonlarga",
+       "kasallarga",
+       "kech qolganlarga",
+       "och bo‘lganlarga"
+      ],
+      "a": "och bo‘lganlarga",
+      "why": "[[Açsan önce elini yıka!]]",
+      "sayA": "Açsan önce elini yıka!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Laboratoriyada",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Günaydın, siz yeni öğrenciyseniz önce önlük giyin.\nB: Tamam. Eldiven de gerekli mi?\nA: Elinizde yara varsa mutlaka takın.\nB: Yara yok ama yine de takayım.\nA: Güzel. Hazırsanız mikroskobun yanına geçelim.\nB: Bu yuvarlak şeyler hücre mi?\nA: Evet, soğan hücresi. Görüntü net değilse şu düğmeyi çevirin.\nB: Şimdi çok net! Sanki küçük odalar gibi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Günaydın, siz yeni öğrenciyseniz önce önlük giyin.",
+       "Elinizde yara varsa mutlaka takın.",
+       "Bu yuvarlak şeyler hücre mi?",
+       "Şimdi çok net! Sanki küçük odalar gibi."
+      ],
+      "a": "Günaydın, siz yeni öğrenciyseniz önce önlük giyin.",
+      "why": "[[Günaydın, siz yeni öğrenciyseniz önce önlük giyin.]]",
+      "say": "Günaydın, siz yeni öğrenciyseniz önce önlük giyin."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Günaydın, siz yeni öğrenciyseniz önce önlük giyin.",
+       "Tamam. Eldiven de gerekli mi?",
+       "Bu yuvarlak şeyler hücre mi?",
+       "Elinizde yara varsa mutlaka takın."
+      ],
+      "a": "Tamam. Eldiven de gerekli mi?",
+      "why": "[[Tamam. Eldiven de gerekli mi?]]",
+      "say": "Tamam. Eldiven de gerekli mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, soğan hücresi. Görüntü net değilse şu düğmeyi çevirin.",
+       "Yara yok ama yine de takayım.",
+       "Şimdi çok net! Sanki küçük odalar gibi.",
+       "Elinizde yara varsa mutlaka takın."
+      ],
+      "a": "Elinizde yara varsa mutlaka takın.",
+      "why": "[[Elinizde yara varsa mutlaka takın.]]",
+      "say": "Elinizde yara varsa mutlaka takın."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Günaydın, siz yeni öğrenciyseniz önce önlük giyin.",
+       "Şimdi çok net! Sanki küçük odalar gibi.",
+       "Evet, soğan hücresi. Görüntü net değilse şu düğmeyi çevirin.",
+       "Yara yok ama yine de takayım."
+      ],
+      "a": "Yara yok ama yine de takayım.",
+      "why": "[[Yara yok ama yine de takayım.]]",
+      "say": "Yara yok ama yine de takayım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tamam. Eldiven de gerekli mi?",
+       "Günaydın, siz yeni öğrenciyseniz önce önlük giyin.",
+       "Bu yuvarlak şeyler hücre mi?",
+       "Güzel. Hazırsanız mikroskobun yanına geçelim."
+      ],
+      "a": "Güzel. Hazırsanız mikroskobun yanına geçelim.",
+      "why": "[[Güzel. Hazırsanız mikroskobun yanına geçelim.]]",
+      "say": "Güzel. Hazırsanız mikroskobun yanına geçelim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, soğan hücresi. Görüntü net değilse şu düğmeyi çevirin.",
+       "Tamam. Eldiven de gerekli mi?",
+       "Güzel. Hazırsanız mikroskobun yanına geçelim.",
+       "Bu yuvarlak şeyler hücre mi?"
+      ],
+      "a": "Bu yuvarlak şeyler hücre mi?",
+      "why": "[[Bu yuvarlak şeyler hücre mi?]]",
+      "say": "Bu yuvarlak şeyler hücre mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Güzel. Hazırsanız mikroskobun yanına geçelim.",
+       "Günaydın, siz yeni öğrenciyseniz önce önlük giyin.",
+       "Evet, soğan hücresi. Görüntü net değilse şu düğmeyi çevirin.",
+       "Tamam. Eldiven de gerekli mi?"
+      ],
+      "a": "Evet, soğan hücresi. Görüntü net değilse şu düğmeyi çevirin.",
+      "why": "[[Evet, soğan hücresi. Görüntü net değilse şu düğmeyi çevirin.]]",
+      "say": "Evet, soğan hücresi. Görüntü net değilse şu düğmeyi çevirin."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Güzel. Hazırsanız mikroskobun yanına geçelim.",
+       "Günaydın, siz yeni öğrenciyseniz önce önlük giyin.",
+       "Elinizde yara varsa mutlaka takın.",
+       "Şimdi çok net! Sanki küçük odalar gibi."
+      ],
+      "a": "Şimdi çok net! Sanki küçük odalar gibi.",
+      "why": "[[Şimdi çok net! Sanki küçük odalar gibi.]]",
+      "say": "Şimdi çok net! Sanki küçük odalar gibi."
+     },
+     {
+      "t": "mcq",
+      "q": "Yangi talaba bo‘lsa, avval nima kiyadi?",
+      "opts": [
+       "qo‘lqop",
+       "xalat",
+       "ko‘zoynak",
+       "shapka"
+      ],
+      "a": "xalat",
+      "why": "[[önce önlük giyin]]",
+      "say": "Günaydın, siz yeni öğrenciyseniz önce önlük giyin."
+     },
+     {
+      "t": "mcq",
+      "q": "Qo‘lqop qachon shart?",
+      "opts": [
+       "qo‘l kir bo‘lsa",
+       "qo‘lda yara bo‘lsa",
+       "sovuq bo‘lsa",
+       "har doim"
+      ],
+      "a": "qo‘lda yara bo‘lsa",
+      "why": "[[Elinizde yara varsa mutlaka takın.]]",
+      "say": "Elinizde yara varsa mutlaka takın."
+     },
+     {
+      "t": "mcq",
+      "q": "Mikroskopda nima ko‘rishdi?",
+      "opts": [
+       "bakteriya",
+       "qon",
+       "piyoz hujayrasi",
+       "virus"
+      ],
+      "a": "piyoz hujayrasi",
+      "why": "[[Evet, soğan hücresi.]]",
+      "say": "Evet, soğan hücresi. Görüntü net değilse şu düğmeyi çevirin. Şimdi çok net! Sanki küçük odalar gibi."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Sog‘liq va gigiyena haqida maslahat yozing. «-sa/-se, varsa, yoksa, değilse» dan foydalaning (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Sağlıklı olmak için önce hijyen çok önemli. Eliniz kirliyse yemek yemeyin. Yanınızda su ve sabun yoksa ıslak mendil kullanın. Eğer hastaysanız okula gitmeyin, çünkü hastalığınız bulaşıcı olabilir. Ateşiniz varsa doktora gidin. Hava güzelse parkta yürüyün. Yorgunsanız erken yatın. Meyveler temiz değilse onları iyice yıkayın. Bu kurallar basit ama vücudumuz için çok faydalı.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 233,
+  "title": "Gelirsen görüşürüz: -(i)rse",
+  "focus": "Amalga oshishi mumkin bo‘lgan shartni «-sa» bilan aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Gelirsen görüşürüz: -(i)rse",
+    "min": 12,
+    "explain": "**Fe’lda shart: keng zamon + -se/-sa** — o‘zbekcha «kelsa, borsa».\n\n[[gelir]] → [[gelirse]] — kelsa; [[alır]] → [[alırsa]] — olsa\n[[yapar]] → [[yaparsa]] — qilsa; [[içer]] → [[içerse]] — ichsa\n[[başlar]] → [[başlarsa]] — boshlasa; [[gider]] → [[giderse]] — ketsa\n\n**Shaxslar:**\nmen: [[gelirsem]], [[yaparsam]]\nsen: [[gelirsen]], [[yaparsan]]\nu: [[gelirse]], [[yaparsa]]\nbiz: [[gelirsek]], [[yaparsak]]\nsiz: [[gelirseniz]], [[yaparsanız]]\nular: [[gelirlerse]], [[yaparlarsa]]\n\n⚠️ O‘zbekcha «kelsam» da faqat -sa bor. Turkchada real shartda **-(i)r ham kerak**: [[gelirsem]].\n\n**Bosh gap:** keng zamon, kelasi zamon yoki buyruq:\n[[Çok su içersen kendini iyi hissedersin.]] — Ko‘p suv ichsang, o‘zingni yaxshi his qilasan.\n[[Aşı olursan hastalanmayacaksın.]] — Emlansang, kasal bo‘lmaysan.\n[[Doktoru görürsen bana haber ver.]] — Shifokorni ko‘rsang, menga xabar ber.\n[[Vaktim olursa uğrarım.]] — Vaqtim bo‘lsa, kirib o‘taman.\n\n**-ebilirse** — «-a olsa»: [[Gelebilirsen sevinirim.]] — Kela olsang, xursand bo‘laman.\n\n⚠️ Aldamchi: [[tedavi]] — davolash; [[ilaç]] — dori. [[salgın]] — epidemiya.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Çok su iç___ kendini iyi hissedersin.]] (sen)",
+      "opts": [
+       "irsen",
+       "arsan",
+       "ersem",
+       "ersen"
+      ],
+      "a": "ersen",
+      "why": "Keng zamon [[içer]] va -sen: [[içersen]].",
+      "sayA": "Çok su içersen kendini iyi hissedersin."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ali gel___ birlikte çalışırız.]]",
+      "opts": [
+       "arsa",
+       "erse",
+       "irse",
+       "ırsa"
+      ],
+      "a": "irse",
+      "why": "[[gelir]] → [[gelirse]].",
+      "sayA": "Ali gelirse birlikte çalışırız."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Kitabı al___ sana veririm.]] (men)",
+      "opts": [
+       "irsem",
+       "arsam",
+       "ırsam",
+       "ırsan"
+      ],
+      "a": "ırsam",
+      "why": "[[alır]] → [[alırsam]].",
+      "sayA": "Kitabı alırsam sana veririm."
+     },
+     {
+      "t": "mcq",
+      "q": "«Shifokorni ko‘rsang, xabar ber»:",
+      "opts": [
+       "Doktoru görürsem haber ver.",
+       "Doktoru görüp haber verirsen.",
+       "Doktoru görürsen haber ver.",
+       "Doktoru görünce haber verdin."
+      ],
+      "a": "Doktoru görürsen haber ver.",
+      "why": "Sen: [[görürsen]].",
+      "sayA": "görürsen"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Vaktim olursa uğrarım.]] — ma’nosi?",
+      "opts": [
+       "Vaqtim bo‘lsa, kirib o‘taman.",
+       "Vaqtim bo‘lgach, kirib o‘tdim.",
+       "Vaqtim bo‘ldi, kirib o‘tdim.",
+       "Vaqtim bo‘lmasa, kirmayman."
+      ],
+      "a": "Vaqtim bo‘lsa, kirib o‘taman.",
+      "why": "[[olursa]] — bo‘lsa.",
+      "say": "Vaktim olursa uğrarım."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Erken yat___ yarın dinç oluruz.]] (biz)",
+      "opts": [
+       "ersek",
+       "ırsak",
+       "arsak",
+       "arsam"
+      ],
+      "a": "arsak",
+      "why": "[[yatar]] → [[yatarsak]].",
+      "sayA": "Erken yatarsak yarın dinç oluruz."
+     },
+     {
+      "t": "gap",
+      "q": "«Kela olsang, xursand bo‘laman»: ___ sevinirim.",
+      "a": "gelebilirsen",
+      "why": "[[Gelebilirsen sevinirim.]]",
+      "sayA": "Gelebilirsen sevinirim."
+     },
+     {
+      "t": "gap",
+      "q": "«Emlansangiz» (siz): Aşı ___",
+      "a": "olursanız|olursaniz",
+      "why": "[[olur]] → [[olursanız]].",
+      "sayA": "olur"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "aşı",
+      "pos": "",
+      "uz": "emlash, vaksina",
+      "ex": "Bebeğin aşısı yarın. — Chaqaloqning emlanishi ertaga",
+      "pic": "💉"
+     },
+     {
+      "w": "bağışıklık",
+      "pos": "",
+      "uz": "immunitet",
+      "ex": "Uyku bağışıklığı güçlendirir. — Uyqu immunitetni kuchaytiradi",
+      "pic": "🛡️"
+     },
+     {
+      "w": "tedavi",
+      "pos": "",
+      "uz": "davolash",
+      "ex": "Tedavi iki hafta sürdü. — Davolash ikki hafta davom etdi",
+      "pic": "🏥"
+     },
+     {
+      "w": "belirti",
+      "pos": "",
+      "uz": "alomat, belgi",
+      "ex": "Gribin ilk belirtisi ateştir. — Grippning birinchi alomati — isitma",
+      "pic": "🌡️"
+     },
+     {
+      "w": "teşhis",
+      "pos": "",
+      "uz": "tashxis",
+      "ex": "Doktor doğru teşhis koydu. — Shifokor to‘g‘ri tashxis qo‘ydi",
+      "pic": "📋"
+     },
+     {
+      "w": "yaymak",
+      "pos": "",
+      "uz": "tarqatmoq, yoymoq",
+      "ex": "Sinekler hastalık yayar. — Pashshalar kasallik tarqatadi",
+      "pic": "📡"
+     },
+     {
+      "w": "önlemek",
+      "pos": "",
+      "uz": "oldini olmoq",
+      "ex": "Aşı birçok hastalığı önler. — Emlash ko‘p kasalliklarning oldini oladi",
+      "pic": "✋"
+     },
+     {
+      "w": "salgın",
+      "pos": "",
+      "uz": "epidemiya",
+      "ex": "Salgın iki ayda bitti. — Epidemiya ikki oyda tugadi",
+      "pic": "🦠"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yengil",
+       "xo‘jayin, ish egasi",
+       "tulki",
+       "davolash"
+      ],
+      "a": "davolash",
+      "why": "[[tedavi]] — davolash.",
+      "say": "tedavi"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "oldini olmoq",
+       "aholi soni, aholi",
+       "kuzatuvchi, obunachi",
+       "izoh, sharh"
+      ],
+      "a": "oldini olmoq",
+      "why": "[[önlemek]] — oldini olmoq.",
+      "say": "önlemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[teşhis]] — ma’nosi?",
+      "opts": [
+       "qush",
+       "chap",
+       "tadbirkor",
+       "tashxis"
+      ],
+      "a": "tashxis",
+      "why": "[[Doktor doğru teşhis koydu.]] — Shifokor to‘g‘ri tashxis qo‘ydi.",
+      "say": "teşhis"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bekor qilmoq",
+       "tashxis",
+       "qorin",
+       "stipendiya"
+      ],
+      "a": "tashxis",
+      "why": "[[teşhis]] — tashxis.",
+      "say": "teşhis"
+     },
+     {
+      "t": "mcq",
+      "q": "«tarqatmoq, yoymoq» turkchada qaysi?",
+      "opts": [
+       "rahat",
+       "şarj",
+       "yaymak",
+       "tomurcuk"
+      ],
+      "a": "yaymak",
+      "why": "[[Sinekler hastalık yayar.]] — Pashshalar kasallik tarqatadi.",
+      "sayA": "yaymak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[belirti]] — ma’nosi?",
+      "opts": [
+       "bank kartasi",
+       "ruxsat etilgan, erkin",
+       "alomat, belgi",
+       "baland"
+      ],
+      "a": "alomat, belgi",
+      "why": "[[Gribin ilk belirtisi ateştir.]] — Grippning birinchi alomati — isitma.",
+      "say": "belirti"
+     },
+     {
+      "t": "mcq",
+      "q": "«epidemiya» turkchada qaysi?",
+      "opts": [
+       "salgın",
+       "boşaltmak",
+       "tanık",
+       "fark etmek"
+      ],
+      "a": "salgın",
+      "why": "[[Salgın iki ayda bitti.]] — Epidemiya ikki oyda tugadi.",
+      "sayA": "salgın"
+     },
+     {
+      "t": "mcq",
+      "q": "«davolash» turkchada qaysi?",
+      "opts": [
+       "galiba",
+       "terfi etmek",
+       "tedavi",
+       "istatistik"
+      ],
+      "a": "tedavi",
+      "why": "[[Tedavi iki hafta sürdü.]] — Davolash ikki hafta davom etdi.",
+      "sayA": "tedavi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[salgın]] — ma’nosi?",
+      "opts": [
+       "g‘azablangan, jahldor",
+       "aholi soni, aholi",
+       "yelim",
+       "epidemiya"
+      ],
+      "a": "epidemiya",
+      "why": "[[Salgın iki ayda bitti.]] — Epidemiya ikki oyda tugadi.",
+      "say": "salgın"
+     },
+     {
+      "t": "mcq",
+      "q": "[[önlemek]] — ma’nosi?",
+      "opts": [
+       "oldini olmoq",
+       "adashmoq, xato qilmoq",
+       "kurtak, g‘uncha",
+       "taqdimot"
+      ],
+      "a": "oldini olmoq",
+      "why": "[[Aşı birçok hastalığı önler.]] — Emlash ko‘p kasalliklarning oldini oladi.",
+      "say": "önlemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tedavi]] — ma’nosi?",
+      "opts": [
+       "shift",
+       "iqror, tan olish",
+       "davolash",
+       "va’da bermoq"
+      ],
+      "a": "davolash",
+      "why": "[[Tedavi iki hafta sürdü.]] — Davolash ikki hafta davom etdi.",
+      "say": "tedavi"
+     },
+     {
+      "t": "mcq",
+      "q": "«alomat, belgi» turkchada qaysi?",
+      "opts": [
+       "belirti",
+       "nefes",
+       "mutlu",
+       "fiyat"
+      ],
+      "a": "belirti",
+      "why": "[[Gribin ilk belirtisi ateştir.]] — Grippning birinchi alomati — isitma.",
+      "sayA": "belirti"
+     },
+     {
+      "t": "mcq",
+      "q": "«oldini olmoq» turkchada qaysi?",
+      "opts": [
+       "önlemek",
+       "yalnızlık",
+       "kırmak",
+       "harç"
+      ],
+      "a": "önlemek",
+      "why": "[[Aşı birçok hastalığı önler.]] — Emlash ko‘p kasalliklarning oldini oladi.",
+      "sayA": "önlemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[aşı]] — ma’nosi?",
+      "opts": [
+       "emlash, vaksina",
+       "direktor",
+       "zararli",
+       "birga"
+      ],
+      "a": "emlash, vaksina",
+      "why": "[[Bebeğin aşısı yarın.]] — Chaqaloqning emlanishi ertaga.",
+      "say": "aşı"
+     },
+     {
+      "t": "mcq",
+      "q": "«emlash, vaksina» turkchada qaysi?",
+      "opts": [
+       "ödül",
+       "sabahleyin",
+       "tornavida",
+       "aşı"
+      ],
+      "a": "aşı",
+      "why": "[[Bebeğin aşısı yarın.]] — Chaqaloqning emlanishi ertaga.",
+      "sayA": "aşı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bağışıklık]] — ma’nosi?",
+      "opts": [
+       "sotib olmoq",
+       "so‘z, va’da",
+       "ishlab chiqarish",
+       "immunitet"
+      ],
+      "a": "immunitet",
+      "why": "[[Uyku bağışıklığı güçlendirir.]] — Uyqu immunitetni kuchaytiradi.",
+      "say": "bağışıklık"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yaymak]] — ma’nosi?",
+      "opts": [
+       "tuzalmoq",
+       "iflos idish-tovoq",
+       "tarqatmoq, yoymoq",
+       "dush qabul qilmoq"
+      ],
+      "a": "tarqatmoq, yoymoq",
+      "why": "[[Sinekler hastalık yayar.]] — Pashshalar kasallik tarqatadi.",
+      "say": "yaymak"
+     },
+     {
+      "t": "mcq",
+      "q": "«immunitet» turkchada qaysi?",
+      "opts": [
+       "kevgir",
+       "ısıtmak",
+       "bağışıklık",
+       "vatandaş"
+      ],
+      "a": "bağışıklık",
+      "why": "[[Uyku bağışıklığı güçlendirir.]] — Uyqu immunitetni kuchaytiradi.",
+      "sayA": "bağışıklık"
+     },
+     {
+      "t": "mcq",
+      "q": "«tashxis» turkchada qaysi?",
+      "opts": [
+       "barışmak",
+       "oldukça",
+       "yatırımcı",
+       "teşhis"
+      ],
+      "a": "teşhis",
+      "why": "[[Doktor doğru teşhis koydu.]] — Shifokor to‘g‘ri tashxis qo‘ydi.",
+      "sayA": "teşhis"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jasorat",
+       "tomchi",
+       "pasport",
+       "immunitet"
+      ],
+      "a": "immunitet",
+      "why": "[[bağışıklık]] — immunitet.",
+      "say": "bağışıklık"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Grip mi, nezle mi? Birçok insan bu iki hastalığı karıştırıyor. Oysa belirtilere dikkat ederseniz aradaki farkı kolayca görürsünüz.\nNezle yavaş yavaş başlar: Önce burnunuz akar, sonra boğazınız biraz ağrır. Ateşiniz genellikle yükselmez. Dinlenip bol su içerseniz birkaç günde iyileşirsiniz.\nGrip ise aniden gelir. Sabah sağlıklı kalkarsınız, akşam yataktan çıkamazsınız. Ateşiniz otuz dokuza kadar çıkarsa, bütün kaslarınız ağrırsa, bu büyük ihtimalle griptir.\nPeki ne yapmalı? İlk olarak evde kalın. İşe giderseniz virüsü arkadaşlarınıza da yayarsınız.\nİkinci olarak bol sıvı alın ve uyuyun. Vücudunuz dinlenirse bağışıklığınız virüsle daha iyi savaşır.\nAteşiniz üç günden uzun sürerse veya nefes almakta zorluk çekerseniz hemen doktora gidin.\nDoktor doğru teşhis koyarsa tedavi de kolay olur.\nBir de aşı var: Her sonbahar grip aşısı olursanız hastalığı daha hafif geçirirsiniz.\nKısacası, vücudunuzu dinlerseniz o size her şeyi anlatır.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Tumov qanday boshlanadi?",
+      "opts": [
+       "asta-sekin",
+       "kechasi",
+       "baland isitma bilan",
+       "to‘satdan"
+      ],
+      "a": "asta-sekin",
+      "why": "[[Nezle yavaş yavaş başlar]]",
+      "sayA": "Nezle yavaş yavaş başlar"
+     },
+     {
+      "t": "mcq",
+      "q": "Ishga borilsa nima bo‘ladi?",
+      "opts": [
+       "tezroq tuzaladi",
+       "isitma tushadi",
+       "virus hamkasblarga yuqadi",
+       "hech narsa bo‘lmaydi"
+      ],
+      "a": "virus hamkasblarga yuqadi",
+      "why": "[[İşe giderseniz virüsü arkadaşlarınıza da yayarsınız.]]",
+      "sayA": "İşe giderseniz virüsü arkadaşlarınıza da yayarsınız."
+     },
+     {
+      "t": "mcq",
+      "q": "Isitma qancha davom etsa shifokorga borish kerak?",
+      "opts": [
+       "bir hafta",
+       "3 kundan uzoq",
+       "39 kun",
+       "1 kundan uzoq"
+      ],
+      "a": "3 kundan uzoq",
+      "why": "[[Ateşiniz üç günden uzun sürerse]]",
+      "sayA": "Ateşiniz üç günden uzun sürerse"
+     },
+     {
+      "t": "mcq",
+      "q": "Emlash nima beradi?",
+      "opts": [
+       "kasallik yengilroq o‘tadi",
+       "uyqu yaxshilanadi",
+       "isitma ko‘tariladi",
+       "kasallik hech qachon kelmaydi"
+      ],
+      "a": "kasallik yengilroq o‘tadi",
+      "why": "[[hastalığı daha hafif geçirirsiniz]]",
+      "sayA": "hastalığı daha hafif geçirirsiniz"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Shifokor maslahati",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Doktor Bey, oğlum yine hasta. Ne yapmalıyım?\nB: Belirtileri neler?\nA: Öksürüyor ve iştahı yok.\nB: Üç gün bu şurubu içerse öksürüğü geçer.\nA: Ateşi çıkarsa ne yapayım?\nB: Ilık suyla bir havlu ıslatıp alnına koyun. Yine düşmezse beni arayın.\nA: Kış için aşı tavsiye eder misiniz?\nB: Evet, ekimde getirirseniz aşısını yaparız.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Doktor Bey, oğlum yine hasta. Ne yapmalıyım?",
+       "Evet, ekimde getirirseniz aşısını yaparız.",
+       "Ilık suyla bir havlu ıslatıp alnına koyun. Yine düşmezse beni arayın.",
+       "Öksürüyor ve iştahı yok."
+      ],
+      "a": "Doktor Bey, oğlum yine hasta. Ne yapmalıyım?",
+      "why": "[[Doktor Bey, oğlum yine hasta. Ne yapmalıyım?]]",
+      "say": "Doktor Bey, oğlum yine hasta. Ne yapmalıyım?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ilık suyla bir havlu ıslatıp alnına koyun. Yine düşmezse beni arayın.",
+       "Belirtileri neler?",
+       "Üç gün bu şurubu içerse öksürüğü geçer.",
+       "Öksürüyor ve iştahı yok."
+      ],
+      "a": "Belirtileri neler?",
+      "why": "[[Belirtileri neler?]]",
+      "say": "Belirtileri neler?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Belirtileri neler?",
+       "Doktor Bey, oğlum yine hasta. Ne yapmalıyım?",
+       "Öksürüyor ve iştahı yok.",
+       "Üç gün bu şurubu içerse öksürüğü geçer."
+      ],
+      "a": "Öksürüyor ve iştahı yok.",
+      "why": "[[Öksürüyor ve iştahı yok.]]",
+      "say": "Öksürüyor ve iştahı yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Doktor Bey, oğlum yine hasta. Ne yapmalıyım?",
+       "Ateşi çıkarsa ne yapayım?",
+       "Üç gün bu şurubu içerse öksürüğü geçer.",
+       "Evet, ekimde getirirseniz aşısını yaparız."
+      ],
+      "a": "Üç gün bu şurubu içerse öksürüğü geçer.",
+      "why": "[[Üç gün bu şurubu içerse öksürüğü geçer.]]",
+      "say": "Üç gün bu şurubu içerse öksürüğü geçer."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Doktor Bey, oğlum yine hasta. Ne yapmalıyım?",
+       "Evet, ekimde getirirseniz aşısını yaparız.",
+       "Ateşi çıkarsa ne yapayım?",
+       "Öksürüyor ve iştahı yok."
+      ],
+      "a": "Ateşi çıkarsa ne yapayım?",
+      "why": "[[Ateşi çıkarsa ne yapayım?]]",
+      "say": "Ateşi çıkarsa ne yapayım?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kış için aşı tavsiye eder misiniz?",
+       "Belirtileri neler?",
+       "Ilık suyla bir havlu ıslatıp alnına koyun. Yine düşmezse beni arayın.",
+       "Ateşi çıkarsa ne yapayım?"
+      ],
+      "a": "Ilık suyla bir havlu ıslatıp alnına koyun. Yine düşmezse beni arayın.",
+      "why": "[[Ilık suyla bir havlu ıslatıp alnına koyun. Yine düşmezse beni arayın.]]",
+      "say": "Ilık suyla bir havlu ıslatıp alnına koyun. Yine düşmezse beni arayın."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kış için aşı tavsiye eder misiniz?",
+       "Evet, ekimde getirirseniz aşısını yaparız.",
+       "Belirtileri neler?",
+       "Doktor Bey, oğlum yine hasta. Ne yapmalıyım?"
+      ],
+      "a": "Kış için aşı tavsiye eder misiniz?",
+      "why": "[[Kış için aşı tavsiye eder misiniz?]]",
+      "say": "Kış için aşı tavsiye eder misiniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Üç gün bu şurubu içerse öksürüğü geçer.",
+       "Belirtileri neler?",
+       "Evet, ekimde getirirseniz aşısını yaparız.",
+       "Doktor Bey, oğlum yine hasta. Ne yapmalıyım?"
+      ],
+      "a": "Evet, ekimde getirirseniz aşısını yaparız.",
+      "why": "[[Evet, ekimde getirirseniz aşısını yaparız.]]",
+      "say": "Evet, ekimde getirirseniz aşısını yaparız."
+     },
+     {
+      "t": "mcq",
+      "q": "Yo‘tal qanday o‘tadi?",
+      "opts": [
+       "emlansa",
+       "uch kun sirop ichsa",
+       "ko‘p suv ichsa",
+       "bir hafta yotsa"
+      ],
+      "a": "uch kun sirop ichsa",
+      "why": "[[Üç gün bu şurubu içerse öksürüğü geçer.]]",
+      "say": "Üç gün bu şurubu içerse öksürüğü geçer."
+     },
+     {
+      "t": "mcq",
+      "q": "Isitma chiqsa, onasi nima qiladi?",
+      "opts": [
+       "peshonaga ho‘l sochiq qo‘yadi",
+       "darhol tez yordam chaqiradi",
+       "sovuq suv ichiradi",
+       "sirop beradi"
+      ],
+      "a": "peshonaga ho‘l sochiq qo‘yadi",
+      "why": "[[Ilık suyla bir havlu ıslatıp alnına koyun.]]",
+      "say": "Ateşi çıkarsa ne yapayım? Ilık suyla bir havlu ıslatıp alnına koyun. Yine düşmezse beni arayın."
+     },
+     {
+      "t": "mcq",
+      "q": "Emlash qachon?",
+      "opts": [
+       "oktabrda",
+       "yanvarda",
+       "noyabrda",
+       "hozir"
+      ],
+      "a": "oktabrda",
+      "why": "[[ekimde getirirseniz aşısını yaparız]]",
+      "say": "Evet, ekimde getirirseniz aşısını yaparız."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Do‘stingiz kasal. Unga -(i)rse bilan maslahatlar yozing (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Sevgili Emre, hasta olduğunu duyunca çok üzüldüm. Bence birkaç gün evde kalmalısın. Bol su içersen ve erken yatarsan çabuk iyileşirsin. Meyve yersen bağışıklığın da güçlenir. Ateşin çıkarsa hemen doktora git. Doktor ilaç verirse onu düzenli iç. Okula gelirsen hastalığını arkadaşlarına yayarsın, bu yüzden acele etme. Canın sıkılırsa beni ara, konuşuruz. İyileşirsen pazar günü birlikte sinemaya gideriz. Geçmiş olsun!",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 234,
+  "title": "Gelmezsen gitmem: -mezse",
+  "focus": "«-masa» shartini va shart bilan savolni tuzasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Gelmezsen gitmem: -mezse",
+    "min": 12,
+    "explain": "**Inkor shart: -mez / -maz va -se / -sa:** «-masa»\n[[gelmez]] → [[gelmezse]] — kelmasa; [[yapmaz]] → [[yapmazsa]] — qilmasa\n\n**Shaxslar:**\nmen: [[gelmezsem]], [[yapmazsam]]\nsen: [[gelmezsen]], [[yapmazsan]]\nu: [[gelmezse]], [[yapmazsa]]\nbiz: [[gelmezsek]], [[yapmazsak]]\nsiz: [[gelmezseniz]], [[yapmazsanız]]\nular: [[gelmezlerse]], [[yapmazlarsa]]\n\nDiqqat: oddiy inkorda men — [[gelmem]], biz — [[gelmeyiz]]; shartda esa hammada **z** bor: [[gelmezsem]], [[gelmezsek]].\n\n[[Kahvaltı yapmazsan başın ağrır.]] — Nonushta qilmasang, boshing og‘riydi.\n[[Yürümezsek kilo alırız.]] — Yurmasak, semiramiz.\n**-emezse:** [[Uyuyamazsam süt içerim.]] — Uxlay olmasam, sut ichaman.\n\n**Savol — bosh gapda:** [[Yağmur yağarsa ne yapacağız?]] — Yomg‘ir yog‘sa, nima qilamiz?\n[[Gelmezse kızar mısın?]] — Kelmasa, jahling chiqadimi?\n\n**Maslahat qolipi:** [[Az yersen iyi olur.]] — Kam yesang, yaxshi bo‘ladi.\n\n⚠️ Aldamchi: [[şeker hastalığı]] — qandli diabet; [[tansiyon]] — qon bosimi («tansiq» emas).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Kahvaltı yap___ başın ağrır.]] (sen, -masang)",
+      "opts": [
+       "marsan",
+       "mezsen",
+       "mazsam",
+       "mazsan"
+      ],
+      "a": "mazsan",
+      "why": "a → -mazsan: [[yapmazsan]].",
+      "sayA": "Kahvaltı yapmazsan başın ağrır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Yürü___ kilo alırız.]] (biz, -masak)",
+      "opts": [
+       "mezsem",
+       "meyizse",
+       "mazsak",
+       "mezsek"
+      ],
+      "a": "mezsek",
+      "why": "ü → -mezsek: [[yürümezsek]].",
+      "sayA": "Yürümezsek kilo alırız."
+     },
+     {
+      "t": "mcq",
+      "q": "«Kelmasam»:",
+      "opts": [
+       "gelmezsem",
+       "gelmersem",
+       "gelmesemki",
+       "gelmemse"
+      ],
+      "a": "gelmezsem",
+      "why": "Shartda z hamma shaxsda: [[gelmezsem]].",
+      "sayA": "gelmezsem"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Uyuyamazsam süt içerim.]] — ma’nosi?",
+      "opts": [
+       "Uxlay olmasam, sut ichaman.",
+       "Uxlamasdan sut ichaman.",
+       "Uxlasam, sut ichmayman.",
+       "Sut ichmasam, uxlay olmayman."
+      ],
+      "a": "Uxlay olmasam, sut ichaman.",
+      "why": "[[uyuyamazsam]] — uxlay olmasam.",
+      "say": "Uyuyamazsam süt içerim."
+     },
+     {
+      "t": "mcq",
+      "q": "«Kam yesang, yaxshi bo‘ladi»:",
+      "opts": [
+       "Az yemezsen iyi olur.",
+       "Az yedikçe iyi oldu.",
+       "Az yerken iyi olur.",
+       "Az yersen iyi olur."
+      ],
+      "a": "Az yersen iyi olur.",
+      "why": "Maslahat: [[Az yersen iyi olur.]]",
+      "sayA": "Az yersen iyi olur."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Yağmur yağar___ ne yapacağız?]]",
+      "opts": [
+       "se",
+       "sak",
+       "ysa",
+       "sa"
+      ],
+      "a": "sa",
+      "why": "a → -sa: [[yağarsa]].",
+      "sayA": "Yağmur yağarsa ne yapacağız?"
+     },
+     {
+      "t": "gap",
+      "q": "«Siz kelmasangiz» (gelmek): Siz ___",
+      "a": "gelmezseniz",
+      "why": "[[Siz gelmezseniz.]]",
+      "sayA": "Siz gelmezseniz."
+     },
+     {
+      "t": "gap",
+      "q": "«Dori ichmasa» (içmek, u): İlaç ___ iyileşmez.",
+      "a": "içmezse|icmezse",
+      "why": "[[İlaç içmezse iyileşmez.]]",
+      "sayA": "İlaç içmezse iyileşmez."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "tansiyon",
+      "pos": "",
+      "uz": "qon bosimi",
+      "ex": "Tuz tansiyonu yükseltir. — Tuz qon bosimini oshiradi",
+      "pic": "🩺"
+     },
+     {
+      "w": "kolesterol",
+      "pos": "",
+      "uz": "xolesterin",
+      "ex": "Dedemin kolesterolü yüksek. — Bobomning xolesterini baland",
+      "pic": "🧈"
+     },
+     {
+      "w": "kalori",
+      "pos": "",
+      "uz": "kaloriya",
+      "ex": "Cevizin kalorisi yüksektir. — Yong‘oqning kaloriyasi yuqori",
+      "pic": "🔢"
+     },
+     {
+      "w": "kilo vermek",
+      "pos": "",
+      "uz": "ozmoq",
+      "ex": "Üç ayda beş kilo verdim. — Uch oyda besh kilo ozdim",
+      "pic": "⚖️"
+     },
+     {
+      "w": "damar",
+      "pos": "",
+      "uz": "qon tomir",
+      "ex": "Sigara damarları daraltır. — Sigaret qon tomirlarni toraytiradi",
+      "pic": "❤️"
+     },
+     {
+      "w": "kemik",
+      "pos": "",
+      "uz": "suyak",
+      "ex": "Süt kemikler için faydalı. — Sut suyaklar uchun foydali",
+      "pic": "🦴"
+     },
+     {
+      "w": "sindirim",
+      "pos": "",
+      "uz": "hazm qilish",
+      "ex": "Lifli yiyecekler sindirimi kolaylaştırır. — Kletchatkali ovqatlar hazmni osonlashtiradi",
+      "pic": "🥦"
+     },
+     {
+      "w": "şeker hastalığı",
+      "pos": "",
+      "uz": "qandli diabet",
+      "ex": "Şeker hastalığı olanlar tatlı yemez. — Qandli diabeti borlar shirinlik yemaydi",
+      "pic": "🍬"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«hazm qilish» turkchada qaysi?",
+      "opts": [
+       "rektör",
+       "bağlantı",
+       "sindirim",
+       "takım"
+      ],
+      "a": "sindirim",
+      "why": "[[Lifli yiyecekler sindirimi kolaylaştırır.]] — Kletchatkali ovqatlar hazmni osonlashtiradi.",
+      "sayA": "sindirim"
+     },
+     {
+      "t": "mcq",
+      "q": "«qon bosimi» turkchada qaysi?",
+      "opts": [
+       "sınıf arkadaşı",
+       "kan",
+       "muhabir",
+       "tansiyon"
+      ],
+      "a": "tansiyon",
+      "why": "[[Tuz tansiyonu yükseltir.]] — Tuz qon bosimini oshiradi.",
+      "sayA": "tansiyon"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "muhandis",
+       "aktyor, o‘yinchi",
+       "xolesterin",
+       "meva"
+      ],
+      "a": "xolesterin",
+      "why": "[[kolesterol]] — xolesterin.",
+      "say": "kolesterol"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sindirim]] — ma’nosi?",
+      "opts": [
+       "hazm qilish",
+       "kamondan otish (sport)",
+       "bekinmachoq",
+       "gul"
+      ],
+      "a": "hazm qilish",
+      "why": "[[Lifli yiyecekler sindirimi kolaylaştırır.]] — Kletchatkali ovqatlar hazmni osonlashtiradi.",
+      "say": "sindirim"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "teatr",
+       "ozmoq",
+       "kalit",
+       "bobo"
+      ],
+      "a": "ozmoq",
+      "why": "[[kilo vermek]] — ozmoq.",
+      "say": "kilo vermek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kalori]] — ma’nosi?",
+      "opts": [
+       "tayyor",
+       "kaloriya",
+       "tirishqoq, mehnatkash",
+       "uyushma, jamiyat (tashkilot)"
+      ],
+      "a": "kaloriya",
+      "why": "[[Cevizin kalorisi yüksektir.]] — Yong‘oqning kaloriyasi yuqori.",
+      "say": "kalori"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tansiyon]] — ma’nosi?",
+      "opts": [
+       "pushaymon",
+       "nonushta",
+       "yetib borish",
+       "qon bosimi"
+      ],
+      "a": "qon bosimi",
+      "why": "[[Tuz tansiyonu yükseltir.]] — Tuz qon bosimini oshiradi.",
+      "say": "tansiyon"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ilk, birinchi",
+       "qon bosimi",
+       "ilon",
+       "mashq (jismoniy)"
+      ],
+      "a": "qon bosimi",
+      "why": "[[tansiyon]] — qon bosimi.",
+      "say": "tansiyon"
+     },
+     {
+      "t": "mcq",
+      "q": "«qandli diabet» turkchada qaysi?",
+      "opts": [
+       "şeker hastalığı",
+       "kavşak",
+       "yoksulluk",
+       "dün akşam"
+      ],
+      "a": "şeker hastalığı",
+      "why": "[[Şeker hastalığı olanlar tatlı yemez.]] — Qandli diabeti borlar shirinlik yemaydi.",
+      "sayA": "şeker hastalığı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kilo vermek]] — ma’nosi?",
+      "opts": [
+       "xat",
+       "ozmoq",
+       "mix",
+       "orol"
+      ],
+      "a": "ozmoq",
+      "why": "[[Üç ayda beş kilo verdim.]] — Uch oyda besh kilo ozdim.",
+      "say": "kilo vermek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kolesterol]] — ma’nosi?",
+      "opts": [
+       "gumbaz",
+       "xolesterin",
+       "qari, keksa",
+       "kishi"
+      ],
+      "a": "xolesterin",
+      "why": "[[Dedemin kolesterolü yüksek.]] — Bobomning xolesterini baland.",
+      "say": "kolesterol"
+     },
+     {
+      "t": "mcq",
+      "q": "«qon tomir» turkchada qaysi?",
+      "opts": [
+       "çimen",
+       "tehlikeli",
+       "sözcü",
+       "damar"
+      ],
+      "a": "damar",
+      "why": "[[Sigara damarları daraltır.]] — Sigaret qon tomirlarni toraytiradi.",
+      "sayA": "damar"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kaloriya",
+       "muammo",
+       "sumka",
+       "erta"
+      ],
+      "a": "kaloriya",
+      "why": "[[kalori]] — kaloriya.",
+      "say": "kalori"
+     },
+     {
+      "t": "mcq",
+      "q": "[[damar]] — ma’nosi?",
+      "opts": [
+       "qon tomir",
+       "bankrot bo‘lmoq, sinmoq",
+       "hujjatli film",
+       "talab"
+      ],
+      "a": "qon tomir",
+      "why": "[[Sigara damarları daraltır.]] — Sigaret qon tomirlarni toraytiradi.",
+      "say": "damar"
+     },
+     {
+      "t": "mcq",
+      "q": "[[şeker hastalığı]] — ma’nosi?",
+      "opts": [
+       "pushti",
+       "vakil",
+       "har doim",
+       "qandli diabet"
+      ],
+      "a": "qandli diabet",
+      "why": "[[Şeker hastalığı olanlar tatlı yemez.]] — Qandli diabeti borlar shirinlik yemaydi.",
+      "say": "şeker hastalığı"
+     },
+     {
+      "t": "mcq",
+      "q": "«xolesterin» turkchada qaysi?",
+      "opts": [
+       "kesmek",
+       "aniden",
+       "gelin",
+       "kolesterol"
+      ],
+      "a": "kolesterol",
+      "why": "[[Dedemin kolesterolü yüksek.]] — Bobomning xolesterini baland.",
+      "sayA": "kolesterol"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kemik]] — ma’nosi?",
+      "opts": [
+       "nevara",
+       "oyoq (sondan to‘piqqacha)",
+       "suyak",
+       "kotlet, kabob (qiymadan)"
+      ],
+      "a": "suyak",
+      "why": "[[Süt kemikler için faydalı.]] — Sut suyaklar uchun foydali.",
+      "say": "kemik"
+     },
+     {
+      "t": "mcq",
+      "q": "«kaloriya» turkchada qaysi?",
+      "opts": [
+       "inatçı",
+       "nefes",
+       "telaffuz",
+       "kalori"
+      ],
+      "a": "kalori",
+      "why": "[[Cevizin kalorisi yüksektir.]] — Yong‘oqning kaloriyasi yuqori.",
+      "sayA": "kalori"
+     },
+     {
+      "t": "mcq",
+      "q": "«suyak» turkchada qaysi?",
+      "opts": [
+       "kemik",
+       "muhtar",
+       "hadi",
+       "malzeme"
+      ],
+      "a": "kemik",
+      "why": "[[Süt kemikler için faydalı.]] — Sut suyaklar uchun foydali.",
+      "sayA": "kemik"
+     },
+     {
+      "t": "mcq",
+      "q": "«ozmoq» turkchada qaysi?",
+      "opts": [
+       "kilo vermek",
+       "sarımsak",
+       "talep",
+       "okumak"
+      ],
+      "a": "kilo vermek",
+      "why": "[[Üç ayda beş kilo verdim.]] — Uch oyda besh kilo ozdim.",
+      "sayA": "kilo vermek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Kırk beş yaşındaki Murat Bey bir bankada çalışıyor. Her gün arabayla işe gidiyor, sekiz saat masada oturuyor, akşam da koltukta dizi izliyor.\nGeçen ay yıllık kontrole gitti. Doktor sonuçlara bakıp başını salladı:\n«Murat Bey, kolesterolünüz yüksek, tansiyonunuz da öyle. Böyle devam ederseniz beş yıl sonra kalbiniz size teşekkür etmez.»\n«Peki ilaç içersem yetmez mi?» diye sordu. Doktor hemen cevap verdi:\n«Hareket etmezseniz hiçbir ilaç sizi kurtarmaz. Her gün yarım saat yürümezseniz damarlarınız yaşlanır. Süt içmezseniz kemikleriniz, spor yapmazsanız kaslarınız zayıflar.»\nMurat Bey eve üzgün döndü. Eşi Elif ona bir plan hazırladı: Arabayı satmayacaklar ama iki durak önce park edecekler. Akşam yemeğinde ekmek yoksa meyve var. Saat ondan sonra televizyon yok.\nİlk hafta Murat Bey çok zorlandı. «Tatlı yemezsem uyuyamam!» dedi ve gerçekten de uyuyamadı.\nAma üç ay sonra altı kilo verdi. Kontrolde doktor bu sefer gülümsedi: «İlacınızı bulmuşsunuz: kendi ayaklarınız!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Murat Bey qayerda ishlaydi?",
+      "opts": [
+       "shifoxonada",
+       "televideniyeda",
+       "bankda",
+       "maktabda"
+      ],
+      "a": "bankda",
+      "why": "[[Murat Bey bir bankada çalışıyor]]",
+      "sayA": "Murat Bey bir bankada çalışıyor"
+     },
+     {
+      "t": "mcq",
+      "q": "Uning nimasi yuqori chiqdi?",
+      "opts": [
+       "faqat qon bosimi",
+       "xolesterini va qon bosimi",
+       "faqat qandi",
+       "vazni va isitmasi"
+      ],
+      "a": "xolesterini va qon bosimi",
+      "why": "[[kolesterolünüz yüksek, tansiyonunuz da öyle]]",
+      "sayA": "kolesterolünüz yüksek, tansiyonunuz da öyle"
+     },
+     {
+      "t": "mcq",
+      "q": "Rejaga ko‘ra mashina nima bo‘ladi?",
+      "opts": [
+       "sotiladi",
+       "ikki bekat oldin qo‘yiladi",
+       "Elifga beriladi",
+       "uyda qoladi"
+      ],
+      "a": "ikki bekat oldin qo‘yiladi",
+      "why": "[[iki durak önce park edecekler]]",
+      "sayA": "iki durak önce park edecekler"
+     },
+     {
+      "t": "mcq",
+      "q": "Uch oyda necha kilo ozdi?",
+      "opts": [
+       "10",
+       "3",
+       "6",
+       "8"
+      ],
+      "a": "6",
+      "why": "[[Ama üç ay sonra altı kilo verdi.]]",
+      "sayA": "Ama üç ay sonra altı kilo verdi."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Sport zalida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Hocam, üç aydır geliyorum ama kilo veremiyorum.\nB: Yemeklerine dikkat etmezsen sadece spor yetmez.\nA: Akşamları biraz çikolata yiyorum, o kadar.\nB: Biraz mı? Dürüst olmazsan sana yardım edemem!\nA: Tamam tamam, bir paket. Yemezsem mutsuz oluyorum.\nB: Onun yerine meyve yersen hem mutlu hem hafif olursun.\nA: Peki bir gün antrenmana gelemezsem?\nB: O gün en az beş bin adım yürü.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki bir gün antrenmana gelemezsem?",
+       "Hocam, üç aydır geliyorum ama kilo veremiyorum.",
+       "O gün en az beş bin adım yürü.",
+       "Biraz mı? Dürüst olmazsan sana yardım edemem!"
+      ],
+      "a": "Hocam, üç aydır geliyorum ama kilo veremiyorum.",
+      "why": "[[Hocam, üç aydır geliyorum ama kilo veremiyorum.]]",
+      "say": "Hocam, üç aydır geliyorum ama kilo veremiyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hocam, üç aydır geliyorum ama kilo veremiyorum.",
+       "Peki bir gün antrenmana gelemezsem?",
+       "Biraz mı? Dürüst olmazsan sana yardım edemem!",
+       "Yemeklerine dikkat etmezsen sadece spor yetmez."
+      ],
+      "a": "Yemeklerine dikkat etmezsen sadece spor yetmez.",
+      "why": "[[Yemeklerine dikkat etmezsen sadece spor yetmez.]]",
+      "say": "Yemeklerine dikkat etmezsen sadece spor yetmez."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Akşamları biraz çikolata yiyorum, o kadar.",
+       "Yemeklerine dikkat etmezsen sadece spor yetmez.",
+       "Biraz mı? Dürüst olmazsan sana yardım edemem!",
+       "O gün en az beş bin adım yürü."
+      ],
+      "a": "Akşamları biraz çikolata yiyorum, o kadar.",
+      "why": "[[Akşamları biraz çikolata yiyorum, o kadar.]]",
+      "say": "Akşamları biraz çikolata yiyorum, o kadar."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Biraz mı? Dürüst olmazsan sana yardım edemem!",
+       "Tamam tamam, bir paket. Yemezsem mutsuz oluyorum.",
+       "O gün en az beş bin adım yürü.",
+       "Hocam, üç aydır geliyorum ama kilo veremiyorum."
+      ],
+      "a": "Biraz mı? Dürüst olmazsan sana yardım edemem!",
+      "why": "[[Biraz mı? Dürüst olmazsan sana yardım edemem!]]",
+      "say": "Biraz mı? Dürüst olmazsan sana yardım edemem!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tamam tamam, bir paket. Yemezsem mutsuz oluyorum.",
+       "Yemeklerine dikkat etmezsen sadece spor yetmez.",
+       "Peki bir gün antrenmana gelemezsem?",
+       "O gün en az beş bin adım yürü."
+      ],
+      "a": "Tamam tamam, bir paket. Yemezsem mutsuz oluyorum.",
+      "why": "[[Tamam tamam, bir paket. Yemezsem mutsuz oluyorum.]]",
+      "say": "Tamam tamam, bir paket. Yemezsem mutsuz oluyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tamam tamam, bir paket. Yemezsem mutsuz oluyorum.",
+       "O gün en az beş bin adım yürü.",
+       "Hocam, üç aydır geliyorum ama kilo veremiyorum.",
+       "Onun yerine meyve yersen hem mutlu hem hafif olursun."
+      ],
+      "a": "Onun yerine meyve yersen hem mutlu hem hafif olursun.",
+      "why": "[[Onun yerine meyve yersen hem mutlu hem hafif olursun.]]",
+      "say": "Onun yerine meyve yersen hem mutlu hem hafif olursun."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hocam, üç aydır geliyorum ama kilo veremiyorum.",
+       "Onun yerine meyve yersen hem mutlu hem hafif olursun.",
+       "Peki bir gün antrenmana gelemezsem?",
+       "O gün en az beş bin adım yürü."
+      ],
+      "a": "Peki bir gün antrenmana gelemezsem?",
+      "why": "[[Peki bir gün antrenmana gelemezsem?]]",
+      "say": "Peki bir gün antrenmana gelemezsem?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "O gün en az beş bin adım yürü.",
+       "Peki bir gün antrenmana gelemezsem?",
+       "Akşamları biraz çikolata yiyorum, o kadar.",
+       "Onun yerine meyve yersen hem mutlu hem hafif olursun."
+      ],
+      "a": "O gün en az beş bin adım yürü.",
+      "why": "[[O gün en az beş bin adım yürü.]]",
+      "say": "O gün en az beş bin adım yürü."
+     },
+     {
+      "t": "mcq",
+      "q": "Ozish uchun sportdan tashqari nima kerak?",
+      "opts": [
+       "dori",
+       "yangi zal",
+       "ovqatga e’tibor",
+       "ko‘p uyqu"
+      ],
+      "a": "ovqatga e’tibor",
+      "why": "[[Yemeklerine dikkat etmezsen sadece spor yetmez.]]",
+      "say": "Yemeklerine dikkat etmezsen sadece spor yetmez."
+     },
+     {
+      "t": "mcq",
+      "q": "A kechqurun aslida qancha shokolad yeydi?",
+      "opts": [
+       "umuman yemaydi",
+       "bir paket",
+       "bir bo‘lak",
+       "ikki paket"
+      ],
+      "a": "bir paket",
+      "why": "[[Tamam tamam, bir paket.]]",
+      "say": "Tamam tamam, bir paket. Yemezsem mutsuz oluyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Mashg‘ulotga kela olmasa nima qiladi?",
+      "opts": [
+       "ertasiga ikki marta keladi",
+       "uyda dam oladi",
+       "kamida 5000 qadam yuradi",
+       "kam yeydi"
+      ],
+      "a": "kamida 5000 qadam yuradi",
+      "why": "[[O gün en az beş bin adım yürü.]]",
+      "say": "Peki bir gün antrenmana gelemezsem? O gün en az beş bin adım yürü."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Sog‘lom turmush haqida ogohlantirishlar yozing: nima qilmasak, nima bo‘ladi? -mezse dan foydalaning (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Sağlığımıza dikkat etmezsek yaşlanınca çok pişman oluruz. Örneğin, spor yapmazsak kaslarımız zayıflar. Süt içmezsek kemiklerimiz güçlü olmaz. Geceleri uyumazsak ertesi gün derste hiçbir şey anlamayız. Çok tuz yersek tansiyonumuz yükselir. Ben her sabah yürüyorum. Yürümezsem kendimi halsiz hissediyorum. Babam ise şekeri bıraktı ve dört kilo verdi. Siz de az yer, çok yürürseniz uzun yaşarsınız.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 235,
+  "title": "Okuyorsan, gittiyse, gelecekse",
+  "focus": "Shartni hozirgi, o‘tgan va kelasi zamonda aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Okuyorsan, gittiyse, gelecekse",
+    "min": 12,
+    "explain": "**Shart qo‘shimchasi boshqa zamonlarga ham qo‘shiladi.**\n\n**1. -(i)yorsa — «-yotgan bo‘lsa»** (hozir shunday bo‘lsa):\n[[Ders çalışıyorsan gürültü yapmayalım.]] — Dars qilayotgan bo‘lsang, shovqin qilmaylik.\n[[İstiyorsan seninle gelirim.]] — Xohlasang, sen bilan boraman.\nshaxslar: [[geliyorsam]], [[geliyorsan]], [[geliyorsa]], [[geliyorsak]], [[geliyorsanız]], [[geliyorlarsa]]\n\n**2. -diyse / -dıysa / -duysa / -düyse — «-gan bo‘lsa»:**\n[[İlacını içtiysen uyuyabilirsin.]] — Doringni ichgan bo‘lsang, uxlasang bo‘ladi.\n[[Ameliyat bittiyse doktoru görelim.]] — Operatsiya tugagan bo‘lsa, shifokorni ko‘raylik.\nshaxslar: [[geldiysem]], [[geldiysen]], [[geldiyse]], [[geldiysek]], [[geldiyseniz]], [[geldilerse]]\n\n**3. -(y)ecekse / -(y)acaksa — «-moqchi bo‘lsa»:**\n[[Doktora gideceksen kartını al.]] — Shifokorga bormoqchi bo‘lsang, kartangni ol.\n[[Yarın gelmeyeceksen haber ver.]] — Ertaga kelmaydigan bo‘lsang, xabar ber.\nshaxslar: [[geleceksem]], [[geleceksen]], [[gelecekse]], [[geleceksek]], [[gelecekseniz]], [[geleceklerse]]\n\n**4. -mişse:** [[Uyumuşsa uyandırma.]] — Uxlab qolgan bo‘lsa, uyg‘otma.\n**Inkor:** [[gelmiyorsa]], [[gelmediyse]], [[gelmeyecekse]]\n\n**Farq:** [[Gelirsen]] — kelsang (kelishing noma’lum); [[geleceksen]] — kelmoqchi bo‘lsang (niyat).\n\n⚠️ Aldamchi: [[ameliyat]] — operatsiya («amaliyot» emas; amaliyot — [[uygulama]]).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Ders çalışıyor___ gürültü yapmayalım.]] (sen)",
+      "opts": [
+       "sam",
+       "san",
+       "sen",
+       "ysan"
+      ],
+      "a": "san",
+      "why": "o → -san: [[çalışıyorsan]].",
+      "sayA": "Ders çalışıyorsan gürültü yapmayalım."
+     },
+     {
+      "t": "mcq",
+      "q": "[[İlacını iç___ uyuyabilirsin.]] (ichgan bo‘lsang)",
+      "opts": [
+       "erken",
+       "tiysen",
+       "tiysem",
+       "diysen"
+      ],
+      "a": "tiysen",
+      "why": "ç dan keyin t: [[içtiysen]].",
+      "sayA": "İlacını içtiysen uyuyabilirsin."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Doktora gid___ kartını al.]] (bormoqchi bo‘lsang)",
+      "opts": [
+       "iyorsak",
+       "ersek",
+       "eceksen",
+       "eceksem"
+      ],
+      "a": "eceksen",
+      "why": "[[gidecek]] → [[gideceksen]].",
+      "sayA": "Doktora gideceksen kartını al."
+     },
+     {
+      "t": "mcq",
+      "q": "«Operatsiya tugagan bo‘lsa»:",
+      "opts": [
+       "Ameliyat bitecekse",
+       "Ameliyat bitmediyse",
+       "Ameliyat bittiyse",
+       "Ameliyat bitiyorsa"
+      ],
+      "a": "Ameliyat bittiyse",
+      "why": "-di va -yse: [[bittiyse]].",
+      "sayA": "bittiyse"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Uyumuşsa uyandırma.]] — ma’nosi?",
+      "opts": [
+       "Uxlamagan bo‘lsa, uyg‘ot.",
+       "Uxlab qolgan bo‘lsa, uyg‘otma.",
+       "Uyg‘ongan bo‘lsa, uxlatma.",
+       "Uxlamoqchi bo‘lsa, uyg‘otma."
+      ],
+      "a": "Uxlab qolgan bo‘lsa, uyg‘otma.",
+      "why": "-miş va -sa: [[uyumuşsa]].",
+      "say": "Uyumuşsa uyandırma."
+     },
+     {
+      "t": "mcq",
+      "q": "[[ameliyat]] — ma’nosi?",
+      "opts": [
+       "amaliyot",
+       "operatsiya",
+       "amal, ish",
+       "tekshiruv"
+      ],
+      "a": "operatsiya",
+      "why": "Aldamchi: [[ameliyat]] — operatsiya.",
+      "say": "ameliyat"
+     },
+     {
+      "t": "gap",
+      "q": "«Xohlayotgan bo‘lsang, boraman» (istemek): ___ giderim.",
+      "a": "istiyorsan",
+      "why": "[[İstiyorsan giderim.]]",
+      "sayA": "İstiyorsan giderim."
+     },
+     {
+      "t": "gap",
+      "q": "«Kelmaydigan bo‘lsang, xabar ber» (gelmek): ___ haber ver.",
+      "a": "gelmeyeceksen",
+      "why": "[[Gelmeyeceksen haber ver.]]",
+      "sayA": "Gelmeyeceksen haber ver."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "ameliyat",
+      "pos": "",
+      "uz": "operatsiya",
+      "ex": "Ameliyat iki saat sürdü. — Operatsiya ikki soat davom etdi",
+      "pic": "🏥"
+     },
+     {
+      "w": "cerrah",
+      "pos": "",
+      "uz": "jarroh",
+      "ex": "Cerrah ellerini yıkadı. — Jarroh qo‘llarini yuvdi",
+      "pic": "👨‍⚕️"
+     },
+     {
+      "w": "doz",
+      "pos": "",
+      "uz": "doza",
+      "ex": "Bu ilacın dozu çok yüksek. — Bu dorining dozasi juda yuqori",
+      "pic": "💊"
+     },
+     {
+      "w": "yan etki",
+      "pos": "",
+      "uz": "nojo‘ya ta’sir",
+      "ex": "Her ilacın yan etkisi vardır. — Har dorining nojo‘ya ta’siri bor",
+      "pic": "⚠️"
+     },
+     {
+      "w": "hamile",
+      "pos": "",
+      "uz": "homilador",
+      "ex": "Hamileler bu ilacı içmemeli. — Homiladorlar bu dorini ichmasligi kerak",
+      "pic": "🤰"
+     },
+     {
+      "w": "taburcu olmak",
+      "pos": "",
+      "uz": "shifoxonadan chiqmoq",
+      "ex": "Babam dün taburcu oldu. — Otam kecha shifoxonadan chiqdi",
+      "pic": "🚪"
+     },
+     {
+      "w": "tahlil",
+      "pos": "",
+      "uz": "tahlil, analiz",
+      "ex": "Kan tahlili için aç gelin. — Qon tahlili uchun och keling",
+      "pic": "🩸"
+     },
+     {
+      "w": "uzman",
+      "pos": "",
+      "uz": "mutaxassis",
+      "ex": "Uzman bir doktor bulduk. — Mutaxassis shifokor topdik",
+      "pic": "🎓"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[taburcu olmak]] — ma’nosi?",
+      "opts": [
+       "shifoxonadan chiqmoq",
+       "chet ellik; notanish",
+       "dasturxonga tortmoq",
+       "chap"
+      ],
+      "a": "shifoxonadan chiqmoq",
+      "why": "[[Babam dün taburcu oldu.]] — Otam kecha shifoxonadan chiqdi.",
+      "say": "taburcu olmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tahlil]] — ma’nosi?",
+      "opts": [
+       "maslahatchi, ilmiy rahbar",
+       "hurmat",
+       "tahlil, analiz",
+       "narx"
+      ],
+      "a": "tahlil, analiz",
+      "why": "[[Kan tahlili için aç gelin.]] — Qon tahlili uchun och keling.",
+      "say": "tahlil"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mutaxassis",
+       "yo‘l harakati, tirbandlik",
+       "nima",
+       "unutuvchan, parishonxotir"
+      ],
+      "a": "mutaxassis",
+      "why": "[[uzman]] — mutaxassis.",
+      "say": "uzman"
+     },
+     {
+      "t": "mcq",
+      "q": "«jarroh» turkchada qaysi?",
+      "opts": [
+       "emin",
+       "sandık",
+       "tırmanış",
+       "cerrah"
+      ],
+      "a": "cerrah",
+      "why": "[[Cerrah ellerini yıkadı.]] — Jarroh qo‘llarini yuvdi.",
+      "sayA": "cerrah"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yan etki]] — ma’nosi?",
+      "opts": [
+       "nojo‘ya ta’sir",
+       "jamoa",
+       "fursat, imkon",
+       "kampus"
+      ],
+      "a": "nojo‘ya ta’sir",
+      "why": "[[Her ilacın yan etkisi vardır.]] — Har dorining nojo‘ya ta’siri bor.",
+      "say": "yan etki"
+     },
+     {
+      "t": "mcq",
+      "q": "[[doz]] — ma’nosi?",
+      "opts": [
+       "soya",
+       "jirafa",
+       "doza",
+       "sinmoq"
+      ],
+      "a": "doza",
+      "why": "[[Bu ilacın dozu çok yüksek.]] — Bu dorining dozasi juda yuqori.",
+      "say": "doz"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yubka",
+       "nojo‘ya ta’sir",
+       "ko‘rik (shifokor)",
+       "platforma"
+      ],
+      "a": "nojo‘ya ta’sir",
+      "why": "[[yan etki]] — nojo‘ya ta’sir.",
+      "say": "yan etki"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "allergiya",
+       "homilador",
+       "o‘quvchi, kitobxon",
+       "hudud, mintaqa"
+      ],
+      "a": "homilador",
+      "why": "[[hamile]] — homilador.",
+      "say": "hamile"
+     },
+     {
+      "t": "mcq",
+      "q": "[[cerrah]] — ma’nosi?",
+      "opts": [
+       "jarroh",
+       "uyqu xaltasi",
+       "kulgili",
+       "fabrika, zavod"
+      ],
+      "a": "jarroh",
+      "why": "[[Cerrah ellerini yıkadı.]] — Jarroh qo‘llarini yuvdi.",
+      "say": "cerrah"
+     },
+     {
+      "t": "mcq",
+      "q": "[[uzman]] — ma’nosi?",
+      "opts": [
+       "boshpana (hayvonlar uchun ham)",
+       "ko‘pincha",
+       "mutaxassis",
+       "tanimoq"
+      ],
+      "a": "mutaxassis",
+      "why": "[[Uzman bir doktor bulduk.]] — Mutaxassis shifokor topdik.",
+      "say": "uzman"
+     },
+     {
+      "t": "mcq",
+      "q": "«mutaxassis» turkchada qaysi?",
+      "opts": [
+       "uzman",
+       "dağ",
+       "ortak",
+       "duvar"
+      ],
+      "a": "uzman",
+      "why": "[[Uzman bir doktor bulduk.]] — Mutaxassis shifokor topdik.",
+      "sayA": "uzman"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shifoxonadan chiqmoq",
+       "haydovchi",
+       "o‘rnak olmoq",
+       "ruxsat etilgan, erkin"
+      ],
+      "a": "shifoxonadan chiqmoq",
+      "why": "[[taburcu olmak]] — shifoxonadan chiqmoq.",
+      "say": "taburcu olmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«doza» turkchada qaysi?",
+      "opts": [
+       "doz",
+       "gelişmek",
+       "kulak",
+       "şehzade"
+      ],
+      "a": "doz",
+      "why": "[[Bu ilacın dozu çok yüksek.]] — Bu dorining dozasi juda yuqori.",
+      "sayA": "doz"
+     },
+     {
+      "t": "mcq",
+      "q": "«homilador» turkchada qaysi?",
+      "opts": [
+       "kuyruk",
+       "sermaye",
+       "bozulmak",
+       "hamile"
+      ],
+      "a": "hamile",
+      "why": "[[Hamileler bu ilacı içmemeli.]] — Homiladorlar bu dorini ichmasligi kerak.",
+      "sayA": "hamile"
+     },
+     {
+      "t": "mcq",
+      "q": "«nojo‘ya ta’sir» turkchada qaysi?",
+      "opts": [
+       "kur",
+       "kılıç",
+       "yan etki",
+       "devam etmek"
+      ],
+      "a": "yan etki",
+      "why": "[[Her ilacın yan etkisi vardır.]] — Har dorining nojo‘ya ta’siri bor.",
+      "sayA": "yan etki"
+     },
+     {
+      "t": "mcq",
+      "q": "«operatsiya» turkchada qaysi?",
+      "opts": [
+       "ameliyat",
+       "biniş",
+       "damat",
+       "yasak"
+      ],
+      "a": "ameliyat",
+      "why": "[[Ameliyat iki saat sürdü.]] — Operatsiya ikki soat davom etdi.",
+      "sayA": "ameliyat"
+     },
+     {
+      "t": "mcq",
+      "q": "«shifoxonadan chiqmoq» turkchada qaysi?",
+      "opts": [
+       "sonra",
+       "taburcu olmak",
+       "hızlı",
+       "güvenilir"
+      ],
+      "a": "taburcu olmak",
+      "why": "[[Babam dün taburcu oldu.]] — Otam kecha shifoxonadan chiqdi.",
+      "sayA": "taburcu olmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«tahlil, analiz» turkchada qaysi?",
+      "opts": [
+       "genç",
+       "iyileşmek",
+       "tahlil",
+       "kepçe"
+      ],
+      "a": "tahlil",
+      "why": "[[Kan tahlili için aç gelin.]] — Qon tahlili uchun och keling.",
+      "sayA": "tahlil"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ameliyat]] — ma’nosi?",
+      "opts": [
+       "maqola",
+       "operatsiya",
+       "to‘q (rang)",
+       "tana, gavda"
+      ],
+      "a": "operatsiya",
+      "why": "[[Ameliyat iki saat sürdü.]] — Operatsiya ikki soat davom etdi.",
+      "say": "ameliyat"
+     },
+     {
+      "t": "mcq",
+      "q": "[[hamile]] — ma’nosi?",
+      "opts": [
+       "qirg‘ichdan o‘tkazmoq",
+       "navbat, qator",
+       "xolesterin",
+       "homilador"
+      ],
+      "a": "homilador",
+      "why": "[[Hamileler bu ilacı içmemeli.]] — Homiladorlar bu dorini ichmasligi kerak.",
+      "say": "hamile"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "HASTANEYE GELMEDEN ÖNCE OKUYUN\nSayın hastalarımız, ameliyat gününüz yaklaşıyorsa lütfen bu bilgileri dikkatle okuyun.\nAmeliyatınız sabah olacaksa önceki akşam saat ondan sonra hiçbir şey yemeyin. Öğleden sonra olacaksa sabah hafif bir çorba içebilirsiniz.\nDüzenli olarak ilaç kullanıyorsanız adını ve dozunu doktorunuza yazıp verin. Bazı ilaçların yan etkisi ameliyat sırasında tehlikeli olabilir.\nDaha önce ameliyat olduysanız veya bir ilaca alerjiniz varsa mutlaka söyleyin.\nHamileyseniz ya da hamile olduğunuzu düşünüyorsanız kan tahlili vermeden röntgen odasına girmeyin.\nSigara içiyorsanız en az iki hafta önce bırakın; bırakmadıysanız bunu cerrahtan saklamayın.\nO gün üşüttüyseniz, ateşiniz çıktıysa veya öksürüyorsanız bizi hemen arayın. Uzmanlarımız yeni bir tarih verecek.\nYanınızda biri kalacaksa onun adını da yazın. Kimse kalmayacaksa üzülmeyin: Hemşirelerimiz yirmi dört saat yanınızda.\nTaburcu olduysanız ve evde bir sorun yaşıyorsanız kapıdaki numarayı arayabilirsiniz.\nKorkuyorsanız bunu da söyleyin. Korkmak ayıp değil; soru sormak ise en iyi ilaçtır.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Operatsiya ertalab bo‘lsa, kechasi soat nechadan keyin yeyish mumkin emas?",
+      "opts": [
+       "10 dan",
+       "6 dan",
+       "8 dan",
+       "12 dan"
+      ],
+      "a": "10 dan",
+      "why": "[[önceki akşam saat ondan sonra hiçbir şey yemeyin]]",
+      "sayA": "önceki akşam saat ondan sonra hiçbir şey yemeyin"
+     },
+     {
+      "t": "mcq",
+      "q": "Doimiy dori ichadiganlar nima qiladi?",
+      "opts": [
+       "dorini tashlaydi",
+       "ikki baravar ichadi",
+       "nomi va dozasini yozib beradi",
+       "dorini olib kelmaydi"
+      ],
+      "a": "nomi va dozasini yozib beradi",
+      "why": "[[adını ve dozunu doktorunuza yazılı olarak verin]]",
+      "sayA": "adını ve dozunu doktorunuza yazılı olarak verin"
+     },
+     {
+      "t": "mcq",
+      "q": "Shamollagan bemor nima qilishi kerak?",
+      "opts": [
+       "darhol qo‘ng‘iroq qilishi",
+       "odatdagidek kelishi",
+       "sirop ichishi",
+       "uyda kutishi"
+      ],
+      "a": "darhol qo‘ng‘iroq qilishi",
+      "why": "[[öksürüyorsanız bizi hemen arayın]]",
+      "sayA": "öksürüyorsanız bizi hemen arayın"
+     },
+     {
+      "t": "mcq",
+      "q": "Yonida hech kim qolmaydigan bemorga kim qaraydi?",
+      "opts": [
+       "hamshiralar",
+       "jarroh",
+       "hech kim",
+       "boshqa bemorlar"
+      ],
+      "a": "hamshiralar",
+      "why": "[[Hemşirelerimiz yirmi dört saat yanınızda.]]",
+      "sayA": "Hemşirelerimiz yirmi dört saat yanınızda."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Operatsiyadan keyin",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Hemşire Hanım, babam uyandı mı?\nB: Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz.\nA: Ameliyat iyi geçtiyse ne zaman taburcu olur?\nB: Tahlil sonuçları iyiyse cuma günü evine gidebilir.\nA: Yanında ben kalacağım, olur mu?\nB: Kalacaksanız bu formu doldurun. Siz bir şey yediniz mi?\nA: Sabahtan beri yemedim.\nB: Yemediyseniz alt katta kafeterya var, çabuk gidip gelin!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tahlil sonuçları iyiyse cuma günü evine gidebilir.",
+       "Sabahtan beri yemedim.",
+       "Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz.",
+       "Hemşire Hanım, babam uyandı mı?"
+      ],
+      "a": "Hemşire Hanım, babam uyandı mı?",
+      "why": "[[Hemşire Hanım, babam uyandı mı?]]",
+      "say": "Hemşire Hanım, babam uyandı mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tahlil sonuçları iyiyse cuma günü evine gidebilir.",
+       "Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz.",
+       "Hemşire Hanım, babam uyandı mı?",
+       "Yanında ben kalacağım, olur mu?"
+      ],
+      "a": "Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz.",
+      "why": "[[Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz.]]",
+      "say": "Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sabahtan beri yemedim.",
+       "Ameliyat iyi geçtiyse ne zaman taburcu olur?",
+       "Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz.",
+       "Yanında ben kalacağım, olur mu?"
+      ],
+      "a": "Ameliyat iyi geçtiyse ne zaman taburcu olur?",
+      "why": "[[Ameliyat iyi geçtiyse ne zaman taburcu olur?]]",
+      "say": "Ameliyat iyi geçtiyse ne zaman taburcu olur?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kalacaksanız bu formu doldurun. Siz bir şey yediniz mi?",
+       "Tahlil sonuçları iyiyse cuma günü evine gidebilir.",
+       "Yemediyseniz alt katta kafeterya var, çabuk gidip gelin!",
+       "Hemşire Hanım, babam uyandı mı?"
+      ],
+      "a": "Tahlil sonuçları iyiyse cuma günü evine gidebilir.",
+      "why": "[[Tahlil sonuçları iyiyse cuma günü evine gidebilir.]]",
+      "say": "Tahlil sonuçları iyiyse cuma günü evine gidebilir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sabahtan beri yemedim.",
+       "Hemşire Hanım, babam uyandı mı?",
+       "Yanında ben kalacağım, olur mu?",
+       "Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz."
+      ],
+      "a": "Yanında ben kalacağım, olur mu?",
+      "why": "[[Yanında ben kalacağım, olur mu?]]",
+      "say": "Yanında ben kalacağım, olur mu?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sabahtan beri yemedim.",
+       "Kalacaksanız bu formu doldurun. Siz bir şey yediniz mi?",
+       "Ameliyat iyi geçtiyse ne zaman taburcu olur?",
+       "Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz."
+      ],
+      "a": "Kalacaksanız bu formu doldurun. Siz bir şey yediniz mi?",
+      "why": "[[Kalacaksanız bu formu doldurun. Siz bir şey yediniz mi?]]",
+      "say": "Kalacaksanız bu formu doldurun. Siz bir şey yediniz mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Henüz uyanmadı. Merak ediyorsanız kapıdan bakabilirsiniz.",
+       "Sabahtan beri yemedim.",
+       "Tahlil sonuçları iyiyse cuma günü evine gidebilir.",
+       "Hemşire Hanım, babam uyandı mı?"
+      ],
+      "a": "Sabahtan beri yemedim.",
+      "why": "[[Sabahtan beri yemedim.]]",
+      "say": "Sabahtan beri yemedim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hemşire Hanım, babam uyandı mı?",
+       "Yemediyseniz alt katta kafeterya var, çabuk gidip gelin!",
+       "Ameliyat iyi geçtiyse ne zaman taburcu olur?",
+       "Sabahtan beri yemedim."
+      ],
+      "a": "Yemediyseniz alt katta kafeterya var, çabuk gidip gelin!",
+      "why": "[[Yemediyseniz alt katta kafeterya var, çabuk gidip gelin!]]",
+      "say": "Yemediyseniz alt katta kafeterya var, çabuk gidip gelin!"
+     },
+     {
+      "t": "mcq",
+      "q": "Ota qachon uyga ketishi mumkin?",
+      "opts": [
+       "juma kuni",
+       "dushanba kuni",
+       "ertaga",
+       "bugun"
+      ],
+      "a": "juma kuni",
+      "why": "[[cuma günü evine gidebilir]]",
+      "say": "Tahlil sonuçları iyiyse cuma günü evine gidebilir."
+     },
+     {
+      "t": "mcq",
+      "q": "A otasi yonida qolsa nima qilishi kerak?",
+      "opts": [
+       "anketani to‘ldirishi",
+       "tahlil topshirishi",
+       "xalat kiyishi",
+       "pul to‘lashi"
+      ],
+      "a": "anketani to‘ldirishi",
+      "why": "[[Kalacaksanız bu formu doldurun.]]",
+      "say": "Yanında ben kalacağım, olur mu? Kalacaksanız bu formu doldurun. Siz bir şey yediniz mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Hamshira nimani tavsiya qiladi?",
+      "opts": [
+       "shifokorni kutishni",
+       "pastga tushib ovqatlanishni",
+       "uxlashni",
+       "uyga ketishni"
+      ],
+      "a": "pastga tushib ovqatlanishni",
+      "why": "[[Yemediyseniz alt katta kafeterya var]]",
+      "say": "Sabahtan beri yemedim. Yemediyseniz alt katta kafeterya var, çabuk gidip gelin!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kasalxonaga yotadigan do‘stingizga maslahat yozing. -iyorsa, -diyse, -ecekse dan foydalaning (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Sevgili Deniz, gelecek hafta ameliyat olacağını duydum. Korkuyorsan bu çok normal. Bir ilaç kullanıyorsan mutlaka doktoruna söyle. Daha önce alerji yaşadıysan bunu da unutma. Kan tahlili verdiysen sonuçları yanına al. Hastanede uzun kalacaksan sana güzel kitaplar getiririm. Annen yanında kalmayacaksa ben gelebilirim. Doktorun uzman bir cerrahsa her şey iyi geçer. Sonuç iyi çıkarsa üç günde taburcu olursun. Seni özledik, çabuk dön!",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 236,
+  "title": "Keşke gelse, gitsem: -se / -sa",
+  "focus": "Orzu, taxminiy shart va yumshoq taklifni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Keşke gelse, gitsem: -se / -sa",
+    "min": 12,
+    "explain": "**-se / -sa to‘g‘ridan-to‘g‘ri fe’l o‘zagiga qo‘shilsa** — xayoliy shart, orzu yoki taklif.\n\n**Shaxslar:** [[gelsem]], [[gelsen]], [[gelse]], [[gelsek]], [[gelseniz]], [[gelseler]]\n[[yapsam]], [[yapsan]], [[yapsa]], [[yapsak]], [[yapsanız]], [[yapsalar]]\n**Inkor:** [[gelmesem]], [[yapmasan]]\n\n**1. Xayoliy shart** — ehtimoli kam:\n[[Zengin olsam uzaya giderim.]] — Boy bo‘lsam, kosmosga boraman (hozir boy emasman).\nSolishtiring: [[Vaktim olursa gelirim.]] — vaqtim bo‘lishi real.\n\n**2. Keşke — «qaniydi»:**\n[[Keşke yaz gelse!]] — Qaniydi yoz kelsa!\n[[Keşke senin gibi yazabilsem.]] — Qaniydi sendek yoza olsam.\n**keşke + ot/sifat:** [[Keşke evim büyük olsa.]] — Qaniydi uyim katta bo‘lsa.\n\n**3. Yumshoq taklif va savol:**\n[[Teleskopla baksak mı?]] — Teleskop bilan qarasakmikan?\n[[Biraz dinlensen iyi olur.]] — Biroz dam olsang, yaxshi bo‘ladi.\n[[Ne yapsam?]] — Nima qilsam ekan? [[Nereye gitsek?]] — Qayerga borsak ekan?\n\n**4. Da’vat:** [[Gelsene!]] — Kelsang-chi! [[Baksana!]] — Qara-chi!\n\n⚠️ O‘zbekcha «kelsam» — turkchada ikki xil: real [[gelirsem]], orzu/taklif [[gelsem]].\n⚠️ Aldamchi: [[uydu]] — yo‘ldosh, sun’iy yo‘ldosh (uydu — «amal qildi» ham: [[Kurala uydu.]])",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Keşke yaz gel___!]]",
+      "opts": [
+       "iyorsa",
+       "se",
+       "sa",
+       "irse"
+      ],
+      "a": "se",
+      "why": "Orzu — -se: [[Keşke yaz gelse!]]",
+      "sayA": "Keşke yaz gelse!"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Zengin ol___ uzaya giderim.]] (xayoliy, men)",
+      "opts": [
+       "san",
+       "sam",
+       "duysa",
+       "ursak"
+      ],
+      "a": "sam",
+      "why": "Xayoliy shart — -sam: [[olsam]].",
+      "sayA": "Zengin olsam uzaya giderim."
+     },
+     {
+      "t": "mcq",
+      "q": "«Teleskop bilan qarasakmikan?»",
+      "opts": [
+       "Teleskopla baktık mı?",
+       "Teleskopla bakarsam mı?",
+       "Teleskopla bakarız mı?",
+       "Teleskopla baksak mı?"
+      ],
+      "a": "Teleskopla baksak mı?",
+      "why": "Taklif: [[Teleskopla baksak mı?]]",
+      "sayA": "Teleskopla baksak mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ne yapsam?]] — ma’nosi?",
+      "opts": [
+       "Nima qilmadim?",
+       "Nima qilyapman?",
+       "Nima qilsam ekan?",
+       "Nima qildim?"
+      ],
+      "a": "Nima qilsam ekan?",
+      "why": "Ikkilanish: [[Ne yapsam?]]",
+      "say": "Ne yapsam?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Gelsene!]] — ma’nosi?",
+      "opts": [
+       "Kelgan ekansan.",
+       "Keldingmi?",
+       "Kelsang-chi!",
+       "Kelma!"
+      ],
+      "a": "Kelsang-chi!",
+      "why": "Da’vat: [[Gelsene!]]",
+      "say": "Gelsene!"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap orzuni bildiradi?",
+      "opts": [
+       "Keşke kuş olsam.",
+       "Kuş uçuyorsa bak.",
+       "Kuş görürsem seni ararım.",
+       "Kuşu gördüysen söyle."
+      ],
+      "a": "Keşke kuş olsam.",
+      "why": "[[keşke]] va -sam: [[Keşke kuş olsam.]]",
+      "sayA": "keşke"
+     },
+     {
+      "t": "gap",
+      "q": "«Qaniydi sendek yoza olsam»: Keşke senin gibi ___.",
+      "a": "yazabilsem",
+      "why": "[[Keşke senin gibi yazabilsem.]]",
+      "sayA": "Keşke senin gibi yazabilsem."
+     },
+     {
+      "t": "gap",
+      "q": "«Qayerga borsak ekan?» (gitmek): Nereye ___?",
+      "a": "gitsek",
+      "why": "[[Nereye gitsek?]]",
+      "sayA": "Nereye gitsek?"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "ağırlıksızlık",
+      "pos": "",
+      "uz": "vaznsizlik",
+      "ex": "Astronotlar ağırlıksızlıkta uyur. — Astronavtlar vaznsizlikda uxlaydi",
+      "pic": "🧑‍🚀"
+     },
+     {
+      "w": "gözlemevi",
+      "pos": "",
+      "uz": "rasadxona",
+      "ex": "Gözlemevi dağın tepesinde. — Rasadxona tog‘ cho‘qqisida",
+      "pic": "🔭"
+     },
+     {
+      "w": "uydu",
+      "pos": "",
+      "uz": "(sun’iy) yo‘ldosh",
+      "ex": "Ay, Dünya’nın uydusudur. — Oy — Yerning yo‘ldoshi",
+      "pic": "🛰️"
+     },
+     {
+      "w": "yörünge",
+      "pos": "",
+      "uz": "orbita",
+      "ex": "Uydu yörüngeye girdi. — Yo‘ldosh orbitaga kirdi",
+      "pic": "🪐"
+     },
+     {
+      "w": "yer çekimi",
+      "pos": "",
+      "uz": "yerning tortish kuchi",
+      "ex": "Ay’da yer çekimi çok azdır. — Oyda tortishish kuchi juda kam",
+      "pic": "🍎"
+     },
+     {
+      "w": "teleskop",
+      "pos": "",
+      "uz": "teleskop",
+      "ex": "Teleskopla Satürn’ü izledik. — Teleskopda Saturnni kuzatdik",
+      "pic": "🌌"
+     },
+     {
+      "w": "astronot",
+      "pos": "",
+      "uz": "astronavt",
+      "ex": "Kardeşim astronot olmak istiyor. — Ukam astronavt bo‘lishni xohlaydi",
+      "pic": "👩‍🚀"
+     },
+     {
+      "w": "roket",
+      "pos": "",
+      "uz": "raketa",
+      "ex": "Roket bu sabah havalandı. — Raketa bugun ertalab uchdi",
+      "pic": "🚀"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«orbita» turkchada qaysi?",
+      "opts": [
+       "biraz",
+       "merhaba",
+       "hanedan",
+       "yörünge"
+      ],
+      "a": "yörünge",
+      "why": "[[Uydu yörüngeye girdi.]] — Yo‘ldosh orbitaga kirdi.",
+      "sayA": "yörünge"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yer çekimi]] — ma’nosi?",
+      "opts": [
+       "yerning tortish kuchi",
+       "o‘quvchi, kitobxon",
+       "filial, bo‘lim",
+       "birinchi"
+      ],
+      "a": "yerning tortish kuchi",
+      "why": "[[Ay’da yer çekimi çok azdır.]] — Oyda tortishish kuchi juda kam.",
+      "say": "yer çekimi"
+     },
+     {
+      "t": "mcq",
+      "q": "«vaznsizlik» turkchada qaysi?",
+      "opts": [
+       "ekran",
+       "açık",
+       "ağırlıksızlık",
+       "bahçe"
+      ],
+      "a": "ağırlıksızlık",
+      "why": "[[Astronotlar ağırlıksızlıkta uyur.]] — Astronavtlar vaznsizlikda uxlaydi.",
+      "sayA": "ağırlıksızlık"
+     },
+     {
+      "t": "mcq",
+      "q": "[[uydu]] — ma’nosi?",
+      "opts": [
+       "(sun’iy) yo‘ldosh",
+       "uchrashuv, suhbat",
+       "qabul qilmoq",
+       "tova"
+      ],
+      "a": "(sun’iy) yo‘ldosh",
+      "why": "[[Ay, Dünya’nın uydusudur.]] — Oy — Yerning yo‘ldoshi.",
+      "say": "uydu"
+     },
+     {
+      "t": "mcq",
+      "q": "«teleskop» turkchada qaysi?",
+      "opts": [
+       "güreş",
+       "teleskop",
+       "uzanmak",
+       "dedektif"
+      ],
+      "a": "teleskop",
+      "why": "[[Teleskopla Satürn’ü izledik.]] — Teleskopda Saturnni kuzatdik.",
+      "sayA": "teleskop"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "gazeta ruknidagi maqola",
+       "sekingina, asta",
+       "(sun’iy) yo‘ldosh",
+       "kredit"
+      ],
+      "a": "(sun’iy) yo‘ldosh",
+      "why": "[[uydu]] — (sun’iy) yo‘ldosh.",
+      "say": "uydu"
+     },
+     {
+      "t": "mcq",
+      "q": "«yerning tortish kuchi» turkchada qaysi?",
+      "opts": [
+       "yer çekimi",
+       "bulaşık",
+       "tahlil",
+       "tırmanış"
+      ],
+      "a": "yer çekimi",
+      "why": "[[Ay’da yer çekimi çok azdır.]] — Oyda tortishish kuchi juda kam.",
+      "sayA": "yer çekimi"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "orbita",
+       "tuman",
+       "cho‘ntak",
+       "o‘rgatmoq"
+      ],
+      "a": "orbita",
+      "why": "[[yörünge]] — orbita.",
+      "say": "yörünge"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ruhi tushmoq, chekinmoq",
+       "yonida",
+       "virus",
+       "rasadxona"
+      ],
+      "a": "rasadxona",
+      "why": "[[gözlemevi]] — rasadxona.",
+      "say": "gözlemevi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gözlemevi]] — ma’nosi?",
+      "opts": [
+       "rasadxona",
+       "foiz (bankdagi)",
+       "band, modda",
+       "batareyka"
+      ],
+      "a": "rasadxona",
+      "why": "[[Gözlemevi dağın tepesinde.]] — Rasadxona tog‘ cho‘qqisida.",
+      "say": "gözlemevi"
+     },
+     {
+      "t": "mcq",
+      "q": "«(sun’iy) yo‘ldosh» turkchada qaysi?",
+      "opts": [
+       "uydu",
+       "ilk önce",
+       "sosyal medya",
+       "yaralı"
+      ],
+      "a": "uydu",
+      "why": "[[Ay, Dünya’nın uydusudur.]] — Oy — Yerning yo‘ldoshi.",
+      "sayA": "uydu"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kesmoq",
+       "tuya",
+       "astronavt",
+       "qarash, nigoh"
+      ],
+      "a": "astronavt",
+      "why": "[[astronot]] — astronavt.",
+      "say": "astronot"
+     },
+     {
+      "t": "mcq",
+      "q": "[[astronot]] — ma’nosi?",
+      "opts": [
+       "yurak",
+       "astronavt",
+       "sovg‘a",
+       "konsert"
+      ],
+      "a": "astronavt",
+      "why": "[[Kardeşim astronot olmak istiyor.]] — Ukam astronavt bo‘lishni xohlaydi.",
+      "say": "astronot"
+     },
+     {
+      "t": "mcq",
+      "q": "«rasadxona» turkchada qaysi?",
+      "opts": [
+       "doldurmak",
+       "kuş",
+       "turuncu",
+       "gözlemevi"
+      ],
+      "a": "gözlemevi",
+      "why": "[[Gözlemevi dağın tepesinde.]] — Rasadxona tog‘ cho‘qqisida.",
+      "sayA": "gözlemevi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[roket]] — ma’nosi?",
+      "opts": [
+       "sahna orti",
+       "raketa",
+       "kechqurun",
+       "kanstovar do‘koni"
+      ],
+      "a": "raketa",
+      "why": "[[Roket bu sabah havalandı.]] — Raketa bugun ertalab uchdi.",
+      "say": "roket"
+     },
+     {
+      "t": "mcq",
+      "q": "[[teleskop]] — ma’nosi?",
+      "opts": [
+       "uchmoq",
+       "teleskop",
+       "sakrash",
+       "kerak bo‘lmoq"
+      ],
+      "a": "teleskop",
+      "why": "[[Teleskopla Satürn’ü izledik.]] — Teleskopda Saturnni kuzatdik.",
+      "say": "teleskop"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yörünge]] — ma’nosi?",
+      "opts": [
+       "orbita",
+       "o‘ng",
+       "tashqarida",
+       "qora"
+      ],
+      "a": "orbita",
+      "why": "[[Uydu yörüngeye girdi.]] — Yo‘ldosh orbitaga kirdi.",
+      "say": "yörünge"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ağırlıksızlık]] — ma’nosi?",
+      "opts": [
+       "(moddiy) zarar, shikast",
+       "olov rang, to‘q sariq",
+       "ichida",
+       "vaznsizlik"
+      ],
+      "a": "vaznsizlik",
+      "why": "[[Astronotlar ağırlıksızlıkta uyur.]] — Astronavtlar vaznsizlikda uxlaydi.",
+      "say": "ağırlıksızlık"
+     },
+     {
+      "t": "mcq",
+      "q": "«astronavt» turkchada qaysi?",
+      "opts": [
+       "ipucu",
+       "deney",
+       "balayı",
+       "astronot"
+      ],
+      "a": "astronot",
+      "why": "[[Kardeşim astronot olmak istiyor.]] — Ukam astronavt bo‘lishni xohlaydi.",
+      "sayA": "astronot"
+     },
+     {
+      "t": "mcq",
+      "q": "«raketa» turkchada qaysi?",
+      "opts": [
+       "kalp",
+       "masal",
+       "roket",
+       "bacak"
+      ],
+      "a": "roket",
+      "why": "[[Roket bu sabah havalandı.]] — Raketa bugun ertalab uchdi.",
+      "sayA": "roket"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "«Keşke bir günlüğüne Ay’da yaşasam!» Sekiz yaşındaki Can bu cümleyi her gece teleskobuyla gökyüzüne bakarken söylüyor.\nGeçen hafta okullarına bir gök bilimci geldi. Can hemen elini kaldırdı: «Ay’a gitsem ne görürüm?»\nBilim insanı gülümsedi: «Ay’da olsan ilk önce çok yükseğe zıplarsın, çünkü orada yer çekimi Dünya’dakinin altıda biri. Burada otuz kilo olsan orada sadece beş kilo gelirsin.»\n«Peki arkadaşımı çağırsam duyar mı?»\n«Duymaz. Ay’da hava yok, hava olmayınca ses de yok. Bağırsan kimse seni işitmez.»\nNodira sordu: «Gökyüzü orada da mavi mi?»\n«Hayır, kapkara. Öğlen yıldızlara baksan onları görebilirsin, ama güneşe doğru bakmasan iyi olur.»\nCan biraz düşündü: «Keşke Dünya’yı oradan görebilsem!»\n«Görsen çok şaşırırsın: Mavi, küçük, sessiz bir top. Üstünde hiçbir sınır yok.»\nDersten sonra bilim insanı Can’a küçük bir roket maketi verdi ve şunu yazdı: «Hayal kurmayı bırakma. Büyük buluşların çoğu ‹keşke› ile başlar.»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Can har kecha nima qiladi?",
+      "opts": [
+       "kitob o‘qiydi",
+       "Oyning rasmini chizadi",
+       "teleskop bilan osmonga qaraydi",
+       "raketa yasaydi"
+      ],
+      "a": "teleskop bilan osmonga qaraydi",
+      "why": "[[her gece teleskobuyla gökyüzüne bakarken söylüyor]]",
+      "sayA": "her gece teleskobuyla gökyüzüne bakarken söylüyor"
+     },
+     {
+      "t": "mcq",
+      "q": "Oydagi tortishish kuchi Yerdagining qanchasiga teng?",
+      "opts": [
+       "yarmiga",
+       "beshdan biriga",
+       "o‘ttizdan biriga",
+       "oltidan biriga"
+      ],
+      "a": "oltidan biriga",
+      "why": "[[yer çekimi Dünya’dakinin altıda biri]]",
+      "sayA": "yer çekimi Dünya’dakinin altıda biri"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega Oyda ovoz eshitilmaydi?",
+      "opts": [
+       "shovqin ko‘pligi uchun",
+       "sovuq bo‘lgani uchun",
+       "havo yo‘qligi uchun",
+       "juda uzoq bo‘lgani uchun"
+      ],
+      "a": "havo yo‘qligi uchun",
+      "why": "[[Ay’da hava yok, hava olmayınca ses de yok.]]",
+      "sayA": "Ay’da hava yok, hava olmayınca ses de yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Olim Canga nima berdi?",
+      "opts": [
+       "teleskop",
+       "kitob",
+       "Oy xaritasi",
+       "raketa maketi"
+      ],
+      "a": "raketa maketi",
+      "why": "[[bilim insanı Can’a küçük bir roket maketi verdi]]",
+      "sayA": "bilim insanı Can’a küçük bir roket maketi verdi"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Dam olish rejasi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Bu akşam ne yapsak?\nB: Gözlemevine gitsek mi? Bu gece Satürn çok net.\nA: Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!\nB: Baksana, batıda bulutlar dağılıyor.\nA: Selin’i de çağırsak nasıl olur?\nB: Çağırsan iyi olur, o uzayı çok seviyor.\nA: Peki saat kaçta çıkalım?\nB: Dokuzda çıksak yeter, yol yarım saat.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bu akşam ne yapsak?",
+       "Selin’i de çağırsak nasıl olur?",
+       "Baksana, batıda bulutlar dağılıyor.",
+       "Gözlemevine gitsek mi? Bu gece Satürn çok net."
+      ],
+      "a": "Bu akşam ne yapsak?",
+      "why": "[[Bu akşam ne yapsak?]]",
+      "say": "Bu akşam ne yapsak?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Baksana, batıda bulutlar dağılıyor.",
+       "Gözlemevine gitsek mi? Bu gece Satürn çok net.",
+       "Çağırsan iyi olur, o uzayı çok seviyor.",
+       "Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!"
+      ],
+      "a": "Gözlemevine gitsek mi? Bu gece Satürn çok net.",
+      "why": "[[Gözlemevine gitsek mi? Bu gece Satürn çok net.]]",
+      "say": "Gözlemevine gitsek mi? Bu gece Satürn çok net."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!",
+       "Baksana, batıda bulutlar dağılıyor.",
+       "Dokuzda çıksak yeter, yol yarım saat.",
+       "Çağırsan iyi olur, o uzayı çok seviyor."
+      ],
+      "a": "Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!",
+      "why": "[[Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!]]",
+      "say": "Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!",
+       "Baksana, batıda bulutlar dağılıyor.",
+       "Peki saat kaçta çıkalım?",
+       "Dokuzda çıksak yeter, yol yarım saat."
+      ],
+      "a": "Baksana, batıda bulutlar dağılıyor.",
+      "why": "[[Baksana, batıda bulutlar dağılıyor.]]",
+      "say": "Baksana, batıda bulutlar dağılıyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki saat kaçta çıkalım?",
+       "Selin’i de çağırsak nasıl olur?",
+       "Çağırsan iyi olur, o uzayı çok seviyor.",
+       "Gözlemevine gitsek mi? Bu gece Satürn çok net."
+      ],
+      "a": "Selin’i de çağırsak nasıl olur?",
+      "why": "[[Selin’i de çağırsak nasıl olur?]]",
+      "say": "Selin’i de çağırsak nasıl olur?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çağırsan iyi olur, o uzayı çok seviyor.",
+       "Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!",
+       "Peki saat kaçta çıkalım?",
+       "Selin’i de çağırsak nasıl olur?"
+      ],
+      "a": "Çağırsan iyi olur, o uzayı çok seviyor.",
+      "why": "[[Çağırsan iyi olur, o uzayı çok seviyor.]]",
+      "say": "Çağırsan iyi olur, o uzayı çok seviyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki saat kaçta çıkalım?",
+       "Dokuzda çıksak yeter, yol yarım saat.",
+       "Çağırsan iyi olur, o uzayı çok seviyor.",
+       "Gözlemevine gitsek mi? Bu gece Satürn çok net."
+      ],
+      "a": "Peki saat kaçta çıkalım?",
+      "why": "[[Peki saat kaçta çıkalım?]]",
+      "say": "Peki saat kaçta çıkalım?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!",
+       "Gözlemevine gitsek mi? Bu gece Satürn çok net.",
+       "Bu akşam ne yapsak?",
+       "Dokuzda çıksak yeter, yol yarım saat."
+      ],
+      "a": "Dokuzda çıksak yeter, yol yarım saat.",
+      "why": "[[Dokuzda çıksak yeter, yol yarım saat.]]",
+      "say": "Dokuzda çıksak yeter, yol yarım saat."
+     },
+     {
+      "t": "mcq",
+      "q": "B qayerga borishni taklif qiladi?",
+      "opts": [
+       "observatoriyaga",
+       "kinoga",
+       "Selinnikiga",
+       "parkka"
+      ],
+      "a": "observatoriyaga",
+      "why": "[[Gözlemevine gitsek mi?]]",
+      "say": "Gözlemevine gitsek mi? Bu gece Satürn çok net."
+     },
+     {
+      "t": "mcq",
+      "q": "A nimani orzu qiladi?",
+      "opts": [
+       "yomg‘ir yog‘ishini",
+       "Selin kelishini",
+       "vaqt to‘xtashini",
+       "shamol chiqishini"
+      ],
+      "a": "shamol chiqishini",
+      "why": "[[Keşke biraz rüzgâr çıksa!]]",
+      "say": "Güzel fikir ama hava bulutlu. Keşke biraz rüzgâr çıksa!"
+     },
+     {
+      "t": "mcq",
+      "q": "Soat nechada chiqishadi?",
+      "opts": [
+       "10 da",
+       "9 da",
+       "8 yarimda",
+       "9 yarimda"
+      ],
+      "a": "9 da",
+      "why": "[[Dokuzda çıksak yeter, yol yarım saat.]]",
+      "say": "Dokuzda çıksak yeter, yol yarım saat."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "«Bir kunga olim (yoki astronavt) bo‘lsam…» mavzusida orzularingizni yozing (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Keşke bir gün astronot olsam! Roketle uzaya gitsem ilk önce Dünya’nın fotoğrafını çekerim. Yer çekimi olmayan bir odada uçarım. Yörüngede her gün on altı kez gün doğumu görürüm. Belki yeni bir yıldız keşfetsem ona annemin adını veririm. Uzayda yemek nasıl, onu da çok merak ediyorum. Ama ailemi özlesem ne yaparım? Keşke onlar da benimle gelebilse. Hayal kurmak güzel, çünkü her buluş bir hayalle başlar.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 237,
+  "title": "-se de, -se bile, ne olursa olsun, yoksa",
+  "focus": "«-sa ham», «nima bo‘lsa ham», «bo‘lmasa» deya olasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: -se de, -se bile, ne olursa olsun, yoksa",
+    "min": 12,
+    "explain": "**1. -se de / -se bile — «-sa ham»** (to‘siqqa qaramay):\n[[Hasta olsa da işe geliyor.]] — Kasal bo‘lsa ham ishga kelyapti.\n[[Yağmur yağsa bile koşarım.]] — Yomg‘ir yog‘sa ham yuguraman.\n[[Çok uyusam da yorgunum.]] — Ko‘p uxlasam ham charchaganman.\n**de / da** alohida yoziladi. **bile** kuchliroq: «hatto … -sa ham».\n\n**2. So‘roq so‘zi bilan — «qancha, kim, qayer … -sa»:**\n[[Kim isterse gelsin.]] — Kim xohlasa, kelsin.\n[[Ne istersen al.]] — Nima xohlasang, ol.\n[[Nereye gidersen ben de gelirim.]] — Qayerga borsang, men ham boraman.\n[[Ne kadar çok yürürsen o kadar iyi.]] — Qancha ko‘p yursang, shuncha yaxshi.\n\n**3. Takroriy qolip — «nima bo‘lsa ham»:**\n[[Ne olursa olsun sigarayı bırakacağım.]] — Nima bo‘lsa ham sigaretni tashlayman.\n[[Kim olursa olsun]] — kim bo‘lmasin; [[Nerede olursa olsun]] — qayerda bo‘lmasin\n\n**4. yoksa — «bo‘lmasa, aks holda»; savolda «yoki»:**\n[[Uyu, yoksa yarın yorgun olursun.]] — Uxla, bo‘lmasa ertaga charchaysan.\n[[Çay mı yoksa kahve mi?]] — Choymi yoki qahva?\n\n⚠️ Aldamchi: [[nefes]] — nafas (to‘g‘ri), lekin [[nefis]] — juda mazali, ajoyib («nafis» emas, «nafs» ham emas).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Yağmur yağ___ bile koşarım.]]",
+      "opts": [
+       "arken",
+       "se",
+       "ıp",
+       "sa"
+      ],
+      "a": "sa",
+      "why": "a → -sa: [[yağsa bile]].",
+      "sayA": "Yağmur yağsa bile koşarım."
+     },
+     {
+      "t": "mcq",
+      "q": "«Kasal bo‘lsa ham ishga kelyapti»:",
+      "opts": [
+       "Hastaysa işe gelmiyor.",
+       "Hasta olunca işe geliyor.",
+       "Hasta olduğu için işe geliyor.",
+       "Hasta olsa da işe geliyor."
+      ],
+      "a": "Hasta olsa da işe geliyor.",
+      "why": "-sa da — «-sa ham»: [[Hasta olsa da işe geliyor.]]",
+      "sayA": "Hasta olsa da işe geliyor."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ne ister___ al.]] (sen)",
+      "opts": [
+       "sen",
+       "sem",
+       "se",
+       "sek"
+      ],
+      "a": "sen",
+      "why": "Sen: [[Ne istersen al.]]",
+      "sayA": "Ne istersen al."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Uyu, ___ yarın yorgun olursun.]] (bo‘lmasa)",
+      "opts": [
+       "eğer",
+       "varsa",
+       "keşke",
+       "yoksa"
+      ],
+      "a": "yoksa",
+      "why": "[[yoksa]] — aks holda.",
+      "sayA": "Uyu, yoksa yarın yorgun olursun."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ne olursa olsun sigarayı bırakacağım.]] — ma’nosi?",
+      "opts": [
+       "Nima bo‘lsa ham sigaretni tashlayman.",
+       "Sigaretni tashlasam, nima bo‘ladi?",
+       "Nima bo‘lishini bilmayman.",
+       "Nima bo‘lgani uchun sigaretni tashladim?"
+      ],
+      "a": "Nima bo‘lsa ham sigaretni tashlayman.",
+      "why": "[[ne olursa olsun]] — nima bo‘lsa ham.",
+      "say": "Ne olursa olsun sigarayı bırakacağım."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ne kadar çok yürürsen o ___ iyi.]]",
+      "opts": [
+       "kadar",
+       "gibi",
+       "için",
+       "sonra"
+      ],
+      "a": "kadar",
+      "why": "«qancha … shuncha»: [[Ne kadar çok yürürsen o kadar iyi.]]",
+      "sayA": "Ne kadar çok yürürsen o kadar iyi."
+     },
+     {
+      "t": "gap",
+      "q": "«Choymi yoki qahva?»: Çay mı ___ kahve mi?",
+      "a": "yoksa",
+      "why": "[[Çay mı yoksa kahve mi?]]",
+      "sayA": "Çay mı yoksa kahve mi?"
+     },
+     {
+      "t": "gap",
+      "q": "«Kim xohlasa, kelsin» (istemek): Kim ___ gelsin.",
+      "a": "isterse",
+      "why": "[[Kim isterse gelsin.]]",
+      "sayA": "Kim isterse gelsin."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "bağımlılık",
+      "pos": "",
+      "uz": "qaramlik, mukkasidan ketish",
+      "ex": "Telefon bağımlılığı uykuyu bozar. — Telefonga qaramlik uyquni buzadi",
+      "pic": "📱"
+     },
+     {
+      "w": "uykusuzluk",
+      "pos": "",
+      "uz": "uyqusizlik",
+      "ex": "Uykusuzluk sinirleri bozar. — Uyqusizlik asabni buzadi",
+      "pic": "🌙"
+     },
+     {
+      "w": "kaygı",
+      "pos": "",
+      "uz": "xavotir, tashvish",
+      "ex": "Sınavdan önce kaygı normaldir. — Imtihondan oldin xavotir tabiiy",
+      "pic": "😟"
+     },
+     {
+      "w": "akciğer",
+      "pos": "",
+      "uz": "o‘pka",
+      "ex": "Temiz hava akciğere iyi gelir. — Toza havo o‘pkaga foydali",
+      "pic": "🫁"
+     },
+     {
+      "w": "nikotin",
+      "pos": "",
+      "uz": "nikotin",
+      "ex": "Nikotin kalbi yorar. — Nikotin yurakni charchatadi",
+      "pic": "🚭"
+     },
+     {
+      "w": "kronometre",
+      "pos": "",
+      "uz": "sekundomer",
+      "ex": "Kronometreyi beş dakikaya kur. — Sekundomerni besh daqiqaga qo‘y",
+      "pic": "⏱️"
+     },
+     {
+      "w": "diyet",
+      "pos": "",
+      "uz": "parhez",
+      "ex": "Diyette meyve suyu bile yok. — Parhezda hatto meva sharbati ham yo‘q",
+      "pic": "🥗"
+     },
+     {
+      "w": "alkol",
+      "pos": "",
+      "uz": "spirtli ichimlik, alkogol",
+      "ex": "Alkol karaciğere zararlıdır. — Alkogol jigarga zararli",
+      "pic": "🚱"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qoida",
+       "ovqatlanmoq",
+       "ip, kalava ip",
+       "uyqusizlik"
+      ],
+      "a": "uyqusizlik",
+      "why": "[[uykusuzluk]] — uyqusizlik.",
+      "say": "uykusuzluk"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kronometre]] — ma’nosi?",
+      "opts": [
+       "sekundomer",
+       "quti",
+       "bino",
+       "tirishqoq, mehnatkash"
+      ],
+      "a": "sekundomer",
+      "why": "[[Kronometreyi beş dakikaya kur.]] — Sekundomerni besh daqiqaga qo‘y.",
+      "say": "kronometre"
+     },
+     {
+      "t": "mcq",
+      "q": "«parhez» turkchada qaysi?",
+      "opts": [
+       "amca",
+       "depozito",
+       "diyet",
+       "enkaz"
+      ],
+      "a": "diyet",
+      "why": "[[Diyette meyve suyu bile yok.]] — Parhezda hatto meva sharbati ham yo‘q.",
+      "sayA": "diyet"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nikotin]] — ma’nosi?",
+      "opts": [
+       "to‘y",
+       "tuz",
+       "nikotin",
+       "ilon"
+      ],
+      "a": "nikotin",
+      "why": "[[Nikotin kalbi yorar.]] — Nikotin yurakni charchatadi.",
+      "say": "nikotin"
+     },
+     {
+      "t": "mcq",
+      "q": "[[diyet]] — ma’nosi?",
+      "opts": [
+       "kulish, kulgi",
+       "o‘jar, qaysar",
+       "parhez",
+       "tushuntirmoq (yo‘lni)"
+      ],
+      "a": "parhez",
+      "why": "[[Diyette meyve suyu bile yok.]] — Parhezda hatto meva sharbati ham yo‘q.",
+      "say": "diyet"
+     },
+     {
+      "t": "mcq",
+      "q": "«nikotin» turkchada qaysi?",
+      "opts": [
+       "stant",
+       "nikotin",
+       "depozito",
+       "emlakçı"
+      ],
+      "a": "nikotin",
+      "why": "[[Nikotin kalbi yorar.]] — Nikotin yurakni charchatadi.",
+      "sayA": "nikotin"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "parhez",
+       "yoqtirmoq",
+       "xodim, ishchi",
+       "tig‘iz, band"
+      ],
+      "a": "parhez",
+      "why": "[[diyet]] — parhez.",
+      "say": "diyet"
+     },
+     {
+      "t": "mcq",
+      "q": "«spirtli ichimlik, alkogol» turkchada qaysi?",
+      "opts": [
+       "dilbilgisi",
+       "alkol",
+       "sen",
+       "kabin"
+      ],
+      "a": "alkol",
+      "why": "[[Alkol karaciğere zararlıdır.]] — Alkogol jigarga zararli.",
+      "sayA": "alkol"
+     },
+     {
+      "t": "mcq",
+      "q": "«sekundomer» turkchada qaysi?",
+      "opts": [
+       "henüz",
+       "kronometre",
+       "yürümek",
+       "lakap"
+      ],
+      "a": "kronometre",
+      "why": "[[Kronometreyi beş dakikaya kur.]] — Sekundomerni besh daqiqaga qo‘y.",
+      "sayA": "kronometre"
+     },
+     {
+      "t": "mcq",
+      "q": "[[uykusuzluk]] — ma’nosi?",
+      "opts": [
+       "borish",
+       "kir (yuviladigan kiyim)",
+       "uyqusizlik",
+       "laylak"
+      ],
+      "a": "uyqusizlik",
+      "why": "[[Uykusuzluk sinirleri bozar.]] — Uyqusizlik asabni buzadi.",
+      "say": "uykusuzluk"
+     },
+     {
+      "t": "mcq",
+      "q": "[[akciğer]] — ma’nosi?",
+      "opts": [
+       "yengil",
+       "ko‘rishguncha",
+       "o‘pka",
+       "olim"
+      ],
+      "a": "o‘pka",
+      "why": "[[Temiz hava akciğere iyi gelir.]] — Toza havo o‘pkaga foydali.",
+      "say": "akciğer"
+     },
+     {
+      "t": "mcq",
+      "q": "[[alkol]] — ma’nosi?",
+      "opts": [
+       "zararli",
+       "spirtli ichimlik, alkogol",
+       "ostida",
+       "tushuntirmoq (yo‘lni)"
+      ],
+      "a": "spirtli ichimlik, alkogol",
+      "why": "[[Alkol karaciğere zararlıdır.]] — Alkogol jigarga zararli.",
+      "say": "alkol"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sviter",
+       "qaramlik, mukkasidan ketish",
+       "guruh, jamoa (ishda)",
+       "mashina, stanok"
+      ],
+      "a": "qaramlik, mukkasidan ketish",
+      "why": "[[bağımlılık]] — qaramlik, mukkasidan ketish.",
+      "say": "bağımlılık"
+     },
+     {
+      "t": "mcq",
+      "q": "«uyqusizlik» turkchada qaysi?",
+      "opts": [
+       "hostes",
+       "ayna",
+       "uykusuzluk",
+       "peşinat"
+      ],
+      "a": "uykusuzluk",
+      "why": "[[Uykusuzluk sinirleri bozar.]] — Uyqusizlik asabni buzadi.",
+      "sayA": "uykusuzluk"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaramlik, mukkasidan ketish» turkchada qaysi?",
+      "opts": [
+       "dosya",
+       "cimri",
+       "cüzdan",
+       "bağımlılık"
+      ],
+      "a": "bağımlılık",
+      "why": "[[Telefon bağımlılığı uykuyu bozar.]] — Telefonga qaramlik uyquni buzadi.",
+      "sayA": "bağımlılık"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sabr",
+       "pishirmoq",
+       "ustida",
+       "sekundomer"
+      ],
+      "a": "sekundomer",
+      "why": "[[kronometre]] — sekundomer.",
+      "say": "kronometre"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘pka» turkchada qaysi?",
+      "opts": [
+       "gol",
+       "akciğer",
+       "kaynatmak",
+       "anıt"
+      ],
+      "a": "akciğer",
+      "why": "[[Temiz hava akciğere iyi gelir.]] — Toza havo o‘pkaga foydali.",
+      "sayA": "akciğer"
+     },
+     {
+      "t": "mcq",
+      "q": "«xavotir, tashvish» turkchada qaysi?",
+      "opts": [
+       "faiz",
+       "yüzük",
+       "pembe",
+       "kaygı"
+      ],
+      "a": "kaygı",
+      "why": "[[Sınavdan önce kaygı normaldir.]] — Imtihondan oldin xavotir tabiiy.",
+      "sayA": "kaygı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kaygı]] — ma’nosi?",
+      "opts": [
+       "bezatmoq",
+       "mazali",
+       "begonalashmoq",
+       "xavotir, tashvish"
+      ],
+      "a": "xavotir, tashvish",
+      "why": "[[Sınavdan önce kaygı normaldir.]] — Imtihondan oldin xavotir tabiiy.",
+      "say": "kaygı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bağımlılık]] — ma’nosi?",
+      "opts": [
+       "qaramlik, mukkasidan ketish",
+       "mahalla",
+       "bog‘lamoq",
+       "ostida"
+      ],
+      "a": "qaramlik, mukkasidan ketish",
+      "why": "[[Telefon bağımlılığı uykuyu bozar.]] — Telefonga qaramlik uyquni buzadi.",
+      "say": "bağımlılık"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Deniz Bey yirmi yıl boyunca günde bir paket sigara içti. Beş kez bırakmaya çalıştı, beş kez yeniden başladı.\n«Bırakmak kolay,» diye şaka yapıyor, «ben beş kez bıraktım!»\nAma geçen yıl bir gün kızı Elif’le merdiven çıkarken nefesi kesildi. Yedi yaşındaki Elif dördüncü kattan seslendi: «Baba, sen yaşlı mısın yoksa hasta mı?»\nDeniz Bey o akşam karar verdi: Ne olursa olsun bu bağımlılıktan kurtulacak!\nDoktoru ona şunu söyledi: «İlk üç gün çok zor olsa da sakın pes etmeyin. Üçüncü günden sonra vücudunuzdaki nikotin biter. Canınız ne kadar isterse istesin, bu istek sadece beş dakika sürer. Beş dakika dayanın, yeter.»\nDeniz Bey her istek geldiğinde kronometreyi açtı, derin nefes alıp su içti. Uykusuzluk çekse bile akşam yürüyüşünü bırakmadı.\nArkadaşları kahvede sigara içse de o naneli şeker yedi.\nBugün tam bir yıl oldu. Elif yine merdivenin başında duruyor, ama bu sefer babası ondan önce dördüncü katta.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Deniz Bey necha marta tashlashga urindi?",
+      "opts": [
+       "3",
+       "20",
+       "1",
+       "5"
+      ],
+      "a": "5",
+      "why": "[[Beş kez bırakmaya çalıştı]]",
+      "sayA": "Beş kez bırakmaya çalıştı"
+     },
+     {
+      "t": "mcq",
+      "q": "Uni qaror qilishga nima undadi?",
+      "opts": [
+       "puli tugagani",
+       "do‘stlari tashlagani",
+       "shifokor qo‘rqitgani",
+       "zinada nafasi yetmay qolgani"
+      ],
+      "a": "zinada nafasi yetmay qolgani",
+      "why": "[[merdiven çıkarken nefesi kesildi]]",
+      "sayA": "merdiven çıkarken nefesi kesildi"
+     },
+     {
+      "t": "mcq",
+      "q": "Shifokorga ko‘ra, chekish istagi qancha davom etadi?",
+      "opts": [
+       "3 daqiqa",
+       "1 soat",
+       "5 daqiqa",
+       "3 kun"
+      ],
+      "a": "5 daqiqa",
+      "why": "[[bu istek sadece beş dakika sürer]]",
+      "sayA": "bu istek sadece beş dakika sürer"
+     },
+     {
+      "t": "mcq",
+      "q": "Do‘stlari chekkanda u nima qildi?",
+      "opts": [
+       "suv ichdi",
+       "ular bilan chekdi",
+       "ketib qoldi",
+       "yalpizli konfet yedi"
+      ],
+      "a": "yalpizli konfet yedi",
+      "why": "[[Arkadaşları kahvede sigara içse de o naneli şeker yedi.]]",
+      "sayA": "Arkadaşları kahvede sigara içse de o naneli şeker yedi."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Uyqusizlik",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Emre, gözlerin kıpkırmızı. Hasta mısın yoksa uyumadın mı?\nB: Uyumadım. Saat on birde yatsam bile üçe kadar uyuyamıyorum.\nA: Yatakta telefona bakıyor musun?\nB: Şey… Biraz. Bakmasam canım sıkılıyor.\nA: İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın.\nB: Peki kaygım olursa ne yapayım?\nA: Derin nefes al, yüze kadar say. Ne kadar yavaş sayarsan o kadar iyi.\nB: Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Derin nefes al, yüze kadar say. Ne kadar yavaş sayarsan o kadar iyi.",
+       "Şey… Biraz. Bakmasam canım sıkılıyor.",
+       "İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın.",
+       "Emre, gözlerin kıpkırmızı. Hasta mısın yoksa uyumadın mı?"
+      ],
+      "a": "Emre, gözlerin kıpkırmızı. Hasta mısın yoksa uyumadın mı?",
+      "why": "[[Emre, gözlerin kıpkırmızı. Hasta mısın yoksa uyumadın mı?]]",
+      "say": "Emre, gözlerin kıpkırmızı. Hasta mısın yoksa uyumadın mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!",
+       "Yatakta telefona bakıyor musun?",
+       "Şey… Biraz. Bakmasam canım sıkılıyor.",
+       "Uyumadım. Saat on birde yatsam bile üçe kadar uyuyamıyorum."
+      ],
+      "a": "Uyumadım. Saat on birde yatsam bile üçe kadar uyuyamıyorum.",
+      "why": "[[Uyumadım. Saat on birde yatsam bile üçe kadar uyuyamıyorum.]]",
+      "say": "Uyumadım. Saat on birde yatsam bile üçe kadar uyuyamıyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Uyumadım. Saat on birde yatsam bile üçe kadar uyuyamıyorum.",
+       "Yatakta telefona bakıyor musun?",
+       "Peki kaygım olursa ne yapayım?",
+       "Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!"
+      ],
+      "a": "Yatakta telefona bakıyor musun?",
+      "why": "[[Yatakta telefona bakıyor musun?]]",
+      "say": "Yatakta telefona bakıyor musun?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Emre, gözlerin kıpkırmızı. Hasta mısın yoksa uyumadın mı?",
+       "Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!",
+       "Derin nefes al, yüze kadar say. Ne kadar yavaş sayarsan o kadar iyi.",
+       "Şey… Biraz. Bakmasam canım sıkılıyor."
+      ],
+      "a": "Şey… Biraz. Bakmasam canım sıkılıyor.",
+      "why": "[[Şey… Biraz. Bakmasam canım sıkılıyor.]]",
+      "say": "Şey… Biraz. Bakmasam canım sıkılıyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yatakta telefona bakıyor musun?",
+       "Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!",
+       "Emre, gözlerin kıpkırmızı. Hasta mısın yoksa uyumadın mı?",
+       "İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın."
+      ],
+      "a": "İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın.",
+      "why": "[[İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın.]]",
+      "say": "İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın.",
+       "Emre, gözlerin kıpkırmızı. Hasta mısın yoksa uyumadın mı?",
+       "Peki kaygım olursa ne yapayım?",
+       "Derin nefes al, yüze kadar say. Ne kadar yavaş sayarsan o kadar iyi."
+      ],
+      "a": "Peki kaygım olursa ne yapayım?",
+      "why": "[[Peki kaygım olursa ne yapayım?]]",
+      "say": "Peki kaygım olursa ne yapayım?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın.",
+       "Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!",
+       "Şey… Biraz. Bakmasam canım sıkılıyor.",
+       "Derin nefes al, yüze kadar say. Ne kadar yavaş sayarsan o kadar iyi."
+      ],
+      "a": "Derin nefes al, yüze kadar say. Ne kadar yavaş sayarsan o kadar iyi.",
+      "why": "[[Derin nefes al, yüze kadar say. Ne kadar yavaş sayarsan o kadar iyi.]]",
+      "say": "Derin nefes al, yüze kadar say. Ne kadar yavaş sayarsan o kadar iyi."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın.",
+       "Peki kaygım olursa ne yapayım?",
+       "Yatakta telefona bakıyor musun?",
+       "Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!"
+      ],
+      "a": "Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!",
+      "why": "[[Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!]]",
+      "say": "Deneyeceğim. Ne olursa olsun bu gece uyumak istiyorum!"
+     },
+     {
+      "t": "mcq",
+      "q": "Emre soat nechagacha uxlay olmaydi?",
+      "opts": [
+       "3 gacha",
+       "1 gacha",
+       "11 gacha",
+       "5 gacha"
+      ],
+      "a": "3 gacha",
+      "why": "[[üçe kadar uyuyamıyorum]]",
+      "say": "Uyumadım. Saat on birde yatsam bile üçe kadar uyuyamıyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Telefonni qayerga qo‘yish kerak?",
+      "opts": [
+       "yostiq ostiga",
+       "stolga",
+       "boshqa xonaga",
+       "sumkaga"
+      ],
+      "a": "boshqa xonaga",
+      "why": "[[Telefonu başka odaya koy]]",
+      "say": "İşte sebebi bu! Telefonu başka odaya koy, yoksa hiç uyuyamazsın."
+     },
+     {
+      "t": "mcq",
+      "q": "Xavotir bo‘lsa nima qilish kerak?",
+      "opts": [
+       "chuqur nafas olib, yuzgacha sanash",
+       "kitob o‘qish",
+       "yurish",
+       "suv ichish"
+      ],
+      "a": "chuqur nafas olib, yuzgacha sanash",
+      "why": "[[Derin nefes al, yüze kadar say.]]",
+      "say": "Derin nefes al, yüze kadar say. Ne kadar yavaş sayarsan o kadar iyi."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yomon odatni tashlash haqida yozing. «-se de», «-se bile», «ne olursa olsun», «yoksa» dan foydalaning (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Benim en kötü alışkanlığım gece geç yatmaktı. Çok yorgun olsam da telefonu elimden bırakmadım, çünkü bu bir bağımlılık. Bir gün derste uyudum ve çok utandım. O zaman karar verdim: Ne olursa olsun saat on birde yatacağım. İlk günler zor olsa da alıştım. Şimdi canım istese bile yatakta telefona bakmıyorum. Arkadaşlarıma da söylüyorum: Erken yatın, yoksa uykusuzluk sizi hasta eder.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 238,
+  "title": "34-hafta takrori",
+  "focus": "Shartning hamma shakllarini mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 34-hafta takrori",
+    "min": 12,
+    "explain": "**Ot va sifat:** [[hastaysam]], [[gençse]], [[evdeysen]], [[varsa]], [[yoksa]], [[değilsek]]\n**Real shart -(i)rse:** [[gelirsem]], [[gelirsen]], [[gelirse]], [[gelirsek]], [[gelirseniz]], [[gelirlerse]]\n**Inkor -mezse:** [[gelmezsem]], [[yapmazsan]], [[uyuyamazsak]]\n\n**Boshqa zamonlar:**\n[[Çalışıyorsan gürültü yapmayalım.]] — ishlayotgan bo‘lsang\n[[İlacını içtiysen uyu.]] — ichgan bo‘lsang\n[[Gideceksen kartını al.]] — bormoqchi bo‘lsang\n[[Uyumuşsa uyandırma.]] — uxlab qolgan bo‘lsa\n\n**Orzu va taklif -se/-sa:** [[Keşke yaz gelse!]] [[Baksak mı?]] [[Ne yapsam?]] [[Gelsene!]]\n**Farqi:** [[Vaktim olursa gelirim.]] (real) — [[Zengin olsam uzaya giderim.]] (xayol)\n\n**-sa ham:** [[Hasta olsa da geliyor.]] [[Yağmur yağsa bile koşarım.]]\n**Nima bo‘lsa ham:** [[ne olursa olsun]]; **qancha … shuncha:** [[Ne kadar çok yürürsen o kadar iyi.]]\n**yoksa:** [[Uyu, yoksa yorgun olursun.]] — bo‘lmasa; [[Çay mı yoksa kahve mi?]] — yoki\n\n⚠️ Aldamchilar: [[bilim]] — fan, [[ameliyat]] — operatsiya, [[uydu]] — yo‘ldosh, [[tansiyon]] — qon bosimi, [[nefis]] — juda mazali.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Hava soğuk___ dışarı çıkmayalım.]]",
+      "opts": [
+       "yse",
+       "ysa",
+       "sa",
+       "se"
+      ],
+      "a": "sa",
+      "why": "u → -sa: [[soğuksa]].",
+      "sayA": "Hava soğuksa dışarı çıkmayalım."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Düzenli uyu___ bağışıklığımız güçlenir.]] (biz)",
+      "opts": [
+       "rsak",
+       "rsam",
+       "yarsak",
+       "rsek"
+      ],
+      "a": "rsak",
+      "why": "[[uyur]] → [[uyursak]].",
+      "sayA": "Düzenli uyursak bağışıklığımız güçlenir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Aşı ol___ hastalanabilirsiniz.]] (siz, -masangiz)",
+      "opts": [
+       "mazsanız",
+       "mezseniz",
+       "marsanız",
+       "mazsan"
+      ],
+      "a": "mazsanız",
+      "why": "[[olmaz]] → [[olmazsanız]].",
+      "sayA": "Aşı olmazsanız hastalanabilirsiniz."
+     },
+     {
+      "t": "mcq",
+      "q": "«Xabarni o‘qigan bo‘lsang, javob yoz»:",
+      "opts": [
+       "Mesajı okuyorsan cevap yaz.",
+       "Mesajı okuduysan cevap yaz.",
+       "Mesajı okursan cevap yaz.",
+       "Mesajı okuyacaksan cevap yaz."
+      ],
+      "a": "Mesajı okuduysan cevap yaz.",
+      "why": "O‘tgan zamon sharti: [[okuduysan]].",
+      "sayA": "okuduysan"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Keşke daha çok vaktimiz ___!]]",
+      "opts": [
+       "olduysa",
+       "olsa",
+       "olacaksa",
+       "olursa"
+      ],
+      "a": "olsa",
+      "why": "Orzu — -sa: [[Keşke daha çok vaktimiz olsa!]]",
+      "sayA": "Keşke daha çok vaktimiz olsa!"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Pahalı olsa da alacağım.]] — ma’nosi?",
+      "opts": [
+       "Qimmat bo‘lmasa, olaman.",
+       "Qimmat bo‘lsa, olmayman.",
+       "Qimmat bo‘lgani uchun olaman.",
+       "Qimmat bo‘lsa ham olaman."
+      ],
+      "a": "Qimmat bo‘lsa ham olaman.",
+      "why": "-sa da — «-sa ham».",
+      "say": "Pahalı olsa da alacağım."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap xato?",
+      "opts": [
+       "Ben gelirsem sen kalırsam.",
+       "Sen gelmezsen ben de gelmem.",
+       "Sen gelirsen ben de gelirim.",
+       "Ben gelirsem sen kal."
+      ],
+      "a": "Ben gelirsem sen kalırsam.",
+      "why": "Bosh gapda shart qo‘shimchasi bo‘lmaydi: [[Ben gelirsem sen kal.]]",
+      "sayA": "Ben gelirsem sen kal."
+     },
+     {
+      "t": "gap",
+      "q": "«Agar kasal bo‘lsangiz» (hasta, siz): Eğer ___",
+      "a": "hastaysanız|hasta iseniz|hastaysaniz",
+      "why": "[[Eğer hastaysanız]]",
+      "sayA": "Eğer hastaysanız"
+     },
+     {
+      "t": "gap",
+      "q": "«Nima bo‘lsa ham»: Ne ___ olsun",
+      "a": "olursa",
+      "why": "[[ne olursa olsun]]",
+      "sayA": "ne olursa olsun"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "kalori",
+      "pos": "",
+      "uz": "kaloriya",
+      "ex": "Cevizin kalorisi yüksektir. — Yong‘oqning kaloriyasi yuqori",
+      "pic": "🔢"
+     },
+     {
+      "w": "önlemek",
+      "pos": "",
+      "uz": "oldini olmoq",
+      "ex": "Aşı birçok hastalığı önler. — Emlash ko‘p kasalliklarning oldini oladi",
+      "pic": "✋"
+     },
+     {
+      "w": "kronometre",
+      "pos": "",
+      "uz": "sekundomer",
+      "ex": "Kronometreyi beş dakikaya kur. — Sekundomerni besh daqiqaga qo‘y",
+      "pic": "⏱️"
+     },
+     {
+      "w": "sindirim",
+      "pos": "",
+      "uz": "hazm qilish",
+      "ex": "Lifli yiyecekler sindirimi kolaylaştırır. — Kletchatkali ovqatlar hazmni osonlashtiradi",
+      "pic": "🥦"
+     },
+     {
+      "w": "damar",
+      "pos": "",
+      "uz": "qon tomir",
+      "ex": "Sigara damarları daraltır. — Sigaret qon tomirlarni toraytiradi",
+      "pic": "❤️"
+     },
+     {
+      "w": "kemik",
+      "pos": "",
+      "uz": "suyak",
+      "ex": "Süt kemikler için faydalı. — Sut suyaklar uchun foydali",
+      "pic": "🦴"
+     },
+     {
+      "w": "virüs",
+      "pos": "",
+      "uz": "virus",
+      "ex": "Grip virüsü kışın çabuk yayılır. — Gripp virusi qishda tez tarqaladi",
+      "pic": "🤧"
+     },
+     {
+      "w": "nikotin",
+      "pos": "",
+      "uz": "nikotin",
+      "ex": "Nikotin kalbi yorar. — Nikotin yurakni charchatadi",
+      "pic": "🚭"
+     },
+     {
+      "w": "salgın",
+      "pos": "",
+      "uz": "epidemiya",
+      "ex": "Salgın iki ayda bitti. — Epidemiya ikki oyda tugadi",
+      "pic": "🦠"
+     },
+     {
+      "w": "bulaşıcı",
+      "pos": "",
+      "uz": "yuqumli",
+      "ex": "Bu hastalık bulaşıcı değil. — Bu kasallik yuqumli emas",
+      "pic": "⚠️"
+     },
+     {
+      "w": "mikrop",
+      "pos": "",
+      "uz": "mikrob",
+      "ex": "Kirli ellerde çok mikrop var. — Kir qo‘llarda mikrob ko‘p",
+      "pic": "🧫"
+     },
+     {
+      "w": "gözlemevi",
+      "pos": "",
+      "uz": "rasadxona",
+      "ex": "Gözlemevi dağın tepesinde. — Rasadxona tog‘ cho‘qqisida",
+      "pic": "🔭"
+     },
+     {
+      "w": "kilo vermek",
+      "pos": "",
+      "uz": "ozmoq",
+      "ex": "Üç ayda beş kilo verdim. — Uch oyda besh kilo ozdim",
+      "pic": "⚖️"
+     },
+     {
+      "w": "şeker hastalığı",
+      "pos": "",
+      "uz": "qandli diabet",
+      "ex": "Şeker hastalığı olanlar tatlı yemez. — Qandli diabeti borlar shirinlik yemaydi",
+      "pic": "🍬"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[kilo vermek]] — ma’nosi?",
+      "opts": [
+       "ozmoq",
+       "soyabon",
+       "vayrona, xaroba",
+       "unutuvchan, parishonxotir"
+      ],
+      "a": "ozmoq",
+      "why": "[[Üç ayda beş kilo verdim.]] — Uch oyda besh kilo ozdim.",
+      "say": "kilo vermek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qaytmoq; burilmoq",
+       "konki, rolik",
+       "qayerda",
+       "nikotin"
+      ],
+      "a": "nikotin",
+      "why": "[[nikotin]] — nikotin.",
+      "say": "nikotin"
+     },
+     {
+      "t": "mcq",
+      "q": "«kaloriya» turkchada qaysi?",
+      "opts": [
+       "kalori",
+       "gelir",
+       "sadık",
+       "dayanışma"
+      ],
+      "a": "kalori",
+      "why": "[[Cevizin kalorisi yüksektir.]] — Yong‘oqning kaloriyasi yuqori.",
+      "sayA": "kalori"
+     },
+     {
+      "t": "mcq",
+      "q": "[[damar]] — ma’nosi?",
+      "opts": [
+       "doska, taxta",
+       "tomchi",
+       "ofis",
+       "qon tomir"
+      ],
+      "a": "qon tomir",
+      "why": "[[Sigara damarları daraltır.]] — Sigaret qon tomirlarni toraytiradi.",
+      "say": "damar"
+     },
+     {
+      "t": "mcq",
+      "q": "«ozmoq» turkchada qaysi?",
+      "opts": [
+       "hatırlamak",
+       "katılmak",
+       "kilo vermek",
+       "bavul"
+      ],
+      "a": "kilo vermek",
+      "why": "[[Üç ayda beş kilo verdim.]] — Uch oyda besh kilo ozdim.",
+      "sayA": "kilo vermek"
+     },
+     {
+      "t": "mcq",
+      "q": "«nikotin» turkchada qaysi?",
+      "opts": [
+       "abartmak",
+       "nikotin",
+       "kazanmak",
+       "akıcı"
+      ],
+      "a": "nikotin",
+      "why": "[[Nikotin kalbi yorar.]] — Nikotin yurakni charchatadi.",
+      "sayA": "nikotin"
+     },
+     {
+      "t": "mcq",
+      "q": "«qandli diabet» turkchada qaysi?",
+      "opts": [
+       "köy",
+       "kaldırmak",
+       "kızgın",
+       "şeker hastalığı"
+      ],
+      "a": "şeker hastalığı",
+      "why": "[[Şeker hastalığı olanlar tatlı yemez.]] — Qandli diabeti borlar shirinlik yemaydi.",
+      "sayA": "şeker hastalığı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kronometre]] — ma’nosi?",
+      "opts": [
+       "bo‘lishmoq",
+       "tunnel",
+       "sekundomer",
+       "sport kiyimi, forma"
+      ],
+      "a": "sekundomer",
+      "why": "[[Kronometreyi beş dakikaya kur.]] — Sekundomerni besh daqiqaga qo‘y.",
+      "say": "kronometre"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qidirmoq; telefon qilmoq",
+       "sekundomer",
+       "zindon",
+       "shkaf"
+      ],
+      "a": "sekundomer",
+      "why": "[[kronometre]] — sekundomer.",
+      "say": "kronometre"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yuqumli",
+       "maxfiylik",
+       "dam olmoq",
+       "shahar hokimiyati, munitsipalitet"
+      ],
+      "a": "yuqumli",
+      "why": "[[bulaşıcı]] — yuqumli.",
+      "say": "bulaşıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "stipendiya",
+       "puflamoq",
+       "epidemiya",
+       "ancha, anchagina"
+      ],
+      "a": "epidemiya",
+      "why": "[[salgın]] — epidemiya.",
+      "say": "salgın"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sindirim]] — ma’nosi?",
+      "opts": [
+       "kvota, o‘rinlar soni",
+       "hazm qilish",
+       "javob",
+       "gol"
+      ],
+      "a": "hazm qilish",
+      "why": "[[Lifli yiyecekler sindirimi kolaylaştırır.]] — Kletchatkali ovqatlar hazmni osonlashtiradi.",
+      "say": "sindirim"
+     },
+     {
+      "t": "mcq",
+      "q": "«hazm qilish» turkchada qaysi?",
+      "opts": [
+       "katlamak",
+       "metre",
+       "kartal",
+       "sindirim"
+      ],
+      "a": "sindirim",
+      "why": "[[Lifli yiyecekler sindirimi kolaylaştırır.]] — Kletchatkali ovqatlar hazmni osonlashtiradi.",
+      "sayA": "sindirim"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bulaşıcı]] — ma’nosi?",
+      "opts": [
+       "sotuvchi",
+       "vaqt",
+       "umuman, hech",
+       "yuqumli"
+      ],
+      "a": "yuqumli",
+      "why": "[[Bu hastalık bulaşıcı değil.]] — Bu kasallik yuqumli emas.",
+      "say": "bulaşıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[salgın]] — ma’nosi?",
+      "opts": [
+       "marvarid",
+       "doza",
+       "kerak, zarur",
+       "epidemiya"
+      ],
+      "a": "epidemiya",
+      "why": "[[Salgın iki ayda bitti.]] — Epidemiya ikki oyda tugadi.",
+      "say": "salgın"
+     },
+     {
+      "t": "mcq",
+      "q": "«sekundomer» turkchada qaysi?",
+      "opts": [
+       "kalp",
+       "kronometre",
+       "doğum günü",
+       "arıza"
+      ],
+      "a": "kronometre",
+      "why": "[[Kronometreyi beş dakikaya kur.]] — Sekundomerni besh daqiqaga qo‘y.",
+      "sayA": "kronometre"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gözlemevi]] — ma’nosi?",
+      "opts": [
+       "marta",
+       "rasadxona",
+       "jasorat",
+       "to‘lamoq"
+      ],
+      "a": "rasadxona",
+      "why": "[[Gözlemevi dağın tepesinde.]] — Rasadxona tog‘ cho‘qqisida.",
+      "say": "gözlemevi"
+     },
+     {
+      "t": "mcq",
+      "q": "«rasadxona» turkchada qaysi?",
+      "opts": [
+       "gözlemevi",
+       "salgın",
+       "şehir",
+       "ambulans"
+      ],
+      "a": "gözlemevi",
+      "why": "[[Gözlemevi dağın tepesinde.]] — Rasadxona tog‘ cho‘qqisida.",
+      "sayA": "gözlemevi"
+     },
+     {
+      "t": "mcq",
+      "q": "«oldini olmoq» turkchada qaysi?",
+      "opts": [
+       "alışmak",
+       "kelebek",
+       "önlemek",
+       "sanmak"
+      ],
+      "a": "önlemek",
+      "why": "[[Aşı birçok hastalığı önler.]] — Emlash ko‘p kasalliklarning oldini oladi.",
+      "sayA": "önlemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[şeker hastalığı]] — ma’nosi?",
+      "opts": [
+       "qandli diabet",
+       "kelajak; kelasi",
+       "bola",
+       "dars"
+      ],
+      "a": "qandli diabet",
+      "why": "[[Şeker hastalığı olanlar tatlı yemez.]] — Qandli diabeti borlar shirinlik yemaydi.",
+      "say": "şeker hastalığı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[virüs]] — ma’nosi?",
+      "opts": [
+       "ulanish, aloqa",
+       "dehqon, qishloqi",
+       "xavfsizlik kamari",
+       "virus"
+      ],
+      "a": "virus",
+      "why": "[[Grip virüsü kışın çabuk yayılır.]] — Gripp virusi qishda tez tarqaladi.",
+      "say": "virüs"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kalori]] — ma’nosi?",
+      "opts": [
+       "qo‘rqmoq",
+       "kaloriya",
+       "kulish, kulgi",
+       "navbat; dum"
+      ],
+      "a": "kaloriya",
+      "why": "[[Cevizin kalorisi yüksektir.]] — Yong‘oqning kaloriyasi yuqori.",
+      "say": "kalori"
+     },
+     {
+      "t": "mcq",
+      "q": "«qon tomir» turkchada qaysi?",
+      "opts": [
+       "kervan",
+       "damar",
+       "görünmek",
+       "teslim etmek"
+      ],
+      "a": "damar",
+      "why": "[[Sigara damarları daraltır.]] — Sigaret qon tomirlarni toraytiradi.",
+      "sayA": "damar"
+     },
+     {
+      "t": "mcq",
+      "q": "[[mikrop]] — ma’nosi?",
+      "opts": [
+       "may",
+       "sanamoq",
+       "mikrob",
+       "jihozli, mebelli (uy)"
+      ],
+      "a": "mikrob",
+      "why": "[[Kirli ellerde çok mikrop var.]] — Kir qo‘llarda mikrob ko‘p.",
+      "say": "mikrop"
+     },
+     {
+      "t": "mcq",
+      "q": "«mikrob» turkchada qaysi?",
+      "opts": [
+       "fiyonk",
+       "mikrop",
+       "baharat",
+       "hamur"
+      ],
+      "a": "mikrop",
+      "why": "[[Kirli ellerde çok mikrop var.]] — Kir qo‘llarda mikrob ko‘p.",
+      "sayA": "mikrop"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nikotin]] — ma’nosi?",
+      "opts": [
+       "ko‘rmoq",
+       "hech qachon, aslo",
+       "mushak",
+       "nikotin"
+      ],
+      "a": "nikotin",
+      "why": "[[Nikotin kalbi yorar.]] — Nikotin yurakni charchatadi.",
+      "say": "nikotin"
+     },
+     {
+      "t": "mcq",
+      "q": "[[önlemek]] — ma’nosi?",
+      "opts": [
+       "daryo",
+       "oldini olmoq",
+       "payqamoq, sezmoq",
+       "pul"
+      ],
+      "a": "oldini olmoq",
+      "why": "[[Aşı birçok hastalığı önler.]] — Emlash ko‘p kasalliklarning oldini oladi.",
+      "say": "önlemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kemik]] — ma’nosi?",
+      "opts": [
+       "suyak",
+       "yengilmoq, mag‘lub bo‘lmoq",
+       "garov puli",
+       "kuy, musiqa asari"
+      ],
+      "a": "suyak",
+      "why": "[[Süt kemikler için faydalı.]] — Sut suyaklar uchun foydali.",
+      "say": "kemik"
+     },
+     {
+      "t": "mcq",
+      "q": "«suyak» turkchada qaysi?",
+      "opts": [
+       "ısıtmak",
+       "ekip",
+       "kemik",
+       "Türkiye"
+      ],
+      "a": "kemik",
+      "why": "[[Süt kemikler için faydalı.]] — Sut suyaklar uchun foydali.",
+      "sayA": "kemik"
+     },
+     {
+      "t": "mcq",
+      "q": "«yuqumli» turkchada qaysi?",
+      "opts": [
+       "bulaşıcı",
+       "makine",
+       "görenek",
+       "tereyağı"
+      ],
+      "a": "bulaşıcı",
+      "why": "[[Bu hastalık bulaşıcı değil.]] — Bu kasallik yuqumli emas.",
+      "sayA": "bulaşıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "«virus» turkchada qaysi?",
+      "opts": [
+       "salıncak",
+       "nezle",
+       "virüs",
+       "çatı"
+      ],
+      "a": "virüs",
+      "why": "[[Grip virüsü kışın çabuk yayılır.]] — Gripp virusi qishda tez tarqaladi.",
+      "sayA": "virüs"
+     },
+     {
+      "t": "mcq",
+      "q": "«epidemiya» turkchada qaysi?",
+      "opts": [
+       "refah",
+       "salgın",
+       "kaçırmak",
+       "vitrin"
+      ],
+      "a": "salgın",
+      "why": "[[Salgın iki ayda bitti.]] — Epidemiya ikki oyda tugadi.",
+      "sayA": "salgın"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Radyo programı: «Bilim ve Sağlık»\nDeğerli dinleyiciler, bugün size uykuyla ilgili beş soruya cevap vereceğim.\nBir: Kaç saat uyumalıyız? Yetişkinseniz yedi ile dokuz saat arası yeterli. Genç iseniz sekiz ile on saat uyumanız daha iyi.\nİki: Hafta içi az uyursam hafta sonu tamamlayabilir miyim? Biraz uyusanız da tam olarak tamamlayamazsınız. Vücudunuz düzeni sever. Cumartesi öğlene kadar yatarsanız pazartesi sabahı daha da zor kalkarsınız.\nÜç: Akşam kahve içiyorsam ne olur? Kafein vücutta altı saat kadar kalır. Saat on birde yatacaksanız son kahvenizi en geç beşte için.\nDört: Yattım, yarım saat geçti ama uyuyamadım. Ne yapsam? Yatakta dönüp durmayın. Kalkın, loş ışıkta kitap okuyun. Telefona bakmayın, yoksa beyniniz gündüz olduğunu düşünür.\nBeş: Rüya görmüyorsam hasta mıyım? Hayır. Her insan rüya görür, ama hatırlamayabilir. Sabah aniden uyanırsanız rüyanızı daha kolay hatırlarsınız.\nSon olarak küçük bir deney öneriyorum: Bir hafta boyunca ne olursa olsun aynı saatte yatıp aynı saatte kalkın. Sonucu beğenmezseniz bana yazın. Beğenirseniz arkadaşınıza anlatın.\nKeşke uykunun bir eczanesi olsa, hepimiz oradan sekiz saat satın alsak! Ama iyi haber şu: Bu ilaç bedava ve her gece yatağınızda sizi bekliyor.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Kattalar necha soat uxlashi kerak?",
+      "opts": [
+       "7–9",
+       "8–10",
+       "10–12",
+       "5–6"
+      ],
+      "a": "7–9",
+      "why": "[[yedi ile dokuz saat arası yeterli]]",
+      "sayA": "yedi ile dokuz saat arası yeterli"
+     },
+     {
+      "t": "mcq",
+      "q": "11 da yotadigan odam oxirgi qahvani qachongacha ichsin?",
+      "opts": [
+       "8 gacha",
+       "10 gacha",
+       "5 gacha",
+       "6 gacha"
+      ],
+      "a": "5 gacha",
+      "why": "[[son kahvenizi en geç beşte için]]",
+      "sayA": "son kahvenizi en geç beşte için"
+     },
+     {
+      "t": "mcq",
+      "q": "Uxlay olmasangiz nima qilmaslik kerak?",
+      "opts": [
+       "chiroqni pasaytirish",
+       "telefonga qarash",
+       "o‘rindan turish",
+       "kitob o‘qish"
+      ],
+      "a": "telefonga qarash",
+      "why": "[[Telefona bakmayın]]",
+      "sayA": "Telefona bakmayın"
+     },
+     {
+      "t": "mcq",
+      "q": "Boshlovchi qanday tajriba taklif qiladi?",
+      "opts": [
+       "bir hafta qahva ichmaslik",
+       "bir hafta bir vaqtda yotib turish",
+       "tushlarni yozish",
+       "kunduzi uxlash"
+      ],
+      "a": "bir hafta bir vaqtda yotib turish",
+      "why": "[[aynı saatte yatıp aynı saatte kalkın]]",
+      "sayA": "aynı saatte yatıp aynı saatte kalkın"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ilmiy festival",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Yarın bilim festivali var. Gitsek mi?\nB: Hava yağmurlu olacaksa ben gelmem.\nA: Festival kapalı salonda. Yağmur yağsa bile sorun yok.\nB: Öyleyse geleyim. Ne var orada?\nA: Robotlar, roketler, bir de mikroskopla kendi hücreni görebiliyorsun.\nB: Kendi hücremi mi? Keşke kardeşim de görse!\nA: Meşgul değilse onu da çağır.\nB: Dersi erken biterse gelir. Bilet pahalı mı yoksa ücretsiz mi?\nA: Öğrenciysen ücretsiz. Kartını unutma, yoksa yirmi lira ödersin.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Dersi erken biterse gelir. Bilet pahalı mı yoksa ücretsiz mi?",
+       "Yarın bilim festivali var. Gitsek mi?",
+       "Festival kapalı salonda. Yağmur yağsa bile sorun yok.",
+       "Robotlar, roketler, bir de mikroskopla kendi hücreni görebiliyorsun."
+      ],
+      "a": "Yarın bilim festivali var. Gitsek mi?",
+      "why": "[[Yarın bilim festivali var. Gitsek mi?]]",
+      "say": "Yarın bilim festivali var. Gitsek mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hava yağmurlu olacaksa ben gelmem.",
+       "Kendi hücremi mi? Keşke kardeşim de görse!",
+       "Meşgul değilse onu da çağır.",
+       "Öğrenciysen ücretsiz. Kartını unutma, yoksa yirmi lira ödersin."
+      ],
+      "a": "Hava yağmurlu olacaksa ben gelmem.",
+      "why": "[[Hava yağmurlu olacaksa ben gelmem.]]",
+      "say": "Hava yağmurlu olacaksa ben gelmem."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öyleyse geleyim. Ne var orada?",
+       "Festival kapalı salonda. Yağmur yağsa bile sorun yok.",
+       "Kendi hücremi mi? Keşke kardeşim de görse!",
+       "Robotlar, roketler, bir de mikroskopla kendi hücreni görebiliyorsun."
+      ],
+      "a": "Festival kapalı salonda. Yağmur yağsa bile sorun yok.",
+      "why": "[[Festival kapalı salonda. Yağmur yağsa bile sorun yok.]]",
+      "say": "Festival kapalı salonda. Yağmur yağsa bile sorun yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Festival kapalı salonda. Yağmur yağsa bile sorun yok.",
+       "Öyleyse geleyim. Ne var orada?",
+       "Meşgul değilse onu da çağır.",
+       "Dersi erken biterse gelir. Bilet pahalı mı yoksa ücretsiz mi?"
+      ],
+      "a": "Öyleyse geleyim. Ne var orada?",
+      "why": "[[Öyleyse geleyim. Ne var orada?]]",
+      "say": "Öyleyse geleyim. Ne var orada?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öğrenciysen ücretsiz. Kartını unutma, yoksa yirmi lira ödersin.",
+       "Kendi hücremi mi? Keşke kardeşim de görse!",
+       "Hava yağmurlu olacaksa ben gelmem.",
+       "Robotlar, roketler, bir de mikroskopla kendi hücreni görebiliyorsun."
+      ],
+      "a": "Robotlar, roketler, bir de mikroskopla kendi hücreni görebiliyorsun.",
+      "why": "[[Robotlar, roketler, bir de mikroskopla kendi hücreni görebiliyorsun.]]",
+      "say": "Robotlar, roketler, bir de mikroskopla kendi hücreni görebiliyorsun."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öyleyse geleyim. Ne var orada?",
+       "Kendi hücremi mi? Keşke kardeşim de görse!",
+       "Festival kapalı salonda. Yağmur yağsa bile sorun yok.",
+       "Yarın bilim festivali var. Gitsek mi?"
+      ],
+      "a": "Kendi hücremi mi? Keşke kardeşim de görse!",
+      "why": "[[Kendi hücremi mi? Keşke kardeşim de görse!]]",
+      "say": "Kendi hücremi mi? Keşke kardeşim de görse!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öyleyse geleyim. Ne var orada?",
+       "Meşgul değilse onu da çağır.",
+       "Dersi erken biterse gelir. Bilet pahalı mı yoksa ücretsiz mi?",
+       "Kendi hücremi mi? Keşke kardeşim de görse!"
+      ],
+      "a": "Meşgul değilse onu da çağır.",
+      "why": "[[Meşgul değilse onu da çağır.]]",
+      "say": "Meşgul değilse onu da çağır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Meşgul değilse onu da çağır.",
+       "Festival kapalı salonda. Yağmur yağsa bile sorun yok.",
+       "Dersi erken biterse gelir. Bilet pahalı mı yoksa ücretsiz mi?",
+       "Öğrenciysen ücretsiz. Kartını unutma, yoksa yirmi lira ödersin."
+      ],
+      "a": "Dersi erken biterse gelir. Bilet pahalı mı yoksa ücretsiz mi?",
+      "why": "[[Dersi erken biterse gelir. Bilet pahalı mı yoksa ücretsiz mi?]]",
+      "say": "Dersi erken biterse gelir. Bilet pahalı mı yoksa ücretsiz mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öğrenciysen ücretsiz. Kartını unutma, yoksa yirmi lira ödersin.",
+       "Robotlar, roketler, bir de mikroskopla kendi hücreni görebiliyorsun.",
+       "Festival kapalı salonda. Yağmur yağsa bile sorun yok.",
+       "Yarın bilim festivali var. Gitsek mi?"
+      ],
+      "a": "Öğrenciysen ücretsiz. Kartını unutma, yoksa yirmi lira ödersin.",
+      "why": "[[Öğrenciysen ücretsiz. Kartını unutma, yoksa yirmi lira ödersin.]]",
+      "say": "Öğrenciysen ücretsiz. Kartını unutma, yoksa yirmi lira ödersin."
+     },
+     {
+      "t": "mcq",
+      "q": "B qachon bormaydi?",
+      "opts": [
+       "havo yomg‘irli bo‘lsa",
+       "ukasi kelmasa",
+       "dars bo‘lsa",
+       "chipta qimmat bo‘lsa"
+      ],
+      "a": "havo yomg‘irli bo‘lsa",
+      "why": "[[Hava yağmurlu olacaksa ben gelmem.]]",
+      "say": "Hava yağmurlu olacaksa ben gelmem."
+     },
+     {
+      "t": "mcq",
+      "q": "Mikroskopda nimani ko‘rish mumkin?",
+      "opts": [
+       "o‘z hujayrasini",
+       "raketani",
+       "bakteriyani",
+       "robotni"
+      ],
+      "a": "o‘z hujayrasini",
+      "why": "[[mikroskopla kendi hücreni görebiliyorsun]]",
+      "say": "Robotlar, roketler, bir de mikroskopla kendi hücreni görebiliyorsun."
+     },
+     {
+      "t": "mcq",
+      "q": "Talaba kartasini unutsa nima bo‘ladi?",
+      "opts": [
+       "uyga qaytadi",
+       "bepul kiradi",
+       "20 lira to‘laydi",
+       "kira olmaydi"
+      ],
+      "a": "20 lira to‘laydi",
+      "why": "[[Kartını unutma, yoksa yirmi lira ödersin.]]",
+      "say": "Öğrenciysen ücretsiz. Kartını unutma, yoksa yirmi lira ödersin."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Sog‘lom va baxtli yashash uchun o‘z «retseptingizni» yozing. Shartning turli shakllaridan foydalaning (kamida 60 so‘z).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 60,
+    "min_words": 60,
+    "model": "Bence sağlıklı yaşamak o kadar zor değil. İlk olarak düzenli uyursak bağışıklığımız güçlenir. Ne olursa olsun her gün yarım saat yürümeliyiz. Hava soğuksa evde egzersiz yapabiliriz. Vaktiniz yoksa asansöre binmeyin, merdiven çıkın. Canınız tatlı istiyorsa meyve yiyin. Sigara içiyorsanız hemen bırakın, yoksa akciğerleriniz hastalanır. Üzgünseniz bir arkadaşınızı arayın. Sorununuz büyük olsa bile konuşmak iyi gelir. Keşke herkes kendi vücudunu dinlese! O zaman hastaneler daha boş, parklar daha kalabalık olur.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

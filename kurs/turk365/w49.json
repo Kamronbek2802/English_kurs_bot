@@ -1,0 +1,4895 @@
+[
+ {
+  "day": 337,
+  "title": "Soxta qarindoshlar: fe’llar",
+  "focus": "O‘zbekchaga o‘xshab, boshqa ma’no beradigan fe’llarni ajratasiz va to‘g‘ri ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Soxta qarindoshlar: fe’llar",
+    "min": 12,
+    "explain": "**Yalancı eşdeğer** — ikki tilda o‘xshash eshitilib, ma’nosi farq qiladigan so‘z. Eng xavflisi — fe’llar, chunki gap «to‘g‘ri»dek tuyulaveradi.\n\n**Turkcha fe’l — haqiqiy ma’nosi — o‘zbekcha «o‘xshashi» turkchada:**\n[[düşmek]] — yiqilmoq; «tushmoq» → [[inmek]]\n[[şaşırmak]] — hayron bo‘lmoq; «shoshirmoq» → [[acele ettirmek]]\n[[kızmak]] — jahli chiqmoq; «qizimoq» → [[ısınmak]]\n[[üzülmek]] — xafa bo‘lmoq; «uzilmoq» → [[kopmak]]\n[[işlemek]] — ishlov bermoq; «ishlamoq» → [[çalışmak]]\n[[durmak]] — to‘xtamoq; «(o‘rnidan) turmoq» → [[kalkmak]]\n[[yutmak]] — (og‘izdan) yutmoq; «(o‘yinda) yutmoq» → [[kazanmak]]\n[[bulmak]] — topmoq; «bo‘lmoq» → [[olmak]]\n[[salmak]] — qo‘yib yubormoq; «solmoq» → [[koymak]]\n[[örmek]] — to‘qimoq; «(o‘t) o‘rmoq» → [[biçmek]]\n[[saklamak]] — yashirmoq ham, saqlamoq ham.\n\n[[Otobüsten indim, sonra buzda düştüm.]] — Avtobusdan tushdim, keyin muzda yiqildim.\n[[Haberi duyunca çok şaşırdı.]] — Xabarni eshitib juda hayron bo‘ldi.\n[[Bana neden kızdın?]] — Nega mendan jahling chiqdi?\n[[İp koptu, çocuk da üzüldü.]] — Ip uzildi, bola ham xafa bo‘ldi.\n\n**Boshqaruv:** [[birine kızmak]] (kimdan emas, kimga!), [[bir şeye şaşırmak]], [[bir şeye üzülmek]].\n\n⚠️ Aldamchi: [[yakmak]] — yoqmoq (olov). «Menga yoqdi» esa [[hoşuma gitti]] yoki [[beğendim]]; «bana yaktı» deyish xato.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Avtobusdan tushdim»:",
+      "opts": [
+       "Otobüsten indim.",
+       "Otobüsten düştüm.",
+       "Otobüsü düştüm.",
+       "Otobüse indim."
+      ],
+      "a": "Otobüsten indim.",
+      "why": "[[düşmek]] — yiqilmoq, transportdan tushmoq esa — [[inmek]].",
+      "sayA": "düşmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Sonuçları görünce hepimiz ___.]] (hayron bo‘ldik)",
+      "opts": [
+       "acele ettik",
+       "şaşırdık",
+       "sıkıldık",
+       "kızdık"
+      ],
+      "a": "şaşırdık",
+      "why": "[[şaşırmak]] — hayron bo‘lmoq.",
+      "sayA": "Sonuçları görünce hepimiz şaşırdık."
+     },
+     {
+      "t": "mcq",
+      "q": "[[İpin ucu koptu.]] — ma’nosi?",
+      "opts": [
+       "Ipning uchi uzildi.",
+       "Ipning uchi topildi.",
+       "Ipning uchi to‘qildi.",
+       "Ipning uchi bog‘landi."
+      ],
+      "a": "Ipning uchi uzildi.",
+      "why": "[[kopmak]] — uzilmoq; [[üzülmek]] — xafa bo‘lmoq.",
+      "say": "İpin ucu koptu."
+     },
+     {
+      "t": "mcq",
+      "q": "«Bizning jamoa yutdi»:",
+      "opts": [
+       "Bizim takım saldı.",
+       "Bizim takım kazandı.",
+       "Bizim takım yuttu.",
+       "Bizim takım buldu."
+      ],
+      "a": "Bizim takım kazandı.",
+      "why": "O‘yinda yutmoq — [[kazanmak]].",
+      "sayA": "kazanmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Öğretmen ___ çok kızdı.]] («Ali» so‘zi bilan)",
+      "opts": [
+       "Ali’de",
+       "Ali’den",
+       "Ali’ye",
+       "Ali’yi"
+      ],
+      "a": "Ali’ye",
+      "why": "[[kızmak]] jo‘nalish kelishigini talab qiladi: [[birine kızmak]].",
+      "sayA": "Öğretmen Ali’ye çok kızdı."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap «shakarni choyga solmoq» ma’nosida to‘g‘ri?",
+      "opts": [
+       "Çayı şekere indirdim.",
+       "Çaya şeker saldım.",
+       "Çaya şeker sattım.",
+       "Çaya şeker koydum."
+      ],
+      "a": "Çaya şeker koydum.",
+      "why": "«solmoq» → [[koymak]].",
+      "sayA": "koymak"
+     },
+     {
+      "t": "gap",
+      "q": "«Men bankda ishlayman» (hozirgi -iyor): Ben bankada ___.",
+      "a": "çalışıyorum|calisiyorum",
+      "why": "«Ishlamoq» — [[çalışmak]]: [[Ben bankada çalışıyorum.]]",
+      "sayA": "çalışmak"
+     },
+     {
+      "t": "gap",
+      "q": "«Bu film menga yoqdi»: Bu film hoşuma ___.",
+      "a": "gitti",
+      "why": "[[Bu film hoşuma gitti.]]",
+      "sayA": "Bu film hoşuma gitti."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "eşdeğer",
+      "pos": "",
+      "uz": "teng qiymatli, muqobil",
+      "ex": "Bu kelimenin eşdeğeri yok. — Bu so‘zning muqobili yo‘q",
+      "pic": "⚖️"
+     },
+     {
+      "w": "yanıltıcı",
+      "pos": "",
+      "uz": "chalg‘ituvchi, aldamchi",
+      "ex": "Benzerlik bazen yanıltıcıdır. — O‘xshashlik ba’zan aldamchi bo‘ladi",
+      "pic": "🪤"
+     },
+     {
+      "w": "anlam kayması",
+      "pos": "",
+      "uz": "ma’no ko‘chishi",
+      "ex": "Burada bir anlam kayması var. — Bu yerda ma’no ko‘chishi bor",
+      "pic": "🔀"
+     },
+     {
+      "w": "etimoloji",
+      "pos": "",
+      "uz": "etimologiya",
+      "ex": "Etimoloji kelimelerin tarihini inceler. — Etimologiya so‘zlar tarixini o‘rganadi",
+      "pic": "📚"
+     },
+     {
+      "w": "benzeşmek",
+      "pos": "",
+      "uz": "o‘xshashmoq",
+      "ex": "İki kelime sesçe benzeşiyor. — Ikki so‘z tovushda o‘xshashadi",
+      "pic": "👯"
+     },
+     {
+      "w": "aldanmak",
+      "pos": "",
+      "uz": "aldanmoq",
+      "ex": "Dış görünüşe aldanmayın. — Tashqi ko‘rinishga aldanmang",
+      "pic": "🎭"
+     },
+     {
+      "w": "sezmek",
+      "pos": "",
+      "uz": "sezmoq, his qilmoq",
+      "ex": "Aradaki farkı hemen sezdi. — Oradagi farqni darrov sezdi",
+      "pic": "👁️"
+     },
+     {
+      "w": "titizlik",
+      "pos": "",
+      "uz": "sinchkovlik, puxtalik",
+      "ex": "Çeviri büyük titizlik ister. — Tarjima katta sinchkovlik talab qiladi",
+      "pic": "🔍"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«ma’no ko‘chishi» turkchada qaysi?",
+      "opts": [
+       "anlam kayması",
+       "verim",
+       "birazdan",
+       "dayı"
+      ],
+      "a": "anlam kayması",
+      "why": "[[Burada bir anlam kayması var.]] — Bu yerda ma’no ko‘chishi bor.",
+      "sayA": "anlam kayması"
+     },
+     {
+      "t": "mcq",
+      "q": "[[anlam kayması]] — ma’nosi?",
+      "opts": [
+       "ma’no ko‘chishi",
+       "anketa, blanka",
+       "qo‘lqop",
+       "masofaviy ta’lim"
+      ],
+      "a": "ma’no ko‘chishi",
+      "why": "[[Burada bir anlam kayması var.]] — Bu yerda ma’no ko‘chishi bor.",
+      "say": "anlam kayması"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sezmek]] — ma’nosi?",
+      "opts": [
+       "yorug‘lik, chiroq",
+       "chiqish, minish (transportga)",
+       "parvo qilmoq",
+       "sezmoq, his qilmoq"
+      ],
+      "a": "sezmoq, his qilmoq",
+      "why": "[[Aradaki farkı hemen sezdi.]] — Oradagi farqni darrov sezdi.",
+      "say": "sezmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«teng qiymatli, muqobil» turkchada qaysi?",
+      "opts": [
+       "değinmek",
+       "soymak",
+       "eşdeğer",
+       "damla"
+      ],
+      "a": "eşdeğer",
+      "why": "[[Bu kelimenin eşdeğeri yok.]] — Bu so‘zning muqobili yo‘q.",
+      "sayA": "eşdeğer"
+     },
+     {
+      "t": "mcq",
+      "q": "«etimologiya» turkchada qaysi?",
+      "opts": [
+       "yol açmak",
+       "müdahale etmek",
+       "inanmak",
+       "etimoloji"
+      ],
+      "a": "etimoloji",
+      "why": "[[Etimoloji kelimelerin tarihini inceler.]] — Etimologiya so‘zlar tarixini o‘rganadi.",
+      "sayA": "etimoloji"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tanishmoq",
+       "etimologiya",
+       "qor",
+       "direktor"
+      ],
+      "a": "etimologiya",
+      "why": "[[etimoloji]] — etimologiya.",
+      "say": "etimoloji"
+     },
+     {
+      "t": "mcq",
+      "q": "[[titizlik]] — ma’nosi?",
+      "opts": [
+       "sinchkovlik, puxtalik",
+       "o‘chirmoq, artmoq",
+       "asal oyi",
+       "salat"
+      ],
+      "a": "sinchkovlik, puxtalik",
+      "why": "[[Çeviri büyük titizlik ister.]] — Tarjima katta sinchkovlik talab qiladi.",
+      "say": "titizlik"
+     },
+     {
+      "t": "mcq",
+      "q": "«aldanmoq» turkchada qaysi?",
+      "opts": [
+       "basın açıklaması",
+       "pencere",
+       "aldanmak",
+       "suret"
+      ],
+      "a": "aldanmak",
+      "why": "[[Dış görünüşe aldanmayın.]] — Tashqi ko‘rinishga aldanmang.",
+      "sayA": "aldanmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[eşdeğer]] — ma’nosi?",
+      "opts": [
+       "yetib borish",
+       "kuy, musiqa asari",
+       "tomosha, namoyish",
+       "teng qiymatli, muqobil"
+      ],
+      "a": "teng qiymatli, muqobil",
+      "why": "[[Bu kelimenin eşdeğeri yok.]] — Bu so‘zning muqobili yo‘q.",
+      "say": "eşdeğer"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘xshashmoq",
+       "taqlid qilmoq",
+       "kuy, musiqa asari",
+       "qon tomir"
+      ],
+      "a": "o‘xshashmoq",
+      "why": "[[benzeşmek]] — o‘xshashmoq.",
+      "say": "benzeşmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«sinchkovlik, puxtalik» turkchada qaysi?",
+      "opts": [
+       "keşfetmek",
+       "hediye",
+       "titizlik",
+       "süpürmek"
+      ],
+      "a": "titizlik",
+      "why": "[[Çeviri büyük titizlik ister.]] — Tarjima katta sinchkovlik talab qiladi.",
+      "sayA": "titizlik"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sinchkovlik, puxtalik",
+       "maosh, oylik",
+       "isitma, olov",
+       "orqa"
+      ],
+      "a": "sinchkovlik, puxtalik",
+      "why": "[[titizlik]] — sinchkovlik, puxtalik.",
+      "say": "titizlik"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yanıltıcı]] — ma’nosi?",
+      "opts": [
+       "dubulg‘a, kaska",
+       "generator",
+       "avvalgi kun",
+       "chalg‘ituvchi, aldamchi"
+      ],
+      "a": "chalg‘ituvchi, aldamchi",
+      "why": "[[Benzerlik bazen yanıltıcıdır.]] — O‘xshashlik ba’zan aldamchi bo‘ladi.",
+      "say": "yanıltıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[etimoloji]] — ma’nosi?",
+      "opts": [
+       "qarshilik ko‘rsatmoq, bardosh bermoq",
+       "etimologiya",
+       "shahar",
+       "anglash, ogohlik"
+      ],
+      "a": "etimologiya",
+      "why": "[[Etimoloji kelimelerin tarihini inceler.]] — Etimologiya so‘zlar tarixini o‘rganadi.",
+      "say": "etimoloji"
+     },
+     {
+      "t": "mcq",
+      "q": "[[aldanmak]] — ma’nosi?",
+      "opts": [
+       "ish joyi",
+       "aldanmoq",
+       "ilgari, avvallari",
+       "boqmoq, ovqat bermoq"
+      ],
+      "a": "aldanmoq",
+      "why": "[[Dış görünüşe aldanmayın.]] — Tashqi ko‘rinishga aldanmang.",
+      "say": "aldanmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[benzeşmek]] — ma’nosi?",
+      "opts": [
+       "ofat",
+       "klaviatura",
+       "o‘xshashmoq",
+       "maqol"
+      ],
+      "a": "o‘xshashmoq",
+      "why": "[[İki kelime sesçe benzeşiyor.]] — Ikki so‘z tovushda o‘xshashadi.",
+      "say": "benzeşmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘xshashmoq» turkchada qaysi?",
+      "opts": [
+       "benzeşmek",
+       "yoğun",
+       "cüzdan",
+       "yaklaşık"
+      ],
+      "a": "benzeşmek",
+      "why": "[[İki kelime sesçe benzeşiyor.]] — Ikki so‘z tovushda o‘xshashadi.",
+      "sayA": "benzeşmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«sezmoq, his qilmoq» turkchada qaysi?",
+      "opts": [
+       "tükenmek",
+       "binmek",
+       "kanıtlamak",
+       "sezmek"
+      ],
+      "a": "sezmek",
+      "why": "[[Aradaki farkı hemen sezdi.]] — Oradagi farqni darrov sezdi.",
+      "sayA": "sezmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«chalg‘ituvchi, aldamchi» turkchada qaysi?",
+      "opts": [
+       "sır",
+       "yanıltıcı",
+       "silik",
+       "elbette"
+      ],
+      "a": "yanıltıcı",
+      "why": "[[Benzerlik bazen yanıltıcıdır.]] — O‘xshashlik ba’zan aldamchi bo‘ladi.",
+      "sayA": "yanıltıcı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tizza",
+       "ariza topshirmoq, murojaat qilmoq",
+       "guruch taomi",
+       "sezmoq, his qilmoq"
+      ],
+      "a": "sezmoq, his qilmoq",
+      "why": "[[sezmek]] — sezmoq, his qilmoq.",
+      "say": "sezmek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Sardor İstanbul’a ilk geldiğinde Türkçeyi bir ayda öğreneceğinden emindi. «İki dil kardeş, kelimelerin yarısını zaten biliyorum,» diyordu. Oysa ilk hafta yaşadıkları ona bu kardeşliğin zaman zaman ne kadar yanıltıcı olabileceğini gösterdi.\nBir gün işe geç kaldı ve müdürüne şöyle dedi: «Kusura bakmayın, otobüsten düştüm, hemen koştum.» Müdür telaşla ayağa kalktı, «Bir yerin kırıldı mı?» diye sordu. Sardor ise neden bu kadar endişelenildiğini anlayamadı; çünkü o yalnızca otobüsten indiğini anlatmak istemişti.\nAynı gün öğle arasında arkadaşı Deniz ona yeni aldığı gömleği gösterdi. Sardor gülümseyerek «Bu gömlek bana yaktı,» dedi. Deniz şaşkınlıkla gömleğe baktı, bir yanık izi aradı. Sonunda ikisi de gülmekten konuşamaz hâle geldiler.\nAkşam eve dönünce Sardor bir deftere iki sütun çizdi. Sol sütuna Türkçe fiilleri, sağ sütuna da Özbekçedeki tuzakları yazdı. Her satırın altına kendi hatasından bir örnek ekledi. Aylar geçtikçe defter kalınlaştı, hataları ise azaldı.\nBugün Sardor yeni gelenlere şu öğüdü veriyor: «Benzeyen kelimeler size kapıyı açar, ama içeri girince yine de ışığı yakmanız gerekir. Bir kelimeyi tanıdığınızı sanıyorsanız, onu bir de cümle içinde görün. Titizlik gösterirseniz tuzaklar öğretmeniniz olur.»\nGeçenlerde defterinin kapağına yeni bir başlık yazdı: «Düşe kalka öğrendiklerim». Bu başlıkta düşmek fiilini bile bile kullanmıştı; çünkü artık o kelimenin ne anlama geldiğini hem sözlükten hem de hayattan çok iyi biliyordu.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Sardor nega turk tilini tez o‘rganaman deb o‘ylagan?",
+      "opts": [
+       "Maktabda turkcha o‘qigani uchun",
+       "Mudiri yordam bergani uchun",
+       "Kundalik yuritgani uchun",
+       "Ikki til qarindosh, so‘zlarning yarmini bilaman deb"
+      ],
+      "a": "Ikki til qarindosh, so‘zlarning yarmini bilaman deb",
+      "why": "[[İki dil kardeş, kelimelerin yarısını zaten biliyorum]]",
+      "sayA": "İki dil kardeş, kelimelerin yarısını zaten biliyorum"
+     },
+     {
+      "t": "mcq",
+      "q": "Mudir nega xavotirlandi?",
+      "opts": [
+       "Avtobus buzilgani uchun",
+       "Sardor kechikkani uchun",
+       "Sardor kasal ko‘ringani uchun",
+       "Sardorni avtobusdan yiqilgan deb o‘yladi"
+      ],
+      "a": "Sardorni avtobusdan yiqilgan deb o‘yladi",
+      "why": "[[otobüsten düştüm]] — «avtobusdan yiqildim» degani.",
+      "sayA": "otobüsten düştüm"
+     },
+     {
+      "t": "mcq",
+      "q": "Deniz ko‘ylakdan nimani qidirdi?",
+      "opts": [
+       "narx yorlig‘ini",
+       "kuygan izni",
+       "dog‘ni",
+       "tugmasini"
+      ],
+      "a": "kuygan izni",
+      "why": "[[bir yanık izi aradı]]",
+      "sayA": "bir yanık izi aradı"
+     },
+     {
+      "t": "mcq",
+      "q": "Sardorning maslahati qanday?",
+      "opts": [
+       "Ko‘proq tez gapirish",
+       "O‘xshash so‘zlarni umuman ishlatmaslik",
+       "Faqat lug‘atdan yodlash",
+       "Tanish so‘zni ham gap ichida ko‘rib tekshirish"
+      ],
+      "a": "Tanish so‘zni ham gap ichida ko‘rib tekshirish",
+      "why": "[[Bir kelimeyi tanıdığınızı sanıyorsanız, onu bir de cümle içinde görün.]]",
+      "sayA": "Bir kelimeyi tanıdığınızı sanıyorsanız, onu bir de cümle içinde görün."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Kursdagi birinchi dars",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?\nB: İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim.\nA: Herhâlde herkes bir yerini incittiğini sanıp sana koştu.\nB: Evet, hatta komşum buz getirdi, ben de çok utandım.\nA: Bence bu tür hatalar insanın aklında kuralı daha iyi bırakıyor.\nB: Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım.\nA: Öyleyse sana bir ödev: yarına kadar on yanıltıcı fiil topla.\nB: Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?",
+       "Bence bu tür hatalar insanın aklında kuralı daha iyi bırakıyor.",
+       "Öyleyse sana bir ödev: yarına kadar on yanıltıcı fiil topla.",
+       "Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor."
+      ],
+      "a": "Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?",
+      "why": "[[Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?]]",
+      "say": "Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor.",
+       "İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim.",
+       "Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım.",
+       "Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?"
+      ],
+      "a": "İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim.",
+      "why": "[[İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim.]]",
+      "say": "İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bence bu tür hatalar insanın aklında kuralı daha iyi bırakıyor.",
+       "İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim.",
+       "Herhâlde herkes bir yerini incittiğini sanıp sana koştu.",
+       "Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?"
+      ],
+      "a": "Herhâlde herkes bir yerini incittiğini sanıp sana koştu.",
+      "why": "[[Herhâlde herkes bir yerini incittiğini sanıp sana koştu.]]",
+      "say": "Herhâlde herkes bir yerini incittiğini sanıp sana koştu."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?",
+       "Evet, hatta komşum buz getirdi, ben de çok utandım.",
+       "İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim.",
+       "Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım."
+      ],
+      "a": "Evet, hatta komşum buz getirdi, ben de çok utandım.",
+      "why": "[[Evet, hatta komşum buz getirdi, ben de çok utandım.]]",
+      "say": "Evet, hatta komşum buz getirdi, ben de çok utandım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bence bu tür hatalar insanın aklında kuralı daha iyi bırakıyor.",
+       "İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim.",
+       "Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor.",
+       "Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım."
+      ],
+      "a": "Bence bu tür hatalar insanın aklında kuralı daha iyi bırakıyor.",
+      "why": "[[Bence bu tür hatalar insanın aklında kuralı daha iyi bırakıyor.]]",
+      "say": "Bence bu tür hatalar insanın aklında kuralı daha iyi bırakıyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım.",
+       "Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor.",
+       "İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim.",
+       "Bence bu tür hatalar insanın aklında kuralı daha iyi bırakıyor."
+      ],
+      "a": "Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım.",
+      "why": "[[Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım.]]",
+      "say": "Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Herhâlde herkes bir yerini incittiğini sanıp sana koştu.",
+       "Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?",
+       "Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım.",
+       "Öyleyse sana bir ödev: yarına kadar on yanıltıcı fiil topla."
+      ],
+      "a": "Öyleyse sana bir ödev: yarına kadar on yanıltıcı fiil topla.",
+      "why": "[[Öyleyse sana bir ödev: yarına kadar on yanıltıcı fiil topla.]]",
+      "say": "Öyleyse sana bir ödev: yarına kadar on yanıltıcı fiil topla."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Nodira, Türkçe konuşurken en çok hangi fiilleri karıştırıyorsun?",
+       "Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor.",
+       "Doğru, o günden beri bu iki fiili bir daha hiç karıştırmadım.",
+       "Herhâlde herkes bir yerini incittiğini sanıp sana koştu."
+      ],
+      "a": "Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor.",
+      "why": "[[Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor.]]",
+      "say": "Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira qaysi fe’llarni chalkashtiradi?",
+      "opts": [
+       "turmoq va to‘xtamoq",
+       "tushmoq va yiqilmoq",
+       "topmoq va bo‘lmoq",
+       "kulmoq va yig‘lamoq"
+      ],
+      "a": "tushmoq va yiqilmoq",
+      "why": "[[İnmek ile düşmeyi karıştırıyorum]]",
+      "say": "İnmek ile düşmeyi karıştırıyorum, geçen gün merdivenden düştüm dedim."
+     },
+     {
+      "t": "mcq",
+      "q": "Qo‘shnisi nima olib keldi?",
+      "opts": [
+       "dori",
+       "suv",
+       "muz",
+       "daftar"
+      ],
+      "a": "muz",
+      "why": "[[hatta komşum buz getirdi]]",
+      "say": "Evet, hatta komşum buz getirdi, ben de çok utandım."
+     },
+     {
+      "t": "mcq",
+      "q": "Vazifa uchun nechta fe’l allaqachon tayyor?",
+      "opts": [
+       "o‘nta",
+       "yettita",
+       "bitta ham emas",
+       "uchta"
+      ],
+      "a": "yettita",
+      "why": "[[defterimde yedi tanesi hazır bekliyor]]",
+      "say": "Öyleyse sana bir ödev: yarına kadar on yanıltıcı fiil topla. Memnuniyetle, zaten evde defterimde yedi tanesi hazır bekliyor."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Turk tilini o‘rganishda sizni chalg‘itgan yoki chalg‘itishi mumkin bo‘lgan kamida 4 ta o‘xshash fe’l haqida yozing: qanday xato bo‘ldi, to‘g‘risi qanday, qanday eslab qolasiz.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Türkçe ile Özbekçe birbirine çok benziyor, fakat bu benzerlik her zaman yardımcı olmuyor. Ben en çok fiillerde hata yapıyordum. Mesela eskiden «Otobüsten düştüm» derdim, oysa inmek fiilini kullanmam gerekiyordu. Bir keresinde arkadaşım bu yüzden beni hastaneye götürmek istedi. İkinci tuzak şaşırmak fiiliydi. Ben onu acele ettirmek anlamında kullanıyordum, hâlbuki bu fiil hayret etmek demektir. Üçüncü olarak, «Takımımız yuttu» dediğimde herkes güldü, çünkü Türkçede maç kazanılır, hap yutulur. Son örnek ise çalışmak fiilidir: Bir işte çalışırız, ama tahtayı ya da toprağı işleriz. Artık her yeni fiili mutlaka bir cümle içinde öğreniyorum ve defterime küçük bir resim çiziyorum. Böylece hem doğru anlamı hem de komik hatamı birlikte hatırlıyorum. Bence hatalarından utanmayan insan daha çabuk öğrenir. Siz de bir defter tutun, birkaç ay sonra aradaki farkı açıkça göreceksiniz.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 338,
+  "title": "Soxta qarindoshlar: ot va sifatlar",
+  "focus": "O‘xshash ot va sifatlarning turkcha ma’nosini aniqlab, muqobilini topasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Soxta qarindoshlar: ot va sifatlar",
+    "min": 12,
+    "explain": "Arabcha-forscha umumiy so‘zlar ikki tilda **turli yo‘ldan** rivojlangan. Shakl bir, ma’no — boshqa.\n\n**Turkcha — ma’nosi — o‘zbekcha o‘xshashining turkchasi:**\n[[misafir]] — mehmon; «musofir» → [[yolcu]], [[gurbetçi]]\n[[pul]] — pochta markasi; «pul» → [[para]]\n[[daire]] — kvartira, doira; «doira» (cholg‘u) → [[def]]\n[[kolay]] — oson; «qulay» → [[elverişli]], [[rahat]]\n[[yavaş]] — sekin; «yuvosh» → [[uysal]]\n[[yaman]] — ustamon, zo‘r; «yomon» → [[kötü]]\n[[garip]] — g‘alati; «g‘arib» (yo‘qsil) → [[yoksul]]\n[[kışla]] — kazarma; «qishloq» → [[köy]]\n[[marifet]] — hunar, mahorat; «ma’rifat» → [[aydınlanma]]\n[[tasarruf]] — tejash; «tasarruf» (ixtiyorida bo‘lish) ma’nosi rasmiy tilda\n[[muhabbet]] — iliq suhbat ham; «muhabbat» → ko‘proq [[sevgi]], [[aşk]]\n[[dere]] — soy; «dara» → [[vadi]], [[boğaz]]\n\n[[Akşama misafirimiz var.]] — Kechqurun mehmonimiz bor.\n[[Su tasarrufu hepimizin görevidir.]] — Suvni tejash hammamizning burchimiz.\n[[Onun marifeti ellerindedir.]] — Uning mahorati qo‘lida.\n[[Dün gece koyu bir muhabbete daldık.]] — Kecha oqshom qizg‘in suhbatga sho‘ng‘idik.\n\n**Sifatdan ot:** [[yavaş]] → [[yavaşlık]], [[uysal]] → [[uysallık]], [[kolay]] → [[kolaylık]]\n\n⚠️ [[Kolay gelsin!]] — «Qulay kelsin» emas, «Hormang, ishingiz oson ko‘chsin!» Ishlayotgan odamga aytiladi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Bu akşam misafirimiz var.]] — ma’nosi?",
+      "opts": [
+       "Bu kecha mehmonimiz bor.",
+       "Bu kecha yo‘lovchimiz bor.",
+       "Bu kecha safarimiz bor.",
+       "Bu kecha musofirxonamiz bor."
+      ],
+      "a": "Bu kecha mehmonimiz bor.",
+      "why": "[[misafir]] — mehmon.",
+      "say": "Bu akşam misafirimiz var."
+     },
+     {
+      "t": "mcq",
+      "q": "«U juda yuvosh bola»:",
+      "opts": [
+       "O çok kolay bir çocuk.",
+       "O çok uysal bir çocuk.",
+       "O çok yaman bir çocuk.",
+       "O çok yavaş bir çocuk."
+      ],
+      "a": "O çok uysal bir çocuk.",
+      "why": "«yuvosh» → [[uysal]]; [[yavaş]] — sekin.",
+      "sayA": "uysal"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Elektrik ___ yapmalıyız.]] (tejash)",
+      "opts": [
+       "marifeti",
+       "tasarrufu",
+       "rağbeti",
+       "muhabbeti"
+      ],
+      "a": "tasarrufu",
+      "why": "[[tasarruf]] — tejash.",
+      "sayA": "Elektrik tasarrufu yapmalıyız."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Adam yaman bir usta.]] — ma’nosi?",
+      "opts": [
+       "Dangasa usta.",
+       "Yoshi katta usta.",
+       "Juda zo‘r usta.",
+       "Yomon usta."
+      ],
+      "a": "Juda zo‘r usta.",
+      "why": "[[yaman]] bu yerda maqtov ma’nosida.",
+      "say": "Adam yaman bir usta."
+     },
+     {
+      "t": "mcq",
+      "q": "Pochtadan [[pul]] olgan odam nima olgan?",
+      "opts": [
+       "xat",
+       "pul",
+       "posilka",
+       "marka"
+      ],
+      "a": "marka",
+      "why": "[[pul]] — pochta markasi; pul — [[para]].",
+      "say": "pul"
+     },
+     {
+      "t": "mcq",
+      "q": "«Bu vaqt men uchun qulay»:",
+      "opts": [
+       "Bu saat benim için yavaş.",
+       "Bu saat benim için elverişli.",
+       "Bu saat benim için kolay.",
+       "Bu saat benim için garip."
+      ],
+      "a": "Bu saat benim için elverişli.",
+      "why": "«qulay» → [[elverişli]]; [[kolay]] — oson.",
+      "sayA": "elverişli"
+     },
+     {
+      "t": "gap",
+      "q": "«Men kvartirada yashayman»: Ben bir ___ oturuyorum.",
+      "a": "dairede",
+      "why": "[[daire]] — kvartira, o‘rin kelishigida.",
+      "sayA": "daire"
+     },
+     {
+      "t": "gap",
+      "q": "Ishlayotgan odamga «Hormang!»: ___ gelsin!",
+      "a": "kolay",
+      "why": "[[Kolay gelsin!]]",
+      "sayA": "Kolay gelsin!"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "marifet",
+      "pos": "",
+      "uz": "mahorat, hunar",
+      "ex": "Asıl marifet sabırlı olmaktır. — Asl mahorat — sabrli bo‘lish",
+      "pic": "🪡"
+     },
+     {
+      "w": "savurganlık",
+      "pos": "",
+      "uz": "isrofgarchilik",
+      "ex": "Savurganlık kimseye yaramaz. — Isrofgarchilik hech kimga foyda bermaydi",
+      "pic": "💸"
+     },
+     {
+      "w": "yaman",
+      "pos": "",
+      "uz": "zo‘r, ustamon",
+      "ex": "Kızın yaman bir zekâsı var. — Qizning zo‘r aqli bor",
+      "pic": "😎"
+     },
+     {
+      "w": "kışla",
+      "pos": "",
+      "uz": "kazarma",
+      "ex": "Eski kışla müze oldu. — Eski kazarma muzey bo‘ldi",
+      "pic": "🏰"
+     },
+     {
+      "w": "rağbet",
+      "pos": "",
+      "uz": "talab, qiziqish",
+      "ex": "Sergi büyük rağbet gördü. — Ko‘rgazma katta qiziqish uyg‘otdi",
+      "pic": "📈"
+     },
+     {
+      "w": "iltifat",
+      "pos": "",
+      "uz": "xushmuomala maqtov",
+      "ex": "Bu güzel iltifat için sağ olun. — Bu yaxshi maqtov uchun rahmat",
+      "pic": "💐"
+     },
+     {
+      "w": "elverişli",
+      "pos": "",
+      "uz": "qulay, mos",
+      "ex": "Hava yürüyüş için elverişli. — Havo sayr uchun qulay",
+      "pic": "🌤️"
+     },
+     {
+      "w": "uysal",
+      "pos": "",
+      "uz": "yuvosh, mo‘min",
+      "ex": "Bu at çok uysal. — Bu ot juda yuvosh",
+      "pic": "🐴"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[iltifat]] — ma’nosi?",
+      "opts": [
+       "ixtiro",
+       "kimyoviy modda",
+       "ariza topshirishning oxirgi sanasi",
+       "xushmuomala maqtov"
+      ],
+      "a": "xushmuomala maqtov",
+      "why": "[[Bu güzel iltifat için sağ olun.]] — Bu yaxshi maqtov uchun rahmat.",
+      "say": "iltifat"
+     },
+     {
+      "t": "mcq",
+      "q": "[[rağbet]] — ma’nosi?",
+      "opts": [
+       "talab, qiziqish",
+       "kalit so‘z",
+       "mani (7 bo‘g‘inli xalq to‘rtligi)",
+       "tez-tez"
+      ],
+      "a": "talab, qiziqish",
+      "why": "[[Sergi büyük rağbet gördü.]] — Ko‘rgazma katta qiziqish uyg‘otdi.",
+      "say": "rağbet"
+     },
+     {
+      "t": "mcq",
+      "q": "[[uysal]] — ma’nosi?",
+      "opts": [
+       "yuvosh, mo‘min",
+       "nasr",
+       "bo‘ron, dovul",
+       "nasihat, maslahat"
+      ],
+      "a": "yuvosh, mo‘min",
+      "why": "[[Bu at çok uysal.]] — Bu ot juda yuvosh.",
+      "say": "uysal"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tejash, jamg‘arish",
+       "gilos",
+       "yetkazib berish",
+       "yuvosh, mo‘min"
+      ],
+      "a": "yuvosh, mo‘min",
+      "why": "[[uysal]] — yuvosh, mo‘min.",
+      "say": "uysal"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "gumbaz",
+       "ruxsat",
+       "kazarma",
+       "hurmat bilan"
+      ],
+      "a": "kazarma",
+      "why": "[[kışla]] — kazarma.",
+      "say": "kışla"
+     },
+     {
+      "t": "mcq",
+      "q": "«isrofgarchilik» turkchada qaysi?",
+      "opts": [
+       "savurganlık",
+       "hakem",
+       "peşin",
+       "çarpıtmak"
+      ],
+      "a": "savurganlık",
+      "why": "[[Savurganlık kimseye yaramaz.]] — Isrofgarchilik hech kimga foyda bermaydi.",
+      "sayA": "savurganlık"
+     },
+     {
+      "t": "mcq",
+      "q": "«kazarma» turkchada qaysi?",
+      "opts": [
+       "kışla",
+       "birdenbire",
+       "unutulmaz",
+       "ısınmak"
+      ],
+      "a": "kışla",
+      "why": "[[Eski kışla müze oldu.]] — Eski kazarma muzey bo‘ldi.",
+      "sayA": "kışla"
+     },
+     {
+      "t": "mcq",
+      "q": "[[elverişli]] — ma’nosi?",
+      "opts": [
+       "fasl",
+       "qulay, mos",
+       "matematika",
+       "yo‘l harakati, tirbandlik"
+      ],
+      "a": "qulay, mos",
+      "why": "[[Hava yürüyüş için elverişli.]] — Havo sayr uchun qulay.",
+      "say": "elverişli"
+     },
+     {
+      "t": "mcq",
+      "q": "«qulay, mos» turkchada qaysi?",
+      "opts": [
+       "bin",
+       "kulaklık",
+       "sis",
+       "elverişli"
+      ],
+      "a": "elverişli",
+      "why": "[[Hava yürüyüş için elverişli.]] — Havo sayr uchun qulay.",
+      "sayA": "elverişli"
+     },
+     {
+      "t": "mcq",
+      "q": "«mahorat, hunar» turkchada qaysi?",
+      "opts": [
+       "kalem",
+       "niçin",
+       "marifet",
+       "kültür"
+      ],
+      "a": "marifet",
+      "why": "[[Asıl marifet sabırlı olmaktır.]] — Asl mahorat — sabrli bo‘lish.",
+      "sayA": "marifet"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kışla]] — ma’nosi?",
+      "opts": [
+       "sovuq",
+       "kazarma",
+       "yanglish tasavvur, adashish",
+       "tulki"
+      ],
+      "a": "kazarma",
+      "why": "[[Eski kışla müze oldu.]] — Eski kazarma muzey bo‘ldi.",
+      "say": "kışla"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yaman]] — ma’nosi?",
+      "opts": [
+       "qovurmoq (yog‘da aralashtirib)",
+       "fuqaro",
+       "tumshuq (qush)",
+       "zo‘r, ustamon"
+      ],
+      "a": "zo‘r, ustamon",
+      "why": "[[Kızın yaman bir zekâsı var.]] — Qizning zo‘r aqli bor.",
+      "say": "yaman"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ehtiyoj",
+       "zo‘r, ustamon",
+       "tushunadigan, bag‘rikeng",
+       "emas"
+      ],
+      "a": "zo‘r, ustamon",
+      "why": "[[yaman]] — zo‘r, ustamon.",
+      "say": "yaman"
+     },
+     {
+      "t": "mcq",
+      "q": "[[marifet]] — ma’nosi?",
+      "opts": [
+       "mahorat, hunar",
+       "moslashmoq",
+       "bolg‘a",
+       "do‘stona"
+      ],
+      "a": "mahorat, hunar",
+      "why": "[[Asıl marifet sabırlı olmaktır.]] — Asl mahorat — sabrli bo‘lish.",
+      "say": "marifet"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "axlat",
+       "quloqchin, naushnik",
+       "ko‘k",
+       "mahorat, hunar"
+      ],
+      "a": "mahorat, hunar",
+      "why": "[[marifet]] — mahorat, hunar.",
+      "say": "marifet"
+     },
+     {
+      "t": "mcq",
+      "q": "«xushmuomala maqtov» turkchada qaysi?",
+      "opts": [
+       "bizim",
+       "mutfak",
+       "iltifat",
+       "ihtimal"
+      ],
+      "a": "iltifat",
+      "why": "[[Bu güzel iltifat için sağ olun.]] — Bu yaxshi maqtov uchun rahmat.",
+      "sayA": "iltifat"
+     },
+     {
+      "t": "mcq",
+      "q": "«yuvosh, mo‘min» turkchada qaysi?",
+      "opts": [
+       "üstlenmek",
+       "hukuk",
+       "uysal",
+       "kızgın"
+      ],
+      "a": "uysal",
+      "why": "[[Bu at çok uysal.]] — Bu ot juda yuvosh.",
+      "sayA": "uysal"
+     },
+     {
+      "t": "mcq",
+      "q": "«talab, qiziqish» turkchada qaysi?",
+      "opts": [
+       "rağbet",
+       "yankı",
+       "karı koca",
+       "doğum günü"
+      ],
+      "a": "rağbet",
+      "why": "[[Sergi büyük rağbet gördü.]] — Ko‘rgazma katta qiziqish uyg‘otdi.",
+      "sayA": "rağbet"
+     },
+     {
+      "t": "mcq",
+      "q": "[[savurganlık]] — ma’nosi?",
+      "opts": [
+       "isrofgarchilik",
+       "kecha kechqurun",
+       "ishlab chiqarmoq",
+       "tumov"
+      ],
+      "a": "isrofgarchilik",
+      "why": "[[Savurganlık kimseye yaramaz.]] — Isrofgarchilik hech kimga foyda bermaydi.",
+      "say": "savurganlık"
+     },
+     {
+      "t": "mcq",
+      "q": "«zo‘r, ustamon» turkchada qaysi?",
+      "opts": [
+       "yaman",
+       "dikkat etmek",
+       "yemekhane",
+       "yanık"
+      ],
+      "a": "yaman",
+      "why": "[[Kızın yaman bir zekâsı var.]] — Qizning zo‘r aqli bor.",
+      "sayA": "yaman"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Elif Hanım yıllardır İstanbul’da küçük bir pansiyon işletiyor. Duvarında kocaman bir harita asılı; misafirlerinin geldiği şehirlere renkli iğneler batırıyor. Haritada Semerkant’ın, Buhara’nın, Nukus’un da iğnesi var.\n«Özbek misafirlerimle konuşmak bir bilmece çözmek gibi,» diye anlatıyor. «Bir gün genç bir çift geldi. Bana “Biz musafiriz” dediler. Ben de “Elbette, başımızın üstünde yeriniz var” dedim. Sonradan öğrendim ki onlar yolcu olduklarını, yani yalnızca bir gece kalıp gideceklerini söylemek istemişler.»\nBaşka bir gün bir misafiri, sessiz sakin kedisini göstererek «Kediniz ne kadar yavaş!» demiş. Elif Hanım alınmış; çünkü kedisi evin en hızlı canlısıymış. Adam ise kedinin uysallığını övüyormuş.\nEn hoşuna giden anısı ise şu: Bir akşam yaşlı bir profesör, mutfakta börek açan Elif Hanım’a «Siz gerçekten yamansınız» demiş, sonra da kızarıp susmuş. Özbekçede bu kelime olumsuz olduğu için pişman olmuş. Oysa Elif Hanım bunu o güne kadar aldığı en güzel iltifat saymış.\n«Kelimeler de insanlar gibidir,» diyor Elif Hanım. «Aynı köyden çıkarlar, farklı şehirlere giderler, yıllar sonra karşılaştıklarında yüzleri benzer, huyları benzemez. Onları yeniden tanıştırmak ise bizim marifetimize kalmıştır.»\nElif Hanım şimdi bu anıları küçük bir kitapta toplamaya hazırlanıyor. Kitabın adını da çoktan koymuş: «Aynı Köyden Kelimeler». İlk sayfasına haritanın fotoğrafını, son sayfasına ise misafirlerinin kendi el yazılarıyla bıraktıkları teşekkür notlarını koyacakmış. Bu fikri duyan eski misafirleri de ona birer hikâye göndermişler.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Yosh juftlik aslida nima demoqchi edi?",
+      "opts": [
+       "Yo‘lovchi ekanini, bir kecha qolishini",
+       "Bir oy qolishini",
+       "Samarqandlik ekanini",
+       "Mehmonga chaqirilganini"
+      ],
+      "a": "Yo‘lovchi ekanini, bir kecha qolishini",
+      "why": "[[onlar yolcu olduklarını, yani yalnızca bir gece kalıp gideceklerini söylemek istemişler]]",
+      "sayA": "onlar yolcu olduklarını, yani yalnızca bir gece kalıp gideceklerini söylemek istemişler"
+     },
+     {
+      "t": "mcq",
+      "q": "Mehmon mushukning nimasini maqtamoqchi edi?",
+      "opts": [
+       "aqlini",
+       "tezligini",
+       "chiroyini",
+       "yuvoshligini"
+      ],
+      "a": "yuvoshligini",
+      "why": "[[Adam ise kedinin uysallığını övüyormuş.]]",
+      "sayA": "Adam ise kedinin uysallığını övüyormuş."
+     },
+     {
+      "t": "mcq",
+      "q": "Professor nega qizarib jim qoldi?",
+      "opts": [
+       "O‘zbekchada bu so‘z salbiy ma’noda bo‘lgani uchun",
+       "Bo‘rak yoqmagani uchun",
+       "So‘zni unutgani uchun",
+       "Elif Hanım xafa bo‘lgani uchun"
+      ],
+      "a": "O‘zbekchada bu so‘z salbiy ma’noda bo‘lgani uchun",
+      "why": "[[Özbekçede bu kelime olumsuz olduğu için pişman olmuş.]]",
+      "sayA": "Özbekçede bu kelime olumsuz olduğu için pişman olmuş."
+     },
+     {
+      "t": "mcq",
+      "q": "Elif Hanım so‘zlarni nimaga o‘xshatadi?",
+      "opts": [
+       "haritadagi ignalarga",
+       "bir qishloqdan chiqib, turli shaharga ketgan odamlarga",
+       "tez mushukka",
+       "mehmonxona xonalariga"
+      ],
+      "a": "bir qishloqdan chiqib, turli shaharga ketgan odamlarga",
+      "why": "[[Aynı köyden çıkarlar, farklı şehirlere giderler]]",
+      "sayA": "Aynı köyden çıkarlar, farklı şehirlere giderler"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Pansiyonda suhbat",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Hoş geldiniz, odanız hazır, kaç gece kalmayı düşünüyorsunuz?\nB: Üç gece kalacağız, bu saat giriş için elverişli mi?\nA: Elbette, zaten bugün pansiyonda sizden başka misafir yok.\nB: Çok iyi, gürültülü yerlerden pek hoşlanmıyoruz doğrusu.\nA: Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz.\nB: Merak etmeyin, biz de susuz bir bölgede büyüdük.\nA: Akşam çay içip muhabbet etmek isterseniz bahçedeyim.\nB: Bu güzel davet için teşekkürler, mutlaka uğrarız.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Üç gece kalacağız, bu saat giriş için elverişli mi?",
+       "Bu güzel davet için teşekkürler, mutlaka uğrarız.",
+       "Çok iyi, gürültülü yerlerden pek hoşlanmıyoruz doğrusu.",
+       "Hoş geldiniz, odanız hazır, kaç gece kalmayı düşünüyorsunuz?"
+      ],
+      "a": "Hoş geldiniz, odanız hazır, kaç gece kalmayı düşünüyorsunuz?",
+      "why": "[[Hoş geldiniz, odanız hazır, kaç gece kalmayı düşünüyorsunuz?]]",
+      "say": "Hoş geldiniz, odanız hazır, kaç gece kalmayı düşünüyorsunuz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz.",
+       "Hoş geldiniz, odanız hazır, kaç gece kalmayı düşünüyorsunuz?",
+       "Üç gece kalacağız, bu saat giriş için elverişli mi?",
+       "Akşam çay içip muhabbet etmek isterseniz bahçedeyim."
+      ],
+      "a": "Üç gece kalacağız, bu saat giriş için elverişli mi?",
+      "why": "[[Üç gece kalacağız, bu saat giriş için elverişli mi?]]",
+      "say": "Üç gece kalacağız, bu saat giriş için elverişli mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hoş geldiniz, odanız hazır, kaç gece kalmayı düşünüyorsunuz?",
+       "Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz.",
+       "Elbette, zaten bugün pansiyonda sizden başka misafir yok.",
+       "Üç gece kalacağız, bu saat giriş için elverişli mi?"
+      ],
+      "a": "Elbette, zaten bugün pansiyonda sizden başka misafir yok.",
+      "why": "[[Elbette, zaten bugün pansiyonda sizden başka misafir yok.]]",
+      "say": "Elbette, zaten bugün pansiyonda sizden başka misafir yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz.",
+       "Akşam çay içip muhabbet etmek isterseniz bahçedeyim.",
+       "Çok iyi, gürültülü yerlerden pek hoşlanmıyoruz doğrusu.",
+       "Bu güzel davet için teşekkürler, mutlaka uğrarız."
+      ],
+      "a": "Çok iyi, gürültülü yerlerden pek hoşlanmıyoruz doğrusu.",
+      "why": "[[Çok iyi, gürültülü yerlerden pek hoşlanmıyoruz doğrusu.]]",
+      "say": "Çok iyi, gürültülü yerlerden pek hoşlanmıyoruz doğrusu."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hoş geldiniz, odanız hazır, kaç gece kalmayı düşünüyorsunuz?",
+       "Akşam çay içip muhabbet etmek isterseniz bahçedeyim.",
+       "Üç gece kalacağız, bu saat giriş için elverişli mi?",
+       "Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz."
+      ],
+      "a": "Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz.",
+      "why": "[[Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz.]]",
+      "say": "Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Merak etmeyin, biz de susuz bir bölgede büyüdük.",
+       "Çok iyi, gürültülü yerlerden pek hoşlanmıyoruz doğrusu.",
+       "Üç gece kalacağız, bu saat giriş için elverişli mi?",
+       "Elbette, zaten bugün pansiyonda sizden başka misafir yok."
+      ],
+      "a": "Merak etmeyin, biz de susuz bir bölgede büyüdük.",
+      "why": "[[Merak etmeyin, biz de susuz bir bölgede büyüdük.]]",
+      "say": "Merak etmeyin, biz de susuz bir bölgede büyüdük."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz.",
+       "Çok iyi, gürültülü yerlerden pek hoşlanmıyoruz doğrusu.",
+       "Elbette, zaten bugün pansiyonda sizden başka misafir yok.",
+       "Akşam çay içip muhabbet etmek isterseniz bahçedeyim."
+      ],
+      "a": "Akşam çay içip muhabbet etmek isterseniz bahçedeyim.",
+      "why": "[[Akşam çay içip muhabbet etmek isterseniz bahçedeyim.]]",
+      "say": "Akşam çay içip muhabbet etmek isterseniz bahçedeyim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bu güzel davet için teşekkürler, mutlaka uğrarız.",
+       "Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz.",
+       "Hoş geldiniz, odanız hazır, kaç gece kalmayı düşünüyorsunuz?",
+       "Elbette, zaten bugün pansiyonda sizden başka misafir yok."
+      ],
+      "a": "Bu güzel davet için teşekkürler, mutlaka uğrarız.",
+      "why": "[[Bu güzel davet için teşekkürler, mutlaka uğrarız.]]",
+      "say": "Bu güzel davet için teşekkürler, mutlaka uğrarız."
+     },
+     {
+      "t": "mcq",
+      "q": "Mehmonlar necha kecha qoladi?",
+      "opts": [
+       "uch kecha",
+       "bir hafta",
+       "ikki kecha",
+       "bir kecha"
+      ],
+      "a": "uch kecha",
+      "why": "[[Üç gece kalacağız]]",
+      "say": "Üç gece kalacağız, bu saat giriş için elverişli mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Uy egasi nimani iltimos qiladi?",
+      "opts": [
+       "suvni tejashni",
+       "jim bo‘lishni",
+       "erta turishni",
+       "pulni oldin to‘lashni"
+      ],
+      "a": "suvni tejashni",
+      "why": "[[burada su tasarrufuna çok dikkat ediyoruz]]",
+      "say": "Yalnız bir ricam var, burada su tasarrufuna çok dikkat ediyoruz."
+     },
+     {
+      "t": "mcq",
+      "q": "Kechqurun bog‘da nima qilish taklif etiladi?",
+      "opts": [
+       "musiqa tinglash",
+       "choy ichib suhbatlashish",
+       "kitob o‘qish",
+       "gullarni sug‘orish"
+      ],
+      "a": "choy ichib suhbatlashish",
+      "why": "[[Akşam çay içip muhabbet etmek isterseniz bahçedeyim.]]",
+      "say": "Akşam çay içip muhabbet etmek isterseniz bahçedeyim."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "«Bir xil so‘z — ikki xil ma’no» mavzusida yozing: kamida 5 ta ot yoki sifatni solishtiring, har biriga misol keltiring, oxirida xulosa ayting.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "İki kardeş dil arasında bazen küçük sürprizler yaşanır. Mesela Türkçede misafir eve gelen kişidir, Özbekçedeki benzeri ise yolda olan insanı anlatır. Bu yüzden «Akşama misafirimiz var» cümlesini duyan bir Özbek, evde bir yolcu kaldığını sanabilir. Yavaş kelimesi de öyledir: Türkçede hızlı olmayan şeye yavaş denir, sakin ve yumuşak huylu birine ise uysal denir. Bir başka örnek puldur; Türkiye’de mektuba pul yapıştırılır, alışverişte para verilir. Kolay kelimesine gelince, o rahat değil, zor olmayan anlamındadır. Son olarak yaman kelimesini anmak isterim: Türkçede yaman bir usta, çok becerikli bir usta demektir. Görüldüğü gibi biçim aynı kalsa da anlam zamanla değişmiştir. Bu farkları bilmek hem yanlış anlaşılmaları önler hem de iki dili daha çok sevmemizi sağlar. Bence her öğrencinin böyle bir listesi olmalıdır. Ben kendi listemi her hafta yeni örneklerle zenginleştirmeye çalışıyorum.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 339,
+  "title": "Soxta qarindoshlar: ravish va bog‘lovchilar",
+  "focus": "fakat, mutlaka, meğer, ancak kabi so‘zlarni o‘zbekcha o‘xshashidan farqlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Soxta qarindoshlar: ravish va bog‘lovchilar",
+    "min": 12,
+    "explain": "Bitta kichik so‘z butun gapning ma’nosini teskari qilib yuborishi mumkin.\n\n[[fakat]] — **ammo**; «faqat» → [[sadece]], [[yalnızca]]\n[[mutlaka]] — **albatta** (tasdiqda); «mutlaqo» (inkorda) → [[kesinlikle]], [[asla]]\n[[meğer]] — **bilsam-ki, ekan**; «magar» (nahotki / faqat) → [[yoksa]], [[sadece]]\n[[belki]] — **ehtimol**; «balki» (aksincha) → [[bilakis]], [[tam tersine]]\n[[bayağı]] — **ancha** (so‘zlashuvda), dag‘al, jo‘n (sifat)\n[[ancak]] — 1) **ammo**; 2) **faqat … gina**; 3) **zo‘rg‘a**\n[[yalnız]] — 1) yolg‘iz; 2) faqat; 3) ammo (so‘zlashuvda)\n[[tabii]] — albatta; «tabiiy» (sifat) → [[doğal]]\n[[hep]] — doim, hamma; «hech» → [[hiç]]\n[[nihayet]] — **axiyri**; «nihoyatda» (juda) → [[son derece]]\n\n[[Gelmek istedim fakat vaktim yoktu.]] — Kelmoqchi edim, ammo vaqtim yo‘q edi.\n[[Sadece su içtim.]] — Faqat suv ichdim.\n[[Mutlaka gel!]] — Albatta kel! · [[Kesinlikle gelme!]] — Mutlaqo kelma!\n[[Meğer bizi bekliyormuş.]] — Bilsam, bizni kutayotgan ekan. ([[meğer]] odatda **-miş** bilan.)\n[[Bu iş ancak sabırla biter.]] — Bu ish faqat sabr bilan bitadi.\n[[Oraya ancak akşam varırız.]] — U yerga zo‘rg‘a kechqurun yetamiz.\n[[Son derece memnunum.]] — Nihoyatda mamnunman.\n\n**Tartib:** [[fakat]], [[ancak]] (ammo) gaplar o‘rtasida; [[sadece]] esa o‘zi ajratayotgan so‘z oldida turadi.\n\n⚠️ «Faqat men bilaman» → [[Sadece ben biliyorum.]] Agar «Fakat ben biliyorum» desangiz — «Ammo men bilaman» bo‘ladi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Faqat Ali keldi»:",
+      "opts": [
+       "Bayağı Ali geldi.",
+       "Fakat Ali geldi.",
+       "Nihayet Ali geldi.",
+       "Sadece Ali geldi."
+      ],
+      "a": "Sadece Ali geldi.",
+      "why": "«faqat» → [[sadece]]; [[fakat]] — ammo.",
+      "sayA": "sadece"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Nihayet otobüs geldi.]] — ma’nosi?",
+      "opts": [
+       "Faqat avtobus keldi.",
+       "Avtobus nihoyatda tez keldi.",
+       "Ehtimol avtobus kelgandir.",
+       "Axiyri avtobus keldi."
+      ],
+      "a": "Axiyri avtobus keldi.",
+      "why": "[[nihayet]] — axiyri.",
+      "say": "Nihayet otobüs geldi."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ Ayşe bütün gün bizi bekliyormuş!]] (Bilsam-ki)",
+      "opts": [
+       "Meğer",
+       "Mutlaka",
+       "Yoksa",
+       "Sadece"
+      ],
+      "a": "Meğer",
+      "why": "[[meğer]] kutilmagan kashfiyotni bildiradi va -miş bilan keladi.",
+      "sayA": "Meğer Ayşe bütün gün bizi bekliyormuş!"
+     },
+     {
+      "t": "mcq",
+      "q": "«Bunga mutlaqo rozi emasman»:",
+      "opts": [
+       "Buna nihayet razı değilim.",
+       "Buna kesinlikle razı değilim.",
+       "Buna mutlaka razı değilim.",
+       "Buna bayağı razı değilim."
+      ],
+      "a": "Buna kesinlikle razı değilim.",
+      "why": "Inkorda «mutlaqo» — [[kesinlikle]].",
+      "sayA": "kesinlikle"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu kapı ancak içeriden açılır.]] — ma’nosi?",
+      "opts": [
+       "Bu eshik ichkaridan ochilmaydi.",
+       "Ammo bu eshik ichkaridan ochildi.",
+       "Bu eshik faqat ichkaridan ochiladi.",
+       "Bu eshik zo‘rg‘a ochiladi."
+      ],
+      "a": "Bu eshik faqat ichkaridan ochiladi.",
+      "why": "Bu yerda [[ancak]] — faqat.",
+      "say": "Bu kapı ancak içeriden açılır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Konuyu bayağı iyi biliyor.]] — ma’nosi?",
+      "opts": [
+       "Mavzuni faqat biladi.",
+       "Mavzuni boyagidek biladi.",
+       "Mavzuni yuzaki biladi.",
+       "Mavzuni ancha yaxshi biladi."
+      ],
+      "a": "Mavzuni ancha yaxshi biladi.",
+      "why": "[[bayağı]] so‘zlashuvda — ancha.",
+      "say": "Konuyu bayağı iyi biliyor."
+     },
+     {
+      "t": "gap",
+      "q": "«Men nihoyatda baxtliman»: Ben son ___ mutluyum.",
+      "a": "derece",
+      "why": "[[Ben son derece mutluyum.]]",
+      "sayA": "Ben son derece mutluyum."
+     },
+     {
+      "t": "gap",
+      "q": "«Albatta yoz!»: ___ yaz!",
+      "a": "mutlaka",
+      "why": "[[Mutlaka yaz!]]",
+      "sayA": "Mutlaka yaz!"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "bilakis",
+      "pos": "",
+      "uz": "aksincha",
+      "ex": "Kızmadım, bilakis çok sevindim. — Jahlim chiqmadi, aksincha juda sevindim",
+      "pic": "🔄"
+     },
+     {
+      "w": "esasen",
+      "pos": "",
+      "uz": "aslida, mohiyatan",
+      "ex": "Esasen bu konu yeni değil. — Aslida bu mavzu yangi emas",
+      "pic": "🧱"
+     },
+     {
+      "w": "nispeten",
+      "pos": "",
+      "uz": "nisbatan",
+      "ex": "Bugün hava nispeten serin. — Bugun havo nisbatan salqin",
+      "pic": "🌡️"
+     },
+     {
+      "w": "ister istemez",
+      "pos": "",
+      "uz": "xohlamasa ham, beixtiyor",
+      "ex": "İster istemez gülümsedim. — Beixtiyor kulimsiradim",
+      "pic": "🙂"
+     },
+     {
+      "w": "öteden beri",
+      "pos": "",
+      "uz": "azaldan, anchadan beri",
+      "ex": "Öteden beri şiir severim. — Anchadan beri she’rni yaxshi ko‘raman",
+      "pic": "📜"
+     },
+     {
+      "w": "gitgide",
+      "pos": "",
+      "uz": "borgan sari",
+      "ex": "Hava gitgide soğuyor. — Havo borgan sari sovuyapti",
+      "pic": "📉"
+     },
+     {
+      "w": "üstelik",
+      "pos": "",
+      "uz": "buning ustiga",
+      "ex": "Ev küçük, üstelik karanlık. — Uy kichik, buning ustiga qorong‘i",
+      "pic": "➕"
+     },
+     {
+      "w": "şüphesiz",
+      "pos": "",
+      "uz": "shubhasiz",
+      "ex": "Bu şüphesiz en iyi yol. — Bu shubhasiz eng yaxshi yo‘l",
+      "pic": "✅"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "cho‘mich",
+       "qabul qiluvchi, oluvchi",
+       "talaffuz",
+       "xohlamasa ham, beixtiyor"
+      ],
+      "a": "xohlamasa ham, beixtiyor",
+      "why": "[[ister istemez]] — xohlamasa ham, beixtiyor.",
+      "say": "ister istemez"
+     },
+     {
+      "t": "mcq",
+      "q": "[[üstelik]] — ma’nosi?",
+      "opts": [
+       "non",
+       "buning ustiga",
+       "daraxt",
+       "fasl"
+      ],
+      "a": "buning ustiga",
+      "why": "[[Ev küçük, üstelik karanlık.]] — Uy kichik, buning ustiga qorong‘i.",
+      "say": "üstelik"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ister istemez]] — ma’nosi?",
+      "opts": [
+       "qo‘nish, tushish",
+       "aksincha",
+       "xohlamasa ham, beixtiyor",
+       "chumoli"
+      ],
+      "a": "xohlamasa ham, beixtiyor",
+      "why": "[[İster istemez gülümsedim.]] — Beixtiyor kulimsiradim.",
+      "say": "ister istemez"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nispeten]] — ma’nosi?",
+      "opts": [
+       "vayrona, xaroba",
+       "quloq solmoq, e’tibor bermoq",
+       "begonalashmoq",
+       "nisbatan"
+      ],
+      "a": "nisbatan",
+      "why": "[[Bugün hava nispeten serin.]] — Bugun havo nisbatan salqin.",
+      "say": "nispeten"
+     },
+     {
+      "t": "mcq",
+      "q": "«xohlamasa ham, beixtiyor» turkchada qaysi?",
+      "opts": [
+       "ilk",
+       "ufuk",
+       "ister istemez",
+       "kırgınlık"
+      ],
+      "a": "ister istemez",
+      "why": "[[İster istemez gülümsedim.]] — Beixtiyor kulimsiradim.",
+      "sayA": "ister istemez"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bilakis]] — ma’nosi?",
+      "opts": [
+       "buzilmoq",
+       "sabab",
+       "tuxum",
+       "aksincha"
+      ],
+      "a": "aksincha",
+      "why": "[[Kızmadım, bilakis çok sevindim.]] — Jahlim chiqmadi, aksincha juda sevindim.",
+      "say": "bilakis"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "aksincha",
+       "usul, metod",
+       "qalam, ruchka",
+       "uya, in"
+      ],
+      "a": "aksincha",
+      "why": "[[bilakis]] — aksincha.",
+      "say": "bilakis"
+     },
+     {
+      "t": "mcq",
+      "q": "«nisbatan» turkchada qaysi?",
+      "opts": [
+       "sepet",
+       "nispeten",
+       "sınırlılık",
+       "yanılmak"
+      ],
+      "a": "nispeten",
+      "why": "[[Bugün hava nispeten serin.]] — Bugun havo nisbatan salqin.",
+      "sayA": "nispeten"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gitgide]] — ma’nosi?",
+      "opts": [
+       "borgan sari",
+       "uglerod izi",
+       "yengil",
+       "kafel"
+      ],
+      "a": "borgan sari",
+      "why": "[[Hava gitgide soğuyor.]] — Havo borgan sari sovuyapti.",
+      "say": "gitgide"
+     },
+     {
+      "t": "mcq",
+      "q": "[[esasen]] — ma’nosi?",
+      "opts": [
+       "aslida, mohiyatan",
+       "bunga javoban, boshqa tomondan",
+       "operatsiya",
+       "(elektr) tarmoq"
+      ],
+      "a": "aslida, mohiyatan",
+      "why": "[[Esasen bu konu yeni değil.]] — Aslida bu mavzu yangi emas.",
+      "say": "esasen"
+     },
+     {
+      "t": "mcq",
+      "q": "«buning ustiga» turkchada qaysi?",
+      "opts": [
+       "artık",
+       "haftalık",
+       "üstelik",
+       "ameliyat"
+      ],
+      "a": "üstelik",
+      "why": "[[Ev küçük, üstelik karanlık.]] — Uy kichik, buning ustiga qorong‘i.",
+      "sayA": "üstelik"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "variant, tanlov",
+       "pishirmoq",
+       "pinhona, makr bilan",
+       "borgan sari"
+      ],
+      "a": "borgan sari",
+      "why": "[[gitgide]] — borgan sari.",
+      "say": "gitgide"
+     },
+     {
+      "t": "mcq",
+      "q": "«aksincha» turkchada qaysi?",
+      "opts": [
+       "bilakis",
+       "şemsiye",
+       "tabela",
+       "sipariş vermek"
+      ],
+      "a": "bilakis",
+      "why": "[[Kızmadım, bilakis çok sevindim.]] — Jahlim chiqmadi, aksincha juda sevindim.",
+      "sayA": "bilakis"
+     },
+     {
+      "t": "mcq",
+      "q": "[[şüphesiz]] — ma’nosi?",
+      "opts": [
+       "o‘tirmoq; yashamoq",
+       "yarim yil, semestr",
+       "ta’mirlamoq (tarixiy obidani)",
+       "shubhasiz"
+      ],
+      "a": "shubhasiz",
+      "why": "[[Bu şüphesiz en iyi yol.]] — Bu shubhasiz eng yaxshi yo‘l.",
+      "say": "şüphesiz"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bizning",
+       "xo‘rsinmoq",
+       "kesimi tushirilgan (gap)",
+       "buning ustiga"
+      ],
+      "a": "buning ustiga",
+      "why": "[[üstelik]] — buning ustiga.",
+      "say": "üstelik"
+     },
+     {
+      "t": "mcq",
+      "q": "«shubhasiz» turkchada qaysi?",
+      "opts": [
+       "kızgın",
+       "kişi",
+       "şüphesiz",
+       "aniden"
+      ],
+      "a": "şüphesiz",
+      "why": "[[Bu şüphesiz en iyi yol.]] — Bu shubhasiz eng yaxshi yo‘l.",
+      "sayA": "şüphesiz"
+     },
+     {
+      "t": "mcq",
+      "q": "«azaldan, anchadan beri» turkchada qaysi?",
+      "opts": [
+       "iskele",
+       "kahraman",
+       "lamba",
+       "öteden beri"
+      ],
+      "a": "öteden beri",
+      "why": "[[Öteden beri şiir severim.]] — Anchadan beri she’rni yaxshi ko‘raman.",
+      "sayA": "öteden beri"
+     },
+     {
+      "t": "mcq",
+      "q": "«aslida, mohiyatan» turkchada qaysi?",
+      "opts": [
+       "kimlik",
+       "esasen",
+       "cumartesi",
+       "iddia"
+      ],
+      "a": "esasen",
+      "why": "[[Esasen bu konu yeni değil.]] — Aslida bu mavzu yangi emas.",
+      "sayA": "esasen"
+     },
+     {
+      "t": "mcq",
+      "q": "[[öteden beri]] — ma’nosi?",
+      "opts": [
+       "azaldan, anchadan beri",
+       "(moddiy) zarar, shikast",
+       "kesimi tushirilgan (gap)",
+       "kuy, ohang"
+      ],
+      "a": "azaldan, anchadan beri",
+      "why": "[[Öteden beri şiir severim.]] — Anchadan beri she’rni yaxshi ko‘raman.",
+      "say": "öteden beri"
+     },
+     {
+      "t": "mcq",
+      "q": "«borgan sari» turkchada qaysi?",
+      "opts": [
+       "hammadde",
+       "gitgide",
+       "ayak uydurmak",
+       "telefon"
+      ],
+      "a": "gitgide",
+      "why": "[[Hava gitgide soğuyor.]] — Havo borgan sari sovuyapti.",
+      "sayA": "gitgide"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bir çevirmenin defterinden:\n«Mesleğe yeni başladığım yıllarda küçük kelimelerden korkmazdım. Uzun ve süslü sözcükleri sözlükte arar, kısa olanları ezbere çevirirdim. Meğer asıl tehlike kısa olanlardaymış.\nBir şirket için hazırladığım ilk metinde şöyle bir cümle vardı: “Ürünü sadece yetkili kişiler açabilir.” Özbekçe metinde geçen kelime Türkçedeki fakata çok benzediği için ben cümleyi “Ürünü fakat yetkili kişiler açabilir” diye yazmışım. Okuyan hiçbir şey anlamadı tabii. Editörüm metni geri gönderirken kenarına yalnızca bir soru işareti koymuştu.\nİkinci hatam daha pahalıya mal oldu. Bir davet mektubunda “Mutlaka gelmeyin” yazdım. Kesinlikle gelinmemesi gereken bir inşaat alanından söz ediyordum; fakat cümlem tuhaf bir davete dönüşmüştü. O gün alana üç kişi gelmiş!\nO günden sonra kendime bir kural koydum: Bir metni bitirince önce bağlaçları, sonra zarfları tek tek denetlerim. Esasen bu iş yarım saatimi bile almıyor. Üstelik metnin akışını da gitgide daha iyi duyuyorum, çünkü bağlaçlar cümlelerin eklemleri gibidir: Eklem kayarsa bütün beden aksar.\nGenç çevirmenlere öteden beri aynı şeyi söylerim: Büyük kelimeleri sözlük öğretir, küçükleri ise ancak dikkat öğretir.»\nBugün masamın üstünde hâlâ o ilk metin duruyor. Çerçeveletip duvara asmayı düşündüm, sonra vazgeçtim; onun yeri duvar değil, gözümün önü. Yeni bir işe başlamadan önce kenarındaki o soru işaretine bakıyorum. Tek bir çizgi ve tek bir nokta, bana yıllarca okuduğum kalın kitaplardan daha çok şey öğretti.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Tarjimon yoshligida qaysi so‘zlarni lug‘atdan qaramagan?",
+      "opts": [
+       "iboralarni",
+       "atamalarni",
+       "qisqa so‘zlarni",
+       "uzun so‘zlarni"
+      ],
+      "a": "qisqa so‘zlarni",
+      "why": "[[kısa olanları ezbere çevirirdim]]",
+      "sayA": "kısa olanları ezbere çevirirdim"
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi xatosida «sadece» o‘rniga nimani yozgan?",
+      "opts": [
+       "ancak",
+       "fakat",
+       "meğer",
+       "mutlaka"
+      ],
+      "a": "fakat",
+      "why": "[[Ürünü fakat yetkili kişiler açabilir]]",
+      "sayA": "Ürünü fakat yetkili kişiler açabilir"
+     },
+     {
+      "t": "mcq",
+      "q": "Ikkinchi xatosi oqibatida nima bo‘ldi?",
+      "opts": [
+       "Muharrir ishdan ketdi",
+       "Taqiqlangan joyga uch kishi keldi",
+       "Shartnoma bekor bo‘ldi",
+       "Xat yo‘qoldi"
+      ],
+      "a": "Taqiqlangan joyga uch kishi keldi",
+      "why": "[[O gün alana üç kişi gelmiş!]]",
+      "sayA": "O gün alana üç kişi gelmiş!"
+     },
+     {
+      "t": "mcq",
+      "q": "U matnni tugatgach avval nimani tekshiradi?",
+      "opts": [
+       "raqamlarni",
+       "sarlavhani",
+       "bog‘lovchilarni",
+       "fe’llarni"
+      ],
+      "a": "bog‘lovchilarni",
+      "why": "[[önce bağlaçları, sonra zarfları tek tek denetlerim]]",
+      "sayA": "önce bağlaçları, sonra zarfları tek tek denetlerim"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Muharrir bilan suhbat",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Metnini okudum, esasen çok iyi fakat birkaç zarf yanlış.\nB: Yine mutlaka ile kesinlikle kelimelerini mi karıştırmışım?\nA: Evet, olumsuz cümlede mutlaka yazmışsın, bu yüzden anlam bulanıklaşmış.\nB: Özbekçenin etkisi işte, ister istemez elim oraya gidiyor.\nA: Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme.\nB: Peki ikinci sayfadaki nihayet kelimesi yerinde olmuş mu?\nA: Orada son derece demek istiyorsun, nihayet sonunda anlamına gelir.\nB: Tamam, akşama kadar düzeltip temiz hâlini size gönderirim.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Özbekçenin etkisi işte, ister istemez elim oraya gidiyor.",
+       "Metnini okudum, esasen çok iyi fakat birkaç zarf yanlış.",
+       "Peki ikinci sayfadaki nihayet kelimesi yerinde olmuş mu?",
+       "Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme."
+      ],
+      "a": "Metnini okudum, esasen çok iyi fakat birkaç zarf yanlış.",
+      "why": "[[Metnini okudum, esasen çok iyi fakat birkaç zarf yanlış.]]",
+      "say": "Metnini okudum, esasen çok iyi fakat birkaç zarf yanlış."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Özbekçenin etkisi işte, ister istemez elim oraya gidiyor.",
+       "Yine mutlaka ile kesinlikle kelimelerini mi karıştırmışım?",
+       "Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme.",
+       "Evet, olumsuz cümlede mutlaka yazmışsın, bu yüzden anlam bulanıklaşmış."
+      ],
+      "a": "Yine mutlaka ile kesinlikle kelimelerini mi karıştırmışım?",
+      "why": "[[Yine mutlaka ile kesinlikle kelimelerini mi karıştırmışım?]]",
+      "say": "Yine mutlaka ile kesinlikle kelimelerini mi karıştırmışım?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yine mutlaka ile kesinlikle kelimelerini mi karıştırmışım?",
+       "Peki ikinci sayfadaki nihayet kelimesi yerinde olmuş mu?",
+       "Evet, olumsuz cümlede mutlaka yazmışsın, bu yüzden anlam bulanıklaşmış.",
+       "Orada son derece demek istiyorsun, nihayet sonunda anlamına gelir."
+      ],
+      "a": "Evet, olumsuz cümlede mutlaka yazmışsın, bu yüzden anlam bulanıklaşmış.",
+      "why": "[[Evet, olumsuz cümlede mutlaka yazmışsın, bu yüzden anlam bulanıklaşmış.]]",
+      "say": "Evet, olumsuz cümlede mutlaka yazmışsın, bu yüzden anlam bulanıklaşmış."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme.",
+       "Tamam, akşama kadar düzeltip temiz hâlini size gönderirim.",
+       "Özbekçenin etkisi işte, ister istemez elim oraya gidiyor.",
+       "Orada son derece demek istiyorsun, nihayet sonunda anlamına gelir."
+      ],
+      "a": "Özbekçenin etkisi işte, ister istemez elim oraya gidiyor.",
+      "why": "[[Özbekçenin etkisi işte, ister istemez elim oraya gidiyor.]]",
+      "say": "Özbekçenin etkisi işte, ister istemez elim oraya gidiyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Özbekçenin etkisi işte, ister istemez elim oraya gidiyor.",
+       "Tamam, akşama kadar düzeltip temiz hâlini size gönderirim.",
+       "Peki ikinci sayfadaki nihayet kelimesi yerinde olmuş mu?",
+       "Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme."
+      ],
+      "a": "Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme.",
+      "why": "[[Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme.]]",
+      "say": "Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yine mutlaka ile kesinlikle kelimelerini mi karıştırmışım?",
+       "Peki ikinci sayfadaki nihayet kelimesi yerinde olmuş mu?",
+       "Orada son derece demek istiyorsun, nihayet sonunda anlamına gelir.",
+       "Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme."
+      ],
+      "a": "Peki ikinci sayfadaki nihayet kelimesi yerinde olmuş mu?",
+      "why": "[[Peki ikinci sayfadaki nihayet kelimesi yerinde olmuş mu?]]",
+      "say": "Peki ikinci sayfadaki nihayet kelimesi yerinde olmuş mu?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Orada son derece demek istiyorsun, nihayet sonunda anlamına gelir.",
+       "Evet, olumsuz cümlede mutlaka yazmışsın, bu yüzden anlam bulanıklaşmış.",
+       "Yine mutlaka ile kesinlikle kelimelerini mi karıştırmışım?",
+       "Özbekçenin etkisi işte, ister istemez elim oraya gidiyor."
+      ],
+      "a": "Orada son derece demek istiyorsun, nihayet sonunda anlamına gelir.",
+      "why": "[[Orada son derece demek istiyorsun, nihayet sonunda anlamına gelir.]]",
+      "say": "Orada son derece demek istiyorsun, nihayet sonunda anlamına gelir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme.",
+       "Özbekçenin etkisi işte, ister istemez elim oraya gidiyor.",
+       "Metnini okudum, esasen çok iyi fakat birkaç zarf yanlış.",
+       "Tamam, akşama kadar düzeltip temiz hâlini size gönderirim."
+      ],
+      "a": "Tamam, akşama kadar düzeltip temiz hâlini size gönderirim.",
+      "why": "[[Tamam, akşama kadar düzeltip temiz hâlini size gönderirim.]]",
+      "say": "Tamam, akşama kadar düzeltip temiz hâlini size gönderirim."
+     },
+     {
+      "t": "mcq",
+      "q": "Xato qayerda edi?",
+      "opts": [
+       "sarlavhada fakat yozilgan",
+       "inkor gapda mutlaka yozilgan",
+       "so‘roq gapda meğer yozilgan",
+       "buyruq gapda belki yozilgan"
+      ],
+      "a": "inkor gapda mutlaka yozilgan",
+      "why": "[[olumsuz cümlede mutlaka yazmışsın]]",
+      "say": "Evet, olumsuz cümlede mutlaka yazmışsın, bu yüzden anlam bulanıklaşmış."
+     },
+     {
+      "t": "mcq",
+      "q": "Muharrir nima deydi?",
+      "opts": [
+       "Matnni qaytadan yozish kerak",
+       "Xato juda qo‘pol",
+       "Tarjimon dangasa",
+       "Xatoni payqash — katta yutuq"
+      ],
+      "a": "Xatoni payqash — katta yutuq",
+      "why": "[[bilakis bu hatayı fark etmen büyük bir ilerleme]]",
+      "say": "Üzülme, bilakis bu hatayı fark etmen büyük bir ilerleme."
+     },
+     {
+      "t": "mcq",
+      "q": "Tuzatilgan matn qachon jo‘natiladi?",
+      "opts": [
+       "ertaga",
+       "kechgacha",
+       "dushanbada",
+       "bir soatdan keyin"
+      ],
+      "a": "kechgacha",
+      "why": "[[akşama kadar düzeltip temiz hâlini size gönderirim]]",
+      "say": "Tamam, akşama kadar düzeltip temiz hâlini size gönderirim."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Biror voqeani hikoya qiling va unda kamida 6 tasini ishlating: fakat, sadece, mutlaka, kesinlikle, meğer, ancak, nihayet, son derece, bilakis.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Geçen kış arkadaşlarımla dağa çıkmaya karar verdik. Rehberimiz bize «Mutlaka kalın giyinin ve kesinlikle patikadan ayrılmayın» dedi. Ben uyarıyı pek ciddiye almadım, sadece ince bir mont giydim. İlk saat son derece güzeldi, fakat öğleden sonra hava birden bozdu. Kar gitgide artıyor, önümüzü ancak birkaç metre görebiliyorduk. Herkes korkar sanıyordum, bilakis arkadaşlarım şarkı söylemeye başladılar. Nihayet uzakta küçük bir ışık gördük. Meğer orası rehberimizin dedesinin eviymiş! Yaşlı adam bize sıcak çorba verdi, sobanın yanında yer gösterdi. O gece ellerim ısınırken şunu düşündüm: Tecrübeli insanların öğütleri küçük kelimelere benzer; duyarsınız ama önemini çok sonra anlarsınız. Şimdi dağa her gidişimde en kalın montumu giyiyorum ve patikadan bir adım bile ayrılmıyorum. Arkadaşlarım da artık benimle dalga geçmiyor. Çünkü doğru yoldan ayrılmamanın ne demek olduğunu o gün hepimiz öğrendik.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 340,
+  "title": "Kelishik boshqaruvi: ikki til farqi",
+  "focus": "Fe’llarni o‘zbekchadan boshqacha kelishik bilan to‘g‘ri bog‘laysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Kelishik boshqaruvi: ikki til farqi",
+    "min": 12,
+    "explain": "Ma’no bir xil bo‘lsa ham, fe’l so‘raydigan **kelishik** farq qilishi mumkin. Fe’lni doim kelishigi bilan yodlang.\n\n**O‘zbekcha -dan, turkcha -(y)e:** [[birine kızmak]] — birovdan jahli chiqmoq · [[birine küsmek]] — birovdan arazlamoq · [[bir şeye pişman olmak]] — biror narsadan pushaymon bo‘lmoq\n**O‘zbekcha -ga, turkcha -(y)i:** [[birini aramak]] — birovga qo‘ng‘iroq qilmoq · [[birini bıktırmak]] — birovning joniga tegmoq\n**O‘zbekcha -ni, turkcha -den:** [[bir şeyden hoşlanmak]] — biror narsani yoqtirmoq · [[bir şeyden nefret etmek]] — biror narsani yomon ko‘rmoq\n**O‘zbekcha -ga, turkcha -den:** [[bir şeyden sorumlu olmak]] — biror narsaga javobgar bo‘lmoq\n**Turkcha -(y)le:** [[biriyle evlenmek]] — birovga uylanmoq / turmushga chiqmoq · [[biriyle ilgilenmek]] — birovga qaramoq, e’tibor bermoq · [[biriyle alay etmek]] — birovni masxara qilmoq\n**Bir xillari:** [[birine güvenmek]], [[birine yardım etmek]], [[bir şeyden vazgeçmek]], [[bir şeye alışmak]]\n\n[[Sana küstüm.]] — Sendan arazladim.\n[[Akşam seni ararım.]] — Kechqurun senga qo‘ng‘iroq qilaman.\n[[Bu müzikten hoşlanmıyorum.]] — Bu musiqani yoqtirmayman.\n[[Murat Selin’le evlendi.]] — Murat Selinga uylandi.\n[[Bu bölümden ben sorumluyum.]] — Bu bo‘limga men javobgarman.\n[[Söylediğime pişman oldum.]] — Aytganimdan pushaymon bo‘ldim.\n\n⚠️ [[sormak]]: kimga — **-(y)e**, nimani — **-(y)i**: [[Öğretmene yolu sordum.]] — O‘qituvchidan yo‘lni so‘radim. O‘zbekcha -dan emas!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Men senga qo‘ng‘iroq qilaman»:",
+      "opts": [
+       "Ben senden ararım.",
+       "Ben seni ararım.",
+       "Ben seninle ararım.",
+       "Ben sana ararım."
+      ],
+      "a": "Ben seni ararım.",
+      "why": "[[birini aramak]] — tushum kelishigi.",
+      "sayA": "birini aramak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Murat ___ evlendi.]] (Zeynepga uylandi)",
+      "opts": [
+       "Zeynep’ten",
+       "Zeynep’e",
+       "Zeynep’i",
+       "Zeynep’le"
+      ],
+      "a": "Zeynep’le",
+      "why": "[[biriyle evlenmek]].",
+      "sayA": "Murat Zeynep’le evlendi."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bana neden ___?]] (arazlading)",
+      "opts": [
+       "küstün",
+       "hoşlandın",
+       "evlendin",
+       "aradın"
+      ],
+      "a": "küstün",
+      "why": "[[birine küsmek]] — birovdan arazlamoq.",
+      "sayA": "Bana neden küstün?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Bu ishdan pushaymonman»:",
+      "opts": [
+       "Bu işi pişmanım.",
+       "Bu işe pişmanım.",
+       "Bu işin pişmanım.",
+       "Bu işle pişmanım."
+      ],
+      "a": "Bu işe pişmanım.",
+      "why": "[[bir şeye pişman olmak]].",
+      "sayA": "bir şeye pişman olmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Yolu polise sordum.]] — ma’nosi?",
+      "opts": [
+       "Yo‘lni politsiyachidan so‘radim.",
+       "Politsiyachiga yo‘lni ko‘rsatdim.",
+       "Politsiyachi mendan yo‘lni so‘radi.",
+       "Yo‘lda politsiyachini so‘radim."
+      ],
+      "a": "Yo‘lni politsiyachidan so‘radim.",
+      "why": "[[birine bir şeyi sormak]].",
+      "say": "Yolu polise sordum."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda kelishik xato?",
+      "opts": [
+       "Öğretmene sordum.",
+       "Projeden o sorumlu.",
+       "Bu şarkıyı hoşlanmıyorum.",
+       "Sana çok kızdım."
+      ],
+      "a": "Bu şarkıyı hoşlanmıyorum.",
+      "why": "To‘g‘risi: [[Bu şarkıdan hoşlanmıyorum.]]",
+      "sayA": "Bu şarkıdan hoşlanmıyorum."
+     },
+     {
+      "t": "gap",
+      "q": "«Men ukamga qarayman (e’tibor beraman)»: Ben kardeşim___ ilgileniyorum.",
+      "a": "le",
+      "why": "[[Ben kardeşimle ilgileniyorum.]]",
+      "sayA": "Ben kardeşimle ilgileniyorum."
+     },
+     {
+      "t": "gap",
+      "q": "«U jamoaga javobgar»: O, takım___ sorumlu.",
+      "a": "dan",
+      "why": "[[O, takımdan sorumlu.]]",
+      "sayA": "O, takımdan sorumlu."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "özenmek",
+      "pos": "",
+      "uz": "havas qilmoq, taqlid qilmoq",
+      "ex": "Çocuklar büyüklere özenir. — Bolalar kattalarga taqlid qiladi",
+      "pic": "🧒"
+     },
+     {
+      "w": "imrenmek",
+      "pos": "",
+      "uz": "havasi kelmoq",
+      "ex": "Senin sabrına imreniyorum. — Sening sabringga havasim keladi",
+      "pic": "😍"
+     },
+     {
+      "w": "tiksinmek",
+      "pos": "",
+      "uz": "jirkanmoq",
+      "ex": "Yalandan tiksinirim. — Yolg‘ondan jirkanaman",
+      "pic": "🤢"
+     },
+     {
+      "w": "sitem etmek",
+      "pos": "",
+      "uz": "o‘pkalamoq, gina qilmoq",
+      "ex": "Bana kırgın kırgın sitem etti. — Menga xafa bo‘lib gina qildi",
+      "pic": "😮‍💨"
+     },
+     {
+      "w": "göz yummak",
+      "pos": "",
+      "uz": "ko‘z yummoq (bilib indamaslik)",
+      "ex": "Bu hataya göz yumamam. — Bu xatoga ko‘z yuma olmayman",
+      "pic": "🙈"
+     },
+     {
+      "w": "kanıksamak",
+      "pos": "",
+      "uz": "ko‘nikib ketmoq",
+      "ex": "Gürültüyü artık kanıksadık. — Shovqinga endi ko‘nikib ketdik",
+      "pic": "🔊"
+     },
+     {
+      "w": "gücenmek",
+      "pos": "",
+      "uz": "ranjimoq",
+      "ex": "Sözüme gücendi, haklıydı. — Gapimdan ranjidi, haqli edi",
+      "pic": "😤"
+     },
+     {
+      "w": "dalga geçmek",
+      "pos": "",
+      "uz": "ustidan kulmoq",
+      "ex": "Kimseyle dalga geçme. — Hech kimning ustidan kulma",
+      "pic": "😏"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[sitem etmek]] — ma’nosi?",
+      "opts": [
+       "matbuot xodimi",
+       "grammatika",
+       "hali, haligacha",
+       "o‘pkalamoq, gina qilmoq"
+      ],
+      "a": "o‘pkalamoq, gina qilmoq",
+      "why": "[[Bana kırgın kırgın sitem etti.]] — Menga xafa bo‘lib gina qildi.",
+      "say": "sitem etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«havasi kelmoq» turkchada qaysi?",
+      "opts": [
+       "gazeteci",
+       "duvar",
+       "tanımlamak",
+       "imrenmek"
+      ],
+      "a": "imrenmek",
+      "why": "[[Senin sabrına imreniyorum.]] — Sening sabringga havasim keladi.",
+      "sayA": "imrenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tiksinmek]] — ma’nosi?",
+      "opts": [
+       "uchqun",
+       "izdan chiqmoq, uzilib qolmoq",
+       "tezis, da’vo",
+       "jirkanmoq"
+      ],
+      "a": "jirkanmoq",
+      "why": "[[Yalandan tiksinirim.]] — Yolg‘ondan jirkanaman.",
+      "say": "tiksinmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[göz yummak]] — ma’nosi?",
+      "opts": [
+       "(moddiy) zarar, shikast",
+       "shama bilan, ochiq aytilmagan",
+       "rasm (tuvaldagi), kartina",
+       "ko‘z yummoq (bilib indamaslik)"
+      ],
+      "a": "ko‘z yummoq (bilib indamaslik)",
+      "why": "[[Bu hataya göz yumamam.]] — Bu xatoga ko‘z yuma olmayman.",
+      "say": "göz yummak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[özenmek]] — ma’nosi?",
+      "opts": [
+       "kulishmoq",
+       "havas qilmoq, taqlid qilmoq",
+       "oylik badal (bino uchun)",
+       "bir-biriga qaramoq"
+      ],
+      "a": "havas qilmoq, taqlid qilmoq",
+      "why": "[[Çocuklar büyüklere özenir.]] — Bolalar kattalarga taqlid qiladi.",
+      "say": "özenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kimning, kimniki",
+       "tanlamoq",
+       "majburiyat",
+       "ko‘nikib ketmoq"
+      ],
+      "a": "ko‘nikib ketmoq",
+      "why": "[[kanıksamak]] — ko‘nikib ketmoq.",
+      "say": "kanıksamak"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘pkalamoq, gina qilmoq» turkchada qaysi?",
+      "opts": [
+       "yönetmen",
+       "kavşak",
+       "sitem etmek",
+       "kızmak"
+      ],
+      "a": "sitem etmek",
+      "why": "[[Bana kırgın kırgın sitem etti.]] — Menga xafa bo‘lib gina qildi.",
+      "sayA": "sitem etmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«ranjimoq» turkchada qaysi?",
+      "opts": [
+       "gücenmek",
+       "yükümlülük",
+       "dinlemek",
+       "marangoz"
+      ],
+      "a": "gücenmek",
+      "why": "[[Sözüme gücendi, haklıydı.]] — Gapimdan ranjidi, haqli edi.",
+      "sayA": "gücenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ustidan kulmoq",
+       "kuyuk; dardli (kuy, ovoz)",
+       "o‘rta",
+       "oyoq"
+      ],
+      "a": "ustidan kulmoq",
+      "why": "[[dalga geçmek]] — ustidan kulmoq.",
+      "say": "dalga geçmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘nikib ketmoq» turkchada qaysi?",
+      "opts": [
+       "kanıksamak",
+       "tartmak",
+       "hoparlör",
+       "kurnaz"
+      ],
+      "a": "kanıksamak",
+      "why": "[[Gürültüyü artık kanıksadık.]] — Shovqinga endi ko‘nikib ketdik.",
+      "sayA": "kanıksamak"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘z yummoq (bilib indamaslik)» turkchada qaysi?",
+      "opts": [
+       "isim",
+       "göz yummak",
+       "elverişli",
+       "sessizce"
+      ],
+      "a": "göz yummak",
+      "why": "[[Bu hataya göz yumamam.]] — Bu xatoga ko‘z yuma olmayman.",
+      "sayA": "göz yummak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kanıksamak]] — ma’nosi?",
+      "opts": [
+       "ko‘nikib ketmoq",
+       "eshik qo‘ng‘irog‘i",
+       "davr, asr",
+       "tarixchi"
+      ],
+      "a": "ko‘nikib ketmoq",
+      "why": "[[Gürültüyü artık kanıksadık.]] — Shovqinga endi ko‘nikib ketdik.",
+      "say": "kanıksamak"
+     },
+     {
+      "t": "mcq",
+      "q": "«havas qilmoq, taqlid qilmoq» turkchada qaysi?",
+      "opts": [
+       "özenmek",
+       "yayınevi",
+       "gaga",
+       "saygısız"
+      ],
+      "a": "özenmek",
+      "why": "[[Çocuklar büyüklere özenir.]] — Bolalar kattalarga taqlid qiladi.",
+      "sayA": "özenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«jirkanmoq» turkchada qaysi?",
+      "opts": [
+       "gölge",
+       "kırmak",
+       "yumuşak",
+       "tiksinmek"
+      ],
+      "a": "tiksinmek",
+      "why": "[[Yalandan tiksinirim.]] — Yolg‘ondan jirkanaman.",
+      "sayA": "tiksinmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ta’mirlamoq, tuzatmoq",
+       "ko‘z yummoq (bilib indamaslik)",
+       "o‘zini urib yig‘lamoq, nadomat qilmoq",
+       "bitirmoq (o‘qishni)"
+      ],
+      "a": "ko‘z yummoq (bilib indamaslik)",
+      "why": "[[göz yummak]] — ko‘z yummoq (bilib indamaslik).",
+      "say": "göz yummak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[dalga geçmek]] — ma’nosi?",
+      "opts": [
+       "ustidan kulmoq",
+       "tulki",
+       "lenta, bant",
+       "axborot agentligi"
+      ],
+      "a": "ustidan kulmoq",
+      "why": "[[Kimseyle dalga geçme.]] — Hech kimning ustidan kulma.",
+      "say": "dalga geçmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gücenmek]] — ma’nosi?",
+      "opts": [
+       "ranjimoq",
+       "taqiqlangan, taqiq",
+       "chidamoq",
+       "o‘jar, qaysar"
+      ],
+      "a": "ranjimoq",
+      "why": "[[Sözüme gücendi, haklıydı.]] — Gapimdan ranjidi, haqli edi.",
+      "say": "gücenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "g‘ujanak bo‘lmoq, buralmoq",
+       "havasi kelmoq",
+       "kerak bo‘lmoq",
+       "hafta"
+      ],
+      "a": "havasi kelmoq",
+      "why": "[[imrenmek]] — havasi kelmoq.",
+      "say": "imrenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[imrenmek]] — ma’nosi?",
+      "opts": [
+       "tomosha, namoyish",
+       "havasi kelmoq",
+       "bastakor",
+       "tanaffus"
+      ],
+      "a": "havasi kelmoq",
+      "why": "[[Senin sabrına imreniyorum.]] — Sening sabringga havasim keladi.",
+      "say": "imrenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«ustidan kulmoq» turkchada qaysi?",
+      "opts": [
+       "azim",
+       "baba",
+       "dalga geçmek",
+       "terapi"
+      ],
+      "a": "dalga geçmek",
+      "why": "[[Kimseyle dalga geçme.]] — Hech kimning ustidan kulma.",
+      "sayA": "dalga geçmek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Selin ile Nodira aynı yurtta kalıyorlar. Selin Türkolog, Nodira ise çevirmen olmak istiyor. Her akşam çaylarını alıp pencere kenarına oturuyor ve «ek oyunu» oynuyorlar. Kural basit: Biri Özbekçe bir cümle söylüyor, öbürü onu Türkçeye çeviriyor; yanlış hâl eki kullanan bulaşıkları yıkıyor.\nİlk ay bulaşıkları hep Nodira yıkadı. «Sana aradım», «Senden küstüm», «Ali’ye evlendi»… Selin gülmüyor, onunla alay da etmiyordu; sadece doğru cümleyi söyleyip defteri uzatıyordu. Nodira cümleyi üç kez yazıyor, sonra yüksek sesle okuyordu.\nZamanla ilginç bir şey oldu. Selin de Özbekçe cümleler kurmaya özendi ve bu sefer hatalar el değiştirdi. Özbekçe bir cümlede «sana» yerine «seni» diyen Selin, ilk kez önlüğü takıp mutfağa geçti. Nodira kapıda durup onun sabırla tabakları duruladığını seyretti ve bir dili öğrenmenin aslında ne kadar cesaret istediğini düşündü.\nDönem sonunda iki arkadaş defterlerini karşılaştırdılar. Nodira’nın listesinde kırk iki, Selin’inkinde elli yedi fiil vardı. Yurt müdürü bu yöntemi öyle beğendi ki öteki öğrencilere de önerdi. Şimdi yurdun mutfağında kimse bulaşıktan yakınmıyor; bilakis herkes, yeni bir kural öğrenmek uğruna sırasını bekliyor.\nNodira mezun olurken defterini Selin’e armağan etti. Son sayfaya da küçük bir not düştü: «Sana hiç küsmedim, senden çok şey öğrendim, seninle gurur duyuyorum.» Selin notu okuyunca gözleri doldu; çünkü arkadaşı tek bir cümlede üç farklı hâl ekini hatasız kullanmıştı.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "O‘yinda kim idish yuvadi?",
+      "opts": [
+       "Kelishik qo‘shimchasida xato qilgan",
+       "Kech kelgan",
+       "Choy damlagan",
+       "O‘zbekcha gapirgan"
+      ],
+      "a": "Kelishik qo‘shimchasida xato qilgan",
+      "why": "[[yanlış hâl eki kullanan bulaşıkları yıkıyor]]",
+      "sayA": "yanlış hâl eki kullanan bulaşıkları yıkıyor"
+     },
+     {
+      "t": "mcq",
+      "q": "Selin Nodiraning xatosiga qanday munosabatda bo‘lardi?",
+      "opts": [
+       "Masxara qilardi",
+       "To‘g‘ri gapni aytib, daftarni uzatardi",
+       "Kular edi",
+       "Indamasdi"
+      ],
+      "a": "To‘g‘ri gapni aytib, daftarni uzatardi",
+      "why": "[[sadece doğru cümleyi söyleyip defteri uzatıyordu]]",
+      "sayA": "sadece doğru cümleyi söyleyip defteri uzatıyordu"
+     },
+     {
+      "t": "mcq",
+      "q": "Selin nega birinchi marta idish yuvdi?",
+      "opts": [
+       "Mudir buyurgani uchun",
+       "O‘zbekcha gapda xato qilgani uchun",
+       "Nodira kasal bo‘lgani uchun",
+       "O‘zi xohlagani uchun"
+      ],
+      "a": "O‘zbekcha gapda xato qilgani uchun",
+      "why": "Selin o‘zbekcha gap tuzib, kelishikda adashdi."
+     },
+     {
+      "t": "mcq",
+      "q": "Kimning ro‘yxatida fe’l ko‘proq edi?",
+      "opts": [
+       "Ikkovinikida teng",
+       "Selinnikida",
+       "Mudirnikida",
+       "Nodiranikida"
+      ],
+      "a": "Selinnikida",
+      "why": "[[Nodira’nın listesinde kırk iki, Selin’inkinde elli yedi fiil vardı.]]",
+      "sayA": "Nodira’nın listesinde kırk iki, Selin’inkinde elli yedi fiil vardı."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Arazlagan do‘st",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor.\nB: Sen ona bir şey mi söyledin, yoksa yine alay mı ettin?\nA: Saçıyla biraz alay ettim ama kötü bir niyetim yoktu.\nB: İnsan bazen küçücük bir şakadan bile incinebilir.\nA: Söylediğime çoktan pişman oldum, fakat ne yapacağımı bilmiyorum.\nB: Onu arama, evine git ve yüz yüze özür dile.\nA: Haklısın, hem annesi de misafirden çok hoşlanır.\nB: Giderken sevdiği kurabiyelerden de götürmeyi unutma.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor.",
+       "Saçıyla biraz alay ettim ama kötü bir niyetim yoktu.",
+       "Giderken sevdiği kurabiyelerden de götürmeyi unutma.",
+       "Söylediğime çoktan pişman oldum, fakat ne yapacağımı bilmiyorum."
+      ],
+      "a": "Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor.",
+      "why": "[[Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor.]]",
+      "say": "Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Söylediğime çoktan pişman oldum, fakat ne yapacağımı bilmiyorum.",
+       "Sen ona bir şey mi söyledin, yoksa yine alay mı ettin?",
+       "Onu arama, evine git ve yüz yüze özür dile.",
+       "Giderken sevdiği kurabiyelerden de götürmeyi unutma."
+      ],
+      "a": "Sen ona bir şey mi söyledin, yoksa yine alay mı ettin?",
+      "why": "[[Sen ona bir şey mi söyledin, yoksa yine alay mı ettin?]]",
+      "say": "Sen ona bir şey mi söyledin, yoksa yine alay mı ettin?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor.",
+       "Onu arama, evine git ve yüz yüze özür dile.",
+       "Söylediğime çoktan pişman oldum, fakat ne yapacağımı bilmiyorum.",
+       "Saçıyla biraz alay ettim ama kötü bir niyetim yoktu."
+      ],
+      "a": "Saçıyla biraz alay ettim ama kötü bir niyetim yoktu.",
+      "why": "[[Saçıyla biraz alay ettim ama kötü bir niyetim yoktu.]]",
+      "say": "Saçıyla biraz alay ettim ama kötü bir niyetim yoktu."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Giderken sevdiği kurabiyelerden de götürmeyi unutma.",
+       "Saçıyla biraz alay ettim ama kötü bir niyetim yoktu.",
+       "İnsan bazen küçücük bir şakadan bile incinebilir.",
+       "Onu arama, evine git ve yüz yüze özür dile."
+      ],
+      "a": "İnsan bazen küçücük bir şakadan bile incinebilir.",
+      "why": "[[İnsan bazen küçücük bir şakadan bile incinebilir.]]",
+      "say": "İnsan bazen küçücük bir şakadan bile incinebilir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Söylediğime çoktan pişman oldum, fakat ne yapacağımı bilmiyorum.",
+       "Saçıyla biraz alay ettim ama kötü bir niyetim yoktu.",
+       "Giderken sevdiği kurabiyelerden de götürmeyi unutma.",
+       "Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor."
+      ],
+      "a": "Söylediğime çoktan pişman oldum, fakat ne yapacağımı bilmiyorum.",
+      "why": "[[Söylediğime çoktan pişman oldum, fakat ne yapacağımı bilmiyorum.]]",
+      "say": "Söylediğime çoktan pişman oldum, fakat ne yapacağımı bilmiyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Giderken sevdiği kurabiyelerden de götürmeyi unutma.",
+       "Haklısın, hem annesi de misafirden çok hoşlanır.",
+       "Saçıyla biraz alay ettim ama kötü bir niyetim yoktu.",
+       "Onu arama, evine git ve yüz yüze özür dile."
+      ],
+      "a": "Onu arama, evine git ve yüz yüze özür dile.",
+      "why": "[[Onu arama, evine git ve yüz yüze özür dile.]]",
+      "say": "Onu arama, evine git ve yüz yüze özür dile."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Sen ona bir şey mi söyledin, yoksa yine alay mı ettin?",
+       "Haklısın, hem annesi de misafirden çok hoşlanır.",
+       "Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor.",
+       "Söylediğime çoktan pişman oldum, fakat ne yapacağımı bilmiyorum."
+      ],
+      "a": "Haklısın, hem annesi de misafirden çok hoşlanır.",
+      "why": "[[Haklısın, hem annesi de misafirden çok hoşlanır.]]",
+      "say": "Haklısın, hem annesi de misafirden çok hoşlanır."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Onu arama, evine git ve yüz yüze özür dile.",
+       "Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor.",
+       "Giderken sevdiği kurabiyelerden de götürmeyi unutma.",
+       "İnsan bazen küçücük bir şakadan bile incinebilir."
+      ],
+      "a": "Giderken sevdiği kurabiyelerden de götürmeyi unutma.",
+      "why": "[[Giderken sevdiği kurabiyelerden de götürmeyi unutma.]]",
+      "say": "Giderken sevdiği kurabiyelerden de götürmeyi unutma."
+     },
+     {
+      "t": "mcq",
+      "q": "Emre necha kundan beri telefonni olmayapti?",
+      "opts": [
+       "ikki kun",
+       "uch kun",
+       "bir kun",
+       "bir hafta"
+      ],
+      "a": "ikki kun",
+      "why": "[[iki gündür telefonlarımı açmıyor]]",
+      "say": "Emre bana küsmüş galiba, iki gündür telefonlarımı açmıyor."
+     },
+     {
+      "t": "mcq",
+      "q": "U nimani masxara qilgan?",
+      "opts": [
+       "yurishini",
+       "sochini",
+       "kiyimini",
+       "ovozini"
+      ],
+      "a": "sochini",
+      "why": "[[Saçıyla biraz alay ettim]]",
+      "say": "Saçıyla biraz alay ettim ama kötü bir niyetim yoktu."
+     },
+     {
+      "t": "mcq",
+      "q": "Qanday maslahat berildi?",
+      "opts": [
+       "Qo‘ng‘iroq qilish",
+       "Bir hafta kutish",
+       "Uyiga borib, yuzma-yuz uzr so‘rash",
+       "Xat yozish"
+      ],
+      "a": "Uyiga borib, yuzma-yuz uzr so‘rash",
+      "why": "[[evine git ve yüz yüze özür dile]]",
+      "say": "Onu arama, evine git ve yüz yüze özür dile."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Do‘stlik yoki oila haqida matn yozing va unda boshqaruvi farqli kamida 6 fe’lni ishlating (kızmak, küsmek, aramak, hoşlanmak, sormak, evlenmek, pişman olmak, sorumlu olmak, özenmek…).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Ablam Zeynep benden altı yaş büyüktür. Küçükken ona çok özenirdim; onun gibi konuşur, onun gibi giyinirdim. Bazen eşyalarını gizlice aldığım için bana kızardı, ben de ona küserdim. Fakat küslüğümüz asla bir günden uzun sürmezdi. Ablam akşam yanıma gelir, saçımı okşar ve neden üzüldüğümü sorardı. Ben de yaptığıma pişman olur, ondan özür dilerdim. Üç yıl önce ablam Murat ağabeyle evlendi ve başka bir şehre taşındı. İlk aylarda onu her gün arıyordum. Sonra yavaş yavaş bu ayrılığa alıştım. Şimdi ablam büyük bir okulda çalışıyor ve yüzlerce öğrenciden sorumlu. İşinden hiç yakınmıyor, çünkü çocuklardan gerçekten hoşlanıyor. Ben de onun sabrına imreniyorum. Galiba insan, kardeşinin değerini en çok uzaktayken anlıyor. Gelecek yaz onun yanına gideceğim ve eski günlerimizi birlikte anacağız. O günü şimdiden iple çekiyorum.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 341,
+  "title": "Zamonlar: -gan, -moqchi, -gim kelyapti",
+  "focus": "O‘zbekcha fe’l shakllarini turkchaga ma’nosiga qarab o‘girasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Zamonlar: -gan, -moqchi, -gim kelyapti",
+    "min": 12,
+    "explain": "O‘zbekcha bitta shakl turkchada bir necha shaklga to‘g‘ri keladi — **ma’noga qarab** tanlanadi.\n\n**-gan / -ganman:**\n«Bu kitobni o‘qiganman» (tajriba) → [[Bu kitabı okudum.]] yoki [[Bu kitabı okumuşluğum var.]]\n«Kelgan ekan, kelibdi» (eshitilgan) → [[gelmiş]]\n«Men kelganda» → [[ben geldiğimde]] · «kelgan odam» → [[gelen adam]]\n\n**-adi / -aman:** odat → [[giderim]]; aniq reja → [[gideceğim]], [[gidiyorum]]; umumiy haqiqat → [[Su yüz derecede kaynar.]]\n\n**-moqchi:** niyat → [[gitmeyi düşünüyorum]], [[gitmek istiyorum]]; amalga oshmagan niyat → [[gidecektim]]: [[Seni arayacaktım ama unuttum.]] — Senga qo‘ng‘iroq qilmoqchi edim, lekin unutdim.\n\n**-gim kelyapti:** **-(y)esi var / gelmek** → [[Dondurma yiyesim var.]] — Muzqaymoq yegim kelyapti. [[Ağlayasım geldi.]] — Yig‘lagim keldi. Yoki [[Canım dondurma istiyor.]]\nInkor: [[Hiç gidesim yok.]] — Hech borgim yo‘q.\n\n**-sa kerak:** **-miş olmalı / -se gerek** → [[Yola çıkmış olmalı.]] · [[Uyuyor olsa gerek.]] — Uxlayotgan bo‘lsa kerak.\n**-masa bo‘lmaydi:** [[Gitmezsem olmaz.]] · [[Gitmek zorundayım.]]\n**-sam bo‘lardi (pushaymon):** [[Keşke gitseydim.]]\n\n⚠️ «Men Samarqandda bo‘lganman» → [[Semerkant’ta bulundum.]] ([[bulunmak]] — biror joyda bo‘lmoq). «Semerkant’ta olmuşum» desangiz, g‘alati eshitiladi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Senga yozmoqchi edim, vaqtim bo‘lmadi»:",
+      "opts": [
+       "Sana yazacaktım, vaktim olmadı.",
+       "Sana yazardım, vaktim olmaz.",
+       "Sana yazmıştım, vaktim olmadı.",
+       "Sana yazıyorum, vaktim olmadı."
+      ],
+      "a": "Sana yazacaktım, vaktim olmadı.",
+      "why": "Amalga oshmagan niyat — **-ecekti**: [[yazacaktım]].",
+      "sayA": "yazacaktım"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Canım hiç konuşmak istemiyor.]] gapiga ma’nodosh gap:",
+      "opts": [
+       "Hiç konuşmamışım.",
+       "Hiç konuşmazdım.",
+       "Hiç konuşasım yok.",
+       "Hiç konuşamam."
+      ],
+      "a": "Hiç konuşasım yok.",
+      "why": "**-(y)esi yok** — xohish yo‘qligini bildiradi.",
+      "say": "Canım hiç konuşmak istemiyor."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ular uxlayotgan bo‘lsa kerak»:",
+      "opts": [
+       "Uyuyacaklardı.",
+       "Uyuyasıları var.",
+       "Uyuyor olmalılar.",
+       "Uyumalılar."
+      ],
+      "a": "Uyuyor olmalılar.",
+      "why": "Taxmin — **-iyor olmalı**; [[uyumalılar]] — uxlashlari kerak.",
+      "sayA": "uyumalılar"
+     },
+     {
+      "t": "mcq",
+      "q": "«Men Anqarada bo‘lganman»:",
+      "opts": [
+       "Ankara’da buldum.",
+       "Ankara’da bulundum.",
+       "Ankara’da olasım var.",
+       "Ankara’da olurum."
+      ],
+      "a": "Ankara’da bulundum.",
+      "why": "Biror joyda bo‘lmoq — [[bulunmak]].",
+      "sayA": "bulunmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Dağa tırmanmışlığım var.]] — ma’nosi?",
+      "opts": [
+       "Toqqa chiqmoqchi edim.",
+       "Toqqa chiqqanman (tajribam bor).",
+       "Toqqa chiqqim kelyapti.",
+       "Toqqa chiqishim kerak."
+      ],
+      "a": "Toqqa chiqqanman (tajribam bor).",
+      "why": "**-mişliği var** — hayotiy tajriba.",
+      "say": "Dağa tırmanmışlığım var."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bugün evden çık___ yok.]] (chiqqim)",
+      "opts": [
+       "malıyım",
+       "asım",
+       "mışım",
+       "acağım"
+      ],
+      "a": "asım",
+      "why": "**-(y)esi yok**: [[çıkasım yok]].",
+      "sayA": "Bugün evden çıkasım yok."
+     },
+     {
+      "t": "gap",
+      "q": "«Yig‘lagim keldi» (ağlamak): ___ geldi.",
+      "a": "ağlayasım|aglayasim",
+      "why": "ağla + y + a + sı + m: [[Ağlayasım geldi.]]",
+      "sayA": "Ağlayasım geldi."
+     },
+     {
+      "t": "gap",
+      "q": "«Uyg‘ongan bo‘lsa kerak» (uyanmak, -miş olmalı): Uyan___ olmalı.",
+      "a": "mış|mis",
+      "why": "[[Uyanmış olmalı.]]",
+      "sayA": "Uyanmış olmalı."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "niyetlenmek",
+      "pos": "",
+      "uz": "niyat qilmoq",
+      "ex": "Gitmeye niyetlendi ama kaldı. — Ketishni niyat qildi-yu, qoldi",
+      "pic": "🎯"
+     },
+     {
+      "w": "yeltenmek",
+      "pos": "",
+      "uz": "urinmoq (beholi qudrat)",
+      "ex": "Kimse itiraz etmeye yeltenmedi. — Hech kim e’tiroz bildirishga urinmadi",
+      "pic": "🤏"
+     },
+     {
+      "w": "azmetmek",
+      "pos": "",
+      "uz": "qattiq bel bog‘lamoq",
+      "ex": "Başarmaya azmetmişti. — Muvaffaq bo‘lishga bel bog‘lagan edi",
+      "pic": "💪"
+     },
+     {
+      "w": "çekimser",
+      "pos": "",
+      "uz": "betaraf, jur’atsiz",
+      "ex": "Toplantıda çekimser kaldı. — Yig‘ilishda betaraf qoldi",
+      "pic": "😶"
+     },
+     {
+      "w": "olası",
+      "pos": "",
+      "uz": "ehtimoliy",
+      "ex": "Olası sorunları konuştuk. — Ehtimoliy muammolarni gaplashdik",
+      "pic": "🎲"
+     },
+     {
+      "w": "tasarlamak",
+      "pos": "",
+      "uz": "rejalashtirmoq",
+      "ex": "Yeni bir yolculuk tasarlıyor. — Yangi sayohatni rejalashtiryapti",
+      "pic": "🧩"
+     },
+     {
+      "w": "bulunmak",
+      "pos": "",
+      "uz": "(biror joyda) bo‘lmoq",
+      "ex": "Geçen yıl İzmir’de bulundum. — O‘tgan yili Izmirda bo‘ldim",
+      "pic": "📍"
+     },
+     {
+      "w": "nüans",
+      "pos": "",
+      "uz": "nozik farq",
+      "ex": "Aradaki nüansı fark ettim. — Oradagi nozik farqni sezdim",
+      "pic": "🎨"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«ehtimoliy» turkchada qaysi?",
+      "opts": [
+       "taksit",
+       "eldiven",
+       "olası",
+       "güçlü"
+      ],
+      "a": "olası",
+      "why": "[[Olası sorunları konuştuk.]] — Ehtimoliy muammolarni gaplashdik.",
+      "sayA": "olası"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "chiqish (joyi)",
+       "iltimos qilmoq",
+       "rejalashtirmoq",
+       "vaholanki"
+      ],
+      "a": "rejalashtirmoq",
+      "why": "[[tasarlamak]] — rejalashtirmoq.",
+      "say": "tasarlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mehmon",
+       "qattiq bel bog‘lamoq",
+       "ariza topshirmoq, murojaat qilmoq",
+       "uy"
+      ],
+      "a": "qattiq bel bog‘lamoq",
+      "why": "[[azmetmek]] — qattiq bel bog‘lamoq.",
+      "say": "azmetmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«qattiq bel bog‘lamoq» turkchada qaysi?",
+      "opts": [
+       "avlu",
+       "pazar",
+       "azmetmek",
+       "tatlı dil"
+      ],
+      "a": "azmetmek",
+      "why": "[[Başarmaya azmetmişti.]] — Muvaffaq bo‘lishga bel bog‘lagan edi.",
+      "sayA": "azmetmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«betaraf, jur’atsiz» turkchada qaysi?",
+      "opts": [
+       "çekimser",
+       "kerpeten",
+       "ressam",
+       "sıkılmak"
+      ],
+      "a": "çekimser",
+      "why": "[[Toplantıda çekimser kaldı.]] — Yig‘ilishda betaraf qoldi.",
+      "sayA": "çekimser"
+     },
+     {
+      "t": "mcq",
+      "q": "«(biror joyda) bo‘lmoq» turkchada qaysi?",
+      "opts": [
+       "bulunmak",
+       "süzülmek",
+       "genç",
+       "kavramak"
+      ],
+      "a": "bulunmak",
+      "why": "[[Geçen yıl İzmir’de bulundum.]] — O‘tgan yili Izmirda bo‘ldim.",
+      "sayA": "bulunmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nüans]] — ma’nosi?",
+      "opts": [
+       "nozik farq",
+       "quti, pachka",
+       "uchrashuvga kelishmoq",
+       "barvaqt, erta"
+      ],
+      "a": "nozik farq",
+      "why": "[[Aradaki nüansı fark ettim.]] — Oradagi nozik farqni sezdim.",
+      "say": "nüans"
+     },
+     {
+      "t": "mcq",
+      "q": "[[olası]] — ma’nosi?",
+      "opts": [
+       "poyabzal, tufli",
+       "quyosh chiqishi",
+       "ehtimoliy",
+       "mix"
+      ],
+      "a": "ehtimoliy",
+      "why": "[[Olası sorunları konuştuk.]] — Ehtimoliy muammolarni gaplashdik.",
+      "say": "olası"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tasarlamak]] — ma’nosi?",
+      "opts": [
+       "tanlanma (tadqiqot guruhi)",
+       "hamma",
+       "rejalashtirmoq",
+       "nazariya"
+      ],
+      "a": "rejalashtirmoq",
+      "why": "[[Yeni bir yolculuk tasarlıyor.]] — Yangi sayohatni rejalashtiryapti.",
+      "say": "tasarlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[azmetmek]] — ma’nosi?",
+      "opts": [
+       "umuman, hech",
+       "qattiq bel bog‘lamoq",
+       "g‘ujanak bo‘lmoq, buralmoq",
+       "takror"
+      ],
+      "a": "qattiq bel bog‘lamoq",
+      "why": "[[Başarmaya azmetmişti.]] — Muvaffaq bo‘lishga bel bog‘lagan edi.",
+      "say": "azmetmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "topilma, aniqlangan natija",
+       "kek saqlamoq",
+       "so‘roq qilmoq",
+       "nozik farq"
+      ],
+      "a": "nozik farq",
+      "why": "[[nüans]] — nozik farq.",
+      "say": "nüans"
+     },
+     {
+      "t": "mcq",
+      "q": "«niyat qilmoq» turkchada qaysi?",
+      "opts": [
+       "seyirci",
+       "niyetlenmek",
+       "kesir",
+       "kısa"
+      ],
+      "a": "niyetlenmek",
+      "why": "[[Gitmeye niyetlendi ama kaldı.]] — Ketishni niyat qildi-yu, qoldi.",
+      "sayA": "niyetlenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[niyetlenmek]] — ma’nosi?",
+      "opts": [
+       "buyum, narsa",
+       "vayrona, xaroba",
+       "niyat qilmoq",
+       "hazm qilish"
+      ],
+      "a": "niyat qilmoq",
+      "why": "[[Gitmeye niyetlendi ama kaldı.]] — Ketishni niyat qildi-yu, qoldi.",
+      "say": "niyetlenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yeltenmek]] — ma’nosi?",
+      "opts": [
+       "urinmoq (beholi qudrat)",
+       "tarqalmoq, yoyilmoq",
+       "kvota, o‘rinlar soni",
+       "ozmoq"
+      ],
+      "a": "urinmoq (beholi qudrat)",
+      "why": "[[Kimse itiraz etmeye yeltenmedi.]] — Hech kim e’tiroz bildirishga urinmadi.",
+      "say": "yeltenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«rejalashtirmoq» turkchada qaysi?",
+      "opts": [
+       "patron",
+       "tasarlamak",
+       "ayak",
+       "paket"
+      ],
+      "a": "tasarlamak",
+      "why": "[[Yeni bir yolculuk tasarlıyor.]] — Yangi sayohatni rejalashtiryapti.",
+      "sayA": "tasarlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mashhur",
+       "piyoda",
+       "svetofor",
+       "urinmoq (beholi qudrat)"
+      ],
+      "a": "urinmoq (beholi qudrat)",
+      "why": "[[yeltenmek]] — urinmoq (beholi qudrat).",
+      "say": "yeltenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«urinmoq (beholi qudrat)» turkchada qaysi?",
+      "opts": [
+       "redif",
+       "oğul",
+       "yeltenmek",
+       "kabin"
+      ],
+      "a": "yeltenmek",
+      "why": "[[Kimse itiraz etmeye yeltenmedi.]] — Hech kim e’tiroz bildirishga urinmadi.",
+      "sayA": "yeltenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«nozik farq» turkchada qaysi?",
+      "opts": [
+       "yemekhane",
+       "eli sıkı",
+       "deyim",
+       "nüans"
+      ],
+      "a": "nüans",
+      "why": "[[Aradaki nüansı fark ettim.]] — Oradagi nozik farqni sezdim.",
+      "sayA": "nüans"
+     },
+     {
+      "t": "mcq",
+      "q": "[[çekimser]] — ma’nosi?",
+      "opts": [
+       "kasb",
+       "umid",
+       "mashina",
+       "betaraf, jur’atsiz"
+      ],
+      "a": "betaraf, jur’atsiz",
+      "why": "[[Toplantıda çekimser kaldı.]] — Yig‘ilishda betaraf qoldi.",
+      "say": "çekimser"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bulunmak]] — ma’nosi?",
+      "opts": [
+       "(biror joyda) bo‘lmoq",
+       "savol",
+       "chamadon",
+       "aeroport"
+      ],
+      "a": "(biror joyda) bo‘lmoq",
+      "why": "[[Geçen yıl İzmir’de bulundum.]] — O‘tgan yili Izmirda bo‘ldim.",
+      "say": "bulunmak"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Can, otuz yaşına bastığı gün bir liste yapmaya niyetlendi. Kâğıdı ikiye böldü: Sol tarafa «yapmışlığım var», sağ tarafa «yapasım var» yazdı. Sol sütun çabucak doldu: Gece treninde uyumuşluğu, dağda kaybolmuşluğu, bir tiyatro sahnesinde sözlerini unutmuşluğu vardı. Üç farklı ülkede bulunmuştu.\nSağ sütuna gelince kalemi durdu. İnsan ne yapmak istediğini bu kadar zor mu bilir? Bir dil daha öğrenesi vardı, ama hangisini? Eski bir bisiklet alıp deniz kıyısında günlerce gidesi vardı; gelgelelim bunu son beş yıldır söylüyor, bir türlü yola çıkmıyordu. «Çıkacaktım, yağmur yağdı. Alacaktım, param yetmedi,» diye düşündü. Bahaneleri listeden uzundu.\nO sırada kapı çaldı. Gelen, alt katta oturan yetmişlik Deniz Bey’di. Listeyi görünce güldü: «Evladım, sağdakileri sola taşımak için bir takvim gerek, kâğıt değil. Ben senin yaşındayken gitar çalmaya heveslenmiştim. Başlayacaktım, erteledim. Altmış sekizimde başladım; şimdi her gün keşke diyorum, ama yine de çalıyorum.»\nCan o akşam takvimi açtı, mayısın ilk cumartesisini işaretledi ve altına tek bir kelime yazdı: «Bisiklet». Ertesi sabah kâğıdı buzdolabına asmış olmalı ki, biz onu ziyarete gittiğimizde ilk gördüğümüz şey o liste oldu.\nMayıs geldi, Can gerçekten yola çıktı. İlk gün dizleri ağrıdı, ikinci gün lastiği patladı, üçüncü gün ise denizi gördü. Bize gönderdiği kartın arkasında yalnızca şu satır vardı: «Bisikletle deniz kıyısında uyanmışlığım var.» Listenin sağ sütunu bir satır kısalmış, sol sütunu bir satır uzamıştı.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Chap ustunda nimalar yozilgan?",
+      "opts": [
+       "Qilgisi kelgan ishlar",
+       "Qilgan ishlari, tajribasi",
+       "Qilishi shart ishlar",
+       "Boshqalarning orzulari"
+      ],
+      "a": "Qilgan ishlari, tajribasi",
+      "why": "[[yapmışlığım var]] — qilganman degani.",
+      "sayA": "yapmışlığım var"
+     },
+     {
+      "t": "mcq",
+      "q": "Can velosipedda sayohatni nega qilmagan?",
+      "opts": [
+       "Do‘sti ruxsat bermagan",
+       "Kasal bo‘lgan",
+       "Doim bahona topgan",
+       "Velosipedni yoqtirmagan"
+      ],
+      "a": "Doim bahona topgan",
+      "why": "[[Bahaneleri listeden uzundu.]]",
+      "sayA": "Bahaneleri listeden uzundu."
+     },
+     {
+      "t": "mcq",
+      "q": "Deniz Bey gitarani necha yoshida boshlagan?",
+      "opts": [
+       "30",
+       "60",
+       "68",
+       "70"
+      ],
+      "a": "68",
+      "why": "[[Altmış sekizimde başladım]]",
+      "sayA": "Altmış sekizimde başladım"
+     },
+     {
+      "t": "mcq",
+      "q": "Deniz Beyning fikricha, nima kerak?",
+      "opts": [
+       "ko‘p pul",
+       "yangi gitara",
+       "uzun ro‘yxat",
+       "taqvim (aniq sana)"
+      ],
+      "a": "taqvim (aniq sana)",
+      "why": "[[sağdakileri sola taşımak için bir takvim gerek]]",
+      "sayA": "sağdakileri sola taşımak için bir takvim gerek"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Dam olish rejasi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Hafta sonu Bursa’ya gidecektik, neden vazgeçtin?\nB: Vazgeçmedim aslında, sadece yağmurda yola çıkasım yok.\nA: Hava durumuna baktım, pazar günü güneşli olsa gerek.\nB: Peki daha önce Bursa’da bulunmuşluğun var mı?\nA: Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum.\nB: O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz.\nA: Anlaştık, ben biletleri şimdiden alayım da sonra üzülmeyelim.\nB: Harika, canım şimdiden o meşhur kestane şekerini istedi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum.",
+       "Harika, canım şimdiden o meşhur kestane şekerini istedi.",
+       "Hafta sonu Bursa’ya gidecektik, neden vazgeçtin?",
+       "Hava durumuna baktım, pazar günü güneşli olsa gerek."
+      ],
+      "a": "Hafta sonu Bursa’ya gidecektik, neden vazgeçtin?",
+      "why": "[[Hafta sonu Bursa’ya gidecektik, neden vazgeçtin?]]",
+      "say": "Hafta sonu Bursa’ya gidecektik, neden vazgeçtin?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz.",
+       "Peki daha önce Bursa’da bulunmuşluğun var mı?",
+       "Harika, canım şimdiden o meşhur kestane şekerini istedi.",
+       "Vazgeçmedim aslında, sadece yağmurda yola çıkasım yok."
+      ],
+      "a": "Vazgeçmedim aslında, sadece yağmurda yola çıkasım yok.",
+      "why": "[[Vazgeçmedim aslında, sadece yağmurda yola çıkasım yok.]]",
+      "say": "Vazgeçmedim aslında, sadece yağmurda yola çıkasım yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Anlaştık, ben biletleri şimdiden alayım da sonra üzülmeyelim.",
+       "Hava durumuna baktım, pazar günü güneşli olsa gerek.",
+       "Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum.",
+       "O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz."
+      ],
+      "a": "Hava durumuna baktım, pazar günü güneşli olsa gerek.",
+      "why": "[[Hava durumuna baktım, pazar günü güneşli olsa gerek.]]",
+      "say": "Hava durumuna baktım, pazar günü güneşli olsa gerek."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki daha önce Bursa’da bulunmuşluğun var mı?",
+       "Vazgeçmedim aslında, sadece yağmurda yola çıkasım yok.",
+       "O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz.",
+       "Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum."
+      ],
+      "a": "Peki daha önce Bursa’da bulunmuşluğun var mı?",
+      "why": "[[Peki daha önce Bursa’da bulunmuşluğun var mı?]]",
+      "say": "Peki daha önce Bursa’da bulunmuşluğun var mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz.",
+       "Vazgeçmedim aslında, sadece yağmurda yola çıkasım yok.",
+       "Hafta sonu Bursa’ya gidecektik, neden vazgeçtin?",
+       "Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum."
+      ],
+      "a": "Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum.",
+      "why": "[[Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum.]]",
+      "say": "Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hava durumuna baktım, pazar günü güneşli olsa gerek.",
+       "O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz.",
+       "Hafta sonu Bursa’ya gidecektik, neden vazgeçtin?",
+       "Anlaştık, ben biletleri şimdiden alayım da sonra üzülmeyelim."
+      ],
+      "a": "O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz.",
+      "why": "[[O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz.]]",
+      "say": "O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Anlaştık, ben biletleri şimdiden alayım da sonra üzülmeyelim.",
+       "Hava durumuna baktım, pazar günü güneşli olsa gerek.",
+       "Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum.",
+       "Peki daha önce Bursa’da bulunmuşluğun var mı?"
+      ],
+      "a": "Anlaştık, ben biletleri şimdiden alayım da sonra üzülmeyelim.",
+      "why": "[[Anlaştık, ben biletleri şimdiden alayım da sonra üzülmeyelim.]]",
+      "say": "Anlaştık, ben biletleri şimdiden alayım da sonra üzülmeyelim."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki daha önce Bursa’da bulunmuşluğun var mı?",
+       "Hava durumuna baktım, pazar günü güneşli olsa gerek.",
+       "Anlaştık, ben biletleri şimdiden alayım da sonra üzülmeyelim.",
+       "Harika, canım şimdiden o meşhur kestane şekerini istedi."
+      ],
+      "a": "Harika, canım şimdiden o meşhur kestane şekerini istedi.",
+      "why": "[[Harika, canım şimdiden o meşhur kestane şekerini istedi.]]",
+      "say": "Harika, canım şimdiden o meşhur kestane şekerini istedi."
+     },
+     {
+      "t": "mcq",
+      "q": "B nega yo‘lga chiqqisi yo‘q?",
+      "opts": [
+       "puli yo‘qligi uchun",
+       "yomg‘ir uchun",
+       "charchagani uchun",
+       "ishi ko‘pligi uchun"
+      ],
+      "a": "yomg‘ir uchun",
+      "why": "[[sadece yağmurda yola çıkasım yok]]",
+      "say": "Vazgeçmedim aslında, sadece yağmurda yola çıkasım yok."
+     },
+     {
+      "t": "mcq",
+      "q": "A Bursada qachon bo‘lgan?",
+      "opts": [
+       "o‘tgan yili",
+       "hech qachon",
+       "o‘tgan oy",
+       "bolaligida"
+      ],
+      "a": "bolaligida",
+      "why": "[[Çocukken bir kez gitmiştim]]",
+      "say": "Çocukken bir kez gitmiştim ama hiçbir şey hatırlamıyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega erta chiqishadi?",
+      "opts": [
+       "chipta arzonligi uchun",
+       "kechqurun qaytish shart bo‘lgani uchun",
+       "yo‘l tirbandligi uchun",
+       "havo issiqligi uchun"
+      ],
+      "a": "kechqurun qaytish shart bo‘lgani uchun",
+      "why": "[[akşama dönmezsem olmaz]]",
+      "say": "O hâlde pazar sabahı erkenden çıkalım, çünkü akşama dönmezsem olmaz."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "«Qilganlarim va qilgim kelganlari» mavzusida yozing. Ishlating: -mişliğim var, -esim var, -ecektim, -miş olmalı, keşke -seydim, -mek zorundayım.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Hayatımda pek çok şeyi denemişliğim var. Mesela bir kış gecesi çadırda uyumuşluğum, bir yaz da köyde koyun gütmüşlüğüm var. O günleri düşününce ister istemez gülümsüyorum. Yine de içimde yarım kalmış istekler var. Öteden beri denizde uzun bir yolculuğa çıkasım var. Geçen yıl arkadaşlarımla gidecektim, fakat son anda sınavım çıktı. Keşke o sınavı önceden öğrenseydim, belki tarihi değiştirirdim. Arkadaşlarım yolculukta çok eğlenmiş olmalı, çünkü bana yüzlerce fotoğraf gönderdiler. Bu sene de aynı hataya düşmek istemiyorum. Önce derslerimi bitirmek zorundayım, sonra biletimi alacağım. Bazen hiçbir şey yapasım gelmiyor, o zaman eski günlüklerimi okuyorum. Orada yazdığım cümleler bana yeniden güç veriyor. Sanırım insanı genç tutan şey, yaptıklarından çok yapacaklarıdır. Ben de listemin bir gün biteceğini hiç sanmıyorum. Bir satır silerken altına hemen yenisini ekliyorum.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 342,
+  "title": "Uslub qatlamlari: yanıt yoki cevap?",
+  "focus": "Rasmiy, betaraf va so‘zlashuv uslubidagi muqobillarni o‘rnida tanlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Uslub qatlamlari: yanıt yoki cevap?",
+    "min": 12,
+    "explain": "Turkchada bir ma’noga ko‘pincha **ikki so‘z** bor: arabcha-forscha (ko‘pi o‘zbekchada ham bor) va yangi turkcha.\n\n[[cevap]] — [[yanıt]] (javob) · [[hayat]] — [[yaşam]] (hayot) · [[kelime]] — [[sözcük]] (so‘z)\n[[mesele]] — [[sorun]] (masala, muammo) · [[sebep]] — [[neden]] (sabab) · [[tabiat]] — [[doğa]] (tabiat)\n[[hürmet]] — [[saygı]] (hurmat) · [[netice]] — [[sonuç]] (natija) · [[şahıs]] — [[kişi]] (shaxs)\nIkkalasi ham to‘g‘ri, lekin ohangi farq qiladi: birinchisi — an’anaviy, ikkinchisi — zamonaviy matbuot va fan uslubi.\n\n**Uch qatlam:**\nRasmiy: [[Bilgilerinize arz ederim.]] · [[Tarafınıza iletilecektir.]]\nBetaraf: [[Size bilgi vereceğiz.]]\nSo‘zlashuv: [[Haber ederiz, merak etme.]]\n\nRasmiy: [[Teşrif ederseniz memnun oluruz.]] — Tashrif buyursangiz, xursand bo‘lamiz.\nSo‘zlashuv: [[Atla gel!]] — Turib kelaver!\n[[Gelmeniz mümkün mü?]] — Betaraf-xushmuomala.\n\n**Barqaror birikmalarda almashtirib bo‘lmaydi:** [[hayat arkadaşı]] (turmush o‘rtog‘i), [[cevap anahtarı]], [[tabiat kanunu]], [[doğa yürüyüşü]], [[yaşam tarzı]].\n\n**Siz va sen:** [[siz]] — rasmiy va hurmat; tengdoshlar orasida [[siz]] sovuq eshitilishi mumkin. O‘zbekchada ota-onaga «siz», turkchada esa ko‘pincha [[sen]].\n\n⚠️ [[Efendim]] — «Labbay?» (telefonda, eshitmaganda) va «janob»; [[hocam]] — muallimga murojaat, talabalar orasida ham «do‘stim» o‘rnida.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[sözcük]] so‘zining sinonimi:",
+      "opts": [
+       "mesele",
+       "kelime",
+       "netice",
+       "cevap"
+      ],
+      "a": "kelime",
+      "why": "[[kelime]] — [[sözcük]]: so‘z.",
+      "say": "sözcük"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap eng rasmiy?",
+      "opts": [
+       "Belgeleri yarın gönderiyoruz.",
+       "Belgeleri size yollarız.",
+       "Belgeler tarafınıza iletilecektir.",
+       "Belgeleri atarım sana."
+      ],
+      "a": "Belgeler tarafınıza iletilecektir.",
+      "why": "Majhul nisbat, [[tarafınıza]] va -dir — rasmiy uslub belgilari.",
+      "sayA": "tarafınıza"
+     },
+     {
+      "t": "mcq",
+      "q": "Yaqin do‘stga qaysi gap tabiiy?",
+      "opts": [
+       "Katılımınız beklenmektedir.",
+       "Gelmenizi arz ederim.",
+       "Teşrifinizi rica ederim.",
+       "Atla gel, çay koydum!"
+      ],
+      "a": "Atla gel, çay koydum!",
+      "why": "So‘zlashuv uslubi: [[Atla gel!]]",
+      "sayA": "Atla gel!"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yanıt]] so‘zi nimani bildiradi?",
+      "opts": [
+       "javob",
+       "kuyish",
+       "savol",
+       "yon tomon"
+      ],
+      "a": "javob",
+      "why": "[[yanıt]] — [[cevap]]ning yangi turkchasi.",
+      "say": "yanıt"
+     },
+     {
+      "t": "mcq",
+      "q": "«Turmush o‘rtog‘i» turkchada qaysi barqaror birikma?",
+      "opts": [
+       "kişi arkadaşı",
+       "yaşam arkadaşlığı",
+       "doğa arkadaşı",
+       "hayat arkadaşı"
+      ],
+      "a": "hayat arkadaşı",
+      "why": "Barqaror birikma: [[hayat arkadaşı]].",
+      "sayA": "hayat arkadaşı"
+     },
+     {
+      "t": "mcq",
+      "q": "Telefonda gapni eshitmay qolsangiz, xushmuomala qanday so‘raysiz?",
+      "opts": [
+       "Haber?",
+       "Atla?",
+       "Efendim?",
+       "Saygı?"
+      ],
+      "a": "Efendim?",
+      "why": "[[Efendim?]] — Labbay?",
+      "sayA": "Efendim?"
+     },
+     {
+      "t": "gap",
+      "q": "[[netice]]ning yangi turkcha muqobili: ___",
+      "a": "sonuç|sonuc",
+      "why": "[[netice]] — [[sonuç]].",
+      "say": "netice"
+     },
+     {
+      "t": "gap",
+      "q": "[[tabiat]]ning yangi turkcha muqobili: ___",
+      "a": "doğa|doga",
+      "why": "[[tabiat]] — [[doğa]].",
+      "say": "tabiat"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "argo",
+      "pos": "",
+      "uz": "jargon",
+      "ex": "Yazıda argo kullanma. — Yozuvda jargon ishlatma",
+      "pic": "🗯️"
+     },
+     {
+      "w": "yapmacık",
+      "pos": "",
+      "uz": "sun’iy, yasama",
+      "ex": "Gülüşü bana yapmacık geldi. — Kulgisi menga yasama tuyuldi",
+      "pic": "🎭"
+     },
+     {
+      "w": "ağdalı",
+      "pos": "",
+      "uz": "jimjimador, og‘ir (uslub)",
+      "ex": "Ağdalı bir dille yazıyor. — Jimjimador tilda yozadi",
+      "pic": "🪶"
+     },
+     {
+      "w": "duru",
+      "pos": "",
+      "uz": "tiniq, ravon",
+      "ex": "Yazarın duru bir dili var. — Yozuvchining tiniq tili bor",
+      "pic": "💧"
+     },
+     {
+      "w": "teklifsiz",
+      "pos": "",
+      "uz": "takallufsiz",
+      "ex": "Teklifsiz bir dille konuştu. — Takallufsiz tilda gapirdi",
+      "pic": "✉️"
+     },
+     {
+      "w": "senli benli",
+      "pos": "",
+      "uz": "sensirab, yaqin (munosabat)",
+      "ex": "Hemen senli benli oldular. — Darrov sensirashib ketishdi",
+      "pic": "🤝"
+     },
+     {
+      "w": "kalıplaşmış",
+      "pos": "",
+      "uz": "qoliplashgan",
+      "ex": "Kalıplaşmış sözlerden kaçının. — Qoliplashgan so‘zlardan qoching",
+      "pic": "🧊"
+     },
+     {
+      "w": "yerinde",
+      "pos": "",
+      "uz": "o‘rinli",
+      "ex": "Çok yerinde bir soru sordu. — Juda o‘rinli savol berdi",
+      "pic": "👌"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kartoshka",
+       "takallufsiz",
+       "park",
+       "tasniflamoq"
+      ],
+      "a": "takallufsiz",
+      "why": "[[teklifsiz]] — takallufsiz.",
+      "say": "teklifsiz"
+     },
+     {
+      "t": "mcq",
+      "q": "[[senli benli]] — ma’nosi?",
+      "opts": [
+       "ism",
+       "yer osti suv ombori, sardoba",
+       "momaqaldiroq",
+       "sensirab, yaqin (munosabat)"
+      ],
+      "a": "sensirab, yaqin (munosabat)",
+      "why": "[[Hemen senli benli oldular.]] — Darrov sensirashib ketishdi.",
+      "say": "senli benli"
+     },
+     {
+      "t": "mcq",
+      "q": "[[argo]] — ma’nosi?",
+      "opts": [
+       "nisbatan",
+       "lo‘nda, mazmunli",
+       "tor",
+       "jargon"
+      ],
+      "a": "jargon",
+      "why": "[[Yazıda argo kullanma.]] — Yozuvda jargon ishlatma.",
+      "say": "argo"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ağdalı]] — ma’nosi?",
+      "opts": [
+       "jimjimador, og‘ir (uslub)",
+       "tarixchi",
+       "hozir",
+       "dushanba"
+      ],
+      "a": "jimjimador, og‘ir (uslub)",
+      "why": "[[Ağdalı bir dille yazıyor.]] — Jimjimador tilda yozadi.",
+      "say": "ağdalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«jimjimador, og‘ir (uslub)» turkchada qaysi?",
+      "opts": [
+       "yer almak",
+       "ağdalı",
+       "el feneri",
+       "aldanmak"
+      ],
+      "a": "ağdalı",
+      "why": "[[Ağdalı bir dille yazıyor.]] — Jimjimador tilda yozadi.",
+      "sayA": "ağdalı"
+     },
+     {
+      "t": "mcq",
+      "q": "«tiniq, ravon» turkchada qaysi?",
+      "opts": [
+       "hazırlamak",
+       "hayal",
+       "cayma hakkı",
+       "duru"
+      ],
+      "a": "duru",
+      "why": "[[Yazarın duru bir dili var.]] — Yozuvchining tiniq tili bor.",
+      "sayA": "duru"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kalıplaşmış]] — ma’nosi?",
+      "opts": [
+       "mushak",
+       "uya, in",
+       "qoliplashgan",
+       "hayratlanarli, kuchli ta’sirli"
+      ],
+      "a": "qoliplashgan",
+      "why": "[[Kalıplaşmış sözlerden kaçının.]] — Qoliplashgan so‘zlardan qoching.",
+      "say": "kalıplaşmış"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘rinli» turkchada qaysi?",
+      "opts": [
+       "fedakâr",
+       "yerinde",
+       "konuşmak",
+       "savurganlık"
+      ],
+      "a": "yerinde",
+      "why": "[[Çok yerinde bir soru sordu.]] — Juda o‘rinli savol berdi.",
+      "sayA": "yerinde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yerinde]] — ma’nosi?",
+      "opts": [
+       "motivatsiya, ichki turtki",
+       "chag‘alay",
+       "aralashtirmoq, qorishtirmoq",
+       "o‘rinli"
+      ],
+      "a": "o‘rinli",
+      "why": "[[Çok yerinde bir soru sordu.]] — Juda o‘rinli savol berdi.",
+      "say": "yerinde"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "taslim bo‘lmoq",
+       "aniq bo‘lmoq, qat’iylashmoq",
+       "tejamkor",
+       "jimjimador, og‘ir (uslub)"
+      ],
+      "a": "jimjimador, og‘ir (uslub)",
+      "why": "[[ağdalı]] — jimjimador, og‘ir (uslub).",
+      "say": "ağdalı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qoliplashgan",
+       "yolg‘iz",
+       "emas",
+       "xafa"
+      ],
+      "a": "qoliplashgan",
+      "why": "[[kalıplaşmış]] — qoliplashgan.",
+      "say": "kalıplaşmış"
+     },
+     {
+      "t": "mcq",
+      "q": "«jargon» turkchada qaysi?",
+      "opts": [
+       "aslan",
+       "metre",
+       "argo",
+       "dolaylı anlatım"
+      ],
+      "a": "argo",
+      "why": "[[Yazıda argo kullanma.]] — Yozuvda jargon ishlatma.",
+      "sayA": "argo"
+     },
+     {
+      "t": "mcq",
+      "q": "«sensirab, yaqin (munosabat)» turkchada qaysi?",
+      "opts": [
+       "nüfus müdürlüğü",
+       "göz kulak olmak",
+       "senli benli",
+       "kayak"
+      ],
+      "a": "senli benli",
+      "why": "[[Hemen senli benli oldular.]] — Darrov sensirashib ketishdi.",
+      "sayA": "senli benli"
+     },
+     {
+      "t": "mcq",
+      "q": "«qoliplashgan» turkchada qaysi?",
+      "opts": [
+       "laboratuvar",
+       "kalıplaşmış",
+       "okumak",
+       "dönmek"
+      ],
+      "a": "kalıplaşmış",
+      "why": "[[Kalıplaşmış sözlerden kaçının.]] — Qoliplashgan so‘zlardan qoching.",
+      "sayA": "kalıplaşmış"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jargon",
+       "kvota, o‘rinlar soni",
+       "oltmish",
+       "havo sifati"
+      ],
+      "a": "jargon",
+      "why": "[[argo]] — jargon.",
+      "say": "argo"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yapmacık]] — ma’nosi?",
+      "opts": [
+       "sahna",
+       "sun’iy, yasama",
+       "qazilma yoqilg‘i",
+       "meros"
+      ],
+      "a": "sun’iy, yasama",
+      "why": "[[Gülüşü bana yapmacık geldi.]] — Kulgisi menga yasama tuyuldi.",
+      "say": "yapmacık"
+     },
+     {
+      "t": "mcq",
+      "q": "«takallufsiz» turkchada qaysi?",
+      "opts": [
+       "çiftlik",
+       "sözleşmek",
+       "sorgulamak",
+       "teklifsiz"
+      ],
+      "a": "teklifsiz",
+      "why": "[[Teklifsiz bir dille konuştu.]] — Takallufsiz tilda gapirdi.",
+      "sayA": "teklifsiz"
+     },
+     {
+      "t": "mcq",
+      "q": "[[duru]] — ma’nosi?",
+      "opts": [
+       "amaliyot (stajirovka)",
+       "tiniq, ravon",
+       "nazariya",
+       "sarimsoq"
+      ],
+      "a": "tiniq, ravon",
+      "why": "[[Yazarın duru bir dili var.]] — Yozuvchining tiniq tili bor.",
+      "say": "duru"
+     },
+     {
+      "t": "mcq",
+      "q": "[[teklifsiz]] — ma’nosi?",
+      "opts": [
+       "takallufsiz",
+       "qaytish",
+       "shox (hayvonda)",
+       "kimyo"
+      ],
+      "a": "takallufsiz",
+      "why": "[[Teklifsiz bir dille konuştu.]] — Takallufsiz tilda gapirdi.",
+      "say": "teklifsiz"
+     },
+     {
+      "t": "mcq",
+      "q": "«sun’iy, yasama» turkchada qaysi?",
+      "opts": [
+       "yapmacık",
+       "sıkışmak",
+       "gizemli",
+       "dağ"
+      ],
+      "a": "yapmacık",
+      "why": "[[Gülüşü bana yapmacık geldi.]] — Kulgisi menga yasama tuyuldi.",
+      "sayA": "yapmacık"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Dil, gardırop gibidir: Düğüne eşofmanla gitmezsiniz, parkta da smokin giymezsiniz. Bir toplumda yaşayan her kişi, farkında olmadan günde birkaç kez dil değiştirir. Sabah evde annesine «Ekmek kalmış mı?» diyen genç, yarım saat sonra iş yerinde «Raporun son hâlini tarafınıza ilettim» yazar; akşam ise arkadaşına «Atla gel!» diye mesaj atar. Üç cümle, üç kıyafet.\nTürkçede bu çeşitlilik bir kat daha zengindir, çünkü pek çok kavramın iki adı vardır. «Yaşam» ile «hayat», «yanıt» ile «cevap», «doğa» ile «tabiat» aynı odada yan yana oturan akrabalara benzer. Kimi yazar yeni sözcükleri, kimi yazar eskilerini tercih eder; çoğu ise ikisini birlikte kullanır. Önemli olan hangisini seçtiğiniz değil, metin boyunca tutarlı olmanızdır.\nYabancı öğrencilerin sık yaptığı bir hata, kitapta öğrendikleri ağdalı kalıpları gündelik sohbete taşımaktır. Komşusuna «Sizi çay içmeye davet etmekten onur duyarım» diyen bir öğrenci kaba değildir elbette, ama biraz yapmacık görünür. Tersi daha tehlikelidir: Resmî bir dilekçede senli benli bir dil kullanmak ciddiyetsizlik sayılır.\nPeki doğru tonu nasıl bulacağız? Dinleyerek. Kime, nerede, niçin konuştuğunuzu bir an düşünün; uygun kelime çoğu zaman kendiliğinden gelir.\nBir de şunu unutmayın: Üslup yalnızca kelime seçimi değildir. Cümlenin uzunluğu, hitap biçimi, hatta susulan yerler bile üsluba dâhildir. İyi bir konuşmacı, karşısındakinin yüzüne bakarak cümlesini kısaltır ya da yumuşatır. Duru bir dil, her ortamda giyilebilecek sade bir ceket gibidir: Ne düğünde ayıplanır ne de parkta.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Muallif tilni nimaga o‘xshatadi?",
+      "opts": [
+       "to‘yga",
+       "kiyim shkafiga",
+       "parkka",
+       "oilaga"
+      ],
+      "a": "kiyim shkafiga",
+      "why": "[[Dil, gardırop gibidir]]",
+      "sayA": "Dil, gardırop gibidir"
+     },
+     {
+      "t": "mcq",
+      "q": "Ikki xil so‘zni tanlashda eng muhimi nima?",
+      "opts": [
+       "ikkalasidan qochish",
+       "faqat yangisini ishlatish",
+       "matn davomida izchil bo‘lish",
+       "faqat eskisini ishlatish"
+      ],
+      "a": "matn davomida izchil bo‘lish",
+      "why": "[[metin boyunca tutarlı olmanızdır]]",
+      "sayA": "metin boyunca tutarlı olmanızdır"
+     },
+     {
+      "t": "mcq",
+      "q": "Chet ellik talabalarning tez-tez qiladigan xatosi qaysi?",
+      "opts": [
+       "sinonimlarni bilmaslik",
+       "juda kam gapirish",
+       "jargon ishlatish",
+       "jimjimador qoliplarni kundalik suhbatga olib kirish"
+      ],
+      "a": "jimjimador qoliplarni kundalik suhbatga olib kirish",
+      "why": "[[ağdalı kalıpları gündelik sohbete taşımaktır]]",
+      "sayA": "ağdalı kalıpları gündelik sohbete taşımaktır"
+     },
+     {
+      "t": "mcq",
+      "q": "Rasmiy arizada sensirab yozish qanday baholanadi?",
+      "opts": [
+       "yangilik",
+       "qo‘pollik emas",
+       "samimiylik",
+       "jiddiy emaslik"
+      ],
+      "a": "jiddiy emaslik",
+      "why": "[[senli benli bir dil kullanmak ciddiyetsizlik sayılır]]",
+      "sayA": "senli benli bir dil kullanmak ciddiyetsizlik sayılır"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Xat uslubi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?\nB: Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar.\nA: Peki sonunda kendine iyi bak diyebilir miyim?\nB: Onu arkadaşına söyle, burada saygılarımla demen daha yerinde olur.\nA: Bir de yanıt mı yazayım, yoksa cevap mı?\nB: İkisi de doğru, yeter ki metnin sonuna kadar aynısını kullan.\nA: Cümlelerim biraz ağdalı olmuş, isterseniz kısaltayım.\nB: Evet, duru bir dil her zaman daha güçlü bir izlenim bırakır.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki sonunda kendine iyi bak diyebilir miyim?",
+       "Onu arkadaşına söyle, burada saygılarımla demen daha yerinde olur.",
+       "Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?",
+       "Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar."
+      ],
+      "a": "Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?",
+      "why": "[[Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?]]",
+      "say": "Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki sonunda kendine iyi bak diyebilir miyim?",
+       "Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar.",
+       "Cümlelerim biraz ağdalı olmuş, isterseniz kısaltayım.",
+       "İkisi de doğru, yeter ki metnin sonuna kadar aynısını kullan."
+      ],
+      "a": "Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar.",
+      "why": "[[Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar.]]",
+      "say": "Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bir de yanıt mı yazayım, yoksa cevap mı?",
+       "Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar.",
+       "Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?",
+       "Peki sonunda kendine iyi bak diyebilir miyim?"
+      ],
+      "a": "Peki sonunda kendine iyi bak diyebilir miyim?",
+      "why": "[[Peki sonunda kendine iyi bak diyebilir miyim?]]",
+      "say": "Peki sonunda kendine iyi bak diyebilir miyim?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki sonunda kendine iyi bak diyebilir miyim?",
+       "Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?",
+       "Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar.",
+       "Onu arkadaşına söyle, burada saygılarımla demen daha yerinde olur."
+      ],
+      "a": "Onu arkadaşına söyle, burada saygılarımla demen daha yerinde olur.",
+      "why": "[[Onu arkadaşına söyle, burada saygılarımla demen daha yerinde olur.]]",
+      "say": "Onu arkadaşına söyle, burada saygılarımla demen daha yerinde olur."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bir de yanıt mı yazayım, yoksa cevap mı?",
+       "Cümlelerim biraz ağdalı olmuş, isterseniz kısaltayım.",
+       "Evet, duru bir dil her zaman daha güçlü bir izlenim bırakır.",
+       "Onu arkadaşına söyle, burada saygılarımla demen daha yerinde olur."
+      ],
+      "a": "Bir de yanıt mı yazayım, yoksa cevap mı?",
+      "why": "[[Bir de yanıt mı yazayım, yoksa cevap mı?]]",
+      "say": "Bir de yanıt mı yazayım, yoksa cevap mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?",
+       "İkisi de doğru, yeter ki metnin sonuna kadar aynısını kullan.",
+       "Cümlelerim biraz ağdalı olmuş, isterseniz kısaltayım.",
+       "Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar."
+      ],
+      "a": "İkisi de doğru, yeter ki metnin sonuna kadar aynısını kullan.",
+      "why": "[[İkisi de doğru, yeter ki metnin sonuna kadar aynısını kullan.]]",
+      "say": "İkisi de doğru, yeter ki metnin sonuna kadar aynısını kullan."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Cümlelerim biraz ağdalı olmuş, isterseniz kısaltayım.",
+       "Peki sonunda kendine iyi bak diyebilir miyim?",
+       "Evet, duru bir dil her zaman daha güçlü bir izlenim bırakır.",
+       "Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?"
+      ],
+      "a": "Cümlelerim biraz ağdalı olmuş, isterseniz kısaltayım.",
+      "why": "[[Cümlelerim biraz ağdalı olmuş, isterseniz kısaltayım.]]",
+      "say": "Cümlelerim biraz ağdalı olmuş, isterseniz kısaltayım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öğretmenim, dilekçemin girişine merhaba canım diye yazsam olur mu?",
+       "Cümlelerim biraz ağdalı olmuş, isterseniz kısaltayım.",
+       "Onu arkadaşına söyle, burada saygılarımla demen daha yerinde olur.",
+       "Evet, duru bir dil her zaman daha güçlü bir izlenim bırakır."
+      ],
+      "a": "Evet, duru bir dil her zaman daha güçlü bir izlenim bırakır.",
+      "why": "[[Evet, duru bir dil her zaman daha güçlü bir izlenim bırakır.]]",
+      "say": "Evet, duru bir dil her zaman daha güçlü bir izlenim bırakır."
+     },
+     {
+      "t": "mcq",
+      "q": "Rasmiy yozuvda murojaat qanday boshlanadi?",
+      "opts": [
+       "ism bilan",
+       "sayın so‘zi bilan",
+       "canım bilan",
+       "merhaba bilan"
+      ],
+      "a": "sayın so‘zi bilan",
+      "why": "[[resmî bir yazıda hitap sayın sözcüğüyle başlar]]",
+      "say": "Olmaz Can, resmî bir yazıda hitap sayın sözcüğüyle başlar."
+     },
+     {
+      "t": "mcq",
+      "q": "Xat oxirida nima deyish o‘rinli?",
+      "opts": [
+       "görüşürüz",
+       "saygılarımla",
+       "kendine iyi bak",
+       "öptüm"
+      ],
+      "a": "saygılarımla",
+      "why": "[[burada saygılarımla demen daha yerinde olur]]",
+      "say": "Onu arkadaşına söyle, burada saygılarımla demen daha yerinde olur."
+     },
+     {
+      "t": "mcq",
+      "q": "Qanday til kuchli taassurot qoldiradi?",
+      "opts": [
+       "jimjimador til",
+       "so‘zlashuv tili",
+       "eski til",
+       "tiniq, ravon til"
+      ],
+      "a": "tiniq, ravon til",
+      "why": "[[duru bir dil her zaman daha güçlü bir izlenim bırakır]]",
+      "say": "Evet, duru bir dil her zaman daha güçlü bir izlenim bırakır."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bir xabarni (masalan, uchrashuv kechiktirilgani) uch uslubda yozing: rasmiy xat, hamkasbga betaraf xabar, do‘stga so‘zlashuv. So‘ngra farqini 3–4 gapda izohlang.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Sayın Murat Bey, 12 Mayıs tarihinde yapılması planlanan toplantının teknik nedenlerle bir hafta ertelendiğini bilgilerinize sunarım. Yeni tarih ve saat en kısa sürede tarafınıza iletilecektir. Anlayışınız için teşekkür eder, saygılar sunarım. Merhaba Selin Hanım, yarınki toplantı haftaya kaldı. Salonda bir arıza varmış, tamir etmeye çalışıyorlar. Yeni saati öğrenir öğrenmez size yazarım. İyi çalışmalar. Emre, duydun mu, toplantı iptal! Haftaya yapacaklarmış. Yarın boşuz yani, atla gel de bir çay içelim. Görüldüğü gibi üç metin de aynı haberi veriyor. Fakat birincisinde edilgen çatı, tarih ve kalıplaşmış saygı ifadeleri var. İkincisi daha kısa ve samimi, ama yine de ölçülü. Üçüncüsü ise senli benli, devrik ve canlı. Bence iyi bir yazar, kime yazdığını bir an bile unutmaz. Yazmaya başlamadan önce okurun yüzünü gözünün önüne getirir ve sözlerini ona göre seçer.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 343,
+  "title": "49-hafta takrori: qiyosiy uslub",
+  "focus": "Aldamchi so‘zlar, boshqaruv, zamon va uslub farqlarini jamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 49-hafta takrori: qiyosiy uslub",
+    "min": 12,
+    "explain": "**Fe’llar:** [[düşmek]] — yiqilmoq ([[inmek]] — tushmoq), [[şaşırmak]] — hayron bo‘lmoq, [[kızmak]] — jahli chiqmoq, [[üzülmek]] — xafa bo‘lmoq ([[kopmak]] — uzilmoq), [[yutmak]] — og‘izdan ([[kazanmak]] — o‘yinda)\n\n**Ot va sifatlar:** [[misafir]] — mehmon, [[pul]] — marka, [[kolay]] — oson ([[elverişli]] — qulay), [[yavaş]] — sekin ([[uysal]] — yuvosh), [[yaman]] — zo‘r, [[tasarruf]] — tejash, [[marifet]] — mahorat\n\n**Ravish va bog‘lovchilar:** [[fakat]] — ammo ([[sadece]] — faqat), [[mutlaka]] — albatta ([[kesinlikle]] — mutlaqo), [[meğer]] — bilsam-ki, [[nihayet]] — axiyri ([[son derece]] — nihoyatda), [[bilakis]] — aksincha, [[ancak]] — ammo / faqat / zo‘rg‘a\n\n**Boshqaruv:** [[birine kızmak]], [[birine küsmek]], [[birini aramak]], [[bir şeyden hoşlanmak]], [[biriyle evlenmek]], [[bir şeye pişman olmak]], [[bir şeyden sorumlu olmak]], [[birine bir şeyi sormak]]\n\n**Zamon va mayl:** [[okumuşluğum var]] — o‘qiganman; [[okuyacaktım]] — o‘qimoqchi edim; [[okuyasım var]] — o‘qigim kelyapti; [[okumuş olmalı]] — o‘qigan bo‘lsa kerak; [[okumazsam olmaz]] — o‘qimasam bo‘lmaydi\n\n**Uslub:** [[cevap]] — [[yanıt]], [[hayat]] — [[yaşam]], [[netice]] — [[sonuç]], [[tabiat]] — [[doğa]]; rasmiy [[tarafınıza iletilecektir]], so‘zlashuv [[haber ederiz]]\n\n⚠️ Eng oltin qoida: so‘zni emas, **birikmani** yodlang: [[yardım etmek]] emas, [[birine yardım etmek]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Faqat seni yoqtiraman»:",
+      "opts": [
+       "Fakat seni hoşlanıyorum.",
+       "Fakat senden hoşlanıyorum.",
+       "Sadece seni hoşlanıyorum.",
+       "Sadece senden hoşlanıyorum."
+      ],
+      "a": "Sadece senden hoşlanıyorum.",
+      "why": "«faqat» — [[sadece]], [[hoşlanmak]] — **-den**.",
+      "sayA": "sadece"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Çocuk attan düştü ama ağlamadı.]] — ma’nosi?",
+      "opts": [
+       "Bola otdan yiqildi, ammo yig‘lamadi.",
+       "Bola otni ko‘rdi, ammo yig‘lamadi.",
+       "Bola otga mindi, ammo yig‘lamadi.",
+       "Bola otdan tushdi, ammo yig‘lamadi."
+      ],
+      "a": "Bola otdan yiqildi, ammo yig‘lamadi.",
+      "why": "[[düşmek]] — yiqilmoq.",
+      "say": "Çocuk attan düştü ama ağlamadı."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Seni ___ ama telefonum kapandı.]] (qo‘ng‘iroq qilmoqchi edim)",
+      "opts": [
+       "ararım",
+       "aramalıyım",
+       "aramışım",
+       "arayacaktım"
+      ],
+      "a": "arayacaktım",
+      "why": "Amalga oshmagan niyat — **-ecekti**.",
+      "sayA": "Seni arayacaktım ama telefonum kapandı."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap rasmiy uslubda?",
+      "opts": [
+       "Sonuçları haber ederiz.",
+       "Sonuçlar tarafınıza iletilecektir.",
+       "Sonuçlara bak bakalım.",
+       "Sonuçlar belli, atla gel."
+      ],
+      "a": "Sonuçlar tarafınıza iletilecektir.",
+      "why": "[[Sonuçlar tarafınıza iletilecektir.]]",
+      "sayA": "Sonuçlar tarafınıza iletilecektir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ kapı açıkmış, biz boşuna beklemişiz!]] (Bilsam-ki)",
+      "opts": [
+       "Nihayet",
+       "Mutlaka",
+       "Meğer",
+       "Sadece"
+      ],
+      "a": "Meğer",
+      "why": "[[meğer]] … **-miş**.",
+      "sayA": "Meğer kapı açıkmış, biz boşuna beklemişiz!"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda xato bor?",
+      "opts": [
+       "Ali, Zeynep’e güveniyor.",
+       "Ali, Zeynep’e evlendi.",
+       "Ali, Zeynep’ten özür diledi.",
+       "Ali, Zeynep’i aradı."
+      ],
+      "a": "Ali, Zeynep’e evlendi.",
+      "why": "To‘g‘risi: [[Ali, Zeynep’le evlendi.]]",
+      "sayA": "Ali, Zeynep’le evlendi."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu yöntem son derece elverişli.]] — ma’nosi?",
+      "opts": [
+       "Bu usul axiyri oson.",
+       "Bu usul biroz noqulay.",
+       "Bu usul nihoyatda qulay.",
+       "Bu usul eng oxirgi."
+      ],
+      "a": "Bu usul nihoyatda qulay.",
+      "why": "[[son derece]] — nihoyatda, [[elverişli]] — qulay.",
+      "say": "Bu yöntem son derece elverişli."
+     },
+     {
+      "t": "gap",
+      "q": "«Muzqaymoq yegim kelyapti» (yemek): Dondurma ___ var.",
+      "a": "yiyesim",
+      "why": "ye + y + esi + m, unli torayadi: [[yiyesim]].",
+      "sayA": "yiyesim"
+     },
+     {
+      "t": "gap",
+      "q": "«O‘qituvchidan so‘radim»: ___ sordum.",
+      "a": "öğretmene|ogretmene",
+      "why": "[[Öğretmene sordum.]]",
+      "sayA": "Öğretmene sordum."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "senli benli",
+      "pos": "",
+      "uz": "sensirab, yaqin (munosabat)",
+      "ex": "Hemen senli benli oldular. — Darrov sensirashib ketishdi",
+      "pic": "🤝"
+     },
+     {
+      "w": "gitgide",
+      "pos": "",
+      "uz": "borgan sari",
+      "ex": "Hava gitgide soğuyor. — Havo borgan sari sovuyapti",
+      "pic": "📉"
+     },
+     {
+      "w": "argo",
+      "pos": "",
+      "uz": "jargon",
+      "ex": "Yazıda argo kullanma. — Yozuvda jargon ishlatma",
+      "pic": "🗯️"
+     },
+     {
+      "w": "tasarlamak",
+      "pos": "",
+      "uz": "rejalashtirmoq",
+      "ex": "Yeni bir yolculuk tasarlıyor. — Yangi sayohatni rejalashtiryapti",
+      "pic": "🧩"
+     },
+     {
+      "w": "titizlik",
+      "pos": "",
+      "uz": "sinchkovlik, puxtalik",
+      "ex": "Çeviri büyük titizlik ister. — Tarjima katta sinchkovlik talab qiladi",
+      "pic": "🔍"
+     },
+     {
+      "w": "yaman",
+      "pos": "",
+      "uz": "zo‘r, ustamon",
+      "ex": "Kızın yaman bir zekâsı var. — Qizning zo‘r aqli bor",
+      "pic": "😎"
+     },
+     {
+      "w": "teklifsiz",
+      "pos": "",
+      "uz": "takallufsiz",
+      "ex": "Teklifsiz bir dille konuştu. — Takallufsiz tilda gapirdi",
+      "pic": "✉️"
+     },
+     {
+      "w": "eşdeğer",
+      "pos": "",
+      "uz": "teng qiymatli, muqobil",
+      "ex": "Bu kelimenin eşdeğeri yok. — Bu so‘zning muqobili yo‘q",
+      "pic": "⚖️"
+     },
+     {
+      "w": "kışla",
+      "pos": "",
+      "uz": "kazarma",
+      "ex": "Eski kışla müze oldu. — Eski kazarma muzey bo‘ldi",
+      "pic": "🏰"
+     },
+     {
+      "w": "esasen",
+      "pos": "",
+      "uz": "aslida, mohiyatan",
+      "ex": "Esasen bu konu yeni değil. — Aslida bu mavzu yangi emas",
+      "pic": "🧱"
+     },
+     {
+      "w": "kanıksamak",
+      "pos": "",
+      "uz": "ko‘nikib ketmoq",
+      "ex": "Gürültüyü artık kanıksadık. — Shovqinga endi ko‘nikib ketdik",
+      "pic": "🔊"
+     },
+     {
+      "w": "yerinde",
+      "pos": "",
+      "uz": "o‘rinli",
+      "ex": "Çok yerinde bir soru sordu. — Juda o‘rinli savol berdi",
+      "pic": "👌"
+     },
+     {
+      "w": "şüphesiz",
+      "pos": "",
+      "uz": "shubhasiz",
+      "ex": "Bu şüphesiz en iyi yol. — Bu shubhasiz eng yaxshi yo‘l",
+      "pic": "✅"
+     },
+     {
+      "w": "imrenmek",
+      "pos": "",
+      "uz": "havasi kelmoq",
+      "ex": "Senin sabrına imreniyorum. — Sening sabringga havasim keladi",
+      "pic": "😍"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«o‘rinli» turkchada qaysi?",
+      "opts": [
+       "rüzgâr türbini",
+       "sımsıkı",
+       "yerinde",
+       "zil"
+      ],
+      "a": "yerinde",
+      "why": "[[Çok yerinde bir soru sordu.]] — Juda o‘rinli savol berdi.",
+      "sayA": "yerinde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[esasen]] — ma’nosi?",
+      "opts": [
+       "turk",
+       "chamadon",
+       "aslida, mohiyatan",
+       "bino"
+      ],
+      "a": "aslida, mohiyatan",
+      "why": "[[Esasen bu konu yeni değil.]] — Aslida bu mavzu yangi emas.",
+      "say": "esasen"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tasarlamak]] — ma’nosi?",
+      "opts": [
+       "ishonchi komil",
+       "kino, kinoteatr",
+       "rejalashtirmoq",
+       "qo‘l siqishmoq"
+      ],
+      "a": "rejalashtirmoq",
+      "why": "[[Yeni bir yolculuk tasarlıyor.]] — Yangi sayohatni rejalashtiryapti.",
+      "say": "tasarlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kışla]] — ma’nosi?",
+      "opts": [
+       "poyezd",
+       "kazarma",
+       "astronom",
+       "ish"
+      ],
+      "a": "kazarma",
+      "why": "[[Eski kışla müze oldu.]] — Eski kazarma muzey bo‘ldi.",
+      "say": "kışla"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘nikib ketmoq» turkchada qaysi?",
+      "opts": [
+       "yumurta",
+       "kanıtlamak",
+       "ısınmak",
+       "kanıksamak"
+      ],
+      "a": "kanıksamak",
+      "why": "[[Gürültüyü artık kanıksadık.]] — Shovqinga endi ko‘nikib ketdik.",
+      "sayA": "kanıksamak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kanıksamak]] — ma’nosi?",
+      "opts": [
+       "ko‘nikib ketmoq",
+       "kimning, kimniki",
+       "qazilma yoqilg‘i",
+       "manba"
+      ],
+      "a": "ko‘nikib ketmoq",
+      "why": "[[Gürültüyü artık kanıksadık.]] — Shovqinga endi ko‘nikib ketdik.",
+      "say": "kanıksamak"
+     },
+     {
+      "t": "mcq",
+      "q": "«sinchkovlik, puxtalik» turkchada qaysi?",
+      "opts": [
+       "titizlik",
+       "etken",
+       "zehirli",
+       "üstü kapalı"
+      ],
+      "a": "titizlik",
+      "why": "[[Çeviri büyük titizlik ister.]] — Tarjima katta sinchkovlik talab qiladi.",
+      "sayA": "titizlik"
+     },
+     {
+      "t": "mcq",
+      "q": "[[imrenmek]] — ma’nosi?",
+      "opts": [
+       "e’lon (ish, sotuv)",
+       "havasi kelmoq",
+       "uy egasi",
+       "askar, harbiy"
+      ],
+      "a": "havasi kelmoq",
+      "why": "[[Senin sabrına imreniyorum.]] — Sening sabringga havasim keladi.",
+      "say": "imrenmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[titizlik]] — ma’nosi?",
+      "opts": [
+       "jurnal",
+       "grammatika",
+       "sinchkovlik, puxtalik",
+       "shogird"
+      ],
+      "a": "sinchkovlik, puxtalik",
+      "why": "[[Çeviri büyük titizlik ister.]] — Tarjima katta sinchkovlik talab qiladi.",
+      "say": "titizlik"
+     },
+     {
+      "t": "mcq",
+      "q": "«borgan sari» turkchada qaysi?",
+      "opts": [
+       "şarkı",
+       "kiracı",
+       "tansiyon",
+       "gitgide"
+      ],
+      "a": "gitgide",
+      "why": "[[Hava gitgide soğuyor.]] — Havo borgan sari sovuyapti.",
+      "sayA": "gitgide"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "zo‘r, ustamon",
+       "dardini to‘kib solmoq",
+       "g‘ayratli, tirishqoq",
+       "yashirinmoq, bekinmoq"
+      ],
+      "a": "zo‘r, ustamon",
+      "why": "[[yaman]] — zo‘r, ustamon.",
+      "say": "yaman"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yerinde]] — ma’nosi?",
+      "opts": [
+       "o‘rinli",
+       "nuqson, kamchilik",
+       "topishmoq",
+       "tana tili"
+      ],
+      "a": "o‘rinli",
+      "why": "[[Çok yerinde bir soru sordu.]] — Juda o‘rinli savol berdi.",
+      "say": "yerinde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[şüphesiz]] — ma’nosi?",
+      "opts": [
+       "shubhasiz",
+       "tanlanma (tadqiqot guruhi)",
+       "ertalab",
+       "qaror qilmoq"
+      ],
+      "a": "shubhasiz",
+      "why": "[[Bu şüphesiz en iyi yol.]] — Bu shubhasiz eng yaxshi yo‘l.",
+      "say": "şüphesiz"
+     },
+     {
+      "t": "mcq",
+      "q": "«rejalashtirmoq» turkchada qaysi?",
+      "opts": [
+       "tasarlamak",
+       "silkinmek",
+       "macera",
+       "kedi"
+      ],
+      "a": "tasarlamak",
+      "why": "[[Yeni bir yolculuk tasarlıyor.]] — Yangi sayohatni rejalashtiryapti.",
+      "sayA": "tasarlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "«aslida, mohiyatan» turkchada qaysi?",
+      "opts": [
+       "esasen",
+       "köfte",
+       "kurtarmak",
+       "unutkan"
+      ],
+      "a": "esasen",
+      "why": "[[Esasen bu konu yeni değil.]] — Aslida bu mavzu yangi emas.",
+      "sayA": "esasen"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "elchi",
+       "yon bermoq",
+       "bir-biriga yordam bermoq",
+       "aslida, mohiyatan"
+      ],
+      "a": "aslida, mohiyatan",
+      "why": "[[esasen]] — aslida, mohiyatan.",
+      "say": "esasen"
+     },
+     {
+      "t": "mcq",
+      "q": "[[argo]] — ma’nosi?",
+      "opts": [
+       "sezdirmoq, shama qilmoq",
+       "jargon",
+       "tez",
+       "harakatlanmoq"
+      ],
+      "a": "jargon",
+      "why": "[[Yazıda argo kullanma.]] — Yozuvda jargon ishlatma.",
+      "say": "argo"
+     },
+     {
+      "t": "mcq",
+      "q": "[[eşdeğer]] — ma’nosi?",
+      "opts": [
+       "magistratura",
+       "botmoq, cho‘kmoq",
+       "teng qiymatli, muqobil",
+       "ta’mirlamoq, tuzatmoq"
+      ],
+      "a": "teng qiymatli, muqobil",
+      "why": "[[Bu kelimenin eşdeğeri yok.]] — Bu so‘zning muqobili yo‘q.",
+      "say": "eşdeğer"
+     },
+     {
+      "t": "mcq",
+      "q": "«sensirab, yaqin (munosabat)» turkchada qaysi?",
+      "opts": [
+       "zannetmek",
+       "atlayış",
+       "vize",
+       "senli benli"
+      ],
+      "a": "senli benli",
+      "why": "[[Hemen senli benli oldular.]] — Darrov sensirashib ketishdi.",
+      "sayA": "senli benli"
+     },
+     {
+      "t": "mcq",
+      "q": "[[teklifsiz]] — ma’nosi?",
+      "opts": [
+       "ish vaqti",
+       "unutilmas",
+       "nashriyot",
+       "takallufsiz"
+      ],
+      "a": "takallufsiz",
+      "why": "[[Teklifsiz bir dille konuştu.]] — Takallufsiz tilda gapirdi.",
+      "say": "teklifsiz"
+     },
+     {
+      "t": "mcq",
+      "q": "«teng qiymatli, muqobil» turkchada qaysi?",
+      "opts": [
+       "eşdeğer",
+       "bilim insanı",
+       "kim",
+       "sonra"
+      ],
+      "a": "eşdeğer",
+      "why": "[[Bu kelimenin eşdeğeri yok.]] — Bu so‘zning muqobili yo‘q.",
+      "sayA": "eşdeğer"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yaman]] — ma’nosi?",
+      "opts": [
+       "zo‘r, ustamon",
+       "kazarma",
+       "tuval, polotno",
+       "tasdiqlamoq, tekshirib tasdiqlamoq"
+      ],
+      "a": "zo‘r, ustamon",
+      "why": "[[Kızın yaman bir zekâsı var.]] — Qizning zo‘r aqli bor.",
+      "say": "yaman"
+     },
+     {
+      "t": "mcq",
+      "q": "«takallufsiz» turkchada qaysi?",
+      "opts": [
+       "kasa",
+       "imrenmek",
+       "kamuoyu",
+       "teklifsiz"
+      ],
+      "a": "teklifsiz",
+      "why": "[[Teklifsiz bir dille konuştu.]] — Takallufsiz tilda gapirdi.",
+      "sayA": "teklifsiz"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sinchkovlik, puxtalik",
+       "asalari uyasi",
+       "erta",
+       "yarim final"
+      ],
+      "a": "sinchkovlik, puxtalik",
+      "why": "[[titizlik]] — sinchkovlik, puxtalik.",
+      "say": "titizlik"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "daryo",
+       "o‘rinli",
+       "arg‘imchoq",
+       "sir"
+      ],
+      "a": "o‘rinli",
+      "why": "[[yerinde]] — o‘rinli.",
+      "say": "yerinde"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gitgide]] — ma’nosi?",
+      "opts": [
+       "borgan sari",
+       "hali, haligacha",
+       "tajriba",
+       "arxeologik qazish"
+      ],
+      "a": "borgan sari",
+      "why": "[[Hava gitgide soğuyor.]] — Havo borgan sari sovuyapti.",
+      "say": "gitgide"
+     },
+     {
+      "t": "mcq",
+      "q": "«kazarma» turkchada qaysi?",
+      "opts": [
+       "taht",
+       "rasathane",
+       "kışla",
+       "aşı"
+      ],
+      "a": "kışla",
+      "why": "[[Eski kışla müze oldu.]] — Eski kazarma muzey bo‘ldi.",
+      "sayA": "kışla"
+     },
+     {
+      "t": "mcq",
+      "q": "«zo‘r, ustamon» turkchada qaysi?",
+      "opts": [
+       "şekersiz",
+       "diyet",
+       "yaman",
+       "sürüm"
+      ],
+      "a": "yaman",
+      "why": "[[Kızın yaman bir zekâsı var.]] — Qizning zo‘r aqli bor.",
+      "sayA": "yaman"
+     },
+     {
+      "t": "mcq",
+      "q": "«jargon» turkchada qaysi?",
+      "opts": [
+       "argo",
+       "cadde",
+       "ateş",
+       "seyyah"
+      ],
+      "a": "argo",
+      "why": "[[Yazıda argo kullanma.]] — Yozuvda jargon ishlatma.",
+      "sayA": "argo"
+     },
+     {
+      "t": "mcq",
+      "q": "«shubhasiz» turkchada qaysi?",
+      "opts": [
+       "şüphesiz",
+       "önyargı",
+       "koca",
+       "tren"
+      ],
+      "a": "şüphesiz",
+      "why": "[[Bu şüphesiz en iyi yol.]] — Bu shubhasiz eng yaxshi yo‘l.",
+      "sayA": "şüphesiz"
+     },
+     {
+      "t": "mcq",
+      "q": "[[senli benli]] — ma’nosi?",
+      "opts": [
+       "kafolat hujjati",
+       "sensirab, yaqin (munosabat)",
+       "ko‘k",
+       "javob bermoq"
+      ],
+      "a": "sensirab, yaqin (munosabat)",
+      "why": "[[Hemen senli benli oldular.]] — Darrov sensirashib ketishdi.",
+      "say": "senli benli"
+     },
+     {
+      "t": "mcq",
+      "q": "«havasi kelmoq» turkchada qaysi?",
+      "opts": [
+       "imrenmek",
+       "yavaşça",
+       "bütçe",
+       "yeti"
+      ],
+      "a": "imrenmek",
+      "why": "[[Senin sabrına imreniyorum.]] — Sening sabringga havasim keladi.",
+      "sayA": "imrenmek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Dil tarihçileri kelimeleri göçmenlere benzetirler. Bir kelime yüzyıllar önce bir kervanla yola çıkar, uğradığı her şehirde bir süre konaklar, kimi yerde yerleşip aile kurar. Torunları birbirlerini artık tanımaz; ama yüz çizgilerinde hâlâ ortak bir şey vardır.\nÖzbekçe ile Türkçe arasındaki ilişki de buna benzer. İki dil aynı büyük ailenin farklı kollarından gelir. Ortak kelimelerin sayısı binlercedir; temel sayılar, organ adları, akrabalık bildiren sözler, gündelik fiiller büyük ölçüde örtüşür. Üstelik her iki dil de yüzyıllar boyunca Arapça ve Farsçadan kelimeler almıştır. Öyleyse neden bir Özbek öğrenci Türkçe bir romanı açtığında zaman zaman tökezler?\nBirinci neden anlam kaymasıdır. Aynı kelime bir dilde daralmış, öbüründe genişlemiştir. İkinci neden söz diziminde değil, küçük eklerdedir: Fiiller farklı hâl ekleri ister. Üçüncüsü ise üsluptur. Bir dilde gündelik olan kelime, öbüründe şiirsel ya da eskimiş sayılabilir. Nitekim «gönül» dendiğinde bir Türk günlük konuşmayı da şarkıyı da düşünür, Özbek okur ise öncelikle klasik şiiri hatırlar.\nBütün bu farklar öğrenciyi korkutmamalıdır. Bilakis, benzerlik ilk kapıları hızla açar; farklar ise öğrenmeyi zevkli kılar. Bir şehri gerçekten tanımak isteyen kişi ana caddelerle yetinmez, ara sokaklara da girer. Aldatıcı kelimeler işte o ara sokaklardır: Orada kaybolmak mümkündür, fakat en güzel dükkânlar da çoğu zaman oradadır.\nUnutmayalım ki her tuzak, dikkatli bir yolcu için aynı zamanda bir işarettir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Til tarixchilari so‘zlarni kimga o‘xshatadi?",
+      "opts": [
+       "shoirlarga",
+       "o‘quvchilarga",
+       "ko‘chmanchilarga (muhojirlarga)",
+       "savdogarlarga"
+      ],
+      "a": "ko‘chmanchilarga (muhojirlarga)",
+      "why": "[[Dil tarihçileri kelimeleri göçmenlere benzetirler.]]",
+      "sayA": "Dil tarihçileri kelimeleri göçmenlere benzetirler."
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi sabab nima?",
+      "opts": [
+       "ma’no ko‘chishi",
+       "talaffuz",
+       "so‘z tartibi",
+       "alifbo"
+      ],
+      "a": "ma’no ko‘chishi",
+      "why": "[[Birinci neden anlam kaymasıdır.]]",
+      "sayA": "Birinci neden anlam kaymasıdır."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘zbek o‘quvchi «gönül» so‘zida avvalo nimani eslaydi?",
+      "opts": [
+       "kundalik suhbatni",
+       "tarixiy romanni",
+       "mumtoz she’rni",
+       "qo‘shiqni"
+      ],
+      "a": "mumtoz she’rni",
+      "why": "[[Özbek okur ise öncelikle klasik şiiri hatırlar]]",
+      "sayA": "Özbek okur ise öncelikle klasik şiiri hatırlar"
+     },
+     {
+      "t": "mcq",
+      "q": "Aldamchi so‘zlar nimaga o‘xshatilgan?",
+      "opts": [
+       "do‘konlarga",
+       "yopiq eshiklarga",
+       "tor ko‘chalarga",
+       "keng yo‘llarga"
+      ],
+      "a": "tor ko‘chalarga",
+      "why": "[[Aldatıcı kelimeler işte o ara sokaklardır]]",
+      "sayA": "Aldatıcı kelimeler işte o ara sokaklardır"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Radioda til suhbati",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Sayın dinleyiciler, bugün kardeş dillerin sürprizlerini konuşacağız, konuğumuz çevirmen Nodira Hanım.\nB: Davetiniz için teşekkür ederim, bu konuda anlatmaktan gerçekten hoşlanıyorum.\nA: Size göre Özbek öğrenciler Türkçede en çok neye şaşırıyor?\nB: Bence fakat kelimesine, çünkü onu sadece anlamında anlıyorlar.\nA: Peki Türkler Özbekçe öğrenirken benzer tuzaklara düşüyor mu?\nB: Elbette, örneğin Özbekçedeki pul sözünü duyunca akıllarına hemen mektup geliyor.\nA: Dinleyicilerimize tek bir öğüt verecek olsanız ne derdiniz?\nB: Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Davetiniz için teşekkür ederim, bu konuda anlatmaktan gerçekten hoşlanıyorum.",
+       "Elbette, örneğin Özbekçedeki pul sözünü duyunca akıllarına hemen mektup geliyor.",
+       "Sayın dinleyiciler, bugün kardeş dillerin sürprizlerini konuşacağız, konuğumuz çevirmen Nodira Hanım.",
+       "Dinleyicilerimize tek bir öğüt verecek olsanız ne derdiniz?"
+      ],
+      "a": "Sayın dinleyiciler, bugün kardeş dillerin sürprizlerini konuşacağız, konuğumuz çevirmen Nodira Hanım.",
+      "why": "[[Sayın dinleyiciler, bugün kardeş dillerin sürprizlerini konuşacağız, konuğumuz çevirmen Nodira Hanım.]]",
+      "say": "Sayın dinleyiciler, bugün kardeş dillerin sürprizlerini konuşacağız, konuğumuz çevirmen Nodira Hanım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki Türkler Özbekçe öğrenirken benzer tuzaklara düşüyor mu?",
+       "Size göre Özbek öğrenciler Türkçede en çok neye şaşırıyor?",
+       "Davetiniz için teşekkür ederim, bu konuda anlatmaktan gerçekten hoşlanıyorum.",
+       "Sayın dinleyiciler, bugün kardeş dillerin sürprizlerini konuşacağız, konuğumuz çevirmen Nodira Hanım."
+      ],
+      "a": "Davetiniz için teşekkür ederim, bu konuda anlatmaktan gerçekten hoşlanıyorum.",
+      "why": "[[Davetiniz için teşekkür ederim, bu konuda anlatmaktan gerçekten hoşlanıyorum.]]",
+      "say": "Davetiniz için teşekkür ederim, bu konuda anlatmaktan gerçekten hoşlanıyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Elbette, örneğin Özbekçedeki pul sözünü duyunca akıllarına hemen mektup geliyor.",
+       "Size göre Özbek öğrenciler Türkçede en çok neye şaşırıyor?",
+       "Bence fakat kelimesine, çünkü onu sadece anlamında anlıyorlar.",
+       "Dinleyicilerimize tek bir öğüt verecek olsanız ne derdiniz?"
+      ],
+      "a": "Size göre Özbek öğrenciler Türkçede en çok neye şaşırıyor?",
+      "why": "[[Size göre Özbek öğrenciler Türkçede en çok neye şaşırıyor?]]",
+      "say": "Size göre Özbek öğrenciler Türkçede en çok neye şaşırıyor?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bence fakat kelimesine, çünkü onu sadece anlamında anlıyorlar.",
+       "Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim.",
+       "Elbette, örneğin Özbekçedeki pul sözünü duyunca akıllarına hemen mektup geliyor.",
+       "Sayın dinleyiciler, bugün kardeş dillerin sürprizlerini konuşacağız, konuğumuz çevirmen Nodira Hanım."
+      ],
+      "a": "Bence fakat kelimesine, çünkü onu sadece anlamında anlıyorlar.",
+      "why": "[[Bence fakat kelimesine, çünkü onu sadece anlamında anlıyorlar.]]",
+      "say": "Bence fakat kelimesine, çünkü onu sadece anlamında anlıyorlar."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Davetiniz için teşekkür ederim, bu konuda anlatmaktan gerçekten hoşlanıyorum.",
+       "Size göre Özbek öğrenciler Türkçede en çok neye şaşırıyor?",
+       "Peki Türkler Özbekçe öğrenirken benzer tuzaklara düşüyor mu?",
+       "Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim."
+      ],
+      "a": "Peki Türkler Özbekçe öğrenirken benzer tuzaklara düşüyor mu?",
+      "why": "[[Peki Türkler Özbekçe öğrenirken benzer tuzaklara düşüyor mu?]]",
+      "say": "Peki Türkler Özbekçe öğrenirken benzer tuzaklara düşüyor mu?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Dinleyicilerimize tek bir öğüt verecek olsanız ne derdiniz?",
+       "Bence fakat kelimesine, çünkü onu sadece anlamında anlıyorlar.",
+       "Elbette, örneğin Özbekçedeki pul sözünü duyunca akıllarına hemen mektup geliyor.",
+       "Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim."
+      ],
+      "a": "Elbette, örneğin Özbekçedeki pul sözünü duyunca akıllarına hemen mektup geliyor.",
+      "why": "[[Elbette, örneğin Özbekçedeki pul sözünü duyunca akıllarına hemen mektup geliyor.]]",
+      "say": "Elbette, örneğin Özbekçedeki pul sözünü duyunca akıllarına hemen mektup geliyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Davetiniz için teşekkür ederim, bu konuda anlatmaktan gerçekten hoşlanıyorum.",
+       "Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim.",
+       "Sayın dinleyiciler, bugün kardeş dillerin sürprizlerini konuşacağız, konuğumuz çevirmen Nodira Hanım.",
+       "Dinleyicilerimize tek bir öğüt verecek olsanız ne derdiniz?"
+      ],
+      "a": "Dinleyicilerimize tek bir öğüt verecek olsanız ne derdiniz?",
+      "why": "[[Dinleyicilerimize tek bir öğüt verecek olsanız ne derdiniz?]]",
+      "say": "Dinleyicilerimize tek bir öğüt verecek olsanız ne derdiniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim.",
+       "Davetiniz için teşekkür ederim, bu konuda anlatmaktan gerçekten hoşlanıyorum.",
+       "Dinleyicilerimize tek bir öğüt verecek olsanız ne derdiniz?",
+       "Peki Türkler Özbekçe öğrenirken benzer tuzaklara düşüyor mu?"
+      ],
+      "a": "Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim.",
+      "why": "[[Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim.]]",
+      "say": "Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘zbek talabalar qaysi so‘zda adashadi?",
+      "opts": [
+       "mutlaka",
+       "sadece",
+       "pul",
+       "fakat"
+      ],
+      "a": "fakat",
+      "why": "[[Bence fakat kelimesine]]",
+      "say": "Bence fakat kelimesine, çünkü onu sadece anlamında anlıyorlar."
+     },
+     {
+      "t": "mcq",
+      "q": "Turklar «pul» so‘zini eshitganda nimani o‘ylaydi?",
+      "opts": [
+       "bozorni",
+       "bankni",
+       "bojxonani",
+       "xatni"
+      ],
+      "a": "xatni",
+      "why": "[[akıllarına hemen mektup geliyor]]",
+      "say": "Elbette, örneğin Özbekçedeki pul sözünü duyunca akıllarına hemen mektup geliyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Qanday maslahat beriladi?",
+      "opts": [
+       "sekin gapirish",
+       "ko‘proq lug‘at yodlash",
+       "so‘zni emas, gapni o‘rganish",
+       "xatodan qochish"
+      ],
+      "a": "so‘zni emas, gapni o‘rganish",
+      "why": "[[Kelimeyi değil cümleyi öğrenin]]",
+      "say": "Kelimeyi değil cümleyi öğrenin, hatadan da kesinlikle korkmayın derdim."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "«Ikki qarindosh til» mavzusida yozing: o‘xshashliklar, uch xil farq (ma’no, boshqaruv, uslub), misollar va shaxsiy tajribangiz.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Özbekçe ile Türkçe bana aynı evde büyüyüp farklı şehirlere taşınan iki kardeşi hatırlatıyor. Sesleri, ekleri ve cümle düzenleri birbirine çok yakındır. Bu yüzden ilk aylarda hızla ilerledim. Fakat bir süre sonra farkların da en az benzerlikler kadar önemli olduğunu gördüm. Birinci fark anlamdadır: Türkçede yavaş olan araba, Özbekçede yuvaş olan insandır. İkinci fark fiillerin istediği eklerdedir. Ben uzun süre «Sana aradım» dedim, oysa doğrusu «Seni aradım» cümlesidir. Üçüncü fark üsluptadır; kitaplardan öğrendiğim ağdalı sözler sohbette yapmacık duruyordu. Bir keresinde komşuma «Teşrifinizi bekliyorum» dedim, o da gülerek «Tamam, akşam atlar gelirim» diye yanıt verdi. O gün çok şey öğrendim. Şimdi her kelimeyi cümlesiyle birlikte yazıyorum. Meğer dil öğrenmek, insanın kendi dilini de yeniden keşfetmesiymiş. Bu keşif yolculuğunda hatalarımı da yol arkadaşım saymayı öğrendim.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

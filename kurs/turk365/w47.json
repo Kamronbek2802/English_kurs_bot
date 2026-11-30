@@ -1,0 +1,4869 @@
+[
+ {
+  "day": 323,
+  "title": "Ilmiy uslub: xolis bayon",
+  "focus": "Ilmiy matn belgilarini tanib, oddiy gapni ilmiy uslubga o‘tkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Ilmiy uslub: xolis bayon",
+    "min": 12,
+    "explain": "Ilmiy matn (bilimsel metin) **xolis, aniq, shaxssiz** bo‘ladi. Asosiy belgilari:\n\n**1. -mektedir / -maktadır** (hozirgi zamon): [[artıyor]] → [[artmaktadır]]; [[gösteriyor]] → [[göstermektedir]]\n**2. -mıştır / -miştir** (aniqlangan natija): [[incelendi]] → [[incelenmiştir]]\n**3. Majhul nisbat** (kim qilgani muhim emas): [[Biz ölçtük]] → [[ölçülmüştür]]; [[görüyoruz]] → [[görülmektedir]]\n**4. -dığı + majhul fe’l**: [[Sıcaklığın arttığı gözlemlenmiştir.]] — Haroratning oshgani kuzatilgan.\n**5. -ması + majhul**: [[Deneyin yinelenmesi önerilmektedir.]] — Tajribani takrorlash tavsiya etiladi.\n**6. Bog‘lovchilar:** [[bu bağlamda]] — shu munosabat bilan, [[söz konusu]] — mazkur, [[ayrıca]] — bundan tashqari, [[bununla birlikte]] — shu bilan birga.\n\n**Aylantirish:**\n[[Bence arılar azalıyor.]] → [[Arıların azaldığı görülmektedir.]] — Asalarilar kamayayotgani ko‘rinmoqda.\n[[Suyu ısıttık.]] → [[Su ısıtılmıştır.]] — Suv isitilgan.\n[[Çok ilginç bir sonuç bulduk.]] → [[Dikkat çekici bir sonuca ulaşılmıştır.]] — Diqqatga sazovor natijaga erishilgan.\n[[Bilmiyoruz.]] → [[Henüz kesin olarak bilinmemektedir.]] — Hali aniq ma’lum emas.\n\n**Saqlanish kerak:** [[bence]], [[galiba]], undov, hissiy so‘zlar ([[harika]], [[korkunç]]), [[ben]]/[[biz]].\n**Inkor:** -memektedir / -mamaktadır; -memiştir / -mamıştır.\n\n⚠️ Aldamchi: [[nesnel]] — xolis, obyektiv ([[nesne]] — narsa, obyekt); [[öznel]] — subyektiv; [[söz konusu]] — «so‘z mavzusi» emas, «mazkur, gap ketayotgan».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Son yıllarda sıcaklık giderek art___.]] (ilmiy uslub)",
+      "opts": [
+       "mektedir",
+       "ıyorduk",
+       "maktadır",
+       "sın"
+      ],
+      "a": "maktadır",
+      "why": "a dan keyin: [[artmaktadır]].",
+      "sayA": "Son yıllarda sıcaklık giderek artmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "«Suv isitilgan» — ilmiy uslubda:",
+      "opts": [
+       "Su ısıtılmıştır.",
+       "Suyu ısıttık.",
+       "Su ısındı galiba.",
+       "Suyu ısıtsak ya."
+      ],
+      "a": "Su ısıtılmıştır.",
+      "why": "Majhul + -mıştır: [[ısıtılmıştır]].",
+      "sayA": "ısıtılmıştır"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap ilmiy uslubga mos?",
+      "opts": [
+       "Bence arılar azalıyor.",
+       "Galiba arıları bitirdik.",
+       "Arılar azalıyor, ne korkunç!",
+       "Arıların azaldığı gözlemlenmiştir."
+      ],
+      "a": "Arıların azaldığı gözlemlenmiştir.",
+      "why": "Xolis, shaxssiz gap."
+     },
+     {
+      "t": "mcq",
+      "q": "[[öznel]] — ma’nosi?",
+      "opts": [
+       "obyektiv",
+       "subyektiv",
+       "asosiy",
+       "alohida"
+      ],
+      "a": "subyektiv",
+      "why": "[[öznel]] — subyektiv, [[nesnel]] — obyektiv.",
+      "say": "öznel"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu hastalığın nedeni henüz kesin olarak bilin___.]] (ma’lum emas)",
+      "opts": [
+       "memektedir",
+       "mamaktadır",
+       "meyecekmiş",
+       "mektedir"
+      ],
+      "a": "memektedir",
+      "why": "Inkor + i: [[bilinmemektedir]].",
+      "sayA": "Bu hastalığın nedeni henüz kesin olarak bilinmemektedir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[söz konusu araştırma]] — ma’nosi?",
+      "opts": [
+       "mavzusiz tadqiqot",
+       "mazkur tadqiqot",
+       "og‘zaki tadqiqot",
+       "so‘z haqidagi tadqiqot"
+      ],
+      "a": "mazkur tadqiqot",
+      "why": "[[söz konusu]] — mazkur, gap ketayotgan.",
+      "say": "söz konusu araştırma"
+     },
+     {
+      "t": "gap",
+      "q": "«Biz o‘lchadik» → ilmiy (ölçülmek, natija): Sıcaklık her gün ___.",
+      "a": "ölçülmüştür|olculmustur",
+      "why": "[[Sıcaklık her gün ölçülmüştür.]]",
+      "sayA": "Sıcaklık her gün ölçülmüştür."
+     },
+     {
+      "t": "gap",
+      "q": "«Tajribani takrorlash tavsiya etilmoqda» (önerilmek): Deneyin yinelenmesi ___.",
+      "a": "önerilmektedir|onerilmektedir",
+      "why": "[[Deneyin yinelenmesi önerilmektedir.]]",
+      "sayA": "Deneyin yinelenmesi önerilmektedir."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "nesnel",
+      "pos": "",
+      "uz": "xolis, obyektiv",
+      "ex": "Bilim insanı nesnel olmalıdır. — Olim xolis bo‘lishi kerak",
+      "pic": "⚖️"
+     },
+     {
+      "w": "öznel",
+      "pos": "",
+      "uz": "subyektiv, shaxsiy",
+      "ex": "Bu yorum tamamen öznel. — Bu izoh butunlay subyektiv",
+      "pic": "🎨"
+     },
+     {
+      "w": "gözlem",
+      "pos": "",
+      "uz": "kuzatuv",
+      "ex": "Gözlem tam bir yıl sürdü. — Kuzatuv roppa-rosa bir yil davom etdi",
+      "pic": "👁️"
+     },
+     {
+      "w": "incelemek",
+      "pos": "",
+      "uz": "o‘rganmoq, tekshirmoq",
+      "ex": "Uzmanlar örnekleri laboratuvarda inceledi. — Mutaxassislar namunalarni laboratoriyada o‘rgandi",
+      "pic": "🔬"
+     },
+     {
+      "w": "kovan",
+      "pos": "",
+      "uz": "asalari uyasi",
+      "ex": "Kovanda binlerce arı yaşar. — Uyada minglab asalari yashaydi",
+      "pic": "🐝"
+     },
+     {
+      "w": "yinelemek",
+      "pos": "",
+      "uz": "takrorlamoq",
+      "ex": "Deneyi farklı koşullarda yineledik. — Tajribani boshqa sharoitda takrorladik",
+      "pic": "🔁"
+     },
+     {
+      "w": "dikkat çekici",
+      "pos": "",
+      "uz": "diqqatga sazovor",
+      "ex": "Sonuçlar oldukça dikkat çekici. — Natijalar ancha diqqatga sazovor",
+      "pic": "❗"
+     },
+     {
+      "w": "bulgu",
+      "pos": "",
+      "uz": "topilma, aniqlangan natija",
+      "ex": "Bu bulgu önceki çalışmaları destekliyor. — Bu topilma oldingi ishlarni tasdiqlaydi",
+      "pic": "🧾"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tekislik, vodiy",
+       "so‘rovnoma",
+       "xolis, obyektiv",
+       "keskinlik, taranglik"
+      ],
+      "a": "xolis, obyektiv",
+      "why": "[[nesnel]] — xolis, obyektiv.",
+      "say": "nesnel"
+     },
+     {
+      "t": "mcq",
+      "q": "«xolis, obyektiv» turkchada qaysi?",
+      "opts": [
+       "yeşil",
+       "stant",
+       "nesnel",
+       "marka"
+      ],
+      "a": "nesnel",
+      "why": "[[Bilim insanı nesnel olmalıdır.]] — Olim xolis bo‘lishi kerak.",
+      "sayA": "nesnel"
+     },
+     {
+      "t": "mcq",
+      "q": "[[dikkat çekici]] — ma’nosi?",
+      "opts": [
+       "ochiq xat",
+       "diqqatga sazovor",
+       "pichoq",
+       "tomoq, bo‘g‘oz"
+      ],
+      "a": "diqqatga sazovor",
+      "why": "[[Sonuçlar oldukça dikkat çekici.]] — Natijalar ancha diqqatga sazovor.",
+      "say": "dikkat çekici"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qaytmoq; burilmoq",
+       "tashqarida",
+       "takrorlamoq",
+       "tennis maydoni"
+      ],
+      "a": "takrorlamoq",
+      "why": "[[yinelemek]] — takrorlamoq.",
+      "say": "yinelemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[incelemek]] — ma’nosi?",
+      "opts": [
+       "ehtimol",
+       "o‘rganmoq, tekshirmoq",
+       "javobgar (suddagi)",
+       "egallashni niyat qilmoq"
+      ],
+      "a": "o‘rganmoq, tekshirmoq",
+      "why": "[[Uzmanlar örnekleri laboratuvarda inceledi.]] — Mutaxassislar namunalarni laboratoriyada o‘rgandi.",
+      "say": "incelemek"
+     },
+     {
+      "t": "mcq",
+      "q": "«topilma, aniqlangan natija» turkchada qaysi?",
+      "opts": [
+       "bulgu",
+       "yüksek",
+       "iskele",
+       "otobüs"
+      ],
+      "a": "bulgu",
+      "why": "[[Bu bulgu önceki çalışmaları destekliyor.]] — Bu topilma oldingi ishlarni tasdiqlaydi.",
+      "sayA": "bulgu"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kovan]] — ma’nosi?",
+      "opts": [
+       "bo‘lib to‘lash ulushi",
+       "sodiq",
+       "kechirmoq",
+       "asalari uyasi"
+      ],
+      "a": "asalari uyasi",
+      "why": "[[Kovanda binlerce arı yaşar.]] — Uyada minglab asalari yashaydi.",
+      "say": "kovan"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nuqson, kamchilik",
+       "kuzatuv",
+       "o‘jar, qaysar",
+       "tez kunda"
+      ],
+      "a": "kuzatuv",
+      "why": "[[gözlem]] — kuzatuv.",
+      "say": "gözlem"
+     },
+     {
+      "t": "mcq",
+      "q": "«kuzatuv» turkchada qaysi?",
+      "opts": [
+       "kıta",
+       "kredi",
+       "izlemek",
+       "gözlem"
+      ],
+      "a": "gözlem",
+      "why": "[[Gözlem tam bir yıl sürdü.]] — Kuzatuv roppa-rosa bir yil davom etdi.",
+      "sayA": "gözlem"
+     },
+     {
+      "t": "mcq",
+      "q": "«diqqatga sazovor» turkchada qaysi?",
+      "opts": [
+       "dikkat çekici",
+       "yalan",
+       "gişe",
+       "mahalleli"
+      ],
+      "a": "dikkat çekici",
+      "why": "[[Sonuçlar oldukça dikkat çekici.]] — Natijalar ancha diqqatga sazovor.",
+      "sayA": "dikkat çekici"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bulgu]] — ma’nosi?",
+      "opts": [
+       "kelib chiqish, ildiz",
+       "topilma, aniqlangan natija",
+       "roman",
+       "hujjatli film"
+      ],
+      "a": "topilma, aniqlangan natija",
+      "why": "[[Bu bulgu önceki çalışmaları destekliyor.]] — Bu topilma oldingi ishlarni tasdiqlaydi.",
+      "say": "bulgu"
+     },
+     {
+      "t": "mcq",
+      "q": "«asalari uyasi» turkchada qaysi?",
+      "opts": [
+       "safça",
+       "çorap",
+       "kovan",
+       "tamir etmek"
+      ],
+      "a": "kovan",
+      "why": "[[Kovanda binlerce arı yaşar.]] — Uyada minglab asalari yashaydi.",
+      "sayA": "kovan"
+     },
+     {
+      "t": "mcq",
+      "q": "[[gözlem]] — ma’nosi?",
+      "opts": [
+       "tez",
+       "telefon",
+       "kuzatuv",
+       "qo‘pol, ayamaydigan"
+      ],
+      "a": "kuzatuv",
+      "why": "[[Gözlem tam bir yıl sürdü.]] — Kuzatuv roppa-rosa bir yil davom etdi.",
+      "say": "gözlem"
+     },
+     {
+      "t": "mcq",
+      "q": "«subyektiv, shaxsiy» turkchada qaysi?",
+      "opts": [
+       "yanında",
+       "süslenmek",
+       "merkez",
+       "öznel"
+      ],
+      "a": "öznel",
+      "why": "[[Bu yorum tamamen öznel.]] — Bu izoh butunlay subyektiv.",
+      "sayA": "öznel"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yinelemek]] — ma’nosi?",
+      "opts": [
+       "avlod",
+       "takrorlamoq",
+       "chizmoq",
+       "vazifa, lavozim"
+      ],
+      "a": "takrorlamoq",
+      "why": "[[Deneyi farklı koşullarda yineledik.]] — Tajribani boshqa sharoitda takrorladik.",
+      "say": "yinelemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[öznel]] — ma’nosi?",
+      "opts": [
+       "keyin",
+       "shahzoda",
+       "chet ellik; notanish",
+       "subyektiv, shaxsiy"
+      ],
+      "a": "subyektiv, shaxsiy",
+      "why": "[[Bu yorum tamamen öznel.]] — Bu izoh butunlay subyektiv.",
+      "say": "öznel"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘rganmoq, tekshirmoq» turkchada qaysi?",
+      "opts": [
+       "yanlışlıkla",
+       "incelemek",
+       "cüzdan",
+       "tembel"
+      ],
+      "a": "incelemek",
+      "why": "[[Uzmanlar örnekleri laboratuvarda inceledi.]] — Mutaxassislar namunalarni laboratoriyada o‘rgandi.",
+      "sayA": "incelemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nesnel]] — ma’nosi?",
+      "opts": [
+       "energiya",
+       "xolis, obyektiv",
+       "ong osti",
+       "supurgi, changyutgich"
+      ],
+      "a": "xolis, obyektiv",
+      "why": "[[Bilim insanı nesnel olmalıdır.]] — Olim xolis bo‘lishi kerak.",
+      "say": "nesnel"
+     },
+     {
+      "t": "mcq",
+      "q": "«takrorlamoq» turkchada qaysi?",
+      "opts": [
+       "kaya",
+       "fincan",
+       "dinlemek",
+       "yinelemek"
+      ],
+      "a": "yinelemek",
+      "why": "[[Deneyi farklı koşullarda yineledik.]] — Tajribani boshqa sharoitda takrorladik.",
+      "sayA": "yinelemek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "subyektiv, shaxsiy",
+       "o‘tirmoq; yashamoq",
+       "qaytim",
+       "lenta, bant"
+      ],
+      "a": "subyektiv, shaxsiy",
+      "why": "[[öznel]] — subyektiv, shaxsiy.",
+      "say": "öznel"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Arılar ve uyku\nSon yıllarda böceklerin uyku düzeni bilim dünyasında giderek daha fazla ilgi görmektedir. Uzun süre yalnızca gelişmiş beyne sahip canlıların uyuduğu düşünülmüştür. Ancak yapılan gözlemler, arı gibi küçük böceklerin de günün belirli saatlerinde hareketsiz kaldığını göstermektedir.\nBir bal arısı kolonisinde yürütülen söz konusu gözlemde, kovanın içine küçük kameralar yerleştirilmiş ve işçi arıların davranışları on gün boyunca kaydedilmiştir. Kayıtlar incelendiğinde, yaşlı işçi arıların çoğunlukla geceleri, genç arıların ise günün farklı saatlerinde kısa aralıklarla uyuduğu görülmüştür. Uyku sırasında arıların antenlerinin aşağı düştüğü, bacaklarının gevşediği ve dış uyarılara daha geç tepki verdikleri gözlemlenmiştir.\nDeneyin ikinci aşamasında bazı arıların uyuması hafif titreşimlerle engellenmiştir. Ertesi gün bu arıların, çiçeklerin yerini kovana bildiren danslarında daha sık hata yaptığı belirlenmiştir. Bu bulgu dikkat çekicidir; çünkü uykunun böceklerde de iletişim ve bellek için önemli olabileceğini düşündürmektedir.\nBununla birlikte, gözlem yalnızca bir kovanla sınırlıdır. Bu nedenle deneyin farklı iklimlerde ve farklı türlerle yinelenmesi önerilmektedir. Arıların uyku sırasında «rüya» görüp görmediği ise henüz bilinmemektedir.\nKısacası, küçük bir böceğin uykusu bile canlıların nasıl öğrendiğine ilişkin büyük sorulara ışık tutabilir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Avval olimlar nima deb o‘ylashgan?",
+      "opts": [
+       "Hamma hasharot uxlaydi.",
+       "Faqat rivojlangan miyali jonzotlar uxlaydi.",
+       "Asalarilar faqat qishda uxlaydi.",
+       "Asalarilar tush ko‘radi."
+      ],
+      "a": "Faqat rivojlangan miyali jonzotlar uxlaydi.",
+      "why": "[[Uzun süre yalnızca gelişmiş beyne sahip canlıların uyuduğu düşünülmüştür.]]",
+      "sayA": "Uzun süre yalnızca gelişmiş beyne sahip canlıların uyuduğu düşünülmüştür."
+     },
+     {
+      "t": "mcq",
+      "q": "Yosh asalarilar qachon uxlaydi?",
+      "opts": [
+       "Umuman uxlamaydi",
+       "Faqat ertalab",
+       "Faqat kechasi",
+       "Kunning turli vaqtida, qisqa-qisqa"
+      ],
+      "a": "Kunning turli vaqtida, qisqa-qisqa",
+      "why": "[[genç arıların ise günün farklı saatlerinde kısa aralıklarla uyuduğu görülmüştür]]",
+      "sayA": "genç arıların ise günün farklı saatlerinde kısa aralıklarla uyuduğu görülmüştür"
+     },
+     {
+      "t": "mcq",
+      "q": "Uyqusiz qolgan asalarilarda nima kuzatildi?",
+      "opts": [
+       "Tezroq uchdi.",
+       "Raqsida ko‘proq xato qildi.",
+       "Ko‘proq asal yig‘di.",
+       "Inidan chiqmay qo‘ydi."
+      ],
+      "a": "Raqsida ko‘proq xato qildi.",
+      "why": "[[danslarında daha sık hata yaptığı belirlenmiştir]]",
+      "sayA": "danslarında daha sık hata yaptığı belirlenmiştir"
+     },
+     {
+      "t": "mcq",
+      "q": "Kuzatuvning cheklovi nimada?",
+      "opts": [
+       "Kamera ishlamagan.",
+       "Faqat bitta uyada o‘tkazilgan.",
+       "Asalarilar kasal bo‘lgan.",
+       "Faqat bir kun davom etgan."
+      ],
+      "a": "Faqat bitta uyada o‘tkazilgan.",
+      "why": "[[gözlem yalnızca bir kovanla sınırlıdır]]",
+      "sayA": "gözlem yalnızca bir kovanla sınırlıdır"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ilmiy maslahat",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?\nB: Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor.\nA: Peki bence yerine ne yazmam gerekiyor, hiç yorum yapmayayım mı?\nB: Yorum yap ama bulgulara dayandır. Görülmektedir, anlaşılmaktadır gibi yapılar kullan.\nA: Deneyi yaptık, suyu ısıttık gibi cümleler de mi uygun değil?\nB: Değil. Deney yapılmıştır, su ısıtılmıştır diye yaz; kişi değil, iş önemli.\nA: Anladım, bu gece bütün metni yeniden gözden geçireceğim.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?",
+       "Değil. Deney yapılmıştır, su ısıtılmıştır diye yaz; kişi değil, iş önemli.",
+       "Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor.",
+       "Peki bence yerine ne yazmam gerekiyor, hiç yorum yapmayayım mı?"
+      ],
+      "a": "Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?",
+      "why": "[[Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?]]",
+      "say": "Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?",
+       "Deneyi yaptık, suyu ısıttık gibi cümleler de mi uygun değil?",
+       "Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor.",
+       "Yorum yap ama bulgulara dayandır. Görülmektedir, anlaşılmaktadır gibi yapılar kullan."
+      ],
+      "a": "Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor.",
+      "why": "[[Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor.]]",
+      "say": "Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?",
+       "Deneyi yaptık, suyu ısıttık gibi cümleler de mi uygun değil?",
+       "Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor.",
+       "Peki bence yerine ne yazmam gerekiyor, hiç yorum yapmayayım mı?"
+      ],
+      "a": "Peki bence yerine ne yazmam gerekiyor, hiç yorum yapmayayım mı?",
+      "why": "[[Peki bence yerine ne yazmam gerekiyor, hiç yorum yapmayayım mı?]]",
+      "say": "Peki bence yerine ne yazmam gerekiyor, hiç yorum yapmayayım mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yorum yap ama bulgulara dayandır. Görülmektedir, anlaşılmaktadır gibi yapılar kullan.",
+       "Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?",
+       "Peki bence yerine ne yazmam gerekiyor, hiç yorum yapmayayım mı?",
+       "Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor."
+      ],
+      "a": "Yorum yap ama bulgulara dayandır. Görülmektedir, anlaşılmaktadır gibi yapılar kullan.",
+      "why": "[[Yorum yap ama bulgulara dayandır. Görülmektedir, anlaşılmaktadır gibi yapılar kullan.]]",
+      "say": "Yorum yap ama bulgulara dayandır. Görülmektedir, anlaşılmaktadır gibi yapılar kullan."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yorum yap ama bulgulara dayandır. Görülmektedir, anlaşılmaktadır gibi yapılar kullan.",
+       "Deneyi yaptık, suyu ısıttık gibi cümleler de mi uygun değil?",
+       "Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor.",
+       "Peki bence yerine ne yazmam gerekiyor, hiç yorum yapmayayım mı?"
+      ],
+      "a": "Deneyi yaptık, suyu ısıttık gibi cümleler de mi uygun değil?",
+      "why": "[[Deneyi yaptık, suyu ısıttık gibi cümleler de mi uygun değil?]]",
+      "say": "Deneyi yaptık, suyu ısıttık gibi cümleler de mi uygun değil?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?",
+       "Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor.",
+       "Değil. Deney yapılmıştır, su ısıtılmıştır diye yaz; kişi değil, iş önemli.",
+       "Anladım, bu gece bütün metni yeniden gözden geçireceğim."
+      ],
+      "a": "Değil. Deney yapılmıştır, su ısıtılmıştır diye yaz; kişi değil, iş önemli.",
+      "why": "[[Değil. Deney yapılmıştır, su ısıtılmıştır diye yaz; kişi değil, iş önemli.]]",
+      "say": "Değil. Deney yapılmıştır, su ısıtılmıştır diye yaz; kişi değil, iş önemli."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Peki bence yerine ne yazmam gerekiyor, hiç yorum yapmayayım mı?",
+       "Değil. Deney yapılmıştır, su ısıtılmıştır diye yaz; kişi değil, iş önemli.",
+       "Anladım, bu gece bütün metni yeniden gözden geçireceğim.",
+       "Hocam, ödevimin ilk taslağını hazırladım, bir göz atabilir misiniz?"
+      ],
+      "a": "Anladım, bu gece bütün metni yeniden gözden geçireceğim.",
+      "why": "[[Anladım, bu gece bütün metni yeniden gözden geçireceğim.]]",
+      "say": "Anladım, bu gece bütün metni yeniden gözden geçireceğim."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘qituvchi nimani tanqid qildi?",
+      "opts": [
+       "mavzuni",
+       "rasmlarni",
+       "ishning qisqaligini",
+       "tilning haddan ortiq subyektivligini"
+      ],
+      "a": "tilning haddan ortiq subyektivligini",
+      "why": "[[dilin fazla öznel]]",
+      "say": "Baktım. Konu güzel ama dilin fazla öznel, bence sözü tam on kez geçiyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Izoh qilish haqida nima deydi?",
+      "opts": [
+       "Umuman mumkin emas.",
+       "Mumkin, lekin topilmalarga asoslanishi kerak.",
+       "Faqat rasm bilan mumkin.",
+       "Faqat oxirida mumkin."
+      ],
+      "a": "Mumkin, lekin topilmalarga asoslanishi kerak.",
+      "why": "[[Yorum yap ama bulgulara dayandır.]]",
+      "say": "Yorum yap ama bulgulara dayandır. Görülmektedir, anlaşılmaktadır gibi yapılar kullan."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega majhul shakl kerak?",
+      "opts": [
+       "Gap qisqa bo‘ladi.",
+       "Jurnal talab qiladi.",
+       "Ish muhim, shaxs emas.",
+       "Chiroyli eshitiladi."
+      ],
+      "a": "Ish muhim, shaxs emas.",
+      "why": "[[kişi değil, iş önemli]]",
+      "say": "Değil. Deney yapılmıştır, su ısıtılmıştır diye yaz; kişi değil, iş önemli."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kundalik hayotdan oddiy bir kuzatuvni (masalan, o‘simlik, hayvon, ob-havo) ilmiy uslubda yozing.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 85,
+    "min_words": 85,
+    "model": "Bu çalışmada, ışık miktarının fesleğen bitkisinin büyümesi üzerindeki etkisi incelenmiştir. Aynı boyda altı fidan seçilmiş, bunların üçü pencere önüne, üçü ise loş bir odaya yerleştirilmiştir. Bütün bitkilere her gün eşit miktarda su verilmiş ve boyları üç hafta boyunca ölçülmüştür. Pencere önündeki fidanların ortalama on iki santimetre, loş odadakilerin ise beş santimetre uzadığı gözlemlenmiştir. Ayrıca ışık almayan bitkilerin yapraklarının sarardığı görülmüştür. Bu bulgular, ışığın bitki gelişiminde belirleyici bir rol oynadığını göstermektedir. Bununla birlikte, söz konusu deney yalnızca altı bitkiyle sınırlıdır. Daha kesin sonuçlar için çalışmanın farklı türlerle yinelenmesi önerilmektedir.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 324,
+  "title": "Ta’rif va atama",
+  "focus": "Ilmiy tushunchaga ta’rif berib, turlarga ajratasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Ta’rif va atama",
+    "min": 12,
+    "explain": "**Ta’rif (tanım) qoliplari:**\n1) **X, … olan Y’dir:** [[Fotosentez, bitkilerin ışık yardımıyla besin ürettiği süreçtir.]]\n2) **… ga X denir:** [[Maddenin en küçük yapı taşına atom denir.]] — … ga atom deyiladi.\n3) **X, … olarak tanımlanır / adlandırılır:** [[Bellek, bilgiyi saklama yetisi olarak tanımlanır.]] — Xotira … deb ta’riflanadi.\n4) **X, … anlamına gelir:** [[Ekoloji, canlıların çevreyle ilişkisini inceleyen bilim anlamına gelir.]]\n5) **X’ten kasıt …-dır:** [[Veriden kasıt, ölçülen her tür bilgidir.]] — Ma’lumot deganda … nazarda tutiladi.\n\n**Tasnif (sınıflandırma):**\n[[Canlılar beş gruba ayrılır.]] — … besh guruhga bo‘linadi.\n[[Bu madde iki ögeden oluşur.]] — … ikki unsurdan iborat.\n[[Balina, memeliler sınıfında yer alır.]] — Kit sutemizuvchilar sinfiga kiradi.\n[[Türler, beslenme biçimine göre sınıflandırılır.]] — … ovqatlanish usuliga qarab tasniflanadi.\n\n**-sal / -sel** — sifat yasovchi (o‘zbekcha -iy, -viy): [[bilimsel]] — ilmiy, [[kimyasal]] — kimyoviy, [[çevresel]] — atrof-muhitga oid, [[toplumsal]] — ijtimoiy, [[zihinsel]] — aqliy. Uyg‘unlik: a/ı/o/u → -sal, e/i/ö/ü → -sel.\n**-(i)m, -gi, -ç, -lik** ot yasovchilar: [[kavramak]] → [[kavram]], [[belirtmek]] → [[belirti]], [[bulmak]] → [[bulgu]].\n\n**-dır** ta’rifda shart: [[Su bir bileşiktir.]] (p, ç, t, k, f, h, s, ş dan keyin **-tır**: [[süreçtir]], [[bileşiktir]]).\n\n⚠️ Aldamchi: [[yeti]] — qobiliyat, layoqat (yetti emas); [[öge]] — unsur; [[kavram]] — tushuncha; [[kuram]] — nazariya (qurama emas); [[madde]] — modda (yana: qonun moddasi).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Maddenin en küçük yapı taşına atom ___.]]",
+      "opts": [
+       "dedirir",
+       "denir",
+       "der",
+       "olur"
+      ],
+      "a": "denir",
+      "why": "[[atom denir]] — atom deyiladi.",
+      "sayA": "Maddenin en küçük yapı taşına atom denir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[kuram]] — ma’nosi?",
+      "opts": [
+       "nazariya",
+       "tushuncha",
+       "qurama",
+       "qurilma"
+      ],
+      "a": "nazariya",
+      "why": "Aldamchi: [[kuram]] — nazariya, [[kavram]] — tushuncha.",
+      "say": "kuram"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Su bir bileşik___.]]",
+      "opts": [
+       "tır",
+       "tir",
+       "dir",
+       "dur"
+      ],
+      "a": "tir",
+      "why": "k dan keyin t, unli i: [[bileşiktir]].",
+      "sayA": "Su bir bileşiktir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[kimya]] dan sifat yasang:",
+      "opts": [
+       "kimyasel",
+       "kimyaca",
+       "kimyalı",
+       "kimyasal"
+      ],
+      "a": "kimyasal",
+      "why": "a → -sal: [[kimyasal]].",
+      "say": "kimya"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bellek, bilgiyi saklama yetisi ___ tanımlanır.]]",
+      "opts": [
+       "olarak",
+       "olan",
+       "olup",
+       "olunca"
+      ],
+      "a": "olarak",
+      "why": "[[… olarak tanımlanır]] — … deb ta’riflanadi.",
+      "sayA": "Bellek, bilgiyi saklama yetisi olarak tanımlanır."
+     },
+     {
+      "t": "mcq",
+      "q": "«Besh guruhga bo‘linadi»:",
+      "opts": [
+       "Beş gruba ayrılır.",
+       "Beş grupta yer alır.",
+       "Beş gruptan oluşur.",
+       "Beş grubu ayırır."
+      ],
+      "a": "Beş gruba ayrılır.",
+      "why": "**-e** ayrılmak: [[Beş gruba ayrılır.]]",
+      "sayA": "Beş gruba ayrılır."
+     },
+     {
+      "t": "gap",
+      "q": "«Ijtimoiy» (toplum + sifat qo‘shimchasi): ___",
+      "a": "toplumsal",
+      "why": "u → -sal: [[toplumsal]].",
+      "sayA": "toplumsal"
+     },
+     {
+      "t": "gap",
+      "q": "«Bu modda ikki unsurdan iborat» (oluşmak): Bu madde iki ögeden ___.",
+      "a": "oluşur|oluşmaktadır|olusur|olusmaktadir",
+      "why": "[[Bu madde iki ögeden oluşur.]]",
+      "sayA": "Bu madde iki ögeden oluşur."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "kavram",
+      "pos": "",
+      "uz": "tushuncha",
+      "ex": "Bu kavramı kısaca açıkladı. — Bu tushunchani qisqa tushuntirdi",
+      "pic": "🏷️"
+     },
+     {
+      "w": "kuram",
+      "pos": "",
+      "uz": "nazariya",
+      "ex": "Yeni kuram büyük tartışma yarattı. — Yangi nazariya katta bahs uyg‘otdi",
+      "pic": "📐"
+     },
+     {
+      "w": "terim",
+      "pos": "",
+      "uz": "atama, termin",
+      "ex": "Her bilimin kendi terimleri vardır. — Har fanning o‘z atamalari bor",
+      "pic": "📚"
+     },
+     {
+      "w": "tanımlamak",
+      "pos": "",
+      "uz": "ta’riflamoq",
+      "ex": "Mutluluğu tanımlamak hiç kolay değil. — Baxtni ta’riflash hech oson emas",
+      "pic": "✍️"
+     },
+     {
+      "w": "sınıflandırmak",
+      "pos": "",
+      "uz": "tasniflamoq",
+      "ex": "Bitkileri yaprak biçimine göre sınıflandırdık. — O‘simliklarni barg shakliga ko‘ra tasnifladik",
+      "pic": "🗂️"
+     },
+     {
+      "w": "öge",
+      "pos": "",
+      "uz": "unsur, element",
+      "ex": "Su, yaşamın temel ögesidir. — Suv — hayotning asosiy unsuri",
+      "pic": "🧱"
+     },
+     {
+      "w": "yeti",
+      "pos": "",
+      "uz": "qobiliyat, layoqat",
+      "ex": "Konuşma yetisi insana özgüdür. — Nutq qobiliyati insonga xosdir",
+      "pic": "🧠"
+     },
+     {
+      "w": "bileşik",
+      "pos": "",
+      "uz": "birikma (kimyoviy)",
+      "ex": "Su, iki elementli bir bileşiktir. — Suv — ikki elementli birikmadir",
+      "pic": "⚗️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[sınıflandırmak]] — ma’nosi?",
+      "opts": [
+       "hozir",
+       "roman",
+       "tasniflamoq",
+       "yaltiramoq, porlamoq"
+      ],
+      "a": "tasniflamoq",
+      "why": "[[Bitkileri yaprak biçimine göre sınıflandırdık.]] — O‘simliklarni barg shakliga ko‘ra tasnifladik.",
+      "say": "sınıflandırmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«qobiliyat, layoqat» turkchada qaysi?",
+      "opts": [
+       "büyükanne",
+       "çıkmak",
+       "yeti",
+       "reyon"
+      ],
+      "a": "yeti",
+      "why": "[[Konuşma yetisi insana özgüdür.]] — Nutq qobiliyati insonga xosdir.",
+      "sayA": "yeti"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kavram]] — ma’nosi?",
+      "opts": [
+       "orzu, xayol",
+       "pul yig‘iladigan quticha",
+       "tushuncha",
+       "vaqtni boshqarish"
+      ],
+      "a": "tushuncha",
+      "why": "[[Bu kavramı kısaca açıkladı.]] — Bu tushunchani qisqa tushuntirdi.",
+      "say": "kavram"
+     },
+     {
+      "t": "mcq",
+      "q": "«ta’riflamoq» turkchada qaysi?",
+      "opts": [
+       "pazar",
+       "tanımlamak",
+       "cuma",
+       "renkli"
+      ],
+      "a": "tanımlamak",
+      "why": "[[Mutluluğu tanımlamak hiç kolay değil.]] — Baxtni ta’riflash hech oson emas.",
+      "sayA": "tanımlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kashf etmoq",
+       "birikma (kimyoviy)",
+       "dalil, ashyoviy dalil",
+       "tender, kim oshdi savdosi"
+      ],
+      "a": "birikma (kimyoviy)",
+      "why": "[[bileşik]] — birikma (kimyoviy).",
+      "say": "bileşik"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kuram]] — ma’nosi?",
+      "opts": [
+       "elektr uzilishi",
+       "nazariya",
+       "ovoza, mish-mish",
+       "axlat"
+      ],
+      "a": "nazariya",
+      "why": "[[Yeni kuram büyük tartışma yarattı.]] — Yangi nazariya katta bahs uyg‘otdi.",
+      "say": "kuram"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tanımlamak]] — ma’nosi?",
+      "opts": [
+       "turk",
+       "jarima yozmoq",
+       "tekislik, vodiy",
+       "ta’riflamoq"
+      ],
+      "a": "ta’riflamoq",
+      "why": "[[Mutluluğu tanımlamak hiç kolay değil.]] — Baxtni ta’riflash hech oson emas.",
+      "say": "tanımlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "«atama, termin» turkchada qaysi?",
+      "opts": [
+       "terim",
+       "not",
+       "böcek",
+       "duman"
+      ],
+      "a": "terim",
+      "why": "[[Her bilimin kendi terimleri vardır.]] — Har fanning o‘z atamalari bor.",
+      "sayA": "terim"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nazariya",
+       "hurmatsiz, beodob",
+       "cho‘chib tushmoq, seskanmoq",
+       "sir saqlaydigan"
+      ],
+      "a": "nazariya",
+      "why": "[[kuram]] — nazariya.",
+      "say": "kuram"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "davr, asr",
+       "muvaffaqiyatli, a’lochi",
+       "tasniflamoq",
+       "oldini olmoq"
+      ],
+      "a": "tasniflamoq",
+      "why": "[[sınıflandırmak]] — tasniflamoq.",
+      "say": "sınıflandırmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yeti]] — ma’nosi?",
+      "opts": [
+       "kasal",
+       "qobiliyat, layoqat",
+       "so‘ramoq",
+       "shox (hayvonda)"
+      ],
+      "a": "qobiliyat, layoqat",
+      "why": "[[Konuşma yetisi insana özgüdür.]] — Nutq qobiliyati insonga xosdir.",
+      "say": "yeti"
+     },
+     {
+      "t": "mcq",
+      "q": "«birikma (kimyoviy)» turkchada qaysi?",
+      "opts": [
+       "kilit",
+       "kulüp",
+       "kalem",
+       "bileşik"
+      ],
+      "a": "bileşik",
+      "why": "[[Su, iki elementli bir bileşiktir.]] — Suv — ikki elementli birikmadir.",
+      "sayA": "bileşik"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bileşik]] — ma’nosi?",
+      "opts": [
+       "ko‘shk, qasr",
+       "suv",
+       "birikma (kimyoviy)",
+       "uchrashuv (do‘stlar bilan)"
+      ],
+      "a": "birikma (kimyoviy)",
+      "why": "[[Su, iki elementli bir bileşiktir.]] — Suv — ikki elementli birikmadir.",
+      "say": "bileşik"
+     },
+     {
+      "t": "mcq",
+      "q": "«tasniflamoq» turkchada qaysi?",
+      "opts": [
+       "sınıflandırmak",
+       "ceza kesmek",
+       "tıp",
+       "mahalle"
+      ],
+      "a": "sınıflandırmak",
+      "why": "[[Bitkileri yaprak biçimine göre sınıflandırdık.]] — O‘simliklarni barg shakliga ko‘ra tasnifladik.",
+      "sayA": "sınıflandırmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«unsur, element» turkchada qaysi?",
+      "opts": [
+       "öge",
+       "suret",
+       "milyon",
+       "gurur"
+      ],
+      "a": "öge",
+      "why": "[[Su, yaşamın temel ögesidir.]] — Suv — hayotning asosiy unsuri.",
+      "sayA": "öge"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "piyoda",
+       "ta’riflamoq",
+       "tuman",
+       "davr, asr"
+      ],
+      "a": "ta’riflamoq",
+      "why": "[[tanımlamak]] — ta’riflamoq.",
+      "say": "tanımlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[terim]] — ma’nosi?",
+      "opts": [
+       "pushaymon bo‘lmoq",
+       "bo‘yamoq",
+       "matematika",
+       "atama, termin"
+      ],
+      "a": "atama, termin",
+      "why": "[[Her bilimin kendi terimleri vardır.]] — Har fanning o‘z atamalari bor.",
+      "say": "terim"
+     },
+     {
+      "t": "mcq",
+      "q": "«tushuncha» turkchada qaysi?",
+      "opts": [
+       "porsiyon",
+       "aynı fikirde",
+       "kavram",
+       "altmış"
+      ],
+      "a": "kavram",
+      "why": "[[Bu kavramı kısaca açıkladı.]] — Bu tushunchani qisqa tushuntirdi.",
+      "sayA": "kavram"
+     },
+     {
+      "t": "mcq",
+      "q": "[[öge]] — ma’nosi?",
+      "opts": [
+       "unsur, element",
+       "yuk",
+       "to‘polon",
+       "tovon puli, kompensatsiya"
+      ],
+      "a": "unsur, element",
+      "why": "[[Su, yaşamın temel ögesidir.]] — Suv — hayotning asosiy unsuri.",
+      "say": "öge"
+     },
+     {
+      "t": "mcq",
+      "q": "«nazariya» turkchada qaysi?",
+      "opts": [
+       "kuram",
+       "ezberlemek",
+       "dava açmak",
+       "mimik"
+      ],
+      "a": "kuram",
+      "why": "[[Yeni kuram büyük tartışma yarattı.]] — Yangi nazariya katta bahs uyg‘otdi.",
+      "sayA": "kuram"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bellek nedir?\nBellek, en genel biçimiyle bilgiyi edinme, saklama ve gerektiğinde geri çağırma yetisi olarak tanımlanır. Günlük dilde «hafıza» sözcüğüyle de karşılanan bu kavram, psikolojinin en temel terimlerinden biridir.\nBellek tek bir bütün değildir; süresine göre genellikle üç gruba ayrılır. Duyusal bellek, gözün ve kulağın aldığı izlenimlerin bir saniyeden kısa süre tutulduğu aşamadır. Dikkat edilen bilgiler buradan kısa süreli belleğe geçer. Bir telefon numarasını yazana kadar aklımızda tutmamızı sağlayan bu bölümün kapasitesi oldukça sınırlıdır. Yinelenen ve anlamlandırılan bilgiler ise uzun süreli bellekte yer alır; burada yıllarca, hatta ömür boyu saklanabilir.\nUzun süreli bellek de kendi içinde sınıflandırılmaktadır. Yaşadığımız olayların saklandığı bölüme anısal bellek, genel bilgilerin saklandığı bölüme anlamsal bellek denir. İlk okul gününüzü hatırlamanız anısal, «Su bir bileşiktir» bilgisini hatırlamanız ise anlamsal belleğin işidir. Bisiklete binmek, düğme iliklemek gibi beceriler de işlemsel bellekte tutulur; bu tür bilgiler sözle zor anlatılır ama kolay kolay unutulmaz.\nUnutma ise çoğu zaman sanıldığı gibi bir bozukluk değildir. Pek çok kurama göre unutma, zihnin önemsiz ögeleri eleyerek yeni bilgiye yer açmasıdır. Başka bir deyişle iyi bir bellek, her şeyi saklayan değil, neyin saklanacağını seçebilen bellektir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Xotira davomiyligiga ko‘ra nechta guruhga bo‘linadi?",
+      "opts": [
+       "4",
+       "3",
+       "2",
+       "5"
+      ],
+      "a": "3",
+      "why": "[[süresine göre genellikle üç gruba ayrılır]]",
+      "sayA": "süresine göre genellikle üç gruba ayrılır"
+     },
+     {
+      "t": "mcq",
+      "q": "Maktabdagi birinchi kunni eslash qaysi xotira ishi?",
+      "opts": [
+       "anısal bellek",
+       "işlemsel bellek",
+       "anlamsal bellek",
+       "duyusal bellek"
+      ],
+      "a": "anısal bellek",
+      "why": "[[Yaşadığımız olayların saklandığı bölüme anısal bellek denir.]]",
+      "sayA": "Yaşadığımız olayların saklandığı bölüme anısal bellek denir."
+     },
+     {
+      "t": "mcq",
+      "q": "Velosiped haydash qayerda saqlanadi?",
+      "opts": [
+       "işlemsel bellekte",
+       "anısal bellekte",
+       "kısa süreli bellekte",
+       "anlamsal bellekte"
+      ],
+      "a": "işlemsel bellekte",
+      "why": "[[Bisiklete binmek, düğme iliklemek gibi beceriler de işlemsel bellekte tutulur]]",
+      "sayA": "Bisiklete binmek, düğme iliklemek gibi beceriler de işlemsel bellekte tutulur"
+     },
+     {
+      "t": "mcq",
+      "q": "Matnga ko‘ra unutish nima?",
+      "opts": [
+       "Yangi bilimga joy ochish jarayoni",
+       "Dangasalik natijasi",
+       "Doim kasallik belgisi",
+       "Qarilik belgisi"
+      ],
+      "a": "Yangi bilimga joy ochish jarayoni",
+      "why": "[[zihnin önemsiz ögeleri eleyerek yeni bilgiye yer açmasıdır]]",
+      "sayA": "zihnin önemsiz ögeleri eleyerek yeni bilgiye yer açmasıdır"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ma’ruza: atama nima? (monolog)",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Arkadaşlar, bugün bilim dilinin temel taşı olan terim kavramını ele alacağız.\nA: Terim, bir bilim dalında tek ve kesin anlamı olan sözcüğe denir.\nA: Günlük dildeki sözcükler ise çok anlamlı olabilir, örneğin madde sözcüğü gibi.\nA: Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir.\nA: İyi bir tanım kısa olmalı ve tanımladığı sözcüğü içinde tekrar etmemelidir.\nA: Mesela kuramcı, kuram yapan kişidir demek yeterli bir tanım sayılmaz.\nA: Gelecek derse kadar kendi alanınızdan beş terim seçip tanımlamanızı istiyorum.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "İyi bir tanım kısa olmalı ve tanımladığı sözcüğü içinde tekrar etmemelidir.",
+       "Mesela kuramcı, kuram yapan kişidir demek yeterli bir tanım sayılmaz.",
+       "Arkadaşlar, bugün bilim dilinin temel taşı olan terim kavramını ele alacağız.",
+       "Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir."
+      ],
+      "a": "Arkadaşlar, bugün bilim dilinin temel taşı olan terim kavramını ele alacağız.",
+      "why": "[[Arkadaşlar, bugün bilim dilinin temel taşı olan terim kavramını ele alacağız.]]",
+      "say": "Arkadaşlar, bugün bilim dilinin temel taşı olan terim kavramını ele alacağız."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "İyi bir tanım kısa olmalı ve tanımladığı sözcüğü içinde tekrar etmemelidir.",
+       "Terim, bir bilim dalında tek ve kesin anlamı olan sözcüğe denir.",
+       "Gelecek derse kadar kendi alanınızdan beş terim seçip tanımlamanızı istiyorum.",
+       "Günlük dildeki sözcükler ise çok anlamlı olabilir, örneğin madde sözcüğü gibi."
+      ],
+      "a": "Terim, bir bilim dalında tek ve kesin anlamı olan sözcüğe denir.",
+      "why": "[[Terim, bir bilim dalında tek ve kesin anlamı olan sözcüğe denir.]]",
+      "say": "Terim, bir bilim dalında tek ve kesin anlamı olan sözcüğe denir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Günlük dildeki sözcükler ise çok anlamlı olabilir, örneğin madde sözcüğü gibi.",
+       "Arkadaşlar, bugün bilim dilinin temel taşı olan terim kavramını ele alacağız.",
+       "Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir.",
+       "Mesela kuramcı, kuram yapan kişidir demek yeterli bir tanım sayılmaz."
+      ],
+      "a": "Günlük dildeki sözcükler ise çok anlamlı olabilir, örneğin madde sözcüğü gibi.",
+      "why": "[[Günlük dildeki sözcükler ise çok anlamlı olabilir, örneğin madde sözcüğü gibi.]]",
+      "say": "Günlük dildeki sözcükler ise çok anlamlı olabilir, örneğin madde sözcüğü gibi."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Gelecek derse kadar kendi alanınızdan beş terim seçip tanımlamanızı istiyorum.",
+       "İyi bir tanım kısa olmalı ve tanımladığı sözcüğü içinde tekrar etmemelidir.",
+       "Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir.",
+       "Günlük dildeki sözcükler ise çok anlamlı olabilir, örneğin madde sözcüğü gibi."
+      ],
+      "a": "Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir.",
+      "why": "[[Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir.]]",
+      "say": "Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Mesela kuramcı, kuram yapan kişidir demek yeterli bir tanım sayılmaz.",
+       "Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir.",
+       "İyi bir tanım kısa olmalı ve tanımladığı sözcüğü içinde tekrar etmemelidir.",
+       "Arkadaşlar, bugün bilim dilinin temel taşı olan terim kavramını ele alacağız."
+      ],
+      "a": "İyi bir tanım kısa olmalı ve tanımladığı sözcüğü içinde tekrar etmemelidir.",
+      "why": "[[İyi bir tanım kısa olmalı ve tanımladığı sözcüğü içinde tekrar etmemelidir.]]",
+      "say": "İyi bir tanım kısa olmalı ve tanımladığı sözcüğü içinde tekrar etmemelidir."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "İyi bir tanım kısa olmalı ve tanımladığı sözcüğü içinde tekrar etmemelidir.",
+       "Mesela kuramcı, kuram yapan kişidir demek yeterli bir tanım sayılmaz.",
+       "Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir.",
+       "Günlük dildeki sözcükler ise çok anlamlı olabilir, örneğin madde sözcüğü gibi."
+      ],
+      "a": "Mesela kuramcı, kuram yapan kişidir demek yeterli bir tanım sayılmaz.",
+      "why": "[[Mesela kuramcı, kuram yapan kişidir demek yeterli bir tanım sayılmaz.]]",
+      "say": "Mesela kuramcı, kuram yapan kişidir demek yeterli bir tanım sayılmaz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir.",
+       "Arkadaşlar, bugün bilim dilinin temel taşı olan terim kavramını ele alacağız.",
+       "Mesela kuramcı, kuram yapan kişidir demek yeterli bir tanım sayılmaz.",
+       "Gelecek derse kadar kendi alanınızdan beş terim seçip tanımlamanızı istiyorum."
+      ],
+      "a": "Gelecek derse kadar kendi alanınızdan beş terim seçip tanımlamanızı istiyorum.",
+      "why": "[[Gelecek derse kadar kendi alanınızdan beş terim seçip tanımlamanızı istiyorum.]]",
+      "say": "Gelecek derse kadar kendi alanınızdan beş terim seçip tanımlamanızı istiyorum."
+     },
+     {
+      "t": "mcq",
+      "q": "Atama (terim) qanday so‘z?",
+      "opts": [
+       "Ko‘p ma’noli kundalik so‘z",
+       "Bir fanda yagona, aniq ma’noli so‘z",
+       "Chet tilidan olingan so‘z",
+       "Uzun so‘z"
+      ],
+      "a": "Bir fanda yagona, aniq ma’noli so‘z",
+      "why": "[[tek ve kesin anlamı olan sözcüğe denir]]",
+      "say": "Terim, bir bilim dalında tek ve kesin anlamı olan sözcüğe denir."
+     },
+     {
+      "t": "mcq",
+      "q": "Huquqda [[madde]] nimani bildiradi?",
+      "opts": [
+       "qonunning bir bo‘limini",
+       "jinoyatni",
+       "joy egallagan narsani",
+       "sudni"
+      ],
+      "a": "qonunning bir bo‘limini",
+      "why": "[[hukukta ise yasanın bir bölümü anlamına gelir]]",
+      "say": "Madde, fizikte yer kaplayan her şey, hukukta ise yasanın bir bölümü anlamına gelir."
+     },
+     {
+      "t": "mcq",
+      "q": "Vazifa nima?",
+      "opts": [
+       "Lug‘at sotib olish",
+       "Ma’ruza tayyorlash",
+       "5 ta kitob o‘qish",
+       "O‘z sohasidan 5 atamaga ta’rif berish"
+      ],
+      "a": "O‘z sohasidan 5 atamaga ta’rif berish",
+      "why": "[[beş terim seçip tanımlamanızı istiyorum]]",
+      "say": "Gelecek derse kadar kendi alanınızdan beş terim seçip tanımlamanızı istiyorum."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "O‘z sohangizdan bitta tushunchani tanlab, ta’rif bering, turlarga ajrating va misollar keltiring (ilmiy uslubda).",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 85,
+    "min_words": 85,
+    "model": "İletişim, en az iki kişi arasında gerçekleşen bilgi, duygu ve düşünce alışverişi olarak tanımlanır. Bu süreç dört temel ögeden oluşur: gönderici, alıcı, ileti ve kanal. İletiyi oluşturan kişiye gönderici, onu çözen kişiye ise alıcı denir. Sesin, yazının ya da görüntünün taşındığı yol kanal olarak adlandırılır. İletişim, kullanılan araca göre sözlü, yazılı ve sözsüz olmak üzere üç gruba ayrılır. Telefon konuşması sözlü, mektup yazılı, yüz ifadesi ise sözsüz iletişim içinde yer alır. Pek çok kurama göre günlük yaşamda duygular daha çok sözsüz yollarla aktarılmaktadır. İletinin alıcıya ulaşmasını zorlaştıran her etkene de gürültü adı verilir.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 325,
+  "title": "Maqsad, faraz, usul",
+  "focus": "Tadqiqot maqsadi, farazi va usulini ilmiy tilda bayon qilasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Maqsad, faraz, usul",
+    "min": 12,
+    "explain": "**Maqsad:**\n[[Bu çalışmanın amacı, … belirlemektir.]] — Bu ishning maqsadi … ni aniqlashdir.\n[[Bu araştırmada … incelenmesi amaçlanmıştır.]] — … ni o‘rganish maqsad qilingan.\nMasalan: [[Bu çalışmanın amacı, gürültünün dikkat üzerindeki etkisini belirlemektir.]]\n[[Bu araştırmada uyku süresinin incelenmesi amaçlanmıştır.]]\n\n**Faraz (hipotez, varsayım):**\n[[Uykusuz kalan kişilerin daha çok hata yapacağı varsayılmıştır.]] — … ko‘proq xato qiladi deb faraz qilingan (**-acağı** — kelajak).\n[[Eğer sıcaklık artarsa tepkime hızlanır.]] — shart bilan faraz.\n[[Gürültü ile hata sayısı arasında bir ilişki olduğu düşünülmektedir.]]\n\n**Usul (yöntem):**\n[[Araştırmaya 120 öğrenci katılmıştır.]]\n[[Katılımcılar rastgele iki gruba ayrılmıştır.]] — Ishtirokchilar tasodifiy ikki guruhga bo‘lingan.\n[[Veriler anket yoluyla toplanmıştır.]] — Ma’lumotlar so‘rovnoma yo‘li bilan yig‘ilgan.\n[[Ölçümler üç kez yinelenmiş, ortalamaları alınmıştır.]]\n\n**yoluyla / aracılığıyla / kullanılarak** — yo‘li bilan / vositasida / ishlatib:\n[[anket yoluyla]], [[kamera aracılığıyla]], [[mikroskop kullanılarak]] (majhul + -arak).\n\n**Sıralama:** [[öncelikle]] — avvalo, [[ardından]] — so‘ngra, [[son olarak]] — nihoyat.\n\n**… olup olmadığı** — bor-yo‘qligi, …mi-yo‘qmi: [[İlişki olup olmadığı araştırılmıştır.]] — Bog‘liqlik bor-yo‘qligi tadqiq qilingan. [[İşe yarayıp yaramadığı]] — foyda berishi-bermasligi.\n\n⚠️ Aldamchi: [[denek]] — tajriba ishtirokchisi, sinaluvchi; [[yöntem]] — usul; [[rastgele]] — tasodifiy; [[örneklem]] — tanlanma (namuna — [[örnek]]).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Bu çalışmanın amacı, gürültünün etkisini belirle___.]]",
+      "opts": [
+       "mektedir",
+       "mektir",
+       "mekti mi",
+       "melidir"
+      ],
+      "a": "mektir",
+      "why": "Maqsad — harakat nomi + dir: [[belirlemektir]].",
+      "sayA": "Bu çalışmanın amacı, gürültünün etkisini belirlemektir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Veriler anket ___ toplanmıştır.]]",
+      "opts": [
+       "yoluyla",
+       "yolunda",
+       "yolca",
+       "yoldan"
+      ],
+      "a": "yoluyla",
+      "why": "[[anket yoluyla]] — so‘rovnoma yo‘li bilan.",
+      "sayA": "Veriler anket yoluyla toplanmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Uykusuz kalanların daha çok hata yap___ varsayılmıştır.]] (qilishi, kelajak)",
+      "opts": [
+       "ınca",
+       "alı",
+       "acağı",
+       "arak"
+      ],
+      "a": "acağı",
+      "why": "Faraz: [[yapacağı varsayılmıştır]].",
+      "sayA": "Uykusuz kalanların daha çok hata yapacağı varsayılmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[İki olay arasında ilişki ___ araştırılmıştır.]] (bor-yo‘qligi)",
+      "opts": [
+       "olup olmadığı",
+       "olan olmayan",
+       "olarak olmadan",
+       "olsa olmasa"
+      ],
+      "a": "olup olmadığı",
+      "why": "[[olup olmadığı]] — bor-yo‘qligi.",
+      "sayA": "İki olay arasında ilişki olup olmadığı araştırılmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ishtirokchilar tasodifiy ikki guruhga bo‘lingan»:",
+      "opts": [
+       "Katılımcılar rast gelip iki grup bulmuştur.",
+       "Katılımcılar rastgele iki gruba ayrılmıştır.",
+       "Katılımcılar iki grubu ayırmaktadır.",
+       "Katılımcılar iki gruptan oluşmamıştır."
+      ],
+      "a": "Katılımcılar rastgele iki gruba ayrılmıştır.",
+      "why": "[[rastgele]] — tasodifiy; majhul: [[ayrılmıştır]].",
+      "sayA": "rastgele"
+     },
+     {
+      "t": "mcq",
+      "q": "[[denek]] — kim?",
+      "opts": [
+       "muharrir",
+       "tanqidchi",
+       "tajriba o‘tkazuvchi",
+       "tajribada sinaluvchi"
+      ],
+      "a": "tajribada sinaluvchi",
+      "why": "[[denek]] — tajriba ishtirokchisi.",
+      "say": "denek"
+     },
+     {
+      "t": "gap",
+      "q": "«Mikroskop ishlatib (kullanılmak) tekshirildi»: Hücreler mikroskop ___ incelenmiştir.",
+      "a": "kullanılarak|kullanilarak",
+      "why": "[[Hücreler mikroskop kullanılarak incelenmiştir.]]",
+      "sayA": "Hücreler mikroskop kullanılarak incelenmiştir."
+     },
+     {
+      "t": "gap",
+      "q": "«… ni o‘rganish maqsad qilingan» (amaçlanmak): Uyku süresinin incelenmesi ___.",
+      "a": "amaçlanmıştır|amaclanmistir",
+      "why": "[[Uyku süresinin incelenmesi amaçlanmıştır.]]",
+      "sayA": "Uyku süresinin incelenmesi amaçlanmıştır."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "varsayım",
+      "pos": "",
+      "uz": "faraz, taxmin",
+      "ex": "Bu varsayım henüz kanıtlanmadı. — Bu faraz hali isbotlanmagan",
+      "pic": "💡"
+     },
+     {
+      "w": "varsaymak",
+      "pos": "",
+      "uz": "faraz qilmoq",
+      "ex": "Her katılımcının dürüst olduğunu varsaydık. — Har ishtirokchi halol deb faraz qildik",
+      "pic": "🤔"
+     },
+     {
+      "w": "yöntem",
+      "pos": "",
+      "uz": "usul, metod",
+      "ex": "Yeni bir ölçüm yöntemi geliştirdiler. — Yangi o‘lchov usulini ishlab chiqdilar",
+      "pic": "🛠️"
+     },
+     {
+      "w": "denek",
+      "pos": "",
+      "uz": "sinaluvchi, tajriba ishtirokchisi",
+      "ex": "Deneye yüz denek katıldı. — Tajribada yuzta sinaluvchi qatnashdi",
+      "pic": "🧑‍🔬"
+     },
+     {
+      "w": "örneklem",
+      "pos": "",
+      "uz": "tanlanma (tadqiqot guruhi)",
+      "ex": "Örneklem yeterince büyük değildi. — Tanlanma yetarlicha katta emas edi",
+      "pic": "👥"
+     },
+     {
+      "w": "rastgele",
+      "pos": "",
+      "uz": "tasodifiy, tavakkal",
+      "ex": "Kartlardan birini rastgele seçtim. — Kartalardan birini tasodifiy tanladim",
+      "pic": "🎴"
+     },
+     {
+      "w": "amaçlamak",
+      "pos": "",
+      "uz": "maqsad qilmoq",
+      "ex": "Bu proje çevreyi korumayı amaçlıyor. — Bu loyiha atrof-muhitni asrashni maqsad qiladi",
+      "pic": "🎯"
+     },
+     {
+      "w": "tepkime",
+      "pos": "",
+      "uz": "(kimyoviy) reaksiya",
+      "ex": "Isı artınca tepkime hızlandı. — Issiqlik oshganda reaksiya tezlashdi",
+      "pic": "🧪"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[amaçlamak]] — ma’nosi?",
+      "opts": [
+       "bog‘, hovli",
+       "hazm qilish",
+       "tarqalmoq, yoyilmoq",
+       "maqsad qilmoq"
+      ],
+      "a": "maqsad qilmoq",
+      "why": "[[Bu proje çevreyi korumayı amaçlıyor.]] — Bu loyiha atrof-muhitni asrashni maqsad qiladi.",
+      "say": "amaçlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "quyun",
+       "yashash joyi ma’lumotnomasi",
+       "huvillab qolmoq",
+       "tasodifiy, tavakkal"
+      ],
+      "a": "tasodifiy, tavakkal",
+      "why": "[[rastgele]] — tasodifiy, tavakkal.",
+      "say": "rastgele"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "faraz, taxmin",
+       "hafsalasi pir bo‘lish",
+       "jurnalistika",
+       "bo‘ri"
+      ],
+      "a": "faraz, taxmin",
+      "why": "[[varsayım]] — faraz, taxmin.",
+      "say": "varsayım"
+     },
+     {
+      "t": "mcq",
+      "q": "«sinaluvchi, tajriba ishtirokchisi» turkchada qaysi?",
+      "opts": [
+       "tutuşmak",
+       "söz",
+       "teyit etmek",
+       "denek"
+      ],
+      "a": "denek",
+      "why": "[[Deneye yüz denek katıldı.]] — Tajribada yuzta sinaluvchi qatnashdi.",
+      "sayA": "denek"
+     },
+     {
+      "t": "mcq",
+      "q": "«faraz qilmoq» turkchada qaysi?",
+      "opts": [
+       "saygılarımla",
+       "varsaymak",
+       "uğramak",
+       "meyve"
+      ],
+      "a": "varsaymak",
+      "why": "[[Her katılımcının dürüst olduğunu varsaydık.]] — Har ishtirokchi halol deb faraz qildik.",
+      "sayA": "varsaymak"
+     },
+     {
+      "t": "mcq",
+      "q": "«faraz, taxmin» turkchada qaysi?",
+      "opts": [
+       "altını çizmek",
+       "varsayım",
+       "pişman",
+       "pasta"
+      ],
+      "a": "varsayım",
+      "why": "[[Bu varsayım henüz kanıtlanmadı.]] — Bu faraz hali isbotlanmagan.",
+      "sayA": "varsayım"
+     },
+     {
+      "t": "mcq",
+      "q": "[[varsayım]] — ma’nosi?",
+      "opts": [
+       "faraz, taxmin",
+       "matbuot",
+       "…ga muvofiq",
+       "tomon"
+      ],
+      "a": "faraz, taxmin",
+      "why": "[[Bu varsayım henüz kanıtlanmadı.]] — Bu faraz hali isbotlanmagan.",
+      "say": "varsayım"
+     },
+     {
+      "t": "mcq",
+      "q": "«usul, metod» turkchada qaysi?",
+      "opts": [
+       "yöntem",
+       "iddia",
+       "hayal",
+       "buluşma"
+      ],
+      "a": "yöntem",
+      "why": "[[Yeni bir ölçüm yöntemi geliştirdiler.]] — Yangi o‘lchov usulini ishlab chiqdilar.",
+      "sayA": "yöntem"
+     },
+     {
+      "t": "mcq",
+      "q": "«tasodifiy, tavakkal» turkchada qaysi?",
+      "opts": [
+       "raket",
+       "rastgele",
+       "dede",
+       "sapak"
+      ],
+      "a": "rastgele",
+      "why": "[[Kartlardan birini rastgele seçtim.]] — Kartalardan birini tasodifiy tanladim.",
+      "sayA": "rastgele"
+     },
+     {
+      "t": "mcq",
+      "q": "«maqsad qilmoq» turkchada qaysi?",
+      "opts": [
+       "tahliye etmek",
+       "ışıldamak",
+       "amaçlamak",
+       "kar"
+      ],
+      "a": "amaçlamak",
+      "why": "[[Bu proje çevreyi korumayı amaçlıyor.]] — Bu loyiha atrof-muhitni asrashni maqsad qiladi.",
+      "sayA": "amaçlamak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yöntem]] — ma’nosi?",
+      "opts": [
+       "ko‘zoynak",
+       "tarjimayi hol, biografiya",
+       "oltin, tilla",
+       "usul, metod"
+      ],
+      "a": "usul, metod",
+      "why": "[[Yeni bir ölçüm yöntemi geliştirdiler.]] — Yangi o‘lchov usulini ishlab chiqdilar.",
+      "say": "yöntem"
+     },
+     {
+      "t": "mcq",
+      "q": "[[rastgele]] — ma’nosi?",
+      "opts": [
+       "muhandis",
+       "uzun",
+       "tasodifiy, tavakkal",
+       "notarius"
+      ],
+      "a": "tasodifiy, tavakkal",
+      "why": "[[Kartlardan birini rastgele seçtim.]] — Kartalardan birini tasodifiy tanladim.",
+      "say": "rastgele"
+     },
+     {
+      "t": "mcq",
+      "q": "[[örneklem]] — ma’nosi?",
+      "opts": [
+       "rasm",
+       "skripka",
+       "tanlanma (tadqiqot guruhi)",
+       "nuqson, kamchilik"
+      ],
+      "a": "tanlanma (tadqiqot guruhi)",
+      "why": "[[Örneklem yeterince büyük değildi.]] — Tanlanma yetarlicha katta emas edi.",
+      "say": "örneklem"
+     },
+     {
+      "t": "mcq",
+      "q": "«tanlanma (tadqiqot guruhi)» turkchada qaysi?",
+      "opts": [
+       "örneklem",
+       "sandık",
+       "kurnaz",
+       "pazartesi"
+      ],
+      "a": "örneklem",
+      "why": "[[Örneklem yeterince büyük değildi.]] — Tanlanma yetarlicha katta emas edi.",
+      "sayA": "örneklem"
+     },
+     {
+      "t": "mcq",
+      "q": "[[tepkime]] — ma’nosi?",
+      "opts": [
+       "(kimyoviy) reaksiya",
+       "jazo, jarima",
+       "gij-gijlamoq, qo‘zg‘atmoq",
+       "haq"
+      ],
+      "a": "(kimyoviy) reaksiya",
+      "why": "[[Isı artınca tepkime hızlandı.]] — Issiqlik oshganda reaksiya tezlashdi.",
+      "say": "tepkime"
+     },
+     {
+      "t": "mcq",
+      "q": "[[denek]] — ma’nosi?",
+      "opts": [
+       "yordam",
+       "sekingina, asta",
+       "sinaluvchi, tajriba ishtirokchisi",
+       "qo‘shiq"
+      ],
+      "a": "sinaluvchi, tajriba ishtirokchisi",
+      "why": "[[Deneye yüz denek katıldı.]] — Tajribada yuzta sinaluvchi qatnashdi.",
+      "say": "denek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tejamkor",
+       "rad etmoq",
+       "fotochaqnoq",
+       "tanlanma (tadqiqot guruhi)"
+      ],
+      "a": "tanlanma (tadqiqot guruhi)",
+      "why": "[[örneklem]] — tanlanma (tadqiqot guruhi).",
+      "say": "örneklem"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tugab qolmoq",
+       "mikroskop",
+       "usul, metod",
+       "vayrona, xaroba"
+      ],
+      "a": "usul, metod",
+      "why": "[[yöntem]] — usul, metod.",
+      "say": "yöntem"
+     },
+     {
+      "t": "mcq",
+      "q": "«(kimyoviy) reaksiya» turkchada qaysi?",
+      "opts": [
+       "iç monolog",
+       "tepkime",
+       "sürekli",
+       "sindirim"
+      ],
+      "a": "tepkime",
+      "why": "[[Isı artınca tepkime hızlandı.]] — Issiqlik oshganda reaksiya tezlashdi.",
+      "sayA": "tepkime"
+     },
+     {
+      "t": "mcq",
+      "q": "[[varsaymak]] — ma’nosi?",
+      "opts": [
+       "faraz qilmoq",
+       "chumoli",
+       "kafolat",
+       "gapirmoq"
+      ],
+      "a": "faraz qilmoq",
+      "why": "[[Her katılımcının dürüst olduğunu varsaydık.]] — Har ishtirokchi halol deb faraz qildik.",
+      "say": "varsaymak"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Müzik ve dikkat: küçük bir araştırma\nGiriş. Pek çok öğrenci müzik dinleyerek ders çalışmaktadır. Müziğin dikkati artırdığını söyleyenler olduğu gibi, dağıttığını düşünenler de vardır. Bu çalışmanın amacı, sözlü ve sözsüz müziğin okuduğunu anlama üzerinde etkisi olup olmadığını belirlemektir. Sözlü müzik dinleyen deneklerin daha düşük puan alacağı varsayılmıştır.\nYöntem. Araştırmaya yaşları 15 ile 17 arasında değişen 90 lise öğrencisi katılmıştır. Denekler rastgele üç gruba ayrılmıştır. Birinci grup sessiz ortamda, ikinci grup sözsüz piyano müziği eşliğinde, üçüncü grup ise sözlü şarkılar eşliğinde aynı metni okumuştur. Okuma için yirmi dakika verilmiş, ardından metinle ilgili on beş soru sorulmuştur. Soruların güçlük düzeyi, daha önce yapılan bir ön uygulama yoluyla belirlenmiştir. Ses düzeyi özel bir aygıt kullanılarak her odada eşit tutulmuştur.\nÖncelikle her grubun ortalama puanı hesaplanmış, ardından gruplar arasındaki fark incelenmiştir. Son olarak öğrencilere, müziğin kendilerini nasıl etkilediğini düşündükleri sorulmuştur.\nSınırlılıklar. Örneklem yalnızca bir okulun öğrencilerinden oluşmaktadır. Ayrıca deneklerin günlük yaşamda müzikle çalışma alışkanlığı olup olmadığı dikkate alınmamıştır. Bu durum sonuçları etkilemiş olabilir. Bu nedenle benzer bir çalışmanın farklı yaş gruplarıyla yapılması yararlı olacaktır.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Tadqiqotning maqsadi nima?",
+      "opts": [
+       "O‘quvchilarga pianino o‘rgatish",
+       "Shovqinni kamaytirish",
+       "Musiqaning matnni tushunishga ta’sirini aniqlash",
+       "Eng yaxshi qo‘shiqni topish"
+      ],
+      "a": "Musiqaning matnni tushunishga ta’sirini aniqlash",
+      "why": "[[sözlü ve sözsüz müziğin okuduğunu anlama üzerinde etkisi olup olmadığını belirlemektir]]",
+      "sayA": "sözlü ve sözsüz müziğin okuduğunu anlama üzerinde etkisi olup olmadığını belirlemektir"
+     },
+     {
+      "t": "mcq",
+      "q": "Faraz qanday edi?",
+      "opts": [
+       "Musiqaning ta’siri yo‘q.",
+       "So‘zli musiqa tinglaganlar past ball oladi.",
+       "Musiqa tinglaganlar yuqori ball oladi.",
+       "Jim xonada past ball olinadi."
+      ],
+      "a": "So‘zli musiqa tinglaganlar past ball oladi.",
+      "why": "[[Sözlü müzik dinleyen deneklerin daha düşük puan alacağı varsayılmıştır.]]",
+      "sayA": "Sözlü müzik dinleyen deneklerin daha düşük puan alacağı varsayılmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "Ikkinchi guruh qanday sharoitda o‘qidi?",
+      "opts": [
+       "jimlikda",
+       "so‘zsiz pianino musiqasi bilan",
+       "so‘zli qo‘shiq bilan",
+       "ko‘chada"
+      ],
+      "a": "so‘zsiz pianino musiqasi bilan",
+      "why": "[[ikinci grup sözsüz piyano müziği eşliğinde]]",
+      "sayA": "ikinci grup sözsüz piyano müziği eşliğinde"
+     },
+     {
+      "t": "mcq",
+      "q": "Cheklovlardan biri qaysi?",
+      "opts": [
+       "Ovoz turlicha edi",
+       "Tanlanma faqat bitta maktabdan",
+       "Savollar sinab ko‘rilmagan edi",
+       "Vaqt juda ko‘p edi"
+      ],
+      "a": "Tanlanma faqat bitta maktabdan",
+      "why": "[[Örneklem yalnızca bir okulun öğrencilerinden oluşmaktadır.]]",
+      "sayA": "Örneklem yalnızca bir okulun öğrencilerinden oluşmaktadır."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Loyiha himoyasi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Çalışmanızın amacını tek cümleyle özetleyebilir misiniz?\nB: Amacımız, kahvaltı yapmanın ders başarısını etkileyip etkilemediğini belirlemekti.\nA: Varsayımınız neydi, neden böyle bir sonuç bekliyordunuz?\nB: Kahvaltı yapan öğrencilerin daha dikkatli olacağını varsaydık.\nA: Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?\nB: Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik.\nA: Örneklemi nasıl belirlediniz, gönüllüler miydi?\nB: Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?",
+       "Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik.",
+       "Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu.",
+       "Çalışmanızın amacını tek cümleyle özetleyebilir misiniz?"
+      ],
+      "a": "Çalışmanızın amacını tek cümleyle özetleyebilir misiniz?",
+      "why": "[[Çalışmanızın amacını tek cümleyle özetleyebilir misiniz?]]",
+      "say": "Çalışmanızın amacını tek cümleyle özetleyebilir misiniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu.",
+       "Amacımız, kahvaltı yapmanın ders başarısını etkileyip etkilemediğini belirlemekti.",
+       "Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?",
+       "Varsayımınız neydi, neden böyle bir sonuç bekliyordunuz?"
+      ],
+      "a": "Amacımız, kahvaltı yapmanın ders başarısını etkileyip etkilemediğini belirlemekti.",
+      "why": "[[Amacımız, kahvaltı yapmanın ders başarısını etkileyip etkilemediğini belirlemekti.]]",
+      "say": "Amacımız, kahvaltı yapmanın ders başarısını etkileyip etkilemediğini belirlemekti."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çalışmanızın amacını tek cümleyle özetleyebilir misiniz?",
+       "Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik.",
+       "Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?",
+       "Varsayımınız neydi, neden böyle bir sonuç bekliyordunuz?"
+      ],
+      "a": "Varsayımınız neydi, neden böyle bir sonuç bekliyordunuz?",
+      "why": "[[Varsayımınız neydi, neden böyle bir sonuç bekliyordunuz?]]",
+      "say": "Varsayımınız neydi, neden böyle bir sonuç bekliyordunuz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?",
+       "Kahvaltı yapan öğrencilerin daha dikkatli olacağını varsaydık.",
+       "Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu.",
+       "Örneklemi nasıl belirlediniz, gönüllüler miydi?"
+      ],
+      "a": "Kahvaltı yapan öğrencilerin daha dikkatli olacağını varsaydık.",
+      "why": "[[Kahvaltı yapan öğrencilerin daha dikkatli olacağını varsaydık.]]",
+      "say": "Kahvaltı yapan öğrencilerin daha dikkatli olacağını varsaydık."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?",
+       "Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik.",
+       "Varsayımınız neydi, neden böyle bir sonuç bekliyordunuz?",
+       "Kahvaltı yapan öğrencilerin daha dikkatli olacağını varsaydık."
+      ],
+      "a": "Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?",
+      "why": "[[Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?]]",
+      "say": "Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik.",
+       "Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu.",
+       "Çalışmanızın amacını tek cümleyle özetleyebilir misiniz?",
+       "Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?"
+      ],
+      "a": "Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik.",
+      "why": "[[Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik.]]",
+      "say": "Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Örneklemi nasıl belirlediniz, gönüllüler miydi?",
+       "Amacımız, kahvaltı yapmanın ders başarısını etkileyip etkilemediğini belirlemekti.",
+       "Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik.",
+       "Çalışmanızın amacını tek cümleyle özetleyebilir misiniz?"
+      ],
+      "a": "Örneklemi nasıl belirlediniz, gönüllüler miydi?",
+      "why": "[[Örneklemi nasıl belirlediniz, gönüllüler miydi?]]",
+      "say": "Örneklemi nasıl belirlediniz, gönüllüler miydi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çalışmanızın amacını tek cümleyle özetleyebilir misiniz?",
+       "Kahvaltı yapan öğrencilerin daha dikkatli olacağını varsaydık.",
+       "Verileri hangi yöntemle topladınız, kaç denekle çalıştınız?",
+       "Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu."
+      ],
+      "a": "Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu.",
+      "why": "[[Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu.]]",
+      "say": "Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu."
+     },
+     {
+      "t": "mcq",
+      "q": "Tadqiqot nimani aniqlamoqchi edi?",
+      "opts": [
+       "Anket qancha vaqt oladi",
+       "Qaysi nonushta mazali",
+       "O‘quvchilar necha soat uxlaydi",
+       "Nonushta o‘zlashtirishga ta’sir qiladimi"
+      ],
+      "a": "Nonushta o‘zlashtirishga ta’sir qiladimi",
+      "why": "[[kahvaltı yapmanın ders başarısını etkileyip etkilemediğini]]",
+      "say": "Amacımız, kahvaltı yapmanın ders başarısını etkileyip etkilemediğini belirlemekti."
+     },
+     {
+      "t": "mcq",
+      "q": "Nechta o‘quvchi so‘roqda qatnashdi?",
+      "opts": [
+       "115",
+       "150",
+       "100",
+       "50"
+      ],
+      "a": "150",
+      "why": "[[Yüz elli öğrenciye anket uyguladık]]",
+      "say": "Yüz elli öğrenciye anket uyguladık, ayrıca ders notlarını inceledik."
+     },
+     {
+      "t": "mcq",
+      "q": "Ishtirokchilar qanday tanlangan?",
+      "opts": [
+       "O‘qituvchi tavsiyasi bilan",
+       "Ro‘yxatdan tasodifiy",
+       "Ixtiyoriy",
+       "A’lochilardan"
+      ],
+      "a": "Ro‘yxatdan tasodifiy",
+      "why": "[[okul listesinden rastgele seçtik]]",
+      "say": "Hayır, okul listesinden rastgele seçtik, böylece sonuçlar daha güvenilir oldu."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kichik tadqiqot rejasini yozing: maqsad, faraz, ishtirokchilar, usul, bosqichlar.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 85,
+    "min_words": 85,
+    "model": "Bu çalışmanın amacı, sabah yürüyüşünün öğrencilerin ruh hâli üzerinde etkisi olup olmadığını belirlemektir. Düzenli yürüyen öğrencilerin kendilerini daha enerjik hissedeceği varsayılmıştır. Araştırmaya yaşları 16 ile 18 arasında değişen seksen öğrenci katılmıştır. Denekler okul listesinden rastgele seçilmiş ve iki eşit gruba ayrılmıştır. Birinci grup dört hafta boyunca her sabah yirmi dakika yürümüş, ikinci grup ise günlük düzenini değiştirmemiştir. Veriler haftada bir uygulanan kısa bir anket yoluyla toplanmıştır. Öncelikle her grubun ortalaması hesaplanmış, ardından sonuçlar karşılaştırılmıştır. Son olarak katılımcılarla görüşme yapılmıştır. Örneklemin küçük olması bu araştırmanın en önemli sınırlılığıdır.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 326,
+  "title": "Raqam, jadval, grafik tili",
+  "focus": "Ma’lumot va grafiklarni ilmiy tilda tasvirlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Raqam, jadval, grafik tili",
+    "min": 12,
+    "explain": "**Foiz va nisbat:**\n[[Katılımcıların yüzde kırkı kadındır.]] — Ishtirokchilarning 40 foizi ayol. Yozuvda: %40’ı (belgi oldinda!).\n[[Her üç kişiden biri]] — har uch kishidan biri; [[üçte ikisi]] — uchdan ikkisi; [[yarısı]] — yarmi; [[dörtte biri]] — choragi (maxraj **-da** bilan oldin).\n[[Katılım oranı yüzde altmıştır.]] — Qatnashuv darajasi 60 foiz.\n\n**O‘sish / kamayish:**\n[[yüzde yirmi artmıştır]] — 20 foiz**ga** oshgan (turkchada jo‘nalish qo‘shimchasi YO‘Q!)\n[[yüzde yirmi oranında azalmıştır]] — 20 foiz miqdorida kamaygan\n[[iki katına çıkmıştır]] — ikki barobarga yetgan\n[[yarı yarıya düşmüştür]] — yarmiga tushgan\n[[30’dan 45’e yükselmiştir]] — 30 dan 45 ga ko‘tarilgan (o‘qilishi: otuzdan kırk beşe)\n[[artış göstermektedir]] — o‘sish ko‘rsatmoqda; [[sabit kalmıştır]] — o‘zgarmagan\n\n**Qiyos:**\n[[Kentlerde bu oran köylere göre daha yüksektir.]] — … qishloqlarga nisbatan yuqoriroq.\n[[En yüksek değer temmuz ayında ölçülmüştür.]]\n[[ortalamanın üzerinde / altında]] — o‘rtachadan yuqori / past\n[[yaklaşık]] — taxminan, [[en az]] — kamida, [[en fazla]] — ko‘pi bilan\n\n**Havola:** [[Tablo 1’de görüldüğü gibi …]] — 1-jadvalda ko‘ringanidek; [[grafiğe göre]] — grafikka ko‘ra; [[buna karşılık]] — bunga qarama-qarshi.\n\n**Sur’at:** [[giderek]] — borgan sari, [[hızla]] — tez, [[kademeli olarak]] — bosqichma-bosqich, [[önemli ölçüde]] — sezilarli darajada.\n\n⚠️ Aldamchi: [[kat]] — barobar ham, qavat ham; [[oran]] — nisbat, daraja; [[sabit]] — o‘zgarmas; [[ölçüt]] — mezon; [[veri]] — ma’lumot, data.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«20 foizga oshgan»:",
+      "opts": [
+       "yüzde yirmi artmıştır",
+       "yüzde yirmiye artmıştır",
+       "yüzde yirmide artmıştır",
+       "yüzde yirminin artmıştır"
+      ],
+      "a": "yüzde yirmi artmıştır",
+      "why": "Turkchada jo‘nalishsiz: [[yüzde yirmi artmıştır]].",
+      "sayA": "yüzde yirmi artmıştır"
+     },
+     {
+      "t": "mcq",
+      "q": "«Uchdan ikkisi»:",
+      "opts": [
+       "üçün ikisi",
+       "üçten ikisi",
+       "ikide üçü",
+       "üçte ikisi"
+      ],
+      "a": "üçte ikisi",
+      "why": "Maxraj -da bilan oldin: [[üçte ikisi]].",
+      "sayA": "üçte ikisi"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Satışlar iki ___ çıkmıştır.]] (ikki barobarga)",
+      "opts": [
+       "katın",
+       "kattan",
+       "katına",
+       "katta"
+      ],
+      "a": "katına",
+      "why": "[[iki katına çıkmak]] — ikki barobar bo‘lmoq.",
+      "sayA": "Satışlar iki katına çıkmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Son üç yılda oran hiç değişmemiş, ___ kalmıştır.]]",
+      "opts": [
+       "sabit",
+       "kademeli",
+       "hızlı",
+       "yüksek"
+      ],
+      "a": "sabit",
+      "why": "[[sabit kalmak]] — o‘zgarmay qolmoq.",
+      "sayA": "Son üç yılda oran hiç değişmemiş, sabit kalmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Kentlerde bu oran köylere ___ daha yüksektir.]] (nisbatan)",
+      "opts": [
+       "göre",
+       "rağmen",
+       "doğru",
+       "kadar"
+      ],
+      "a": "göre",
+      "why": "[[köylere göre]] — qishloqlarga nisbatan.",
+      "sayA": "Kentlerde bu oran köylere göre daha yüksektir."
+     },
+     {
+      "t": "mcq",
+      "q": "40 foiz yozuvda qanday beriladi?",
+      "opts": [
+       "40 %",
+       "40%",
+       "%40",
+       "40-%"
+      ],
+      "a": "%40",
+      "why": "Turkchada foiz belgisi oldinda: %40 ([[yüzde kırk]]).",
+      "sayA": "yüzde kırk"
+     },
+     {
+      "t": "gap",
+      "q": "«Har uch kishidan biri»: Her üç ___ biri",
+      "a": "kişiden|kisiden",
+      "why": "[[Her üç kişiden biri]]",
+      "sayA": "Her üç kişiden biri"
+     },
+     {
+      "t": "gap",
+      "q": "«1-jadvalda ko‘ringanidek» (görülmek): Tablo 1’de ___ gibi",
+      "a": "görüldüğü|goruldugu",
+      "why": "[[Tablo 1’de görüldüğü gibi]]",
+      "sayA": "Tablo 1’de görüldüğü gibi"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "veri",
+      "pos": "",
+      "uz": "ma’lumot, data",
+      "ex": "Veriler bilgisayarda saklanıyor. — Ma’lumotlar kompyuterda saqlanyapti",
+      "pic": "💾"
+     },
+     {
+      "w": "oran",
+      "pos": "",
+      "uz": "nisbat, daraja, foiz",
+      "ex": "Okuma oranı her yıl artıyor. — O‘qish darajasi har yil oshyapti",
+      "pic": "📊"
+     },
+     {
+      "w": "sabit",
+      "pos": "",
+      "uz": "o‘zgarmas, doimiy",
+      "ex": "Odanın sıcaklığı sabit tutuldu. — Xona harorati o‘zgarmas saqlandi",
+      "pic": "📏"
+     },
+     {
+      "w": "ortalama",
+      "pos": "",
+      "uz": "o‘rtacha",
+      "ex": "Ortalama sıcaklık on beş dereceydi. — O‘rtacha harorat o‘n besh daraja edi",
+      "pic": "🌡️"
+     },
+     {
+      "w": "yaklaşık",
+      "pos": "",
+      "uz": "taxminan",
+      "ex": "Yaklaşık iki bin kişi katıldı. — Taxminan ikki ming kishi qatnashdi",
+      "pic": "🔢"
+     },
+     {
+      "w": "kademeli",
+      "pos": "",
+      "uz": "bosqichma-bosqich",
+      "ex": "Fiyatlarda kademeli bir artış var. — Narxlarda bosqichma-bosqich o‘sish bor",
+      "pic": "📶"
+     },
+     {
+      "w": "artış",
+      "pos": "",
+      "uz": "o‘sish, oshish",
+      "ex": "Nüfusta büyük bir artış görüldü. — Aholida katta o‘sish ko‘rildi",
+      "pic": "📈"
+     },
+     {
+      "w": "ölçüt",
+      "pos": "",
+      "uz": "mezon",
+      "ex": "Başarının tek ölçütü not değildir. — Muvaffaqiyatning yagona mezoni baho emas",
+      "pic": "✅"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«taxminan» turkchada qaysi?",
+      "opts": [
+       "yaklaşık",
+       "korkmak",
+       "dağ",
+       "konuk"
+      ],
+      "a": "yaklaşık",
+      "why": "[[Yaklaşık iki bin kişi katıldı.]] — Taxminan ikki ming kishi qatnashdi.",
+      "sayA": "yaklaşık"
+     },
+     {
+      "t": "mcq",
+      "q": "«nisbat, daraja, foiz» turkchada qaysi?",
+      "opts": [
+       "kerpeten",
+       "kuraklık",
+       "sessiz",
+       "oran"
+      ],
+      "a": "oran",
+      "why": "[[Okuma oranı her yıl artıyor.]] — O‘qish darajasi har yil oshyapti.",
+      "sayA": "oran"
+     },
+     {
+      "t": "mcq",
+      "q": "«ma’lumot, data» turkchada qaysi?",
+      "opts": [
+       "veri",
+       "barkod",
+       "saat",
+       "kıyaslamak"
+      ],
+      "a": "veri",
+      "why": "[[Veriler bilgisayarda saklanıyor.]] — Ma’lumotlar kompyuterda saqlanyapti.",
+      "sayA": "veri"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘zgarmas, doimiy",
+       "xotira",
+       "yanglish tasavvur, adashish",
+       "qulupnay"
+      ],
+      "a": "o‘zgarmas, doimiy",
+      "why": "[[sabit]] — o‘zgarmas, doimiy.",
+      "say": "sabit"
+     },
+     {
+      "t": "mcq",
+      "q": "«mezon» turkchada qaysi?",
+      "opts": [
+       "delil",
+       "kalkmak",
+       "ölçüt",
+       "el feneri"
+      ],
+      "a": "ölçüt",
+      "why": "[[Başarının tek ölçütü not değildir.]] — Muvaffaqiyatning yagona mezoni baho emas.",
+      "sayA": "ölçüt"
+     },
+     {
+      "t": "mcq",
+      "q": "[[veri]] — ma’nosi?",
+      "opts": [
+       "takrorlamoq",
+       "qirilib ketmoq (tur, avlod)",
+       "ishsiz",
+       "ma’lumot, data"
+      ],
+      "a": "ma’lumot, data",
+      "why": "[[Veriler bilgisayarda saklanıyor.]] — Ma’lumotlar kompyuterda saqlanyapti.",
+      "say": "veri"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ölçüt]] — ma’nosi?",
+      "opts": [
+       "zararli",
+       "vakil",
+       "poyezd",
+       "mezon"
+      ],
+      "a": "mezon",
+      "why": "[[Başarının tek ölçütü not değildir.]] — Muvaffaqiyatning yagona mezoni baho emas.",
+      "say": "ölçüt"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kademeli]] — ma’nosi?",
+      "opts": [
+       "bosqichma-bosqich",
+       "nikotin",
+       "ruxsat etilgan, erkin",
+       "sharafmand bo‘lmoq"
+      ],
+      "a": "bosqichma-bosqich",
+      "why": "[[Fiyatlarda kademeli bir artış var.]] — Narxlarda bosqichma-bosqich o‘sish bor.",
+      "say": "kademeli"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "keyin",
+       "rad etmoq",
+       "suyak",
+       "mezon"
+      ],
+      "a": "mezon",
+      "why": "[[ölçüt]] — mezon.",
+      "say": "ölçüt"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kichik",
+       "ipak",
+       "qahva piyolachasi, finjon",
+       "nisbat, daraja, foiz"
+      ],
+      "a": "nisbat, daraja, foiz",
+      "why": "[[oran]] — nisbat, daraja, foiz.",
+      "say": "oran"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘rtacha» turkchada qaysi?",
+      "opts": [
+       "kovmak",
+       "gök bilimci",
+       "ortalama",
+       "henüz"
+      ],
+      "a": "ortalama",
+      "why": "[[Ortalama sıcaklık on beş dereceydi.]] — O‘rtacha harorat o‘n besh daraja edi.",
+      "sayA": "ortalama"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sabit]] — ma’nosi?",
+      "opts": [
+       "bosh sarlavha, manshet",
+       "chipta",
+       "o‘zgarmas, doimiy",
+       "birja"
+      ],
+      "a": "o‘zgarmas, doimiy",
+      "why": "[[Odanın sıcaklığı sabit tutuldu.]] — Xona harorati o‘zgarmas saqlandi.",
+      "say": "sabit"
+     },
+     {
+      "t": "mcq",
+      "q": "[[artış]] — ma’nosi?",
+      "opts": [
+       "o‘sish, oshish",
+       "oshqozon",
+       "gazlama, mato",
+       "ega"
+      ],
+      "a": "o‘sish, oshish",
+      "why": "[[Nüfusta büyük bir artış görüldü.]] — Aholida katta o‘sish ko‘rildi.",
+      "say": "artış"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘sish, oshish» turkchada qaysi?",
+      "opts": [
+       "artış",
+       "verimli",
+       "abla",
+       "batmak"
+      ],
+      "a": "artış",
+      "why": "[[Nüfusta büyük bir artış görüldü.]] — Aholida katta o‘sish ko‘rildi.",
+      "sayA": "artış"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nusxa, fotokopiya",
+       "maqtov",
+       "o‘sish, oshish",
+       "uzluksiz, doim"
+      ],
+      "a": "o‘sish, oshish",
+      "why": "[[artış]] — o‘sish, oshish.",
+      "say": "artış"
+     },
+     {
+      "t": "mcq",
+      "q": "[[oran]] — ma’nosi?",
+      "opts": [
+       "million",
+       "nisbat, daraja, foiz",
+       "kubok",
+       "bank"
+      ],
+      "a": "nisbat, daraja, foiz",
+      "why": "[[Okuma oranı her yıl artıyor.]] — O‘qish darajasi har yil oshyapti.",
+      "say": "oran"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ortalama]] — ma’nosi?",
+      "opts": [
+       "modomiki",
+       "zinapoya",
+       "o‘rtacha",
+       "uchrashtirmoq, birlashtirmoq"
+      ],
+      "a": "o‘rtacha",
+      "why": "[[Ortalama sıcaklık on beş dereceydi.]] — O‘rtacha harorat o‘n besh daraja edi.",
+      "say": "ortalama"
+     },
+     {
+      "t": "mcq",
+      "q": "«bosqichma-bosqich» turkchada qaysi?",
+      "opts": [
+       "kademeli",
+       "yemek",
+       "tava",
+       "danışan"
+      ],
+      "a": "kademeli",
+      "why": "[[Fiyatlarda kademeli bir artış var.]] — Narxlarda bosqichma-bosqich o‘sish bor.",
+      "sayA": "kademeli"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘zgarmas, doimiy» turkchada qaysi?",
+      "opts": [
+       "haftalık",
+       "sabit",
+       "tasarruf",
+       "bakteri"
+      ],
+      "a": "sabit",
+      "why": "[[Odanın sıcaklığı sabit tutuldu.]] — Xona harorati o‘zgarmas saqlandi.",
+      "sayA": "sabit"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yaklaşık]] — ma’nosi?",
+      "opts": [
+       "taxminan",
+       "kuyov",
+       "jamoatchilik fikri",
+       "sabrsiz"
+      ],
+      "a": "taxminan",
+      "why": "[[Yaklaşık iki bin kişi katıldı.]] — Taxminan ikki ming kishi qatnashdi.",
+      "say": "yaklaşık"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Bir kentin okuma haritası\nOrta büyüklükte bir kentte halkın okuma alışkanlıklarını belirlemek amacıyla 2.000 kişiyle bir anket yapılmıştır. Örneklem, kentin yaş dağılımına uygun olarak rastgele seçilmiştir. Katılımcıların yaklaşık yarısı kadınlardan oluşmaktadır.\nTablo 1’de görüldüğü gibi, katılımcıların %62’si son bir yılda en az bir kitap okuduğunu belirtmiştir. Buna karşılık her beş kişiden biri hiç kitap okumamıştır; geri kalanlar ise okumaya başladığı kitabı bitirememiştir. Kişi başına düşen ortalama kitap sayısı yılda altıdır. Ancak bu ortalama yanıltıcı olabilir: Okurların onda biri, okunan bütün kitapların neredeyse yarısını tek başına okumaktadır.\nYaş gruplarına göre incelendiğinde, en yüksek oran 18-24 yaş grubunda ölçülmüştür. Otuz yaşından sonra oran kademeli olarak düşmekte, altmış yaşın üzerinde ise yeniden artış göstermektedir. Araştırmacılar bunu, çalışma yaşamının yoğunluğuyla açıklamaktadır.\nSon on yılın verileri karşılaştırıldığında dikkat çekici bir değişim görülmektedir. Basılı kitap okuyanların oranı %71’den %58’e düşmüş, sesli kitap dinleyenlerin oranı ise iki katına çıkmıştır. Kütüphane üyeliği sabit kalmış, buna karşılık çevrim içi kütüphanelerin kullanımı önemli ölçüde artmıştır.\nBu veriler, insanların daha az okuduğundan çok, farklı biçimlerde okuduğunu düşündürmektedir. Bununla birlikte, sesli kitabın okuma sayılıp sayılmayacağı hâlâ tartışılmaktadır.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "So‘rovda nechta kishi qatnashgan?",
+      "opts": [
+       "2000",
+       "200",
+       "620",
+       "20 000"
+      ],
+      "a": "2000",
+      "why": "[[2.000 kişiyle bir anket yapılmıştır]]",
+      "sayA": "2.000 kişiyle bir anket yapılmıştır"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega o‘rtacha son chalg‘itishi mumkin?",
+      "opts": [
+       "Faqat ayollar so‘ralgan.",
+       "O‘quvchilarning o‘ndan biri kitoblarning qariyb yarmini o‘qiydi.",
+       "Tanlanma juda kichik.",
+       "Kitob soni sanalmagan."
+      ],
+      "a": "O‘quvchilarning o‘ndan biri kitoblarning qariyb yarmini o‘qiydi.",
+      "why": "[[Okurların onda biri, okunan bütün kitapların neredeyse yarısını tek başına okumaktadır.]]",
+      "sayA": "Okurların onda biri, okunan bütün kitapların neredeyse yarısını tek başına okumaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "30 yoshdan keyin o‘qish darajasi qanday o‘zgaradi?",
+      "opts": [
+       "asta-sekin kamayadi",
+       "keskin oshadi",
+       "o‘zgarmaydi",
+       "ikki barobar bo‘ladi"
+      ],
+      "a": "asta-sekin kamayadi",
+      "why": "[[Otuz yaşından sonra oran kademeli olarak düşmekte]]",
+      "sayA": "Otuz yaşından sonra oran kademeli olarak düşmekte"
+     },
+     {
+      "t": "mcq",
+      "q": "So‘nggi o‘n yilda nima ikki barobarga oshdi?",
+      "opts": [
+       "kutubxona a’zolari",
+       "bosma kitob o‘quvchilar",
+       "kitob narxi",
+       "audiokitob tinglovchilar ulushi"
+      ],
+      "a": "audiokitob tinglovchilar ulushi",
+      "why": "[[sesli kitap dinleyenlerin oranı ise iki katına çıkmıştır]]",
+      "sayA": "sesli kitap dinleyenlerin oranı ise iki katına çıkmıştır"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Grafik sharhi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Şimdi ikinci grafiğe bakalım, burada su tüketiminin yıllara göre değişimi görülüyor.\nB: Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?\nA: Güzel soru. O yıl kentin nüfusu yüzde yirmi artmış, tüketim de ona bağlı yükselmiş.\nB: Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor.\nA: Çok doğru bir gözlem. Demek ki sorun israf değil, nüfus artışı.\nB: Son iki yılda ise küçük bir düşüş var, bunun nedeni ne olabilir?\nA: Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor.",
+       "Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor.",
+       "Şimdi ikinci grafiğe bakalım, burada su tüketiminin yıllara göre değişimi görülüyor.",
+       "Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?"
+      ],
+      "a": "Şimdi ikinci grafiğe bakalım, burada su tüketiminin yıllara göre değişimi görülüyor.",
+      "why": "[[Şimdi ikinci grafiğe bakalım, burada su tüketiminin yıllara göre değişimi görülüyor.]]",
+      "say": "Şimdi ikinci grafiğe bakalım, burada su tüketiminin yıllara göre değişimi görülüyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Son iki yılda ise küçük bir düşüş var, bunun nedeni ne olabilir?",
+       "Şimdi ikinci grafiğe bakalım, burada su tüketiminin yıllara göre değişimi görülüyor.",
+       "Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?",
+       "Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor."
+      ],
+      "a": "Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?",
+      "why": "[[Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?]]",
+      "say": "Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor.",
+       "Güzel soru. O yıl kentin nüfusu yüzde yirmi artmış, tüketim de ona bağlı yükselmiş.",
+       "Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?",
+       "Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor."
+      ],
+      "a": "Güzel soru. O yıl kentin nüfusu yüzde yirmi artmış, tüketim de ona bağlı yükselmiş.",
+      "why": "[[Güzel soru. O yıl kentin nüfusu yüzde yirmi artmış, tüketim de ona bağlı yükselmiş.]]",
+      "say": "Güzel soru. O yıl kentin nüfusu yüzde yirmi artmış, tüketim de ona bağlı yükselmiş."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor.",
+       "Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?",
+       "Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor.",
+       "Şimdi ikinci grafiğe bakalım, burada su tüketiminin yıllara göre değişimi görülüyor."
+      ],
+      "a": "Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor.",
+      "why": "[[Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor.]]",
+      "say": "Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Son iki yılda ise küçük bir düşüş var, bunun nedeni ne olabilir?",
+       "Çok doğru bir gözlem. Demek ki sorun israf değil, nüfus artışı.",
+       "Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor.",
+       "Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor."
+      ],
+      "a": "Çok doğru bir gözlem. Demek ki sorun israf değil, nüfus artışı.",
+      "why": "[[Çok doğru bir gözlem. Demek ki sorun israf değil, nüfus artışı.]]",
+      "say": "Çok doğru bir gözlem. Demek ki sorun israf değil, nüfus artışı."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Son iki yılda ise küçük bir düşüş var, bunun nedeni ne olabilir?",
+       "Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?",
+       "Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor.",
+       "Güzel soru. O yıl kentin nüfusu yüzde yirmi artmış, tüketim de ona bağlı yükselmiş."
+      ],
+      "a": "Son iki yılda ise küçük bir düşüş var, bunun nedeni ne olabilir?",
+      "why": "[[Son iki yılda ise küçük bir düşüş var, bunun nedeni ne olabilir?]]",
+      "say": "Son iki yılda ise küçük bir düşüş var, bunun nedeni ne olabilir?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Son iki yılda ise küçük bir düşüş var, bunun nedeni ne olabilir?",
+       "Çok doğru bir gözlem. Demek ki sorun israf değil, nüfus artışı.",
+       "Hocam, iki bin on beşten sonra çizgi neden birdenbire yükseliyor?",
+       "Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor."
+      ],
+      "a": "Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor.",
+      "why": "[[Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor.]]",
+      "say": "Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Iste’mol nega oshgan?",
+      "opts": [
+       "aholi 20 foizga oshgani uchun",
+       "narx tushgani uchun",
+       "quvurlar eskirgani uchun",
+       "isrof ko‘paygani uchun"
+      ],
+      "a": "aholi 20 foizga oshgani uchun",
+      "why": "[[O yıl kentin nüfusu yüzde yirmi artmış]]",
+      "say": "Güzel soru. O yıl kentin nüfusu yüzde yirmi artmış, tüketim de ona bağlı yükselmiş."
+     },
+     {
+      "t": "mcq",
+      "q": "Kishi boshiga iste’mol qanday?",
+      "opts": [
+       "yarmiga tushgan",
+       "aniqlanmagan",
+       "o‘zgarmagan",
+       "ikki barobar oshgan"
+      ],
+      "a": "o‘zgarmagan",
+      "why": "[[kişi başına tüketim sabit kalmış]]",
+      "say": "Ama kişi başına tüketim sabit kalmış, kırmızı çizgi hiç oynamıyor."
+     },
+     {
+      "t": "mcq",
+      "q": "So‘nggi ikki yildagi pasayish sababi nima?",
+      "opts": [
+       "Yangi quvurlar tufayli yo‘qotish yarmiga kamaygan.",
+       "Suv qimmatlashgan.",
+       "Aholi ko‘chib ketgan.",
+       "Yomg‘ir ko‘p yog‘gan."
+      ],
+      "a": "Yangi quvurlar tufayli yo‘qotish yarmiga kamaygan.",
+      "why": "[[Yeni borular sayesinde kayıplar yarı yarıya azalmış]]",
+      "say": "Yeni borular sayesinde kayıplar yarı yarıya azalmış, raporda öyle yazıyor."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Haqiqiy yoki o‘ylab topilgan so‘rovnoma natijalarini raqam, foiz va qiyos bilan tasvirlang.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 85,
+    "min_words": 85,
+    "model": "Okulumuzda öğrencilerin ulaşım biçimlerini belirlemek amacıyla iki yüz kişiyle bir anket yapılmıştır. Tablo 1’de görüldüğü gibi, öğrencilerin yarısı okula yürüyerek gelmektedir. Her dört öğrenciden biri otobüsü tercih etmekte, yaklaşık yüzde onu ise bisiklet kullanmaktadır. Geri kalan öğrenciler okula aile arabasıyla gelmektedir. Geçen yılın verileriyle karşılaştırıldığında bisiklet kullananların oranı iki katına çıkmıştır. Buna karşılık araba kullanımı yüzde on azalmıştır. Yürüyenlerin oranı ise sabit kalmıştır. En yüksek bisiklet oranı onuncu sınıflarda ölçülmüştür. Bu artış, okulun önüne yapılan yeni bisiklet yoluyla açıklanabilir. Bununla birlikte, kış aylarında oranın düştüğü görülmektedir.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 327,
+  "title": "Sabab va oqibat",
+  "focus": "Ilmiy matnda sabab-oqibat munosabatini turli vositalar bilan ifodalaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Sabab va oqibat",
+    "min": 12,
+    "explain": "**Sababni bildiruvchilar:**\not + [[nedeniyle / yüzünden / sayesinde / sonucunda]]:\n[[kuraklık nedeniyle]] — qurg‘oqchilik sababli (xolis)\n[[ihmal yüzünden]] — beparvolik tufayli (salbiy)\n[[aşı sayesinde]] — emlash sharofati bilan (ijobiy)\n[[deprem sonucunda]] — zilzila natijasida\nfe’l: **-ması nedeniyle / -dığı için / -dığından**: [[yağışın azalması nedeniyle]], [[yağış azaldığından]]\n\n**Fe’llar:**\n**-e** yol açmak: [[Sigara birçok hastalığa yol açar.]] — … olib keladi.\n[[Bu durum verimi etkilemektedir.]] — … ta’sir qiladi (**-i** kelishigi! o‘zbekcha «-ga ta’sir»).\n[[Sorun, plansızlıktan kaynaklanmaktadır.]] — … dan kelib chiqadi.\n[[Hava kirliliği erken ölümlere neden olur.]] — … sabab bo‘ladi.\n[[Çevre bilinci geri dönüşümü artırır.]] — … oshiradi.\n\n**Oqibat bog‘lovchilari:** [[bu nedenle]], [[dolayısıyla]] — shu bois, demak; [[sonuç olarak]] — natijada; [[böylece]] — shunday qilib; [[bunun sonucunda]].\n[[Yağışlar azaldı; dolayısıyla üretim düştü.]]\n\n**Bog‘liqlik:** **-e** bağlı olarak: [[sıcaklığa bağlı olarak değişir]] — haroratga bog‘liq holda o‘zgaradi; [[…, hava koşullarına bağlıdır]].\n**Ehtiyot ifodasi:** [[etkili olabilir]], [[rol oynayabilir]], [[ilişkili olduğu düşünülmektedir]]. Bog‘liqlik (ilişki) hali sababiyat (nedensellik) emas!\n\n**-dıkça / -ması durumunda:** [[Sıcaklık arttıkça buzullar erir.]] — oshgani sari; [[Artması durumunda]] — oshgan taqdirda.\n\n⚠️ Aldamchi: [[etken]] — omil; [[etki]] — ta’sir; [[verim]] — hosildorlik, samaradorlik; [[erimek]] — erimoq; [[aşı]] — emlash, vaksina (osh emas!).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Sigara birçok hastalığa yol ___.]]",
+      "opts": [
+       "verir",
+       "çıkar",
+       "açar",
+       "alır"
+      ],
+      "a": "açar",
+      "why": "[[yol açmak]] — olib kelmoq, sabab bo‘lmoq.",
+      "sayA": "Sigara birçok hastalığa yol açar."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu durum verim___ etkilemektedir.]]",
+      "opts": [
+       "de",
+       "i",
+       "den",
+       "e"
+      ],
+      "a": "i",
+      "why": "[[etkilemek]] -i kelishigini oladi: [[verimi etkilemektedir]].",
+      "sayA": "Bu durum verimi etkilemektedir."
+     },
+     {
+      "t": "mcq",
+      "q": "Ijobiy natija uchun mos so‘z: [[Aşı ___ hastalık yok edilmiştir.]]",
+      "opts": [
+       "yüzünden",
+       "karşın",
+       "rağmen",
+       "sayesinde"
+      ],
+      "a": "sayesinde",
+      "why": "[[sayesinde]] — sharofati bilan.",
+      "sayA": "Aşı sayesinde hastalık yok edilmiştir."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Sorun, plansızlık___ kaynaklanmaktadır.]]",
+      "opts": [
+       "ta",
+       "ı",
+       "tan",
+       "a"
+      ],
+      "a": "tan",
+      "why": "**-den** kaynaklanmak: [[plansızlıktan kaynaklanmaktadır]].",
+      "sayA": "Sorun, plansızlıktan kaynaklanmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[dolayısıyla]] — ma’nosi?",
+      "opts": [
+       "shunga qaramay",
+       "masalan",
+       "aylanib",
+       "shu bois, demak"
+      ],
+      "a": "shu bois, demak",
+      "why": "[[Yağışlar azaldı; dolayısıyla üretim düştü.]]",
+      "say": "dolayısıyla"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Sıcaklık art___ buzullar erir.]] (oshgani sari)",
+      "opts": [
+       "tıkça",
+       "ınca da",
+       "ıp",
+       "madan"
+      ],
+      "a": "tıkça",
+      "why": "[[arttıkça]] — oshgani sari.",
+      "sayA": "Sıcaklık arttıkça buzullar erir."
+     },
+     {
+      "t": "gap",
+      "q": "«Havo ifloslanishi kasalliklarga sabab bo‘ladi»: Hava kirliliği hastalıklara neden ___.",
+      "a": "olur|olmaktadır|olmaktadir",
+      "why": "[[Hava kirliliği hastalıklara neden olur.]]",
+      "sayA": "Hava kirliliği hastalıklara neden olur."
+     },
+     {
+      "t": "gap",
+      "q": "«Haroratga bog‘liq holda o‘zgaradi»: Sıcaklığa ___ olarak değişir.",
+      "a": "bağlı|bagli",
+      "why": "[[Sıcaklığa bağlı olarak değişir.]]",
+      "sayA": "Sıcaklığa bağlı olarak değişir."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "yol açmak",
+      "pos": "",
+      "uz": "olib kelmoq, sabab bo‘lmoq",
+      "ex": "Küçük bir hata kazaya yol açtı. — Kichik bir xato avariyaga olib keldi",
+      "pic": "⚠️"
+     },
+     {
+      "w": "kaynaklanmak",
+      "pos": "",
+      "uz": "kelib chiqmoq",
+      "ex": "Bu hata dikkatsizlikten kaynaklandı. — Bu xato e’tiborsizlikdan kelib chiqdi",
+      "pic": "🌱"
+     },
+     {
+      "w": "etken",
+      "pos": "",
+      "uz": "omil",
+      "ex": "Başarıda en önemli etken sabırdır. — Muvaffaqiyatda eng muhim omil — sabr",
+      "pic": "🔑"
+     },
+     {
+      "w": "nedeniyle",
+      "pos": "",
+      "uz": "sababli",
+      "ex": "Yağmur nedeniyle maç ertelendi. — Yomg‘ir sababli o‘yin qoldirildi",
+      "pic": "🌧️"
+     },
+     {
+      "w": "verim",
+      "pos": "",
+      "uz": "hosildorlik, samara",
+      "ex": "Bu yıl tarlanın verimi arttı. — Bu yil dalaning hosildorligi oshdi",
+      "pic": "🌽"
+     },
+     {
+      "w": "bitki örtüsü",
+      "pos": "",
+      "uz": "o‘simlik qoplami",
+      "ex": "Bitki örtüsü toprağı korur. — O‘simlik qoplami tuproqni himoya qiladi",
+      "pic": "🌿"
+     },
+     {
+      "w": "ağaçlandırmak",
+      "pos": "",
+      "uz": "ko‘kalamzorlashtirmoq",
+      "ex": "Gönüllüler tepeyi ağaçlandırdı. — Ko‘ngillilar tepalikni ko‘kalamzorlashtirdi",
+      "pic": "🌳"
+     },
+     {
+      "w": "nedensellik",
+      "pos": "",
+      "uz": "sababiyat",
+      "ex": "Her ilişki nedensellik anlamına gelmez. — Har bog‘liqlik sababiyat degani emas",
+      "pic": "🔗"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[yol açmak]] — ma’nosi?",
+      "opts": [
+       "diqqatga sazovor",
+       "olib kelmoq, sabab bo‘lmoq",
+       "taqiqlangan, taqiq",
+       "ranjimoq, o‘ziga olmoq"
+      ],
+      "a": "olib kelmoq, sabab bo‘lmoq",
+      "why": "[[Küçük bir hata kazaya yol açtı.]] — Kichik bir xato avariyaga olib keldi.",
+      "say": "yol açmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[verim]] — ma’nosi?",
+      "opts": [
+       "imtihon xavotiri",
+       "ovunmoq",
+       "hosildorlik, samara",
+       "majlis"
+      ],
+      "a": "hosildorlik, samara",
+      "why": "[[Bu yıl tarlanın verimi arttı.]] — Bu yil dalaning hosildorligi oshdi.",
+      "say": "verim"
+     },
+     {
+      "t": "mcq",
+      "q": "«hosildorlik, samara» turkchada qaysi?",
+      "opts": [
+       "tansiyon",
+       "verim",
+       "ihmal etmek",
+       "afallamak"
+      ],
+      "a": "verim",
+      "why": "[[Bu yıl tarlanın verimi arttı.]] — Bu yil dalaning hosildorligi oshdi.",
+      "sayA": "verim"
+     },
+     {
+      "t": "mcq",
+      "q": "[[bitki örtüsü]] — ma’nosi?",
+      "opts": [
+       "o‘zbek",
+       "yodlamoq",
+       "uzun",
+       "o‘simlik qoplami"
+      ],
+      "a": "o‘simlik qoplami",
+      "why": "[[Bitki örtüsü toprağı korur.]] — O‘simlik qoplami tuproqni himoya qiladi.",
+      "say": "bitki örtüsü"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nedeniyle]] — ma’nosi?",
+      "opts": [
+       "payqamoq, sezmoq",
+       "kir yuvish vositasi",
+       "taqdimot",
+       "sababli"
+      ],
+      "a": "sababli",
+      "why": "[[Yağmur nedeniyle maç ertelendi.]] — Yomg‘ir sababli o‘yin qoldirildi.",
+      "say": "nedeniyle"
+     },
+     {
+      "t": "mcq",
+      "q": "«kelib chiqmoq» turkchada qaysi?",
+      "opts": [
+       "sona ermek",
+       "kaynaklanmak",
+       "kurulamak",
+       "sınav kaygısı"
+      ],
+      "a": "kaynaklanmak",
+      "why": "[[Bu hata dikkatsizlikten kaynaklandı.]] — Bu xato e’tiborsizlikdan kelib chiqdi.",
+      "sayA": "kaynaklanmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«olib kelmoq, sabab bo‘lmoq» turkchada qaysi?",
+      "opts": [
+       "yardımsever",
+       "varmak",
+       "kabaca",
+       "yol açmak"
+      ],
+      "a": "yol açmak",
+      "why": "[[Küçük bir hata kazaya yol açtı.]] — Kichik bir xato avariyaga olib keldi.",
+      "sayA": "yol açmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘kalamzorlashtirmoq» turkchada qaysi?",
+      "opts": [
+       "kulak misafiri olmak",
+       "damla",
+       "paylaşmak",
+       "ağaçlandırmak"
+      ],
+      "a": "ağaçlandırmak",
+      "why": "[[Gönüllüler tepeyi ağaçlandırdı.]] — Ko‘ngillilar tepalikni ko‘kalamzorlashtirdi.",
+      "sayA": "ağaçlandırmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘simlik qoplami» turkchada qaysi?",
+      "opts": [
+       "deney",
+       "bitki örtüsü",
+       "kronometre",
+       "ödev"
+      ],
+      "a": "bitki örtüsü",
+      "why": "[[Bitki örtüsü toprağı korur.]] — O‘simlik qoplami tuproqni himoya qiladi.",
+      "sayA": "bitki örtüsü"
+     },
+     {
+      "t": "mcq",
+      "q": "[[etken]] — ma’nosi?",
+      "opts": [
+       "chegara qo‘ymoq",
+       "mashq, o‘quv mashg‘uloti",
+       "omil",
+       "(sun’iy) yo‘ldosh"
+      ],
+      "a": "omil",
+      "why": "[[Başarıda en önemli etken sabırdır.]] — Muvaffaqiyatda eng muhim omil — sabr.",
+      "say": "etken"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ağaçlandırmak]] — ma’nosi?",
+      "opts": [
+       "olg‘a siljimoq, rivojlanmoq",
+       "ko‘kalamzorlashtirmoq",
+       "chiroyli, yaxshi",
+       "ilova (telefon)"
+      ],
+      "a": "ko‘kalamzorlashtirmoq",
+      "why": "[[Gönüllüler tepeyi ağaçlandırdı.]] — Ko‘ngillilar tepalikni ko‘kalamzorlashtirdi.",
+      "say": "ağaçlandırmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«sababli» turkchada qaysi?",
+      "opts": [
+       "puslu",
+       "uyum sağlamak",
+       "nedeniyle",
+       "görüş"
+      ],
+      "a": "nedeniyle",
+      "why": "[[Yağmur nedeniyle maç ertelendi.]] — Yomg‘ir sababli o‘yin qoldirildi.",
+      "sayA": "nedeniyle"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "izolyatsiya",
+       "salat",
+       "ko‘kalamzorlashtirmoq",
+       "devor"
+      ],
+      "a": "ko‘kalamzorlashtirmoq",
+      "why": "[[ağaçlandırmak]] — ko‘kalamzorlashtirmoq.",
+      "say": "ağaçlandırmak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "olib kelmoq, sabab bo‘lmoq",
+       "dardini to‘kib solmoq",
+       "sherik",
+       "ta’riflamoq"
+      ],
+      "a": "olib kelmoq, sabab bo‘lmoq",
+      "why": "[[yol açmak]] — olib kelmoq, sabab bo‘lmoq.",
+      "say": "yol açmak"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "meva sharbati",
+       "xat",
+       "yomg‘ir",
+       "omil"
+      ],
+      "a": "omil",
+      "why": "[[etken]] — omil.",
+      "say": "etken"
+     },
+     {
+      "t": "mcq",
+      "q": "«sababiyat» turkchada qaysi?",
+      "opts": [
+       "nedensellik",
+       "haşlamak",
+       "sahip",
+       "koşmak"
+      ],
+      "a": "nedensellik",
+      "why": "[[Her ilişki nedensellik anlamına gelmez.]] — Har bog‘liqlik sababiyat degani emas.",
+      "sayA": "nedensellik"
+     },
+     {
+      "t": "mcq",
+      "q": "«omil» turkchada qaysi?",
+      "opts": [
+       "yüksek",
+       "şarkı",
+       "etken",
+       "uzak"
+      ],
+      "a": "etken",
+      "why": "[[Başarıda en önemli etken sabırdır.]] — Muvaffaqiyatda eng muhim omil — sabr.",
+      "sayA": "etken"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "diqqatga sazovor",
+       "kelib chiqmoq",
+       "tish yuvmoq",
+       "suratga olish (film)"
+      ],
+      "a": "kelib chiqmoq",
+      "why": "[[kaynaklanmak]] — kelib chiqmoq.",
+      "say": "kaynaklanmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kaynaklanmak]] — ma’nosi?",
+      "opts": [
+       "kelib chiqmoq",
+       "olg‘a siljimoq, rivojlanmoq",
+       "uyqusizlik",
+       "maktab"
+      ],
+      "a": "kelib chiqmoq",
+      "why": "[[Bu hata dikkatsizlikten kaynaklandı.]] — Bu xato e’tiborsizlikdan kelib chiqdi.",
+      "say": "kaynaklanmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nedensellik]] — ma’nosi?",
+      "opts": [
+       "sababiyat",
+       "yetkazmoq",
+       "tajriba",
+       "kulmoq"
+      ],
+      "a": "sababiyat",
+      "why": "[[Her ilişki nedensellik anlamına gelmez.]] — Har bog‘liqlik sababiyat degani emas.",
+      "say": "nedensellik"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Toprak neden gidiyor?\nToprak, yenilenmesi çok yavaş olan bir doğal kaynaktır. Bir santimetre verimli toprağın oluşması, iklime bağlı olarak yüzlerce yıl sürebilmektedir. Buna karşılık aynı toprak tek bir şiddetli yağmurla yok olabilir. Toprağın su ya da rüzgâr nedeniyle taşınmasına erozyon denir.\nErozyonun oluşmasında birçok etken rol oynar. Bunların başında bitki örtüsünün zarar görmesi gelir. Ağaçların kökleri toprağı bir ağ gibi tutar, yaprakları ise yağmurun hızını keser. Ormanların yok edilmesi sonucunda toprak korumasız kalır; dolayısıyla ilk sağanakta derelere karışır. Aşırı otlatma ve tarlaların yanlış yönde sürülmesi de benzer sonuçlara yol açmaktadır.\nErozyonun etkileri yalnızca tarlayla sınırlı değildir. Taşınan toprak barajların dibinde birikir ve su kapasitesini azaltır. Verimi düşen topraktan geçinemeyen aileler kentlere göç eder. Böylece doğal bir sorun, zamanla toplumsal bir soruna dönüşür. Uzun süren kuraklık dönemleri bu süreci daha da hızlandırabilir.\nÖte yandan çözüm sanıldığı kadar uzak değildir. Yamaçların ağaçlandırılması, tarlaların eğime dik sürülmesi ve ürünlerin dönüşümlü ekilmesi sayesinde toprak kaybı önemli ölçüde azaltılabilir. Bazı bölgelerde bu yöntemler uygulandıkça hem verimin arttığı hem de göçün yavaşladığı gözlemlenmiştir.\nSonuç olarak erozyon, doğal olduğu kadar insandan da kaynaklanan bir süreçtir. Bu nedenle onu durdurmak da insanın elindedir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Bir santimetr unumdor tuproq qancha vaqtda hosil bo‘ladi?",
+      "opts": [
+       "O‘n yilda",
+       "Bir yilda",
+       "Bir yomg‘irda",
+       "Iqlimga qarab yuzlab yilda"
+      ],
+      "a": "Iqlimga qarab yuzlab yilda",
+      "why": "[[iklime bağlı olarak yüzlerce yıl sürebilmektedir]]",
+      "sayA": "iklime bağlı olarak yüzlerce yıl sürebilmektedir"
+     },
+     {
+      "t": "mcq",
+      "q": "Daraxt ildizlari nima qiladi?",
+      "opts": [
+       "Tuproqni yumshatadi.",
+       "Yomg‘irni ko‘paytiradi.",
+       "Tuproqni to‘rdek ushlab turadi.",
+       "Suvni ifloslaydi."
+      ],
+      "a": "Tuproqni to‘rdek ushlab turadi.",
+      "why": "[[Ağaçların kökleri toprağı bir ağ gibi tutar]]",
+      "sayA": "Ağaçların kökleri toprağı bir ağ gibi tutar"
+     },
+     {
+      "t": "mcq",
+      "q": "Eroziya qanday ijtimoiy muammoga aylanadi?",
+      "opts": [
+       "Barajlar ko‘payadi.",
+       "Maktablar yopiladi.",
+       "Oilalar shaharga ko‘chadi.",
+       "Narxlar tushadi."
+      ],
+      "a": "Oilalar shaharga ko‘chadi.",
+      "why": "[[Verimi düşen topraktan geçinemeyen aileler kentlere göç eder.]]",
+      "sayA": "Verimi düşen topraktan geçinemeyen aileler kentlere göç eder."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallif xulosasi qanday?",
+      "opts": [
+       "Eroziyani to‘xtatish inson qo‘lida.",
+       "Eroziya faqat tabiiy hodisa.",
+       "Faqat baraj qurish kerak.",
+       "Yechim topib bo‘lmaydi."
+      ],
+      "a": "Eroziyani to‘xtatish inson qo‘lida.",
+      "why": "[[onu durdurmak da insanın elindedir]]",
+      "sayA": "onu durdurmak da insanın elindedir"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Sabab yoki bog‘liqlik?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Bir araştırmada, çok dondurma satılan günlerde boğulma olaylarının arttığı görülmüş.\nB: Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!\nA: İşte tam da bu yüzden ilişki ile nedenselliği birbirinden ayırmalıyız.\nB: O hâlde iki olayın ortak bir nedeni olmalı, değil mi?\nA: Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer.\nB: Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor.\nA: Çok güzel özetledin. Aceleci yorum, çoğu zaman yanlış sonuçtan kaynaklanmaz; ona yol açar.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer.",
+       "Çok güzel özetledin. Aceleci yorum, çoğu zaman yanlış sonuçtan kaynaklanmaz; ona yol açar.",
+       "Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor.",
+       "Bir araştırmada, çok dondurma satılan günlerde boğulma olaylarının arttığı görülmüş."
+      ],
+      "a": "Bir araştırmada, çok dondurma satılan günlerde boğulma olaylarının arttığı görülmüş.",
+      "why": "[[Bir araştırmada, çok dondurma satılan günlerde boğulma olaylarının arttığı görülmüş.]]",
+      "say": "Bir araştırmada, çok dondurma satılan günlerde boğulma olaylarının arttığı görülmüş."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!",
+       "Bir araştırmada, çok dondurma satılan günlerde boğulma olaylarının arttığı görülmüş.",
+       "Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor.",
+       "Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer."
+      ],
+      "a": "Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!",
+      "why": "[[Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!]]",
+      "say": "Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor.",
+       "O hâlde iki olayın ortak bir nedeni olmalı, değil mi?",
+       "Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer.",
+       "İşte tam da bu yüzden ilişki ile nedenselliği birbirinden ayırmalıyız."
+      ],
+      "a": "İşte tam da bu yüzden ilişki ile nedenselliği birbirinden ayırmalıyız.",
+      "why": "[[İşte tam da bu yüzden ilişki ile nedenselliği birbirinden ayırmalıyız.]]",
+      "say": "İşte tam da bu yüzden ilişki ile nedenselliği birbirinden ayırmalıyız."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "O hâlde iki olayın ortak bir nedeni olmalı, değil mi?",
+       "Çok güzel özetledin. Aceleci yorum, çoğu zaman yanlış sonuçtan kaynaklanmaz; ona yol açar.",
+       "Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!",
+       "Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer."
+      ],
+      "a": "O hâlde iki olayın ortak bir nedeni olmalı, değil mi?",
+      "why": "[[O hâlde iki olayın ortak bir nedeni olmalı, değil mi?]]",
+      "say": "O hâlde iki olayın ortak bir nedeni olmalı, değil mi?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Çok güzel özetledin. Aceleci yorum, çoğu zaman yanlış sonuçtan kaynaklanmaz; ona yol açar.",
+       "Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer.",
+       "Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor.",
+       "Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!"
+      ],
+      "a": "Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer.",
+      "why": "[[Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer.]]",
+      "say": "Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer.",
+       "Çok güzel özetledin. Aceleci yorum, çoğu zaman yanlış sonuçtan kaynaklanmaz; ona yol açar.",
+       "Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor.",
+       "İşte tam da bu yüzden ilişki ile nedenselliği birbirinden ayırmalıyız."
+      ],
+      "a": "Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor.",
+      "why": "[[Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor.]]",
+      "say": "Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor.",
+       "Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!",
+       "Çok güzel özetledin. Aceleci yorum, çoğu zaman yanlış sonuçtan kaynaklanmaz; ona yol açar.",
+       "Bir araştırmada, çok dondurma satılan günlerde boğulma olaylarının arttığı görülmüş."
+      ],
+      "a": "Çok güzel özetledin. Aceleci yorum, çoğu zaman yanlış sonuçtan kaynaklanmaz; ona yol açar.",
+      "why": "[[Çok güzel özetledin. Aceleci yorum, çoğu zaman yanlış sonuçtan kaynaklanmaz; ona yol açar.]]",
+      "say": "Çok güzel özetledin. Aceleci yorum, çoğu zaman yanlış sonuçtan kaynaklanmaz; ona yol açar."
+     },
+     {
+      "t": "mcq",
+      "q": "B nimani bema’ni deb topdi?",
+      "opts": [
+       "Odamlar suzishini",
+       "Tadqiqot o‘tkazilganini",
+       "Yozda issiq bo‘lishini",
+       "Muzqaymoq cho‘kishga sabab bo‘lishini"
+      ],
+      "a": "Muzqaymoq cho‘kishga sabab bo‘lishini",
+      "why": "[[Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!]]",
+      "say": "Yani dondurma yemek boğulmaya mı yol açıyor? Bu çok saçma!"
+     },
+     {
+      "t": "mcq",
+      "q": "Asl omil nima?",
+      "opts": [
+       "muzqaymoq",
+       "issiq havo",
+       "narx",
+       "suv"
+      ],
+      "a": "issiq havo",
+      "why": "[[asıl etken sıcak hava]]",
+      "say": "Evet, asıl etken sıcak hava. Sıcaklık arttıkça insanlar hem dondurma yer hem yüzer."
+     },
+     {
+      "t": "mcq",
+      "q": "B ning xulosasi qanday?",
+      "opts": [
+       "Faqat yozda o‘rganish kerak.",
+       "Tadqiqotlarga ishonmaslik kerak.",
+       "Uchinchi omilni ham hisobga olish kerak.",
+       "Muzqaymoq yemaslik kerak."
+      ],
+      "a": "Uchinchi omilni ham hisobga olish kerak.",
+      "why": "[[üçüncü bir etkeni de düşünmek gerekiyor]]",
+      "say": "Dolayısıyla verileri yorumlarken üçüncü bir etkeni de düşünmek gerekiyor."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bir muammoning sabab va oqibatlarini ilmiy uslubda yozing (masalan, tirbandlik, uyqusizlik). Kamida 5 ta sabab-oqibat vositasi ishlating.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 90,
+    "min_words": 90,
+    "model": "Büyük kentlerde trafik yoğunluğu her yıl artmaktadır. Bu sorun, nüfusun hızla büyümesinden ve toplu taşımanın yetersizliğinden kaynaklanmaktadır. Otobüs seferlerinin az olması nedeniyle pek çok aile özel araç kullanmakta, dolayısıyla yollar daha da kalabalıklaşmaktadır. Trafik yoğunluğu yalnızca zaman kaybına değil, hava kirliliğine de yol açmaktadır. Uzun süre trafikte kalmanın stres düzeyini etkilediği ve iş verimini düşürdüğü görülmektedir. Öte yandan metro hatlarının uzatılması sayesinde bazı kentlerde yoğunluk önemli ölçüde azalmıştır. Bisiklet yolları arttıkça kısa mesafelerde araba kullanımı da düşmektedir. Sonuç olarak trafik sorunu tek bir etkene bağlı değildir. Bu nedenle çözüm de çok yönlü planlanmalıdır.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 328,
+  "title": "Iqtibos, bahs, xulosa",
+  "focus": "Manbaga havola qilib, qarama-qarshi fikrlarni keltirib, xulosa chiqarasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Iqtibos, bahs, xulosa",
+    "min": 12,
+    "explain": "**Manbaga havola:**\n[[Yazara göre …]] — Muallifga ko‘ra; [[Yazarın da belirttiği gibi]] — Muallif ham qayd etganidek\n[[Araştırmacı, … olduğunu ileri sürmektedir.]] — … ekanini ilgari suradi.\n\n**Fe’llar va ohangi** (hammasi -dığını / -acağını bilan):\n[[belirtmek]], [[ifade etmek]] — qayd etmoq (xolis)\n[[ileri sürmek]], [[iddia etmek]] — ilgari surmoq, da’vo qilmoq (hali isbotlanmagan)\n[[savunmak]] — himoya qilmoq, yoqlamoq\n[[vurgulamak]] — ta’kidlamoq\n[[kanıtlamak]] — isbotlamoq\n[[karşı çıkmak]] (-e) — qarshi chiqmoq: [[bu görüşe karşı çıkmaktadır]]\n[[çürütmek]] — rad etib isbotlamoq (dalilni): [[bu savı çürütmüştür]]\n\n**Majhulda:** [[… olduğu ileri sürülmektedir.]] — … ekani ilgari surilmoqda.\n\n**Qiyoslash va muvozanat:**\n[[bir yandan … öte yandan …]] — bir tomondan … ikkinchi tomondan …\n[[kimi araştırmacılar … kimileri ise …]] — ba’zi olimlar …, ba’zilari esa …\n[[her ne kadar … -sa da]] — garchi … bo‘lsa-da: [[Her ne kadar sonuçlar umut verici olsa da örneklem küçüktür.]]\n[[aksine]], [[tersine]] — aksincha\n\n**Xulosa:** [[Özetle]], [[sonuç olarak]], [[elde edilen bulgulara dayanarak]] — olingan natijalarga tayanib; [[… sonucuna varılmıştır]] — … degan xulosaga kelingan; [[… söylenebilir]] — … deyish mumkin.\n[[Müziğin dikkati etkilediği sonucuna varılmıştır.]]\n\n**Annotatsiya (özet)** to‘rt gap: maqsad → usul → natija → xulosa; oxirida [[anahtar kelimeler]].\n\n⚠️ Aldamchi: [[sav]] — tezis, da’vo; [[kanıt]] — dalil, isbot; [[kaynakça]] — adabiyotlar ro‘yxati; [[çürütmek]] — chiritmoq ham, dalilni yo‘qqa chiqarmoq ham.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Hali isbotlanmagan fikr uchun mos fe’l:",
+      "opts": [
+       "ileri sürmek",
+       "ölçmek",
+       "çürütmek",
+       "kanıtlamak"
+      ],
+      "a": "ileri sürmek",
+      "why": "[[ileri sürmek]] — ilgari surmoq.",
+      "sayA": "ileri sürmek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Elde edilen veriler bu savı çürütmüştür.]] — ma’nosi?",
+      "opts": [
+       "Ma’lumotlar tezisga qo‘shildi.",
+       "Ma’lumotlar bu tezisni isbotladi.",
+       "Ma’lumotlar bu tezisni yo‘qqa chiqardi.",
+       "Ma’lumotlar chirib ketdi."
+      ],
+      "a": "Ma’lumotlar bu tezisni yo‘qqa chiqardi.",
+      "why": "[[çürütmek]] — dalil bilan yo‘qqa chiqarmoq.",
+      "say": "Elde edilen veriler bu savı çürütmüştür."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Her ne kadar sonuçlar umut verici ol___ örneklem küçüktür.]]",
+      "opts": [
+       "unca",
+       "sa da",
+       "duğu için",
+       "arak"
+      ],
+      "a": "sa da",
+      "why": "[[her ne kadar … -sa da]] — garchi … bo‘lsa-da.",
+      "sayA": "Her ne kadar sonuçlar umut verici olsa da örneklem küçüktür."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Müziğin dikkati etkilediği ___ varılmıştır.]]",
+      "opts": [
+       "sonuçta",
+       "sonucunu",
+       "sonucuna",
+       "sonuçtan"
+      ],
+      "a": "sonucuna",
+      "why": "[[sonucuna varmak]] — xulosaga kelmoq.",
+      "sayA": "Müziğin dikkati etkilediği sonucuna varılmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Yazar bu görüş___ karşı çıkmaktadır.]]",
+      "opts": [
+       "e",
+       "ten",
+       "ü",
+       "te"
+      ],
+      "a": "e",
+      "why": "**-e** karşı çıkmak: [[bu görüşe karşı çıkmaktadır]].",
+      "sayA": "Yazar bu görüşe karşı çıkmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "«Muallif ham qayd etganidek»:",
+      "opts": [
+       "Yazar da belirterek gibi",
+       "Yazarın belirteceği için",
+       "Yazarın da belirttiği gibi",
+       "Yazara belirtmek gibi"
+      ],
+      "a": "Yazarın da belirttiği gibi",
+      "why": "-dığı gibi: [[Yazarın da belirttiği gibi]].",
+      "sayA": "Yazarın da belirttiği gibi"
+     },
+     {
+      "t": "gap",
+      "q": "«Yangi usul foydaliroq ekani ilgari surilmoqda» (sürülmek): Yeni yöntemin daha yararlı olduğu ileri ___.",
+      "a": "sürülmektedir|surulmektedir",
+      "why": "[[Yeni yöntemin daha yararlı olduğu ileri sürülmektedir.]]",
+      "sayA": "Yeni yöntemin daha yararlı olduğu ileri sürülmektedir."
+     },
+     {
+      "t": "gap",
+      "q": "«Olingan natijalarga tayanib»: Elde edilen bulgulara ___",
+      "a": "dayanarak",
+      "why": "[[Elde edilen bulgulara dayanarak]]",
+      "sayA": "Elde edilen bulgulara dayanarak"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "sınırlılık",
+      "pos": "",
+      "uz": "cheklov (tadqiqotda)",
+      "ex": "Her araştırmanın bir sınırlılığı vardır. — Har bir tadqiqotning cheklovi bor",
+      "pic": "🚧"
+     },
+     {
+      "w": "anahtar kelime",
+      "pos": "",
+      "uz": "kalit so‘z",
+      "ex": "Özetin altına beş anahtar kelime yazdım. — Annotatsiya ostiga beshta kalit so‘z yozdim",
+      "pic": "🔑"
+     },
+     {
+      "w": "not tutmak",
+      "pos": "",
+      "uz": "qayd yozib bormoq, konspekt qilmoq",
+      "ex": "Derste düzenli not tutarım. — Darsda muntazam konspekt yozaman",
+      "pic": "🗒️"
+     },
+     {
+      "w": "çürütmek",
+      "pos": "",
+      "uz": "(dalilni) yo‘qqa chiqarmoq",
+      "ex": "Yeni deney eski savı çürüttü. — Yangi tajriba eski tezisni yo‘qqa chiqardi",
+      "pic": "❌"
+     },
+     {
+      "w": "sav",
+      "pos": "",
+      "uz": "tezis, da’vo",
+      "ex": "Bu savı destekleyen kanıt yok. — Bu tezisni tasdiqlovchi dalil yo‘q",
+      "pic": "📍"
+     },
+     {
+      "w": "kaynakça",
+      "pos": "",
+      "uz": "adabiyotlar ro‘yxati",
+      "ex": "Makalenin kaynakçası iki sayfa. — Maqolaning adabiyotlar ro‘yxati ikki bet",
+      "pic": "📖"
+     },
+     {
+      "w": "alıntı",
+      "pos": "",
+      "uz": "iqtibos",
+      "ex": "Alıntıları tırnak içinde yazmalısın. — Iqtiboslarni qo‘shtirnoqda yozishing kerak",
+      "pic": "💬"
+     },
+     {
+      "w": "el yazısı",
+      "pos": "",
+      "uz": "qo‘l yozuvi",
+      "ex": "Dedemin el yazısı çok güzeldi. — Bobomning qo‘l yozuvi juda chiroyli edi",
+      "pic": "✍️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "so‘roq qilmoq",
+       "sotib olmoq",
+       "kamondan otish (sport)",
+       "tezis, da’vo"
+      ],
+      "a": "tezis, da’vo",
+      "why": "[[sav]] — tezis, da’vo.",
+      "say": "sav"
+     },
+     {
+      "t": "mcq",
+      "q": "«qayd yozib bormoq, konspekt qilmoq» turkchada qaysi?",
+      "opts": [
+       "beklenmedik",
+       "koşmak",
+       "kafa tutmak",
+       "not tutmak"
+      ],
+      "a": "not tutmak",
+      "why": "[[Derste düzenli not tutarım.]] — Darsda muntazam konspekt yozaman.",
+      "sayA": "not tutmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sav]] — ma’nosi?",
+      "opts": [
+       "sindirmoq",
+       "tezis, da’vo",
+       "kechirasiz",
+       "soya"
+      ],
+      "a": "tezis, da’vo",
+      "why": "[[Bu savı destekleyen kanıt yok.]] — Bu tezisni tasdiqlovchi dalil yo‘q.",
+      "say": "sav"
+     },
+     {
+      "t": "mcq",
+      "q": "[[alıntı]] — ma’nosi?",
+      "opts": [
+       "o‘zlashtirma gap, bilvosita bayon",
+       "afsona",
+       "qaror",
+       "iqtibos"
+      ],
+      "a": "iqtibos",
+      "why": "[[Alıntıları tırnak içinde yazmalısın.]] — Iqtiboslarni qo‘shtirnoqda yozishing kerak.",
+      "say": "alıntı"
+     },
+     {
+      "t": "mcq",
+      "q": "«(dalilni) yo‘qqa chiqarmoq» turkchada qaysi?",
+      "opts": [
+       "çürütmek",
+       "çıkmak",
+       "nasıl",
+       "şapka"
+      ],
+      "a": "çürütmek",
+      "why": "[[Yeni deney eski savı çürüttü.]] — Yangi tajriba eski tezisni yo‘qqa chiqardi.",
+      "sayA": "çürütmek"
+     },
+     {
+      "t": "mcq",
+      "q": "«iqtibos» turkchada qaysi?",
+      "opts": [
+       "iyi",
+       "bölüşmek",
+       "diş",
+       "alıntı"
+      ],
+      "a": "alıntı",
+      "why": "[[Alıntıları tırnak içinde yazmalısın.]] — Iqtiboslarni qo‘shtirnoqda yozishing kerak.",
+      "sayA": "alıntı"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kaynakça]] — ma’nosi?",
+      "opts": [
+       "tasdiqlamoq",
+       "albom",
+       "adabiyotlar ro‘yxati",
+       "sotib olmoq"
+      ],
+      "a": "adabiyotlar ro‘yxati",
+      "why": "[[Makalenin kaynakçası iki sayfa.]] — Maqolaning adabiyotlar ro‘yxati ikki bet.",
+      "say": "kaynakça"
+     },
+     {
+      "t": "mcq",
+      "q": "[[not tutmak]] — ma’nosi?",
+      "opts": [
+       "taxmin",
+       "soniya",
+       "til",
+       "qayd yozib bormoq, konspekt qilmoq"
+      ],
+      "a": "qayd yozib bormoq, konspekt qilmoq",
+      "why": "[[Derste düzenli not tutarım.]] — Darsda muntazam konspekt yozaman.",
+      "say": "not tutmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«kalit so‘z» turkchada qaysi?",
+      "opts": [
+       "köpek",
+       "anahtar kelime",
+       "hamile",
+       "oyuncu"
+      ],
+      "a": "anahtar kelime",
+      "why": "[[Özetin altına beş anahtar kelime yazdım.]] — Annotatsiya ostiga beshta kalit so‘z yozdim.",
+      "sayA": "anahtar kelime"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tatib ko‘rmoq",
+       "stend (ko‘rgazmada)",
+       "velosiped",
+       "(dalilni) yo‘qqa chiqarmoq"
+      ],
+      "a": "(dalilni) yo‘qqa chiqarmoq",
+      "why": "[[çürütmek]] — (dalilni) yo‘qqa chiqarmoq.",
+      "say": "çürütmek"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "adabiyotlar ro‘yxati",
+       "quyosh",
+       "to‘lqin",
+       "xor"
+      ],
+      "a": "adabiyotlar ro‘yxati",
+      "why": "[[kaynakça]] — adabiyotlar ro‘yxati.",
+      "say": "kaynakça"
+     },
+     {
+      "t": "mcq",
+      "q": "«cheklov (tadqiqotda)» turkchada qaysi?",
+      "opts": [
+       "derece",
+       "anlayış",
+       "sınırlılık",
+       "hemşire"
+      ],
+      "a": "sınırlılık",
+      "why": "[[Her araştırmanın bir sınırlılığı vardır.]] — Har bir tadqiqotning cheklovi bor.",
+      "sayA": "sınırlılık"
+     },
+     {
+      "t": "mcq",
+      "q": "[[sınırlılık]] — ma’nosi?",
+      "opts": [
+       "bron, band qilish",
+       "meva",
+       "sevintirmoq, xursand qilmoq",
+       "cheklov (tadqiqotda)"
+      ],
+      "a": "cheklov (tadqiqotda)",
+      "why": "[[Her araştırmanın bir sınırlılığı vardır.]] — Har bir tadqiqotning cheklovi bor.",
+      "say": "sınırlılık"
+     },
+     {
+      "t": "mcq",
+      "q": "[[el yazısı]] — ma’nosi?",
+      "opts": [
+       "qo‘l yozuvi",
+       "qurbon (halok bo‘lganlar)",
+       "majlis",
+       "muvaffaqiyatli, a’lochi"
+      ],
+      "a": "qo‘l yozuvi",
+      "why": "[[Dedemin el yazısı çok güzeldi.]] — Bobomning qo‘l yozuvi juda chiroyli edi.",
+      "say": "el yazısı"
+     },
+     {
+      "t": "mcq",
+      "q": "«tezis, da’vo» turkchada qaysi?",
+      "opts": [
+       "tarif etmek",
+       "sav",
+       "alkışlamak",
+       "ceket"
+      ],
+      "a": "sav",
+      "why": "[[Bu savı destekleyen kanıt yok.]] — Bu tezisni tasdiqlovchi dalil yo‘q.",
+      "sayA": "sav"
+     },
+     {
+      "t": "mcq",
+      "q": "«adabiyotlar ro‘yxati» turkchada qaysi?",
+      "opts": [
+       "kural",
+       "yatmak",
+       "kaynakça",
+       "sıra numarası"
+      ],
+      "a": "kaynakça",
+      "why": "[[Makalenin kaynakçası iki sayfa.]] — Maqolaning adabiyotlar ro‘yxati ikki bet.",
+      "sayA": "kaynakça"
+     },
+     {
+      "t": "mcq",
+      "q": "[[anahtar kelime]] — ma’nosi?",
+      "opts": [
+       "sinfdosh",
+       "sehrli",
+       "arxitektura, me’morlik",
+       "kalit so‘z"
+      ],
+      "a": "kalit so‘z",
+      "why": "[[Özetin altına beş anahtar kelime yazdım.]] — Annotatsiya ostiga beshta kalit so‘z yozdim.",
+      "say": "anahtar kelime"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘l yozuvi» turkchada qaysi?",
+      "opts": [
+       "başarılı",
+       "el yazısı",
+       "yolcu",
+       "postane"
+      ],
+      "a": "el yazısı",
+      "why": "[[Dedemin el yazısı çok güzeldi.]] — Bobomning qo‘l yozuvi juda chiroyli edi.",
+      "sayA": "el yazısı"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qayd yozib bormoq, konspekt qilmoq",
+       "yodlamoq",
+       "yutmoq, ishlab topmoq",
+       "cho‘l, sahro"
+      ],
+      "a": "qayd yozib bormoq, konspekt qilmoq",
+      "why": "[[not tutmak]] — qayd yozib bormoq, konspekt qilmoq.",
+      "say": "not tutmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[çürütmek]] — ma’nosi?",
+      "opts": [
+       "(dalilni) yo‘qqa chiqarmoq",
+       "yodgorlik",
+       "so‘rovnoma",
+       "kechirasiz"
+      ],
+      "a": "(dalilni) yo‘qqa chiqarmoq",
+      "why": "[[Yeni deney eski savı çürüttü.]] — Yangi tajriba eski tezisni yo‘qqa chiqardi.",
+      "say": "çürütmek"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "El yazısı mı, klavye mi?\nÖzet. Bu çalışmada, derste not tutma biçiminin öğrenme üzerindeki etkisi incelenmiştir. Araştırmaya 160 üniversite öğrencisi katılmış; yarısı kâğıda, yarısı bilgisayara not almıştır. Bir hafta sonra yapılan sınavda elle yazan grubun kavram sorularında daha başarılı olduğu görülmüştür. Ezber sorularında ise anlamlı bir fark bulunmamıştır.\nTartışma. Not tutma konusunda farklı görüşler vardır. Kimi araştırmacılar klavyenin hız kazandırdığını, dolayısıyla daha çok bilginin kaydedildiğini savunmaktadır. Kimileri ise bu hızın bir tuzak olduğunu ileri sürmektedir. Onlara göre klavyeyle yazan öğrenci, duyduğunu düşünmeden aynen kaydeder; elle yazan ise yavaş olduğu için seçmek, kısaltmak, yani anlamak zorunda kalır.\nElde edilen bulgular ikinci görüşü desteklemektedir. Bilgisayara alınan notların daha uzun olduğu, ancak büyük bölümünün kelimesi kelimesine yazıldığı saptanmıştır. Buna karşılık kâğıttaki notlarda oklar, küçük çizimler ve öğrencinin kendi cümleleri dikkat çekmiştir.\nHer ne kadar sonuçlar el yazısının lehine olsa da birkaç noktayı vurgulamak gerekir. Öncelikle araştırma tek bir dersle sınırlıdır. Ayrıca bilgisayar kullanan öğrencilere kendi sözleriyle yazmaları söylenseydi sonuç değişebilirdi. Bu nedenle bulgular, klavyenin yararsız olduğunu kanıtlamaz.\nSonuç. Bulgulara dayanarak, öğrenmeyi belirleyen şeyin araç değil, yazarken ne kadar düşünüldüğü olduğu söylenebilir.\nAnahtar kelimeler: not tutma, el yazısı, öğrenme, bellek.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Qaysi savollarda qo‘lda yozganlar yaxshiroq natija ko‘rsatdi?",
+      "opts": [
+       "barcha savollarda",
+       "tushunchaga oid savollarda",
+       "yodlash savollarida",
+       "hech qaysisida"
+      ],
+      "a": "tushunchaga oid savollarda",
+      "why": "[[elle yazan grubun kavram sorularında daha başarılı olduğu görülmüştür]]",
+      "sayA": "elle yazan grubun kavram sorularında daha başarılı olduğu görülmüştür"
+     },
+     {
+      "t": "mcq",
+      "q": "Klaviatura tarafdorlari nimani yoqlaydi?",
+      "opts": [
+       "Klaviatura arzon.",
+       "Yozuv chiroyli chiqadi.",
+       "Tezlik tufayli ko‘proq ma’lumot yoziladi.",
+       "Qo‘lda yozish xotirani buzadi."
+      ],
+      "a": "Tezlik tufayli ko‘proq ma’lumot yoziladi.",
+      "why": "[[klavyenin hız kazandırdığını, dolayısıyla daha çok bilginin kaydedildiğini savunmaktadır]]",
+      "sayA": "klavyenin hız kazandırdığını, dolayısıyla daha çok bilginin kaydedildiğini savunmaktadır"
+     },
+     {
+      "t": "mcq",
+      "q": "Qog‘ozdagi yozuvlarda nima ko‘zga tashlangan?",
+      "opts": [
+       "o‘qlar, chizmalar va o‘z so‘zlari",
+       "xatolar",
+       "juda uzun matnlar",
+       "so‘zma-so‘z yozuvlar"
+      ],
+      "a": "o‘qlar, chizmalar va o‘z so‘zlari",
+      "why": "[[oklar, küçük çizimler ve öğrencinin kendi cümleleri dikkat çekmiştir]]",
+      "sayA": "oklar, küçük çizimler ve öğrencinin kendi cümleleri dikkat çekmiştir"
+     },
+     {
+      "t": "mcq",
+      "q": "Yakuniy xulosa qanday?",
+      "opts": [
+       "Hal qiluvchi narsa — yozayotganda qancha o‘ylash.",
+       "Yozuv o‘rganishga ta’sir qilmaydi.",
+       "Klaviatura umuman foydasiz.",
+       "Faqat qo‘lda yozish kerak."
+      ],
+      "a": "Hal qiluvchi narsa — yozayotganda qancha o‘ylash.",
+      "why": "[[öğrenmeyi belirleyen şeyin araç değil, yazarken ne kadar düşünüldüğü olduğu söylenebilir]]",
+      "sayA": "öğrenmeyi belirleyen şeyin araç değil, yazarken ne kadar düşünüldüğü olduğu söylenebilir"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Maqola muhokamasi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış.\nB: Haklısınız, zamanım azdı. Hangi bölümü güçlendirmemi önerirsiniz?\nA: Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok.\nB: O bilgiyi bir dergide okumuştum, kaynakçaya eklemeyi unutmuşum.\nA: Bir de karşı görüşlere hiç yer vermemişsiniz, bu yazıyı tek yanlı gösteriyor.\nB: Peki bana karşı çıkan çalışmaları da anarsam savım zayıflamaz mı?\nA: Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur.\nB: Anladım, alıntıları da sayfa numarasıyla vererek yeniden düzenleyeceğim.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur.",
+       "Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok.",
+       "Peki bana karşı çıkan çalışmaları da anarsam savım zayıflamaz mı?",
+       "Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış."
+      ],
+      "a": "Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış.",
+      "why": "[[Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış.]]",
+      "say": "Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Haklısınız, zamanım azdı. Hangi bölümü güçlendirmemi önerirsiniz?",
+       "Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış.",
+       "Bir de karşı görüşlere hiç yer vermemişsiniz, bu yazıyı tek yanlı gösteriyor.",
+       "Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok."
+      ],
+      "a": "Haklısınız, zamanım azdı. Hangi bölümü güçlendirmemi önerirsiniz?",
+      "why": "[[Haklısınız, zamanım azdı. Hangi bölümü güçlendirmemi önerirsiniz?]]",
+      "say": "Haklısınız, zamanım azdı. Hangi bölümü güçlendirmemi önerirsiniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur.",
+       "Bir de karşı görüşlere hiç yer vermemişsiniz, bu yazıyı tek yanlı gösteriyor.",
+       "Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış.",
+       "Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok."
+      ],
+      "a": "Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok.",
+      "why": "[[Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok.]]",
+      "say": "Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "O bilgiyi bir dergide okumuştum, kaynakçaya eklemeyi unutmuşum.",
+       "Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış.",
+       "Peki bana karşı çıkan çalışmaları da anarsam savım zayıflamaz mı?",
+       "Bir de karşı görüşlere hiç yer vermemişsiniz, bu yazıyı tek yanlı gösteriyor."
+      ],
+      "a": "O bilgiyi bir dergide okumuştum, kaynakçaya eklemeyi unutmuşum.",
+      "why": "[[O bilgiyi bir dergide okumuştum, kaynakçaya eklemeyi unutmuşum.]]",
+      "say": "O bilgiyi bir dergide okumuştum, kaynakçaya eklemeyi unutmuşum."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok.",
+       "Haklısınız, zamanım azdı. Hangi bölümü güçlendirmemi önerirsiniz?",
+       "Peki bana karşı çıkan çalışmaları da anarsam savım zayıflamaz mı?",
+       "Bir de karşı görüşlere hiç yer vermemişsiniz, bu yazıyı tek yanlı gösteriyor."
+      ],
+      "a": "Bir de karşı görüşlere hiç yer vermemişsiniz, bu yazıyı tek yanlı gösteriyor.",
+      "why": "[[Bir de karşı görüşlere hiç yer vermemişsiniz, bu yazıyı tek yanlı gösteriyor.]]",
+      "say": "Bir de karşı görüşlere hiç yer vermemişsiniz, bu yazıyı tek yanlı gösteriyor."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur.",
+       "Haklısınız, zamanım azdı. Hangi bölümü güçlendirmemi önerirsiniz?",
+       "Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok.",
+       "Peki bana karşı çıkan çalışmaları da anarsam savım zayıflamaz mı?"
+      ],
+      "a": "Peki bana karşı çıkan çalışmaları da anarsam savım zayıflamaz mı?",
+      "why": "[[Peki bana karşı çıkan çalışmaları da anarsam savım zayıflamaz mı?]]",
+      "say": "Peki bana karşı çıkan çalışmaları da anarsam savım zayıflamaz mı?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış.",
+       "Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok.",
+       "O bilgiyi bir dergide okumuştum, kaynakçaya eklemeyi unutmuşum.",
+       "Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur."
+      ],
+      "a": "Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur.",
+      "why": "[[Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur.]]",
+      "say": "Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Anladım, alıntıları da sayfa numarasıyla vererek yeniden düzenleyeceğim.",
+       "Makalenizi okudum. Ana savınız açık ama kanıtlarınız biraz zayıf kalmış.",
+       "Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur.",
+       "O bilgiyi bir dergide okumuştum, kaynakçaya eklemeyi unutmuşum."
+      ],
+      "a": "Anladım, alıntıları da sayfa numarasıyla vererek yeniden düzenleyeceğim.",
+      "why": "[[Anladım, alıntıları da sayfa numarasıyla vererek yeniden düzenleyeceğim.]]",
+      "say": "Anladım, alıntıları da sayfa numarasıyla vererek yeniden düzenleyeceğim."
+     },
+     {
+      "t": "mcq",
+      "q": "Uchinchi sahifadagi muammo nima?",
+      "opts": [
+       "Manba ko‘rsatilmagan.",
+       "Gap juda uzun.",
+       "Iqtibos ortiqcha.",
+       "Grafik xato."
+      ],
+      "a": "Manba ko‘rsatilmagan.",
+      "why": "[[ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok]]",
+      "say": "Üçüncü sayfada, ekranın uykuyu bozduğunu ileri sürüyorsunuz ama kaynak yok."
+     },
+     {
+      "t": "mcq",
+      "q": "A qarshi fikrlar haqida nima deydi?",
+      "opts": [
+       "Ular maqolani zaiflashtiradi.",
+       "Ularni ko‘rsatib, yo‘qqa chiqarsa, maqola ishonchliroq bo‘ladi.",
+       "Ularni yashirish kerak.",
+       "Ularni faqat xulosada berish kerak."
+      ],
+      "a": "Ularni ko‘rsatib, yo‘qqa chiqarsa, maqola ishonchliroq bo‘ladi.",
+      "why": "[[Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur.]]",
+      "say": "Tam tersine. Onları gösterip çürütürseniz yazınız çok daha inandırıcı olur."
+     },
+     {
+      "t": "mcq",
+      "q": "B iqtiboslarni qanday beradi?",
+      "opts": [
+       "qo‘shtirnoqsiz",
+       "umuman bermaydi",
+       "faqat muallif ismi bilan",
+       "sahifa raqami bilan"
+      ],
+      "a": "sahifa raqami bilan",
+      "why": "[[alıntıları da sayfa numarasıyla vererek]]",
+      "say": "Anladım, alıntıları da sayfa numarasıyla vererek yeniden düzenleyeceğim."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bahsli mavzuda ikki qarashni keltirib, xulosa yozing (masalan: uy vazifasi kerakmi, uniforma kerakmi). Kamida 4 ta iqtibos-fikr fe’li ishlating.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 85,
+    "min_words": 85,
+    "model": "Okullarda ödevin gerekli olup olmadığı uzun süredir tartışılmaktadır. Kimi eğitimciler ödevin öğrenilenleri pekiştirdiğini savunmakta, kimileri ise çocukların oyun zamanını azalttığını ileri sürmektedir. İlk görüşü destekleyenler, düzenli ödev yapan öğrencilerin sorumluluk duygusunun geliştiğini vurgulamaktadır. Bu görüşe karşı çıkanlar ise uzun ödevlerin yorgunluğa ve isteksizliğe yol açtığını belirtmektedir. Her ne kadar iki tarafın da haklı yanları olsa da asıl sorunun ödevin varlığından değil, niteliğinden kaynaklandığı düşünülmektedir. Kısa, anlamlı ve öğrencinin yaşına uygun ödevlerin yararlı olduğu pek çok çalışmada gösterilmiştir. Bu bulgulara dayanarak, ödevin tümüyle kaldırılması yerine yeniden düzenlenmesi gerektiği sonucuna varılabilir.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 329,
+  "title": "47-hafta takrori",
+  "focus": "Ilmiy uslub, atama, usul, raqam, sabab va xulosa qoliplarini mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 47-hafta takrori",
+    "min": 12,
+    "explain": "**1. Uslub:** -mektedir, -miştir, majhul: [[artmaktadır]], [[incelenmiştir]], [[görülmektedir]], [[bilinmemektedir]]. [[bence]], undov va hissiy so‘z yo‘q.\n\n**2. Ta’rif:** [[… denir]], [[… olarak tanımlanır]], [[… anlamına gelir]]; tasnif: [[üç gruba ayrılır]], [[iki ögeden oluşur]], [[bu sınıfta yer alır]]; sifat: [[bilimsel]], [[kimyasal]], [[toplumsal]]\n\n**3. Maqsad:** [[amacı … belirlemektir]], [[incelenmesi amaçlanmıştır]]; faraz: [[artacağı varsayılmıştır]]; usul: [[anket yoluyla]], [[mikroskop kullanılarak]]; [[olup olmadığı]]\n\n**4. Raqam:** [[yüzde yirmi artmıştır]], [[iki katına çıkmıştır]], [[üçte ikisi]], [[her beş kişiden biri]], [[sabit kalmıştır]], [[önemli ölçüde]]\n\n**5. Sabab-oqibat:** [[nedeniyle]] (xolis), [[sayesinde]] (ijobiy), [[yüzünden]] (salbiy); [[yol açmak]], [[neden olmak]], [[kaynaklanmak]], [[etkilemek]]; [[dolayısıyla]], [[sonuç olarak]], [[arttıkça]]\n\n**6. Fikr:** [[ileri sürmek]], [[savunmak]], [[vurgulamak]], [[kanıtlamak]], [[çürütmek]], [[karşı çıkmak]]; [[her ne kadar … olsa da]]; [[sonucuna varılmıştır]], [[söylenebilir]]\n\n**Kelishik eslatmasi:** [[verimi etkilemek]] (-i), [[hastalığa yol açmak]] (-e), [[ihmalden kaynaklanmak]] (-den), [[görüşe karşı çıkmak]] (-e).\n\n⚠️ **Aldamchilar:** [[kuram]] — nazariya, [[sav]] — tezis, [[yeti]] — qobiliyat, [[aşı]] — vaksina, [[öznel]] — subyektiv, [[söz konusu]] — mazkur.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Deneyin sonuçları aşağıda sun___.]] (taqdim etilgan)",
+      "opts": [
+       "durmuştur",
+       "ulmuştur",
+       "maktadır",
+       "muştur"
+      ],
+      "a": "ulmuştur",
+      "why": "Majhul + natija: [[sunulmuştur]].",
+      "sayA": "Deneyin sonuçları aşağıda sunulmuştur."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Bu hastalık virüsten ___.]] (kelib chiqadi)",
+      "opts": [
+       "etkilemektedir",
+       "kaynaklanmaktadır",
+       "neden olmaktadır",
+       "yol açmaktadır"
+      ],
+      "a": "kaynaklanmaktadır",
+      "why": "-den bilan: [[virüsten kaynaklanmaktadır]].",
+      "sayA": "Bu hastalık virüsten kaynaklanmaktadır."
+     },
+     {
+      "t": "mcq",
+      "q": "«Beshdan uchi»:",
+      "opts": [
+       "beşten üçü",
+       "beşin üçü",
+       "üçte beşi",
+       "beşte üçü"
+      ],
+      "a": "beşte üçü",
+      "why": "Maxraj oldin: [[beşte üçü]].",
+      "sayA": "beşte üçü"
+     },
+     {
+      "t": "mcq",
+      "q": "Salbiy ohangli gap uchun mos so‘z: [[İhmal ___ yangın çıktı.]]",
+      "opts": [
+       "sayesinde",
+       "göre",
+       "rağmen",
+       "yüzünden"
+      ],
+      "a": "yüzünden",
+      "why": "[[yüzünden]] — salbiy sabab.",
+      "sayA": "İhmal yüzünden yangın çıktı."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Canlılar ile çevre arasındaki ilişkiyi inceleyen bilim dalına ekoloji ___.]]",
+      "opts": [
+       "denir",
+       "diyen",
+       "derler mi",
+       "der"
+      ],
+      "a": "denir",
+      "why": "Ta’rif: [[denir]].",
+      "sayA": "Canlılar ile çevre arasındaki ilişkiyi inceleyen bilim dalına ekoloji denir."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap ilmiy uslubga mos EMAS?",
+      "opts": [
+       "Bu sonucun güvenilir olduğu düşünülmektedir.",
+       "Bu sonuç dikkat çekicidir.",
+       "Bence bu sonuç harika!",
+       "Bu sonuca iki yolla ulaşılmıştır."
+      ],
+      "a": "Bence bu sonuç harika!",
+      "why": "[[bence]], [[harika]] — subyektiv.",
+      "sayA": "bence"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Uykunun belleği etkileyip ___ araştırılmıştır.]]",
+      "opts": [
+       "etkilemeden",
+       "etkilemeyince",
+       "etkilemeyen",
+       "etkilemediği"
+      ],
+      "a": "etkilemediği",
+      "why": "-ıp -madığı: [[etkileyip etkilemediği]].",
+      "sayA": "Uykunun belleği etkileyip etkilemediği araştırılmıştır."
+     },
+     {
+      "t": "gap",
+      "q": "«Ikki barobarga yetgan» (çıkmak): Satışlar iki katına ___.",
+      "a": "çıkmıştır|cikmistir",
+      "why": "[[Satışlar iki katına çıkmıştır.]]",
+      "sayA": "Satışlar iki katına çıkmıştır."
+     },
+     {
+      "t": "gap",
+      "q": "«Degan xulosaga kelingan» (varılmak): Yöntemin etkili olduğu sonucuna ___.",
+      "a": "varılmıştır|varilmistir",
+      "why": "[[Yöntemin etkili olduğu sonucuna varılmıştır.]]",
+      "sayA": "Yöntemin etkili olduğu sonucuna varılmıştır."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "nesnel",
+      "pos": "",
+      "uz": "xolis, obyektiv",
+      "ex": "Bilim insanı nesnel olmalıdır. — Olim xolis bo‘lishi kerak",
+      "pic": "⚖️"
+     },
+     {
+      "w": "rastgele",
+      "pos": "",
+      "uz": "tasodifiy, tavakkal",
+      "ex": "Kartlardan birini rastgele seçtim. — Kartalardan birini tasodifiy tanladim",
+      "pic": "🎴"
+     },
+     {
+      "w": "kaynaklanmak",
+      "pos": "",
+      "uz": "kelib chiqmoq",
+      "ex": "Bu hata dikkatsizlikten kaynaklandı. — Bu xato e’tiborsizlikdan kelib chiqdi",
+      "pic": "🌱"
+     },
+     {
+      "w": "not tutmak",
+      "pos": "",
+      "uz": "qayd yozib bormoq, konspekt qilmoq",
+      "ex": "Derste düzenli not tutarım. — Darsda muntazam konspekt yozaman",
+      "pic": "🗒️"
+     },
+     {
+      "w": "nedensellik",
+      "pos": "",
+      "uz": "sababiyat",
+      "ex": "Her ilişki nedensellik anlamına gelmez. — Har bog‘liqlik sababiyat degani emas",
+      "pic": "🔗"
+     },
+     {
+      "w": "anahtar kelime",
+      "pos": "",
+      "uz": "kalit so‘z",
+      "ex": "Özetin altına beş anahtar kelime yazdım. — Annotatsiya ostiga beshta kalit so‘z yozdim",
+      "pic": "🔑"
+     },
+     {
+      "w": "bitki örtüsü",
+      "pos": "",
+      "uz": "o‘simlik qoplami",
+      "ex": "Bitki örtüsü toprağı korur. — O‘simlik qoplami tuproqni himoya qiladi",
+      "pic": "🌿"
+     },
+     {
+      "w": "incelemek",
+      "pos": "",
+      "uz": "o‘rganmoq, tekshirmoq",
+      "ex": "Uzmanlar örnekleri laboratuvarda inceledi. — Mutaxassislar namunalarni laboratoriyada o‘rgandi",
+      "pic": "🔬"
+     },
+     {
+      "w": "öznel",
+      "pos": "",
+      "uz": "subyektiv, shaxsiy",
+      "ex": "Bu yorum tamamen öznel. — Bu izoh butunlay subyektiv",
+      "pic": "🎨"
+     },
+     {
+      "w": "verim",
+      "pos": "",
+      "uz": "hosildorlik, samara",
+      "ex": "Bu yıl tarlanın verimi arttı. — Bu yil dalaning hosildorligi oshdi",
+      "pic": "🌽"
+     },
+     {
+      "w": "varsaymak",
+      "pos": "",
+      "uz": "faraz qilmoq",
+      "ex": "Her katılımcının dürüst olduğunu varsaydık. — Har ishtirokchi halol deb faraz qildik",
+      "pic": "🤔"
+     },
+     {
+      "w": "yeti",
+      "pos": "",
+      "uz": "qobiliyat, layoqat",
+      "ex": "Konuşma yetisi insana özgüdür. — Nutq qobiliyati insonga xosdir",
+      "pic": "🧠"
+     },
+     {
+      "w": "terim",
+      "pos": "",
+      "uz": "atama, termin",
+      "ex": "Her bilimin kendi terimleri vardır. — Har fanning o‘z atamalari bor",
+      "pic": "📚"
+     },
+     {
+      "w": "kovan",
+      "pos": "",
+      "uz": "asalari uyasi",
+      "ex": "Kovanda binlerce arı yaşar. — Uyada minglab asalari yashaydi",
+      "pic": "🐝"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[bitki örtüsü]] — ma’nosi?",
+      "opts": [
+       "o‘simlik qoplami",
+       "shift",
+       "qarindosh",
+       "masxara qilmoq"
+      ],
+      "a": "o‘simlik qoplami",
+      "why": "[[Bitki örtüsü toprağı korur.]] — O‘simlik qoplami tuproqni himoya qiladi.",
+      "say": "bitki örtüsü"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nesnel]] — ma’nosi?",
+      "opts": [
+       "banan",
+       "yelka",
+       "xolis, obyektiv",
+       "konsert"
+      ],
+      "a": "xolis, obyektiv",
+      "why": "[[Bilim insanı nesnel olmalıdır.]] — Olim xolis bo‘lishi kerak.",
+      "say": "nesnel"
+     },
+     {
+      "t": "mcq",
+      "q": "[[anahtar kelime]] — ma’nosi?",
+      "opts": [
+       "kalit so‘z",
+       "nashriyot",
+       "ofitsiant",
+       "qo‘l siqishmoq"
+      ],
+      "a": "kalit so‘z",
+      "why": "[[Özetin altına beş anahtar kelime yazdım.]] — Annotatsiya ostiga beshta kalit so‘z yozdim.",
+      "say": "anahtar kelime"
+     },
+     {
+      "t": "mcq",
+      "q": "[[not tutmak]] — ma’nosi?",
+      "opts": [
+       "qayd yozib bormoq, konspekt qilmoq",
+       "-ga ko‘ra",
+       "taxlamoq",
+       "qozon, kastryulka"
+      ],
+      "a": "qayd yozib bormoq, konspekt qilmoq",
+      "why": "[[Derste düzenli not tutarım.]] — Darsda muntazam konspekt yozaman.",
+      "say": "not tutmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘simlik qoplami» turkchada qaysi?",
+      "opts": [
+       "harçlık",
+       "taramak",
+       "torun",
+       "bitki örtüsü"
+      ],
+      "a": "bitki örtüsü",
+      "why": "[[Bitki örtüsü toprağı korur.]] — O‘simlik qoplami tuproqni himoya qiladi.",
+      "sayA": "bitki örtüsü"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kaynaklanmak]] — ma’nosi?",
+      "opts": [
+       "ishonchli",
+       "yoqtirmoq",
+       "kelib chiqmoq",
+       "mazali"
+      ],
+      "a": "kelib chiqmoq",
+      "why": "[[Bu hata dikkatsizlikten kaynaklandı.]] — Bu xato e’tiborsizlikdan kelib chiqdi.",
+      "say": "kaynaklanmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«kelib chiqmoq» turkchada qaysi?",
+      "opts": [
+       "doz",
+       "gözlemci",
+       "kaynaklanmak",
+       "dayanışma"
+      ],
+      "a": "kaynaklanmak",
+      "why": "[[Bu hata dikkatsizlikten kaynaklandı.]] — Bu xato e’tiborsizlikdan kelib chiqdi.",
+      "sayA": "kaynaklanmak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[rastgele]] — ma’nosi?",
+      "opts": [
+       "o‘lchov",
+       "sovqotmoq",
+       "tasodifiy, tavakkal",
+       "qalam, ruchka"
+      ],
+      "a": "tasodifiy, tavakkal",
+      "why": "[[Kartlardan birini rastgele seçtim.]] — Kartalardan birini tasodifiy tanladim.",
+      "say": "rastgele"
+     },
+     {
+      "t": "mcq",
+      "q": "«faraz qilmoq» turkchada qaysi?",
+      "opts": [
+       "varsaymak",
+       "sporcu",
+       "çekiç",
+       "manav"
+      ],
+      "a": "varsaymak",
+      "why": "[[Her katılımcının dürüst olduğunu varsaydık.]] — Har ishtirokchi halol deb faraz qildik.",
+      "sayA": "varsaymak"
+     },
+     {
+      "t": "mcq",
+      "q": "[[nedensellik]] — ma’nosi?",
+      "opts": [
+       "alomat, belgi",
+       "operatsiya",
+       "sababiyat",
+       "uxlamoq"
+      ],
+      "a": "sababiyat",
+      "why": "[[Her ilişki nedensellik anlamına gelmez.]] — Har bog‘liqlik sababiyat degani emas.",
+      "say": "nedensellik"
+     },
+     {
+      "t": "mcq",
+      "q": "«xolis, obyektiv» turkchada qaysi?",
+      "opts": [
+       "nesnel",
+       "kültür",
+       "sahip",
+       "kıyı"
+      ],
+      "a": "nesnel",
+      "why": "[[Bilim insanı nesnel olmalıdır.]] — Olim xolis bo‘lishi kerak.",
+      "sayA": "nesnel"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘rganmoq, tekshirmoq» turkchada qaysi?",
+      "opts": [
+       "incelemek",
+       "oyuncu",
+       "hatıra",
+       "nedeniyle"
+      ],
+      "a": "incelemek",
+      "why": "[[Uzmanlar örnekleri laboratuvarda inceledi.]] — Mutaxassislar namunalarni laboratoriyada o‘rgandi.",
+      "sayA": "incelemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[öznel]] — ma’nosi?",
+      "opts": [
+       "kir yuvish vositasi",
+       "subyektiv, shaxsiy",
+       "tugab qolmoq",
+       "plastir, lenta"
+      ],
+      "a": "subyektiv, shaxsiy",
+      "why": "[[Bu yorum tamamen öznel.]] — Bu izoh butunlay subyektiv.",
+      "say": "öznel"
+     },
+     {
+      "t": "mcq",
+      "q": "«subyektiv, shaxsiy» turkchada qaysi?",
+      "opts": [
+       "öznel",
+       "önce",
+       "istifa etmek",
+       "yüklemek"
+      ],
+      "a": "öznel",
+      "why": "[[Bu yorum tamamen öznel.]] — Bu izoh butunlay subyektiv.",
+      "sayA": "öznel"
+     },
+     {
+      "t": "mcq",
+      "q": "[[varsaymak]] — ma’nosi?",
+      "opts": [
+       "faraz qilmoq",
+       "qaysarlik qilmoq, o‘jarlik qilmoq",
+       "sanchqi, vilka",
+       "mehmonga tortiladigan narsa"
+      ],
+      "a": "faraz qilmoq",
+      "why": "[[Her katılımcının dürüst olduğunu varsaydık.]] — Har ishtirokchi halol deb faraz qildik.",
+      "say": "varsaymak"
+     },
+     {
+      "t": "mcq",
+      "q": "«qobiliyat, layoqat» turkchada qaysi?",
+      "opts": [
+       "kurdele",
+       "orman",
+       "yeti",
+       "aksine"
+      ],
+      "a": "yeti",
+      "why": "[[Konuşma yetisi insana özgüdür.]] — Nutq qobiliyati insonga xosdir.",
+      "sayA": "yeti"
+     },
+     {
+      "t": "mcq",
+      "q": "«atama, termin» turkchada qaysi?",
+      "opts": [
+       "eczane",
+       "terim",
+       "hortum",
+       "yürüyüş"
+      ],
+      "a": "terim",
+      "why": "[[Her bilimin kendi terimleri vardır.]] — Har fanning o‘z atamalari bor.",
+      "sayA": "terim"
+     },
+     {
+      "t": "mcq",
+      "q": "[[incelemek]] — ma’nosi?",
+      "opts": [
+       "betaraf, xolis",
+       "o‘rinsiz",
+       "o‘rganmoq, tekshirmoq",
+       "beri"
+      ],
+      "a": "o‘rganmoq, tekshirmoq",
+      "why": "[[Uzmanlar örnekleri laboratuvarda inceledi.]] — Mutaxassislar namunalarni laboratoriyada o‘rgandi.",
+      "say": "incelemek"
+     },
+     {
+      "t": "mcq",
+      "q": "[[kovan]] — ma’nosi?",
+      "opts": [
+       "daftar",
+       "qiyma",
+       "kir yuvish vositasi",
+       "asalari uyasi"
+      ],
+      "a": "asalari uyasi",
+      "why": "[[Kovanda binlerce arı yaşar.]] — Uyada minglab asalari yashaydi.",
+      "say": "kovan"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shox (hayvonda)",
+       "foydali",
+       "ichki monolog",
+       "qayd yozib bormoq, konspekt qilmoq"
+      ],
+      "a": "qayd yozib bormoq, konspekt qilmoq",
+      "why": "[[not tutmak]] — qayd yozib bormoq, konspekt qilmoq.",
+      "say": "not tutmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«tasodifiy, tavakkal» turkchada qaysi?",
+      "opts": [
+       "rastgele",
+       "ampul",
+       "kanaat",
+       "başkahraman"
+      ],
+      "a": "rastgele",
+      "why": "[[Kartlardan birini rastgele seçtim.]] — Kartalardan birini tasodifiy tanladim.",
+      "sayA": "rastgele"
+     },
+     {
+      "t": "mcq",
+      "q": "«asalari uyasi» turkchada qaysi?",
+      "opts": [
+       "kovan",
+       "hijyen",
+       "geçersiz",
+       "termos"
+      ],
+      "a": "kovan",
+      "why": "[[Kovanda binlerce arı yaşar.]] — Uyada minglab asalari yashaydi.",
+      "sayA": "kovan"
+     },
+     {
+      "t": "mcq",
+      "q": "[[verim]] — ma’nosi?",
+      "opts": [
+       "marmar",
+       "mavzu qatori",
+       "hosildorlik, samara",
+       "tumov"
+      ],
+      "a": "hosildorlik, samara",
+      "why": "[[Bu yıl tarlanın verimi arttı.]] — Bu yil dalaning hosildorligi oshdi.",
+      "say": "verim"
+     },
+     {
+      "t": "mcq",
+      "q": "[[yeti]] — ma’nosi?",
+      "opts": [
+       "qobiliyat, layoqat",
+       "yashil",
+       "holbuki, aslida esa",
+       "uddalamoq, yengmoq"
+      ],
+      "a": "qobiliyat, layoqat",
+      "why": "[[Konuşma yetisi insana özgüdür.]] — Nutq qobiliyati insonga xosdir.",
+      "say": "yeti"
+     },
+     {
+      "t": "mcq",
+      "q": "«qayd yozib bormoq, konspekt qilmoq» turkchada qaysi?",
+      "opts": [
+       "üst geçit",
+       "not tutmak",
+       "buluş",
+       "düğün"
+      ],
+      "a": "not tutmak",
+      "why": "[[Derste düzenli not tutarım.]] — Darsda muntazam konspekt yozaman.",
+      "sayA": "not tutmak"
+     },
+     {
+      "t": "mcq",
+      "q": "«hosildorlik, samara» turkchada qaysi?",
+      "opts": [
+       "verim",
+       "umut",
+       "küresel ısınma",
+       "dönüş"
+      ],
+      "a": "verim",
+      "why": "[[Bu yıl tarlanın verimi arttı.]] — Bu yil dalaning hosildorligi oshdi.",
+      "sayA": "verim"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "asalari uyasi",
+       "o‘ralmoq, o‘ranib olmoq",
+       "stend (ko‘rgazmada)",
+       "hozir"
+      ],
+      "a": "asalari uyasi",
+      "why": "[[kovan]] — asalari uyasi.",
+      "say": "kovan"
+     },
+     {
+      "t": "mcq",
+      "q": "[[terim]] — ma’nosi?",
+      "opts": [
+       "ranjituvchi, dilozor",
+       "atama, termin",
+       "tikmoq; (ko‘chat) ekmoq",
+       "qoya"
+      ],
+      "a": "atama, termin",
+      "why": "[[Her bilimin kendi terimleri vardır.]] — Har fanning o‘z atamalari bor.",
+      "say": "terim"
+     },
+     {
+      "t": "mcq",
+      "q": "«kalit so‘z» turkchada qaysi?",
+      "opts": [
+       "hemşire",
+       "anahtar kelime",
+       "gümüş",
+       "süslemek"
+      ],
+      "a": "anahtar kelime",
+      "why": "[[Özetin altına beş anahtar kelime yazdım.]] — Annotatsiya ostiga beshta kalit so‘z yozdim.",
+      "sayA": "anahtar kelime"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sezgir, befarq bo‘lmagan",
+       "subyektiv, shaxsiy",
+       "banan",
+       "duradgor"
+      ],
+      "a": "subyektiv, shaxsiy",
+      "why": "[[öznel]] — subyektiv, shaxsiy.",
+      "say": "öznel"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "advokat",
+       "maydon (sport)",
+       "shovqin",
+       "faraz qilmoq"
+      ],
+      "a": "faraz qilmoq",
+      "why": "[[varsaymak]] — faraz qilmoq.",
+      "say": "varsaymak"
+     },
+     {
+      "t": "mcq",
+      "q": "«sababiyat» turkchada qaysi?",
+      "opts": [
+       "taş",
+       "tanıklık etmek",
+       "astronot",
+       "nedensellik"
+      ],
+      "a": "nedensellik",
+      "why": "[[Her ilişki nedensellik anlamına gelmez.]] — Har bog‘liqlik sababiyat degani emas.",
+      "sayA": "nedensellik"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Kentte ağaç, evde huzur\nGiriş. Kent yaşamının insan ruhunu yorduğu sık sık dile getirilmektedir. Gürültü, kalabalık ve hava kirliliği bu yorgunluğun başlıca etkenleri arasında yer alır. Buna karşılık yeşil alanların insanı dinlendirdiği ileri sürülmektedir. Yeşil alan; park, bahçe, koru ve ağaçlı yol gibi bitki örtüsüyle kaplı kamusal yerler olarak tanımlanır. Bu çalışmanın amacı, eve yakın yeşil alanların insanların stres düzeyi üzerinde etkisi olup olmadığını belirlemektir. Parka yakın yaşayanların stres puanlarının daha düşük olacağı varsayılmıştır.\nYöntem. Araştırmaya büyük bir kentin dört ayrı semtinden, rastgele seçilen 400 yetişkin katılmıştır. Katılımcılar, evlerinin en yakın parka uzaklığına göre iki gruba ayrılmıştır. Veriler, yirmi soruluk bir stres anketi ve kısa görüşmeler yoluyla toplanmıştır.\nBulgular. Parka beş yüz metreden yakın oturan grubun ortalama stres puanı, uzak oturan gruba göre yüzde on sekiz daha düşük bulunmuştur. Haftada en az üç kez parka giden her dört kişiden üçü, geceleri daha iyi uyuduğunu belirtmiştir. Yaş arttıkça parkın etkisinin de güçlendiği gözlemlenmiştir. Gelir düzeyinin ise belirgin bir fark yaratmadığı saptanmıştır.\nTartışma. Bulgular varsayımı desteklemektedir. Bununla birlikte, ilişki ile nedenselliği karıştırmamak gerekir. Parka yakın evlerde oturanlar zaten daha sakin bir yaşam sürüyor olabilir. Ayrıca bazı katılımcılar, kendilerini rahatlatan şeyin ağaçtan çok, parkta tanıştıkları insanlar olduğunu vurgulamıştır. Dolayısıyla yeşil alanlar yalnızca doğayla değil, toplumla da bağ kurmayı sağlıyor olabilir.\nSonuç. Her ne kadar araştırma tek bir kentle sınırlı olsa da elde edilen bulgulara dayanarak, mahalle parklarının halk sağlığı açısından bir lüks değil, gereksinim olduğu söylenebilir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Faraz qanday edi?",
+      "opts": [
+       "Boylar kamroq stressda bo‘ladi.",
+       "Park stressni oshiradi.",
+       "Parkka yaqin yashovchilarda stress kamroq bo‘ladi.",
+       "Yoshlar parkni yaxshi ko‘radi."
+      ],
+      "a": "Parkka yaqin yashovchilarda stress kamroq bo‘ladi.",
+      "why": "[[Parka yakın yaşayanların stres puanlarının daha düşük olacağı varsayılmıştır.]]",
+      "sayA": "Parka yakın yaşayanların stres puanlarının daha düşük olacağı varsayılmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "Ikki guruh stress balli orasidagi farq qancha?",
+      "opts": [
+       "75 foiz",
+       "18 foiz",
+       "8 foiz",
+       "20 foiz"
+      ],
+      "a": "18 foiz",
+      "why": "[[yüzde on sekiz daha düşük bulunmuştur]]",
+      "sayA": "yüzde on sekiz daha düşük bulunmuştur"
+     },
+     {
+      "t": "mcq",
+      "q": "Daromad darajasi qanday ta’sir qilgan?",
+      "opts": [
+       "Sezilarli farq bo‘lmagan.",
+       "O‘rganilmagan.",
+       "Ta’siri eng kuchli bo‘lgan.",
+       "Boylarda stress yuqori bo‘lgan."
+      ],
+      "a": "Sezilarli farq bo‘lmagan.",
+      "why": "[[Gelir düzeyinin ise belirgin bir fark yaratmadığı saptanmıştır.]]",
+      "sayA": "Gelir düzeyinin ise belirgin bir fark yaratmadığı saptanmıştır."
+     },
+     {
+      "t": "mcq",
+      "q": "Ba’zi ishtirokchilar nimani ta’kidlagan?",
+      "opts": [
+       "Daraxtlar kamligini",
+       "Ularni parkda tanishgan odamlar taskinlantirgan.",
+       "Anket uzunligini",
+       "Park iflosligini"
+      ],
+      "a": "Ularni parkda tanishgan odamlar taskinlantirgan.",
+      "why": "[[parkta tanıştıkları insanlar olduğunu vurgulamıştır]]",
+      "sayA": "parkta tanıştıkları insanlar olduğunu vurgulamıştır"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ilmiy podkast",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: Programımıza hoş geldiniz. Konuğumuz, kent yaşamını araştıran Elif Hanım.\nB: Hoş bulduk. Bugün sessizliğin insan beyni üzerindeki etkisini konuşacağız sanırım.\nA: Evet. Öncelikle sessizlik bilimsel olarak nasıl tanımlanıyor?\nB: Mutlak sessizlik doğada yoktur; biz çok düşük ses düzeyine sessizlik diyoruz.\nA: Son çalışmanızda nasıl bir yöntem izlediniz?\nB: Altmış gönüllüyü üç gruba ayırdık; gruplar müzik, trafik sesi ve sessizlik içinde çalıştı.\nA: Hangi grubun daha başarılı olacağını varsaymıştınız?\nB: Müzik grubunun. Ancak veriler bu varsayımı çürüttü, en iyi puanı sessizlik grubu aldı.\nA: Öyleyse hepimiz sessiz odalarda mı çalışmalıyız?\nB: Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Öyleyse hepimiz sessiz odalarda mı çalışmalıyız?",
+       "Son çalışmanızda nasıl bir yöntem izlediniz?",
+       "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.",
+       "Programımıza hoş geldiniz. Konuğumuz, kent yaşamını araştıran Elif Hanım."
+      ],
+      "a": "Programımıza hoş geldiniz. Konuğumuz, kent yaşamını araştıran Elif Hanım.",
+      "why": "[[Programımıza hoş geldiniz. Konuğumuz, kent yaşamını araştıran Elif Hanım.]]",
+      "say": "Programımıza hoş geldiniz. Konuğumuz, kent yaşamını araştıran Elif Hanım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.",
+       "Altmış gönüllüyü üç gruba ayırdık; gruplar müzik, trafik sesi ve sessizlik içinde çalıştı.",
+       "Hoş bulduk. Bugün sessizliğin insan beyni üzerindeki etkisini konuşacağız sanırım.",
+       "Programımıza hoş geldiniz. Konuğumuz, kent yaşamını araştıran Elif Hanım."
+      ],
+      "a": "Hoş bulduk. Bugün sessizliğin insan beyni üzerindeki etkisini konuşacağız sanırım.",
+      "why": "[[Hoş bulduk. Bugün sessizliğin insan beyni üzerindeki etkisini konuşacağız sanırım.]]",
+      "say": "Hoş bulduk. Bugün sessizliğin insan beyni üzerindeki etkisini konuşacağız sanırım."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hoş bulduk. Bugün sessizliğin insan beyni üzerindeki etkisini konuşacağız sanırım.",
+       "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.",
+       "Altmış gönüllüyü üç gruba ayırdık; gruplar müzik, trafik sesi ve sessizlik içinde çalıştı.",
+       "Evet. Öncelikle sessizlik bilimsel olarak nasıl tanımlanıyor?"
+      ],
+      "a": "Evet. Öncelikle sessizlik bilimsel olarak nasıl tanımlanıyor?",
+      "why": "[[Evet. Öncelikle sessizlik bilimsel olarak nasıl tanımlanıyor?]]",
+      "say": "Evet. Öncelikle sessizlik bilimsel olarak nasıl tanımlanıyor?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hoş bulduk. Bugün sessizliğin insan beyni üzerindeki etkisini konuşacağız sanırım.",
+       "Mutlak sessizlik doğada yoktur; biz çok düşük ses düzeyine sessizlik diyoruz.",
+       "Evet. Öncelikle sessizlik bilimsel olarak nasıl tanımlanıyor?",
+       "Son çalışmanızda nasıl bir yöntem izlediniz?"
+      ],
+      "a": "Mutlak sessizlik doğada yoktur; biz çok düşük ses düzeyine sessizlik diyoruz.",
+      "why": "[[Mutlak sessizlik doğada yoktur; biz çok düşük ses düzeyine sessizlik diyoruz.]]",
+      "say": "Mutlak sessizlik doğada yoktur; biz çok düşük ses düzeyine sessizlik diyoruz."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Son çalışmanızda nasıl bir yöntem izlediniz?",
+       "Öyleyse hepimiz sessiz odalarda mı çalışmalıyız?",
+       "Evet. Öncelikle sessizlik bilimsel olarak nasıl tanımlanıyor?",
+       "Hangi grubun daha başarılı olacağını varsaymıştınız?"
+      ],
+      "a": "Son çalışmanızda nasıl bir yöntem izlediniz?",
+      "why": "[[Son çalışmanızda nasıl bir yöntem izlediniz?]]",
+      "say": "Son çalışmanızda nasıl bir yöntem izlediniz?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.",
+       "Altmış gönüllüyü üç gruba ayırdık; gruplar müzik, trafik sesi ve sessizlik içinde çalıştı.",
+       "Müzik grubunun. Ancak veriler bu varsayımı çürüttü, en iyi puanı sessizlik grubu aldı.",
+       "Hangi grubun daha başarılı olacağını varsaymıştınız?"
+      ],
+      "a": "Altmış gönüllüyü üç gruba ayırdık; gruplar müzik, trafik sesi ve sessizlik içinde çalıştı.",
+      "why": "[[Altmış gönüllüyü üç gruba ayırdık; gruplar müzik, trafik sesi ve sessizlik içinde çalıştı.]]",
+      "say": "Altmış gönüllüyü üç gruba ayırdık; gruplar müzik, trafik sesi ve sessizlik içinde çalıştı."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Hangi grubun daha başarılı olacağını varsaymıştınız?",
+       "Müzik grubunun. Ancak veriler bu varsayımı çürüttü, en iyi puanı sessizlik grubu aldı.",
+       "Altmış gönüllüyü üç gruba ayırdık; gruplar müzik, trafik sesi ve sessizlik içinde çalıştı.",
+       "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz."
+      ],
+      "a": "Hangi grubun daha başarılı olacağını varsaymıştınız?",
+      "why": "[[Hangi grubun daha başarılı olacağını varsaymıştınız?]]",
+      "say": "Hangi grubun daha başarılı olacağını varsaymıştınız?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Mutlak sessizlik doğada yoktur; biz çok düşük ses düzeyine sessizlik diyoruz.",
+       "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.",
+       "Son çalışmanızda nasıl bir yöntem izlediniz?",
+       "Müzik grubunun. Ancak veriler bu varsayımı çürüttü, en iyi puanı sessizlik grubu aldı."
+      ],
+      "a": "Müzik grubunun. Ancak veriler bu varsayımı çürüttü, en iyi puanı sessizlik grubu aldı.",
+      "why": "[[Müzik grubunun. Ancak veriler bu varsayımı çürüttü, en iyi puanı sessizlik grubu aldı.]]",
+      "say": "Müzik grubunun. Ancak veriler bu varsayımı çürüttü, en iyi puanı sessizlik grubu aldı."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Mutlak sessizlik doğada yoktur; biz çok düşük ses düzeyine sessizlik diyoruz.",
+       "Programımıza hoş geldiniz. Konuğumuz, kent yaşamını araştıran Elif Hanım.",
+       "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.",
+       "Öyleyse hepimiz sessiz odalarda mı çalışmalıyız?"
+      ],
+      "a": "Öyleyse hepimiz sessiz odalarda mı çalışmalıyız?",
+      "why": "[[Öyleyse hepimiz sessiz odalarda mı çalışmalıyız?]]",
+      "say": "Öyleyse hepimiz sessiz odalarda mı çalışmalıyız?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.",
+       "Programımıza hoş geldiniz. Konuğumuz, kent yaşamını araştıran Elif Hanım.",
+       "Öyleyse hepimiz sessiz odalarda mı çalışmalıyız?",
+       "Evet. Öncelikle sessizlik bilimsel olarak nasıl tanımlanıyor?"
+      ],
+      "a": "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.",
+      "why": "[[Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz.]]",
+      "say": "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz."
+     },
+     {
+      "t": "mcq",
+      "q": "Elif «sukunat»ni qanday ta’riflaydi?",
+      "opts": [
+       "tabiat ovozi",
+       "juda past ovoz darajasi",
+       "ovozning mutlaq yo‘qligi",
+       "musiqasiz joy"
+      ],
+      "a": "juda past ovoz darajasi",
+      "why": "[[biz çok düşük ses düzeyine sessizlik diyoruz]]",
+      "say": "Mutlak sessizlik doğada yoktur; biz çok düşük ses düzeyine sessizlik diyoruz."
+     },
+     {
+      "t": "mcq",
+      "q": "Natija qanday bo‘ldi?",
+      "opts": [
+       "Transport ovozi guruhi yutdi.",
+       "Musiqa guruhi g‘olib chiqdi.",
+       "Farq bo‘lmadi.",
+       "Eng yaxshi ballni sukunat guruhi oldi."
+      ],
+      "a": "Eng yaxshi ballni sukunat guruhi oldi.",
+      "why": "[[en iyi puanı sessizlik grubu aldı]]",
+      "say": "Müzik grubunun. Ancak veriler bu varsayımı çürüttü, en iyi puanı sessizlik grubu aldı."
+     },
+     {
+      "t": "mcq",
+      "q": "Elifning xulosasi qanday?",
+      "opts": [
+       "Isbotlash uchun kengroq tanlanma kerak.",
+       "Tadqiqot xato.",
+       "Musiqa zararli.",
+       "Hamma jim xonada ishlashi shart."
+      ],
+      "a": "Isbotlash uchun kengroq tanlanma kerak.",
+      "why": "[[Bunu kanıtlamak için daha geniş bir örneklem gerekir]]",
+      "say": "Bunu kanıtlamak için daha geniş bir örneklem gerekir; şimdilik yalnızca öyle görünüyor diyebiliriz."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kichik ilmiy maqola annotatsiyasi va muhokamasini yozing: maqsad, faraz, usul, raqamli natija, sabab, cheklov, xulosa.",
+    "task_uz": "Telefon klaviaturasiga turk tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Türkçe), shunda ç, ğ, ı, ö, ş, ü harflari chiqadi.",
+    "words": 100,
+    "min_words": 100,
+    "model": "Bu çalışmanın amacı, yatmadan önce telefon kullanmanın uyku süresi üzerinde etkisi olup olmadığını belirlemektir. Telefon kullanan öğrencilerin daha az uyuyacağı varsayılmıştır. Araştırmaya rastgele seçilen yüz yirmi lise öğrencisi katılmış, veriler iki hafta boyunca tutulan uyku günlükleri yoluyla toplanmıştır. Bulgulara göre her üç öğrenciden ikisi yatakta telefon kullanmaktadır. Bu öğrencilerin ortalama uyku süresi, kullanmayanlara göre kırk dakika daha kısadır. Ayrıca kullanım süresi arttıkça sabah yorgunluğunun da arttığı gözlemlenmiştir. Bu durumun ekran ışığından kaynaklandığı düşünülmektedir. Bununla birlikte stres gibi başka etkenler de rol oynayabilir. Her ne kadar örneklem tek bir okulla sınırlı olsa da elde edilen bulgulara dayanarak, yatmadan bir saat önce telefonu bırakmanın yararlı olacağı söylenebilir.",
+    "check": [
+     "ı va i, o va ö, u va ü to‘g‘ri yozildimi?",
+     "Qo‘shimchalar unlilar uyg‘unligiga mosmi?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]
