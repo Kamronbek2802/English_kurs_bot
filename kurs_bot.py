@@ -1479,6 +1479,7 @@ async def f_kurs_save(request, body):
                          uid, key, d_iso(st), d_iso(ex), tg_, now().isoformat(timespec="seconds"))
         return {"ok": True}
     if act == "leave":
+        await sys.modules["oila_sync"].del_course(uid, key)          # 🔗 oila botida ham chiqsin
         for t_ in ("kurs_enroll", "kurs_prog", "kurs_words", "kurs_chat", "kurs_mist", "kurs_log", "kurs_mock", "kurs_coins"):
             await db.execute(f"DELETE FROM {t_} WHERE user_id=? AND course=?", uid, key)
         await kv_del(f"kfrom:{key}:{uid}")
@@ -6104,6 +6105,7 @@ async def f_book(request, body):
             lg = [dict(x) for x in await db.fetch("SELECT day, page FROM book_log WHERE book_id=?", b["id"])]
             qs = [dict(x) for x in await db.fetch("SELECT text, page, created_at FROM book_quotes WHERE book_id=?", b["id"])]
             await audit(uid, "delete", "book", b["id"], b["title"], {"row": b, "children": {"log": lg, "quotes": qs}})
+            await sys.modules["oila_sync"].del_book(uid, b)           # 🔗 oila botida ham o‘chsin
             await db.execute("DELETE FROM books WHERE id=?", b["id"])
             await db.execute("DELETE FROM book_log WHERE book_id=?", b["id"])
             await db.execute("DELETE FROM book_quotes WHERE book_id=?", b["id"])

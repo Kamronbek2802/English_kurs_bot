@@ -4,7 +4,7 @@ Himoya: admin /oila_ulash bilan olgan tasodifiy kalit (bazada faqat sha256 saqla
 bog'lanadi (birinchi kelgan ID lar) va faqat shu botga kirgan a'zolarga yozadi.
 oila_imp — qaysi qator oxirgi marta qanday kelgani: bir xil qator qayta kelsa, hech narsa o'zgarmaydi.
 Orqaga (pull): shu yerda oila_imp dagidan farq qiladigan qatorlar asosi (hash) bilan qaytariladi; oila boti o'z qatori
-shu asosga teng bo'lsagina qabul qiladi. Shu yerda o'chirilgani (tuzatilgan xatolardan tashqari) oila botida qoladi.
+shu asosga teng bo'lsagina qabul qiladi. Shu yerda a'zo o'zi o'chirgan kitob va chiqqan kursi oila_del ga yoziladi va oila botida ham o'chadi; shunchaki yo'qolgan qator — yo'q.
 """
 import asyncio
 import collections
@@ -68,7 +68,51 @@ async def ensure():
     if not _ready[0]:
         await K.db.execute("CREATE TABLE IF NOT EXISTS oila_imp (user_id BIGINT NOT NULL, t TEXT NOT NULL, k TEXT NOT NULL, h TEXT NOT NULL, x TEXT, "
                            "PRIMARY KEY (user_id, t, k))")
+        await K.db.execute("CREATE TABLE IF NOT EXISTS oila_del (id TEXT PRIMARY KEY, user_id BIGINT NOT NULL, x TEXT NOT NULL)")
         _ready[0] = True
+
+
+async def _tomb(uid, x: dict):
+    await K.db.execute("INSERT INTO oila_del(id, user_id, x) VALUES(?, ?, ?)", secrets.token_hex(8), uid, json.dumps(x, ensure_ascii=False))
+
+
+async def _pinned(uid) -> bool:
+    return bool(await K.kv_get(KEY)) and uid in json.loads(await K.kv_get(IDS) or "[]")
+
+
+async def del_book(uid, b):
+    """A'zo kitobini o'chiryapti (f_book) — oila botida ham o'chsin."""
+    if not await _pinned(uid):
+        return
+    async with _lock:
+        await ensure()
+        k = None
+        for y in await K.db.fetch("SELECT k, x FROM oila_imp WHERE user_id=? AND t='books'", uid):
+            if y["x"] and bref(y["x"])["id"] == b["id"]:
+                k = y["k"]
+                await K.db.execute("DELETE FROM oila_imp WHERE user_id=? AND t='books' AND k=?", uid, k)
+        await _tomb(uid, {"t": "books", "k": k, "n": K.book_key(b["title"]), "fmt": b["fmt"] or "", "at": b["created_at"] or ""})
+
+
+async def del_course(uid, course):
+    """A'zo kursdan chiqyapti — oila botida ham chiqsin."""
+    if not await _pinned(uid):
+        return
+    async with _lock:
+        await ensure()
+        for t, (keys, _) in TABLES.items():
+            if "course" not in keys:
+                continue
+            for y in await K.db.fetch("SELECT k FROM oila_imp WHERE user_id=? AND t=?", uid, t):
+                if json.loads(y["k"][:y["k"].rindex("]") + 1])[0] == course:
+                    await ex("DELETE FROM oila_imp WHERE user_id=? AND t=? AND k=?", uid, t, y["k"])
+        for k in [k for k in _out if k[0] == uid]:
+            _out.pop(k)
+        await _tomb(uid, {"t": "course", "course": course})
+
+
+async def tombs(uid) -> list:
+    return [{"id": y["id"], **json.loads(y["x"])} for y in await K.db.fetch("SELECT id, x FROM oila_del WHERE user_id=?", uid)]
 
 
 async def mark(uid, t, k, h, x=None):
@@ -264,12 +308,20 @@ async def take(uid, t, rows, gone, keep) -> int:
     n = 0
     led = {y["k"]: y for y in await K.db.fetch("SELECT k, h, x FROM oila_imp WHERE user_id=? AND t=?", uid, t)}
     now_keys = {str(k) for k, _ in rows}
+    dels = await tombs(uid)
+    left = {z["course"] for z in dels if z["t"] == "course"}
+    dbooks = [z for z in dels if z["t"] == "books"]
     for k, row in rows:
         k, h = str(k), _h(row)
         y = led.get(k)
         if y and y["h"] == h:
             continue
         x = y["x"] if y else None
+        if t == "books" and any(z["k"] == k or (not z["k"] and z["n"] == K.book_key(row.get("title")) and z["fmt"] == (row.get("fmt") or "")
+                                                and z["at"] == (row.get("created_at") or "")) for z in dbooks):
+            continue                              # shu yerda o'chirilgan, oila boti hali bilmaydi
+        if left and t in TABLES and "course" in TABLES[t][0] and row and row[0] in left:
+            continue
         if t == "books":
             r = {c: row.get(c) for c in BOOK_COLS}
             r.update({c: row.get(c) or [] for c in ("log", "quotes", "sess")}, current=r["current"] or 0, start_page=r["start_page"] or 0)
@@ -421,7 +473,7 @@ async def out_books(uid) -> list:
 async def pull(uid, body) -> dict:
     """Oila boti so'raydi: {"pull": 1, "courses": [...], "ver": oxirgi versiya, "skip": n} → {"ver", "rows": [[jadval, yozuv]], "next": n|None}."""
     courses = [c for c in body.get("courses") or [] if c in K._kurs]
-    tabs = [*TABLES, "books", "book_log", "book_quotes", "book_session", "oila_imp", "kv"]
+    tabs = [*TABLES, "books", "book_log", "book_quotes", "book_session", "oila_imp", "oila_del", "kv"]
     ver = _boot + _h([K.db._tv.get(t, 0) for t in tabs] + courses)
     if body.get("ver") == ver:
         return {"ok": True, "ver": ver, "rows": [], "next": None}
@@ -468,6 +520,10 @@ async def api_sync(request):
         t = body.get("t")
         if not ok:
             return web.json_response({"ok": False})
+        if body.get("dels"):                      # oila boti o'chirilganlarni so'raydi; bajarib bo'lgach ack bilan tasdiqlaydi
+            for i in body.get("ack") or []:
+                await K.db.execute("DELETE FROM oila_del WHERE id=? AND user_id=?", str(i), ids[0])
+            return web.json_response({"ok": True, "dels": await tombs(ids[0])})
         if body.get("pull"):
             return web.json_response(await pull(ids[0], body), dumps=_js)
         if t not in TABLES and t not in ("books", "kvseen"):
@@ -484,6 +540,8 @@ async def cmd_link(message):
     key = secrets.token_urlsafe(32)
     await K.kv_set(KEY, hashlib.sha256(key.encode()).hexdigest())
     await K.kv_set(IDS, "[]")
+    await ensure()
+    await K.db.execute("DELETE FROM oila_del")
     await message.answer("🔗 Quyidagi qatorni nusxalab, <b>oila botiga</b> yuboring (boshqa hech kimga bermang):\n\n"
                          f"<code>/kurs_ulash {K.BASE_URL} {key}</code>\n\nKeyin bu xabarni o‘chiring. Uzish: /oila_uzish")
 
