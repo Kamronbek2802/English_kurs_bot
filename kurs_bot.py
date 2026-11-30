@@ -65,6 +65,7 @@ INDEXES = (("ix_coins_user_d", "kurs_coins(user_id, d)"), ("ix_coins_user_ref", 
 MIGRATE = (("books", "link TEXT"),)          # 🔗 Mutolaa sahifasi (oila botidan ko‘chadi)
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS members (user_id BIGINT PRIMARY KEY, name TEXT, emoji TEXT, username TEXT, ref BIGINT, created_at TEXT, blocked INTEGER);
+CREATE TABLE IF NOT EXISTS anketa (user_id BIGINT PRIMARY KEY, age INTEGER NOT NULL, region TEXT, place TEXT, src TEXT, src_x TEXT, who TEXT, goal TEXT, level TEXT, at TEXT);
 CREATE TABLE IF NOT EXISTS friends (a BIGINT NOT NULL, b BIGINT NOT NULL, at TEXT, PRIMARY KEY (a, b));
 CREATE TABLE IF NOT EXISTS blocks (a BIGINT NOT NULL, b BIGINT NOT NULL, at TEXT, PRIMARY KEY (a, b));
 CREATE TABLE IF NOT EXISTS feedback (id {pk}, user_id BIGINT NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL, about BIGINT, status TEXT NOT NULL DEFAULT 'new',
@@ -353,6 +354,8 @@ _MGR: set = set()        # 🛠 menejerlar (admin tayinlaydi; kv "managers")
 _MUTE: set = set()       # yangi a'zo xabarini o'chirib qo'ygan admin/menejerlar (kv "mgr_mute")
 _HID: set = set()        # 🙈 yashirilgan a'zolar (menejer belgilaydi; kv "hidden") — boshqalarga umuman ko'rinmaydi
 _BKM: set = set()        # 🗄 zaxira nusxani olmaydigan admin/menejerlar (kv "bk_mute")
+_ANK: dict = {}          # 📝 anketalar: uid -> qator (jadval "anketa")
+_AIOFF: set = set()      # 🧠 SI yopilgan a'zolar (kv "ai_off")
 _BOT = {"b": None}       # bot obyekti (HTTP so'rovlardan xabar yuborish uchun)
 _sent: set = set()       # yuborilgan eslatma kalitlari
 
@@ -371,6 +374,10 @@ async def load_cache():
     _HID.clear(); _HID.update(int(x) for x in _rjson(await kv_get("hidden"), []) or [])
     _MUTE.clear(); _MUTE.update(int(x) for x in _rjson(await kv_get("mgr_mute"), []) or [])
     _BKM.clear(); _BKM.update(int(x) for x in _rjson(await kv_get("bk_mute"), []) or [])
+    _ANK.clear()
+    for r in await db.fetch("SELECT * FROM anketa"):
+        _ANK[r["user_id"]] = dict(r)
+    _AIOFF.clear(); _AIOFF.update(int(x) for x in _rjson(await kv_get("ai_off"), []) or [])
     for r in await db.fetch("SELECT key FROM sent WHERE day >= ?", d_iso(today() - timedelta(days=1))):
         _sent.add(r["key"])
     await db.execute("DELETE FROM sent WHERE day < ?", d_iso(today() - timedelta(days=3)))
@@ -852,6 +859,7 @@ async def f_kurs_speak(request, body):
     kurs_get(key)
     if not await kurs_enr(uid, key):
         raise FamError("Avval kursga yoziling.", 403)
+    ai_guard(uid)
     if not AI.voice_on():
         raise FamError("Ovozli tekshiruv hozircha yoqilmagan — klaviatura mikrofonidan foydalaning.", 503)
     b64 = str(body.get("audio") or "")
@@ -1389,7 +1397,7 @@ async def f_kurs(request, body):
     res = {"courses": [{"key": k, "title": v["plan"]["title"], "icon": v["plan"].get("icon") or "🇬🇧"} for k, v in _kurs.items()], "key": key,
            "lang": kurs_lang(key), "place": bool(c.get("place")), "days_total": plan.get("days") or len(plan["weeks"]) * 7, "title": plan["title"], "goal": plan["goal"],
            "from_band": plan.get("from_band"), "plan_start": plan["start"], "plan_end": plan["end"], "minutes": plan.get("minutes", 120),
-           "ai": AI.on() and kurs_lang(key) == "en", "free": AI.has_free(), "gem": AI.voice_on() and kurs_lang(key) == "en", "enrolled": bool(enr),
+           "ai": ai_for(uid) and kurs_lang(key) == "en", "free": AI.has_free(), "gem": AI.voice_on() and ai_for(uid) and kurs_lang(key) == "en", "enrolled": bool(enr),
            "wcards": await wcard_counts(uid, key) if enr else None, "kmin_today": await app_time_sec(uid, d_iso(today()), "kurs") // 60 if enr else 0}
     prog = await kurs_prog(uid, key) if enr else {}
     res["sum"] = kurs_summary(c, prog, enr)
@@ -1506,8 +1514,8 @@ async def f_kurs_day(request, body):
         blocks.append(x)
     w = c["plan"]["weeks"][(n - 1) // 7] if (n - 1) // 7 < len(c["plan"]["weeks"]) else None
     return {"n": n, "title": L["title"], "focus": L.get("focus"), "week": w and {"n": w["n"], "topic": w["topic"]}, "test": n % 7 == 0 and kurs_lang(key) == "en", "lang": kurs_lang(key),
-            "blocks": blocks, "prev": n - 1 if n > 1 else None, "next": n + 1 if (n + 1) in c["days"] else None, "ai": AI.on() and kurs_lang(key) == "en", "free": AI.has_free(),
-            "gem": AI.voice_on() and kurs_lang(key) == "en",
+            "blocks": blocks, "prev": n - 1 if n > 1 else None, "next": n + 1 if (n + 1) in c["days"] else None, "ai": ai_for(uid) and kurs_lang(key) == "en", "free": AI.has_free(),
+            "gem": AI.voice_on() and ai_for(uid) and kurs_lang(key) == "en",
             "video": await vid_info(uid, key, n), "video_slot": n in vid_days(key).values(), "video_edit": await vid_can_edit(uid, key)}
 
 
@@ -2308,6 +2316,7 @@ async def f_kurs_answer(request, body):
     fb, band = None, None
     best = await prev_best(uid, key, b["kind"][:5])
     if body.get("ai"):
+        ai_guard(uid)
         if nw < 15:
             raise FamError("SI tekshiruvi uchun javob juda qisqa.")
         if await kurs_ai_used(uid, "check") >= KURS_AI_DAY:
@@ -2399,7 +2408,7 @@ async def f_kurs_ask(request, body):
         rows = await db.fetch("SELECT id, role, text, at FROM kurs_chat WHERE user_id=? AND course=? AND role IN ('user', 'assistant')"
                               + (" AND id<?" if bf > 0 else "") + " ORDER BY id DESC LIMIT 31", uid, key, *([bf] if bf > 0 else []))
         items = [{**r, "text": tutor_clean(r["text"])} for r in reversed(rows[:30])]          # 31-qator — yuqorida yana bormi
-        return {"items": items, "more": len(rows) > 30, "left": max(0, KURS_ASK_DAY + await ask_extra(uid, key) - await kurs_ai_used(uid, "user")), "ai": AI.on(), "free": AI.has_free()}
+        return {"items": items, "more": len(rows) > 30, "left": max(0, KURS_ASK_DAY + await ask_extra(uid, key) - await kurs_ai_used(uid, "user")), "ai": ai_for(uid), "free": AI.has_free()}
     if body.get("clear"):
         await db.execute("DELETE FROM kurs_chat WHERE user_id=? AND course=? AND role IN ('user', 'assistant')", uid, key)
         return {"ok": True}
@@ -2413,6 +2422,7 @@ async def f_kurs_ask(request, body):
 async def ask_check(uid, key, q):
     if len(q) < 2:
         raise FamError("Savolingizni yozing.")
+    ai_guard(uid)
     lim = KURS_ASK_DAY + await ask_extra(uid, key)
     if await kurs_ai_used(uid, "user") >= lim:
         raise FamError(f"Bugungi savollar tugadi ({lim} ta). Ertaga davom etamiz — yoki 🪙 tangaga +5 savol oling.")
@@ -2981,7 +2991,7 @@ async def f_kurs_mock(request, body):
                     "band": rows[p]["band"] if rows.get(p) else None, "limit": MOCK_LIMIT[p]} for p in MOCK_PARTS}
     if request.method == "GET":
         part = request.query.get("part")
-        out = {"n": n, "title": m["title"], "parts": state(), "ai": AI.on(), "gem": AI.voice_on()}
+        out = {"n": n, "title": m["title"], "parts": state(), "ai": ai_for(uid), "gem": AI.voice_on() and ai_for(uid)}
         if part in MOCK_PARTS and rows.get(part):
             r = rows[part]
             out["content"] = mock_public(m, part, bool(r["finished"]))
@@ -3029,6 +3039,8 @@ async def f_kurs_mock(request, body):
             await mist_upsert(uid, key, -n, f"{part}{j + 1}", sct["qs"], oks[i0:i0 + k_], given[i0:i0 + k_])
             i0 += k_
     elif part == "W":
+        if not ai_for(uid):
+            body["ai"] = False
         t1, t2 = str(body.get("t1") or "").strip()[:6000], str(body.get("t2") or "").strip()[:8000]
         data = {"t1": t1, "t2": t2, "w1": len(t1.split()), "w2": len(t2.split())}
         if body.get("ai") and (len(t1.split()) >= 30 or len(t2.split()) >= 30):
@@ -3048,7 +3060,7 @@ async def f_kurs_mock(request, body):
     else:
         text = str(body.get("text") or "").strip()[:8000]
         data = {"text": text}
-        if body.get("ai") and len(text.split()) >= 30:
+        if body.get("ai") and ai_for(uid) and len(text.split()) >= 30:
             sq = m["speaking"]
             task = "Part 1:\n" + "\n".join(sq["p1"]) + "\n\nPart 2:\n" + sq["p2"] + "\n\nPart 3:\n" + "\n".join(sq["p3"])
             fb, band, tok = await kurs_check_ai("speaking", task, None, text, 0, pron=pron_take(uid, body.get("pid")))
@@ -3630,8 +3642,142 @@ async def f_me(request, body):
     return {"me": {"id": uid, "name": member_name(uid), "emoji": m.get("emoji") or "", "username": m.get("username") or ""},
             "role": "admin" if is_admin(uid) else "member", "spouse": None, "members": [{"id": uid, "name": member_name(uid)}],
             "friends": [{"id": f, "name": member_name(f), "emoji": (_members.get(f) or {}).get("emoji") or ""} for f in friends_of(uid)],
-            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()), "staff": staff_role(uid), "duel_off": uid in _HID, "courses": list(_kurs),
+            "invite": invite_link(uid), "relative": False, "managers": [], "today": d_iso(today()), "staff": staff_role(uid), "duel_off": uid in _HID, "ank": ank_need(uid), "aiw": ai_why(uid), "courses": list(_kurs),
             "nav": _rjson(await kv_get(f"nav:{uid}"), None), "kurs": await kurs_mini(uid), "coins": await coin_balance(uid, "")}
+
+
+# ---------------------------- 📝 Anketa: kirishda hamma bir marta to'ldiradi (admin bundan mustasno); SI — faqat 18 yoshdan ----------------------------
+AI_MIN_AGE = int(os.getenv("AI_MIN_AGE") or 18)          # Groq va OpenRouter shartlari; 0 — cheklovsiz
+ANK_REGION = ("Toshkent shahri", "Toshkent viloyati", "Andijon", "Buxoro", "Farg‘ona", "Jizzax", "Xorazm", "Namangan", "Navoiy", "Qashqadaryo",
+              "Qoraqalpog‘iston", "Samarqand", "Sirdaryo", "Surxondaryo", "Chet el")
+ANK_SRC = {"friend": "Do‘st yoki tanish", "school": "Maktab yoki ustoz", "tg": "Telegram kanal/guruh", "insta": "Instagram", "youtube": "YouTube", "google": "Internet qidiruvi", "other": "Boshqa"}
+ANK_WHO = {"pupil": "Maktab o‘quvchisi", "student": "Talaba", "work": "Ishlayman", "teacher": "O‘qituvchi", "home": "Uy bekasi", "other": "Boshqa"}
+ANK_GOAL = {"ielts": "IELTS / CEFR", "school": "Maktab yoki imtihon", "work": "Ish", "travel": "Sayohat", "study": "Chet elda o‘qish", "fun": "Qiziqish"}
+ANK_LEVEL = {"0": "Noldan", "a": "Boshlang‘ich", "b": "O‘rta", "c": "Yuqori", "": "Bilmayman"}
+
+
+def ank_need(uid) -> bool:
+    return uid not in _ANK and not is_admin(uid)
+
+
+def ank_age(a) -> int:
+    """Hozirgi yosh: aytilgan yosh + o'shandan beri o'tgan to'liq yillar."""
+    try:
+        d0, t = d_parse(str(a["at"])[:10]), today()
+        return int(a["age"]) + max(0, t.year - d0.year - ((t.month, t.day) < (d0.month, d0.day)))
+    except (KeyError, TypeError, ValueError):
+        return int(a.get("age") or 0)
+
+
+def ai_why(uid):
+    """SI nega yopiq: anketa — to'ldirilmagan, age — yosh, off — admin yopgan; None — ochiq."""
+    if is_admin(uid):
+        return None
+    if uid in _AIOFF:
+        return "off"
+    if not AI_MIN_AGE:
+        return None
+    a = _ANK.get(uid)
+    return "anketa" if not a else "age" if ank_age(a) < AI_MIN_AGE else None
+
+
+def ai_for(uid) -> bool:
+    return AI.on() and not ai_why(uid)
+
+
+def ai_guard(uid):
+    w = ai_why(uid) if AI.on() else None
+    if w:
+        raise FamError({"anketa": "SI’dan foydalanish uchun avval anketani to‘ldiring — ilovani yopib, qayta oching.",
+                        "age": f"SI xizmatlari shartiga ko‘ra {AI_MIN_AGE} yoshdan ochiladi. Darslar, duel va boshqa bo‘limlar ochiq.",
+                        "off": "SI siz uchun yopilgan."}[w], 403)
+
+
+def ank_out(uid) -> dict:
+    a = _ANK.get(uid)
+    return {"age": ank_age(a), "region": a["region"], "place": a["place"] or "", "src": a["src"], "src_x": a["src_x"] or "", "who": a["who"], "goal": a["goal"],
+            "level": a["level"] or "", "at": a["at"]} if a else None
+
+
+def ank_opts() -> dict:
+    return {"region": list(ANK_REGION), "src": ANK_SRC, "who": ANK_WHO, "goal": ANK_GOAL, "level": ANK_LEVEL, "ai_min": AI_MIN_AGE}
+
+
+@api
+async def f_anketa(request, body):
+    """📝 POST {get} — o'zining anketasi; POST {age, region, ...} — saqlash (yosh bir marta yoziladi); POST {reset: id} — admin qayta so'raydi.
+    GET — admin/menejer (Admin rejimida): statistika va ro'yxat. Boshqa a'zolarga hech qachon berilmaydi."""
+    uid = request["uid"]
+    if request.method == "GET":
+        if not staff_on(request, uid):
+            raise FamError("Bu bo‘lim faqat Admin rejimida.", 403)
+        mem = [m for m in _members.values() if not m.get("blocked")]
+        items = [{"id": m["user_id"], "name": member_name(m["user_id"]), **ank_out(m["user_id"])} for m in mem if m["user_id"] in _ANK]
+        items.sort(key=lambda x: x["at"], reverse=True)
+        ages = [x["age"] for x in items]
+        cnt = {}
+        for k in ("region", "src", "who", "goal", "level"):
+            c = {}
+            for x in items:
+                c[x[k]] = c.get(x[k], 0) + 1
+            cnt[k] = sorted(c.items(), key=lambda z: -z[1])
+        cnt["ages"] = [(t, n) for t, n in (("13 gacha", sum(a < 13 for a in ages)), ("13–17", sum(13 <= a < 18 for a in ages)), ("18–24", sum(18 <= a < 25 for a in ages)),
+                                           ("25–34", sum(25 <= a < 35 for a in ages)), ("35+", sum(a >= 35 for a in ages))) if n]
+        return {"items": items, "total": len(mem), "wait": [{"id": m["user_id"], "name": member_name(m["user_id"])} for m in mem if ank_need(m["user_id"])],
+                "avg": round(sum(ages) / len(ages), 1) if ages else None, "cnt": cnt, "opts": ank_opts()}
+    if body.get("reset"):
+        if not (staff_on(request, uid) and is_admin(uid)):
+            raise FamError("Anketani faqat admin qayta so‘raydi.", 403)
+        t = int(body["reset"])
+        if t not in _ANK:
+            raise FamError("Bu a’zo anketa to‘ldirmagan.", 404)
+        await db.execute("DELETE FROM anketa WHERE user_id=?", t)
+        _ANK.pop(t, None)
+        return {"ok": True}
+    if body.get("get"):
+        return {"need": ank_need(uid), "mine": ank_out(uid), "opts": ank_opts()}
+    old = _ANK.get(uid)
+    if old:
+        age, at = int(old["age"]), old["at"]            # yosh o'zgartirilmaydi (SI yosh sharti aylanib o'tilmasin) — admin qayta so'rashi mumkin
+    else:
+        try:
+            age = int(str(body.get("age") or "").strip())
+        except ValueError:
+            raise FamError("Yoshingizni raqam bilan yozing.")
+        if not 5 <= age <= 99:
+            raise FamError("Yoshingizni to‘g‘ri yozing (5–99).")
+        at = now().isoformat(timespec="seconds")
+
+    def txt(k, n):
+        return re.sub(r"\s+", " ", str(body.get(k) or "")).strip()[:n]
+    v = {k: str(body.get(k) or "") for k in ("region", "src", "who", "goal", "level")}
+    for k, opts, t in (("region", ANK_REGION, "Qayerdanligingizni"), ("src", ANK_SRC, "Bot haqida qayerdan eshitganingizni"), ("who", ANK_WHO, "Kimligingizni"), ("goal", ANK_GOAL, "Maqsadingizni")):
+        if v[k] not in opts:
+            raise FamError(f"{t} tanlang.")
+    if v["level"] not in ANK_LEVEL:
+        v["level"] = ""
+    row = {"user_id": uid, "age": age, "region": v["region"], "place": txt("place", 60), "src": v["src"], "src_x": txt("src_x", 80) if v["src"] == "other" else "",
+           "who": v["who"], "goal": v["goal"], "level": v["level"], "at": at}
+    await db.execute("INSERT INTO anketa(user_id, age, region, place, src, src_x, who, goal, level, at) VALUES(?, ?, ?, ?, ?, ?, ?, ?, ?, ?) "
+                     "ON CONFLICT(user_id) DO UPDATE SET region=excluded.region, place=excluded.place, src=excluded.src, src_x=excluded.src_x, who=excluded.who, "
+                     "goal=excluded.goal, level=excluded.level", *row.values())
+    _ANK[uid] = row
+    if not old:
+        asyncio.get_running_loop().create_task(staff_anketa(uid))
+    return {"ok": True, "aiw": ai_why(uid)}
+
+
+async def staff_anketa(uid):
+    """📝 Yangi a'zoning anketasi admin va menejerlarga boradi (eski a'zolarniki — faqat Panelda, xabar ko'payib ketmasin)."""
+    bot, a, m = _BOT["b"], _ANK.get(uid), _members.get(uid) or {}
+    if not bot or os.getenv("NO_TELEGRAM") or not a or (m.get("created_at") or "")[:10] < d_iso(today() - timedelta(days=2)):
+        return
+    t = (f"📝 <b>Anketa:</b> {esc(member_name(uid))}\n{ank_age(a)} yosh · {esc(a['region'])}{', ' + esc(a['place']) if a['place'] else ''}\n"
+         f"{esc(ANK_WHO.get(a['who'], ''))} · maqsad: {esc(ANK_GOAL.get(a['goal'], ''))}\nEshitgan: {esc(ANK_SRC.get(a['src'], ''))}{' — ' + esc(a['src_x']) if a['src_x'] else ''}")
+    for x in list(dict.fromkeys(list(ADMIN_IDS) + sorted(_MGR))):
+        if x != uid and x not in _MUTE:
+            await _notify(bot, x, t, staff_kb())
+            await asyncio.sleep(0.05)
 
 
 @api
@@ -3775,6 +3921,13 @@ async def f_manage(request, body):
                 raise FamError("Bot ulanmagan.")
             r = await backup_send(bot, [uid], ["qo‘lda"])
             return {"ok": True, "sent": r}
+        if body.get("ai_off") or body.get("ai_on"):
+            if not is_admin(uid):
+                raise FamError("SI’ni faqat admin ochib-yopadi.", 403)
+            t = target("ai_off" if body.get("ai_off") else "ai_on")
+            (_AIOFF.add if body.get("ai_off") else _AIOFF.discard)(t)
+            await kv_set("ai_off", json.dumps(sorted(_AIOFF)))
+            return {"ok": True}
         if body.get("ai_test"):
             if not is_admin(uid):
                 raise FamError("SI xizmatlarini faqat admin tekshiradi.", 403)
@@ -3832,11 +3985,11 @@ async def f_manage(request, body):
         p = prog.get(u) or {}
         items.append({"id": u, "name": member_name(u), "username": m.get("username") or "", "joined": m.get("created_at") or "",
                       "ref": member_name(m["ref"]) if m.get("ref") else "", "banned": bool(m.get("blocked")), "kicked": m.get("blocked") == 2, "hidden": u in _HID, "role": staff_role(u),
-                      "act": act.get(u), "lvl": lvl_of(xps.get(u, 0))["n"],
+                      "ank": ank_out(u), "aioff": u in _AIOFF, "act": act.get(u), "lvl": lvl_of(xps.get(u, 0))["n"],
                       "enrolled": u in enr, "day": p.get("day"), "lesson_at": (p.get("at") or "")[:10], **pres_one(u)})
     if is_admin(uid):
         await ai_day()
-    return {"ai": ai_info() if is_admin(uid) else None, "items": items, "me": staff_role(uid), "notify": uid not in _MUTE, "busy": _BCAST["run"], "backup": uid not in _BKM,
+    return {"ai": ai_info() if is_admin(uid) else None, "ank": {"n": sum(1 for x in items if x["ank"] and not x["banned"]), "of": sum(1 for x in items if not x["banned"])}, "ankOpts": ank_opts(), "items": items, "me": staff_role(uid), "notify": uid not in _MUTE, "busy": _BCAST["run"], "backup": uid not in _BKM,
             "backup_at": BK_AT, "backup_last": await kv_get("bk_last") or "", "chan": await bkc_info() if is_admin(uid) else None}
 
 
@@ -3939,13 +4092,13 @@ def add_routes(app: web.Application, bot):
     for path, fn in (("book", f_book), ("library", f_library_save), ("bookbuy", f_bookbuy_save), ("book/notes", f_book_notes_save), ("bquiz", f_bquiz),
                      ("bookstats", f_bookstats), ("booksession", f_booksession), ("bduel", f_bduel), ("bquiz/gen", f_bquiz_gen), ("bquiz/custom", f_bquiz_custom), ("feedback", f_feedback)):
         app.router.add_post(f"/fapi/{path}", fn)
-    for path, fn in (("me", f_me), ("admin", f_admin), ("manage", f_manage), ("friends", f_friends), ("presence", f_presence), ("apptime", f_apptime),
+    for path, fn in (("me", f_me), ("anketa", f_anketa), ("admin", f_admin), ("manage", f_manage), ("friends", f_friends), ("presence", f_presence), ("apptime", f_apptime),
                      ("kurs", f_kurs), ("kurs/day", f_kurs_day), ("kurs/srs", f_kurs_srs), ("kurs/ask", f_kurs_ask), ("kurs/report", f_kurs_report),
                      ("kurs/mist", f_kurs_mist), ("kurs/words", f_kurs_words), ("kurs/mock", f_kurs_mock), ("kurs/notify", f_kurs_notify),
                      ("kurs/coins", f_kurs_coins), ("kurs/duel", f_kurs_duel), ("hduel", f_hduel), ("duel/inbox", f_duel_inbox),
                      ("kurs/wcards", f_kurs_wcards), ("kurs/video", f_kurs_video), ("lugat", f_lugat), ("lugat/srs", f_lugat_srs), ("lduel", f_lduel)):
         app.router.add_get(f"/fapi/{path}", fn)
-    for path, fn in (("friends", f_friends), ("manage", f_manage), ("apptime", f_apptime), ("settings", f_settings),
+    for path, fn in (("anketa", f_anketa), ("friends", f_friends), ("manage", f_manage), ("apptime", f_apptime), ("settings", f_settings),
                      ("kurs", f_kurs_save), ("kurs/answer", f_kurs_answer), ("kurs/srs", f_kurs_srs), ("kurs/ask", f_kurs_ask),
                      ("kurs/mist", f_kurs_mist), ("kurs/log", f_kurs_log), ("kurs/mock", f_kurs_mock), ("kurs/notify", f_kurs_notify),
                      ("kurs/coins", f_kurs_coins), ("kurs/duel", f_kurs_duel), ("hduel", f_hduel), ("duel/inbox", f_duel_inbox),
@@ -6790,7 +6943,7 @@ async def f_bquiz(request, body):
         people = [uid] + ([person] if person != uid else [])
         return {"items": items, "done": len(done), "coins": await coin_balance(uid, ""), "perfect": sum(1 for x in done if x["best"] == x["n"]),
                 "avg": round(100 * sum(x["best"] / x["n"] for x in done) / len(done)) if done else None, "user": person, "me": person == uid,
-                "people": [{"id": x, "name": member_name(x)} for x in people], "drafts": drafts, "ai": AI.on(), "gen_left": await bq_gen_left(),
+                "people": [{"id": x, "name": member_name(x)} for x in people], "drafts": drafts, "ai": ai_for(uid), "gen_left": await bq_gen_left(),
                 "rules": "Birinchi urinish: har to‘g‘ri javob — 1 🪙, 18+ to‘g‘ri — +5, hammasi to‘g‘ri — +10. Qayta yechib natijani yaxshilasangiz — har yangi to‘g‘ri javob uchun 1 🪙 (kuniga 80 gacha). O‘zingiz tuzgan testga tanga berilmaydi.",
                 "admin": adm_on(request, uid)}
     qz = bq_get(body.get("b"))
@@ -6846,6 +6999,7 @@ async def f_bquiz_gen(request, body):
     if len(text) < 600:
         raise FamError("Matn juda qisqa — kamida 1 sahifa (600+ belgi) konspekt yoki parcha qo‘ying.")
     text = text[:60000]
+    ai_guard(uid)
     if not AI.on():
         raise FamError("SI testi tez orada ishga tushadi. Hozircha testni qo‘lda tuzishingiz mumkin.", 503)
     if await bq_gen_left() <= 0:

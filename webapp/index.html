@@ -1016,6 +1016,13 @@ html.wd #wdBig,#wdBig{align-items:center;justify-content:center;gap:8px;width:10
 @media (prefers-reduced-motion:reduce){html.wd .sheet:not(.full) .pn{animation:none}}
 @media (max-width:1100px){html.dk{--lw:216px}html.dk body{padding-left:calc(var(--mx) + 18px);padding-right:18px}}
 @media (max-height:640px){html.wd #nav button{min-height:0;padding:5px 2px}html.wd #nav button i{font-size:18px}}
+/* 📝 Anketa — butun ekran, hamma uslubda */
+#ank{position:fixed;inset:0;z-index:60;background:var(--paper);overflow-y:auto;padding:calc(16px + var(--topoff,0px)) 16px calc(28px + env(safe-area-inset-bottom))}
+html.ankon body{overflow:hidden}.ankf{max-width:560px;margin:0 auto}.ankf h1{font:700 24px/1.2 var(--display);margin:4px 0 6px}
+.ankc{display:flex;flex-wrap:wrap;gap:7px}.ankc button{padding:9px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--sheet);font-size:14px;color:var(--ink);min-height:40px}
+.ankc button[aria-pressed="true"]{background:var(--me-soft);border-color:var(--me);color:var(--me-ink);font-weight:700}
+.anke{color:var(--bad);font-size:13.5px;min-height:20px;margin:10px 2px 6px}
+.ankb{display:grid;grid-template-columns:minmax(90px,38%) 1fr 34px;gap:8px;align-items:center;font-size:13px;margin:5px 0}.ankb i{display:block;height:9px;border-radius:5px;background:var(--me)}.ankb b{text-align:right}
 </style>
 </head>
 <body>
@@ -2180,7 +2187,7 @@ async function renderKursUstoz(d){
     return;
   }
   UCH.kc = null; uchMerge(A);
-  $("#app").innerHTML = `<div class="kuh"><button class="ico" id="kvBack" aria-label="Orqaga">‹</button><img src="${USTOZ_IMG}" alt=""><div style="flex:1"><b>Ustoz</b><small>${d.ai ? "IELTS bo‘yicha savol, Writing tekshiruvi, mini mashqlar" : "tez orada ishga tushadi"}</small></div>
+  $("#app").innerHTML = `<div class="kuh"><button class="ico" id="kvBack" aria-label="Orqaga">‹</button><img src="${USTOZ_IMG}" alt=""><div style="flex:1"><b>Ustoz</b><small>${d.ai ? "IELTS bo‘yicha savol, Writing tekshiruvi, mini mashqlar" : S.aiw === "age" ? "SI 18 yoshdan ochiladi" : "tez orada ishga tushadi"}</small></div>
       <button class="ico" id="kClr" aria-label="Suhbatni tozalash"${A.items.length ? "" : ` style="display:none"`}>🧹</button></div>
     <div class="kchat kpage" id="kCh">${uchHtml()}</div>
     <div class="kchips">${["Iltimos, Ustoz, mini mashq bering!", "Ustoz, bugungi grammatikani tushuntirib bera olasizmi?", "Ustoz, inshoimni tekshirib bering, iltimos:", "Ustoz, keyingi qadamim qanday bo‘lishi kerak?"].map(q => `<button data-q="${esc(q)}">${esc(q)}</button>`).join("")}</div>
@@ -2192,7 +2199,7 @@ async function renderKursUstoz(d){
   tx.oninput = () => { tx.style.height = "auto"; tx.style.height = Math.min(160, tx.scrollHeight) + "px"; };
   document.querySelectorAll("[data-q]").forEach(b => b.onclick = () => { tx.value = b.dataset.q + (b.dataset.q.endsWith(":") ? "\n" : ""); tx.focus(); tx.oninput(); if (!b.dataset.q.endsWith(":")) $("#kQs").click(); });
   $("#kQs").onclick = async () => {
-    if (!d.ai) return toast("🧑‍🏫 SI ustoz tez orada ishga tushadi");
+    if (!d.ai) return kNoAi();
     const q = tx.value.trim(); if (!q) return;
     const tip = ch.querySelector(".ktip"); if (tip) tip.remove();
     ch.insertAdjacentHTML("beforeend", kMsg("user", q) + `<div class="kmsg a ktyping" id="kTy"><i></i><i></i><i></i></div>`); tx.value = ""; tx.oninput();
@@ -4286,7 +4293,7 @@ function bqBind(d){
   document.querySelectorAll("[data-bqd]").forEach(b => b.onclick = () => bqEdit(+b.dataset.bqd));
   const c = $("#bqC"); if (c) c.onclick = kCoins;
   const du = $("#bqDuel"); if (du) du.onclick = () => { S.bkDuel = { b:null }; haptic(); render(); window.scrollTo(0, 0); };
-  const g = $("#bqGen"); if (g) g.onclick = () => d.ai ? bqGen(d) : toast("🧑‍🏫 SI ustoz tez orada ishga tushadi");
+  const g = $("#bqGen"); if (g) g.onclick = () => d.ai ? bqGen(d) : kNoAi();
   const n = $("#bqNew"); if (n) n.onclick = () => bqEdit(null);
   const n2 = $("#bqNew2"); if (n2) n2.onclick = () => bqEdit(null);
   document.querySelectorAll("[data-bqs]").forEach(b => b.onclick = () => { S.bqSec = b.dataset.bqs; haptic(); render(); });
@@ -5081,6 +5088,7 @@ function openSettings(){
     <span class="lbl">⏱ Ilovada o‘tgan vaqt</span><div class="card" style="margin:0;padding:6px 12px" id="xTime"><p class="note">Yuklanmoqda…</p></div>
     <span class="lbl">👁 Ko‘rinadigan qismlar</span>
     ${HIDEABLE.map(([k, t, sub]) => `<div class="setrow" style="margin-top:6px"><div><b>${t}</b><small>${sub}</small></div><label class="sw"><input type="checkbox" data-hide="${k}" ${isHidden(k) ? "" : "checked"} aria-label="${t}"><span></span></label></div>`).join("")}
+    <button class="btn ghost" id="xAnk" type="button" style="width:100%;margin-top:10px">📝 Mening anketam</button>
     <button class="btn ghost" id="xNav" style="width:100%;margin-top:10px">🧭 ${WIDE.mode ? "Chap" : "Pastki"} menyuni sozlash</button>
     ${TGV8 ? `<div class="setrow"><div><b>📲 Telefon ekraniga belgi</b><small id="hsS">Ilova bosh ekranda alohida ikonka bo‘lib turadi</small></div><button class="btn ghost sm" id="xHome">Qo‘shish</button></div>
       ${MOBILE ? `<div class="setrow"><div><b>⛶ To‘liq ekran</b><small>Telegram paneli yashirinadi, ilova butun ekranni egallaydi</small></div><label class="sw"><input type="checkbox" id="xFs" ${fsWanted() ? "checked" : ""}><span></span></label></div>` : ""}` : ""}
@@ -5094,6 +5102,7 @@ function openSettings(){
   if ($("#xMode")) $("#xMode").onclick = () => { closeSheet(); setMode("admin"); };
   el.querySelectorAll("[data-lang]").forEach(b => b.onclick = () => { if (b.dataset.lang === LANG) return;
     try { localStorage.setItem("oila_lang", b.dataset.lang); } catch(e){} haptic("medium"); location.reload(); });
+  $("#xAnk").onclick = () => openAnk();
   $("#xNav").onclick = openNavEdit;
   el.querySelectorAll("[data-hide]").forEach(i => i.onchange = () => { hideSet(i.dataset.hide, !i.checked); haptic(); toast(i.checked ? "Ko‘rsatiladi" : "Bekitildi"); });
   el.querySelectorAll("[data-sysb]").forEach(b => b.onclick = () => { SYSB = b.dataset.sysb; ls.set("oila_sysb", SYSB); el.querySelectorAll("[data-sysb]").forEach(x => x.setAttribute("aria-pressed", x.dataset.sysb === SYSB)); sysBar(); setTimeout(navH, 80); haptic(); });
@@ -5290,6 +5299,19 @@ function openBkChan(c, post){
   on("#bcGo", () => { const t = window.Telegram && Telegram.WebApp; t && t.openTelegramLink ? t.openTelegramLink(c.link) : window.open(c.link); });
   on("#bcOff", async () => { if (!await confirmBox("Kanal uzilsinmi? Undagi fayl qoladi, lekin yangilanmaydi.")) return; try { await post({ chan_off:true }, "Kanal uzildi"); closeSheet(); renderPanel(); } catch(e){} });
 }
+/* 📝 Anketalar (admin va menejer): statistika va ro‘yxat */
+const ankTxt = (a, o) => `${a.age} yosh · ${esc(a.region)}${a.place ? ", " + esc(a.place) : ""} · ${esc(o.who[a.who] || "")} · 🎯 ${esc(o.goal[a.goal] || "")} · 📣 ${esc(o.src[a.src] || "")}${a.src_x ? ` (${esc(a.src_x)})` : ""}${a.level ? ` · ${esc(o.level[a.level] || "")}` : ""}`;
+async function ankBox(adm){
+  const box = $("#ankBox"); if (!box) return;
+  let d; try { d = await api("/fapi/anketa"); } catch(e){ if (box.isConnected) box.innerHTML = `<p class="note">${esc(e.message)}</p>`; return; }
+  if (!box.isConnected) return;
+  const o = d.opts, bars = (t, L, m) => !L || !L.length ? "" : `<div class="card" style="padding:10px 12px"><b>${t}</b>${L.map(([k, n]) => `<div class="ankb"><span>${esc(m ? m[k] || "—" : k || "—")}</span><i style="width:${Math.max(4, Math.round(100 * n / L.reduce((a, x) => Math.max(a, x[1]), 1)))}%"></i><b>${n}</b></div>`).join("")}</div>`;
+  box.innerHTML = `<p class="note" style="margin:0 2px 8px">${d.items.length} / ${d.total} a’zo to‘ldirgan${d.avg != null ? ` · o‘rtacha yosh ${d.avg}` : ""}. Boshqa a’zolar buni ko‘rmaydi.</p>` + (d.items.length ? bars("🎂 Yosh", d.cnt.ages) + bars("📍 Hudud", d.cnt.region) + bars("📣 Qayerdan eshitgan", d.cnt.src, o.src) + bars("👤 Kim", d.cnt.who, o.who) + bars("🎯 Maqsad", d.cnt.goal, o.goal) + bars("📶 Daraja", d.cnt.level, o.level)
+    + `<h2>Ro‘yxat</h2><div class="list">${d.items.map(x => `<div class="item"><div class="body"><div class="t">${esc(x.name)}</div><div class="meta">${ankTxt(x, o)} · ${esc(x.at.slice(0, 10))}</div></div>${adm ? `<button class="btn ghost sm" data-anr="${x.id}" aria-label="Qayta so‘rash">🔄</button>` : ""}</div>`).join("")}</div>` : `<div class="empty"><b>Hali anketa yo‘q</b>A’zolar ilovani ochganda to‘ldiradi.</div>`)
+    + (d.wait.length ? `<details class="card" style="padding:10px 12px"><summary style="cursor:pointer;font-weight:600">To‘ldirmaganlar · ${d.wait.length}</summary><p class="note" style="margin:6px 0 0">${d.wait.map(x => esc(x.name)).join(", ")}</p></details>` : "");
+  box.querySelectorAll("[data-anr]").forEach(b => b.onclick = async () => { if (!await confirmBox("Anketa o‘chirilib, a’zodan qayta so‘ralsinmi?")) return;
+    try { await api("/fapi/anketa", { reset:+b.dataset.anr }); MEM.clear(); toast("🔄 Keyingi kirishda qayta so‘raladi"); ankBox(adm); } catch(e){ toast(e.message); } });
+}
 /* 🧠 SI xizmatlari holati (faqat admin): navbat tartibi, bugungi sarf, kim chetda va qachon qaytadi */
 const aiBoxHtml = (a, test) => !a.list.length ? `<div class="empty"><b>Hali kalit ulanmagan</b>Serverdagi .env fayliga GROQ_API_KEY, CLOUDFLARE_API_TOKEN va CLOUDFLARE_ACCOUNT_ID, OPENROUTER_API_KEY yoki GEMINI_API_KEY qo‘yilsa, SI ustoz o‘zi yoqiladi.</div>`
   : `<p class="note" style="margin:0 2px 8px">Navbat yuqoridan pastga: birining limiti tugasa yoki javob bermasa, keyingisi ishlaydi. Har a’zoga kuniga ${a.ask} ta savol, ${a.check} ta tekshiruv. Ovozni tinglash: ${a.voice ? "yoqilgan" : "o‘chiq"}.</p>`
@@ -5305,7 +5327,7 @@ async function renderPanel(){
   const on = d.items.filter(x => x.on).length, ch = d.chan;
   const PS = [["stat", "📊", "Statistika", `${d.items.length} a’zo · ${on} ta hozir ilovada`], ["xabar", "📣", "Xabarlar", "E’lon, yangi a’zo xabari, hafta natijalari"],
     ["zaxira", "🗄", "Zaxira nusxa", ch && ch.err ? `<b style="color:var(--bad)">⚠️ kanal yangilanmayapti</b>` : `Kunlik nusxa${ch ? ` · kanal ${ch.on ? "ulangan" : "ulanmagan"}` : ""}`],
-    ["kitob", "📚", "Kitoblar", adm ? "Ustoz tavsiyasi, a’zolar testlari" : "A’zolar testlari nazorati"], ["fb", "💬", "Murojaatlar", `<span id="pFbN">Taklif va shikoyatlar</span>`],
+    ["ank", "📝", "Anketalar", d.ank ? `${d.ank.n} / ${d.ank.of} a’zo to‘ldirgan` : ""], ["kitob", "📚", "Kitoblar", adm ? "Ustoz tavsiyasi, a’zolar testlari" : "A’zolar testlari nazorati"], ["fb", "💬", "Murojaatlar", `<span id="pFbN">Taklif va shikoyatlar</span>`],
     ...(adm && d.ai ? [["ai", "🧠", "SI xizmatlari", !d.ai.list.length ? "kalit ulanmagan" : `${d.ai.list.length} ta xizmat · ${d.ai.list.filter(x => x.models.some(m => !m.why)).length} tasi tayyor`]] : []), ...(adm ? [["kontent", "⚙️", "Kontent va sozlamalar", "Video va audio, tangalar"]] : []), ["buyruq", "🤖", "Botdagi buyruqlar", "Bot chatida yoziladigan buyruqlar"]];
   $("#app").innerHTML = header("Panel", adm ? "Admin boshqaruvi" : "Menejer boshqaruvi") + `
     <div class="list" id="pMenu">${PS.map(([k, ic, t, m]) => `<button class="item" ${k === "fb" ? `id="pFb"` : `data-ps="${k}"`} style="width:100%;text-align:left"><span style="font-size:22px;width:30px;text-align:center">${ic}</span><div class="body"><div class="t">${t}</div><div class="meta">${m}</div></div><span class="muted">›</span></button>`).join("")}</div>
@@ -5330,6 +5352,7 @@ async function renderPanel(){
       <button class="item" id="pVid" style="width:100%;text-align:left"><span style="font-size:22px">🎬</span><div class="body"><div class="t">Video darslar va audio</div><div class="meta">Kanal postlari, havolalar, audio fayllar holati</div></div><span class="muted">›</span></button>
       <button class="item" id="pCoin" style="width:100%;text-align:left"><span style="font-size:22px">🪙</span><div class="body"><div class="t">Tanga sozlamalari</div><div class="meta">Bo‘limlar bo‘yicha tanga miqdori</div></div><span class="muted">›</span></button></div></section>` : ""}
     ${adm && d.ai ? `<section data-psec="ai" hidden><h2>🧠 SI xizmatlari</h2><div id="aiBox">${aiBoxHtml(d.ai)}</div></section>` : ""}
+    <section data-psec="ank" hidden><h2>📝 Anketalar</h2><div id="ankBox"><p class="note">Yuklanmoqda…</p></div></section>
     <section data-psec="buyruq" hidden><h2>🤖 Botdagi buyruqlar</h2><div class="list">${[["/stat", "Qisqa statistika"], ["/menejer", "Shu panelni ochish"], ["/zaxira", "Zaxira nusxani hozir olish"], ...(adm ? [["/skan", "Kanaldagi eski video va audiolarni ulash"]] : [])].map(([c, t]) => `<div class="item"><div class="body"><div class="t">${c}</div><div class="meta">${t}</div></div></div>`).join("")}</div></section>`;
   bindHeader();
   const pShow = k => { S.pSec = k || null; $("#pMenu").hidden = !!k; $("#pBack").hidden = !k; document.querySelectorAll("[data-psec]").forEach(x => x.hidden = x.dataset.psec !== k); };
@@ -5360,6 +5383,7 @@ async function renderPanel(){
   const aiBind = () => { const t = $("#aiTest"); if (t) t.onclick = async () => { t.disabled = true; t.textContent = "⏳ Tekshirilmoqda…";
     try { const r = await post({ ai_test:true }); $("#aiBox").innerHTML = aiBoxHtml(r.ai, r.test); aiBind(); } catch(e){ t.disabled = false; t.textContent = "🔌 Hammasini tekshirish"; } }; };
   aiBind();
+  ankBox(adm);
   const pv = $("#pVid"); if (pv) pv.onclick = () => { haptic(); kVideoList().catch(e => toast(e.message)); };
   const pc = $("#pCoin"); if (pc) pc.onclick = () => { haptic(); kCoins("mgr").catch(e => toast(e.message)); };
 }
@@ -5448,7 +5472,7 @@ async function openFeedbackAdmin(st){
 
 async function renderManage(){
   const d = await api("/fapi/manage");
-  const it = d.items || [], adm = d.me === "admin", F = S.mgF || "all";
+  const it = d.items || [], adm = d.me === "admin", F = S.mgF || "all", AO = d.ankOpts;
   const cnt = { all:it.length, on:it.filter(x => x.on).length, new:it.filter(x => (x.joined || "").slice(0, 10) === S.today).length,
     kurs:it.filter(x => x.enrolled).length, ban:it.filter(x => x.banned).length };
   const ACT = { hot:"🔥 faol", ok:"🙂 o‘rtacha", low:"💤 sust", sleep:"😴 nofaol (14+ kun)", off:"⛔ 30+ kun kirmagan" };
@@ -5485,7 +5509,7 @@ async function renderManage(){
     const self = x.id === S.me.id, prot = x.role === "admin" || (x.role === "manager" && !adm) || self;
     const sec = (ic, t, h) => h.trim() ? `<details class="mgsec" name="mgsec"><summary><span style="font-size:20px;width:28px;text-align:center">${ic}</span><b>${t}</b><i>›</i></summary><div class="in">${h}</div></details>` : "";
     const R = (a, b) => `<div class="rowx"><span>${a}</span><b>${b}</b></div>`;
-    const ctl = `${adm && !self && x.role !== "admin" && !x.banned ? `<button class="btn ghost" id="mgMg" style="width:100%;margin-top:8px">${x.role === "manager" ? "🛠 Menejerlikdan olish" : "🛠 Menejer qilish"}</button>` : ""}
+    const ctl = `${adm && !self && x.role !== "admin" && !x.banned ? `<button class="btn ghost" id="mgAi" style="width:100%;margin-top:8px">${x.aioff ? "🧠 SI’ni ochish" : "🧠 SI’ni yopish"}</button>` : ""}${adm && !self && x.role !== "admin" && !x.banned ? `<button class="btn ghost" id="mgMg" style="width:100%;margin-top:8px">${x.role === "manager" ? "🛠 Menejerlikdan olish" : "🛠 Menejer qilish"}</button>` : ""}
       ${x.role || x.banned ? "" : `<button class="btn ghost" id="mgHide" style="width:100%;margin-top:8px">${x.hidden ? "👁 Boshqalarga ko‘rsatish" : "🙈 Boshqalardan yashirish"}</button>`}
       ${prot || x.banned ? "" : `<button class="btn ghost" id="mgKick" style="width:100%;margin-top:8px">🚪 Chiqarib yuborish (nofaol)</button>`}
       ${prot ? "" : `<button class="btn ghost" id="mgBan" style="width:100%;margin-top:8px;color:#d33">${x.kicked ? "✅ Qaytarish" : x.banned ? "✅ Blokdan chiqarish" : "🚫 Botdan bloklash"}</button>`}`;
@@ -5495,6 +5519,7 @@ async function renderManage(){
       ${sec("👤", "Umumiy ma’lumot", R("Telegram", x.username ? "@" + esc(x.username) : "—") + R("Qo‘shilgan", esc(x.joined || "—")) + R("Taklif qilgan", esc(x.ref || "—")))}
       ${sec("📈", "Faollik", R("Oxirgi kirish", seen(x).replace("oxirgi: ", "")) + (x.act ? R("Holati", ACT[x.act.lv]) + R("Oxirgi 7 kun", `${x.act.m7} daq · ${x.act.l7} dars · ${x.act.d7} duel`) : ""))}
       ${sec("🎓", "Kurs va daraja", R("Kurs", x.enrolled ? (x.day ? `${x.day}-kun` : "yozilgan") + (x.lesson_at ? ` · ${esc(x.lesson_at)}` : "") : "yozilmagan") + R("Daraja", `⭐ ${x.lvl}`))}
+      ${sec("📝", "Anketa", x.ank ? `<p class="note" style="margin:0">${ankTxt(x.ank, AO)}</p>` : `<p class="note" style="margin:0">${x.role === "admin" ? "Admindan so‘ralmaydi" : "Hali to‘ldirmagan"}</p>`)}
       ${sec("✉️", "Xabar yozish", (self ? "" : `<textarea id="mgMT" rows="3" maxlength="2000" placeholder="Bot orqali shaxsiy xabar…" style="width:100%"></textarea>
         <button class="btn" id="mgMS" style="width:100%;margin-top:6px">✉️ Yuborish</button>`) + (x.username ? `<button class="btn ghost" id="mgTg" style="width:100%;margin-top:8px">💬 Telegram’da ochish</button>` : ""))}
       ${sec("🛠", "Boshqaruv", ctl)}
@@ -5508,6 +5533,7 @@ async function renderManage(){
     const ms = $("#mgMS"); if (ms) ms.onclick = async () => { const t = $("#mgMT").value.trim(); if (!t) return toast("Xabar yozing");
       try { await post({ msg:{ to:x.id, text:t } }, "✉️ Yuborildi"); closeSheet(); } catch(e){} };
     const tgb = $("#mgTg"); if (tgb) tgb.onclick = () => { const u = "https://t.me/" + x.username; if (tg && tg.openTelegramLink && !DEMO) tg.openTelegramLink(u); else window.open(u, "_blank"); };
+    const ma = $("#mgAi"); if (ma) ma.onclick = async () => { try { await post(x.aioff ? { ai_on:x.id } : { ai_off:x.id }, x.aioff ? "🧠 SI ochildi" : "🧠 SI yopildi"); closeSheet(); renderManage(); } catch(e){} };
     const mg = $("#mgMg"); if (mg) mg.onclick = async () => {
       if (!await confirmBox(x.role === "manager" ? `${x.name} menejerlikdan olinsinmi?` : `${x.name} menejer qilinsinmi? U a’zolar ro‘yxatini ko‘radi, xabar va e’lon yubora oladi.`)) return;
       try { await post(x.role === "manager" ? { mgr_del:x.id } : { mgr_add:x.id }, "Saqlandi"); closeSheet(); renderManage(); } catch(e){} };
@@ -5756,13 +5782,59 @@ function presPaint(){
   document.querySelectorAll("[data-pdot]").forEach(e => { const p = presOf(e.dataset.pdot); e.classList.toggle("on", !!(p && p.on)); });
   document.querySelectorAll("[data-presl]").forEach(e => { const p = presOf(e.dataset.presl); if (!p || !p.at) return; e.className = "presl" + (p.on ? " on" : ""); e.innerHTML = presLineTxt(p, e.dataset.presn); });
 }
+/* 📝 Anketa: kirishda hamma (eski a'zolar ham) bir marta to'ldiradi. /fapi/me saqlangan nusxadan ochilishi mumkin — shuning uchun serverdan qayta so'raladi */
+const kNoAi = () => toast({ anketa:"🧑‍🏫 SI uchun avval anketani to‘ldiring — ilovani yopib, qayta oching", age:"🧑‍🏫 SI xizmatlari shartiga ko‘ra 18 yoshdan ochiladi", off:"🧑‍🏫 SI siz uchun yopilgan" }[S.aiw] || "🧑‍🏫 SI ustoz tez orada ishga tushadi");
+async function ankGate(m){
+  if (DEMO || !m || !S.me) return;
+  if (!m.ank && ls.get("kurs_ank") === S.me.id) return;
+  let j; try { j = await rawJ("/fapi/anketa", { get:true }, { timeout:8000 }); } catch(e){ return; }      // internet yo'q — keyingi ochilishda
+  if (!j || j.error || !j.opts) return;
+  if (!j.need) { ls.set("kurs_ank", S.me.id); return; }
+  hideSplash();
+  await new Promise(res => ankForm(j, res));
+}
+function ankForm(j, done, edit){
+  const o = j.opts, v = { ...(j.mine || {}) }, box = document.createElement("div"); box.id = "ank";
+  const chips = (k, m) => `<div class="ankc" data-ak="${k}" role="group">${Object.entries(m).map(([c, t]) => `<button type="button" data-v="${esc(c)}" aria-pressed="${v[k] === c}">${esc(t)}</button>`).join("")}</div>`;
+  box.innerHTML = `<form class="ankf" novalidate><h1>📝 ${edit ? "Mening anketam" : "Tanishib olaylik"}</h1>
+    <p class="note" style="margin:0 0 4px">${edit ? "Javoblaringizni yangilashingiz mumkin." : "Bir daqiqalik savollar: kimlar o‘qiyotganini bilish va SI ustozning yosh shartini tekshirish uchun. Bir marta so‘raladi."} Javoblarni faqat bot rahbariyati (admin va menejerlar) ko‘radi.</p>
+    <label class="lbl" for="ankAge">1. Yoshingiz *</label><input id="ankAge" type="number" inputmode="numeric" min="5" max="99" placeholder="masalan, 19" value="${v.age || ""}" ${edit ? "disabled" : ""}>
+    <p class="note" style="margin:4px 2px 0">${edit ? "Yosh o‘zgartirilmaydi. Xato bo‘lsa, adminga yozing." : "To‘g‘ri yozing: keyin o‘zgartirib bo‘lmaydi."}</p>
+    <label class="lbl" for="ankReg">2. Qayerdansiz? *</label><select id="ankReg"><option value="">Tanlang…</option>${o.region.map(r => `<option ${v.region === r ? "selected" : ""}>${esc(r)}</option>`).join("")}</select>
+    <input id="ankPl" maxlength="60" placeholder="Tuman yoki shahar (ixtiyoriy)" value="${esc(v.place || "")}" style="margin-top:6px" aria-label="Tuman yoki shahar">
+    <span class="lbl">3. Bot haqida qayerdan eshitdingiz? *</span>${chips("src", o.src)}
+    <input id="ankSx" maxlength="80" placeholder="Qayerdan? (ixtiyoriy)" value="${esc(v.src_x || "")}" style="margin-top:6px" aria-label="Qayerdan eshitdingiz" ${v.src === "other" ? "" : "hidden"}>
+    <span class="lbl">4. Siz kimsiz? *</span>${chips("who", o.who)}
+    <span class="lbl">5. Til o‘rganishdan maqsadingiz? *</span>${chips("goal", o.goal)}
+    <span class="lbl">6. Hozirgi darajangiz</span>${chips("level", o.level)}
+    <p class="anke" id="ankE" role="alert"></p>
+    <button class="btn" id="ankS" type="submit" style="width:100%">${edit ? "Saqlash" : "Davom etish"}</button>${edit ? `<button class="btn ghost" id="ankX" type="button" style="width:100%;margin-top:8px">Bekor qilish</button>` : ""}</form>`;
+  document.body.appendChild(box); document.documentElement.classList.add("ankon");
+  const q = x => box.querySelector(x), end = () => { box.remove(); document.documentElement.classList.remove("ankon"); done && done(); };
+  box.querySelectorAll("[data-ak] button").forEach(b => b.onclick = () => { const k = b.parentNode.dataset.ak; v[k] = b.dataset.v; haptic();
+    b.parentNode.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); if (k === "src") q("#ankSx").hidden = v.src !== "other"; });
+  if (edit) q("#ankX").onclick = end;
+  q("form").onsubmit = async e => { e.preventDefault();
+    const age = +q("#ankAge").value, bad = (t, el) => { q("#ankE").textContent = t; haptic("heavy"); if (el) { el.scrollIntoView({ block:"center" }); el.focus && el.focus(); } };
+    if (!edit && !(age >= 5 && age <= 99)) return bad("Yoshingizni raqam bilan yozing (5–99).", q("#ankAge"));
+    if (!q("#ankReg").value) return bad("Qayerdanligingizni tanlang.", q("#ankReg"));
+    for (const [k, t] of [["src", "Bot haqida qayerdan eshitganingizni tanlang."], ["who", "Kimligingizni tanlang."], ["goal", "Maqsadingizni tanlang."]]) if (!v[k]) return bad(t, q(`[data-ak=${k}] button`));
+    const b = q("#ankS"); b.disabled = true; q("#ankE").textContent = "";
+    try { const r = await rawJ("/fapi/anketa", { age, region:q("#ankReg").value, place:q("#ankPl").value, src:v.src, src_x:q("#ankSx").value, who:v.who, goal:v.goal, level:v.level || "" }, { timeout:20000 });
+      if (r.error) throw new Error(r.error);
+      S.aiw = r.aiw || null; ls.set("kurs_ank", S.me.id); MEM.clear(); ls.set("oila_lw", Date.now()); haptic("medium"); toast(edit ? "Saqlandi" : "Rahmat! Xush kelibsiz 🎉"); end(); }
+    catch(err){ b.disabled = false; bad(err.message || "Yuborib bo‘lmadi — qayta urinib ko‘ring."); } };
+}
+async function openAnk(){ try { const j = await rawJ("/fapi/anketa", { get:true }, { timeout:10000 }); if (j.error) throw new Error(j.error); closeSheet(); ankForm(j, null, !!j.mine); } catch(e){ toast(e.message); } }
 (async function boot(){
+  let m_ = null;
   applySkin();
   try {
     const m = await api("/fapi/me");
     try { S.view = localStorage.getItem("oila_view") || "member"; } catch(e){ S.view = "member"; }
     S.coins = m.coins ?? 0;
     if (m.me) m.me.relative = !!m.relative;          // 👤 qarindosh-a'zo — o'z bo'limlari
+    m_ = m; S.aiw = m.aiw || null;
     Object.assign(S, { me:m.me, role:m.role, spouse:m.spouse || null, members:m.members || [m.me], friends:m.friends || [], invite:m.invite || "", managers:[], today:m.today, nav:m.nav, staff:m.staff || null, duelOff:!!m.duel_off, _courses:m.courses || [] });
   } catch(e){
     $("#app").innerHTML = `<div class="hdr"><div><h1>English kurs</h1></div></div><div class="empty"><b>Ochib bo‘lmadi</b>${esc(e.message)}</div>`; hideSplash(); return;
@@ -5780,6 +5852,7 @@ function presPaint(){
       if (/^\d+$/.test(qp.get("day") || "")) { S.kDay = +qp.get("day"); if (/^\d$/.test(qp.get("blk") || "")) S.kOpenBlk = +qp.get("blk"); } }
     if (S.tab === "books" && /^(reading|want|done|quiz|ustoz|home|borrowed|buy)$/.test(qp.get("bk") || "")) S.bkTab = qp.get("bk"); } catch(e){}
   await presPing();
+  await ankGate(m_);
   await render();
   hideSplash();
   /* ?open=profile:<id> | feedback — bot havolalari (masalan, murojaatga javob) uchun */
