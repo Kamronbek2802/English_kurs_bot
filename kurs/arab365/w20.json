@@ -1,0 +1,4419 @@
+[
+ {
+  "day": 134,
+  "title": "Sinfda buyruqlar",
+  "focus": "Buyruq fe’lini (أَنْتَ uchun) muzoriʼdan yasaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Sinfda buyruqlar",
+    "min": 12,
+    "explain": "**Buyruq fe’li muzoriʼdan yasaladi** (أَنْتَ uchun):\n1) تَـ qo‘shimchasini olib tashlang: تَكْتُبُ → كْتُبُ\n2) oxirini sukun qiling: كْتُبْ\n3) so‘z sukun bilan boshlansa, oldiga hamza qo‘shiladi:\n• muzoriʼda o‘rta harf **zammali** bo‘lsa — اُ: يَكْتُبُ → اُكْتُبْ، يَدْرُسُ → اُدْرُسْ، يَسْكُتُ → اُسْكُتْ\n• **fatha yoki kasrali** bo‘lsa — اِ: يَفْتَحُ → اِفْتَحْ، يَجْلِسُ → اِجْلِسْ، يَرْفَعُ → اِرْفَعْ\n\nBu hamza faqat gap boshida o‘qiladi: وَاكْتُبْ — wa-ktub.\nSukundan keyin الـ kelsa, sukun kasraga aylanadi: اِفْتَحِ البَابَ — Eshikni och.\nMurojaat: يَا أَحْمَدُ، اِجْلِسْ — Ahmad, o‘tir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "تَكْتُبُ → buyruq?",
+      "opts": [
+       "اِكْتُبْ",
+       "كَتَبَ",
+       "تَكْتُبْ",
+       "اُكْتُبْ"
+      ],
+      "a": "اُكْتُبْ",
+      "why": "O‘rta harf zammali (يَكْتُبُ) — اُ.",
+      "say": "تَكْتُبُ",
+      "sayA": "اُكْتُبْ"
+     },
+     {
+      "t": "mcq",
+      "q": "تَجْلِسُ → buyruq?",
+      "opts": [
+       "اُجْلُسْ",
+       "اِجْلِسْ",
+       "تَجْلِسْ",
+       "جَلَسَ"
+      ],
+      "a": "اِجْلِسْ",
+      "why": "O‘rta harf kasrali — اِ.",
+      "say": "تَجْلِسُ",
+      "sayA": "اِجْلِسْ"
+     },
+     {
+      "t": "mcq",
+      "q": "«Eshikni och» qaysi?",
+      "opts": [
+       "اِفْتَحِ البَابَ",
+       "فَتَحَ البَابَ",
+       "اُفْتُحِ البَابَ",
+       "اِفْتَحْ البَابُ"
+      ],
+      "a": "اِفْتَحِ البَابَ",
+      "why": "Sukun + الـ → kasra.",
+      "sayA": "اِفْتَحِ البَابَ"
+     },
+     {
+      "t": "mcq",
+      "q": "اِرْفَعْ يَدَكَ — ma’nosi?",
+      "opts": [
+       "Qo‘lingni ber.",
+       "Qo‘lingni yuv.",
+       "Qo‘lingni tushir.",
+       "Qo‘lingni ko‘tar."
+      ],
+      "a": "Qo‘lingni ko‘tar.",
+      "why": "irfaʻ yadaka.",
+      "say": "اِرْفَعْ يَدَكَ"
+     },
+     {
+      "t": "mcq",
+      "q": "تَدْرُسُ → buyruq?",
+      "opts": [
+       "تَدْرُسْ",
+       "دَرَسَ",
+       "اُدْرُسْ",
+       "اِدْرُسْ"
+      ],
+      "a": "اُدْرُسْ",
+      "why": "يَدْرُسُ — zamma, demak اُ.",
+      "say": "تَدْرُسُ",
+      "sayA": "اُدْرُسْ"
+     },
+     {
+      "t": "mcq",
+      "q": "Ustoz shovqin qilgan o‘quvchiga: «Jim bo‘l!»",
+      "opts": [
+       "سَكَتَ",
+       "تَسْكُتُ",
+       "اُسْكُتْ",
+       "اِسْكَتْ"
+      ],
+      "a": "اُسْكُتْ",
+      "why": "sakata yaskutu → uskut.",
+      "sayA": "اُسْكُتْ"
+     },
+     {
+      "t": "gap",
+      "q": "«Yoz!» (erkakka): ___",
+      "a": "اكتب",
+      "why": "اُكْتُبْ.",
+      "sayA": "اُكْتُبْ"
+     },
+     {
+      "t": "gap",
+      "q": "«O‘tir!» (erkakka): ___",
+      "a": "اجلس",
+      "why": "اِجْلِسْ.",
+      "sayA": "اِجْلِسْ"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "رَفَعَ",
+      "pos": "rafaʻa",
+      "uz": "ko‘tardi — ko‘taradi",
+      "ex": "اِرْفَعْ يَدَكَ — Qo‘lingni ko‘tar",
+      "pic": "✋"
+     },
+     {
+      "w": "سَكَتَ",
+      "pos": "sakata",
+      "uz": "jim bo‘ldi — jim bo‘ladi",
+      "ex": "اُسْكُتْ مِنْ فَضْلِكَ — Iltimos, jim bo‘l",
+      "pic": "🤫"
+     },
+     {
+      "w": "دَفَعَ",
+      "pos": "dafaʻa",
+      "uz": "itardi; to‘ladi",
+      "ex": "اِدْفَعِ البَابَ — Eshikni it",
+      "pic": "🚪"
+     },
+     {
+      "w": "سَحَبَ",
+      "pos": "saḥaba",
+      "uz": "tortdi — tortadi",
+      "ex": "اِسْحَبِ الكُرْسِيَّ — Stulni tort",
+      "pic": "🪢"
+     },
+     {
+      "w": "طَرَقَ",
+      "pos": "ṭaraqa",
+      "uz": "taqilladi — taqillatadi",
+      "ex": "اُطْرُقِ البَابَ قَبْلَ الدُّخُولِ — Kirishdan oldin eshikni taqillat",
+      "pic": "✊"
+     },
+     {
+      "w": "لَمَسَ",
+      "pos": "lamasa",
+      "uz": "tegdi, ushlab ko‘rdi",
+      "ex": "لَمَسَ الطِّفْلُ يَدَ أُمِّهِ — Bola onasining qo‘liga tegdi",
+      "pic": "👆"
+     },
+     {
+      "w": "خَلَعَ",
+      "pos": "xalaʻa",
+      "uz": "yechdi — yechadi",
+      "ex": "اِخْلَعْ حِذَاءَكَ عِنْدَ البَابِ — Poyabzalingni eshik oldida yech",
+      "pic": "👟"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«yechdi — yechadi» arabchada qaysi?",
+      "opts": [
+       "ثَمَانِيَةَ عَشَرَ",
+       "رِحْلَةٌ",
+       "مُعْتَدِلٌ",
+       "خَلَعَ"
+      ],
+      "a": "خَلَعَ",
+      "why": "اِخْلَعْ حِذَاءَكَ عِنْدَ البَابِ — Poyabzalingni eshik oldida yech.",
+      "sayA": "خَلَعَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«taqilladi — taqillatadi» arabchada qaysi?",
+      "opts": [
+       "سَيِّدَةٌ",
+       "طَرَقَ",
+       "جَائِعٌ",
+       "هُمْ"
+      ],
+      "a": "طَرَقَ",
+      "why": "اُطْرُقِ البَابَ قَبْلَ الدُّخُولِ — Kirishdan oldin eshikni taqillat.",
+      "sayA": "طَرَقَ"
+     },
+     {
+      "t": "mcq",
+      "q": "سَحَبَ — ma’nosi?",
+      "opts": [
+       "mashinalar",
+       "tortdi — tortadi",
+       "chizg‘ich",
+       "hisob"
+      ],
+      "a": "tortdi — tortadi",
+      "why": "سَحَبَ (saḥaba) — tortdi — tortadi.",
+      "say": "سَحَبَ"
+     },
+     {
+      "t": "mcq",
+      "q": "دَفَعَ — ma’nosi?",
+      "opts": [
+       "barmoq",
+       "yo‘nalish",
+       "soya",
+       "itardi; to‘ladi"
+      ],
+      "a": "itardi; to‘ladi",
+      "why": "دَفَعَ (dafaʻa) — itardi; to‘ladi.",
+      "say": "دَفَعَ"
+     },
+     {
+      "t": "mcq",
+      "q": "رَفَعَ — ma’nosi?",
+      "opts": [
+       "ko‘tardi — ko‘taradi",
+       "qo‘g‘irchoq",
+       "mazali",
+       "doska"
+      ],
+      "a": "ko‘tardi — ko‘taradi",
+      "why": "رَفَعَ (rafaʻa) — ko‘tardi — ko‘taradi.",
+      "say": "رَفَعَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«tegdi, ushlab ko‘rdi» arabchada qaysi?",
+      "opts": [
+       "أُسْتَاذٌ",
+       "بِنَايَةٌ",
+       "بُنِّيٌّ",
+       "لَمَسَ"
+      ],
+      "a": "لَمَسَ",
+      "why": "لَمَسَ الطِّفْلُ يَدَ أُمِّهِ — Bola onasining qo‘liga tegdi.",
+      "sayA": "لَمَسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘tardi — ko‘taradi» arabchada qaysi?",
+      "opts": [
+       "مِفْتَاحٌ",
+       "جِدًّا",
+       "شَهَادَةٌ",
+       "رَفَعَ"
+      ],
+      "a": "رَفَعَ",
+      "why": "اِرْفَعْ يَدَكَ — Qo‘lingni ko‘tar.",
+      "sayA": "رَفَعَ"
+     },
+     {
+      "t": "mcq",
+      "q": "خَلَعَ — ma’nosi?",
+      "opts": [
+       "til (nutq)",
+       "sabr qildi — sabr qiladi",
+       "hammom, vannaxona",
+       "yechdi — yechadi"
+      ],
+      "a": "yechdi — yechadi",
+      "why": "خَلَعَ (xalaʻa) — yechdi — yechadi.",
+      "say": "خَلَعَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«tortdi — tortadi» arabchada qaysi?",
+      "opts": [
+       "جِسْمٌ",
+       "فِنْجَانٌ",
+       "تِرْمِذِيٌّ",
+       "سَحَبَ"
+      ],
+      "a": "سَحَبَ",
+      "why": "اِسْحَبِ الكُرْسِيَّ — Stulni tort.",
+      "sayA": "سَحَبَ"
+     },
+     {
+      "t": "mcq",
+      "q": "طَرَقَ — o‘qilishi?",
+      "opts": [
+       "baṭṭāniyyatun",
+       "ibrīqun",
+       "ṭaraqa",
+       "ibnu ʻammin"
+      ],
+      "a": "ṭaraqa",
+      "why": "طَرَقَ = ṭaraqa.",
+      "sayA": "طَرَقَ"
+     },
+     {
+      "t": "mcq",
+      "q": "لَمَسَ — ma’nosi?",
+      "opts": [
+       "javon, tokcha",
+       "o‘lcham, razmer",
+       "yo‘l harakati",
+       "tegdi, ushlab ko‘rdi"
+      ],
+      "a": "tegdi, ushlab ko‘rdi",
+      "why": "لَمَسَ (lamasa) — tegdi, ushlab ko‘rdi.",
+      "say": "لَمَسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "طَرَقَ — ma’nosi?",
+      "opts": [
+       "stakan, krujka",
+       "vazn, og‘irlik",
+       "olma",
+       "taqilladi — taqillatadi"
+      ],
+      "a": "taqilladi — taqillatadi",
+      "why": "طَرَقَ (ṭaraqa) — taqilladi — taqillatadi.",
+      "say": "طَرَقَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«jim bo‘ldi — jim bo‘ladi» arabchada qaysi?",
+      "opts": [
+       "سِتَارَةٌ",
+       "سَكَتَ",
+       "أَوْلَادٌ",
+       "زَحْمَةٌ"
+      ],
+      "a": "سَكَتَ",
+      "why": "اُسْكُتْ مِنْ فَضْلِكَ — Iltimos, jim bo‘l.",
+      "sayA": "سَكَتَ"
+     },
+     {
+      "t": "mcq",
+      "q": "لَمَسَ — o‘qilishi?",
+      "opts": [
+       "zumalāʼu",
+       "jinsiyyatun",
+       "lamasa",
+       "almāniyyun"
+      ],
+      "a": "lamasa",
+      "why": "لَمَسَ = lamasa.",
+      "sayA": "لَمَسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "دَفَعَ — o‘qilishi?",
+      "opts": [
+       "kathīran",
+       "dafaʻa",
+       "baḥthun",
+       "qadīmun"
+      ],
+      "a": "dafaʻa",
+      "why": "دَفَعَ = dafaʻa.",
+      "sayA": "دَفَعَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«itardi; to‘ladi» arabchada qaysi?",
+      "opts": [
+       "فِيلْمٌ",
+       "دَفَعَ",
+       "سُكَّرٌ",
+       "مَاءٌ"
+      ],
+      "a": "دَفَعَ",
+      "why": "اِدْفَعِ البَابَ — Eshikni it.",
+      "sayA": "دَفَعَ"
+     },
+     {
+      "t": "mcq",
+      "q": "سَكَتَ — ma’nosi?",
+      "opts": [
+       "kechki ovqat",
+       "jim bo‘ldi — jim bo‘ladi",
+       "chanqagan",
+       "ipakli, ipakdan"
+      ],
+      "a": "jim bo‘ldi — jim bo‘ladi",
+      "why": "سَكَتَ (sakata) — jim bo‘ldi — jim bo‘ladi.",
+      "say": "سَكَتَ"
+     },
+     {
+      "t": "mcq",
+      "q": "سَحَبَ — o‘qilishi?",
+      "opts": [
+       "saḥaba",
+       "al-jumuʻatu",
+       "ḥafiẓa",
+       "ḥalībun"
+      ],
+      "a": "saḥaba",
+      "why": "سَحَبَ = saḥaba.",
+      "sayA": "سَحَبَ"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "دَخَلَ الأُسْتَاذُ الصَّفَّ وَقَالَ: «صَبَاحُ الخَيْرِ».\nثُمَّ قَالَ: «يَا أَحْمَدُ، اِفْتَحِ الشُّبَّاكَ».\nفَتَحَ أَحْمَدُ الشُّبَّاكَ.\nقَالَ الأُسْتَاذُ لِيُوسُفَ: «اِذْهَبْ إِلَى السَّبُّورَةِ، وَاكْتُبِ التَّارِيخَ».\nكَتَبَ يُوسُفُ التَّارِيخَ، وَرَجَعَ إِلَى مَقْعَدِهِ.\nثُمَّ سَأَلَ الأُسْتَاذُ سُؤَالًا، وَقَالَ: «مَنْ يَعْرِفُ الجَوَابَ؟ اِرْفَعْ يَدَكَ».\nرَفَعَ زَيْدٌ يَدَهُ، وَقَالَ الجَوَابَ.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ustoz Ahmadga nima dedi?",
+      "opts": [
+       "doskaga yoz",
+       "eshikni yop",
+       "jim bo‘l",
+       "derazani och"
+      ],
+      "a": "derazani och",
+      "why": "iftaḥi ash-shubbāka."
+     },
+     {
+      "t": "mcq",
+      "q": "Yusuf doskaga nima yozdi?",
+      "opts": [
+       "sanani",
+       "javobni",
+       "ismini",
+       "savolni"
+      ],
+      "a": "sanani",
+      "why": "at-tārīxa — sana."
+     },
+     {
+      "t": "mcq",
+      "q": "Kim qo‘l ko‘tardi?",
+      "opts": [
+       "Zayd",
+       "ustoz",
+       "Yusuf",
+       "Ahmad"
+      ],
+      "a": "Zayd",
+      "why": "rafaʻa zaydun yadahu."
+     },
+     {
+      "t": "mcq",
+      "q": "اِرْفَعْ — qaysi fe’ldan?",
+      "opts": [
+       "رَجَعَ",
+       "رَفَعَ",
+       "فَرِحَ",
+       "عَرَفَ"
+      ],
+      "a": "رَفَعَ",
+      "why": "rafaʻa yarfaʻu → irfaʻ.",
+      "say": "اِرْفَعْ",
+      "sayA": "رَفَعَ"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Dars boshlandi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: اِجْلِسْ يَا عُمَرُ\nB: شُكْرًا يَا أُسْتَاذُ\nA: اِفْتَحْ كِتَابَكَ، وَاقْرَأِ الدَّرْسَ\nB: فِي أَيِّ صَفْحَةٍ؟\nA: فِي الصَّفْحَةِ العِشْرِينَ",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "فِي أَيِّ صَفْحَةٍ؟",
+       "اِجْلِسْ يَا عُمَرُ",
+       "شُكْرًا يَا أُسْتَاذُ",
+       "اِفْتَحْ كِتَابَكَ، وَاقْرَأِ الدَّرْسَ"
+      ],
+      "a": "اِجْلِسْ يَا عُمَرُ",
+      "why": "اِجْلِسْ يَا عُمَرُ = ijlis yā ʻumaru.",
+      "say": "اِجْلِسْ يَا عُمَرُ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "شُكْرًا يَا أُسْتَاذُ",
+       "اِفْتَحْ كِتَابَكَ، وَاقْرَأِ الدَّرْسَ",
+       "اِجْلِسْ يَا عُمَرُ",
+       "فِي أَيِّ صَفْحَةٍ؟"
+      ],
+      "a": "شُكْرًا يَا أُسْتَاذُ",
+      "why": "شُكْرًا يَا أُسْتَاذُ = shukran yā ustādhu.",
+      "say": "شُكْرًا يَا أُسْتَاذُ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "فِي الصَّفْحَةِ العِشْرِينَ",
+       "فِي أَيِّ صَفْحَةٍ؟",
+       "اِفْتَحْ كِتَابَكَ، وَاقْرَأِ الدَّرْسَ",
+       "شُكْرًا يَا أُسْتَاذُ"
+      ],
+      "a": "اِفْتَحْ كِتَابَكَ، وَاقْرَأِ الدَّرْسَ",
+      "why": "اِفْتَحْ كِتَابَكَ، وَاقْرَأِ الدَّرْسَ = iftaḥ kitābaka wāqraʼi ad-darsa.",
+      "say": "اِفْتَحْ كِتَابَكَ، وَاقْرَأِ الدَّرْسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "فِي أَيِّ صَفْحَةٍ؟",
+       "اِجْلِسْ يَا عُمَرُ",
+       "شُكْرًا يَا أُسْتَاذُ",
+       "فِي الصَّفْحَةِ العِشْرِينَ"
+      ],
+      "a": "فِي أَيِّ صَفْحَةٍ؟",
+      "why": "فِي أَيِّ صَفْحَةٍ؟ = fī ayyi ṣafḥatin.",
+      "say": "فِي أَيِّ صَفْحَةٍ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "فِي الصَّفْحَةِ العِشْرِينَ",
+       "اِفْتَحْ كِتَابَكَ، وَاقْرَأِ الدَّرْسَ",
+       "فِي أَيِّ صَفْحَةٍ؟",
+       "اِجْلِسْ يَا عُمَرُ"
+      ],
+      "a": "فِي الصَّفْحَةِ العِشْرِينَ",
+      "why": "فِي الصَّفْحَةِ العِشْرِينَ = fī aṣ-ṣafḥati al-ʻishrīna.",
+      "say": "فِي الصَّفْحَةِ العِشْرِينَ"
+     },
+     {
+      "t": "mcq",
+      "q": "Ustoz Umarga nima dedi?",
+      "opts": [
+       "tur",
+       "yoz",
+       "chiq",
+       "o‘tir"
+      ],
+      "a": "o‘tir",
+      "why": "ijlis.",
+      "say": "اِجْلِسْ يَا عُمَرُ"
+     },
+     {
+      "t": "mcq",
+      "q": "Umar nima qilishi kerak?",
+      "opts": [
+       "doskaga yozishi",
+       "uyga ketishi",
+       "kitobni ochib, darsni o‘qishi",
+       "jim o‘tirishi"
+      ],
+      "a": "kitobni ochib, darsni o‘qishi",
+      "why": "iftaḥ kitābaka waqraʼi ad-darsa.",
+      "say": "اِفْتَحْ كِتَابَكَ، وَاقْرَأِ الدَّرْسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi sahifa?",
+      "opts": [
+       "10",
+       "20",
+       "12",
+       "2"
+      ],
+      "a": "20",
+      "why": "aṣ-ṣafḥati al-ʻishrīna.",
+      "say": "فِي الصَّفْحَةِ العِشْرِينَ"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing (buyruq): Eshikni och. O‘tir. Darsni yoz.",
+    "task_uz": "Avval daftarga o‘ngdan chapga qo‘lda yozing, keyin telefonning arabcha klaviaturasida shu yerga kiriting. Harakat qo‘yish shart emas.",
+    "words": 4,
+    "min_words": 4,
+    "model": "افتح الباب اجلس اكتب الدرس",
+    "check": [
+     "Har bir harf to‘g‘ri shaklda ulanganmi?",
+     "Ulanmaydigan harflardan (ا د ذ ر ز و) keyin uzilish bormi?",
+     "Nuqtalar soni va joyi to‘g‘rimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 135,
+  "title": "Uy ishlari",
+  "focus": "Buyruqni ayolga, ikki kishiga va ko‘pchilikka tuslaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Uy ishlari",
+    "min": 12,
+    "explain": "**Buyruqning tuslanishi** (muzoriʼdagi ن tushadi):\nأَنْتَ: اُكْتُبْ — اِجْلِسْ\nأَنْتِ: اُكْتُبِي — اِجْلِسِي (تَكْتُبِينَ → اُكْتُبِي)\nأَنْتُمَا: اُكْتُبَا — اِجْلِسَا (تَكْتُبَانِ → اُكْتُبَا)\nأَنْتُمْ: اُكْتُبُوا — اِجْلِسُوا (تَكْتُبُونَ → اُكْتُبُوا; oxiridagi ا o‘qilmaydi)\nأَنْتُنَّ: اُكْتُبْنَ — اِجْلِسْنَ\n\nMisollar:\nيَا مَرْيَمُ، اُكْنُسِي الغُرْفَةَ — Maryam, xonani supur.\nيَا أَوْلَادُ، اِجْلِسُوا — Bolalar, o‘tiringlar.\nيَا بَنَاتُ، اِغْسِلْنَ الصُّحُونَ — Qizlar, likopchalarni yuvinglar.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "أَنْتِ: تَكْتُبِينَ → buyruq?",
+      "opts": [
+       "اُكْتُبِينَ",
+       "اُكْتُبْ",
+       "اُكْتُبِي",
+       "اُكْتُبُوا"
+      ],
+      "a": "اُكْتُبِي",
+      "why": "ن tushadi: uktubī.",
+      "say": "أَنْتِ",
+      "sayA": "اُكْتُبِي"
+     },
+     {
+      "t": "mcq",
+      "q": "«O‘tiringlar» (ko‘p erkakka)",
+      "opts": [
+       "اِجْلِسُوا",
+       "اِجْلِسِي",
+       "اِجْلِسْنَ",
+       "اِجْلِسْ"
+      ],
+      "a": "اِجْلِسُوا",
+      "why": "أَنْتُمْ — ـُوا.",
+      "sayA": "اِجْلِسُوا"
+     },
+     {
+      "t": "mcq",
+      "q": "اُكْتُبَا — kimga aytiladi?",
+      "opts": [
+       "bir ayolga",
+       "ikki kishiga",
+       "ko‘p ayollarga",
+       "ko‘p erkaklarga"
+      ],
+      "a": "ikki kishiga",
+      "why": "أَنْتُمَا — ـَا.",
+      "say": "اُكْتُبَا"
+     },
+     {
+      "t": "mcq",
+      "q": "«Qizlar, darsni o‘qinglar»",
+      "opts": [
+       "اِقْرَئِي الدَّرْسَ",
+       "اِقْرَؤُوا الدَّرْسَ",
+       "اِقْرَأْنَ الدَّرْسَ",
+       "اِقْرَأِ الدَّرْسَ"
+      ],
+      "a": "اِقْرَأْنَ الدَّرْسَ",
+      "why": "أَنْتُنَّ — ـْنَ.",
+      "sayA": "اِقْرَأْنَ الدَّرْسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "اُكْنُسِي الغُرْفَةَ — ma’nosi?",
+      "opts": [
+       "Xonani supuringlar.",
+       "Xonani supur (ayolga).",
+       "Xonani supurdi.",
+       "Xonani yuv."
+      ],
+      "a": "Xonani supur (ayolga).",
+      "why": "uknusī — ayolga buyruq.",
+      "say": "اُكْنُسِي الغُرْفَةَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«Bolalar, olmalarni uzinglar»",
+      "opts": [
+       "تَقْطِفُونَ التُّفَّاحَ",
+       "اِقْطِفْ التُّفَّاحَ",
+       "قَطَفُوا التُّفَّاحَ",
+       "اِقْطِفُوا التُّفَّاحَ"
+      ],
+      "a": "اِقْطِفُوا التُّفَّاحَ",
+      "why": "أَنْتُمْ — iqṭifū.",
+      "sayA": "اِقْطِفُوا التُّفَّاحَ"
+     },
+     {
+      "t": "gap",
+      "q": "«Yozinglar» (ko‘p erkakka): ___",
+      "a": "اكتبوا",
+      "why": "اُكْتُبُوا.",
+      "sayA": "اُكْتُبُوا"
+     },
+     {
+      "t": "gap",
+      "q": "«O‘tir» (ayolga): ___",
+      "a": "اجلسي",
+      "why": "اِجْلِسِي.",
+      "sayA": "اِجْلِسِي"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "كَنَسَ",
+      "pos": "kanasa",
+      "uz": "supurdi — supuradi",
+      "ex": "اُكْنُسِي الغُرْفَةَ يَا مَرْيَمُ — Maryam, xonani supur",
+      "pic": "🧹"
+     },
+     {
+      "w": "قَشَرَ",
+      "pos": "qashara",
+      "uz": "(po‘stini) archdi — archadi",
+      "ex": "اُقْشُرِي البَطَاطِسَ يَا مَرْيَمُ — Maryam, kartoshkani archib qo‘y",
+      "pic": "🥔"
+     },
+     {
+      "w": "عَجَنَ",
+      "pos": "ʻajana",
+      "uz": "xamir qordi — qoradi",
+      "ex": "اِعْجِنِي العَجِينَ جَيِّدًا — Xamirni yaxshilab qor",
+      "pic": "🥣"
+     },
+     {
+      "w": "خَبَزَ",
+      "pos": "xabaza",
+      "uz": "non yopdi — yopadi",
+      "ex": "اِخْبِزِي الخُبْزَ فِي الفُرْنِ — Nonni pechda yop",
+      "pic": "🍞"
+     },
+     {
+      "w": "حَلَبَ",
+      "pos": "ḥalaba",
+      "uz": "sog‘di — sog‘adi",
+      "ex": "اُحْلُبِ البَقَرَةَ فِي الصَّبَاحِ — Ertalab sigirni sog‘",
+      "pic": "🐄"
+     },
+     {
+      "w": "غَسِيلٌ",
+      "pos": "gʻasīlun",
+      "uz": "kir (yuvilgan kiyimlar)",
+      "ex": "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ — Kirni quyoshga yoyinglar",
+      "pic": "👕"
+     },
+     {
+      "w": "غُبَارٌ",
+      "pos": "gʻubārun",
+      "uz": "chang",
+      "ex": "عَلَى الرَّفِّ غُبَارٌ كَثِيرٌ — Javonda chang ko‘p",
+      "pic": "💨"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "كَنَسَ — ma’nosi?",
+      "opts": [
+       "supurdi — supuradi",
+       "markaz",
+       "hisob",
+       "ko‘rgazma"
+      ],
+      "a": "supurdi — supuradi",
+      "why": "كَنَسَ (kanasa) — supurdi — supuradi.",
+      "say": "كَنَسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "غَسِيلٌ — ma’nosi?",
+      "opts": [
+       "bola (kichik)",
+       "orqa, bel",
+       "kir (yuvilgan kiyimlar)",
+       "qish"
+      ],
+      "a": "kir (yuvilgan kiyimlar)",
+      "why": "غَسِيلٌ (gʻasīlun) — kir (yuvilgan kiyimlar).",
+      "say": "غَسِيلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "كَنَسَ — o‘qilishi?",
+      "opts": [
+       "sāfara",
+       "kanasa",
+       "rakiba",
+       "ṭabaqun"
+      ],
+      "a": "kanasa",
+      "why": "كَنَسَ = kanasa.",
+      "sayA": "كَنَسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "غُبَارٌ — o‘qilishi?",
+      "opts": [
+       "gʻubārun",
+       "wājibun",
+       "shukran",
+       "akala"
+      ],
+      "a": "gʻubārun",
+      "why": "غُبَارٌ = gʻubārun.",
+      "sayA": "غُبَارٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "عَجَنَ — ma’nosi?",
+      "opts": [
+       "izlanish, ilmiy ish",
+       "xamir qordi — qoradi",
+       "so‘radi, buyurtma qildi",
+       "kompaniya, firma"
+      ],
+      "a": "xamir qordi — qoradi",
+      "why": "عَجَنَ (ʻajana) — xamir qordi — qoradi.",
+      "say": "عَجَنَ"
+     },
+     {
+      "t": "mcq",
+      "q": "غُبَارٌ — ma’nosi?",
+      "opts": [
+       "(maktab) o‘quvchi",
+       "chang",
+       "issiq (havo)",
+       "qiyin"
+      ],
+      "a": "chang",
+      "why": "غُبَارٌ (gʻubārun) — chang.",
+      "say": "غُبَارٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "قَشَرَ — ma’nosi?",
+      "opts": [
+       "paypoq",
+       "ayollar (اِمْرَأَةٌ ko‘pligi)",
+       "(po‘stini) archdi — archadi",
+       "uyqu"
+      ],
+      "a": "(po‘stini) archdi — archadi",
+      "why": "قَشَرَ (qashara) — (po‘stini) archdi — archadi.",
+      "say": "قَشَرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«non yopdi — yopadi» arabchada qaysi?",
+      "opts": [
+       "إِلَى اللِّقَاءِ",
+       "طَالِبَاتٌ",
+       "خَبَزَ",
+       "عَاصِمَةٌ"
+      ],
+      "a": "خَبَزَ",
+      "why": "اِخْبِزِي الخُبْزَ فِي الفُرْنِ — Nonni pechda yop.",
+      "sayA": "خَبَزَ"
+     },
+     {
+      "t": "mcq",
+      "q": "خَبَزَ — ma’nosi?",
+      "opts": [
+       "non yopdi — yopadi",
+       "bobo",
+       "qo‘shiq",
+       "soyabon"
+      ],
+      "a": "non yopdi — yopadi",
+      "why": "خَبَزَ (xabaza) — non yopdi — yopadi.",
+      "say": "خَبَزَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«sog‘di — sog‘adi» arabchada qaysi?",
+      "opts": [
+       "جَدْوَلٌ",
+       "حَلَبَ",
+       "مُتَزَوِّجٌ",
+       "مَادَّةٌ"
+      ],
+      "a": "حَلَبَ",
+      "why": "اُحْلُبِ البَقَرَةَ فِي الصَّبَاحِ — Ertalab sigirni sog‘.",
+      "sayA": "حَلَبَ"
+     },
+     {
+      "t": "mcq",
+      "q": "حَلَبَ — ma’nosi?",
+      "opts": [
+       "turmushga chiqqan",
+       "loy",
+       "sog‘di — sog‘adi",
+       "yo‘l harakati"
+      ],
+      "a": "sog‘di — sog‘adi",
+      "why": "حَلَبَ (ḥalaba) — sog‘di — sog‘adi.",
+      "say": "حَلَبَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«kir (yuvilgan kiyimlar)» arabchada qaysi?",
+      "opts": [
+       "صَدِيقَةٌ",
+       "غَسِيلٌ",
+       "جَمَلٌ",
+       "سَمَكٌ"
+      ],
+      "a": "غَسِيلٌ",
+      "why": "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ — Kirni quyoshga yoyinglar.",
+      "sayA": "غَسِيلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "عَجَنَ — o‘qilishi?",
+      "opts": [
+       "ibnun",
+       "ʻajana",
+       "xarīfun",
+       "nasaxa"
+      ],
+      "a": "ʻajana",
+      "why": "عَجَنَ = ʻajana.",
+      "sayA": "عَجَنَ"
+     },
+     {
+      "t": "mcq",
+      "q": "حَلَبَ — o‘qilishi?",
+      "opts": [
+       "gʻassālatun",
+       "gʻasīlun",
+       "ḥalaba",
+       "irtadā"
+      ],
+      "a": "ḥalaba",
+      "why": "حَلَبَ = ḥalaba.",
+      "sayA": "حَلَبَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«supurdi — supuradi» arabchada qaysi?",
+      "opts": [
+       "نَافُورَةٌ",
+       "كَنَسَ",
+       "أُسْتَاذٌ",
+       "أَهْلًا وَسَهْلًا"
+      ],
+      "a": "كَنَسَ",
+      "why": "اُكْنُسِي الغُرْفَةَ يَا مَرْيَمُ — Maryam, xonani supur.",
+      "sayA": "كَنَسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«(po‘stini) archdi — archadi» arabchada qaysi?",
+      "opts": [
+       "شَكَرَ",
+       "قَشَرَ",
+       "لَيْلٌ",
+       "وَصْفَةٌ"
+      ],
+      "a": "قَشَرَ",
+      "why": "اُقْشُرِي البَطَاطِسَ يَا مَرْيَمُ — Maryam, kartoshkani archib qo‘y.",
+      "sayA": "قَشَرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«chang» arabchada qaysi?",
+      "opts": [
+       "غُبَارٌ",
+       "صَدِيقٌ",
+       "قَوِيٌّ",
+       "رَخِيصٌ"
+      ],
+      "a": "غُبَارٌ",
+      "why": "عَلَى الرَّفِّ غُبَارٌ كَثِيرٌ — Javonda chang ko‘p.",
+      "sayA": "غُبَارٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«xamir qordi — qoradi» arabchada qaysi?",
+      "opts": [
+       "عَجَنَ",
+       "عَادَةٌ",
+       "خَرِيفٌ",
+       "سَكَتَ"
+      ],
+      "a": "عَجَنَ",
+      "why": "اِعْجِنِي العَجِينَ جَيِّدًا — Xamirni yaxshilab qor.",
+      "sayA": "عَجَنَ"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "اليَوْمُ يَوْمُ العُطْلَةِ، وَالعَائِلَةُ كُلُّهَا فِي البَيْتِ.\nقَالَتِ الأُمُّ لِمَرْيَمَ: «يَا مَرْيَمُ، اُكْنُسِي الغُرْفَةَ، وَامْسَحِي الغُبَارَ».\nوَقَالَتْ لِيُوسُفَ وَعُمَرَ: «اُخْرُجَا إِلَى الحَدِيقَةِ، وَاقْطِفَا التُّفَّاحَ».\nثُمَّ قَالَتْ لِبَنَاتِهَا الصَّغِيرَاتِ: «اِغْسِلْنَ الصُّحُونَ».\nعَجَنَتِ الأُمُّ العَجِينَ، وَخَبَزَتِ الخُبْزَ.\nفِي المَسَاءِ قَالَ الأَبُ: «اِجْلِسُوا، العَشَاءُ جَاهِزٌ».\nأَكَلَ الجَمِيعُ الخُبْزَ الطَّازَجَ، وَشَكَرُوا الأُمَّ.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ona Maryamga nima dedi?",
+      "opts": [
+       "non yop",
+       "likopchalarni yuv",
+       "xonani supur va changni art",
+       "olmalarni uz"
+      ],
+      "a": "xonani supur va changni art",
+      "why": "uknusī wamsaḥī."
+     },
+     {
+      "t": "mcq",
+      "q": "Yusuf va Umar qayerga chiqdi?",
+      "opts": [
+       "ko‘chaga",
+       "bozorga",
+       "bog‘ga",
+       "maktabga"
+      ],
+      "a": "bog‘ga",
+      "why": "ilal-ḥadīqati."
+     },
+     {
+      "t": "mcq",
+      "q": "Kichik qizlar nima qilishi kerak?",
+      "opts": [
+       "likopchalarni yuvishi",
+       "olma uzishi",
+       "non yopishi",
+       "supurishi"
+      ],
+      "a": "likopchalarni yuvishi",
+      "why": "ighsilna aṣ-ṣuḥūna."
+     },
+     {
+      "t": "mcq",
+      "q": "اُخْرُجَا — nega ـَا?",
+      "opts": [
+       "ayollarga",
+       "ko‘p erkaklarga",
+       "ikki kishiga aytilgan",
+       "bir kishiga"
+      ],
+      "a": "ikki kishiga aytilgan",
+      "why": "أَنْتُمَا — ikki kishi.",
+      "say": "اُخْرُجَا"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Onaning topshiriqlari",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: يَا أَوْلَادُ، اِسْمَعُوا\nB: نَعَمْ يَا أُمِّي\nA: اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ\nB: حَسَنًا\nA: وَأَنْتِ يَا لَيْلَى، اُحْلُبِي البَقَرَةَ\nB: نَعَمْ، الآنَ",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "نَعَمْ، الآنَ",
+       "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ",
+       "وَأَنْتِ يَا لَيْلَى، اُحْلُبِي البَقَرَةَ",
+       "يَا أَوْلَادُ، اِسْمَعُوا"
+      ],
+      "a": "يَا أَوْلَادُ، اِسْمَعُوا",
+      "why": "يَا أَوْلَادُ، اِسْمَعُوا = yā awlādu ismaʻūā.",
+      "say": "يَا أَوْلَادُ، اِسْمَعُوا"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "نَعَمْ، الآنَ",
+       "وَأَنْتِ يَا لَيْلَى، اُحْلُبِي البَقَرَةَ",
+       "نَعَمْ يَا أُمِّي",
+       "حَسَنًا"
+      ],
+      "a": "نَعَمْ يَا أُمِّي",
+      "why": "نَعَمْ يَا أُمِّي = naʻam yā ummī.",
+      "say": "نَعَمْ يَا أُمِّي"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "وَأَنْتِ يَا لَيْلَى، اُحْلُبِي البَقَرَةَ",
+       "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ",
+       "نَعَمْ، الآنَ",
+       "نَعَمْ يَا أُمِّي"
+      ],
+      "a": "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ",
+      "why": "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ = unshurūā al-gʻasīla fī ash-shamsi.",
+      "say": "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "orqa, bel",
+       "misol",
+       "xo‘p, yaxshi",
+       "(qon) bosim(i)"
+      ],
+      "a": "xo‘p, yaxshi",
+      "why": "حَسَنًا (ḥasanan) — xo‘p, yaxshi.",
+      "say": "حَسَنًا"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "وَأَنْتِ يَا لَيْلَى، اُحْلُبِي البَقَرَةَ",
+       "يَا أَوْلَادُ، اِسْمَعُوا",
+       "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ",
+       "حَسَنًا"
+      ],
+      "a": "وَأَنْتِ يَا لَيْلَى، اُحْلُبِي البَقَرَةَ",
+      "why": "وَأَنْتِ يَا لَيْلَى، اُحْلُبِي البَقَرَةَ = waʼanti yā laylā uḥlubī al-baqarata.",
+      "say": "وَأَنْتِ يَا لَيْلَى، اُحْلُبِي البَقَرَةَ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "نَعَمْ يَا أُمِّي",
+       "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ",
+       "حَسَنًا",
+       "نَعَمْ، الآنَ"
+      ],
+      "a": "نَعَمْ، الآنَ",
+      "why": "نَعَمْ، الآنَ = naʻam al-ʼāna.",
+      "say": "نَعَمْ، الآنَ"
+     },
+     {
+      "t": "mcq",
+      "q": "Bolalar nima qilishi kerak?",
+      "opts": [
+       "non yopishi",
+       "kirni quyoshga yoyishi",
+       "sigirni sog‘ishi",
+       "xonani supurishi"
+      ],
+      "a": "kirni quyoshga yoyishi",
+      "why": "unshurū al-ghasīla.",
+      "say": "اُنْشُرُوا الغَسِيلَ فِي الشَّمْسِ"
+     },
+     {
+      "t": "mcq",
+      "q": "Laylo nima qilishi kerak?",
+      "opts": [
+       "xamir qorishi",
+       "kirni yoyishi",
+       "sigirni sog‘ishi",
+       "olma uzishi"
+      ],
+      "a": "sigirni sog‘ishi",
+      "why": "uḥlubī al-baqarata.",
+      "say": "وَأَنْتِ يَا لَيْلَى، اُحْلُبِي البَقَرَةَ"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: (ayolga) Xonani supur. (ko‘pchilikka) O‘tiringlar.",
+    "task_uz": "Avval daftarga o‘ngdan chapga qo‘lda yozing, keyin telefonning arabcha klaviaturasida shu yerga kiriting. Harakat qo‘yish shart emas.",
+    "words": 3,
+    "min_words": 3,
+    "model": "اكنسي الغرفة اجلسوا",
+    "check": [
+     "Har bir harf to‘g‘ri shaklda ulanganmi?",
+     "Ulanmaydigan harflardan (ا د ذ ر ز و) keyin uzilish bormi?",
+     "Nuqtalar soni va joyi to‘g‘rimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 136,
+  "title": "Yordam so‘rash",
+  "focus": "Qisqa buyruqlar (كُلْ، خُذْ) va II, IV bob buyruqlarini ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Yordam so‘rash",
+    "min": 12,
+    "explain": "**1) أَكَلَ va أَخَذَ — qisqa buyruq:**\nكُلْ — ye, خُذْ — ol. Ayolga: كُلِي، خُذِي. Ko‘pchilikka: كُلُوا، خُذُوا.\n\n**2) II bob (فَعَّلَ)** — muzoriʼ تُـ bilan: تُنَظِّفُ → نَظِّفْ (hamza qo‘shilmaydi!)\nنَظِّفْ، كَرِّرْ، جَهِّزْ — ayolga: نَظِّفِي، ko‘pchilikka: نَظِّفُوا\n\n**3) IV bob (أَفْعَلَ)** — doim o‘qiladigan **أَ** bilan: تُشْعِلُ → أَشْعِلْ\nأَشْعِلْ، أَسْرِعْ، أَغْلِقْ — ayolga: أَغْلِقِي، ko‘pchilikka: أَغْلِقُوا\n\nOlmosh qo‘shish mumkin: سَاعِدْنِي — menga yordam ber, أَعْطِنِي — menga ber.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "تُنَظِّفُ → buyruq?",
+      "opts": [
+       "أَنَظِّفْ",
+       "اِنْظِفْ",
+       "نَظَّفَ",
+       "نَظِّفْ"
+      ],
+      "a": "نَظِّفْ",
+      "why": "II bob — hamzasiz.",
+      "say": "تُنَظِّفُ",
+      "sayA": "نَظِّفْ"
+     },
+     {
+      "t": "mcq",
+      "q": "تُغْلِقُ → buyruq?",
+      "opts": [
+       "أَغْلِقْ",
+       "أُغْلِقُ",
+       "اِغْلِقْ",
+       "غْلِقْ"
+      ],
+      "a": "أَغْلِقْ",
+      "why": "IV bob — أَ bilan.",
+      "say": "تُغْلِقُ",
+      "sayA": "أَغْلِقْ"
+     },
+     {
+      "t": "mcq",
+      "q": "«Ye!» (erkakka)",
+      "opts": [
+       "اُؤْكُلْ",
+       "تَأْكُلُ",
+       "كُلْ",
+       "أَكَلَ"
+      ],
+      "a": "كُلْ",
+      "why": "أَكَلَ → كُلْ.",
+      "sayA": "كُلْ"
+     },
+     {
+      "t": "mcq",
+      "q": "سَاعِدْنِي — ma’nosi?",
+      "opts": [
+       "U yordam berdi.",
+       "Menga yordam ber.",
+       "Unga yordam ber.",
+       "Men yordam beraman."
+      ],
+      "a": "Menga yordam ber.",
+      "why": "sāʻidnī.",
+      "say": "سَاعِدْنِي"
+     },
+     {
+      "t": "mcq",
+      "q": "«Ol!» (ayolga)",
+      "opts": [
+       "خُذْ",
+       "خُذِي",
+       "أَخَذَتْ",
+       "خُذُوا"
+      ],
+      "a": "خُذِي",
+      "why": "أَنْتِ — ـِي.",
+      "sayA": "خُذِي"
+     },
+     {
+      "t": "mcq",
+      "q": "«Tezroq bo‘linglar!» (ko‘pchilikka)",
+      "opts": [
+       "أَسْرِعُوا",
+       "تُسْرِعُونَ",
+       "اِسْرِعُوا",
+       "أَسْرَعُوا"
+      ],
+      "a": "أَسْرِعُوا",
+      "why": "IV bob, أَنْتُمْ — asriʻū.",
+      "sayA": "أَسْرِعُوا"
+     },
+     {
+      "t": "gap",
+      "q": "«Ol!» (erkakka): ___",
+      "a": "خذ",
+      "why": "خُذْ.",
+      "sayA": "خُذْ"
+     },
+     {
+      "t": "gap",
+      "q": "«Tozala!» (erkakka): ___",
+      "a": "نظف",
+      "why": "نَظِّفْ.",
+      "sayA": "نَظِّفْ"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "أَخَذَ",
+      "pos": "axadha",
+      "uz": "oldi — oladi",
+      "ex": "خُذْ هٰذَا الكِتَابَ — Bu kitobni ol",
+      "pic": "📥"
+     },
+     {
+      "w": "نَظَّفَ",
+      "pos": "naẓẓafa",
+      "uz": "tozaladi — tozalaydi",
+      "ex": "نَظِّفِي المَطْبَخَ — (ayolga) Oshxonani tozala",
+      "pic": "✨"
+     },
+     {
+      "w": "كَرَّرَ",
+      "pos": "karrara",
+      "uz": "takrorladi — takrorlaydi",
+      "ex": "كَرِّرِ الكَلِمَةَ مِنْ فَضْلِكَ — Iltimos, so‘zni takrorla",
+      "pic": "🔄"
+     },
+     {
+      "w": "جَهَّزَ",
+      "pos": "jahhaza",
+      "uz": "tayyorladi — tayyorlaydi",
+      "ex": "جَهِّزُوا الطَّاوِلَةَ لِلْعَشَاءِ — Stolni kechki ovqatga tayyorlanglar",
+      "pic": "🍽️"
+     },
+     {
+      "w": "أَشْعَلَ",
+      "pos": "ashʻala",
+      "uz": "yoqdi (chiroq, olov)",
+      "ex": "أَشْعِلِ المِصْبَاحَ — Chiroqni yoq",
+      "pic": "💡"
+     },
+     {
+      "w": "أَسْرَعَ",
+      "pos": "asraʻa",
+      "uz": "shoshildi, tezladi",
+      "ex": "أَسْرِعْ، الحَافِلَةُ هُنَا — Tezroq bo‘l, avtobus shu yerda",
+      "pic": "🏃"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "كَرَّرَ — ma’nosi?",
+      "opts": [
+       "olti (6)",
+       "takrorladi — takrorlaydi",
+       "banan",
+       "bildi, tanidi"
+      ],
+      "a": "takrorladi — takrorlaydi",
+      "why": "كَرَّرَ (karrara) — takrorladi — takrorlaydi.",
+      "say": "كَرَّرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«shoshildi, tezladi» arabchada qaysi?",
+      "opts": [
+       "طَبْعًا",
+       "أَسْرَعَ",
+       "طَقْسٌ",
+       "لَذِيذٌ"
+      ],
+      "a": "أَسْرَعَ",
+      "why": "أَسْرِعْ، الحَافِلَةُ هُنَا — Tezroq bo‘l, avtobus shu yerda.",
+      "sayA": "أَسْرَعَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«oldi — oladi» arabchada qaysi?",
+      "opts": [
+       "أَخَذَ",
+       "عِشْرُونَ",
+       "فَحَصَ",
+       "دَفْتَرٌ"
+      ],
+      "a": "أَخَذَ",
+      "why": "خُذْ هٰذَا الكِتَابَ — Bu kitobni ol.",
+      "sayA": "أَخَذَ"
+     },
+     {
+      "t": "mcq",
+      "q": "جَهَّزَ — ma’nosi?",
+      "opts": [
+       "tayyorladi — tayyorlaydi",
+       "nima?",
+       "oyoq",
+       "markaz"
+      ],
+      "a": "tayyorladi — tayyorlaydi",
+      "why": "جَهَّزَ (jahhaza) — tayyorladi — tayyorlaydi.",
+      "say": "جَهَّزَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«tayyorladi — tayyorlaydi» arabchada qaysi?",
+      "opts": [
+       "أَمَامَ",
+       "كَتَبَ",
+       "جَهَّزَ",
+       "كُرَةٌ"
+      ],
+      "a": "جَهَّزَ",
+      "why": "جَهِّزُوا الطَّاوِلَةَ لِلْعَشَاءِ — Stolni kechki ovqatga tayyorlanglar.",
+      "sayA": "جَهَّزَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«yoqdi (chiroq, olov)» arabchada qaysi?",
+      "opts": [
+       "أَشْعَلَ",
+       "مِلْعَقَةٌ",
+       "جَارَةٌ",
+       "يَدٌ"
+      ],
+      "a": "أَشْعَلَ",
+      "why": "أَشْعِلِ المِصْبَاحَ — Chiroqni yoq.",
+      "sayA": "أَشْعَلَ"
+     },
+     {
+      "t": "mcq",
+      "q": "جَهَّزَ — o‘qilishi?",
+      "opts": [
+       "rummānun",
+       "ḍayfun",
+       "bayḍāʼu",
+       "jahhaza"
+      ],
+      "a": "jahhaza",
+      "why": "جَهَّزَ = jahhaza.",
+      "sayA": "جَهَّزَ"
+     },
+     {
+      "t": "mcq",
+      "q": "أَشْعَلَ — ma’nosi?",
+      "opts": [
+       "yoqdi (chiroq, olov)",
+       "boy",
+       "taxminan",
+       "quyosh"
+      ],
+      "a": "yoqdi (chiroq, olov)",
+      "why": "أَشْعَلَ (ashʻala) — yoqdi (chiroq, olov).",
+      "say": "أَشْعَلَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«takrorladi — takrorlaydi» arabchada qaysi?",
+      "opts": [
+       "شُكْرًا",
+       "فَهِمَ",
+       "كَرَّرَ",
+       "بَائِعٌ"
+      ],
+      "a": "كَرَّرَ",
+      "why": "كَرِّرِ الكَلِمَةَ مِنْ فَضْلِكَ — Iltimos, so‘zni takrorla.",
+      "sayA": "كَرَّرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "أَشْعَلَ — o‘qilishi?",
+      "opts": [
+       "kuratun",
+       "ashʻala",
+       "baṭalun",
+       "sahlun"
+      ],
+      "a": "ashʻala",
+      "why": "أَشْعَلَ = ashʻala.",
+      "sayA": "أَشْعَلَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«tozaladi — tozalaydi» arabchada qaysi?",
+      "opts": [
+       "حَسَنًا",
+       "نَظَّفَ",
+       "شَرَحَ",
+       "تَقْرِيبًا"
+      ],
+      "a": "نَظَّفَ",
+      "why": "نَظِّفِي المَطْبَخَ — (ayolga) Oshxonani tozala.",
+      "sayA": "نَظَّفَ"
+     },
+     {
+      "t": "mcq",
+      "q": "أَخَذَ — o‘qilishi?",
+      "opts": [
+       "mashā",
+       "axadha",
+       "miknasatun",
+       "raḥīmun"
+      ],
+      "a": "axadha",
+      "why": "أَخَذَ = axadha.",
+      "sayA": "أَخَذَ"
+     },
+     {
+      "t": "mcq",
+      "q": "نَظَّفَ — ma’nosi?",
+      "opts": [
+       "mikroskop",
+       "qizil (muannas)",
+       "qachon?",
+       "tozaladi — tozalaydi"
+      ],
+      "a": "tozaladi — tozalaydi",
+      "why": "نَظَّفَ (naẓẓafa) — tozaladi — tozalaydi.",
+      "say": "نَظَّفَ"
+     },
+     {
+      "t": "mcq",
+      "q": "أَخَذَ — ma’nosi?",
+      "opts": [
+       "oldi — oladi",
+       "turmushga chiqqan",
+       "mashq daftari",
+       "mashinalar"
+      ],
+      "a": "oldi — oladi",
+      "why": "أَخَذَ (axadha) — oldi — oladi.",
+      "say": "أَخَذَ"
+     },
+     {
+      "t": "mcq",
+      "q": "كَرَّرَ — o‘qilishi?",
+      "opts": [
+       "karrara",
+       "ṣabāḥu al-xayri",
+       "ʻādatun",
+       "yasārun"
+      ],
+      "a": "karrara",
+      "why": "كَرَّرَ = karrara.",
+      "sayA": "كَرَّرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "أَسْرَعَ — ma’nosi?",
+      "opts": [
+       "qildi",
+       "shoshildi, tezladi",
+       "kuchli",
+       "katta"
+      ],
+      "a": "shoshildi, tezladi",
+      "why": "أَسْرَعَ (asraʻa) — shoshildi, tezladi.",
+      "say": "أَسْرَعَ"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "اليَوْمَ يَأْتِي ضُيُوفٌ إِلَى بَيْتِنَا.\nقَالَ الأَبُ: «يَا أَحْمَدُ، نَظِّفْ غُرْفَةَ الضُّيُوفِ».\nوَقَالَتِ الأُمُّ لِفَاطِمَةَ: «جَهِّزِي الطَّاوِلَةَ، وَسَاعِدِينِي فِي المَطْبَخِ».\nثُمَّ قَالَ الأَبُ لِلْأَوْلَادِ: «أَسْرِعُوا! الضُّيُوفُ قَرِيبُونَ».\nجَاءَ الضُّيُوفُ فِي السَّاعَةِ السَّابِعَةِ.\nقَالَتِ الأُمُّ لِلضَّيْفِ الصَّغِيرِ: «خُذْ هٰذِهِ الكَعْكَةَ، وَكُلْ!»\nوَقَالَ الأَبُ لِأَحْمَدَ: «أَشْعِلِ المِصْبَاحَ فِي الحَدِيقَةِ».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ahmad nimani tozalashi kerak?",
+      "opts": [
+       "mehmonxonani",
+       "oshxonani",
+       "bog‘ni",
+       "stolni"
+      ],
+      "a": "mehmonxonani",
+      "why": "ghurfata aḍ-ḍuyūfi."
+     },
+     {
+      "t": "mcq",
+      "q": "Fotima nima qiladi?",
+      "opts": [
+       "stolni tayyorlaydi va oshxonada yordam beradi",
+       "kek yeydi",
+       "chiroq yoqadi",
+       "mehmonlarni kutib oladi"
+      ],
+      "a": "stolni tayyorlaydi va oshxonada yordam beradi",
+      "why": "jahhizī aṭ-ṭāwilata wa sāʻidīnī."
+     },
+     {
+      "t": "mcq",
+      "q": "Mehmonlar soat nechada keldi?",
+      "opts": [
+       "8 da",
+       "6 da",
+       "9 da",
+       "7 da"
+      ],
+      "a": "7 da",
+      "why": "as-sāʻati as-sābiʻati."
+     },
+     {
+      "t": "mcq",
+      "q": "Ahmad bog‘da nima qiladi?",
+      "opts": [
+       "o‘ynaydi",
+       "chiroqni yoqadi",
+       "supuradi",
+       "gul uzadi"
+      ],
+      "a": "chiroqni yoqadi",
+      "why": "ashʻili al-miṣbāḥa."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yordam ber",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: مِنْ فَضْلِكَ، سَاعِدْنِي\nB: طَبْعًا، مَاذَا أَفْعَلُ؟\nA: خُذْ هٰذِهِ الحَقِيبَةَ إِلَى السَّيَّارَةِ\nB: وَمَاذَا بَعْدَ ذٰلِكَ؟\nA: أَغْلِقِ البَابَ، وَأَسْرِعْ",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "خُذْ هٰذِهِ الحَقِيبَةَ إِلَى السَّيَّارَةِ",
+       "مِنْ فَضْلِكَ، سَاعِدْنِي",
+       "وَمَاذَا بَعْدَ ذٰلِكَ؟",
+       "طَبْعًا، مَاذَا أَفْعَلُ؟"
+      ],
+      "a": "مِنْ فَضْلِكَ، سَاعِدْنِي",
+      "why": "مِنْ فَضْلِكَ، سَاعِدْنِي = min faḍlika sāʻidnī.",
+      "say": "مِنْ فَضْلِكَ، سَاعِدْنِي"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "خُذْ هٰذِهِ الحَقِيبَةَ إِلَى السَّيَّارَةِ",
+       "طَبْعًا، مَاذَا أَفْعَلُ؟",
+       "مِنْ فَضْلِكَ، سَاعِدْنِي",
+       "أَغْلِقِ البَابَ، وَأَسْرِعْ"
+      ],
+      "a": "طَبْعًا، مَاذَا أَفْعَلُ؟",
+      "why": "طَبْعًا، مَاذَا أَفْعَلُ؟ = ṭabʻan mādhā afʻalu.",
+      "say": "طَبْعًا، مَاذَا أَفْعَلُ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "وَمَاذَا بَعْدَ ذٰلِكَ؟",
+       "طَبْعًا، مَاذَا أَفْعَلُ؟",
+       "خُذْ هٰذِهِ الحَقِيبَةَ إِلَى السَّيَّارَةِ",
+       "أَغْلِقِ البَابَ، وَأَسْرِعْ"
+      ],
+      "a": "خُذْ هٰذِهِ الحَقِيبَةَ إِلَى السَّيَّارَةِ",
+      "why": "خُذْ هٰذِهِ الحَقِيبَةَ إِلَى السَّيَّارَةِ = xudh hādhihi al-ḥaqībata ilā as-sayyārati.",
+      "say": "خُذْ هٰذِهِ الحَقِيبَةَ إِلَى السَّيَّارَةِ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "خُذْ هٰذِهِ الحَقِيبَةَ إِلَى السَّيَّارَةِ",
+       "أَغْلِقِ البَابَ، وَأَسْرِعْ",
+       "وَمَاذَا بَعْدَ ذٰلِكَ؟",
+       "طَبْعًا، مَاذَا أَفْعَلُ؟"
+      ],
+      "a": "وَمَاذَا بَعْدَ ذٰلِكَ؟",
+      "why": "وَمَاذَا بَعْدَ ذٰلِكَ؟ = wamādhā baʻda dhālika.",
+      "say": "وَمَاذَا بَعْدَ ذٰلِكَ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "طَبْعًا، مَاذَا أَفْعَلُ؟",
+       "أَغْلِقِ البَابَ، وَأَسْرِعْ",
+       "وَمَاذَا بَعْدَ ذٰلِكَ؟",
+       "مِنْ فَضْلِكَ، سَاعِدْنِي"
+      ],
+      "a": "أَغْلِقِ البَابَ، وَأَسْرِعْ",
+      "why": "أَغْلِقِ البَابَ، وَأَسْرِعْ = agʻliqi al-bāba waʼasriʻ.",
+      "say": "أَغْلِقِ البَابَ، وَأَسْرِعْ"
+     },
+     {
+      "t": "mcq",
+      "q": "B sumkani qayerga olib boradi?",
+      "opts": [
+       "maktabga",
+       "mashinaga",
+       "bozorga",
+       "uyga"
+      ],
+      "a": "mashinaga",
+      "why": "ilas-sayyārati.",
+      "say": "خُذْ هٰذِهِ الحَقِيبَةَ إِلَى السَّيَّارَةِ"
+     },
+     {
+      "t": "mcq",
+      "q": "Keyin nima qiladi?",
+      "opts": [
+       "eshikni yopib, shoshiladi",
+       "eshikni ochadi",
+       "sumkani qaytaradi",
+       "uxlaydi"
+      ],
+      "a": "eshikni yopib, shoshiladi",
+      "why": "aghliqi al-bāba wa asriʻ.",
+      "say": "أَغْلِقِ البَابَ، وَأَسْرِعْ"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Iltimos, menga yordam ber. Xonangni tozala. Kitobni ol.",
+    "task_uz": "Avval daftarga o‘ngdan chapga qo‘lda yozing, keyin telefonning arabcha klaviaturasida shu yerga kiriting. Harakat qo‘yish shart emas.",
+    "words": 5,
+    "min_words": 5,
+    "model": "من فضلك ساعدني نظف غرفتك خذ الكتاب",
+    "check": [
+     "Har bir harf to‘g‘ri shaklda ulanganmi?",
+     "Ulanmaydigan harflardan (ا د ذ ر ز و) keyin uzilish bormi?",
+     "Nuqtalar soni va joyi to‘g‘rimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 137,
+  "title": "Qoidalar va belgilar",
+  "focus": "Taqiqni (لَا + majzum muzoriʼ) ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Qoidalar va belgilar",
+    "min": 12,
+    "explain": "**Taqiq = لَا + muzoriʼ, oxiri sukun (majzum):**\nتَكْتُبُ → لَا تَكْتُبْ — yozma\nتَكْتُبِينَ → لَا تَكْتُبِي — yozma (ayolga; ن tushadi)\nتَكْتُبَانِ → لَا تَكْتُبَا — yozmanglar (ikki kishiga)\nتَكْتُبُونَ → لَا تَكْتُبُوا — yozmanglar\nتَكْتُبْنَ → لَا تَكْتُبْنَ — yozmanglar (ayollarga; o‘zgarmaydi)\nHamza qo‘shilmaydi: لَا تَجْلِسْ (لَا اِجْلِسْ — xato).\nBoshqa boblar ham: لَا تُنَظِّفْ، لَا تُغْلِقْ، لَا تَأْكُلْ.\nSukundan keyin الـ — kasra: لَا تَفْتَحِ البَابَ.\n\n**Belgilarda** ko‘pincha masdar: مَمْنُوعٌ التَّدْخِينُ — chekish man etiladi; الدُّخُولُ مَمْنُوعٌ — kirish man etilgan.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "تَكْتُبُ → taqiq?",
+      "opts": [
+       "لَا اُكْتُبْ",
+       "لَا تَكْتُبْ",
+       "لَا تَكْتُبُ",
+       "لَا كَتَبَ"
+      ],
+      "a": "لَا تَكْتُبْ",
+      "why": "لَا + majzum muzoriʼ.",
+      "say": "تَكْتُبُ",
+      "sayA": "لَا تَكْتُبْ"
+     },
+     {
+      "t": "mcq",
+      "q": "«O‘tirma» (ayolga)",
+      "opts": [
+       "لَا تَجْلِسِي",
+       "لَا تَجْلِسِينَ",
+       "لَا تَجْلِسْ",
+       "لَا اِجْلِسِي"
+      ],
+      "a": "لَا تَجْلِسِي",
+      "why": "ن tushadi.",
+      "sayA": "لَا تَجْلِسِي"
+     },
+     {
+      "t": "mcq",
+      "q": "«Bolalar, o‘ynamanglar»",
+      "opts": [
+       "لَا تَلْعَبُوا",
+       "لَا تَلْعَبْ",
+       "لَا اِلْعَبُوا",
+       "لَا تَلْعَبُونَ"
+      ],
+      "a": "لَا تَلْعَبُوا",
+      "why": "أَنْتُمْ — ـُوا.",
+      "sayA": "لَا تَلْعَبُوا"
+     },
+     {
+      "t": "mcq",
+      "q": "لَا تَفْتَحِ الشُّبَّاكَ — ma’nosi?",
+      "opts": [
+       "Derazani och.",
+       "Derazani yopma.",
+       "Deraza ochiq emas.",
+       "Derazani ochma."
+      ],
+      "a": "Derazani ochma.",
+      "why": "lā taftaḥi ash-shubbāka.",
+      "say": "لَا تَفْتَحِ الشُّبَّاكَ"
+     },
+     {
+      "t": "mcq",
+      "q": "مَمْنُوعٌ التَّدْخِينُ — ma’nosi?",
+      "opts": [
+       "Chekish mumkin.",
+       "Chekish foydali.",
+       "Bu yerda chekish joyi.",
+       "Chekish man etiladi."
+      ],
+      "a": "Chekish man etiladi.",
+      "why": "mamnūʻun at-tadxīnu.",
+      "say": "مَمْنُوعٌ التَّدْخِينُ"
+     },
+     {
+      "t": "mcq",
+      "q": "لَا تَكْتُبُ va لَا تَكْتُبْ farqi?",
+      "opts": [
+       "yozma — yozmaysan",
+       "yozmaysan — yozma",
+       "yozding — yozmading",
+       "farqi yo‘q"
+      ],
+      "a": "yozmaysan — yozma",
+      "why": "Zamma — inkor, sukun — taqiq.",
+      "say": "لَا تَكْتُبُ"
+     },
+     {
+      "t": "gap",
+      "q": "«Yozma!» (erkakka): لَا ___",
+      "a": "تكتب",
+      "why": "لَا تَكْتُبْ.",
+      "sayA": "لَا تَكْتُبْ"
+     },
+     {
+      "t": "gap",
+      "q": "«Kirish man etilgan»: الدُّخُولُ ___",
+      "a": "ممنوع",
+      "why": "مَمْنُوعٌ.",
+      "sayA": "مَمْنُوعٌ"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "مَمْنُوعٌ",
+      "pos": "mamnūʻun",
+      "uz": "man etilgan",
+      "ex": "الدُّخُولُ مَمْنُوعٌ — Kirish man etilgan",
+      "pic": "🚫"
+     },
+     {
+      "w": "تَدْخِينٌ",
+      "pos": "tadxīnun",
+      "uz": "chekish",
+      "ex": "التَّدْخِينُ ضَارٌّ بِالصِّحَّةِ — Chekish sog‘liqqa zararli",
+      "pic": "🚭"
+     },
+     {
+      "w": "ضَجِيجٌ",
+      "pos": "ḍajījun",
+      "uz": "shovqin",
+      "ex": "فِي الشَّارِعِ ضَجِيجٌ كَثِيرٌ — Ko‘chada shovqin ko‘p",
+      "pic": "🔊"
+     },
+     {
+      "w": "لَافِتَةٌ",
+      "pos": "lāfitatun",
+      "uz": "yozuvli taxta, ko‘rsatkich",
+      "ex": "عَلَى البَابِ لَافِتَةٌ — Eshikda yozuvli taxta bor",
+      "pic": "🪧"
+     },
+     {
+      "w": "قَاعِدَةٌ",
+      "pos": "qāʻidatun",
+      "uz": "qoida",
+      "ex": "هٰذِهِ قَاعِدَةٌ مُهِمَّةٌ — Bu muhim qoida",
+      "pic": "📏"
+     },
+     {
+      "w": "خَطَرٌ",
+      "pos": "xaṭarun",
+      "uz": "xavf",
+      "ex": "خَطَرٌ! لَا تَقْتَرِبْ — Xavf! Yaqinlashma",
+      "pic": "⚡"
+     },
+     {
+      "w": "تَصْوِيرٌ",
+      "pos": "taṣwīrun",
+      "uz": "suratga olish",
+      "ex": "التَّصْوِيرُ مَمْنُوعٌ فِي المَتْحَفِ — Muzeyda suratga olish man etilgan",
+      "pic": "📷"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«man etilgan» arabchada qaysi?",
+      "opts": [
+       "أَرْبَعَةٌ",
+       "مَمْنُوعٌ",
+       "طَيَّارٌ",
+       "عَدَدٌ"
+      ],
+      "a": "مَمْنُوعٌ",
+      "why": "الدُّخُولُ مَمْنُوعٌ — Kirish man etilgan.",
+      "sayA": "مَمْنُوعٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«qoida» arabchada qaysi?",
+      "opts": [
+       "مَدْخَلٌ",
+       "طَرَقَ",
+       "قَاعِدَةٌ",
+       "جِهَةٌ"
+      ],
+      "a": "قَاعِدَةٌ",
+      "why": "هٰذِهِ قَاعِدَةٌ مُهِمَّةٌ — Bu muhim qoida.",
+      "sayA": "قَاعِدَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "تَصْوِيرٌ — ma’nosi?",
+      "opts": [
+       "yer, zamin",
+       "olma",
+       "oy",
+       "suratga olish"
+      ],
+      "a": "suratga olish",
+      "why": "تَصْوِيرٌ (taṣwīrun) — suratga olish.",
+      "say": "تَصْوِيرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "مَمْنُوعٌ — ma’nosi?",
+      "opts": [
+       "man etilgan",
+       "keng",
+       "chekish",
+       "eski"
+      ],
+      "a": "man etilgan",
+      "why": "مَمْنُوعٌ (mamnūʻun) — man etilgan.",
+      "say": "مَمْنُوعٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "مَمْنُوعٌ — o‘qilishi?",
+      "opts": [
+       "dāfiʼun",
+       "raʻdun",
+       "mamnūʻun",
+       "aruzzun"
+      ],
+      "a": "mamnūʻun",
+      "why": "مَمْنُوعٌ = mamnūʻun.",
+      "sayA": "مَمْنُوعٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "لَافِتَةٌ — ma’nosi?",
+      "opts": [
+       "er (turmush o‘rtog‘i)",
+       "supurgi",
+       "yomg‘irli",
+       "yozuvli taxta, ko‘rsatkich"
+      ],
+      "a": "yozuvli taxta, ko‘rsatkich",
+      "why": "لَافِتَةٌ (lāfitatun) — yozuvli taxta, ko‘rsatkich.",
+      "say": "لَافِتَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "خَطَرٌ — ma’nosi?",
+      "opts": [
+       "xavf",
+       "o‘n olti (16)",
+       "tong, ertalab",
+       "suzdi — suzadi"
+      ],
+      "a": "xavf",
+      "why": "خَطَرٌ (xaṭarun) — xavf.",
+      "say": "خَطَرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "قَاعِدَةٌ — ma’nosi?",
+      "opts": [
+       "ona (rasmiy)",
+       "qoida",
+       "tuman",
+       "qaytdi — qaytadi"
+      ],
+      "a": "qoida",
+      "why": "قَاعِدَةٌ (qāʻidatun) — qoida.",
+      "say": "قَاعِدَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«yozuvli taxta, ko‘rsatkich» arabchada qaysi?",
+      "opts": [
+       "لَافِتَةٌ",
+       "جَرَسٌ",
+       "رُمَّانٌ",
+       "جِدًّا"
+      ],
+      "a": "لَافِتَةٌ",
+      "why": "عَلَى البَابِ لَافِتَةٌ — Eshikda yozuvli taxta bor.",
+      "sayA": "لَافِتَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«shovqin» arabchada qaysi?",
+      "opts": [
+       "شَمْسٌ",
+       "ضَجِيجٌ",
+       "أَحْيَانًا",
+       "مَكْتَبَةٌ"
+      ],
+      "a": "ضَجِيجٌ",
+      "why": "فِي الشَّارِعِ ضَجِيجٌ كَثِيرٌ — Ko‘chada shovqin ko‘p.",
+      "sayA": "ضَجِيجٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "خَطَرٌ — o‘qilishi?",
+      "opts": [
+       "xaṭarun",
+       "ṭaraqa",
+       "lugʻatun",
+       "sittata ʻashara"
+      ],
+      "a": "xaṭarun",
+      "why": "خَطَرٌ = xaṭarun.",
+      "sayA": "خَطَرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "ضَجِيجٌ — o‘qilishi?",
+      "opts": [
+       "kam",
+       "ḍajījun",
+       "musinnun",
+       "nashīṭun"
+      ],
+      "a": "ḍajījun",
+      "why": "ضَجِيجٌ = ḍajījun.",
+      "sayA": "ضَجِيجٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "تَدْخِينٌ — ma’nosi?",
+      "opts": [
+       "chekish",
+       "avtobus",
+       "ko‘tardi — ko‘taradi",
+       "bordi, ketdi"
+      ],
+      "a": "chekish",
+      "why": "تَدْخِينٌ (tadxīnun) — chekish.",
+      "say": "تَدْخِينٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«chekish» arabchada qaysi?",
+      "opts": [
+       "تَدْخِينٌ",
+       "شَمْسٌ",
+       "سَطْحٌ",
+       "جَزْمَةٌ"
+      ],
+      "a": "تَدْخِينٌ",
+      "why": "التَّدْخِينُ ضَارٌّ بِالصِّحَّةِ — Chekish sog‘liqqa zararli.",
+      "sayA": "تَدْخِينٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«xavf» arabchada qaysi?",
+      "opts": [
+       "سَوْدَاءُ",
+       "خَطَرٌ",
+       "وِسَادَةٌ",
+       "وَحِيدٌ"
+      ],
+      "a": "خَطَرٌ",
+      "why": "خَطَرٌ! لَا تَقْتَرِبْ — Xavf! Yaqinlashma.",
+      "sayA": "خَطَرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "تَصْوِيرٌ — o‘qilishi?",
+      "opts": [
+       "agʻlaqa",
+       "kadhaba",
+       "taṣwīrun",
+       "jāffun"
+      ],
+      "a": "taṣwīrun",
+      "why": "تَصْوِيرٌ = taṣwīrun.",
+      "sayA": "تَصْوِيرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«suratga olish» arabchada qaysi?",
+      "opts": [
+       "تَصْوِيرٌ",
+       "غَيْمَةٌ",
+       "مُنْذُ",
+       "سِتَّةَ عَشَرَ"
+      ],
+      "a": "تَصْوِيرٌ",
+      "why": "التَّصْوِيرُ مَمْنُوعٌ فِي المَتْحَفِ — Muzeyda suratga olish man etilgan.",
+      "sayA": "تَصْوِيرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "ضَجِيجٌ — ma’nosi?",
+      "opts": [
+       "shovqin",
+       "ikki (2)",
+       "tort, pirog",
+       "yog‘"
+      ],
+      "a": "shovqin",
+      "why": "ضَجِيجٌ (ḍajījun) — shovqin.",
+      "say": "ضَجِيجٌ"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "عَلَى بَابِ مَكْتَبَةِ المَدْرَسَةِ لَافِتَةٌ كَبِيرَةٌ، وَعَلَيْهَا قَوَاعِدُ.\nاُدْخُلْ بِهُدُوءٍ، وَلَا تَتَكَلَّمْ بِصَوْتٍ عَالٍ.\nلَا تَأْكُلْ، وَلَا تَشْرَبْ فِي المَكْتَبَةِ.\nلَا تَكْتُبْ فِي الكُتُبِ.\nرَتِّبِ الكُتُبَ بَعْدَ القِرَاءَةِ.\nالتَّصْوِيرُ وَالهَاتِفُ مَمْنُوعَانِ.\nأَمْسِ دَخَلَ زَيْدٌ المَكْتَبَةَ، وَفِي يَدِهِ تُفَّاحَةٌ.\nقَالَتْ لَهُ المُوَظَّفَةُ: «يَا زَيْدُ، لَا تَأْكُلْ هُنَا! اِقْرَأِ القَوَاعِدَ».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Kutubxonada nima man etilgan?",
+      "opts": [
+       "kitob o‘qish",
+       "jim kirish",
+       "kitobni tartiblash",
+       "yeyish va ichish"
+      ],
+      "a": "yeyish va ichish",
+      "why": "lā taʼkul wa lā tashrab."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘qigandan keyin nima qilish kerak?",
+      "opts": [
+       "suratga olish",
+       "kitoblarni tartiblash",
+       "kitobga yozish",
+       "uyga olib ketish"
+      ],
+      "a": "kitoblarni tartiblash",
+      "why": "rattibi al-kutuba."
+     },
+     {
+      "t": "mcq",
+      "q": "Zaydning qo‘lida nima bor edi?",
+      "opts": [
+       "ruchka",
+       "olma",
+       "telefon",
+       "kitob"
+      ],
+      "a": "olma",
+      "why": "tuffāḥatun."
+     },
+     {
+      "t": "mcq",
+      "q": "لَا تَتَكَلَّمْ — nega oxiri sukun?",
+      "opts": [
+       "o‘tgan zamon",
+       "savol",
+       "taqiq — majzum muzoriʼ",
+       "buyruq"
+      ],
+      "a": "taqiq — majzum muzoriʼ",
+      "why": "لَا + majzum.",
+      "say": "لَا تَتَكَلَّمْ"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Laboratoriya eshigida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: لَا تَدْخُلْ يَا عُمَرُ!\nB: لِمَاذَا؟\nA: اُنْظُرْ إِلَى اللَّافِتَةِ: الدُّخُولُ مَمْنُوعٌ\nB: مَا هٰذِهِ الغُرْفَةُ؟\nA: هٰذَا مُخْتَبَرٌ، وَفِيهِ خَطَرٌ\nB: حَسَنًا، لَا أَدْخُلُ",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "لَا تَدْخُلْ يَا عُمَرُ!",
+       "حَسَنًا، لَا أَدْخُلُ",
+       "مَا هٰذِهِ الغُرْفَةُ؟",
+       "لِمَاذَا؟"
+      ],
+      "a": "لَا تَدْخُلْ يَا عُمَرُ!",
+      "why": "لَا تَدْخُلْ يَا عُمَرُ! = lā tadxul yā ʻumaru.",
+      "say": "لَا تَدْخُلْ يَا عُمَرُ!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "هٰذَا مُخْتَبَرٌ، وَفِيهِ خَطَرٌ",
+       "لِمَاذَا؟",
+       "لَا تَدْخُلْ يَا عُمَرُ!",
+       "حَسَنًا، لَا أَدْخُلُ"
+      ],
+      "a": "لِمَاذَا؟",
+      "why": "لِمَاذَا؟ = limādhā.",
+      "say": "لِمَاذَا؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "مَا هٰذِهِ الغُرْفَةُ؟",
+       "هٰذَا مُخْتَبَرٌ، وَفِيهِ خَطَرٌ",
+       "لِمَاذَا؟",
+       "اُنْظُرْ إِلَى اللَّافِتَةِ: الدُّخُولُ مَمْنُوعٌ"
+      ],
+      "a": "اُنْظُرْ إِلَى اللَّافِتَةِ: الدُّخُولُ مَمْنُوعٌ",
+      "why": "اُنْظُرْ إِلَى اللَّافِتَةِ: الدُّخُولُ مَمْنُوعٌ = unẓur ilā al-lāfitati ad-duxūlu mamnūʻun.",
+      "say": "اُنْظُرْ إِلَى اللَّافِتَةِ: الدُّخُولُ مَمْنُوعٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "لِمَاذَا؟",
+       "اُنْظُرْ إِلَى اللَّافِتَةِ: الدُّخُولُ مَمْنُوعٌ",
+       "هٰذَا مُخْتَبَرٌ، وَفِيهِ خَطَرٌ",
+       "مَا هٰذِهِ الغُرْفَةُ؟"
+      ],
+      "a": "مَا هٰذِهِ الغُرْفَةُ؟",
+      "why": "مَا هٰذِهِ الغُرْفَةُ؟ = mā hādhihi al-gʻurfatu.",
+      "say": "مَا هٰذِهِ الغُرْفَةُ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "اُنْظُرْ إِلَى اللَّافِتَةِ: الدُّخُولُ مَمْنُوعٌ",
+       "لَا تَدْخُلْ يَا عُمَرُ!",
+       "حَسَنًا، لَا أَدْخُلُ",
+       "هٰذَا مُخْتَبَرٌ، وَفِيهِ خَطَرٌ"
+      ],
+      "a": "هٰذَا مُخْتَبَرٌ، وَفِيهِ خَطَرٌ",
+      "why": "هٰذَا مُخْتَبَرٌ، وَفِيهِ خَطَرٌ = hādhā muxtabarun wafīhi xaṭarun.",
+      "say": "هٰذَا مُخْتَبَرٌ، وَفِيهِ خَطَرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "حَسَنًا، لَا أَدْخُلُ",
+       "اُنْظُرْ إِلَى اللَّافِتَةِ: الدُّخُولُ مَمْنُوعٌ",
+       "لِمَاذَا؟",
+       "لَا تَدْخُلْ يَا عُمَرُ!"
+      ],
+      "a": "حَسَنًا، لَا أَدْخُلُ",
+      "why": "حَسَنًا، لَا أَدْخُلُ = ḥasanan lā adxulu.",
+      "say": "حَسَنًا، لَا أَدْخُلُ"
+     },
+     {
+      "t": "mcq",
+      "q": "A Umarga nima dedi?",
+      "opts": [
+       "kirma",
+       "yugurma",
+       "gapirma",
+       "chiqma"
+      ],
+      "a": "kirma",
+      "why": "lā tadxul.",
+      "say": "لَا تَدْخُلْ يَا عُمَرُ!"
+     },
+     {
+      "t": "mcq",
+      "q": "Taxtada nima yozilgan?",
+      "opts": [
+       "kirish man etilgan",
+       "jim bo‘ling",
+       "suratga olish man etilgan",
+       "chekish man etilgan"
+      ],
+      "a": "kirish man etilgan",
+      "why": "ad-duxūlu mamnūʻun.",
+      "say": "اُنْظُرْ إِلَى اللَّافِتَةِ: الدُّخُولُ مَمْنُوعٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Bu qanday xona?",
+      "opts": [
+       "kutubxona",
+       "oshxona",
+       "sinf",
+       "xavfli laboratoriya"
+      ],
+      "a": "xavfli laboratoriya",
+      "why": "muxtabarun wa fīhi xaṭarun.",
+      "say": "هٰذَا مُخْتَبَرٌ، وَفِيهِ خَطَرٌ"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Kirma! Bu yerda chekma. (ayolga) Gapirma.",
+    "task_uz": "Avval daftarga o‘ngdan chapga qo‘lda yozing, keyin telefonning arabcha klaviaturasida shu yerga kiriting. Harakat qo‘yish shart emas.",
+    "words": 5,
+    "min_words": 5,
+    "model": "لا تدخل لا تدخن هنا لا تتكلمي",
+    "check": [
+     "Har bir harf to‘g‘ri shaklda ulanganmi?",
+     "Ulanmaydigan harflardan (ا د ذ ر ز و) keyin uzilish bormi?",
+     "Nuqtalar soni va joyi to‘g‘rimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 138,
+  "title": "Shifokor maslahati",
+  "focus": "Sog‘liq haqida buyruq va taqiq bilan maslahat berasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Shifokor maslahati",
+    "min": 12,
+    "explain": "**Maslahatda buyruq va taqiq birga keladi:**\nاِشْرَبْ مَاءً كَثِيرًا — Ko‘p suv ich.\nلَا تَأْكُلِ الحَلْوَى كَثِيرًا — Shirinlikni ko‘p yema.\nاِمْشِ نِصْفَ سَاعَةٍ — Yarim soat yur.\n\n**O‘rtasida ا/و/ي bo‘lgan fe’llar** buyruqda qisqaradi:\nنَامَ → نَمْ (uxla), قَامَ → قُمْ (tur), قَالَ → قُلْ (ayt); taqiqda: لَا تَنَمْ.\nAyolga va ko‘pchilikka qaytib keladi: نَامِي، نَامُوا — قُومِي، قُومُوا.\n**Oxiri ي bo‘lgan** مَشَى: اِمْشِ (ي tushadi), ayolga: اِمْشِي, ko‘pchilikka: اِمْشُوا.\n\n**Yumshoq maslahat:** عَلَيْكَ بِـ ... — ... qilishing kerak: عَلَيْكَ بِالرَّاحَةِ — dam olishing kerak.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Ko‘p suv ich» (erkakka)",
+      "opts": [
+       "اِشْرَبْ مَاءً كَثِيرًا",
+       "اُشْرُبْ مَاءً كَثِيرًا",
+       "لَا تَشْرَبْ مَاءً كَثِيرًا",
+       "تَشْرَبُ مَاءً كَثِيرًا"
+      ],
+      "a": "اِشْرَبْ مَاءً كَثِيرًا",
+      "why": "يَشْرَبُ — fatha, demak اِ.",
+      "sayA": "اِشْرَبْ مَاءً كَثِيرًا"
+     },
+     {
+      "t": "mcq",
+      "q": "تَنَامُ → buyruq (erkakka)?",
+      "opts": [
+       "تَنَمْ",
+       "نَامَ",
+       "نَمْ",
+       "اِنَامْ"
+      ],
+      "a": "نَمْ",
+      "why": "O‘rtadagi ا tushadi.",
+      "say": "تَنَامُ",
+      "sayA": "نَمْ"
+     },
+     {
+      "t": "mcq",
+      "q": "«Shirinlik yema» (ayolga)",
+      "opts": [
+       "لَا كُلِي الحَلْوَى",
+       "لَا تَأْكُلِي الحَلْوَى",
+       "لَا تَأْكُلِينَ الحَلْوَى",
+       "لَا تَأْكُلِ الحَلْوَى"
+      ],
+      "a": "لَا تَأْكُلِي الحَلْوَى",
+      "why": "Ayolga — ن tushadi.",
+      "sayA": "لَا تَأْكُلِي الحَلْوَى"
+     },
+     {
+      "t": "mcq",
+      "q": "عَلَيْكَ بِالرَّاحَةِ — ma’nosi?",
+      "opts": [
+       "Dam olishing kerak.",
+       "Dam olish zararli.",
+       "Sen dam olding.",
+       "Dam olma."
+      ],
+      "a": "Dam olishing kerak.",
+      "why": "ʻalayka bir-rāḥati.",
+      "say": "عَلَيْكَ بِالرَّاحَةِ"
+     },
+     {
+      "t": "mcq",
+      "q": "«Bolalar, erta uxlanglar»",
+      "opts": [
+       "نَمْ بَاكِرًا",
+       "تَنَامُونَ بَاكِرًا",
+       "نَامُوا بَاكِرًا",
+       "نَامِي بَاكِرًا"
+      ],
+      "a": "نَامُوا بَاكِرًا",
+      "why": "أَنْتُمْ — نَامُوا.",
+      "sayA": "نَامُوا بَاكِرًا"
+     },
+     {
+      "t": "mcq",
+      "q": "Tomog‘i og‘rigan kishiga qaysi maslahat to‘g‘ri?",
+      "opts": [
+       "اِشْرَبِ المَشْرُوبَاتِ البَارِدَةَ",
+       "لَا تَشْرَبِ المَشْرُوبَاتِ البَارِدَةَ",
+       "كُلِ الحَلْوَى كَثِيرًا",
+       "لَا تَنَمْ"
+      ],
+      "a": "لَا تَشْرَبِ المَشْرُوبَاتِ البَارِدَةَ",
+      "why": "Sovuq ichimlik tomoqqa zararli.",
+      "sayA": "لَا تَشْرَبِ المَشْرُوبَاتِ البَارِدَةَ"
+     },
+     {
+      "t": "gap",
+      "q": "«Uxla!» (erkakka): ___",
+      "a": "نم",
+      "why": "نَمْ.",
+      "sayA": "نَمْ"
+     },
+     {
+      "t": "gap",
+      "q": "«Yur!» (erkakka): ___",
+      "a": "امش",
+      "why": "اِمْشِ.",
+      "sayA": "اِمْشِ"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "رَاحَةٌ",
+      "pos": "rāḥatun",
+      "uz": "dam olish, orom",
+      "ex": "عَلَيْكَ بِالرَّاحَةِ — Dam olishing kerak",
+      "pic": "🛋️"
+     },
+     {
+      "w": "حَلْوَى",
+      "pos": "ḥalwā",
+      "uz": "shirinlik",
+      "ex": "لَا تَأْكُلِ الحَلْوَى قَبْلَ الطَّعَامِ — Ovqatdan oldin shirinlik yema",
+      "pic": "🍬"
+     },
+     {
+      "w": "يَوْمِيًّا",
+      "pos": "yawmiyyan",
+      "uz": "har kuni",
+      "ex": "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا — Har kuni yarim soat yur",
+      "pic": "📆"
+     },
+     {
+      "w": "مَشْرُوبٌ",
+      "pos": "mashrūbun",
+      "uz": "ichimlik",
+      "ex": "المَشْرُوبَاتُ البَارِدَةُ ضَارَّةٌ بِالحَلْقِ — Sovuq ichimliklar tomoqqa zararli",
+      "pic": "🥤"
+     },
+     {
+      "w": "حَلْقٌ",
+      "pos": "ḥalqun",
+      "uz": "tomoq",
+      "ex": "حَلْقِي يُؤْلِمُنِي — Tomog‘im og‘riyapti",
+      "pic": "😮"
+     },
+     {
+      "w": "مَشْيٌ",
+      "pos": "mashyun",
+      "uz": "piyoda yurish",
+      "ex": "المَشْيُ رِيَاضَةٌ سَهْلَةٌ — Piyoda yurish — oson sport",
+      "pic": "🚶"
+     },
+     {
+      "w": "سَمِينٌ",
+      "pos": "samīnun",
+      "uz": "semiz",
+      "ex": "القِطُّ سَمِينٌ جِدًّا — Mushuk juda semiz",
+      "pic": "🐷"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "يَوْمِيًّا — o‘qilishi?",
+      "opts": [
+       "yawmiyyan",
+       "milḥun",
+       "miqaṣṣun",
+       "xizānatun"
+      ],
+      "a": "yawmiyyan",
+      "why": "يَوْمِيًّا = yawmiyyan.",
+      "sayA": "يَوْمِيًّا"
+     },
+     {
+      "t": "mcq",
+      "q": "مَشْرُوبٌ — o‘qilishi?",
+      "opts": [
+       "mashrūbun",
+       "sharqun",
+       "tafaḍḍal",
+       "qafaza"
+      ],
+      "a": "mashrūbun",
+      "why": "مَشْرُوبٌ = mashrūbun.",
+      "sayA": "مَشْرُوبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "حَلْقٌ — ma’nosi?",
+      "opts": [
+       "yumshoq, mayin",
+       "yoydi, osdi (kir) — yoyadi",
+       "ha",
+       "tomoq"
+      ],
+      "a": "tomoq",
+      "why": "حَلْقٌ (ḥalqun) — tomoq.",
+      "say": "حَلْقٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«har kuni» arabchada qaysi?",
+      "opts": [
+       "يَوْمِيًّا",
+       "أَنَا",
+       "ذَهَبٌ",
+       "طَاوِلَةٌ"
+      ],
+      "a": "يَوْمِيًّا",
+      "why": "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا — Har kuni yarim soat yur.",
+      "sayA": "يَوْمِيًّا"
+     },
+     {
+      "t": "mcq",
+      "q": "يَوْمِيًّا — ma’nosi?",
+      "opts": [
+       "to‘p",
+       "tibbiyot",
+       "rahmdil, mehribon",
+       "har kuni"
+      ],
+      "a": "har kuni",
+      "why": "يَوْمِيًّا (yawmiyyan) — har kuni.",
+      "say": "يَوْمِيًّا"
+     },
+     {
+      "t": "mcq",
+      "q": "مَشْيٌ — ma’nosi?",
+      "opts": [
+       "inson, odam",
+       "ustoz, domla",
+       "pochta",
+       "piyoda yurish"
+      ],
+      "a": "piyoda yurish",
+      "why": "مَشْيٌ (mashyun) — piyoda yurish.",
+      "say": "مَشْيٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "سَمِينٌ — ma’nosi?",
+      "opts": [
+       "xayrli tong",
+       "topdi",
+       "semiz",
+       "poyezd"
+      ],
+      "a": "semiz",
+      "why": "سَمِينٌ (samīnun) — semiz.",
+      "say": "سَمِينٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "رَاحَةٌ — o‘qilishi?",
+      "opts": [
+       "wāḍiḥun",
+       "rāḥatun",
+       "arḍiyyatun",
+       "sabbūratun"
+      ],
+      "a": "rāḥatun",
+      "why": "رَاحَةٌ = rāḥatun.",
+      "sayA": "رَاحَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«tomoq» arabchada qaysi?",
+      "opts": [
+       "هُنَاكَ",
+       "سَمَاءٌ",
+       "كَتِفٌ",
+       "حَلْقٌ"
+      ],
+      "a": "حَلْقٌ",
+      "why": "حَلْقِي يُؤْلِمُنِي — Tomog‘im og‘riyapti.",
+      "sayA": "حَلْقٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "حَلْوَى — o‘qilishi?",
+      "opts": [
+       "aḥyānan",
+       "ḥalwā",
+       "ʻarabiyyun",
+       "ṣadīqun"
+      ],
+      "a": "ḥalwā",
+      "why": "حَلْوَى = ḥalwā.",
+      "sayA": "حَلْوَى"
+     },
+     {
+      "t": "mcq",
+      "q": "«ichimlik» arabchada qaysi?",
+      "opts": [
+       "مَشْرُوبٌ",
+       "سَيَّارَةُ أُجْرَةٍ",
+       "الآنَ",
+       "صَيْدَلِيَّةٌ"
+      ],
+      "a": "مَشْرُوبٌ",
+      "why": "المَشْرُوبَاتُ البَارِدَةُ ضَارَّةٌ بِالحَلْقِ — Sovuq ichimliklar tomoqqa zararli.",
+      "sayA": "مَشْرُوبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«piyoda yurish» arabchada qaysi?",
+      "opts": [
+       "مَشْيٌ",
+       "جَلَسَ",
+       "عَرَفَ",
+       "مُتَفَوِّقٌ"
+      ],
+      "a": "مَشْيٌ",
+      "why": "المَشْيُ رِيَاضَةٌ سَهْلَةٌ — Piyoda yurish — oson sport.",
+      "sayA": "مَشْيٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "حَلْوَى — ma’nosi?",
+      "opts": [
+       "shirinlik",
+       "qishloq",
+       "u (uzoqdagi, muzakkar)",
+       "yo‘q, kelmagan"
+      ],
+      "a": "shirinlik",
+      "why": "حَلْوَى (ḥalwā) — shirinlik.",
+      "say": "حَلْوَى"
+     },
+     {
+      "t": "mcq",
+      "q": "رَاحَةٌ — ma’nosi?",
+      "opts": [
+       "o‘yinchi",
+       "yashil",
+       "kiyim, ko‘ylak",
+       "dam olish, orom"
+      ],
+      "a": "dam olish, orom",
+      "why": "رَاحَةٌ (rāḥatun) — dam olish, orom.",
+      "say": "رَاحَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "مَشْرُوبٌ — ma’nosi?",
+      "opts": [
+       "kamalak",
+       "ichimlik",
+       "yolg‘on gapirdi — yolg‘on gapiradi",
+       "sariq"
+      ],
+      "a": "ichimlik",
+      "why": "مَشْرُوبٌ (mashrūbun) — ichimlik.",
+      "say": "مَشْرُوبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«shirinlik» arabchada qaysi?",
+      "opts": [
+       "حَلْوَى",
+       "خَيَّاطٌ",
+       "جَدَّةٌ",
+       "صَفْرَاءُ"
+      ],
+      "a": "حَلْوَى",
+      "why": "لَا تَأْكُلِ الحَلْوَى قَبْلَ الطَّعَامِ — Ovqatdan oldin shirinlik yema.",
+      "sayA": "حَلْوَى"
+     },
+     {
+      "t": "mcq",
+      "q": "«dam olish, orom» arabchada qaysi?",
+      "opts": [
+       "رَاحَةٌ",
+       "يَوْمِيًّا",
+       "خَرِيطَةٌ",
+       "أُخْتٌ"
+      ],
+      "a": "رَاحَةٌ",
+      "why": "عَلَيْكَ بِالرَّاحَةِ — Dam olishing kerak.",
+      "sayA": "رَاحَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«semiz» arabchada qaysi?",
+      "opts": [
+       "سَمِينٌ",
+       "ذَهَبَ",
+       "آخِرُ",
+       "تِسْعَةٌ"
+      ],
+      "a": "سَمِينٌ",
+      "why": "القِطُّ سَمِينٌ جِدًّا — Mushuk juda semiz.",
+      "sayA": "سَمِينٌ"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "ذَهَبَ عُمَرُ إِلَى الطَّبِيبِ، لِأَنَّ حَلْقَهُ يُؤْلِمُهُ.\nفَحَصَ الطَّبِيبُ حَلْقَهُ، وَقَالَ: «عِنْدَكَ زُكَامٌ، وَلٰكِنْ لَا تَخَفْ».\nثُمَّ قَالَ: «اِشْرَبِ الشَّايَ بِالعَسَلِ، وَلَا تَشْرَبِ المَشْرُوبَاتِ البَارِدَةَ».\n«نَمْ بَاكِرًا، وَلَا تَسْهَرْ أَمَامَ التِّلْفَازِ».\n«عَلَيْكَ بِالرَّاحَةِ، فَلَا تَذْهَبْ إِلَى المَدْرَسَةِ يَوْمَيْنِ».\n«وَخُذْ هٰذَا الدَّوَاءَ ثَلَاثَ مَرَّاتٍ يَوْمِيًّا».\nشَكَرَ عُمَرُ الطَّبِيبَ، وَرَجَعَ إِلَى البَيْتِ.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Umarning qayeri og‘riyapti?",
+      "opts": [
+       "qorni",
+       "tizzasi",
+       "tomog‘i",
+       "boshi"
+      ],
+      "a": "tomog‘i",
+      "why": "ḥalquhu."
+     },
+     {
+      "t": "mcq",
+      "q": "Shifokor nima ichishni maslahat berdi?",
+      "opts": [
+       "sovuq ichimlik",
+       "sharbat",
+       "qahva",
+       "asalli choy"
+      ],
+      "a": "asalli choy",
+      "why": "ash-shāya bil-ʻasali."
+     },
+     {
+      "t": "mcq",
+      "q": "Umar necha kun maktabga bormaydi?",
+      "opts": [
+       "2 kun",
+       "1 kun",
+       "3 kun",
+       "bir hafta"
+      ],
+      "a": "2 kun",
+      "why": "yawmayni."
+     },
+     {
+      "t": "mcq",
+      "q": "Dorini qanday ichadi?",
+      "opts": [
+       "kuniga 3 marta",
+       "kuniga 2 marta",
+       "haftada bir",
+       "bir marta"
+      ],
+      "a": "kuniga 3 marta",
+      "why": "thalātha marrātin yawmiyyan."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ota maslahati",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: يَا أَبِي، أَنَا مُتْعَبٌ دَائِمًا\nB: هَلْ تَنَامُ بَاكِرًا؟\nA: لَا، أَسْهَرُ كَثِيرًا\nB: نَمْ بَاكِرًا، وَلَا تَلْعَبْ بِالهَاتِفِ فِي اللَّيْلِ\nA: وَمَاذَا أَيْضًا؟\nB: اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "يَا أَبِي، أَنَا مُتْعَبٌ دَائِمًا",
+       "وَمَاذَا أَيْضًا؟",
+       "هَلْ تَنَامُ بَاكِرًا؟",
+       "نَمْ بَاكِرًا، وَلَا تَلْعَبْ بِالهَاتِفِ فِي اللَّيْلِ"
+      ],
+      "a": "يَا أَبِي، أَنَا مُتْعَبٌ دَائِمًا",
+      "why": "يَا أَبِي، أَنَا مُتْعَبٌ دَائِمًا = yā abī anā mutʻabun dāʼiman.",
+      "say": "يَا أَبِي، أَنَا مُتْعَبٌ دَائِمًا"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "يَا أَبِي، أَنَا مُتْعَبٌ دَائِمًا",
+       "هَلْ تَنَامُ بَاكِرًا؟",
+       "لَا، أَسْهَرُ كَثِيرًا",
+       "نَمْ بَاكِرًا، وَلَا تَلْعَبْ بِالهَاتِفِ فِي اللَّيْلِ"
+      ],
+      "a": "هَلْ تَنَامُ بَاكِرًا؟",
+      "why": "هَلْ تَنَامُ بَاكِرًا؟ = hal tanāmu bākiran.",
+      "say": "هَلْ تَنَامُ بَاكِرًا؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "لَا، أَسْهَرُ كَثِيرًا",
+       "وَمَاذَا أَيْضًا؟",
+       "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا",
+       "هَلْ تَنَامُ بَاكِرًا؟"
+      ],
+      "a": "لَا، أَسْهَرُ كَثِيرًا",
+      "why": "لَا، أَسْهَرُ كَثِيرًا = lā asharu kathīran.",
+      "say": "لَا، أَسْهَرُ كَثِيرًا"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "يَا أَبِي، أَنَا مُتْعَبٌ دَائِمًا",
+       "نَمْ بَاكِرًا، وَلَا تَلْعَبْ بِالهَاتِفِ فِي اللَّيْلِ",
+       "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا",
+       "وَمَاذَا أَيْضًا؟"
+      ],
+      "a": "نَمْ بَاكِرًا، وَلَا تَلْعَبْ بِالهَاتِفِ فِي اللَّيْلِ",
+      "why": "نَمْ بَاكِرًا، وَلَا تَلْعَبْ بِالهَاتِفِ فِي اللَّيْلِ = nam bākiran walā talʻab biālhātifi fī al-layli.",
+      "say": "نَمْ بَاكِرًا، وَلَا تَلْعَبْ بِالهَاتِفِ فِي اللَّيْلِ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "نَمْ بَاكِرًا، وَلَا تَلْعَبْ بِالهَاتِفِ فِي اللَّيْلِ",
+       "وَمَاذَا أَيْضًا؟",
+       "لَا، أَسْهَرُ كَثِيرًا",
+       "هَلْ تَنَامُ بَاكِرًا؟"
+      ],
+      "a": "وَمَاذَا أَيْضًا؟",
+      "why": "وَمَاذَا أَيْضًا؟ = wamādhā ayḍan.",
+      "say": "وَمَاذَا أَيْضًا؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "وَمَاذَا أَيْضًا؟",
+       "يَا أَبِي، أَنَا مُتْعَبٌ دَائِمًا",
+       "هَلْ تَنَامُ بَاكِرًا؟",
+       "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا"
+      ],
+      "a": "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا",
+      "why": "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا = imshi niṣfa sāʻatin yawmiyyan.",
+      "say": "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا"
+     },
+     {
+      "t": "mcq",
+      "q": "O‘g‘il nima qiladi?",
+      "opts": [
+       "kech yotadi",
+       "erta uxlaydi",
+       "sport qiladi",
+       "ko‘p yuradi"
+      ],
+      "a": "kech yotadi",
+      "why": "asharu kathīran.",
+      "say": "لَا، أَسْهَرُ كَثِيرًا"
+     },
+     {
+      "t": "mcq",
+      "q": "Otasi nima maslahat berdi?",
+      "opts": [
+       "televizor ko‘r",
+       "kech yot",
+       "ko‘p ye",
+       "erta uxla, kechasi telefon o‘ynama"
+      ],
+      "a": "erta uxla, kechasi telefon o‘ynama",
+      "why": "nam bākiran wa lā talʻab bil-hātifi.",
+      "say": "نَمْ بَاكِرًا، وَلَا تَلْعَبْ بِالهَاتِفِ فِي اللَّيْلِ"
+     },
+     {
+      "t": "mcq",
+      "q": "Yana nima?",
+      "opts": [
+       "ko‘p uxla",
+       "har kuni suz",
+       "kitob o‘qi",
+       "har kuni yarim soat yur"
+      ],
+      "a": "har kuni yarim soat yur",
+      "why": "imshi niṣfa sāʻatin yawmiyyan.",
+      "say": "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing (maslahat): Ko‘p suv ich. Shirinlikni ko‘p yema. Erta uxla.",
+    "task_uz": "Avval daftarga o‘ngdan chapga qo‘lda yozing, keyin telefonning arabcha klaviaturasida shu yerga kiriting. Harakat qo‘yish shart emas.",
+    "words": 6,
+    "min_words": 6,
+    "model": "اشرب ماء كثيرا لا تأكل الحلوى كثيرا نم باكرا",
+    "check": [
+     "Har bir harf to‘g‘ri shaklda ulanganmi?",
+     "Ulanmaydigan harflardan (ا د ذ ر ز و) keyin uzilish bormi?",
+     "Nuqtalar soni va joyi to‘g‘rimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 139,
+  "title": "Muloyim iltimos",
+  "focus": "Buyruqni muloyim qilasiz: مِنْ فَضْلِكَ، رَجَاءً، لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Muloyim iltimos",
+    "min": 12,
+    "explain": "To‘g‘ridan-to‘g‘ri buyruq qattiq eshitilishi mumkin. **Muloyim usullar:**\n1) buyruq + مِنْ فَضْلِكَ (ayolga: مِنْ فَضْلِكِ) yoki رَجَاءً:\nاِفْتَحِ الشُّبَّاكَ مِنْ فَضْلِكَ — Iltimos, derazani och.\n2) لَوْ سَمَحْتَ (ayolga: لَوْ سَمَحْتِ, ko‘pchilikka: لَوْ سَمَحْتُمْ) — «ruxsat bersangiz», murojaat boshida:\nلَوْ سَمَحْتَ، أَيْنَ المَكْتَبَةُ؟ — Kechirasiz, kutubxona qayerda?\n3) هَلْ يُمْكِنُكَ أَنْ + muzoriʼ (oxiri fatha) — ... qila olasizmi?\nهَلْ يُمْكِنُكَ أَنْ تُسَاعِدَنِي؟ — Menga yordam bera olasizmi?\nهَلْ يُمْكِنُ أَنْ أَدْخُلَ؟ — Kirsam bo‘ladimi?\n4) Muloyim taqiq: رَجَاءً، لَا تَتَأَخَّرْ — Iltimos, kechikmang.\n\n**Qanday qilib?** بِهُدُوءٍ — jimgina, بِبُطْءٍ — sekin, بِصَوْتٍ عَالٍ — baland ovozda.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Notanish kishidan yo‘l so‘rash: qaysi muloyim?",
+      "opts": [
+       "لَا تَقُلْ أَيْنَ المَكْتَبَةُ",
+       "اِذْهَبْ إِلَى المَكْتَبَةِ",
+       "قُلْ، أَيْنَ المَكْتَبَةُ؟",
+       "لَوْ سَمَحْتَ، أَيْنَ المَكْتَبَةُ؟"
+      ],
+      "a": "لَوْ سَمَحْتَ، أَيْنَ المَكْتَبَةُ؟",
+      "why": "law samaḥta — muloyim murojaat.",
+      "sayA": "لَوْ سَمَحْتَ، أَيْنَ المَكْتَبَةُ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "هَلْ يُمْكِنُكَ أَنْ تُسَاعِدَنِي؟ — ma’nosi?",
+      "opts": [
+       "Menga yordam bermang.",
+       "Menga yordam bera olasizmi?",
+       "U menga yordam berdi.",
+       "Sizga yordam beraymi?"
+      ],
+      "a": "Menga yordam bera olasizmi?",
+      "why": "hal yumkinuka an tusāʻidanī.",
+      "say": "هَلْ يُمْكِنُكَ أَنْ تُسَاعِدَنِي؟"
+     },
+     {
+      "t": "mcq",
+      "q": "«Iltimos, kechikmang» (erkakka)",
+      "opts": [
+       "رَجَاءً، تَأَخَّرْ",
+       "رَجَاءً، لَا تَتَأَخَّرْ",
+       "رَجَاءً، لَا تَأَخَّرَ",
+       "رَجَاءً، لَا تَتَأَخَّرُ"
+      ],
+      "a": "رَجَاءً، لَا تَتَأَخَّرْ",
+      "why": "لَا + majzum.",
+      "sayA": "رَجَاءً، لَا تَتَأَخَّرْ"
+     },
+     {
+      "t": "mcq",
+      "q": "«Ruxsat bersangiz» (ayolga)",
+      "opts": [
+       "لَوْ سَمَحْتُ",
+       "لَوْ سَمَحْتِ",
+       "لَوْ سَمَحْتُمْ",
+       "لَوْ سَمَحْتَ"
+      ],
+      "a": "لَوْ سَمَحْتِ",
+      "why": "Ayolga — ـتِ.",
+      "sayA": "لَوْ سَمَحْتِ"
+     },
+     {
+      "t": "mcq",
+      "q": "تَكَلَّمْ بِبُطْءٍ — ma’nosi?",
+      "opts": [
+       "Baland gapir.",
+       "Sekin gapir.",
+       "Tez gapir.",
+       "Gapirma."
+      ],
+      "a": "Sekin gapir.",
+      "why": "bibuṭʼin — sekin.",
+      "say": "تَكَلَّمْ بِبُطْءٍ"
+     },
+     {
+      "t": "mcq",
+      "q": "اِنْتَظِرْ لَحْظَةً — ma’nosi?",
+      "opts": [
+       "Bir lahza kuting.",
+       "Hozir keling.",
+       "Bir soat kuting.",
+       "Kutmang."
+      ],
+      "a": "Bir lahza kuting.",
+      "why": "lahẓatan — bir lahza.",
+      "say": "اِنْتَظِرْ لَحْظَةً"
+     },
+     {
+      "t": "gap",
+      "q": "«Iltimos» (rasmiy): ___",
+      "a": "رجاء",
+      "why": "رَجَاءً.",
+      "sayA": "رَجَاءً"
+     },
+     {
+      "t": "gap",
+      "q": "«Ovoz»: ___",
+      "a": "صوت",
+      "why": "صَوْتٌ.",
+      "sayA": "صَوْتٌ"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "رَجَاءً",
+      "pos": "rajāʼan",
+      "uz": "iltimos (rasmiy)",
+      "ex": "رَجَاءً، اُكْتُبِ اسْمَكَ هُنَا — Iltimos, ismingizni shu yerga yozing",
+      "pic": "🙏"
+     },
+     {
+      "w": "لَوْ سَمَحْتَ",
+      "pos": "law samaḥta",
+      "uz": "ruxsat bersangiz, kechirasiz",
+      "ex": "لَوْ سَمَحْتَ، أَيْنَ المَحَطَّةُ؟ — Kechirasiz, bekat qayerda?",
+      "pic": "🙋"
+     },
+     {
+      "w": "لَحْظَةٌ",
+      "pos": "laḥẓatun",
+      "uz": "lahza, bir daqiqa",
+      "ex": "اِنْتَظِرْ لَحْظَةً مِنْ فَضْلِكَ — Iltimos, bir lahza kuting",
+      "pic": "⏱️"
+     },
+     {
+      "w": "صَوْتٌ",
+      "pos": "ṣawtun",
+      "uz": "ovoz",
+      "ex": "تَكَلَّمْ بِصَوْتٍ عَالٍ — Baland ovozda gapir",
+      "pic": "🔉"
+     },
+     {
+      "w": "هُدُوءٌ",
+      "pos": "hudūʼun",
+      "uz": "sokinlik, jimjitlik",
+      "ex": "اُدْخُلُوا بِهُدُوءٍ — Jimgina kiringlar",
+      "pic": "🤐"
+     },
+     {
+      "w": "بُطْءٌ",
+      "pos": "buṭʼun",
+      "uz": "sekinlik",
+      "ex": "يَمْشِي الجَدُّ بِبُطْءٍ — Bobo sekin yuradi",
+      "pic": "🐢"
+     },
+     {
+      "w": "يُمْكِنُ",
+      "pos": "yumkinu",
+      "uz": "mumkin, bo‘ladi",
+      "ex": "هَلْ يُمْكِنُ أَنْ أَدْخُلَ؟ — Kirsam bo‘ladimi?",
+      "pic": "✅"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "لَوْ سَمَحْتَ — ma’nosi?",
+      "opts": [
+       "dekan",
+       "ruxsat bersangiz, kechirasiz",
+       "olib o‘tdi, ko‘chirdi — olib o‘tadi",
+       "meva"
+      ],
+      "a": "ruxsat bersangiz, kechirasiz",
+      "why": "لَوْ سَمَحْتَ (law samaḥta) — ruxsat bersangiz, kechirasiz.",
+      "say": "لَوْ سَمَحْتَ"
+     },
+     {
+      "t": "mcq",
+      "q": "بُطْءٌ — o‘qilishi?",
+      "opts": [
+       "jildiyyun",
+       "tafaḍḍal",
+       "buṭʼun",
+       "midfaʼatun"
+      ],
+      "a": "buṭʼun",
+      "why": "بُطْءٌ = buṭʼun.",
+      "sayA": "بُطْءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«mumkin, bo‘ladi» arabchada qaysi?",
+      "opts": [
+       "يُمْكِنُ",
+       "تِمْثَالٌ",
+       "مَصْرِفٌ",
+       "سُؤَالٌ"
+      ],
+      "a": "يُمْكِنُ",
+      "why": "هَلْ يُمْكِنُ أَنْ أَدْخُلَ؟ — Kirsam bo‘ladimi?.",
+      "sayA": "يُمْكِنُ"
+     },
+     {
+      "t": "mcq",
+      "q": "بُطْءٌ — ma’nosi?",
+      "opts": [
+       "uy",
+       "band",
+       "yo‘q",
+       "sekinlik"
+      ],
+      "a": "sekinlik",
+      "why": "بُطْءٌ (buṭʼun) — sekinlik.",
+      "say": "بُطْءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "هُدُوءٌ — o‘qilishi?",
+      "opts": [
+       "sirwālun",
+       "sittata ʻashara",
+       "zirrun",
+       "hudūʼun"
+      ],
+      "a": "hudūʼun",
+      "why": "هُدُوءٌ = hudūʼun.",
+      "sayA": "هُدُوءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«iltimos (rasmiy)» arabchada qaysi?",
+      "opts": [
+       "تَائِهٌ",
+       "رَجَاءً",
+       "طَبْعًا",
+       "صَبَاحُ النُّورِ"
+      ],
+      "a": "رَجَاءً",
+      "why": "رَجَاءً، اُكْتُبِ اسْمَكَ هُنَا — Iltimos, ismingizni shu yerga yozing.",
+      "sayA": "رَجَاءً"
+     },
+     {
+      "t": "mcq",
+      "q": "«lahza, bir daqiqa» arabchada qaysi?",
+      "opts": [
+       "تِلْفَازٌ",
+       "طَرَقَ",
+       "مِنْ فَضْلِكَ",
+       "لَحْظَةٌ"
+      ],
+      "a": "لَحْظَةٌ",
+      "why": "اِنْتَظِرْ لَحْظَةً مِنْ فَضْلِكَ — Iltimos, bir lahza kuting.",
+      "sayA": "لَحْظَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "رَجَاءً — o‘qilishi?",
+      "opts": [
+       "rajāʼan",
+       "ḥammāmun",
+       "ibnu ʻammin",
+       "nāfūratun"
+      ],
+      "a": "rajāʼan",
+      "why": "رَجَاءً = rajāʼan.",
+      "sayA": "رَجَاءً"
+     },
+     {
+      "t": "mcq",
+      "q": "«sekinlik» arabchada qaysi?",
+      "opts": [
+       "بُطْءٌ",
+       "صَدِيقٌ",
+       "خَرِيفٌ",
+       "دُرُوسٌ"
+      ],
+      "a": "بُطْءٌ",
+      "why": "يَمْشِي الجَدُّ بِبُطْءٍ — Bobo sekin yuradi.",
+      "sayA": "بُطْءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "رَجَاءً — ma’nosi?",
+      "opts": [
+       "talaba qizlar",
+       "iltimos (rasmiy)",
+       "o‘n to‘qqiz (19)",
+       "ob-havo"
+      ],
+      "a": "iltimos (rasmiy)",
+      "why": "رَجَاءً (rajāʼan) — iltimos (rasmiy).",
+      "say": "رَجَاءً"
+     },
+     {
+      "t": "mcq",
+      "q": "«sokinlik, jimjitlik» arabchada qaysi?",
+      "opts": [
+       "كَلِمَاتٌ",
+       "فِنَاءٌ",
+       "هُدُوءٌ",
+       "جَمَلٌ"
+      ],
+      "a": "هُدُوءٌ",
+      "why": "اُدْخُلُوا بِهُدُوءٍ — Jimgina kiringlar.",
+      "sayA": "هُدُوءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«ovoz» arabchada qaysi?",
+      "opts": [
+       "صَوْتٌ",
+       "رَفٌّ",
+       "ضَارٌّ",
+       "رِسَالَةٌ"
+      ],
+      "a": "صَوْتٌ",
+      "why": "تَكَلَّمْ بِصَوْتٍ عَالٍ — Baland ovozda gapir.",
+      "sayA": "صَوْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "صَوْتٌ — o‘qilishi?",
+      "opts": [
+       "ḍaḥika",
+       "shakara",
+       "hunāka",
+       "ṣawtun"
+      ],
+      "a": "ṣawtun",
+      "why": "صَوْتٌ = ṣawtun.",
+      "sayA": "صَوْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "لَحْظَةٌ — ma’nosi?",
+      "opts": [
+       "lahza, bir daqiqa",
+       "o‘n besh (15)",
+       "dehqon",
+       "oltmish (60)"
+      ],
+      "a": "lahza, bir daqiqa",
+      "why": "لَحْظَةٌ (laḥẓatun) — lahza, bir daqiqa.",
+      "say": "لَحْظَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "صَوْتٌ — ma’nosi?",
+      "opts": [
+       "kiydi — kiyadi (يَرْتَدِي)",
+       "ona (rasmiy)",
+       "ovoz",
+       "yelka"
+      ],
+      "a": "ovoz",
+      "why": "صَوْتٌ (ṣawtun) — ovoz.",
+      "say": "صَوْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«ruxsat bersangiz, kechirasiz» arabchada qaysi?",
+      "opts": [
+       "لَوْ سَمَحْتَ",
+       "أَنِيقٌ",
+       "كَاتِبٌ",
+       "كَلْبٌ"
+      ],
+      "a": "لَوْ سَمَحْتَ",
+      "why": "لَوْ سَمَحْتَ، أَيْنَ المَحَطَّةُ؟ — Kechirasiz, bekat qayerda?.",
+      "sayA": "لَوْ سَمَحْتَ"
+     },
+     {
+      "t": "mcq",
+      "q": "هُدُوءٌ — ma’nosi?",
+      "opts": [
+       "sokinlik, jimjitlik",
+       "doim, har doim",
+       "qizil",
+       "qaytdi"
+      ],
+      "a": "sokinlik, jimjitlik",
+      "why": "هُدُوءٌ (hudūʼun) — sokinlik, jimjitlik.",
+      "say": "هُدُوءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "يُمْكِنُ — ma’nosi?",
+      "opts": [
+       "ruxsat bersangiz, kechirasiz",
+       "sindirdi — sindiradi",
+       "mumkin, bo‘ladi",
+       "uchdan bir"
+      ],
+      "a": "mumkin, bo‘ladi",
+      "why": "يُمْكِنُ (yumkinu) — mumkin, bo‘ladi.",
+      "say": "يُمْكِنُ"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "دَخَلَتْ لَيْلَى مَكْتَبَ المُدِيرِ، وَقَالَتْ: «صَبَاحُ الخَيْرِ، لَوْ سَمَحْتَ».\nقَالَ المُدِيرُ: «صَبَاحُ النُّورِ. تَفَضَّلِي، اِجْلِسِي».\nقَالَتْ لَيْلَى: «هَلْ يُمْكِنُ أَنْ أَذْهَبَ إِلَى البَيْتِ؟ أَنَا مَرِيضَةٌ، وَبِي صُدَاعٌ».\nقَالَ المُدِيرُ: «طَبْعًا. اِنْتَظِرِي لَحْظَةً، أُكَلِّمُ أُمَّكِ».\nثُمَّ قَالَ: «اِذْهَبِي مَعَ أُمِّكِ إِلَى الطَّبِيبِ، وَنَامِي بَاكِرًا».\nوَقَالَ لِلطُّلَّابِ فِي المَمَرِّ: «رَجَاءً، تَكَلَّمُوا بِهُدُوءٍ، وَلَا تَرْكُضُوا».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Laylo nima so‘radi?",
+      "opts": [
+       "telefon qilish mumkinmi",
+       "uyga ketish mumkinmi",
+       "kitob olish mumkinmi",
+       "sinfga kirish mumkinmi"
+      ],
+      "a": "uyga ketish mumkinmi",
+      "why": "hal yumkinu an adhhaba ilal-bayti."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega?",
+      "opts": [
+       "charchagan",
+       "darsga kech qolgan",
+       "ochiqqan",
+       "kasal, boshi og‘riyapti"
+      ],
+      "a": "kasal, boshi og‘riyapti",
+      "why": "anā marīḍatun wa bī ṣudāʻun."
+     },
+     {
+      "t": "mcq",
+      "q": "Direktor kim bilan gaplashadi?",
+      "opts": [
+       "onasi bilan",
+       "ustoz bilan",
+       "otasi bilan",
+       "shifokor bilan"
+      ],
+      "a": "onasi bilan",
+      "why": "ukallimu ummaki."
+     },
+     {
+      "t": "mcq",
+      "q": "Direktor yo‘lakdagi talabalarga nima dedi?",
+      "opts": [
+       "sinfga kiringlar",
+       "baland gapiringlar",
+       "jimgina gapiringlar, yugurmanglar",
+       "uyga ketinglar"
+      ],
+      "a": "jimgina gapiringlar, yugurmanglar",
+      "why": "takallamū bihudūʼin wa lā tarkuḍū."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Savolni takrorlang",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَ السُّؤَالَ؟\nB: طَبْعًا. مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟\nA: عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ\nB: مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟\nA: طَشْقَنْدُ",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "طَبْعًا. مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟",
+       "عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ",
+       "لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَ السُّؤَالَ؟",
+       "طَشْقَنْدُ"
+      ],
+      "a": "لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَ السُّؤَالَ؟",
+      "why": "لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَ السُّؤَالَ؟ = law samaḥta hal yumkinuka an tukarrira as-suʼāla.",
+      "say": "لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَ السُّؤَالَ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "طَشْقَنْدُ",
+       "طَبْعًا. مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟",
+       "عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ",
+       "مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟"
+      ],
+      "a": "طَبْعًا. مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟",
+      "why": "طَبْعًا. مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟ = ṭabʻan mā ʻāṣimatu ūzbakistāna.",
+      "say": "طَبْعًا. مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ",
+       "لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَ السُّؤَالَ؟",
+       "مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟",
+       "طَشْقَنْدُ"
+      ],
+      "a": "عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ",
+      "why": "عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ = ʻafwan takallam biṣawtin ʻālin min faḍlika.",
+      "say": "عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟",
+       "لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَ السُّؤَالَ؟",
+       "طَشْقَنْدُ",
+       "عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ"
+      ],
+      "a": "مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟",
+      "why": "مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟ = mā ʻāṣimatu ūzbakistāna.",
+      "say": "مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ",
+       "لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَ السُّؤَالَ؟",
+       "مَا عَاصِمَةُ أُوزْبَكِسْتَانَ؟",
+       "طَشْقَنْدُ"
+      ],
+      "a": "طَشْقَنْدُ",
+      "why": "طَشْقَنْدُ = ṭashqandu.",
+      "say": "طَشْقَنْدُ"
+     },
+     {
+      "t": "mcq",
+      "q": "A nima so‘radi?",
+      "opts": [
+       "javobni aytishni",
+       "savolni takrorlashni",
+       "sekin gapirishni",
+       "eshikni ochishni"
+      ],
+      "a": "savolni takrorlashni",
+      "why": "an tukarrira as-suʼāla.",
+      "say": "لَوْ سَمَحْتَ، هَلْ يُمْكِنُكَ أَنْ تُكَرِّرَ السُّؤَالَ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Yana nima iltimos qildi?",
+      "opts": [
+       "baland ovozda gapirishni",
+       "jim bo‘lishni",
+       "yozishni",
+       "kutishni"
+      ],
+      "a": "baland ovozda gapirishni",
+      "why": "biṣawtin ʻālin.",
+      "say": "عَفْوًا، تَكَلَّمْ بِصَوْتٍ عَالٍ مِنْ فَضْلِكَ"
+     },
+     {
+      "t": "mcq",
+      "q": "Javob nima?",
+      "opts": [
+       "Farg‘ona",
+       "Toshkent",
+       "Buxoro",
+       "Samarqand"
+      ],
+      "a": "Toshkent",
+      "why": "ṭashqandu.",
+      "say": "طَشْقَنْدُ"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Ruxsat bersangiz, kutubxona qayerda? Iltimos, bir lahza kuting.",
+    "task_uz": "Avval daftarga o‘ngdan chapga qo‘lda yozing, keyin telefonning arabcha klaviaturasida shu yerga kiriting. Harakat qo‘yish shart emas.",
+    "words": 6,
+    "min_words": 6,
+    "model": "لو سمحت أين المكتبة انتظر لحظة من فضلك",
+    "check": [
+     "Har bir harf to‘g‘ri shaklda ulanganmi?",
+     "Ulanmaydigan harflardan (ا د ذ ر ز و) keyin uzilish bormi?",
+     "Nuqtalar soni va joyi to‘g‘rimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 140,
+  "title": "Takrorlash: buyruq va taqiq",
+  "focus": "Hafta sinovi: buyruq, taqiq va muloyim iltimosni erkin ishlatasiz. 80% dan past bo‘lsa, o‘sha kunni qayta o‘qing.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Takrorlash: buyruq va taqiq",
+    "min": 12,
+    "explain": "**Hafta natijasi:**\n1) Buyruq (أَنْتَ) — muzoriʼdan تَـ tushadi, oxiri sukun:\nتَكْتُبُ → اُكْتُبْ · تَجْلِسُ → اِجْلِسْ · تَفْتَحُ → اِفْتَحْ\nO‘rta harf zammali bo‘lsa boshiga اُ, aks holda اِ qo‘yiladi.\n2) Tuslanish: اُكْتُبْ (erkak) · اُكْتُبِي (ayol) · اُكْتُبَا (ikki kishi) · اُكْتُبُوا (ko‘pchilik)\n3) Qisqa buyruqlar: كُلْ · خُذْ · قُلْ · نَمْ\n4) II bob: نَظِّفْ · كَرِّرْ; IV bob — fathali hamza: أَرْسِلْ · أَغْلِقْ\n5) Taqiq — لَا + majzum muzoriʼ: لَا تَكْتُبْ · لَا تَتَأَخَّرِي · لَا تَرْكُضُوا\n6) Muloyim iltimos: مِنْ فَضْلِكَ · رَجَاءً · لَوْ سَمَحْتَ · هَلْ يُمْكِنُكَ أَنْ …؟",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Darsni yoz!» (erkakka)",
+      "opts": [
+       "اُكْتُبُ الدَّرْسَ",
+       "اُكْتُبِ الدَّرْسَ",
+       "كَتَبَ الدَّرْسَ",
+       "تَكْتُبُ الدَّرْسَ"
+      ],
+      "a": "اُكْتُبِ الدَّرْسَ",
+      "why": "Buyruq: اُ + sukun; الـ oldidan kasra: اُكْتُبِ الدَّرْسَ.",
+      "sayA": "اُكْتُبِ الدَّرْسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«O‘tiringlar!» (ko‘pchilikka)",
+      "opts": [
+       "اِجْلِسُوا",
+       "اِجْلِسَا",
+       "اِجْلِسْ",
+       "اِجْلِسِي"
+      ],
+      "a": "اِجْلِسُوا",
+      "why": "Ko‘pchilik — ـُوا.",
+      "sayA": "اِجْلِسُوا"
+     },
+     {
+      "t": "mcq",
+      "q": "«Ol!» (erkakka)",
+      "opts": [
+       "أَخَذَ",
+       "أُخُذْ",
+       "تَأْخُذْ",
+       "خُذْ"
+      ],
+      "a": "خُذْ",
+      "why": "أَخَذَ — qisqa buyruq: خُذْ.",
+      "sayA": "خُذْ"
+     },
+     {
+      "t": "mcq",
+      "q": "«Xonangni tozala» (ayolga)",
+      "opts": [
+       "نَظَّفَتْ غُرْفَتَهَا",
+       "نَظِّفِي غُرْفَتَكِ",
+       "تُنَظِّفِينَ غُرْفَتَكِ",
+       "نَظِّفْ غُرْفَتَكَ"
+      ],
+      "a": "نَظِّفِي غُرْفَتَكِ",
+      "why": "Ayolga — ـِي.",
+      "sayA": "نَظِّفِي غُرْفَتَكِ"
+     },
+     {
+      "t": "mcq",
+      "q": "«Eshikni yop!» (IV bob)",
+      "opts": [
+       "تُغْلِقُ البَابَ",
+       "أَغْلِقِ البَابَ",
+       "اِغْلِقِ البَابَ",
+       "أُغْلِقُ البَابَ"
+      ],
+      "a": "أَغْلِقِ البَابَ",
+      "why": "IV bob buyrug‘i fathali hamza bilan: أَغْلِقْ.",
+      "sayA": "أَغْلِقِ البَابَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«Kechikmanglar!»",
+      "opts": [
+       "لَا تَأَخَّرُوا",
+       "تَأَخَّرُوا",
+       "لَا تَتَأَخَّرُوا",
+       "لَا تَتَأَخَّرُونَ"
+      ],
+      "a": "لَا تَتَأَخَّرُوا",
+      "why": "لَا + majzum: ن tushadi.",
+      "sayA": "لَا تَتَأَخَّرُوا"
+     },
+     {
+      "t": "mcq",
+      "q": "«Iltimos, sekin gapir»",
+      "opts": [
+       "لَا تَتَكَلَّمْ بِبُطْءٍ",
+       "تَكَلَّمْ بِبُطْءٍ مِنْ فَضْلِكَ",
+       "تَكَلَّمَ بِبُطْءٍ",
+       "تَتَكَلَّمُ بِبُطْءٍ"
+      ],
+      "a": "تَكَلَّمْ بِبُطْءٍ مِنْ فَضْلِكَ",
+      "why": "Buyruq + مِنْ فَضْلِكَ — muloyim iltimos.",
+      "sayA": "تَكَلَّمْ بِبُطْءٍ مِنْ فَضْلِكَ"
+     },
+     {
+      "t": "mcq",
+      "q": "لَا تَأْكُلِ الحَلْوَى كَثِيرًا — ma’nosi?",
+      "opts": [
+       "Shirinlikni ko‘p yeding.",
+       "Shirinlikni ko‘p yema.",
+       "Shirinlikni ko‘p yemaydi.",
+       "Shirinlikni ko‘p ye."
+      ],
+      "a": "Shirinlikni ko‘p yema.",
+      "why": "لَا + majzum — taqiq.",
+      "say": "لَا تَأْكُلِ الحَلْوَى كَثِيرًا"
+     },
+     {
+      "t": "gap",
+      "q": "«Uxla!» (erkakka): ___ بَاكِرًا",
+      "a": "نم",
+      "why": "نَمْ بَاكِرًا.",
+      "sayA": "نَمْ بَاكِرًا"
+     },
+     {
+      "t": "gap",
+      "q": "«Yugurmanglar»: لَا ___",
+      "a": "تركضوا",
+      "why": "لَا تَرْكُضُوا.",
+      "sayA": "لَا تَرْكُضُوا"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "يُمْكِنُ",
+      "pos": "yumkinu",
+      "uz": "mumkin, bo‘ladi",
+      "ex": "هَلْ يُمْكِنُ أَنْ أَدْخُلَ؟ — Kirsam bo‘ladimi?",
+      "pic": "✅"
+     },
+     {
+      "w": "كَرَّرَ",
+      "pos": "karrara",
+      "uz": "takrorladi — takrorlaydi",
+      "ex": "كَرِّرِ الكَلِمَةَ مِنْ فَضْلِكَ — Iltimos, so‘zni takrorla",
+      "pic": "🔄"
+     },
+     {
+      "w": "رَجَاءً",
+      "pos": "rajāʼan",
+      "uz": "iltimos (rasmiy)",
+      "ex": "رَجَاءً، اُكْتُبِ اسْمَكَ هُنَا — Iltimos, ismingizni shu yerga yozing",
+      "pic": "🙏"
+     },
+     {
+      "w": "يَوْمِيًّا",
+      "pos": "yawmiyyan",
+      "uz": "har kuni",
+      "ex": "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا — Har kuni yarim soat yur",
+      "pic": "📆"
+     },
+     {
+      "w": "بُطْءٌ",
+      "pos": "buṭʼun",
+      "uz": "sekinlik",
+      "ex": "يَمْشِي الجَدُّ بِبُطْءٍ — Bobo sekin yuradi",
+      "pic": "🐢"
+     },
+     {
+      "w": "لَافِتَةٌ",
+      "pos": "lāfitatun",
+      "uz": "yozuvli taxta, ko‘rsatkich",
+      "ex": "عَلَى البَابِ لَافِتَةٌ — Eshikda yozuvli taxta bor",
+      "pic": "🪧"
+     },
+     {
+      "w": "كَنَسَ",
+      "pos": "kanasa",
+      "uz": "supurdi — supuradi",
+      "ex": "اُكْنُسِي الغُرْفَةَ يَا مَرْيَمُ — Maryam, xonani supur",
+      "pic": "🧹"
+     },
+     {
+      "w": "قَشَرَ",
+      "pos": "qashara",
+      "uz": "(po‘stini) archdi — archadi",
+      "ex": "اُقْشُرِي البَطَاطِسَ يَا مَرْيَمُ — Maryam, kartoshkani archib qo‘y",
+      "pic": "🥔"
+     },
+     {
+      "w": "عَجَنَ",
+      "pos": "ʻajana",
+      "uz": "xamir qordi — qoradi",
+      "ex": "اِعْجِنِي العَجِينَ جَيِّدًا — Xamirni yaxshilab qor",
+      "pic": "🥣"
+     },
+     {
+      "w": "أَشْعَلَ",
+      "pos": "ashʻala",
+      "uz": "yoqdi (chiroq, olov)",
+      "ex": "أَشْعِلِ المِصْبَاحَ — Chiroqni yoq",
+      "pic": "💡"
+     },
+     {
+      "w": "نَظَّفَ",
+      "pos": "naẓẓafa",
+      "uz": "tozaladi — tozalaydi",
+      "ex": "نَظِّفِي المَطْبَخَ — (ayolga) Oshxonani tozala",
+      "pic": "✨"
+     },
+     {
+      "w": "ضَجِيجٌ",
+      "pos": "ḍajījun",
+      "uz": "shovqin",
+      "ex": "فِي الشَّارِعِ ضَجِيجٌ كَثِيرٌ — Ko‘chada shovqin ko‘p",
+      "pic": "🔊"
+     },
+     {
+      "w": "هُدُوءٌ",
+      "pos": "hudūʼun",
+      "uz": "sokinlik, jimjitlik",
+      "ex": "اُدْخُلُوا بِهُدُوءٍ — Jimgina kiringlar",
+      "pic": "🤐"
+     },
+     {
+      "w": "حَلْوَى",
+      "pos": "ḥalwā",
+      "uz": "shirinlik",
+      "ex": "لَا تَأْكُلِ الحَلْوَى قَبْلَ الطَّعَامِ — Ovqatdan oldin shirinlik yema",
+      "pic": "🍬"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "هُدُوءٌ — ma’nosi?",
+      "opts": [
+       "sokinlik, jimjitlik",
+       "turdi — turadi",
+       "og‘iz",
+       "taroq"
+      ],
+      "a": "sokinlik, jimjitlik",
+      "why": "هُدُوءٌ (hudūʼun) — sokinlik, jimjitlik.",
+      "say": "هُدُوءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«iltimos (rasmiy)» arabchada qaysi?",
+      "opts": [
+       "رَمَادِيٌّ",
+       "بَرِيدٌ",
+       "رَجَاءً",
+       "دُمْيَةٌ"
+      ],
+      "a": "رَجَاءً",
+      "why": "رَجَاءً، اُكْتُبِ اسْمَكَ هُنَا — Iltimos, ismingizni shu yerga yozing.",
+      "sayA": "رَجَاءً"
+     },
+     {
+      "t": "mcq",
+      "q": "حَلْوَى — ma’nosi?",
+      "opts": [
+       "xola",
+       "yoydi, osdi (kir) — yoyadi",
+       "shirinlik",
+       "uchuvchi"
+      ],
+      "a": "shirinlik",
+      "why": "حَلْوَى (ḥalwā) — shirinlik.",
+      "say": "حَلْوَى"
+     },
+     {
+      "t": "mcq",
+      "q": "«takrorladi — takrorlaydi» arabchada qaysi?",
+      "opts": [
+       "كَرَّرَ",
+       "هَاتِفٌ",
+       "وَسَطٌ",
+       "ضَجِيجٌ"
+      ],
+      "a": "كَرَّرَ",
+      "why": "كَرِّرِ الكَلِمَةَ مِنْ فَضْلِكَ — Iltimos, so‘zni takrorla.",
+      "sayA": "كَرَّرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "قَشَرَ — o‘qilishi?",
+      "opts": [
+       "masaḥa",
+       "qashara",
+       "arbaʻūna",
+       "arḍun"
+      ],
+      "a": "qashara",
+      "why": "قَشَرَ = qashara.",
+      "sayA": "قَشَرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«(po‘stini) archdi — archadi» arabchada qaysi?",
+      "opts": [
+       "نُقُودٌ",
+       "قُمَاشٌ",
+       "طِينٌ",
+       "قَشَرَ"
+      ],
+      "a": "قَشَرَ",
+      "why": "اُقْشُرِي البَطَاطِسَ يَا مَرْيَمُ — Maryam, kartoshkani archib qo‘y.",
+      "sayA": "قَشَرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«sekinlik» arabchada qaysi?",
+      "opts": [
+       "بُطْءٌ",
+       "فُسْتَانٌ",
+       "مِرْوَحَةٌ",
+       "مُمْكِنٌ"
+      ],
+      "a": "بُطْءٌ",
+      "why": "يَمْشِي الجَدُّ بِبُطْءٍ — Bobo sekin yuradi.",
+      "sayA": "بُطْءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«yoqdi (chiroq, olov)» arabchada qaysi?",
+      "opts": [
+       "شَابَّةٌ",
+       "مُعَلِّمٌ",
+       "أَشْعَلَ",
+       "مَشْيٌ"
+      ],
+      "a": "أَشْعَلَ",
+      "why": "أَشْعِلِ المِصْبَاحَ — Chiroqni yoq.",
+      "sayA": "أَشْعَلَ"
+     },
+     {
+      "t": "mcq",
+      "q": "نَظَّفَ — ma’nosi?",
+      "opts": [
+       "qoshiq",
+       "tozaladi — tozalaydi",
+       "besh (5)",
+       "oshpaz"
+      ],
+      "a": "tozaladi — tozalaydi",
+      "why": "نَظَّفَ (naẓẓafa) — tozaladi — tozalaydi.",
+      "say": "نَظَّفَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«tozaladi — tozalaydi» arabchada qaysi?",
+      "opts": [
+       "حَجَرٌ",
+       "نَظَّفَ",
+       "تُفَّاحٌ",
+       "ذَهَبَ"
+      ],
+      "a": "نَظَّفَ",
+      "why": "نَظِّفِي المَطْبَخَ — (ayolga) Oshxonani tozala.",
+      "sayA": "نَظَّفَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«sokinlik, jimjitlik» arabchada qaysi?",
+      "opts": [
+       "عَائِلَةٌ",
+       "هُدُوءٌ",
+       "كُتُبٌ",
+       "عَفْوًا"
+      ],
+      "a": "هُدُوءٌ",
+      "why": "اُدْخُلُوا بِهُدُوءٍ — Jimgina kiringlar.",
+      "sayA": "هُدُوءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "بُطْءٌ — ma’nosi?",
+      "opts": [
+       "dorixona",
+       "stakan, krujka",
+       "bozor",
+       "sekinlik"
+      ],
+      "a": "sekinlik",
+      "why": "بُطْءٌ (buṭʼun) — sekinlik.",
+      "say": "بُطْءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«shovqin» arabchada qaysi?",
+      "opts": [
+       "ضَجِيجٌ",
+       "مُتَزَوِّجَةٌ",
+       "بَلَدٌ",
+       "أَيُّ"
+      ],
+      "a": "ضَجِيجٌ",
+      "why": "فِي الشَّارِعِ ضَجِيجٌ كَثِيرٌ — Ko‘chada shovqin ko‘p.",
+      "sayA": "ضَجِيجٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "رَجَاءً — ma’nosi?",
+      "opts": [
+       "ha",
+       "dekan",
+       "iltimos (rasmiy)",
+       "tuman"
+      ],
+      "a": "iltimos (rasmiy)",
+      "why": "رَجَاءً (rajāʼan) — iltimos (rasmiy).",
+      "say": "رَجَاءً"
+     },
+     {
+      "t": "mcq",
+      "q": "قَشَرَ — ma’nosi?",
+      "opts": [
+       "xona",
+       "kuz",
+       "(po‘stini) archdi — archadi",
+       "apelsinrang, to‘q sariq"
+      ],
+      "a": "(po‘stini) archdi — archadi",
+      "why": "قَشَرَ (qashara) — (po‘stini) archdi — archadi.",
+      "say": "قَشَرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«xamir qordi — qoradi» arabchada qaysi?",
+      "opts": [
+       "عَجَنَ",
+       "طَرِيقٌ",
+       "بَيْتٌ",
+       "مَرْسَمٌ"
+      ],
+      "a": "عَجَنَ",
+      "why": "اِعْجِنِي العَجِينَ جَيِّدًا — Xamirni yaxshilab qor.",
+      "sayA": "عَجَنَ"
+     },
+     {
+      "t": "mcq",
+      "q": "رَجَاءً — o‘qilishi?",
+      "opts": [
+       "udhunun",
+       "taṣwīrun",
+       "miʼatun",
+       "rajāʼan"
+      ],
+      "a": "rajāʼan",
+      "why": "رَجَاءً = rajāʼan.",
+      "sayA": "رَجَاءً"
+     },
+     {
+      "t": "mcq",
+      "q": "يُمْكِنُ — ma’nosi?",
+      "opts": [
+       "mumkin, bo‘ladi",
+       "tish",
+       "charchagan",
+       "misrlik"
+      ],
+      "a": "mumkin, bo‘ladi",
+      "why": "يُمْكِنُ (yumkinu) — mumkin, bo‘ladi.",
+      "say": "يُمْكِنُ"
+     },
+     {
+      "t": "mcq",
+      "q": "عَجَنَ — ma’nosi?",
+      "opts": [
+       "nevara (o‘g‘il)",
+       "go‘sht",
+       "xamir qordi — qoradi",
+       "lift"
+      ],
+      "a": "xamir qordi — qoradi",
+      "why": "عَجَنَ (ʻajana) — xamir qordi — qoradi.",
+      "say": "عَجَنَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«shirinlik» arabchada qaysi?",
+      "opts": [
+       "هُنَا",
+       "حَلْوَى",
+       "سَيْفٌ",
+       "بَرِيدٌ"
+      ],
+      "a": "حَلْوَى",
+      "why": "لَا تَأْكُلِ الحَلْوَى قَبْلَ الطَّعَامِ — Ovqatdan oldin shirinlik yema.",
+      "sayA": "حَلْوَى"
+     },
+     {
+      "t": "mcq",
+      "q": "لَافِتَةٌ — ma’nosi?",
+      "opts": [
+       "o‘n bir (11)",
+       "tezlik",
+       "ona (rasmiy)",
+       "yozuvli taxta, ko‘rsatkich"
+      ],
+      "a": "yozuvli taxta, ko‘rsatkich",
+      "why": "لَافِتَةٌ (lāfitatun) — yozuvli taxta, ko‘rsatkich.",
+      "say": "لَافِتَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "يَوْمِيًّا — ma’nosi?",
+      "opts": [
+       "xaridor, mijoz",
+       "keldi, qatnashdi",
+       "har kuni",
+       "o‘quv fani"
+      ],
+      "a": "har kuni",
+      "why": "يَوْمِيًّا (yawmiyyan) — har kuni.",
+      "say": "يَوْمِيًّا"
+     },
+     {
+      "t": "mcq",
+      "q": "بُطْءٌ — o‘qilishi?",
+      "opts": [
+       "shaxṣun",
+       "buṭʼun",
+       "rijlun",
+       "shāḥinatun"
+      ],
+      "a": "buṭʼun",
+      "why": "بُطْءٌ = buṭʼun.",
+      "sayA": "بُطْءٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«har kuni» arabchada qaysi?",
+      "opts": [
+       "أَشْعَلَ",
+       "طُلَّابٌ",
+       "أَجْنَبِيٌّ",
+       "يَوْمِيًّا"
+      ],
+      "a": "يَوْمِيًّا",
+      "why": "اِمْشِ نِصْفَ سَاعَةٍ يَوْمِيًّا — Har kuni yarim soat yur.",
+      "sayA": "يَوْمِيًّا"
+     },
+     {
+      "t": "mcq",
+      "q": "«supurdi — supuradi» arabchada qaysi?",
+      "opts": [
+       "عِشْرُونَ",
+       "كَنَسَ",
+       "مُتَزَوِّجٌ",
+       "هُنَا"
+      ],
+      "a": "كَنَسَ",
+      "why": "اُكْنُسِي الغُرْفَةَ يَا مَرْيَمُ — Maryam, xonani supur.",
+      "sayA": "كَنَسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "«mumkin, bo‘ladi» arabchada qaysi?",
+      "opts": [
+       "جَمِيلٌ",
+       "جَوٌّ",
+       "يُمْكِنُ",
+       "أَرُزٌّ"
+      ],
+      "a": "يُمْكِنُ",
+      "why": "هَلْ يُمْكِنُ أَنْ أَدْخُلَ؟ — Kirsam bo‘ladimi?.",
+      "sayA": "يُمْكِنُ"
+     },
+     {
+      "t": "mcq",
+      "q": "«yozuvli taxta, ko‘rsatkich» arabchada qaysi?",
+      "opts": [
+       "صُورَةٌ",
+       "لَافِتَةٌ",
+       "فَطُورٌ",
+       "يَسَارٌ"
+      ],
+      "a": "لَافِتَةٌ",
+      "why": "عَلَى البَابِ لَافِتَةٌ — Eshikda yozuvli taxta bor.",
+      "sayA": "لَافِتَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "ضَجِيجٌ — ma’nosi?",
+      "opts": [
+       "shovqin",
+       "daryo",
+       "tuya",
+       "dori"
+      ],
+      "a": "shovqin",
+      "why": "ضَجِيجٌ (ḍajījun) — shovqin.",
+      "say": "ضَجِيجٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "كَنَسَ — ma’nosi?",
+      "opts": [
+       "tong, ertalab",
+       "aziz, sevimli",
+       "kutubxona; kitob do‘koni",
+       "supurdi — supuradi"
+      ],
+      "a": "supurdi — supuradi",
+      "why": "كَنَسَ (kanasa) — supurdi — supuradi.",
+      "say": "كَنَسَ"
+     },
+     {
+      "t": "mcq",
+      "q": "كَرَّرَ — ma’nosi?",
+      "opts": [
+       "ota",
+       "momaqaldiroq",
+       "ko‘chirib yozdi — ko‘chirib yozadi",
+       "takrorladi — takrorlaydi"
+      ],
+      "a": "takrorladi — takrorlaydi",
+      "why": "كَرَّرَ (karrara) — takrorladi — takrorlaydi.",
+      "say": "كَرَّرَ"
+     },
+     {
+      "t": "mcq",
+      "q": "أَشْعَلَ — o‘qilishi?",
+      "opts": [
+       "sabaqa",
+       "māʼun",
+       "ashʻala",
+       "ʻaṭshānu"
+      ],
+      "a": "ashʻala",
+      "why": "أَشْعَلَ = ashʻala.",
+      "sayA": "أَشْعَلَ"
+     },
+     {
+      "t": "mcq",
+      "q": "أَشْعَلَ — ma’nosi?",
+      "opts": [
+       "oxir, tugash joyi",
+       "ota (rasmiy)",
+       "yoqdi (chiroq, olov)",
+       "yelka"
+      ],
+      "a": "yoqdi (chiroq, olov)",
+      "why": "أَشْعَلَ (ashʻala) — yoqdi (chiroq, olov).",
+      "say": "أَشْعَلَ"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "دَخَلَ المُعَلِّمُ الصَّفَّ وَقَالَ: «صَبَاحُ الخَيْرِ. اِجْلِسُوا مِنْ فَضْلِكُمْ».\nثُمَّ قَالَ: «اليَوْمَ امْتِحَانٌ. أَغْلِقُوا الكُتُبَ، وَخُذُوا أَقْلَامَكُمْ».\n«اُكْتُبُوا أَسْمَاءَكُمْ فِي أَعْلَى الصَّفْحَةِ».\n«لَا تَتَكَلَّمُوا، وَلَا تَنْظُرُوا إِلَى أَوْرَاقِ زُمَلَائِكُمْ».\nقَالَتْ سَلْمَى: «لَوْ سَمَحْتَ يَا أُسْتَاذُ، هَلْ يُمْكِنُ أَنْ أَشْرَبَ المَاءَ؟»\nقَالَ المُعَلِّمُ: «طَبْعًا، اِشْرَبِي، وَلَكِنْ لَا تَتَأَخَّرِي».\nوَفِي آخِرِ الدَّرْسِ قَالَ: «ضَعُوا الأَوْرَاقَ عَلَى الطَّاوِلَةِ، وَاخْرُجُوا بِهُدُوءٍ».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "O‘qituvchi kitoblar haqida nima dedi?",
+      "opts": [
+       "kitoblarni o‘qinglar",
+       "kitoblarni ochinglar",
+       "kitoblarni uyga olinglar",
+       "kitoblarni yopinglar"
+      ],
+      "a": "kitoblarni yopinglar",
+      "why": "أَغْلِقُوا الكُتُبَ.",
+      "sayA": "أَغْلِقُوا الكُتُبَ"
+     },
+     {
+      "t": "mcq",
+      "q": "Salmo nima so‘radi?",
+      "opts": [
+       "qalam olish mumkinmi",
+       "gapirish mumkinmi",
+       "suv ichish mumkinmi",
+       "tashqariga chiqish mumkinmi"
+      ],
+      "a": "suv ichish mumkinmi",
+      "why": "هَلْ يُمْكِنُ أَنْ أَشْرَبَ المَاءَ؟",
+      "sayA": "هَلْ يُمْكِنُ أَنْ أَشْرَبَ المَاءَ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Imtihonda nima mumkin emas?",
+      "opts": [
+       "gapirish va boshqalar varag‘iga qarash",
+       "qalam olish",
+       "suv ichish",
+       "ism yozish"
+      ],
+      "a": "gapirish va boshqalar varag‘iga qarash",
+      "why": "لَا تَتَكَلَّمُوا، وَلَا تَنْظُرُوا.",
+      "sayA": "لَا تَتَكَلَّمُوا، وَلَا تَنْظُرُوا"
+     },
+     {
+      "t": "mcq",
+      "q": "Dars oxirida nima dedi?",
+      "opts": [
+       "o‘tiringlar",
+       "varaqlarni uyga olinglar",
+       "varaqlarni stolga qo‘yib, jimgina chiqinglar",
+       "yana yozinglar"
+      ],
+      "a": "varaqlarni stolga qo‘yib, jimgina chiqinglar",
+      "why": "ضَعُوا الأَوْرَاقَ … وَاخْرُجُوا بِهُدُوءٍ.",
+      "sayA": "ضَعُوا الأَوْرَاقَ"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Haftalik tinglash",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male"
+    },
+    "script": "A: اِفْتَحِي الشُّبَّاكَ مِنْ فَضْلِكِ يَا مَرْيَمُ\nB: حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟\nA: لَا، لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ\nB: مَاذَا أَفْعَلُ بَعْدَ ذَلِكَ؟\nA: نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ\nB: حَسَنًا يَا أُمِّي",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "حَسَنًا يَا أُمِّي",
+       "اِفْتَحِي الشُّبَّاكَ مِنْ فَضْلِكِ يَا مَرْيَمُ",
+       "حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟",
+       "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ"
+      ],
+      "a": "اِفْتَحِي الشُّبَّاكَ مِنْ فَضْلِكِ يَا مَرْيَمُ",
+      "why": "اِفْتَحِي الشُّبَّاكَ مِنْ فَضْلِكِ يَا مَرْيَمُ = iftaḥī ash-shubbāka min faḍliki yā maryamu.",
+      "say": "اِفْتَحِي الشُّبَّاكَ مِنْ فَضْلِكِ يَا مَرْيَمُ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ",
+       "حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟",
+       "مَاذَا أَفْعَلُ بَعْدَ ذَلِكَ؟",
+       "لَا، لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ"
+      ],
+      "a": "حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟",
+      "why": "حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟ = ḥasanan hal uṭfiʼu al-miṣbāḥa ayḍan.",
+      "say": "حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟",
+       "مَاذَا أَفْعَلُ بَعْدَ ذَلِكَ؟",
+       "لَا، لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ",
+       "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ"
+      ],
+      "a": "لَا، لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ",
+      "why": "لَا، لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ = lā lā tuṭfiʼīhi al-gʻurfatu muẓlimatun.",
+      "say": "لَا، لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "مَاذَا أَفْعَلُ بَعْدَ ذَلِكَ؟",
+       "حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟",
+       "اِفْتَحِي الشُّبَّاكَ مِنْ فَضْلِكِ يَا مَرْيَمُ",
+       "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ"
+      ],
+      "a": "مَاذَا أَفْعَلُ بَعْدَ ذَلِكَ؟",
+      "why": "مَاذَا أَفْعَلُ بَعْدَ ذَلِكَ؟ = mādhā afʻalu baʻda dhalika.",
+      "say": "مَاذَا أَفْعَلُ بَعْدَ ذَلِكَ؟"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟",
+       "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ",
+       "حَسَنًا يَا أُمِّي",
+       "لَا، لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ"
+      ],
+      "a": "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ",
+      "why": "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ = naẓẓifī aṭ-ṭāwilata waḍaʻī al-kutuba fī al-xizānati.",
+      "say": "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "حَسَنًا يَا أُمِّي",
+       "حَسَنًا. هَلْ أُطْفِئُ المِصْبَاحَ أَيْضًا؟",
+       "مَاذَا أَفْعَلُ بَعْدَ ذَلِكَ؟",
+       "لَا، لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ"
+      ],
+      "a": "حَسَنًا يَا أُمِّي",
+      "why": "حَسَنًا يَا أُمِّي = ḥasanan yā ummī.",
+      "say": "حَسَنًا يَا أُمِّي"
+     },
+     {
+      "t": "mcq",
+      "q": "Ona nima so‘radi?",
+      "opts": [
+       "eshikni yopishni",
+       "chiroqni o‘chirishni",
+       "stolni tozalashni",
+       "derazani ochishni"
+      ],
+      "a": "derazani ochishni",
+      "why": "اِفْتَحِي الشُّبَّاكَ.",
+      "say": "اِفْتَحِي الشُّبَّاكَ مِنْ فَضْلِكِ يَا مَرْيَمُ"
+     },
+     {
+      "t": "mcq",
+      "q": "Chiroqni o‘chirsinmi?",
+      "opts": [
+       "ha, o‘chirsin",
+       "bilmaydi",
+       "keyin o‘chirsin",
+       "yo‘q, xona qorong‘i"
+      ],
+      "a": "yo‘q, xona qorong‘i",
+      "why": "لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ.",
+      "say": "لَا، لَا تُطْفِئِيهِ، الغُرْفَةُ مُظْلِمَةٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Keyin nima qiladi?",
+      "opts": [
+       "uxlaydi",
+       "ovqat pishiradi",
+       "stolni tozalab, kitoblarni javonga qo‘yadi",
+       "kitob o‘qiydi"
+      ],
+      "a": "stolni tozalab, kitoblarni javonga qo‘yadi",
+      "why": "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ.",
+      "say": "نَظِّفِي الطَّاوِلَةَ، وَضَعِي الكُتُبَ فِي الخِزَانَةِ"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Kitoblarni yopinglar. Gaplashmanglar. Iltimos, (ayolga) kechikma.",
+    "task_uz": "Avval daftarga o‘ngdan chapga qo‘lda yozing, keyin telefonning arabcha klaviaturasida shu yerga kiriting. Harakat qo‘yish shart emas.",
+    "words": 7,
+    "min_words": 7,
+    "model": "أغلقوا الكتب لا تتكلموا من فضلك لا تتأخري",
+    "check": [
+     "Har bir harf to‘g‘ri shaklda ulanganmi?",
+     "Ulanmaydigan harflardan (ا د ذ ر ز و) keyin uzilish bormi?",
+     "Nuqtalar soni va joyi to‘g‘rimi?"
+    ]
+   }
+  ]
+ }
+]
