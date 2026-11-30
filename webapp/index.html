@@ -1481,7 +1481,9 @@ const uzD = s => { if (!s) return ""; const d = parse(s); return `${d.getDate()}
 /* arabcha bo'lak (bo'sh joy bilan birga) o'z yo'nalishida — o'zbekcha gap ichida ham tartib buzilmaydi */
 /* turk kursida turkcha namuna [[…]] ichida — bosilsa o‘qiladi */
 const arBdi = h => kTur() ? h.replace(/\[\[(.+?)\]\]/g, "<bdi>$1</bdi>") : kArab() ? h.replace(/[\u0600-\u06FF_][\u0600-\u06FF_ ،؛؟]*[\u0600-\u06FF_]|[\u0600-\u06FF]/g, m => /[\u0600-\u06FF]/.test(m) ? `<bdi dir="rtl">${m}</bdi>` : m) : h;
-const kmd = t => arBdi(esc(t)).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[\s(«“])\*([^*\n]+?)\*(?=[\s.,!?:;)»”]|$)/gm, "$1<i>$2</i>").replace(/^#{1,3}\s+(.+)$/gm, "<b>$1</b>").replace(/`(.+?)`/g, "<code>$1</code>").replace(/\n/g, "<br>");
+/* SI ba'zan jadval va <br> yozadi — jadval qatorlari «• a — b» ko'rinishida chiqadi */
+const kTbl = t => String(t ?? "").replace(/<br\s*\/?>/gi, " ").replace(/^[ \t]*\|[\s:|-]+\|[ \t]*(?:\n|$)/gm, "").replace(/^[ \t]*\|(.+)\|[ \t]*$/gm, (m, r) => "• " + r.split("|").map(x => x.trim()).filter(Boolean).join(" — ")).replace(/^-{3,}[ \t]*$/gm, "");
+const kmd = t => arBdi(esc(kTbl(t))).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[\s(«“])\*([^*\n]+?)\*(?=[\s.,!?:;)»”]|$)/gm, "$1<i>$2</i>").replace(/^#{1,3}\s+(.+)$/gm, "<b>$1</b>").replace(/`(.+?)`/g, "<code>$1</code>").replace(/\n/g, "<br>");
 const bandTxt = b => b == null ? "—" : Number(b).toFixed(1);
 
 /* ================= 🎓 Kurs: Bugungi dars paneli · Mock natijalari · So'z dueli · Ustoz suhbati ================= */

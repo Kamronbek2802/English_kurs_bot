@@ -53,12 +53,12 @@ def setup():
         "anthropic": dict(name="Claude", key=_env("ANTHROPIC_API_KEY"), base=_env("AI_BASE_ANTHROPIC", "https://api.anthropic.com/v1"),
                           models=[_env("KURS_MODEL") or _env("COACH_MODEL") or "claude-sonnet-5-5"], free=False, shared=False),
         "groq": dict(name="Groq", key=_env("GROQ_API_KEY"), base=_env("AI_BASE_GROQ", "https://api.groq.com/openai/v1"),
-                     models=_models("groq", "openai/gpt-oss-120b,llama-3.3-70b-versatile,openai/gpt-oss-20b"), free=True, shared=False),
+                     models=_models("groq", "openai/gpt-oss-120b,qwen/qwen3.8-27b"), free=True, shared=False),
         "cloudflare": dict(name="Cloudflare", key=_env("CLOUDFLARE_API_TOKEN") if acc else "",
                            base=_env("AI_BASE_CLOUDFLARE", f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/v1"),
                            models=_models("cloudflare", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"), free=True, shared=True),
         "openrouter": dict(name="OpenRouter", key=_env("OPENROUTER_API_KEY"), base=_env("AI_BASE_OPENROUTER", "https://openrouter.ai/api/v1"),
-                           models=_models("openrouter", "openrouter/free"), free=True, shared=True),
+                           models=_models("openrouter", "baidu/ernie-5.5-flash-preview:free,nvidia/nemotron-3-ultra-550b-a55b:free,google/gemma-4-31b-it:free,openrouter/free"), free=True, shared=True),
         "gemini": dict(name="Gemini", key=_env("GEMINI_API_KEY"), base=_env("AI_BASE_GEMINI", "https://generativelanguage.googleapis.com/v1beta"),
                        models=_models("gemini", _env("GEMINI_MODEL") or "gemini-3.5-flash,gemini-2.5-flash"), free=True, shared=False),
     }
@@ -194,7 +194,7 @@ async def complete(system, messages, max_tokens=1500, check=None):
                 continue
             url, h, b = _request(pid, model, system, messages, max_tokens, False)
             try:
-                async with s.post(url, headers=h, json=b, timeout=aiohttp.ClientTimeout(total=min(left, 90 if pid == "anthropic" else 45))) as r:
+                async with s.post(url, headers=h, json=b, timeout=aiohttp.ClientTimeout(total=min(left, 90 if pid == "anthropic" else 60))) as r:
                     raw = await r.text()
                     if r.status != 200:
                         _fail(pid, model, r.status, r.headers, raw)

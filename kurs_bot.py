@@ -2183,8 +2183,16 @@ async def ai_run(coro):
         await ai_save()
 
 
+# Tekin modellar uchun: ilova jadval va HTML chizmaydi, izohlar o'zbekcha bo'lsin
+FREE_CHAT = ("\n\nFormat: jadval (| belgisi) va HTML teglari (<br> va boshqalar) ISHLATMANG — oddiy qisqa qatorlar va **qalin** yozuv. "
+             "Faqat to‘g‘ri, sodda o‘zbekcha gaplar; ishonchingiz komil bo‘lmagan o‘zbekcha so‘zni ishlatmang. Mashq bersangiz, javoblarini yozmang.")
+FREE_CHECK = '\nIMPORTANT: every "why", "good" and "next" value MUST be written in Uzbek (Latin script), never in English. Do not be harsher or softer than a real examiner.'
+
+
 async def claude_call(system: str, messages: list, max_tokens=1500, check=None) -> tuple:
     """(matn, token) — qaysi xizmat javob berishini ai_xizmat tanlaydi."""
+    if check and AI.has_free():
+        system += FREE_CHECK
     return await ai_run(AI.complete(system, messages, max_tokens, check))
 
 
@@ -2456,6 +2464,8 @@ async def ask_prepare(uid, key, c, enr, q, lg=None):
                                  exam=enr["exam"], day=s["cur"], title=L.get("title", ""),
                                  stats=json.dumps({"aniqlik_%": st["acc"], "savol_turlari_%": {k: v["pct"] for k, v in st["qtypes"].items()},
                                                    "haftalik_testlar": st["tests"][-3:], "writing_band": st["writing_band"]}, ensure_ascii=False))
+    if AI.has_free():
+        sysm += FREE_CHAT
     if lg:                          # 📚 qo'shimcha darsliklar bo'yicha tahlil so'raldi
         sysm += ("\n\nO‘quvchi QO‘SHIMCHA DARSLIKLARDAGI natijalarini tahlil qilishni so‘radi. Ma’lumotlar (foiz — har mashqdagi eng yaxshi natija):\n"
                  + await lg_ai_report(uid, lg)
