@@ -18,7 +18,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 SRC, OUT = Path(sys.argv[1]), Path(__file__).parent.parent.parent / "kurs" / "arab365" / "audio"
 SR, GAP = 22050, 0.25
 # harakatsiz yozuvi boshqacha ham o'qiladigan so'zlar: yozuv faqat nomi harakatli bo'lsa olinadi
-AMBIG = set("عالم ذهب درس رجل سكر جد ولد دار قلب حبل خاتم مدرسة نعم كتاب أب أم كلب ملك علم كتب جمل حجر قمر شجر عنب ورقة ظل سهل".split())
+AMBIG = set("عالم ذهب درس رجل سكر جد ولد دار قلب حبل خاتم مدرسة نعم كتاب أب أم كلب ملك علم كتب جمل حجر قمر شجر عنب ورقة ظل سهل من بطل".split())
 REJECT = set("ضيف صديق غرفة ساعة طريق ذهب مدرسة فراشة".split())          # paketga yig'ilgach qayta tekshiruvda tanilmagan yoki odam eshitib rad etgan so'zlar
 D = re.compile("[ً-ْٰـ]")
 cand = json.loads((SRC / "cand.json").read_text(encoding="utf-8"))
