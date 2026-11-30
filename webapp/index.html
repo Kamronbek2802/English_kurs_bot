@@ -5022,7 +5022,7 @@ function openSettings(){
     <span class="lbl">⏱ Ilovada o‘tgan vaqt</span><div class="card" style="margin:0;padding:6px 12px" id="xTime"><p class="note">Yuklanmoqda…</p></div>
     <span class="lbl">👁 Ko‘rinadigan qismlar</span>
     ${HIDEABLE.map(([k, t, sub]) => `<div class="setrow" style="margin-top:6px"><div><b>${t}</b><small>${sub}</small></div><label class="sw"><input type="checkbox" data-hide="${k}" ${isHidden(k) ? "" : "checked"} aria-label="${t}"><span></span></label></div>`).join("")}
-    <button class="btn ghost" id="xNav" style="width:100%;margin-top:10px">🧭 Pastki menyuni sozlash</button>
+    <button class="btn ghost" id="xNav" style="width:100%;margin-top:10px">🧭 ${WIDE.mode ? "Chap" : "Pastki"} menyuni sozlash</button>
     ${TGV8 ? `<div class="setrow"><div><b>📲 Telefon ekraniga belgi</b><small id="hsS">Ilova bosh ekranda alohida ikonka bo‘lib turadi</small></div><button class="btn ghost sm" id="xHome">Qo‘shish</button></div>
       ${MOBILE ? `<div class="setrow"><div><b>⛶ To‘liq ekran</b><small>Telegram paneli yashirinadi, ilova butun ekranni egallaydi</small></div><label class="sw"><input type="checkbox" id="xFs" ${fsWanted() ? "checked" : ""}><span></span></label></div>` : ""}` : ""}
     <span class="lbl">🎨 Dizayn</span>${skinPickHtml()}
@@ -5453,7 +5453,7 @@ function openNavEdit(){
   let L = (Array.isArray(S.nav) ? S.nav.filter(c => by[c.key]) : []).map(c => ({ ...c }));
   base.forEach(t => { if (!L.some(c => c.key === t[0])) L.push({ key:t[0], hidden:false, label:"", icon:"" }); });
   const ICONS = ["📅","🗓","✅","🕌","📿","🤲","📚","📖","💰","💳","🧾","🏡","👨‍👩‍👧","❤️","💼","🗂","📊","🏅","⭐","🌿"];
-  const el = sheet(`<h3>🧭 Pastki menyu<button data-close aria-label="Yopish">✕</button></h3>
+  const el = sheet(`<h3>🧭 ${WIDE.mode ? "Chap" : "Pastki"} menyu<button data-close aria-label="Yopish">✕</button></h3>
     <p class="note" style="margin:0 0 8px">Tartibini ↑ ↓ bilan o‘zgartiring, keraksizini yashiring, xohlasangiz nomi va belgisini o‘zgartiring. Bu faqat sizning menyungiz — sherigingiznikiga ta’sir qilmaydi.</p>
     <div class="navprev" id="nP"></div>
     <div id="nL"></div>
