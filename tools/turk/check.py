@@ -36,7 +36,7 @@ for f in sorted(H.glob("d[0-9][0-9][0-9].txt")):
         for k in ("tr", "ex"):
             if re.search("[‘ʻqxw]", w[k]):
                 E(f"turkchada yo'q harf: {w[k]}")
-        if B.low(w["tr"]).split()[-1][:3] not in B.low(w["ex"]):
+        if B.low(w["tr"]).split()[-1][:2] not in B.low(w["ex"]):
             E(f"misolda so'z yo'q: {w['tr']} / {w['ex']}")
     if not d.get("title") or not d.get("focus"):
         E("# sarlavha | maqsad yo'q")

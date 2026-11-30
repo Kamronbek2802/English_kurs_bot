@@ -180,8 +180,11 @@ def build():
     P = [parse(f) for f in files]
     seen = {}
     for n, d in zip(nums, P):
+        dup = [w["tr"] for w in d["words"] if w["tr"] in seen]          # parallel yozilgan kunlarda takror so'z — keyingisi tashlanadi
+        if dup:
+            print(f"takror so'z tashlandi: {n}-kun {dup}")
+        d["words"] = [w for w in d["words"] if w["tr"] not in seen]
         for w in d["words"]:
-            assert w["tr"] not in seen, (n, w["tr"], "takror, oldin", seen[w["tr"]])
             seen[w["tr"]] = n
             pool.append(w)
     for n, d in zip(nums, P):

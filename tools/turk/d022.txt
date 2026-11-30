@@ -1,0 +1,56 @@
+# var / yok — bor / yo‘q | Nima bor, nima yo‘qligini aytasiz va so‘raysiz.
+@explain
+**var** — bor, **yok** — yo‘q. Ikkalasi gap oxirida turadi.
+
+[[Su var.]] — Suv bor. [[Ekmek yok.]] — Non yo‘q.
+[[Üç elma var.]] — Uchta olma bor.
+
+**Savol:** [[Su var mı?]] — Suv bormi? [[Ekmek yok mu?]] — Non yo‘qmi?
+Javob: [[Evet, var.]] [[Hayır, yok.]]
+
+**değil va yok — chalkashtirmang:**
+[[Bu su değil.]] — Bu suv **emas** (nima ekani haqida).
+[[Su yok.]] — Suv **yo‘q** (bor-yo‘qligi haqida).
+
+[[hayır]], [[yok]], [[değil]] — uchtasi o‘zbekchada «yo‘q / emas»:
+Savolga javob — [[hayır]]; mavjud emas — [[yok]]; …emas — [[değil]].
+
+**Nechta bor?** [[Kaç elma var?]] — [[Hiç yok.]] (Umuman yo‘q.)
+[[biraz]] — biroz: [[Biraz süt var.]]
+@q «Sut yo‘q»: | Süt yok. | Süt değil. | Süt hayır. | Yok süt değil. = Mavjud emas — [[yok]]: [[Süt yok.]]
+@q «Bu sut emas»: | Bu süt değil. | Bu süt yok. | Bu süt hayır. | Bu yok süt. = …emas — [[değil]]: [[Bu süt değil.]]
+@q [[Ekmek var ___?]] | mı | mi | mu | mü = a → mı: [[Ekmek var mı?]]
+@q [[Su yok ___?]] | mu | mı | mi | mü = o → mu: [[Su yok mu?]]
+@q [[Hiç yok.]] — ma’nosi? | Umuman yo‘q. | Biroz bor. | Ko‘p bor. | Yo‘q emas. = [[hiç]] — umuman, hech.
+@q [[Çay var mı? ___, yok.]] | Hayır | Evet | Değil | Var = [[Hayır, yok.]]
+@g «Biroz suv bor»: Biraz su ___. | var = [[Biraz su var.]]
+@g «Yo‘q» (mavjud emas) — turkcha: ___ | yok = [[yok]]
+@w var | bor | Çay var mı? | Choy bormi? | ✔️
+@w yok | yo‘q (mavjud emas) | Şeker yok. | Shakar yo‘q | ✖️
+@w biraz | biroz | Biraz ekmek var. | Biroz non bor | 🤏
+@w hiç | umuman, hech | Hiç elma yok. | Umuman olma yo‘q | 🈚
+@w peynir | pishloq | Peynir var mı? | Pishloq bormi? | 🧀
+@w yumurta | tuxum | Altı yumurta var. | Oltita tuxum bor | 🥚
+@w tuz | tuz | Tuz yok mu? | Tuz yo‘qmi? | 🧂
+@read — Anne, süt var mı?
+— Evet, biraz süt var.
+— Yumurta kaç tane?
+— Dört yumurta var.
+— Peynir de var mı?
+— Hayır, peynir yok. Ama ekmek var.
+— Tuz?
+— Tuz hiç yok!
+@rq Nechta tuxum bor? | 4 | 6 | 3 | umuman yo‘q = [[Dört yumurta var.]]
+@rq Nima yo‘q? | pishloq va tuz | sut va non | tuxum va tuz | non va pishloq = [[Hayır, peynir yok.]] [[Tuz hiç yok!]]
+@rq Sut qancha? | biroz | ko‘p | yo‘q | aytilmagan = [[Evet, biraz süt var.]]
+@listen Oshxonada
+A: Şeker var mı?
+B: Hayır, şeker yok.
+A: Çay yok mu?
+B: Çay var ama kahve yok.
+A: Kaç yumurta var?
+B: On yumurta var.
+@lq [2] Shakar bormi? | yo‘q | bor | biroz bor | ko‘p = [[Hayır, şeker yok.]]
+@lq [4] Nima bor? | choy | qahva | ikkalasi | hech biri = [[Çay var ama kahve yok.]]
+@lq [6] Nechta tuxum bor? | 10 | 6 | 8 | 4 = [[On yumurta var.]]
+@write Yozing: Biroz sut bor. Non yo‘q. Nechta tuxum bor? Oltita tuxum bor. Bu tuz emas, shakar. | Biraz süt var. Ekmek yok. Kaç yumurta var? Altı yumurta var. Bu tuz değil, şeker. | 13
