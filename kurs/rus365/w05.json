@@ -1,0 +1,4794 @@
+[
+ {
+  "day": 29,
+  "title": "Где? В магазине — predlojniy kelishik, в + -е",
+  "focus": "Kim yoki nima qayerning ichida ekanini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Где? В магазине — predlojniy kelishik, в + -е",
+    "min": 12,
+    "explain": "O‘zbekcha **-da** (maktabda, shaharda) ruschada ikki qismdan tuziladi: oldida predlog, oxirida qo‘shimcha.\nBu — **predlojniy kelishik**. Savoli: [[Где?]] — Qayerda?\n\n**в** — ichida. Ot oxiri **-е** bo‘ladi:\nundosh bilan tugagan ot: oxiriga **-е** qo‘shiladi: [[парк]] → [[в парке]] — parkda\n**-а** bilan tugagan: **а** o‘rniga **-е**: [[аптека]] → [[в аптеке]] — dorixonada\n**-я** bilan tugagan: **я** o‘rniga **-е**: [[кухня]] → [[в кухне]] — oshxonada\n**-о** bilan tugagan: **о** o‘rniga **-е**: [[село]] → [[в селе]] — qishloqda\n\n[[город]] → [[в городе]] — shaharda\n[[театр]] → [[в театре]] — teatrda\n[[школа]] → [[в школе]] — maktabda\n[[больница]] → [[в больнице]] — kasalxonada\n[[ресторан]] → [[в ресторане]] — restoranda\n[[музей]] → [[в музее]] — muzeyda (**й** o‘rniga **-е**)\n\n**Gap qolipi:** kim/nima + в + joy. «Bor, turibdi» fe’li shart emas:\n[[Анна в театре.]] — Anna teatrda.\n[[Где Иван? Он в парке.]] — Ivan qayerda? U parkda.\n[[Мы в школе, а мама в аптеке.]] — Biz maktabdamiz, onam esa dorixonada.\n\nO‘zbekchada «parkda**man**, parkda**san**» deymiz, ruschada shaxsni olmosh bildiradi: [[Я в парке.]] [[Ты в парке.]]\nTalaffuz: **в** keyingi so‘zga qo‘shib o‘qiladi; jarangsiz undosh oldida «f»: [[в парке]] (fpArke).\n⚠️ [[банк]] — bank, [[банка]] — shisha idish: [[в банке]] ikkalasini ham bildiradi. Uyda demoqchi bo‘lsak, [[дома]] deymiz.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мама в аптек___.]] (dorixonada)",
+      "opts": [
+       "у",
+       "е",
+       "а",
+       "и"
+      ],
+      "a": "е",
+      "why": "[[аптека]] so‘zida а o‘rniga е keladi: [[Мама в аптеке.]]",
+      "sayA": "Мама в аптеке."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мой брат в парк___.]] (parkda)",
+      "opts": [
+       "е",
+       "о",
+       "ы",
+       "а"
+      ],
+      "a": "е",
+      "why": "Undoshdan keyin е qo‘shiladi: [[Мой брат в парке.]]",
+      "sayA": "Мой брат в парке."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ular teatrda»:",
+      "opts": [
+       "Они в театре.",
+       "Они театре.",
+       "Они в театры.",
+       "Они в театр."
+      ],
+      "a": "Они в театре.",
+      "why": "Predlog ham, qo‘shimcha ham kerak: [[Они в театре.]]",
+      "sayA": "Они в театре."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Где Анна?]] — ma’nosi?",
+      "opts": [
+       "Anna qayerda?",
+       "Bu Annami?",
+       "Anna kim?",
+       "Annada nima bor?"
+      ],
+      "a": "Anna qayerda?",
+      "why": "[[Где]] — qayerda.",
+      "say": "Где Анна?"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi javob [[Где ты?]] savoliga to‘g‘ri?",
+      "opts": [
+       "Я в город.",
+       "Я в городе.",
+       "Я город.",
+       "Я в города."
+      ],
+      "a": "Я в городе.",
+      "why": "[[Я в городе.]] — Men shahardaman.",
+      "say": "Где ты?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы в музее.]] — ma’nosi?",
+      "opts": [
+       "Bu bizning muzey.",
+       "Biz muzeydamiz.",
+       "Siz muzeydasizmi?",
+       "Ular muzeyda."
+      ],
+      "a": "Biz muzeydamiz.",
+      "why": "[[Мы]] — biz, [[в музее]] — muzeyda.",
+      "say": "Мы в музее."
+     },
+     {
+      "t": "gap",
+      "q": "«Men maktabdaman» (школа): Я в ___.",
+      "a": "школе",
+      "why": "[[Я в школе.]]",
+      "sayA": "Я в школе."
+     },
+     {
+      "t": "gap",
+      "q": "«Shifokor kasalxonada» (больница): Врач в ___.",
+      "a": "больнице",
+      "why": "[[Врач в больнице.]]",
+      "sayA": "Врач в больнице."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "город",
+      "pos": "",
+      "uz": "shahar",
+      "ex": "Мой брат сейчас в городе. — Akam hozir shaharda",
+      "pic": "🏙️"
+     },
+     {
+      "w": "аптека",
+      "pos": "",
+      "uz": "dorixona",
+      "ex": "Где мама? Она в аптеке. — Onam qayerda? U dorixonada",
+      "pic": "💊"
+     },
+     {
+      "w": "больница",
+      "pos": "",
+      "uz": "kasalxona",
+      "ex": "Мой дядя в больнице. — Tog‘am kasalxonada",
+      "pic": "🏥"
+     },
+     {
+      "w": "отель",
+      "pos": "",
+      "uz": "mehmonxona, otel",
+      "ex": "Наши гости в отеле. — Mehmonlarimiz mehmonxonada",
+      "pic": "🏨"
+     },
+     {
+      "w": "ресторан",
+      "pos": "",
+      "uz": "restoran",
+      "ex": "Наши друзья в ресторане. — Do‘stlarimiz restoranda",
+      "pic": "🍽️"
+     },
+     {
+      "w": "библиотека",
+      "pos": "",
+      "uz": "kutubxona",
+      "ex": "Студенты в библиотеке. — Talabalar kutubxonada",
+      "pic": "📚"
+     },
+     {
+      "w": "магазин",
+      "pos": "",
+      "uz": "do‘kon",
+      "ex": "Мама сейчас в магазине. — Onam hozir do‘konda",
+      "pic": "🛒"
+     },
+     {
+      "w": "банк",
+      "pos": "",
+      "uz": "bank",
+      "ex": "Твой папа в банке? — Otang bankdami?",
+      "pic": "🏦"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«restoran» ruschada qaysi?",
+      "opts": [
+       "ресторан",
+       "это",
+       "сумка",
+       "тесть"
+      ],
+      "a": "ресторан",
+      "why": "[[Наши друзья в ресторане.]] — Do‘stlarimiz restoranda.",
+      "sayA": "ресторан"
+     },
+     {
+      "t": "mcq",
+      "q": "[[город]] — ma’nosi?",
+      "opts": [
+       "er-xotin",
+       "yoki",
+       "shahar",
+       "jiyan (o‘g‘il)"
+      ],
+      "a": "shahar",
+      "why": "[[Мой брат сейчас в городе.]] — Akam hozir shaharda.",
+      "say": "город"
+     },
+     {
+      "t": "mcq",
+      "q": "«do‘kon» ruschada qaysi?",
+      "opts": [
+       "цирк",
+       "магазин",
+       "до свидания",
+       "ты"
+      ],
+      "a": "магазин",
+      "why": "[[Мама сейчас в магазине.]] — Onam hozir do‘konda.",
+      "sayA": "магазин"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "men",
+       "kutubxona",
+       "it",
+       "kalit"
+      ],
+      "a": "kutubxona",
+      "why": "[[библиотека]] — kutubxona.",
+      "say": "библиотека"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ресторан]] — ma’nosi?",
+      "opts": [
+       "xotin",
+       "ishlar qalay",
+       "restoran",
+       "mashina, avtomobil"
+      ],
+      "a": "restoran",
+      "why": "[[Наши друзья в ресторане.]] — Do‘stlarimiz restoranda.",
+      "say": "ресторан"
+     },
+     {
+      "t": "mcq",
+      "q": "[[больница]] — ma’nosi?",
+      "opts": [
+       "kasalxona",
+       "muzey",
+       "lolaqizg‘aldoq",
+       "divan"
+      ],
+      "a": "kasalxona",
+      "why": "[[Мой дядя в больнице.]] — Tog‘am kasalxonada.",
+      "say": "больница"
+     },
+     {
+      "t": "mcq",
+      "q": "«kasalxona» ruschada qaysi?",
+      "opts": [
+       "внучка",
+       "бабушка",
+       "плохо",
+       "больница"
+      ],
+      "a": "больница",
+      "why": "[[Мой дядя в больнице.]] — Tog‘am kasalxonada.",
+      "sayA": "больница"
+     },
+     {
+      "t": "mcq",
+      "q": "[[аптека]] — ma’nosi?",
+      "opts": [
+       "dorixona",
+       "savol",
+       "bu",
+       "salom (do‘stona)"
+      ],
+      "a": "dorixona",
+      "why": "[[Где мама? Она в аптеке.]] — Onam qayerda? U dorixonada.",
+      "say": "аптека"
+     },
+     {
+      "t": "mcq",
+      "q": "«bank» ruschada qaysi?",
+      "opts": [
+       "учитель",
+       "девушка",
+       "друг",
+       "банк"
+      ],
+      "a": "банк",
+      "why": "[[Твой папа в банке?]] — Otang bankdami?.",
+      "sayA": "банк"
+     },
+     {
+      "t": "mcq",
+      "q": "[[магазин]] — ma’nosi?",
+      "opts": [
+       "restoran",
+       "jurnal",
+       "stol",
+       "do‘kon"
+      ],
+      "a": "do‘kon",
+      "why": "[[Мама сейчас в магазине.]] — Onam hozir do‘konda.",
+      "say": "магазин"
+     },
+     {
+      "t": "mcq",
+      "q": "«shahar» ruschada qaysi?",
+      "opts": [
+       "город",
+       "тоже",
+       "здравствуйте",
+       "гость"
+      ],
+      "a": "город",
+      "why": "[[Мой брат сейчас в городе.]] — Akam hozir shaharda.",
+      "sayA": "город"
+     },
+     {
+      "t": "mcq",
+      "q": "«mehmonxona, otel» ruschada qaysi?",
+      "opts": [
+       "не",
+       "отель",
+       "внук",
+       "ворона"
+      ],
+      "a": "отель",
+      "why": "[[Наши гости в отеле.]] — Mehmonlarimiz mehmonxonada.",
+      "sayA": "отель"
+     },
+     {
+      "t": "mcq",
+      "q": "«dorixona» ruschada qaysi?",
+      "opts": [
+       "аптека",
+       "фамилия",
+       "пока",
+       "коллега"
+      ],
+      "a": "аптека",
+      "why": "[[Где мама? Она в аптеке.]] — Onam qayerda? U dorixonada.",
+      "sayA": "аптека"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dugona",
+       "dorixona",
+       "vaqt",
+       "qalam (oddiy)"
+      ],
+      "a": "dorixona",
+      "why": "[[аптека]] — dorixona.",
+      "say": "аптека"
+     },
+     {
+      "t": "mcq",
+      "q": "«kutubxona» ruschada qaysi?",
+      "opts": [
+       "библиотека",
+       "жизнь",
+       "трактор",
+       "кровать"
+      ],
+      "a": "библиотека",
+      "why": "[[Студенты в библиотеке.]] — Talabalar kutubxonada.",
+      "sayA": "библиотека"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tushunarli, ravshan",
+       "shahar",
+       "iltimos; arzimaydi",
+       "shunday, shunaqa"
+      ],
+      "a": "shahar",
+      "why": "[[город]] — shahar.",
+      "say": "город"
+     },
+     {
+      "t": "mcq",
+      "q": "[[банк]] — ma’nosi?",
+      "opts": [
+       "tulki",
+       "bank",
+       "finjon",
+       "o‘rdak"
+      ],
+      "a": "bank",
+      "why": "[[Твой папа в банке?]] — Otang bankdami?.",
+      "say": "банк"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "velosiped",
+       "ham",
+       "bobo, buva",
+       "bank"
+      ],
+      "a": "bank",
+      "why": "[[банк]] — bank.",
+      "say": "банк"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отель]] — ma’nosi?",
+      "opts": [
+       "mehmonxona, otel",
+       "tulki",
+       "lampa, chiroq",
+       "kvartira, xonadon"
+      ],
+      "a": "mehmonxona, otel",
+      "why": "[[Наши гости в отеле.]] — Mehmonlarimiz mehmonxonada.",
+      "say": "отель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[библиотека]] — ma’nosi?",
+      "opts": [
+       "kelin",
+       "stul",
+       "kutubxona",
+       "dorixona"
+      ],
+      "a": "kutubxona",
+      "why": "[[Студенты в библиотеке.]] — Talabalar kutubxonada.",
+      "say": "библиотека"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Это наш город. Сегодня мы не дома.\nМой папа в банке, а мама в аптеке.\nМоя сестра в библиотеке. Там книги и журналы.\nБрат Тимур в театре. Он актёр!\nДедушка и бабушка в ресторане. Там музыка.\nА где я? Я в музее. Тут картины.\nА где наш кот? Он не в музее и не в театре.\nНаш кот дома. Он спит!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Opasi qayerda?",
+      "opts": [
+       "kutubxonada",
+       "muzeyda",
+       "dorixonada",
+       "bankda"
+      ],
+      "a": "kutubxonada",
+      "why": "[[Моя сестра в библиотеке.]]",
+      "sayA": "Моя сестра в библиотеке."
+     },
+     {
+      "t": "mcq",
+      "q": "Timur kim?",
+      "opts": [
+       "rassom",
+       "shifokor",
+       "bankir",
+       "aktyor"
+      ],
+      "a": "aktyor",
+      "why": "[[Он актёр!]]",
+      "sayA": "Он актёр!"
+     },
+     {
+      "t": "mcq",
+      "q": "Uyda kim qoldi?",
+      "opts": [
+       "bobo va buvi",
+       "ona",
+       "mushuk",
+       "hech kim"
+      ],
+      "a": "mushuk",
+      "why": "[[Наш кот дома.]] ([[спит]] — uxlayapti.)",
+      "sayA": "Наш кот дома."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Где все?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Привет, Лола! Ты в школе?\nB: Нет, я в библиотеке. А ты где?\nA: Я в парке. А где Сардор?\nB: Сардор в театре.\nA: А Мадина?\nB: Она в ресторане. Там её мама.\nA: Понятно! Пока, Лола!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет, Лола! Ты в школе?",
+       "А Мадина?",
+       "Сардор в театре.",
+       "Я в парке. А где Сардор?"
+      ],
+      "a": "Привет, Лола! Ты в школе?",
+      "why": "[[Привет, Лола! Ты в школе?]]",
+      "say": "Привет, Лола! Ты в школе?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я в парке. А где Сардор?",
+       "Привет, Лола! Ты в школе?",
+       "Сардор в театре.",
+       "Нет, я в библиотеке. А ты где?"
+      ],
+      "a": "Нет, я в библиотеке. А ты где?",
+      "why": "[[Нет, я в библиотеке. А ты где?]]",
+      "say": "Нет, я в библиотеке. А ты где?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, я в библиотеке. А ты где?",
+       "А Мадина?",
+       "Сардор в театре.",
+       "Я в парке. А где Сардор?"
+      ],
+      "a": "Я в парке. А где Сардор?",
+      "why": "[[Я в парке. А где Сардор?]]",
+      "say": "Я в парке. А где Сардор?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, я в библиотеке. А ты где?",
+       "Я в парке. А где Сардор?",
+       "Сардор в театре.",
+       "Она в ресторане. Там её мама."
+      ],
+      "a": "Сардор в театре.",
+      "why": "[[Сардор в театре.]]",
+      "say": "Сардор в театре."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я в парке. А где Сардор?",
+       "А Мадина?",
+       "Понятно! Пока, Лола!",
+       "Привет, Лола! Ты в школе?"
+      ],
+      "a": "А Мадина?",
+      "why": "[[А Мадина?]]",
+      "say": "А Мадина?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет, Лола! Ты в школе?",
+       "Она в ресторане. Там её мама.",
+       "Я в парке. А где Сардор?",
+       "Понятно! Пока, Лола!"
+      ],
+      "a": "Она в ресторане. Там её мама.",
+      "why": "[[Она в ресторане. Там её мама.]]",
+      "say": "Она в ресторане. Там её мама."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Понятно! Пока, Лола!",
+       "Привет, Лола! Ты в школе?",
+       "А Мадина?",
+       "Я в парке. А где Сардор?"
+      ],
+      "a": "Понятно! Пока, Лола!",
+      "why": "[[Понятно! Пока, Лола!]]",
+      "say": "Понятно! Пока, Лола!"
+     },
+     {
+      "t": "mcq",
+      "q": "Lola qayerda?",
+      "opts": [
+       "teatrda",
+       "parkda",
+       "kutubxonada",
+       "maktabda"
+      ],
+      "a": "kutubxonada",
+      "why": "[[Нет, я в библиотеке.]]",
+      "say": "Нет, я в библиотеке. А ты где?"
+     },
+     {
+      "t": "mcq",
+      "q": "Teatrda kim?",
+      "opts": [
+       "Sardor",
+       "Lola",
+       "Madina",
+       "Timur"
+      ],
+      "a": "Sardor",
+      "why": "[[Сардор в театре.]]",
+      "say": "Сардор в театре."
+     },
+     {
+      "t": "mcq",
+      "q": "Restoranda Madinadan tashqari kim bor?",
+      "opts": [
+       "otasi",
+       "do‘sti",
+       "onasi",
+       "Lola"
+      ],
+      "a": "onasi",
+      "why": "[[Там её мама.]]",
+      "say": "А Мадина? Она в ресторане. Там её мама."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Oilangizdagi to‘rt kishi hozir qayerda ekanini yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Я в школе. Папа в банке. Мама в аптеке. Брат в парке.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 30,
+  "title": "На столе, на улице — на + -е",
+  "focus": "Ustida va ochiq joyda turgan narsalar, shuningdek, tadbirlar haqida aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: На столе, на улице — на + -е",
+    "min": 12,
+    "explain": "**на** ham -da, lekin ma’nosi boshqacha. Ot oxiri o‘sha-o‘sha: **-е**.\n\n**в** — ichida: [[в столе]] — stolning ichida (tortmasida)\n**на** — ustida: [[на столе]] — stol ustida\n[[в книге]] — kitobda (ichida), [[на книге]] — kitob ustida\n\n**На ishlatiladi:**\n1) ustida: [[на стуле]] — stulda, [[на стене]] — devorda, [[на этаже]] — qavatda\n2) ochiq joyda: [[на улице]] — ko‘chada, [[на стадионе]] — stadionda, [[на остановке]] — bekatda\n3) tadbirda: [[на уроке]] — darsda, [[на концерте]] — konsertda, [[на работе]] — ishda\n4) yodlanadigan joylar: [[на заводе]] — zavodda, [[на вокзале]] — vokzalda, [[на рынке]] — bozorda, [[на почте]] — pochtada\n\n**Solishtiring:**\n[[Дети в школе, на уроке.]] — Bolalar maktabda, darsda.\n[[Анна в театре, на концерте.]] — Anna teatrda, konsertda.\n[[Папа на работе, в банке.]] — Otam ishda, bankda.\n\n**Qochoq о:** [[рынок]] → [[на рынке]] — **о** tushib qoladi.\nUrg‘u: [[стол]] → [[на столе]] (stolE), [[стена]] → [[на стене]] (stenE).\n\n⚠️ [[на улице]] ikki ma’noli: «ko‘chada» va «tashqarida (havoda)». [[Дети на улице.]] — Bolalar tashqarida.\n⚠️ [[вокзал]] — faqat katta stansiya binosi (poyezd, avtobus). Aeroport boshqa so‘z.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Книга ___ столе.]] (stol ustida)",
+      "opts": [
+       "на",
+       "и",
+       "в",
+       "у"
+      ],
+      "a": "на",
+      "why": "Ustida — **на**: [[Книга на столе.]]",
+      "sayA": "Книга на столе."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Папа ___ заводе.]]",
+      "opts": [
+       "а",
+       "у",
+       "в",
+       "на"
+      ],
+      "a": "на",
+      "why": "[[завод]] har doim **на** bilan: [[Папа на заводе.]]",
+      "sayA": "Папа на заводе."
+     },
+     {
+      "t": "mcq",
+      "q": "«Biz konsertdamiz»:",
+      "opts": [
+       "Мы на концерт.",
+       "Мы на концерте.",
+       "Мы в концерте.",
+       "Мы на концерты."
+      ],
+      "a": "Мы на концерте.",
+      "why": "Tadbir — **на**: [[Мы на концерте.]]",
+      "sayA": "Мы на концерте."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дети на остановк___.]]",
+      "opts": [
+       "и",
+       "а",
+       "е",
+       "у"
+      ],
+      "a": "е",
+      "why": "а o‘rniga е: [[Дети на остановке.]]",
+      "sayA": "Дети на остановке."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ручка в столе.]] — ruchka qayerda?",
+      "opts": [
+       "stolning ustida",
+       "stolning yonida",
+       "stolning tagida",
+       "stolning ichida"
+      ],
+      "a": "stolning ichida",
+      "why": "**в** — ichida.",
+      "say": "Ручка в столе."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri?",
+      "opts": [
+       "Бабушка на рынке.",
+       "Бабушка на рыноке.",
+       "Бабушка на рынок.",
+       "Бабушка на рынку."
+      ],
+      "a": "Бабушка на рынке.",
+      "why": "о tushib qoladi: [[Бабушка на рынке.]]",
+      "sayA": "Бабушка на рынке."
+     },
+     {
+      "t": "gap",
+      "q": "«Bolalar ko‘chada» (улица): Дети на ___.",
+      "a": "улице",
+      "why": "[[Дети на улице.]]",
+      "sayA": "Дети на улице."
+     },
+     {
+      "t": "gap",
+      "q": "«Surat devorda» (predlogni yozing): Картина ___ стене.",
+      "a": "на",
+      "why": "[[Картина на стене.]]",
+      "sayA": "Картина на стене."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "улица",
+      "pos": "",
+      "uz": "ko‘cha",
+      "ex": "Машина на улице. — Mashina ko‘chada",
+      "pic": "🛣️"
+     },
+     {
+      "w": "рынок",
+      "pos": "",
+      "uz": "bozor",
+      "ex": "Бабушка и мама на рынке. — Buvim va onam bozorda",
+      "pic": "🧺"
+     },
+     {
+      "w": "остановка",
+      "pos": "",
+      "uz": "bekat",
+      "ex": "Автобус на остановке. — Avtobus bekatda",
+      "pic": "🚏"
+     },
+     {
+      "w": "вокзал",
+      "pos": "",
+      "uz": "vokzal",
+      "ex": "Наши друзья на вокзале. — Do‘stlarimiz vokzalda",
+      "pic": "🚉"
+     },
+     {
+      "w": "завод",
+      "pos": "",
+      "uz": "zavod",
+      "ex": "Мой дядя сейчас на заводе. — Amakim hozir zavodda",
+      "pic": "🏭"
+     },
+     {
+      "w": "стадион",
+      "pos": "",
+      "uz": "stadion",
+      "ex": "Мальчики на стадионе. — O‘g‘il bolalar stadionda",
+      "pic": "🏟️"
+     },
+     {
+      "w": "этаж",
+      "pos": "",
+      "uz": "qavat",
+      "ex": "Наш класс на этом этаже. — Sinfimiz shu qavatda",
+      "pic": "🏢"
+     },
+     {
+      "w": "пляж",
+      "pos": "",
+      "uz": "plyaj",
+      "ex": "Дети на пляже. — Bolalar plyajda",
+      "pic": "🏝️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[пляж]] — ma’nosi?",
+      "opts": [
+       "plyaj",
+       "parda",
+       "stadion",
+       "to‘tiqush"
+      ],
+      "a": "plyaj",
+      "why": "[[Дети на пляже.]] — Bolalar plyajda.",
+      "say": "пляж"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shu yerda",
+       "niqob",
+       "vokzal",
+       "sen"
+      ],
+      "a": "vokzal",
+      "why": "[[вокзал]] — vokzal.",
+      "say": "вокзал"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘cha» ruschada qaysi?",
+      "opts": [
+       "улица",
+       "актёр",
+       "шкаф",
+       "коллега"
+      ],
+      "a": "улица",
+      "why": "[[Машина на улице.]] — Mashina ko‘chada.",
+      "sayA": "улица"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рынок]] — ma’nosi?",
+      "opts": [
+       "bozor",
+       "yigit",
+       "oila",
+       "it"
+      ],
+      "a": "bozor",
+      "why": "[[Бабушка и мама на рынке.]] — Buvim va onam bozorda.",
+      "say": "рынок"
+     },
+     {
+      "t": "mcq",
+      "q": "[[остановка]] — ma’nosi?",
+      "opts": [
+       "odamlar",
+       "gazeta",
+       "bekat",
+       "xotin"
+      ],
+      "a": "bekat",
+      "why": "[[Автобус на остановке.]] — Avtobus bekatda.",
+      "say": "остановка"
+     },
+     {
+      "t": "mcq",
+      "q": "«stadion» ruschada qaysi?",
+      "opts": [
+       "стадион",
+       "актёр",
+       "кит",
+       "столица"
+      ],
+      "a": "стадион",
+      "why": "[[Мальчики на стадионе.]] — O‘g‘il bolalar stadionda.",
+      "sayA": "стадион"
+     },
+     {
+      "t": "mcq",
+      "q": "[[стадион]] — ma’nosi?",
+      "opts": [
+       "stadion",
+       "ayol",
+       "guldon, vaza",
+       "ham"
+      ],
+      "a": "stadion",
+      "why": "[[Мальчики на стадионе.]] — O‘g‘il bolalar stadionda.",
+      "say": "стадион"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bu",
+       "ko‘cha",
+       "tulki",
+       "kit"
+      ],
+      "a": "ko‘cha",
+      "why": "[[улица]] — ko‘cha.",
+      "say": "улица"
+     },
+     {
+      "t": "mcq",
+      "q": "«bozor» ruschada qaysi?",
+      "opts": [
+       "завод",
+       "плохо",
+       "попугай",
+       "рынок"
+      ],
+      "a": "рынок",
+      "why": "[[Бабушка и мама на рынке.]] — Buvim va onam bozorda.",
+      "sayA": "рынок"
+     },
+     {
+      "t": "mcq",
+      "q": "«bekat» ruschada qaysi?",
+      "opts": [
+       "привет",
+       "ворота",
+       "остановка",
+       "буква"
+      ],
+      "a": "остановка",
+      "why": "[[Автобус на остановке.]] — Avtobus bekatda.",
+      "sayA": "остановка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[этаж]] — ma’nosi?",
+      "opts": [
+       "qavat",
+       "nima",
+       "to‘tiqush",
+       "oy (osmonda)"
+      ],
+      "a": "qavat",
+      "why": "[[Наш класс на этом этаже.]] — Sinfimiz shu qavatda.",
+      "say": "этаж"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qaynota (xotinining otasi)",
+       "stadion",
+       "daftar",
+       "do‘st"
+      ],
+      "a": "stadion",
+      "why": "[[стадион]] — stadion.",
+      "say": "стадион"
+     },
+     {
+      "t": "mcq",
+      "q": "«plyaj» ruschada qaysi?",
+      "opts": [
+       "пляж",
+       "гость",
+       "я",
+       "трамвай"
+      ],
+      "a": "пляж",
+      "why": "[[Дети на пляже.]] — Bolalar plyajda.",
+      "sayA": "пляж"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вокзал]] — ma’nosi?",
+      "opts": [
+       "vokzal",
+       "teatr",
+       "tulki",
+       "hamkasb"
+      ],
+      "a": "vokzal",
+      "why": "[[Наши друзья на вокзале.]] — Do‘stlarimiz vokzalda.",
+      "say": "вокзал"
+     },
+     {
+      "t": "mcq",
+      "q": "[[завод]] — ma’nosi?",
+      "opts": [
+       "erkak",
+       "hamkasb",
+       "zavod",
+       "jinsi shim"
+      ],
+      "a": "zavod",
+      "why": "[[Мой дядя сейчас на заводе.]] — Amakim hozir zavodda.",
+      "say": "завод"
+     },
+     {
+      "t": "mcq",
+      "q": "«vokzal» ruschada qaysi?",
+      "opts": [
+       "девушка",
+       "ящик",
+       "сосед",
+       "вокзал"
+      ],
+      "a": "вокзал",
+      "why": "[[Наши друзья на вокзале.]] — Do‘stlarimiz vokzalda.",
+      "sayA": "вокзал"
+     },
+     {
+      "t": "mcq",
+      "q": "«qavat» ruschada qaysi?",
+      "opts": [
+       "нос",
+       "парк",
+       "спасибо",
+       "этаж"
+      ],
+      "a": "этаж",
+      "why": "[[Наш класс на этом этаже.]] — Sinfimiz shu qavatda.",
+      "sayA": "этаж"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qarag‘ay",
+       "zavod",
+       "qaynota (xotinining otasi)",
+       "erkak"
+      ],
+      "a": "zavod",
+      "why": "[[завод]] — zavod.",
+      "say": "завод"
+     },
+     {
+      "t": "mcq",
+      "q": "[[улица]] — ma’nosi?",
+      "opts": [
+       "ko‘cha",
+       "raqam belgisi",
+       "gazeta",
+       "egizaklar"
+      ],
+      "a": "ko‘cha",
+      "why": "[[Машина на улице.]] — Mashina ko‘chada.",
+      "say": "улица"
+     },
+     {
+      "t": "mcq",
+      "q": "«zavod» ruschada qaysi?",
+      "opts": [
+       "газета",
+       "имя",
+       "завод",
+       "джинсы"
+      ],
+      "a": "завод",
+      "why": "[[Мой дядя сейчас на заводе.]] — Amakim hozir zavodda.",
+      "sayA": "завод"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Утро. Дома никого нет, только я и кошка.\nПапа на работе, он на заводе.\nМама на рынке, а бабушка на почте.\nМой брат Алишер на уроке, в школе.\nСестра Нодира на стадионе. Она спортсменка.\nДедушка на вокзале: там его друг.\nМоя книга на столе, тетрадь в сумке.\nА где мой телефон? Он на стуле, а кошка на телефоне!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Dadasi qayerda?",
+      "opts": [
+       "vokzalda",
+       "zavodda",
+       "bozorda",
+       "stadionda"
+      ],
+      "a": "zavodda",
+      "why": "[[Папа на работе, он на заводе.]]",
+      "sayA": "Папа на работе, он на заводе."
+     },
+     {
+      "t": "mcq",
+      "q": "Vokzalda kim bor?",
+      "opts": [
+       "bobosi va uning do‘sti",
+       "akasi",
+       "buvisi",
+       "otasi"
+      ],
+      "a": "bobosi va uning do‘sti",
+      "why": "[[Дедушка на вокзале: там его друг.]]",
+      "sayA": "Дедушка на вокзале: там его друг."
+     },
+     {
+      "t": "mcq",
+      "q": "Mushuk nimaning ustida?",
+      "opts": [
+       "kitob ustida",
+       "telefon ustida",
+       "sumka ustida",
+       "stol ustida"
+      ],
+      "a": "telefon ustida",
+      "why": "[[кошка на телефоне]]",
+      "sayA": "кошка на телефоне"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Алло, ты где?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Алло, Максим! Ты дома?\nB: Нет, я на стадионе. А ты?\nA: Я на остановке. Автобуса нет!\nB: А где Наташа?\nA: Наташа в театре, на концерте.\nB: А Иван на работе?\nA: Да, он на почте.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, я на стадионе. А ты?",
+       "Да, он на почте.",
+       "Алло, Максим! Ты дома?",
+       "А где Наташа?"
+      ],
+      "a": "Алло, Максим! Ты дома?",
+      "why": "[[Алло, Максим! Ты дома?]]",
+      "say": "Алло, Максим! Ты дома?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, я на стадионе. А ты?",
+       "А где Наташа?",
+       "Алло, Максим! Ты дома?",
+       "Наташа в театре, на концерте."
+      ],
+      "a": "Нет, я на стадионе. А ты?",
+      "why": "[[Нет, я на стадионе. А ты?]]",
+      "say": "Нет, я на стадионе. А ты?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наташа в театре, на концерте.",
+       "Алло, Максим! Ты дома?",
+       "А Иван на работе?",
+       "Я на остановке. Автобуса нет!"
+      ],
+      "a": "Я на остановке. Автобуса нет!",
+      "why": "[[Я на остановке. Автобуса нет!]]",
+      "say": "Я на остановке. Автобуса нет!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наташа в театре, на концерте.",
+       "Нет, я на стадионе. А ты?",
+       "А где Наташа?",
+       "А Иван на работе?"
+      ],
+      "a": "А где Наташа?",
+      "why": "[[А где Наташа?]]",
+      "say": "А где Наташа?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наташа в театре, на концерте.",
+       "Алло, Максим! Ты дома?",
+       "А где Наташа?",
+       "А Иван на работе?"
+      ],
+      "a": "Наташа в театре, на концерте.",
+      "why": "[[Наташа в театре, на концерте.]]",
+      "say": "Наташа в театре, на концерте."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, он на почте.",
+       "А Иван на работе?",
+       "Алло, Максим! Ты дома?",
+       "Наташа в театре, на концерте."
+      ],
+      "a": "А Иван на работе?",
+      "why": "[[А Иван на работе?]]",
+      "say": "А Иван на работе?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наташа в театре, на концерте.",
+       "Да, он на почте.",
+       "Нет, я на стадионе. А ты?",
+       "Я на остановке. Автобуса нет!"
+      ],
+      "a": "Да, он на почте.",
+      "why": "[[Да, он на почте.]]",
+      "say": "Да, он на почте."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim qayerda?",
+      "opts": [
+       "uyda",
+       "bekatda",
+       "ishda",
+       "stadionda"
+      ],
+      "a": "stadionda",
+      "why": "[[Нет, я на стадионе.]]",
+      "say": "Нет, я на стадионе. А ты?"
+     },
+     {
+      "t": "mcq",
+      "q": "Natasha qayerda?",
+      "opts": [
+       "pochtada",
+       "bekatda",
+       "ishda",
+       "teatrda, konsertda"
+      ],
+      "a": "teatrda, konsertda",
+      "why": "[[Наташа в театре, на концерте.]]",
+      "say": "Наташа в театре, на концерте."
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan qayerda ishda?",
+      "opts": [
+       "vokzalda",
+       "pochtada",
+       "zavodda",
+       "teatrda"
+      ],
+      "a": "pochtada",
+      "why": "[[Да, он на почте.]]",
+      "say": "А Иван на работе? Да, он на почте."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Xonangizdagi va uyingizdagi 4 ta narsa yoki odam qayerda ekanini yozing (в / на).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Книга на столе. Ручка в сумке. Картина на стене. Мама на работе.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 31,
+  "title": "В здании, на площади — qo‘shimcha -и",
+  "focus": "-ия, -ие, -ий va -ь bilan tugagan otlarni «qayerda» shaklida aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: В здании, на площади — qo‘shimcha -и",
+    "min": 12,
+    "explain": "Hamma ot ham **-е** olmaydi. To‘rt guruh **-и** oladi:\n\n**-ия** → **-ии**: [[станция]] → [[на станции]] — stansiyada\n**-ие** → **-ии**: [[здание]] → [[в здании]] — binoda\n**-ий** → **-ии**: [[санаторий]] → [[в санатории]] — sanatoriyda\n**-ь (ona rodi)** → **-и**: [[площадь]] → [[на площади]] — maydonda\n\n[[аудитория]] → [[в аудитории]] — auditoriyada\n[[фотография]] → [[на фотографии]] — fotosuratda\n[[общежитие]] → [[в общежитии]] — yotoqxonada\n[[упражнение]] → [[в упражнении]] — mashqda\n[[тетрадь]] → [[в тетради]] — daftarda\n[[кровать]] → [[на кровати]] — karavotda\n\n**-ь (ota rodi)** esa **-е** oladi: [[словарь]] → [[в словаре]] — lug‘atda, [[портфель]] → [[в портфеле]] — portfelda\nShuning uchun -ь bilan tugagan otning rodini albatta yodlang.\n\n**Solishtiring:**\n[[школа]] → [[в школе]], lekin [[аудитория]] → [[в аудитории]]\n[[семья]] → [[в семье]] (bu -ия emas, shuning uchun -е)\n[[море]] → [[на море]] — dengizda (-ие emas, shakli o‘zgarmaydi)\n\nQoida: oxirida **и** + unli yoki й bo‘lsa, -е emas, **-ии** yozamiz.\n\n⚠️ [[фотография]] — fotosurat; kundalik nutqda qisqacha [[фото]] deyiladi va u o‘zgarmaydi: [[на фото]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Студенты в аудитори___.]]",
+      "opts": [
+       "и",
+       "я",
+       "у",
+       "е"
+      ],
+      "a": "и",
+      "why": "-ия → -ии: [[Студенты в аудитории.]]",
+      "sayA": "Студенты в аудитории."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы на площад___.]]",
+      "opts": [
+       "и",
+       "у",
+       "е",
+       "я"
+      ],
+      "a": "и",
+      "why": "Ona rodi, -ь → -и: [[Мы на площади.]]",
+      "sayA": "Мы на площади."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Слово в словар___.]]",
+      "opts": [
+       "я",
+       "ь",
+       "е",
+       "и"
+      ],
+      "a": "е",
+      "why": "[[словарь]] — ota rodi, shuning uchun -е: [[Слово в словаре.]]",
+      "sayA": "Слово в словаре."
+     },
+     {
+      "t": "mcq",
+      "q": "«Yotoqxonada»:",
+      "opts": [
+       "в общежитию",
+       "в общежитии",
+       "в общежитие",
+       "в общежите"
+      ],
+      "a": "в общежитии",
+      "why": "-ие → -ии: [[в общежитии]].",
+      "sayA": "в общежитии"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Кто на фотографии?]] — ma’nosi?",
+      "opts": [
+       "Fotosurat qayerda?",
+       "Fotosurat kimniki?",
+       "Fotosuratda kim bor?",
+       "Bu fotosuratmi?"
+      ],
+      "a": "Fotosuratda kim bor?",
+      "why": "[[на фотографии]] — fotosuratda.",
+      "say": "Кто на фотографии?"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi juftlik **xato**?",
+      "opts": [
+       "школа — в школе",
+       "кровать — на кровати",
+       "здание — в здании",
+       "станция — на станцие"
+      ],
+      "a": "станция — на станцие",
+      "why": "To‘g‘risi: [[на станции]].",
+      "sayA": "на станции"
+     },
+     {
+      "t": "gap",
+      "q": "«Xat daftarda» (тетрадь): Письмо в ___.",
+      "a": "тетради",
+      "why": "[[Письмо в тетради.]]",
+      "sayA": "Письмо в тетради."
+     },
+     {
+      "t": "gap",
+      "q": "«Bank bu binoda» (здание): Банк в этом ___.",
+      "a": "здании",
+      "why": "[[Банк в этом здании.]]",
+      "sayA": "Банк в этом здании."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "станция",
+      "pos": "",
+      "uz": "stansiya, bekat (metro)",
+      "ex": "Они на станции метро. — Ular metro bekatida",
+      "pic": "🚇"
+     },
+     {
+      "w": "санаторий",
+      "pos": "",
+      "uz": "sanatoriy",
+      "ex": "Дедушка сейчас в санатории. — Bobom hozir sanatoriyda",
+      "pic": "🏨"
+     },
+     {
+      "w": "площадь",
+      "pos": "",
+      "uz": "maydon",
+      "ex": "Наши друзья на площади. — Do‘stlarimiz maydonda",
+      "pic": "⛲"
+     },
+     {
+      "w": "аудитория",
+      "pos": "",
+      "uz": "auditoriya",
+      "ex": "Преподаватель уже в аудитории. — O‘qituvchi allaqachon auditoriyada",
+      "pic": "🎓"
+     },
+     {
+      "w": "общежитие",
+      "pos": "",
+      "uz": "yotoqxona",
+      "ex": "Мой друг в общежитии. — Do‘stim yotoqxonada",
+      "pic": "🛏️"
+     },
+     {
+      "w": "планетарий",
+      "pos": "",
+      "uz": "planetariy",
+      "ex": "Дети сегодня в планетарии. — Bolalar bugun planetariyda",
+      "pic": "🔭"
+     },
+     {
+      "w": "лаборатория",
+      "pos": "",
+      "uz": "laboratoriya",
+      "ex": "Химик сейчас в лаборатории. — Kimyogar hozir laboratoriyada",
+      "pic": "🧪"
+     },
+     {
+      "w": "портфель",
+      "pos": "",
+      "uz": "portfel",
+      "ex": "Тетради в портфеле. — Daftarlar portfelda",
+      "pic": "💼"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«yotoqxona» ruschada qaysi?",
+      "opts": [
+       "комната",
+       "гость",
+       "общежитие",
+       "дети"
+      ],
+      "a": "общежитие",
+      "why": "[[Мой друг в общежитии.]] — Do‘stim yotoqxonada.",
+      "sayA": "общежитие"
+     },
+     {
+      "t": "mcq",
+      "q": "«sanatoriy» ruschada qaysi?",
+      "opts": [
+       "остановка",
+       "музей",
+       "картина",
+       "санаторий"
+      ],
+      "a": "санаторий",
+      "why": "[[Дедушка сейчас в санатории.]] — Bobom hozir sanatoriyda.",
+      "sayA": "санаторий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yotoqxona",
+       "sanatoriy",
+       "ko‘rpa",
+       "oshxona"
+      ],
+      "a": "sanatoriy",
+      "why": "[[санаторий]] — sanatoriy.",
+      "say": "санаторий"
+     },
+     {
+      "t": "mcq",
+      "q": "«stansiya, bekat (metro)» ruschada qaysi?",
+      "opts": [
+       "компьютер",
+       "станция",
+       "ресторан",
+       "лампа"
+      ],
+      "a": "станция",
+      "why": "[[Они на станции метро.]] — Ular metro bekatida.",
+      "sayA": "станция"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "planetariy",
+       "vaqt",
+       "qarag‘ay",
+       "sochiq"
+      ],
+      "a": "planetariy",
+      "why": "[[планетарий]] — planetariy.",
+      "say": "планетарий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[станция]] — ma’nosi?",
+      "opts": [
+       "shkaf, javon",
+       "uyqu, tush",
+       "stansiya, bekat (metro)",
+       "xayr (rasmiy)"
+      ],
+      "a": "stansiya, bekat (metro)",
+      "why": "[[Они на станции метро.]] — Ular metro bekatida.",
+      "say": "станция"
+     },
+     {
+      "t": "mcq",
+      "q": "[[площадь]] — ma’nosi?",
+      "opts": [
+       "surat, fotosurat",
+       "surat, foto",
+       "maydon",
+       "to‘tiqush"
+      ],
+      "a": "maydon",
+      "why": "[[Наши друзья на площади.]] — Do‘stlarimiz maydonda.",
+      "say": "площадь"
+     },
+     {
+      "t": "mcq",
+      "q": "«portfel» ruschada qaysi?",
+      "opts": [
+       "портфель",
+       "здравствуйте",
+       "шар",
+       "штора"
+      ],
+      "a": "портфель",
+      "why": "[[Тетради в портфеле.]] — Daftarlar portfelda.",
+      "sayA": "портфель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[планетарий]] — ma’nosi?",
+      "opts": [
+       "planetariy",
+       "xayr (rasmiy)",
+       "muzlatkich",
+       "plyaj"
+      ],
+      "a": "planetariy",
+      "why": "[[Дети сегодня в планетарии.]] — Bolalar bugun planetariyda.",
+      "say": "планетарий"
+     },
+     {
+      "t": "mcq",
+      "q": "«maydon» ruschada qaysi?",
+      "opts": [
+       "зять",
+       "площадь",
+       "близнецы",
+       "дети"
+      ],
+      "a": "площадь",
+      "why": "[[Наши друзья на площади.]] — Do‘stlarimiz maydonda.",
+      "sayA": "площадь"
+     },
+     {
+      "t": "mcq",
+      "q": "«laboratoriya» ruschada qaysi?",
+      "opts": [
+       "пожалуйста",
+       "сон",
+       "подушка",
+       "лаборатория"
+      ],
+      "a": "лаборатория",
+      "why": "[[Химик сейчас в лаборатории.]] — Kimyogar hozir laboratoriyada.",
+      "sayA": "лаборатория"
+     },
+     {
+      "t": "mcq",
+      "q": "[[аудитория]] — ma’nosi?",
+      "opts": [
+       "tushunarli, ravshan",
+       "auditoriya",
+       "oy (osmonda)",
+       "cho‘tka"
+      ],
+      "a": "auditoriya",
+      "why": "[[Преподаватель уже в аудитории.]] — O‘qituvchi allaqachon auditoriyada.",
+      "say": "аудитория"
+     },
+     {
+      "t": "mcq",
+      "q": "«auditoriya» ruschada qaysi?",
+      "opts": [
+       "аудитория",
+       "банк",
+       "кот",
+       "семья"
+      ],
+      "a": "аудитория",
+      "why": "[[Преподаватель уже в аудитории.]] — O‘qituvchi allaqachon auditoriyada.",
+      "sayA": "аудитория"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "portfel",
+       "dugona",
+       "nevara (o‘g‘il)",
+       "yotoqxona"
+      ],
+      "a": "yotoqxona",
+      "why": "[[общежитие]] — yotoqxona.",
+      "say": "общежитие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[санаторий]] — ma’nosi?",
+      "opts": [
+       "mehmon",
+       "singil (erkalab)",
+       "yuz",
+       "sanatoriy"
+      ],
+      "a": "sanatoriy",
+      "why": "[[Дедушка сейчас в санатории.]] — Bobom hozir sanatoriyda.",
+      "say": "санаторий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "laboratoriya",
+       "kurs",
+       "ko‘zoynak",
+       "kirish yo‘lagi"
+      ],
+      "a": "laboratoriya",
+      "why": "[[лаборатория]] — laboratoriya.",
+      "say": "лаборатория"
+     },
+     {
+      "t": "mcq",
+      "q": "«planetariy» ruschada qaysi?",
+      "opts": [
+       "ваза",
+       "планетарий",
+       "ресторан",
+       "сон"
+      ],
+      "a": "планетарий",
+      "why": "[[Дети сегодня в планетарии.]] — Bolalar bugun planetariyda.",
+      "sayA": "планетарий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лаборатория]] — ma’nosi?",
+      "opts": [
+       "laboratoriya",
+       "mehmon",
+       "u yerda",
+       "bobo, buva"
+      ],
+      "a": "laboratoriya",
+      "why": "[[Химик сейчас в лаборатории.]] — Kimyogar hozir laboratoriyada.",
+      "say": "лаборатория"
+     },
+     {
+      "t": "mcq",
+      "q": "[[общежитие]] — ma’nosi?",
+      "opts": [
+       "yotoqxona",
+       "biz",
+       "cho‘tka",
+       "xayr (rasmiy)"
+      ],
+      "a": "yotoqxona",
+      "why": "[[Мой друг в общежитии.]] — Do‘stim yotoqxonada.",
+      "say": "общежитие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[портфель]] — ma’nosi?",
+      "opts": [
+       "qanday, qalay",
+       "portfel",
+       "traktor",
+       "harf"
+      ],
+      "a": "portfel",
+      "why": "[[Тетради в портфеле.]] — Daftarlar portfelda.",
+      "say": "портфель"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Это фотография. Кто на фотографии?\nВот Дмитрий. Он студент. Его комната в общежитии.\nВот Анна. Она химик, она весь день в лаборатории.\nЭто Тимур. Он в аудитории, на уроке.\nА вот наш университет. Он в центре, на площади.\nВ здании есть библиотека и музей.\nМой словарь на столе, а в словаре — новые слова.\nА где я? Меня на фотографии нет: я фотограф!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Dmitriyning xonasi qayerda?",
+      "opts": [
+       "yotoqxonada",
+       "maydonda",
+       "universitetda",
+       "laboratoriyada"
+      ],
+      "a": "yotoqxonada",
+      "why": "[[Его комната в общежитии.]]",
+      "sayA": "Его комната в общежитии."
+     },
+     {
+      "t": "mcq",
+      "q": "Universitet qayerda?",
+      "opts": [
+       "markazda, maydonda",
+       "bozorda",
+       "stansiyada",
+       "shahardan uzoqda"
+      ],
+      "a": "markazda, maydonda",
+      "why": "[[Он в центре, на площади.]]",
+      "sayA": "Он в центре, на площади."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega hikoyachi fotosuratda yo‘q?",
+      "opts": [
+       "u laboratoriyada",
+       "u — suratga oluvchi",
+       "u darsda",
+       "u kasal"
+      ],
+      "a": "u — suratga oluvchi",
+      "why": "[[я фотограф]]",
+      "sayA": "я фотограф"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Где ты, студент?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Иван, ты в общежитии?\nB: Нет, я в университете, в лаборатории.\nA: А где Ольга?\nB: Она в аудитории, у неё урок.\nA: Мой словарь у тебя?\nB: Да, он в портфеле.\nA: Отлично! Я на площади, на станции метро.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Отлично! Я на площади, на станции метро.",
+       "Мой словарь у тебя?",
+       "Иван, ты в общежитии?",
+       "Да, он в портфеле."
+      ],
+      "a": "Иван, ты в общежитии?",
+      "why": "[[Иван, ты в общежитии?]]",
+      "say": "Иван, ты в общежитии?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А где Ольга?",
+       "Нет, я в университете, в лаборатории.",
+       "Мой словарь у тебя?",
+       "Да, он в портфеле."
+      ],
+      "a": "Нет, я в университете, в лаборатории.",
+      "why": "[[Нет, я в университете, в лаборатории.]]",
+      "say": "Нет, я в университете, в лаборатории."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, я в университете, в лаборатории.",
+       "А где Ольга?",
+       "Она в аудитории, у неё урок.",
+       "Мой словарь у тебя?"
+      ],
+      "a": "А где Ольга?",
+      "why": "[[А где Ольга?]]",
+      "say": "А где Ольга?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мой словарь у тебя?",
+       "Нет, я в университете, в лаборатории.",
+       "Иван, ты в общежитии?",
+       "Она в аудитории, у неё урок."
+      ],
+      "a": "Она в аудитории, у неё урок.",
+      "why": "[[Она в аудитории, у неё урок.]]",
+      "say": "Она в аудитории, у неё урок."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Она в аудитории, у неё урок.",
+       "А где Ольга?",
+       "Мой словарь у тебя?",
+       "Иван, ты в общежитии?"
+      ],
+      "a": "Мой словарь у тебя?",
+      "why": "[[Мой словарь у тебя?]]",
+      "say": "Мой словарь у тебя?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мой словарь у тебя?",
+       "Иван, ты в общежитии?",
+       "Да, он в портфеле.",
+       "Она в аудитории, у неё урок."
+      ],
+      "a": "Да, он в портфеле.",
+      "why": "[[Да, он в портфеле.]]",
+      "say": "Да, он в портфеле."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, я в университете, в лаборатории.",
+       "Отлично! Я на площади, на станции метро.",
+       "Она в аудитории, у неё урок.",
+       "Да, он в портфеле."
+      ],
+      "a": "Отлично! Я на площади, на станции метро.",
+      "why": "[[Отлично! Я на площади, на станции метро.]]",
+      "say": "Отлично! Я на площади, на станции метро."
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan qayerda?",
+      "opts": [
+       "auditoriyada",
+       "yotoqxonada",
+       "laboratoriyada",
+       "maydonda"
+      ],
+      "a": "laboratoriyada",
+      "why": "[[Нет, я в университете, в лаборатории.]]",
+      "say": "Нет, я в университете, в лаборатории."
+     },
+     {
+      "t": "mcq",
+      "q": "Lug‘at qayerda?",
+      "opts": [
+       "daftarda",
+       "auditoriyada",
+       "portfelda",
+       "stolda"
+      ],
+      "a": "portfelda",
+      "why": "[[Да, он в портфеле.]]",
+      "say": "Мой словарь у тебя? Да, он в портфеле."
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi suhbatdosh qayerda?",
+      "opts": [
+       "muzeyda",
+       "universitetda",
+       "yotoqxonada",
+       "metro bekatida"
+      ],
+      "a": "metro bekatida",
+      "why": "[[на станции метро]]",
+      "say": "Отлично! Я на площади, на станции метро."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Universitet yoki maktab haqida 4 gap yozing: kim, nima qayerda (kamida 2 ta -ии shakl).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Я в аудитории. Мой друг в лаборатории. Книги в библиотеке. Словарь на столе.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 32,
+  "title": "В саду, на мосту — qo‘shimcha -у",
+  "focus": "«Qayerda» shaklida -у oladigan qisqa so‘zlarni ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: В саду, на мосту — qo‘shimcha -у",
+    "min": 12,
+    "explain": "Ba’zi **ota rodidagi qisqa otlar** (ko‘pi bir bo‘g‘inli) в / на dan keyin **-у (-ю)** oladi.\nUrg‘u **doim** oxirgi **у** ga tushadi.\n\n**в bilan:**\n[[сад]] → [[в саду]] — bog‘da (sadU)\n[[лес]] → [[в лесу]] — o‘rmonda (lesU)\n[[шкаф]] → [[в шкафу]] — shkafda (shkafU)\n[[угол]] → [[в углу]] — burchakda (**о** tushib qoladi)\n[[аэропорт]] → [[в аэропорту]] — aeroportda\n\n**на bilan:**\n[[мост]] → [[на мосту]] — ko‘prikda\n[[пол]] → [[на полу]] — polda\n[[берег]] → [[на берегу]] — qirg‘oqda\n[[край]] → [[на краю]] — chetda\n\nO‘xshash so‘zlar esa odatdagidek **-е**: [[парк]] → [[в парке]], [[стол]] → [[на столе]], [[двор]] → [[во дворе]].\n\n**во** — в yoki ф + undosh bilan boshlangan so‘z oldida (talaffuz qulay bo‘lishi uchun): [[во дворе]] — hovlida.\n\n[[Кошка в шкафу!]] — Mushuk shkafda!\n[[Мяч на полу, в углу.]] — To‘p polda, burchakda.\n[[Дети в саду.]] — Bolalar bog‘da.\n\n⚠️ [[детский сад]] — bolalar bog‘chasi. [[Мой брат в детском саду.]] — Ukam bog‘chada.\n⚠️ [[пол]] — pol (tagimizdagi yuza); anketadagi «пол» — jins ham bo‘ladi: ma’nosi gapdan bilinadi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Дети в сад___.]] (bog‘da)",
+      "opts": [
+       "и",
+       "е",
+       "а",
+       "у"
+      ],
+      "a": "у",
+      "why": "[[сад]] — -у oladi: [[Дети в саду.]]",
+      "sayA": "Дети в саду."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы на мост___.]] (ko‘prikda)",
+      "opts": [
+       "а",
+       "ы",
+       "е",
+       "у"
+      ],
+      "a": "у",
+      "why": "[[Мы на мосту.]]",
+      "sayA": "Мы на мосту."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Анна в парк___.]] (parkda)",
+      "opts": [
+       "и",
+       "е",
+       "а",
+       "у"
+      ],
+      "a": "е",
+      "why": "[[парк]] oddiy guruhda: [[Анна в парке.]]",
+      "sayA": "Анна в парке."
+     },
+     {
+      "t": "mcq",
+      "q": "«Burchakda»:",
+      "opts": [
+       "в угле",
+       "в углы",
+       "в углу",
+       "в уголу"
+      ],
+      "a": "в углу",
+      "why": "о tushadi, oxiri -у: [[в углу]].",
+      "sayA": "в углу"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сумка на полу.]] — ma’nosi?",
+      "opts": [
+       "Sumka stolda.",
+       "Sumka shkafda.",
+       "Sumka polda.",
+       "Sumka burchakda."
+      ],
+      "a": "Sumka polda.",
+      "why": "[[пол]] — pol.",
+      "say": "Сумка на полу."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap **xato**?",
+      "opts": [
+       "Мы во дворе.",
+       "Мы в лесу.",
+       "Мы в аэропорте.",
+       "Мы на берегу."
+      ],
+      "a": "Мы в аэропорте.",
+      "why": "Adabiy me’yor: [[Мы в аэропорту.]]",
+      "sayA": "Мы в аэропорту."
+     },
+     {
+      "t": "gap",
+      "q": "«Kiyim shkafda» (шкаф): Одежда в ___.",
+      "a": "шкафу",
+      "why": "[[Одежда в шкафу.]]",
+      "sayA": "Одежда в шкафу."
+     },
+     {
+      "t": "gap",
+      "q": "«Biz o‘rmondamiz» (лес): Мы в ___.",
+      "a": "лесу",
+      "why": "[[Мы в лесу.]]",
+      "sayA": "Мы в лесу."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "пруд",
+      "pos": "",
+      "uz": "hovuz, ko‘lcha",
+      "ex": "Утки на пруду. — O‘rdaklar hovuzda",
+      "pic": "🦆"
+     },
+     {
+      "w": "лес",
+      "pos": "",
+      "uz": "o‘rmon",
+      "ex": "Летом мы часто в лесу. — Yozda biz tez-tez o‘rmondamiz",
+      "pic": "🌲"
+     },
+     {
+      "w": "мост",
+      "pos": "",
+      "uz": "ko‘prik",
+      "ex": "Машины стоят на мосту. — Mashinalar ko‘prikda turibdi",
+      "pic": "🌉"
+     },
+     {
+      "w": "берег",
+      "pos": "",
+      "uz": "qirg‘oq",
+      "ex": "Лодка на берегу. — Qayiq qirg‘oqda",
+      "pic": "🏖️"
+     },
+     {
+      "w": "угол",
+      "pos": "",
+      "uz": "burchak",
+      "ex": "Стул стоит в углу. — Stul burchakda turibdi",
+      "pic": "📐"
+     },
+     {
+      "w": "пол",
+      "pos": "",
+      "uz": "pol",
+      "ex": "Мяч лежит на полу. — To‘p polda yotibdi",
+      "pic": "🟫"
+     },
+     {
+      "w": "двор",
+      "pos": "",
+      "uz": "hovli",
+      "ex": "Наши дети во дворе. — Bolalarimiz hovlida",
+      "pic": "🏡"
+     },
+     {
+      "w": "аэропорт",
+      "pos": "",
+      "uz": "aeroport",
+      "ex": "Мой папа в аэропорту. — Otam aeroportda",
+      "pic": "✈️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[двор]] — ma’nosi?",
+      "opts": [
+       "cho‘tka",
+       "hovli",
+       "hovuz, ko‘lcha",
+       "qaynota (xotinining otasi)"
+      ],
+      "a": "hovli",
+      "why": "[[Наши дети во дворе.]] — Bolalarimiz hovlida.",
+      "say": "двор"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "lolaqizg‘aldoq",
+       "gitara",
+       "o‘rmon",
+       "tushunarli, ravshan"
+      ],
+      "a": "o‘rmon",
+      "why": "[[лес]] — o‘rmon.",
+      "say": "лес"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yo‘q",
+       "aeroport",
+       "teatr",
+       "xona"
+      ],
+      "a": "aeroport",
+      "why": "[[аэропорт]] — aeroport.",
+      "say": "аэропорт"
+     },
+     {
+      "t": "mcq",
+      "q": "«pol» ruschada qaysi?",
+      "opts": [
+       "пол",
+       "банк",
+       "фамилия",
+       "кто"
+      ],
+      "a": "пол",
+      "why": "[[Мяч лежит на полу.]] — To‘p polda yotibdi.",
+      "sayA": "пол"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пруд]] — ma’nosi?",
+      "opts": [
+       "qaychi",
+       "odamlar",
+       "vaqt",
+       "hovuz, ko‘lcha"
+      ],
+      "a": "hovuz, ko‘lcha",
+      "why": "[[Утки на пруду.]] — O‘rdaklar hovuzda.",
+      "say": "пруд"
+     },
+     {
+      "t": "mcq",
+      "q": "«aeroport» ruschada qaysi?",
+      "opts": [
+       "город",
+       "аэропорт",
+       "родители",
+       "ваза"
+      ],
+      "a": "аэропорт",
+      "why": "[[Мой папа в аэропорту.]] — Otam aeroportda.",
+      "sayA": "аэропорт"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘prik» ruschada qaysi?",
+      "opts": [
+       "мост",
+       "это",
+       "ворота",
+       "дерево"
+      ],
+      "a": "мост",
+      "why": "[[Машины стоят на мосту.]] — Mashinalar ko‘prikda turibdi.",
+      "sayA": "мост"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘rmon» ruschada qaysi?",
+      "opts": [
+       "ребёнок",
+       "лес",
+       "отель",
+       "нет"
+      ],
+      "a": "лес",
+      "why": "[[Летом мы часто в лесу.]] — Yozda biz tez-tez o‘rmondamiz.",
+      "sayA": "лес"
+     },
+     {
+      "t": "mcq",
+      "q": "[[берег]] — ma’nosi?",
+      "opts": [
+       "qirg‘oq",
+       "yigit",
+       "so‘z",
+       "finjon"
+      ],
+      "a": "qirg‘oq",
+      "why": "[[Лодка на берегу.]] — Qayiq qirg‘oqda.",
+      "say": "берег"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мост]] — ma’nosi?",
+      "opts": [
+       "gilam",
+       "ko‘prik",
+       "raqam; xona",
+       "muallif"
+      ],
+      "a": "ko‘prik",
+      "why": "[[Машины стоят на мосту.]] — Mashinalar ko‘prikda turibdi.",
+      "say": "мост"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hovuz, ko‘lcha",
+       "kit",
+       "yotoqxona",
+       "kasalxona"
+      ],
+      "a": "hovuz, ko‘lcha",
+      "why": "[[пруд]] — hovuz, ko‘lcha.",
+      "say": "пруд"
+     },
+     {
+      "t": "mcq",
+      "q": "«burchak» ruschada qaysi?",
+      "opts": [
+       "щётка",
+       "угол",
+       "кот",
+       "как дела"
+      ],
+      "a": "угол",
+      "why": "[[Стул стоит в углу.]] — Stul burchakda turibdi.",
+      "sayA": "угол"
+     },
+     {
+      "t": "mcq",
+      "q": "«hovuz, ko‘lcha» ruschada qaysi?",
+      "opts": [
+       "магазин",
+       "пруд",
+       "штора",
+       "имя"
+      ],
+      "a": "пруд",
+      "why": "[[Утки на пруду.]] — O‘rdaklar hovuzda.",
+      "sayA": "пруд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лес]] — ma’nosi?",
+      "opts": [
+       "joy, o‘rin",
+       "sanatoriy",
+       "o‘rmon",
+       "guldon, vaza"
+      ],
+      "a": "o‘rmon",
+      "why": "[[Летом мы часто в лесу.]] — Yozda biz tez-tez o‘rmondamiz.",
+      "say": "лес"
+     },
+     {
+      "t": "mcq",
+      "q": "[[аэропорт]] — ma’nosi?",
+      "opts": [
+       "aeroport",
+       "pochta",
+       "harf",
+       "gilam"
+      ],
+      "a": "aeroport",
+      "why": "[[Мой папа в аэропорту.]] — Otam aeroportda.",
+      "say": "аэропорт"
+     },
+     {
+      "t": "mcq",
+      "q": "«hovli» ruschada qaysi?",
+      "opts": [
+       "дерево",
+       "картина",
+       "двор",
+       "родственник"
+      ],
+      "a": "двор",
+      "why": "[[Наши дети во дворе.]] — Bolalarimiz hovlida.",
+      "sayA": "двор"
+     },
+     {
+      "t": "mcq",
+      "q": "«qirg‘oq» ruschada qaysi?",
+      "opts": [
+       "родственник",
+       "берег",
+       "автобус",
+       "одеяло"
+      ],
+      "a": "берег",
+      "why": "[[Лодка на берегу.]] — Qayiq qirg‘oqda.",
+      "sayA": "берег"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "pol",
+       "raqam; xona",
+       "niqob",
+       "do‘kon"
+      ],
+      "a": "pol",
+      "why": "[[пол]] — pol.",
+      "say": "пол"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пол]] — ma’nosi?",
+      "opts": [
+       "dunyo; tinchlik",
+       "vokzal",
+       "pol",
+       "sahifa"
+      ],
+      "a": "pol",
+      "why": "[[Мяч лежит на полу.]] — To‘p polda yotibdi.",
+      "say": "пол"
+     },
+     {
+      "t": "mcq",
+      "q": "[[угол]] — ma’nosi?",
+      "opts": [
+       "teatr",
+       "kreslo, yumshoq o‘rindiq",
+       "burchak",
+       "surat, foto"
+      ],
+      "a": "burchak",
+      "why": "[[Стул стоит в углу.]] — Stul burchakda turibdi.",
+      "say": "угол"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сегодня суббота. Все дома, но где они?\nДедушка в саду: там яблоки и груши.\nБабушка во дворе, она на стуле.\nМой брат на берегу, там его друзья.\nПапа в аэропорту. Он пилот.\nМоя комната — катастрофа! Книги на полу, мяч в углу.\nРубашка не в шкафу, она на лампе.\nА где кошка? Кошка в шкафу!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Bobosi qayerda?",
+      "opts": [
+       "hovlida",
+       "bog‘da",
+       "aeroportda",
+       "qirg‘oqda"
+      ],
+      "a": "bog‘da",
+      "why": "[[Дедушка в саду.]]",
+      "sayA": "Дедушка в саду."
+     },
+     {
+      "t": "mcq",
+      "q": "Otasining kasbi nima?",
+      "opts": [
+       "bog‘bon",
+       "uchuvchi",
+       "o‘qituvchi",
+       "haydovchi"
+      ],
+      "a": "uchuvchi",
+      "why": "[[Он пилот.]]",
+      "sayA": "Он пилот."
+     },
+     {
+      "t": "mcq",
+      "q": "Ko‘ylak qayerda?",
+      "opts": [
+       "polda",
+       "burchakda",
+       "shkafda",
+       "chiroqning ustida"
+      ],
+      "a": "chiroqning ustida",
+      "why": "[[она на лампе]]",
+      "sayA": "она на лампе"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Где мои вещи?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мама, где мой рюкзак?\nB: Он на полу, в углу.\nA: А где моя куртка?\nB: Куртка в шкафу.\nA: А где мяч?\nB: Мяч во дворе, в саду.\nA: А папа где?\nB: Папа ещё в аэропорту.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мама, где мой рюкзак?",
+       "А где мяч?",
+       "Он на полу, в углу.",
+       "Куртка в шкафу."
+      ],
+      "a": "Мама, где мой рюкзак?",
+      "why": "[[Мама, где мой рюкзак?]]",
+      "say": "Мама, где мой рюкзак?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он на полу, в углу.",
+       "Мама, где мой рюкзак?",
+       "А где моя куртка?",
+       "Мяч во дворе, в саду."
+      ],
+      "a": "Он на полу, в углу.",
+      "why": "[[Он на полу, в углу.]]",
+      "say": "Он на полу, в углу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А папа где?",
+       "Мяч во дворе, в саду.",
+       "А где моя куртка?",
+       "Он на полу, в углу."
+      ],
+      "a": "А где моя куртка?",
+      "why": "[[А где моя куртка?]]",
+      "say": "А где моя куртка?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он на полу, в углу.",
+       "Куртка в шкафу.",
+       "Мама, где мой рюкзак?",
+       "А где мяч?"
+      ],
+      "a": "Куртка в шкафу.",
+      "why": "[[Куртка в шкафу.]]",
+      "say": "Куртка в шкафу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А папа где?",
+       "А где мяч?",
+       "А где моя куртка?",
+       "Мяч во дворе, в саду."
+      ],
+      "a": "А где мяч?",
+      "why": "[[А где мяч?]]",
+      "say": "А где мяч?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мяч во дворе, в саду.",
+       "Папа ещё в аэропорту.",
+       "Куртка в шкафу.",
+       "А папа где?"
+      ],
+      "a": "Мяч во дворе, в саду.",
+      "why": "[[Мяч во дворе, в саду.]]",
+      "say": "Мяч во дворе, в саду."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А папа где?",
+       "Он на полу, в углу.",
+       "А где моя куртка?",
+       "Папа ещё в аэропорту."
+      ],
+      "a": "А папа где?",
+      "why": "[[А папа где?]]",
+      "say": "А папа где?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мама, где мой рюкзак?",
+       "Мяч во дворе, в саду.",
+       "Папа ещё в аэропорту.",
+       "А где моя куртка?"
+      ],
+      "a": "Папа ещё в аэропорту.",
+      "why": "[[Папа ещё в аэропорту.]]",
+      "say": "Папа ещё в аэропорту."
+     },
+     {
+      "t": "mcq",
+      "q": "Ryukzak qayerda?",
+      "opts": [
+       "stolda",
+       "shkafda",
+       "hovlida",
+       "polda, burchakda"
+      ],
+      "a": "polda, burchakda",
+      "why": "[[Он на полу, в углу.]]",
+      "say": "Он на полу, в углу."
+     },
+     {
+      "t": "mcq",
+      "q": "To‘p qayerda?",
+      "opts": [
+       "shkafda",
+       "aeroportda",
+       "polda",
+       "bog‘da"
+      ],
+      "a": "bog‘da",
+      "why": "[[Мяч во дворе, в саду.]]",
+      "say": "А где мяч? Мяч во дворе, в саду."
+     },
+     {
+      "t": "mcq",
+      "q": "Otasi qayerda?",
+      "opts": [
+       "ishxonada",
+       "hovlida",
+       "aeroportda",
+       "bog‘da"
+      ],
+      "a": "aeroportda",
+      "why": "[[Папа ещё в аэропорту.]]",
+      "say": "Папа ещё в аэропорту."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kim va nima qayerda ekanini 4 gapda yozing: сад, шкаф, пол, угол so‘zlarini ishlating.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Дедушка в саду. Рубашка в шкафу. Сумка на полу. Стул в углу.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 33,
+  "title": "Здесь, там, слева, справа",
+  "focus": "Narsaning o‘rnini ko‘rsatasiz: bu yerda, u yerda, chapda, o‘ngda, uzoqda.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Здесь, там, слева, справа",
+    "min": 12,
+    "explain": "[[Где?]] savoliga predlogsiz bitta so‘z bilan ham javob berish mumkin. Bu so‘zlar **o‘zgarmaydi**:\n\n[[здесь]] — bu yerda (rasmiyroq va so‘zlashuvda ham)\n[[тут]] — shu yerda (so‘zlashuvda)\n[[там]] — u yerda\n[[слева]] — chap tomonda (slEva)\n[[справа]] — o‘ng tomonda (sprAva)\n[[рядом]] — yonma-yon, yonida\n[[близко]] — yaqin, [[далеко]] — uzoq (dalekO)\n[[наверху]] — tepada, [[внизу]] — pastda\n[[дома]] — uyda\n\n**Qolip:** [[Где банк? Банк справа.]] — Bank qayerda? Bank o‘ngda.\n[[Слева аптека, справа парк.]] — Chapda dorixona, o‘ngda park.\n[[Остановка рядом.]] — Bekat yonginada.\n[[Театр далеко?]] [[Нет, близко.]] — Teatr uzoqmi? Yo‘q, yaqin.\n\n**Turish holati** — uchta tayyor so‘z (ruslar «bor» o‘rniga shularni aytadi):\n[[стоит]] — tik turibdi: [[Стакан стоит на столе.]] — Stakan stolda turibdi.\n[[лежит]] — yotibdi: [[Книга лежит на полу.]] — Kitob polda yotibdi.\n[[висит]] — osilib turibdi: [[Картина висит на стене.]] — Surat devorda osig‘liq.\nKo‘plikda: [[стоят]], [[лежат]], [[висят]]: [[Книги лежат на столе.]]\n\n⚠️ [[дома]] (dOma) — uyda; [[дома]] (domA) — uylar. Yozuvi bir xil, urg‘usi boshqa!\n⚠️ [[стоит]] (stoIt) — turibdi; [[стоит]] (stOit) — narxi … turadi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Chapda bank»:",
+      "opts": [
+       "Справа банк.",
+       "Рядом банк.",
+       "Слева банк.",
+       "Внизу банк."
+      ],
+      "a": "Слева банк.",
+      "why": "[[слева]] — chapda.",
+      "sayA": "слева"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Аптека далеко?]] — [[Нет, ___.]]",
+      "opts": [
+       "далеко",
+       "близко",
+       "наверху",
+       "там"
+      ],
+      "a": "близко",
+      "why": "«Yo‘q, yaqin»: [[Нет, близко.]]",
+      "sayA": "Нет, близко."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Картина ___ на стене.]] (osig‘liq)",
+      "opts": [
+       "висит",
+       "лежит",
+       "висят",
+       "лежат"
+      ],
+      "a": "висит",
+      "why": "Bitta surat devorda osilib turadi: [[Картина висит на стене.]]",
+      "sayA": "Картина висит на стене."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Книги ___ на полу.]] (yotibdi)",
+      "opts": [
+       "висят",
+       "лежит",
+       "лежат",
+       "висит"
+      ],
+      "a": "лежат",
+      "why": "Ko‘plik: [[Книги лежат на полу.]]",
+      "sayA": "Книги лежат на полу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Моя комната наверху.]] — ma’nosi?",
+      "opts": [
+       "Xonam pastda.",
+       "Xonam yonginada.",
+       "Xonam o‘ngda.",
+       "Xonam tepada."
+      ],
+      "a": "Xonam tepada.",
+      "why": "[[наверху]] — tepada.",
+      "say": "Моя комната наверху."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi so‘z «bu yerda» degani?",
+      "opts": [
+       "где",
+       "там",
+       "здесь",
+       "внизу"
+      ],
+      "a": "здесь",
+      "why": "[[здесь]] — bu yerda.",
+      "sayA": "здесь"
+     },
+     {
+      "t": "gap",
+      "q": "«Park o‘ng tomonda»: Парк ___.",
+      "a": "справа",
+      "why": "[[Парк справа.]]",
+      "sayA": "Парк справа."
+     },
+     {
+      "t": "gap",
+      "q": "«Anna u yerda»: Анна ___.",
+      "a": "там",
+      "why": "[[Анна там.]]",
+      "sayA": "Анна там."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "здесь",
+      "pos": "",
+      "uz": "bu yerda",
+      "ex": "Вы живёте здесь? — Siz shu yerda yashaysizmi?",
+      "pic": "📍"
+     },
+     {
+      "w": "слева",
+      "pos": "",
+      "uz": "chap tomonda",
+      "ex": "Слева парк, а справа школа. — Chapda park, o‘ngda maktab",
+      "pic": "⬅️"
+     },
+     {
+      "w": "справа",
+      "pos": "",
+      "uz": "o‘ng tomonda",
+      "ex": "Справа новая аптека. — O‘ngda yangi dorixona",
+      "pic": "➡️"
+     },
+     {
+      "w": "рядом",
+      "pos": "",
+      "uz": "yonida, yaqin joyda",
+      "ex": "Мой офис рядом. — Ofisim shu yaqinda",
+      "pic": "🤝"
+     },
+     {
+      "w": "далеко",
+      "pos": "",
+      "uz": "uzoq",
+      "ex": "Вокзал очень далеко. — Vokzal juda uzoq",
+      "pic": "🛤️"
+     },
+     {
+      "w": "близко",
+      "pos": "",
+      "uz": "yaqin",
+      "ex": "Школа близко, вот она. — Maktab yaqin, mana u",
+      "pic": "🎯"
+     },
+     {
+      "w": "наверху",
+      "pos": "",
+      "uz": "tepada",
+      "ex": "Моя комната наверху. — Mening xonam tepada",
+      "pic": "⬆️"
+     },
+     {
+      "w": "внизу",
+      "pos": "",
+      "uz": "pastda",
+      "ex": "Кухня внизу, а спальня наверху. — Oshxona pastda, yotoqxona tepada",
+      "pic": "⬇️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[наверху]] — ma’nosi?",
+      "opts": [
+       "tepada",
+       "va",
+       "kit",
+       "mehmonxona, otel"
+      ],
+      "a": "tepada",
+      "why": "[[Моя комната наверху.]] — Mening xonam tepada.",
+      "say": "наверху"
+     },
+     {
+      "t": "mcq",
+      "q": "[[справа]] — ma’nosi?",
+      "opts": [
+       "o‘ng tomonda",
+       "koinot",
+       "ko‘zoynak",
+       "salom, assalomu alaykum (rasmiy)"
+      ],
+      "a": "o‘ng tomonda",
+      "why": "[[Справа новая аптека.]] — O‘ngda yangi dorixona.",
+      "say": "справа"
+     },
+     {
+      "t": "mcq",
+      "q": "«uzoq» ruschada qaysi?",
+      "opts": [
+       "далеко",
+       "жираф",
+       "супруги",
+       "санаторий"
+      ],
+      "a": "далеко",
+      "why": "[[Вокзал очень далеко.]] — Vokzal juda uzoq.",
+      "sayA": "далеко"
+     },
+     {
+      "t": "mcq",
+      "q": "«yaqin» ruschada qaysi?",
+      "opts": [
+       "близко",
+       "лифт",
+       "вы",
+       "компьютер"
+      ],
+      "a": "близко",
+      "why": "[[Школа близко, вот она.]] — Maktab yaqin, mana u.",
+      "sayA": "близко"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qo‘shni (erkak)",
+       "kitob",
+       "yaqin",
+       "sen"
+      ],
+      "a": "yaqin",
+      "why": "[[близко]] — yaqin.",
+      "say": "близко"
+     },
+     {
+      "t": "mcq",
+      "q": "«yonida, yaqin joyda» ruschada qaysi?",
+      "opts": [
+       "дедушка",
+       "наверху",
+       "здравствуйте",
+       "рядом"
+      ],
+      "a": "рядом",
+      "why": "[[Мой офис рядом.]] — Ofisim shu yaqinda.",
+      "sayA": "рядом"
+     },
+     {
+      "t": "mcq",
+      "q": "[[здесь]] — ma’nosi?",
+      "opts": [
+       "yaxshi",
+       "stansiya, bekat (metro)",
+       "bu yerda",
+       "yonida, yaqin joyda"
+      ],
+      "a": "bu yerda",
+      "why": "[[Вы живёте здесь?]] — Siz shu yerda yashaysizmi?.",
+      "say": "здесь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[близко]] — ma’nosi?",
+      "opts": [
+       "dunyo; tinchlik",
+       "yomon",
+       "it",
+       "yaqin"
+      ],
+      "a": "yaqin",
+      "why": "[[Школа близко, вот она.]] — Maktab yaqin, mana u.",
+      "say": "близко"
+     },
+     {
+      "t": "mcq",
+      "q": "«chap tomonda» ruschada qaysi?",
+      "opts": [
+       "объявление",
+       "слева",
+       "жена",
+       "далеко"
+      ],
+      "a": "слева",
+      "why": "[[Слева парк, а справа школа.]] — Chapda park, o‘ngda maktab.",
+      "sayA": "слева"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jurnal",
+       "o‘ng tomonda",
+       "uzuk",
+       "pasport"
+      ],
+      "a": "o‘ng tomonda",
+      "why": "[[справа]] — o‘ng tomonda.",
+      "say": "справа"
+     },
+     {
+      "t": "mcq",
+      "q": "[[внизу]] — ma’nosi?",
+      "opts": [
+       "xayr (do‘stona)",
+       "pastda",
+       "sport",
+       "burun"
+      ],
+      "a": "pastda",
+      "why": "[[Кухня внизу, а спальня наверху.]] — Oshxona pastda, yotoqxona tepada.",
+      "say": "внизу"
+     },
+     {
+      "t": "mcq",
+      "q": "[[далеко]] — ma’nosi?",
+      "opts": [
+       "bola, chaqaloq",
+       "mushuk (erkak)",
+       "uzoq",
+       "e’lon"
+      ],
+      "a": "uzoq",
+      "why": "[[Вокзал очень далеко.]] — Vokzal juda uzoq.",
+      "say": "далеко"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘ng tomonda» ruschada qaysi?",
+      "opts": [
+       "портфель",
+       "справа",
+       "близко",
+       "город"
+      ],
+      "a": "справа",
+      "why": "[[Справа новая аптека.]] — O‘ngda yangi dorixona.",
+      "sayA": "справа"
+     },
+     {
+      "t": "mcq",
+      "q": "«bu yerda» ruschada qaysi?",
+      "opts": [
+       "здесь",
+       "зять",
+       "нормально",
+       "библиотека"
+      ],
+      "a": "здесь",
+      "why": "[[Вы живёте здесь?]] — Siz shu yerda yashaysizmi?.",
+      "sayA": "здесь"
+     },
+     {
+      "t": "mcq",
+      "q": "«pastda» ruschada qaysi?",
+      "opts": [
+       "друг",
+       "внизу",
+       "зеркало",
+       "или"
+      ],
+      "a": "внизу",
+      "why": "[[Кухня внизу, а спальня наверху.]] — Oshxona pastda, yotoqxona tepada.",
+      "sayA": "внизу"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рядом]] — ma’nosi?",
+      "opts": [
+       "vaqt",
+       "oila",
+       "yonida, yaqin joyda",
+       "hamkasb"
+      ],
+      "a": "yonida, yaqin joyda",
+      "why": "[[Мой офис рядом.]] — Ofisim shu yaqinda.",
+      "say": "рядом"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yonida, yaqin joyda",
+       "iltimos; arzimaydi",
+       "nevara (o‘g‘il)",
+       "u yerda"
+      ],
+      "a": "yonida, yaqin joyda",
+      "why": "[[рядом]] — yonida, yaqin joyda.",
+      "say": "рядом"
+     },
+     {
+      "t": "mcq",
+      "q": "«tepada» ruschada qaysi?",
+      "opts": [
+       "внизу",
+       "наверху",
+       "пляж",
+       "берег"
+      ],
+      "a": "наверху",
+      "why": "[[Моя комната наверху.]] — Mening xonam tepada.",
+      "sayA": "наверху"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "do‘stlar",
+       "tepada",
+       "koinot",
+       "do‘kon"
+      ],
+      "a": "tepada",
+      "why": "[[наверху]] — tepada.",
+      "say": "наверху"
+     },
+     {
+      "t": "mcq",
+      "q": "[[слева]] — ma’nosi?",
+      "opts": [
+       "ko‘rpa",
+       "fil",
+       "to‘tiqush",
+       "chap tomonda"
+      ],
+      "a": "chap tomonda",
+      "why": "[[Слева парк, а справа школа.]] — Chapda park, o‘ngda maktab.",
+      "say": "слева"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Добрый день! Вот наша новая квартира.\nЗдесь кухня, а там большая комната.\nСлева окно, справа шкаф.\nКартина висит на стене, книги лежат на столе.\nЛампа стоит в углу.\nМоя комната наверху, а комната брата внизу.\nМагазин и аптека рядом, остановка тоже близко.\nА вот моя школа далеко!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "O‘ng tomonda nima bor?",
+      "opts": [
+       "chiroq",
+       "shkaf",
+       "deraza",
+       "surat"
+      ],
+      "a": "shkaf",
+      "why": "[[справа шкаф]]",
+      "sayA": "справа шкаф"
+     },
+     {
+      "t": "mcq",
+      "q": "Chiroq qayerda turibdi?",
+      "opts": [
+       "devorda",
+       "stolda",
+       "burchakda",
+       "tepada"
+      ],
+      "a": "burchakda",
+      "why": "[[Лампа стоит в углу.]]",
+      "sayA": "Лампа стоит в углу."
+     },
+     {
+      "t": "mcq",
+      "q": "Nima uzoqda?",
+      "opts": [
+       "bekat",
+       "do‘kon",
+       "dorixona",
+       "maktab"
+      ],
+      "a": "maktab",
+      "why": "[[моя школа далеко]]",
+      "sayA": "моя школа далеко"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Где музей?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Извините, где музей?\nB: Музей там, справа.\nA: Это далеко?\nB: Нет, очень близко. Рядом банк и парк.\nA: А где остановка?\nB: Остановка слева, вот она.\nA: Спасибо большое!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Извините, где музей?",
+       "А где остановка?",
+       "Остановка слева, вот она.",
+       "Нет, очень близко. Рядом банк и парк."
+      ],
+      "a": "Извините, где музей?",
+      "why": "[[Извините, где музей?]]",
+      "say": "Извините, где музей?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Извините, где музей?",
+       "Музей там, справа.",
+       "Нет, очень близко. Рядом банк и парк.",
+       "А где остановка?"
+      ],
+      "a": "Музей там, справа.",
+      "why": "[[Музей там, справа.]]",
+      "say": "Музей там, справа."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Музей там, справа.",
+       "Спасибо большое!",
+       "А где остановка?",
+       "Это далеко?"
+      ],
+      "a": "Это далеко?",
+      "why": "[[Это далеко?]]",
+      "say": "Это далеко?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А где остановка?",
+       "Спасибо большое!",
+       "Извините, где музей?",
+       "Нет, очень близко. Рядом банк и парк."
+      ],
+      "a": "Нет, очень близко. Рядом банк и парк.",
+      "why": "[[Нет, очень близко. Рядом банк и парк.]]",
+      "say": "Нет, очень близко. Рядом банк и парк."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо большое!",
+       "Нет, очень близко. Рядом банк и парк.",
+       "Извините, где музей?",
+       "А где остановка?"
+      ],
+      "a": "А где остановка?",
+      "why": "[[А где остановка?]]",
+      "say": "А где остановка?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это далеко?",
+       "Остановка слева, вот она.",
+       "Извините, где музей?",
+       "Музей там, справа."
+      ],
+      "a": "Остановка слева, вот она.",
+      "why": "[[Остановка слева, вот она.]]",
+      "say": "Остановка слева, вот она."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо большое!",
+       "Извините, где музей?",
+       "Музей там, справа.",
+       "А где остановка?"
+      ],
+      "a": "Спасибо большое!",
+      "why": "[[Спасибо большое!]]",
+      "say": "Спасибо большое!"
+     },
+     {
+      "t": "mcq",
+      "q": "Muzey qaysi tomonda?",
+      "opts": [
+       "pastda",
+       "chapda",
+       "o‘ngda",
+       "tepada"
+      ],
+      "a": "o‘ngda",
+      "why": "[[Музей там, справа.]]",
+      "say": "Музей там, справа."
+     },
+     {
+      "t": "mcq",
+      "q": "Muzey uzoqmi?",
+      "opts": [
+       "ha, uzoq",
+       "ha, juda uzoq",
+       "aytilmagan",
+       "yo‘q, juda yaqin"
+      ],
+      "a": "yo‘q, juda yaqin",
+      "why": "[[Нет, очень близко.]]",
+      "say": "Это далеко? Нет, очень близко. Рядом банк и парк."
+     },
+     {
+      "t": "mcq",
+      "q": "Chap tomonda nima bor?",
+      "opts": [
+       "bekat",
+       "park",
+       "muzey",
+       "bank"
+      ],
+      "a": "bekat",
+      "why": "[[Остановка слева.]]",
+      "say": "Остановка слева, вот она."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Ko‘changizni ta’riflang: chapda, o‘ngda, yaqinda, uzoqda nima bor? (4 gap)",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Слева парк, а справа банк. Аптека рядом. Остановка близко. Вокзал далеко.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 34,
+  "title": "Я в Ташкенте: shahar, davlat, tomonlar",
+  "focus": "Qaysi shahar va davlatda ekaningizni, u qaysi tomonda joylashganini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Я в Ташкенте: shahar, davlat, tomonlar",
+    "min": 12,
+    "explain": "Shahar va davlat nomlari ham o‘zgaradi. Predlogi — **в**.\n\n**Undosh** + **-е**: [[Ташкент]] → [[в Ташкенте]], [[Самарканд]] → [[в Самарканде]], [[Узбекистан]] → [[в Узбекистане]], [[Казахстан]] → [[в Казахстане]]\n**-а** → **-е**: [[Москва]] → [[в Москве]], [[Бухара]] → [[в Бухаре]], [[Анкара]] → [[в Анкаре]]\n**-ия** → **-ии**: [[Россия]] → [[в России]], [[Турция]] → [[в Турции]], [[Италия]] → [[в Италии]]\n**-ь (ona rodi)** → **-и**: [[Казань]] → [[в Казани]]\n**O‘zgarmaydi:** [[Сочи]] → [[в Сочи]], [[Тбилиси]] → [[в Тбилиси]], [[Баку]] → [[в Баку]]\n**в / ф + undosh oldida — во:** [[Франция]] → [[во Франции]]\n\n**Dunyo tomonlari** — predlogi **на**:\n[[север]] → [[на севере]] — shimolda, [[юг]] → [[на юге]] — janubda\n[[запад]] → [[на западе]] — g‘arbda, [[восток]] → [[на востоке]] — sharqda\n\n[[Хива на западе, а Термез на юге.]] — Xiva g‘arbda, Termiz janubda.\n[[Москва — столица России.]] — Moskva — Rossiyaning poytaxti.\n[[Мой дом в деревне.]] — Uyim qishloqda.\n[[Вы в какой стране?]] — Siz qaysi davlatdasiz?\n\nBu kelishik **о** (haqida) predlogi bilan ham keladi: [[о Москве]] — Moskva haqida, [[о городе]] — shahar haqida.\n\n⚠️ O‘zbekchada davlat nomlari ko‘pincha o‘zgaradi: «Rossiya» — [[Россия]], «Turkiya» — [[Турция]], «Xitoy» — [[Китай]] ([[в Китае]]). Ruscha nomga o‘zbekcha «-da» qo‘shmang: to‘g‘risi [[в России]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мой брат в Москв___.]]",
+      "opts": [
+       "и",
+       "у",
+       "а",
+       "е"
+      ],
+      "a": "е",
+      "why": "а o‘rniga е: [[Мой брат в Москве.]]",
+      "sayA": "Мой брат в Москве."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Анна живёт в Росси___.]]",
+      "opts": [
+       "е",
+       "ю",
+       "я",
+       "и"
+      ],
+      "a": "и",
+      "why": "-ия → -ии: [[Анна живёт в России.]]",
+      "sayA": "Анна живёт в России."
+     },
+     {
+      "t": "mcq",
+      "q": "«Termiz janubda»:",
+      "opts": [
+       "Термез в юге.",
+       "Термез на севере.",
+       "Термез на юге.",
+       "Термез на юг."
+      ],
+      "a": "Термез на юге.",
+      "why": "Tomonlar — **на**: [[Термез на юге.]]",
+      "sayA": "Термез на юге."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы ___ Франции.]]",
+      "opts": [
+       "на",
+       "о",
+       "в",
+       "во"
+      ],
+      "a": "во",
+      "why": "ф + undosh oldida **во**: [[Мы во Франции.]]",
+      "sayA": "Мы во Франции."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri?",
+      "opts": [
+       "Они в Соче.",
+       "Они в Сочу.",
+       "Они в Сочи.",
+       "Они на Сочи."
+      ],
+      "a": "Они в Сочи.",
+      "why": "[[Сочи]] o‘zgarmaydi: [[Они в Сочи.]]",
+      "sayA": "Сочи"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мой дом в деревне.]] — ma’nosi?",
+      "opts": [
+       "Uyim shimolda.",
+       "Uyim qishloqda.",
+       "Uyim shaharda.",
+       "Uyim poytaxtda."
+      ],
+      "a": "Uyim qishloqda.",
+      "why": "[[деревня]] — qishloq.",
+      "say": "Мой дом в деревне."
+     },
+     {
+      "t": "gap",
+      "q": "«Biz Toshkentdamiz»: Мы в ___.",
+      "a": "Ташкенте",
+      "why": "[[Мы в Ташкенте.]]",
+      "sayA": "Мы в Ташкенте."
+     },
+     {
+      "t": "gap",
+      "q": "«Samarqand O‘zbekistonda»: Самарканд в ___.",
+      "a": "Узбекистане",
+      "why": "[[Самарканд в Узбекистане.]]",
+      "sayA": "Самарканд в Узбекистане."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "страна",
+      "pos": "",
+      "uz": "mamlakat",
+      "ex": "Узбекистан — красивая страна. — O‘zbekiston — chiroyli mamlakat",
+      "pic": "🗺️"
+     },
+     {
+      "w": "континент",
+      "pos": "",
+      "uz": "qit’a",
+      "ex": "Азия — большой континент. — Osiyo — katta qit’a",
+      "pic": "🌏"
+     },
+     {
+      "w": "деревня",
+      "pos": "",
+      "uz": "qishloq",
+      "ex": "Мои бабушка и дедушка в деревне. — Buvim va bobom qishloqda",
+      "pic": "🏘️"
+     },
+     {
+      "w": "север",
+      "pos": "",
+      "uz": "shimol",
+      "ex": "Мой друг живёт на севере. — Do‘stim shimolda yashaydi",
+      "pic": "🧭"
+     },
+     {
+      "w": "юг",
+      "pos": "",
+      "uz": "janub",
+      "ex": "Термез на юге. — Termiz janubda",
+      "pic": "☀️"
+     },
+     {
+      "w": "запад",
+      "pos": "",
+      "uz": "g‘arb",
+      "ex": "Хива и Нукус на западе. — Xiva va Nukus g‘arbda",
+      "pic": "🌅"
+     },
+     {
+      "w": "восток",
+      "pos": "",
+      "uz": "sharq",
+      "ex": "Фергана на востоке. — Farg‘ona sharqda",
+      "pic": "🌄"
+     },
+     {
+      "w": "карта",
+      "pos": "",
+      "uz": "xarita; karta",
+      "ex": "Карта висит на стене. — Xarita devorda osig‘liq",
+      "pic": "🧾"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«shimol» ruschada qaysi?",
+      "opts": [
+       "кит",
+       "кухня",
+       "север",
+       "щётка"
+      ],
+      "a": "север",
+      "why": "[[Мой друг живёт на севере.]] — Do‘stim shimolda yashaydi.",
+      "sayA": "север"
+     },
+     {
+      "t": "mcq",
+      "q": "[[север]] — ma’nosi?",
+      "opts": [
+       "dazmol",
+       "shimol",
+       "ona (rasmiyroq)",
+       "kim"
+      ],
+      "a": "shimol",
+      "why": "[[Мой друг живёт на севере.]] — Do‘stim shimolda yashaydi.",
+      "say": "север"
+     },
+     {
+      "t": "mcq",
+      "q": "[[карта]] — ma’nosi?",
+      "opts": [
+       "xarita; karta",
+       "shunday, shunaqa",
+       "maydon",
+       "kassa"
+      ],
+      "a": "xarita; karta",
+      "why": "[[Карта висит на стене.]] — Xarita devorda osig‘liq.",
+      "say": "карта"
+     },
+     {
+      "t": "mcq",
+      "q": "«g‘arb» ruschada qaysi?",
+      "opts": [
+       "проблема",
+       "театр",
+       "пожалуйста",
+       "запад"
+      ],
+      "a": "запад",
+      "why": "[[Хива и Нукус на западе.]] — Xiva va Nukus g‘arbda.",
+      "sayA": "запад"
+     },
+     {
+      "t": "mcq",
+      "q": "«qit’a» ruschada qaysi?",
+      "opts": [
+       "континент",
+       "мост",
+       "дверь",
+       "друзья"
+      ],
+      "a": "континент",
+      "why": "[[Азия — большой континент.]] — Osiyo — katta qit’a.",
+      "sayA": "континент"
+     },
+     {
+      "t": "mcq",
+      "q": "«xarita; karta» ruschada qaysi?",
+      "opts": [
+       "место",
+       "машина",
+       "дочь",
+       "карта"
+      ],
+      "a": "карта",
+      "why": "[[Карта висит на стене.]] — Xarita devorda osig‘liq.",
+      "sayA": "карта"
+     },
+     {
+      "t": "mcq",
+      "q": "«janub» ruschada qaysi?",
+      "opts": [
+       "юг",
+       "больница",
+       "гараж",
+       "утюг"
+      ],
+      "a": "юг",
+      "why": "[[Термез на юге.]] — Termiz janubda.",
+      "sayA": "юг"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "darvoza",
+       "shimol",
+       "tushunarli, ravshan",
+       "cho‘tka"
+      ],
+      "a": "shimol",
+      "why": "[[север]] — shimol.",
+      "say": "север"
+     },
+     {
+      "t": "mcq",
+      "q": "[[запад]] — ma’nosi?",
+      "opts": [
+       "ona (rasmiyroq)",
+       "g‘arb",
+       "savol",
+       "jirafa"
+      ],
+      "a": "g‘arb",
+      "why": "[[Хива и Нукус на западе.]] — Xiva va Nukus g‘arbda.",
+      "say": "запад"
+     },
+     {
+      "t": "mcq",
+      "q": "[[юг]] — ma’nosi?",
+      "opts": [
+       "chap tomonda",
+       "janub",
+       "odamlar",
+       "takt (musiqada)"
+      ],
+      "a": "janub",
+      "why": "[[Термез на юге.]] — Termiz janubda.",
+      "say": "юг"
+     },
+     {
+      "t": "mcq",
+      "q": "«qishloq» ruschada qaysi?",
+      "opts": [
+       "деревня",
+       "луна",
+       "и",
+       "лист"
+      ],
+      "a": "деревня",
+      "why": "[[Мои бабушка и дедушка в деревне.]] — Buvim va bobom qishloqda.",
+      "sayA": "деревня"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xotin",
+       "qo‘shni (ayol)",
+       "uzuk",
+       "xarita; karta"
+      ],
+      "a": "xarita; karta",
+      "why": "[[карта]] — xarita; karta.",
+      "say": "карта"
+     },
+     {
+      "t": "mcq",
+      "q": "[[восток]] — ma’nosi?",
+      "opts": [
+       "siz (hurmat; ko‘pchilik)",
+       "sharq",
+       "so‘z",
+       "mehmonxona, otel"
+      ],
+      "a": "sharq",
+      "why": "[[Фергана на востоке.]] — Farg‘ona sharqda.",
+      "say": "восток"
+     },
+     {
+      "t": "mcq",
+      "q": "«sharq» ruschada qaysi?",
+      "opts": [
+       "цирк",
+       "сын",
+       "музей",
+       "восток"
+      ],
+      "a": "восток",
+      "why": "[[Фергана на востоке.]] — Farg‘ona sharqda.",
+      "sayA": "восток"
+     },
+     {
+      "t": "mcq",
+      "q": "«mamlakat» ruschada qaysi?",
+      "opts": [
+       "машина",
+       "ваза",
+       "ясно",
+       "страна"
+      ],
+      "a": "страна",
+      "why": "[[Узбекистан — красивая страна.]] — O‘zbekiston — chiroyli mamlakat.",
+      "sayA": "страна"
+     },
+     {
+      "t": "mcq",
+      "q": "[[страна]] — ma’nosi?",
+      "opts": [
+       "ism",
+       "shunday, shunaqa",
+       "shimol",
+       "mamlakat"
+      ],
+      "a": "mamlakat",
+      "why": "[[Узбекистан — красивая страна.]] — O‘zbekiston — chiroyli mamlakat.",
+      "say": "страна"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "koinot",
+       "kitob",
+       "juda",
+       "qishloq"
+      ],
+      "a": "qishloq",
+      "why": "[[деревня]] — qishloq.",
+      "say": "деревня"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shunday, shunaqa",
+       "g‘arb",
+       "takt (musiqada)",
+       "poytaxt"
+      ],
+      "a": "g‘arb",
+      "why": "[[запад]] — g‘arb.",
+      "say": "запад"
+     },
+     {
+      "t": "mcq",
+      "q": "[[деревня]] — ma’nosi?",
+      "opts": [
+       "qishloq",
+       "oila",
+       "poytaxt",
+       "sharq"
+      ],
+      "a": "qishloq",
+      "why": "[[Мои бабушка и дедушка в деревне.]] — Buvim va bobom qishloqda.",
+      "say": "деревня"
+     },
+     {
+      "t": "mcq",
+      "q": "[[континент]] — ma’nosi?",
+      "opts": [
+       "dugona",
+       "sochiq",
+       "erkak",
+       "qit’a"
+      ],
+      "a": "qit’a",
+      "why": "[[Азия — большой континент.]] — Osiyo — katta qit’a.",
+      "say": "континент"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Привет! Меня зовут Мадина. Я живу в Узбекистане.\nВот моя карта. Она висит на стене.\nНаша столица — Ташкент. Он на востоке.\nФергана тоже на востоке, а Хива на западе.\nТермез на юге, там тепло.\nМой брат в России, в Москве. Моя тётя в Турции.\nЕё дом в Анкаре, в центре города.\nА мои бабушка и дедушка в деревне. Там сад и мост!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Termiz qayerda?",
+      "opts": [
+       "g‘arbda",
+       "janubda",
+       "sharqda",
+       "shimolda"
+      ],
+      "a": "janubda",
+      "why": "[[Термез на юге, там тепло.]]",
+      "sayA": "Термез на юге, там тепло."
+     },
+     {
+      "t": "mcq",
+      "q": "Madinaning xolasi yoki ammasi qaysi davlatda?",
+      "opts": [
+       "O‘zbekistonda",
+       "Rossiyada",
+       "Turkiyada",
+       "Fransiyada"
+      ],
+      "a": "Turkiyada",
+      "why": "[[Моя тётя в Турции.]]",
+      "sayA": "Моя тётя в Турции."
+     },
+     {
+      "t": "mcq",
+      "q": "Bobosi va buvisi qayerda?",
+      "opts": [
+       "Toshkentda",
+       "Moskvada",
+       "Anqarada",
+       "qishloqda"
+      ],
+      "a": "qishloqda",
+      "why": "[[мои бабушка и дедушка в деревне]]",
+      "sayA": "мои бабушка и дедушка в деревне"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ты в какой стране?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Алло, Максим! Ты сейчас в России?\nB: Нет, я в Италии, в Риме.\nA: Здорово! А где Ольга?\nB: Ольга в Казани, а Иван в Сочи.\nA: Сочи на севере?\nB: Нет, что ты! Сочи на юге.\nA: А я в Узбекистане, в деревне.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А я в Узбекистане, в деревне.",
+       "Алло, Максим! Ты сейчас в России?",
+       "Нет, что ты! Сочи на юге.",
+       "Здорово! А где Ольга?"
+      ],
+      "a": "Алло, Максим! Ты сейчас в России?",
+      "why": "[[Алло, Максим! Ты сейчас в России?]]",
+      "say": "Алло, Максим! Ты сейчас в России?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, я в Италии, в Риме.",
+       "Здорово! А где Ольга?",
+       "Нет, что ты! Сочи на юге.",
+       "А я в Узбекистане, в деревне."
+      ],
+      "a": "Нет, я в Италии, в Риме.",
+      "why": "[[Нет, я в Италии, в Риме.]]",
+      "say": "Нет, я в Италии, в Риме."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А я в Узбекистане, в деревне.",
+       "Здорово! А где Ольга?",
+       "Ольга в Казани, а Иван в Сочи.",
+       "Сочи на севере?"
+      ],
+      "a": "Здорово! А где Ольга?",
+      "why": "[[Здорово! А где Ольга?]]",
+      "say": "Здорово! А где Ольга?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ольга в Казани, а Иван в Сочи.",
+       "Сочи на севере?",
+       "А я в Узбекистане, в деревне.",
+       "Здорово! А где Ольга?"
+      ],
+      "a": "Ольга в Казани, а Иван в Сочи.",
+      "why": "[[Ольга в Казани, а Иван в Сочи.]]",
+      "say": "Ольга в Казани, а Иван в Сочи."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сочи на севере?",
+       "Нет, что ты! Сочи на юге.",
+       "Ольга в Казани, а Иван в Сочи.",
+       "Здорово! А где Ольга?"
+      ],
+      "a": "Сочи на севере?",
+      "why": "[[Сочи на севере?]]",
+      "say": "Сочи на севере?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ольга в Казани, а Иван в Сочи.",
+       "Здорово! А где Ольга?",
+       "Нет, что ты! Сочи на юге.",
+       "Сочи на севере?"
+      ],
+      "a": "Нет, что ты! Сочи на юге.",
+      "why": "[[Нет, что ты! Сочи на юге.]]",
+      "say": "Нет, что ты! Сочи на юге."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А я в Узбекистане, в деревне.",
+       "Алло, Максим! Ты сейчас в России?",
+       "Здорово! А где Ольга?",
+       "Сочи на севере?"
+      ],
+      "a": "А я в Узбекистане, в деревне.",
+      "why": "[[А я в Узбекистане, в деревне.]]",
+      "say": "А я в Узбекистане, в деревне."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim qaysi shaharda?",
+      "opts": [
+       "Rimda",
+       "Moskvada",
+       "Qozonda",
+       "Sochida"
+      ],
+      "a": "Rimda",
+      "why": "[[Нет, я в Италии, в Риме.]]",
+      "say": "Нет, я в Италии, в Риме."
+     },
+     {
+      "t": "mcq",
+      "q": "Qozonda kim?",
+      "opts": [
+       "Olga",
+       "Anna",
+       "Ivan",
+       "Maksim"
+      ],
+      "a": "Olga",
+      "why": "[[Ольга в Казани.]]",
+      "say": "Ольга в Казани, а Иван в Сочи."
+     },
+     {
+      "t": "mcq",
+      "q": "Sochi qayerda?",
+      "opts": [
+       "shimolda",
+       "g‘arbda",
+       "janubda",
+       "sharqda"
+      ],
+      "a": "janubda",
+      "why": "[[Сочи на юге.]]",
+      "say": "Сочи на севере? Нет, что ты! Сочи на юге."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "O‘zingiz, oilangiz va shahringiz haqida yozing: qaysi davlat, shahar, tomon (4–5 gap).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 12,
+    "min_words": 12,
+    "model": "Я живу в Узбекистане, в Самарканде. Моя сестра в Ташкенте. Мой дядя в России. Бухара на западе.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 35,
+  "title": "5-hafta takrori: Где?",
+  "focus": "в / на, -е / -и / -у qo‘shimchalari va joy so‘zlarini mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 5-hafta takrori: Где?",
+    "min": 12,
+    "explain": "**Predlojniy kelishik** — savoli [[Где?]] Qolip: в yoki на + ot.\n\n**Qo‘shimchalar:**\nodatda **-е**: [[в парке]], [[в школе]], [[в селе]], [[в музее]], [[в словаре]]\n-ия, -ие, -ий → **-ии**: [[на станции]], [[в здании]], [[в санатории]]\nona rodi, -ь → **-и**: [[на площади]], [[в тетради]], [[в Казани]]\nalohida so‘zlar → **-у**: [[в саду]], [[в лесу]], [[в шкафу]], [[в углу]], [[в аэропорту]], [[на мосту]], [[на полу]], [[на берегу]]\no‘zgarmaydi: [[в метро]], [[в Сочи]], [[на фото]]\n\n**в** — ichida, yopiq joy, shahar va davlat: [[в банке]], [[в Бухаре]], [[в Турции]]\n**на** — ustida, ochiq joy, tadbir: [[на столе]], [[на улице]], [[на уроке]], [[на концерте]]\n**на** yodlanadi: [[на заводе]], [[на почте]], [[на вокзале]], [[на рынке]], [[на работе]], [[на севере]], [[на юге]]\n**во**: [[во дворе]], [[во Франции]]\n\n**Joy so‘zlari:** [[здесь]], [[там]], [[слева]], [[справа]], [[рядом]], [[близко]], [[далеко]], [[наверху]], [[внизу]], [[дома]]\n**Holat:** [[стоит]] / [[стоят]], [[лежит]] / [[лежат]], [[висит]] / [[висят]]\n\n**Diqqat:** [[в столе]] — stol ichida, [[на столе]] — stol ustida. [[в банке]] — bankda, [[дома]] — uyda.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Папа ___ работе, ___ банке.]] (tartib bilan)",
+      "opts": [
+       "в, на",
+       "на, на",
+       "на, в",
+       "в, в"
+      ],
+      "a": "на, в",
+      "why": "[[Папа на работе, в банке.]] ([[на работе]] — ishda, [[в банке]] — bankda.)",
+      "sayA": "Папа на, в работе, на, в банке."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы в здани___ театра.]] (binosida)",
+      "opts": [
+       "ю",
+       "я",
+       "е",
+       "и"
+      ],
+      "a": "и",
+      "why": "-ие → -ии: [[Мы в здании театра.]]",
+      "sayA": "Мы в здании театра."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Одежда в шкаф___.]]",
+      "opts": [
+       "а",
+       "и",
+       "е",
+       "у"
+      ],
+      "a": "у",
+      "why": "[[Одежда в шкафу.]]",
+      "sayA": "Одежда в шкафу."
+     },
+     {
+      "t": "mcq",
+      "q": "«Lug‘atda»:",
+      "opts": [
+       "в словаре",
+       "в словарь",
+       "в словаря",
+       "в словари"
+      ],
+      "a": "в словаре",
+      "why": "[[словарь]] — ota rodi: [[в словаре]].",
+      "sayA": "словарь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Лампы ___ на столе.]] (turibdi)",
+      "opts": [
+       "висит",
+       "лежит",
+       "стоит",
+       "стоят"
+      ],
+      "a": "стоят",
+      "why": "Ko‘plik: [[Лампы стоят на столе.]]",
+      "sayA": "Лампы стоят на столе."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap **xato**?",
+      "opts": [
+       "Дети во дворе.",
+       "Он на стадионе.",
+       "Мама в почте.",
+       "Мы на вокзале."
+      ],
+      "a": "Мама в почте.",
+      "why": "To‘g‘risi: [[Мама на почте.]]",
+      "sayA": "Мама на почте."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вокзал далеко, а рынок рядом.]] — ma’nosi?",
+      "opts": [
+       "Vokzal uzoq, bozor esa yaqin.",
+       "Vokzal yaqin, bozor esa uzoq.",
+       "Vokzal ham, bozor ham yaqin.",
+       "Vokzal chapda, bozor o‘ngda."
+      ],
+      "a": "Vokzal uzoq, bozor esa yaqin.",
+      "why": "[[далеко]] — uzoq, [[рядом]] — yonda, yaqin.",
+      "say": "Вокзал далеко, а рынок рядом."
+     },
+     {
+      "t": "gap",
+      "q": "«Biz maydondamiz» (площадь): Мы на ___.",
+      "a": "площади",
+      "why": "[[Мы на площади.]]",
+      "sayA": "Мы на площади."
+     },
+     {
+      "t": "gap",
+      "q": "«Mushuk burchakda» (угол): Кошка в ___.",
+      "a": "углу",
+      "why": "[[Кошка в углу.]]",
+      "sayA": "Кошка в углу."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "магазин",
+      "pos": "",
+      "uz": "do‘kon",
+      "ex": "Мама сейчас в магазине. — Onam hozir do‘konda",
+      "pic": "🛒"
+     },
+     {
+      "w": "двор",
+      "pos": "",
+      "uz": "hovli",
+      "ex": "Наши дети во дворе. — Bolalarimiz hovlida",
+      "pic": "🏡"
+     },
+     {
+      "w": "берег",
+      "pos": "",
+      "uz": "qirg‘oq",
+      "ex": "Лодка на берегу. — Qayiq qirg‘oqda",
+      "pic": "🏖️"
+     },
+     {
+      "w": "больница",
+      "pos": "",
+      "uz": "kasalxona",
+      "ex": "Мой дядя в больнице. — Tog‘am kasalxonada",
+      "pic": "🏥"
+     },
+     {
+      "w": "общежитие",
+      "pos": "",
+      "uz": "yotoqxona",
+      "ex": "Мой друг в общежитии. — Do‘stim yotoqxonada",
+      "pic": "🛏️"
+     },
+     {
+      "w": "стадион",
+      "pos": "",
+      "uz": "stadion",
+      "ex": "Мальчики на стадионе. — O‘g‘il bolalar stadionda",
+      "pic": "🏟️"
+     },
+     {
+      "w": "станция",
+      "pos": "",
+      "uz": "stansiya, bekat (metro)",
+      "ex": "Они на станции метро. — Ular metro bekatida",
+      "pic": "🚇"
+     },
+     {
+      "w": "континент",
+      "pos": "",
+      "uz": "qit’a",
+      "ex": "Азия — большой континент. — Osiyo — katta qit’a",
+      "pic": "🌏"
+     },
+     {
+      "w": "портфель",
+      "pos": "",
+      "uz": "portfel",
+      "ex": "Тетради в портфеле. — Daftarlar portfelda",
+      "pic": "💼"
+     },
+     {
+      "w": "внизу",
+      "pos": "",
+      "uz": "pastda",
+      "ex": "Кухня внизу, а спальня наверху. — Oshxona pastda, yotoqxona tepada",
+      "pic": "⬇️"
+     },
+     {
+      "w": "рядом",
+      "pos": "",
+      "uz": "yonida, yaqin joyda",
+      "ex": "Мой офис рядом. — Ofisim shu yaqinda",
+      "pic": "🤝"
+     },
+     {
+      "w": "аптека",
+      "pos": "",
+      "uz": "dorixona",
+      "ex": "Где мама? Она в аптеке. — Onam qayerda? U dorixonada",
+      "pic": "💊"
+     },
+     {
+      "w": "отель",
+      "pos": "",
+      "uz": "mehmonxona, otel",
+      "ex": "Наши гости в отеле. — Mehmonlarimiz mehmonxonada",
+      "pic": "🏨"
+     },
+     {
+      "w": "улица",
+      "pos": "",
+      "uz": "ko‘cha",
+      "ex": "Машина на улице. — Mashina ko‘chada",
+      "pic": "🛣️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«qit’a» ruschada qaysi?",
+      "opts": [
+       "кот",
+       "учитель",
+       "континент",
+       "вопрос"
+      ],
+      "a": "континент",
+      "why": "[[Азия — большой континент.]] — Osiyo — katta qit’a.",
+      "sayA": "континент"
+     },
+     {
+      "t": "mcq",
+      "q": "«yotoqxona» ruschada qaysi?",
+      "opts": [
+       "кресло",
+       "автобус",
+       "общежитие",
+       "сумка"
+      ],
+      "a": "общежитие",
+      "why": "[[Мой друг в общежитии.]] — Do‘stim yotoqxonada.",
+      "sayA": "общежитие"
+     },
+     {
+      "t": "mcq",
+      "q": "«portfel» ruschada qaysi?",
+      "opts": [
+       "одеяло",
+       "такт",
+       "портфель",
+       "часы"
+      ],
+      "a": "портфель",
+      "why": "[[Тетради в портфеле.]] — Daftarlar portfelda.",
+      "sayA": "портфель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yonida, yaqin joyda",
+       "singil (erkalab)",
+       "ona (rasmiyroq)",
+       "qoshiq"
+      ],
+      "a": "yonida, yaqin joyda",
+      "why": "[[рядом]] — yonida, yaqin joyda.",
+      "say": "рядом"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отель]] — ma’nosi?",
+      "opts": [
+       "mehmonxona, otel",
+       "tushunarli, ravshan",
+       "o‘rdak",
+       "restoran"
+      ],
+      "a": "mehmonxona, otel",
+      "why": "[[Наши гости в отеле.]] — Mehmonlarimiz mehmonxonada.",
+      "say": "отель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yuz",
+       "dorixona",
+       "do‘kon",
+       "shkaf, javon"
+      ],
+      "a": "dorixona",
+      "why": "[[аптека]] — dorixona.",
+      "say": "аптека"
+     },
+     {
+      "t": "mcq",
+      "q": "«yonida, yaqin joyda» ruschada qaysi?",
+      "opts": [
+       "рядом",
+       "дети",
+       "пока",
+       "жених"
+      ],
+      "a": "рядом",
+      "why": "[[Мой офис рядом.]] — Ofisim shu yaqinda.",
+      "sayA": "рядом"
+     },
+     {
+      "t": "mcq",
+      "q": "[[континент]] — ma’nosi?",
+      "opts": [
+       "rasm, kartina",
+       "baraban, nog‘ora",
+       "qit’a",
+       "bog‘"
+      ],
+      "a": "qit’a",
+      "why": "[[Азия — большой континент.]] — Osiyo — katta qit’a.",
+      "say": "континент"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рядом]] — ma’nosi?",
+      "opts": [
+       "ha",
+       "yonida, yaqin joyda",
+       "dorixona",
+       "restoran"
+      ],
+      "a": "yonida, yaqin joyda",
+      "why": "[[Мой офис рядом.]] — Ofisim shu yaqinda.",
+      "say": "рядом"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hamkasb",
+       "ko‘prik",
+       "bola, chaqaloq",
+       "stadion"
+      ],
+      "a": "stadion",
+      "why": "[[стадион]] — stadion.",
+      "say": "стадион"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mehmonxona, otel",
+       "yonida, yaqin joyda",
+       "poytaxt",
+       "televizor"
+      ],
+      "a": "mehmonxona, otel",
+      "why": "[[отель]] — mehmonxona, otel.",
+      "say": "отель"
+     },
+     {
+      "t": "mcq",
+      "q": "«hovli» ruschada qaysi?",
+      "opts": [
+       "двор",
+       "меня зовут",
+       "номер",
+       "чашка"
+      ],
+      "a": "двор",
+      "why": "[[Наши дети во дворе.]] — Bolalarimiz hovlida.",
+      "sayA": "двор"
+     },
+     {
+      "t": "mcq",
+      "q": "«pastda» ruschada qaysi?",
+      "opts": [
+       "страница",
+       "журнал",
+       "внизу",
+       "компьютер"
+      ],
+      "a": "внизу",
+      "why": "[[Кухня внизу, а спальня наверху.]] — Oshxona pastda, yotoqxona tepada.",
+      "sayA": "внизу"
+     },
+     {
+      "t": "mcq",
+      "q": "«dorixona» ruschada qaysi?",
+      "opts": [
+       "флаг",
+       "люди",
+       "доктор",
+       "аптека"
+      ],
+      "a": "аптека",
+      "why": "[[Где мама? Она в аптеке.]] — Onam qayerda? U dorixonada.",
+      "sayA": "аптека"
+     },
+     {
+      "t": "mcq",
+      "q": "[[улица]] — ma’nosi?",
+      "opts": [
+       "shunday, shunaqa",
+       "qaynota (xotinining otasi)",
+       "ko‘cha",
+       "kasalxona"
+      ],
+      "a": "ko‘cha",
+      "why": "[[Машина на улице.]] — Mashina ko‘chada.",
+      "say": "улица"
+     },
+     {
+      "t": "mcq",
+      "q": "[[портфель]] — ma’nosi?",
+      "opts": [
+       "portfel",
+       "oshxona",
+       "qishloq",
+       "qirg‘oq"
+      ],
+      "a": "portfel",
+      "why": "[[Тетради в портфеле.]] — Daftarlar portfelda.",
+      "say": "портфель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[станция]] — ma’nosi?",
+      "opts": [
+       "muammo",
+       "rasm, kartina",
+       "jirafa",
+       "stansiya, bekat (metro)"
+      ],
+      "a": "stansiya, bekat (metro)",
+      "why": "[[Они на станции метро.]] — Ular metro bekatida.",
+      "say": "станция"
+     },
+     {
+      "t": "mcq",
+      "q": "[[стадион]] — ma’nosi?",
+      "opts": [
+       "uyqu, tush",
+       "lift",
+       "stadion",
+       "pasport"
+      ],
+      "a": "stadion",
+      "why": "[[Мальчики на стадионе.]] — O‘g‘il bolalar stadionda.",
+      "say": "стадион"
+     },
+     {
+      "t": "mcq",
+      "q": "«mehmonxona, otel» ruschada qaysi?",
+      "opts": [
+       "шар",
+       "отель",
+       "справа",
+       "компьютер"
+      ],
+      "a": "отель",
+      "why": "[[Наши гости в отеле.]] — Mehmonlarimiz mehmonxonada.",
+      "sayA": "отель"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘cha» ruschada qaysi?",
+      "opts": [
+       "как дела",
+       "машина",
+       "далеко",
+       "улица"
+      ],
+      "a": "улица",
+      "why": "[[Машина на улице.]] — Mashina ko‘chada.",
+      "sayA": "улица"
+     },
+     {
+      "t": "mcq",
+      "q": "«kasalxona» ruschada qaysi?",
+      "opts": [
+       "больница",
+       "письмо",
+       "супруги",
+       "ковёр"
+      ],
+      "a": "больница",
+      "why": "[[Мой дядя в больнице.]] — Tog‘am kasalxonada.",
+      "sayA": "больница"
+     },
+     {
+      "t": "mcq",
+      "q": "[[общежитие]] — ma’nosi?",
+      "opts": [
+       "yotoqxona",
+       "maydon",
+       "dazmol",
+       "eshik"
+      ],
+      "a": "yotoqxona",
+      "why": "[[Мой друг в общежитии.]] — Do‘stim yotoqxonada.",
+      "say": "общежитие"
+     },
+     {
+      "t": "mcq",
+      "q": "«stadion» ruschada qaysi?",
+      "opts": [
+       "стадион",
+       "жираф",
+       "здесь",
+       "словарь"
+      ],
+      "a": "стадион",
+      "why": "[[Мальчики на стадионе.]] — O‘g‘il bolalar stadionda.",
+      "sayA": "стадион"
+     },
+     {
+      "t": "mcq",
+      "q": "[[двор]] — ma’nosi?",
+      "opts": [
+       "baraban, nog‘ora",
+       "hovli",
+       "qarindosh",
+       "kreslo, yumshoq o‘rindiq"
+      ],
+      "a": "hovli",
+      "why": "[[Наши дети во дворе.]] — Bolalarimiz hovlida.",
+      "say": "двор"
+     },
+     {
+      "t": "mcq",
+      "q": "[[больница]] — ma’nosi?",
+      "opts": [
+       "kasalxona",
+       "tushunarli, ravshan",
+       "muammo",
+       "savol"
+      ],
+      "a": "kasalxona",
+      "why": "[[Мой дядя в больнице.]] — Tog‘am kasalxonada.",
+      "say": "больница"
+     },
+     {
+      "t": "mcq",
+      "q": "[[внизу]] — ma’nosi?",
+      "opts": [
+       "jurnal",
+       "shovqin",
+       "ko‘prik",
+       "pastda"
+      ],
+      "a": "pastda",
+      "why": "[[Кухня внизу, а спальня наверху.]] — Oshxona pastda, yotoqxona tepada.",
+      "say": "внизу"
+     },
+     {
+      "t": "mcq",
+      "q": "[[берег]] — ma’nosi?",
+      "opts": [
+       "garaj",
+       "kelin",
+       "takt (musiqada)",
+       "qirg‘oq"
+      ],
+      "a": "qirg‘oq",
+      "why": "[[Лодка на берегу.]] — Qayiq qirg‘oqda.",
+      "say": "берег"
+     },
+     {
+      "t": "mcq",
+      "q": "«stansiya, bekat (metro)» ruschada qaysi?",
+      "opts": [
+       "холодильник",
+       "станция",
+       "сестрёнка",
+       "справа"
+      ],
+      "a": "станция",
+      "why": "[[Они на станции метро.]] — Ular metro bekatida.",
+      "sayA": "станция"
+     },
+     {
+      "t": "mcq",
+      "q": "[[аптека]] — ma’nosi?",
+      "opts": [
+       "xotin",
+       "dorixona",
+       "mashina, avtomobil",
+       "mehmonxona, otel"
+      ],
+      "a": "dorixona",
+      "why": "[[Где мама? Она в аптеке.]] — Onam qayerda? U dorixonada.",
+      "say": "аптека"
+     },
+     {
+      "t": "mcq",
+      "q": "«do‘kon» ruschada qaysi?",
+      "opts": [
+       "мост",
+       "актёр",
+       "магазин",
+       "лампа"
+      ],
+      "a": "магазин",
+      "why": "[[Мама сейчас в магазине.]] — Onam hozir do‘konda.",
+      "sayA": "магазин"
+     },
+     {
+      "t": "mcq",
+      "q": "[[магазин]] — ma’nosi?",
+      "opts": [
+       "ishlar qalay",
+       "quti, yashik",
+       "do‘kon",
+       "qo‘shni (erkak)"
+      ],
+      "a": "do‘kon",
+      "why": "[[Мама сейчас в магазине.]] — Onam hozir do‘konda.",
+      "say": "магазин"
+     },
+     {
+      "t": "mcq",
+      "q": "«qirg‘oq» ruschada qaysi?",
+      "opts": [
+       "мак",
+       "супруги",
+       "берег",
+       "актёр"
+      ],
+      "a": "берег",
+      "why": "[[Лодка на берегу.]] — Qayiq qirg‘oqda.",
+      "sayA": "берег"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Меня зовут Нодира. Я живу в Самарканде.\nНаш дом на улице Садовой, в центре города.\nСлева от дома аптека, справа парк. Рынок рядом, а вокзал далеко.\nМоя комната наверху, на втором этаже. Книги лежат на столе, карта висит на стене.\nКухня внизу. Там сейчас бабушка и кошка. Кошка на окне.\nГде остальные? Папа на заводе, мама в больнице: она врач.\nМой брат Алишер в Москве, в общежитии. Он студент.\nДедушка в саду, он на стуле. Сегодня тепло!\n— Нодира, ты где?\n— Я наверху, бабушка!\n— А где твой телефон?\n— Ой! Он в саду, на стуле. А там дедушка!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Nodira qayerda yashaydi?",
+      "opts": [
+       "Buxoroda",
+       "Toshkentda",
+       "Samarqandda",
+       "Moskvada"
+      ],
+      "a": "Samarqandda",
+      "why": "[[Я живу в Самарканде.]]",
+      "sayA": "Я живу в Самарканде."
+     },
+     {
+      "t": "mcq",
+      "q": "Uyning o‘ng tomonida nima bor?",
+      "opts": [
+       "vokzal",
+       "bozor",
+       "dorixona",
+       "park"
+      ],
+      "a": "park",
+      "why": "[[справа парк]]",
+      "sayA": "справа парк"
+     },
+     {
+      "t": "mcq",
+      "q": "Akasi qayerda?",
+      "opts": [
+       "bog‘da",
+       "zavodda",
+       "kasalxonada",
+       "Moskvada, yotoqxonada"
+      ],
+      "a": "Moskvada, yotoqxonada",
+      "why": "[[Мой брат Алишер в Москве, в общежитии.]]",
+      "sayA": "Мой брат Алишер в Москве, в общежитии."
+     },
+     {
+      "t": "mcq",
+      "q": "Telefon qayerda?",
+      "opts": [
+       "oshxonada",
+       "bog‘da, stulda",
+       "stolda",
+       "tepada"
+      ],
+      "a": "bog‘da, stulda",
+      "why": "[[Он в саду, на стуле.]]",
+      "sayA": "Он в саду, на стуле."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Новая работа",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Алло, Сардор! Где ты сейчас?\nB: Привет! Я на работе, в аэропорту.\nA: Ой, в аэропорту? Здорово!\nB: Да! Мой офис наверху, а внизу кафе.\nA: А где твоя жена?\nB: Лола в лаборатории, в университете.\nA: А ваши дети в школе?\nB: Сын на стадионе, а дочка дома, у неё кот.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет! Я на работе, в аэропорту.",
+       "Сын на стадионе, а дочка дома, у неё кот.",
+       "Алло, Сардор! Где ты сейчас?",
+       "А ваши дети в школе?"
+      ],
+      "a": "Алло, Сардор! Где ты сейчас?",
+      "why": "[[Алло, Сардор! Где ты сейчас?]]",
+      "say": "Алло, Сардор! Где ты сейчас?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да! Мой офис наверху, а внизу кафе.",
+       "Сын на стадионе, а дочка дома, у неё кот.",
+       "А где твоя жена?",
+       "Привет! Я на работе, в аэропорту."
+      ],
+      "a": "Привет! Я на работе, в аэропорту.",
+      "why": "[[Привет! Я на работе, в аэропорту.]]",
+      "say": "Привет! Я на работе, в аэропорту."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Лола в лаборатории, в университете.",
+       "Ой, в аэропорту? Здорово!",
+       "Алло, Сардор! Где ты сейчас?",
+       "Да! Мой офис наверху, а внизу кафе."
+      ],
+      "a": "Ой, в аэропорту? Здорово!",
+      "why": "[[Ой, в аэропорту? Здорово!]]",
+      "say": "Ой, в аэропорту? Здорово!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Лола в лаборатории, в университете.",
+       "Ой, в аэропорту? Здорово!",
+       "Сын на стадионе, а дочка дома, у неё кот.",
+       "Да! Мой офис наверху, а внизу кафе."
+      ],
+      "a": "Да! Мой офис наверху, а внизу кафе.",
+      "why": "[[Да! Мой офис наверху, а внизу кафе.]]",
+      "say": "Да! Мой офис наверху, а внизу кафе."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ой, в аэропорту? Здорово!",
+       "А где твоя жена?",
+       "Алло, Сардор! Где ты сейчас?",
+       "Привет! Я на работе, в аэропорту."
+      ],
+      "a": "А где твоя жена?",
+      "why": "[[А где твоя жена?]]",
+      "say": "А где твоя жена?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Лола в лаборатории, в университете.",
+       "Да! Мой офис наверху, а внизу кафе.",
+       "Ой, в аэропорту? Здорово!",
+       "А где твоя жена?"
+      ],
+      "a": "Лола в лаборатории, в университете.",
+      "why": "[[Лола в лаборатории, в университете.]]",
+      "say": "Лола в лаборатории, в университете."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да! Мой офис наверху, а внизу кафе.",
+       "Алло, Сардор! Где ты сейчас?",
+       "А ваши дети в школе?",
+       "Сын на стадионе, а дочка дома, у неё кот."
+      ],
+      "a": "А ваши дети в школе?",
+      "why": "[[А ваши дети в школе?]]",
+      "say": "А ваши дети в школе?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Алло, Сардор! Где ты сейчас?",
+       "Ой, в аэропорту? Здорово!",
+       "Сын на стадионе, а дочка дома, у неё кот.",
+       "Лола в лаборатории, в университете."
+      ],
+      "a": "Сын на стадионе, а дочка дома, у неё кот.",
+      "why": "[[Сын на стадионе, а дочка дома, у неё кот.]]",
+      "say": "Сын на стадионе, а дочка дома, у неё кот."
+     },
+     {
+      "t": "mcq",
+      "q": "Sardor qayerda ishlaydi?",
+      "opts": [
+       "aeroportda",
+       "universitetda",
+       "stadionda",
+       "kafeda"
+      ],
+      "a": "aeroportda",
+      "why": "[[Я на работе, в аэропорту.]]",
+      "say": "Привет! Я на работе, в аэропорту."
+     },
+     {
+      "t": "mcq",
+      "q": "Ofis qayerda?",
+      "opts": [
+       "uzoqda",
+       "tepada",
+       "chapda",
+       "pastda"
+      ],
+      "a": "tepada",
+      "why": "[[Мой офис наверху.]]",
+      "say": "Да! Мой офис наверху, а внизу кафе."
+     },
+     {
+      "t": "mcq",
+      "q": "Lola qayerda?",
+      "opts": [
+       "laboratoriyada",
+       "aeroportda",
+       "uyda",
+       "maktabda"
+      ],
+      "a": "laboratoriyada",
+      "why": "[[Лола в лаборатории, в университете.]]",
+      "say": "Лола в лаборатории, в университете."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘g‘li qayerda?",
+      "opts": [
+       "stadionda",
+       "kafeda",
+       "maktabda",
+       "uyda"
+      ],
+      "a": "stadionda",
+      "why": "[[Сын на стадионе.]]",
+      "say": "Сын на стадионе, а дочка дома, у неё кот."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyingiz va oilangiz haqida 5–6 gap yozing: uy qayerda, nima chapda va o‘ngda, kim qayerda.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 14,
+    "min_words": 14,
+    "model": "Мой дом в Ташкенте, в центре. Слева парк, справа школа. Рынок рядом. Папа на заводе. Мама на работе. Я сейчас дома.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

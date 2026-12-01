@@ -1,0 +1,67 @@
+# Takror: oltita kelishik birga | Pochta mavzusida birlikdagi hamma kelishikni farqlab ishlatasiz.
+@explain
+**Oltita kelishik (birlik):**
+imenitelniy [[кто? что?]]: [[брат]], [[марка]], [[письмо]]
+roditelniy [[кого? чего?]]: [[брата]], [[марки]], [[письма]]
+datelniy [[кому? чему?]]: [[брату]], [[марке]], [[письму]]
+vinitelniy [[кого? что?]]: [[брата]], [[марку]], [[письмо]]
+tvoritelniy [[кем? чем?]]: [[братом]], [[маркой]], [[письмом]]
+predlojniy [[о ком? о чём?]]: [[о брате]], [[о марке]], [[о письме]]
+
+**Predloglar:**
+roditelniy — [[у]], [[из]], [[с]], [[от]], [[до]], [[после]], [[без]], [[для]], [[около]]
+datelniy — [[к]], [[по]]
+vinitelniy — [[в]], [[на]] (qayoqqa), [[через]]
+tvoritelniy — [[с]] (birga), [[под]], [[над]], [[перед]], [[за]], [[рядом с]]
+predlojniy — [[в]], [[на]] (qayerda), [[о]]
+
+**Bitta gapda:**
+[[Почтальон принёс брату письмо от сестры.]] — Pochtachi ukamga opamdan xat keltirdi.
+[[Я пишу адрес ручкой на конверте.]] — Manzilni konvertga ruchka bilan yozyapman.
+[[На конверте нет марки.]] — Konvertda marka yo‘q.
+
+Vinitelniy, erkak rod: jonli — roditelniyga o‘xshaydi ([[вижу брата]]), jonsiz — o‘zgarmaydi ([[вижу стол]]).
+⚠️ **Aldamchi so‘z:** [[адресат]] — manzil emas, xat oluvchi; [[марка]] — pochta markasi va mashina rusumi.
+@q [[Почтальон дал письмо брат___.]] | у | ом | е | а = Kimga — datelniy: [[Почтальон дал письмо брату.]]
+@q [[На конверте нет марк___.]] | и | у | ой | е = Нет — roditelniy: [[На конверте нет марки.]]
+@q [[Вчера я купил красивую марк___.]] | у | а | и | ой = Nimani — vinitelniy: [[Вчера я купил красивую марку.]]
+@q [[Мы говорили о посылк___.]] | е | у | и | ой = О — predlojniy: [[Мы говорили о посылке.]]
+@q [[Почта находится рядом с парк___.]] | ом | а | у | е = Рядом с — tvoritelniy: [[Почта находится рядом с парком.]]
+@q [[Я вижу брата.]] — «брата» qaysi kelishikda? | vinitelniy | roditelniy | datelniy | imenitelniy = Вижу кого? — vinitelniy: [[Я вижу брата.]]
+@g «Bu ukamdan posilka»: Это посылка от ___. | брата = От — roditelniy: [[Это посылка от брата.]]
+@g «Men pochtaga boryapman»: Я иду на ___. | почту = Qayoqqa — vinitelniy: [[Я иду на почту.]]
+@w посылка | posilka, jo‘natma | Посылка лежит на столе. | Posilka stolda yotibdi | 📦
+@w конверт | konvert | Я купил белый конверт. | Oq konvert sotib oldim | ✉️
+@w почтовый ящик | pochta qutisi | Письмо лежит в почтовом ящике. | Xat pochta qutisida yotibdi | 📫
+@w марка | pochta markasi | На конверте красивая марка. | Konvertda chiroyli marka bor | 🏷️
+@w отправитель | jo‘natuvchi | Отправитель живёт в Бухаре. | Jo‘natuvchi Buxoroda yashaydi | 📤
+@w получатель | oluvchi | Получатель письма — мой дедушка. | Xat oluvchi — mening bobom | 📥
+@w индекс | pochta indeksi | Напишите индекс города. | Shahar indeksini yozing | 🔢
+@w телеграмма | telegramma | Дедушка хранит старую телеграмму. | Bobom eski telegrammani saqlaydi | 📨
+@read В субботу почтальон принёс посылку для Наташи.
+Отправителя на коробке не было, а на марке был красивый город.
+Наташа долго смотрела на марку: «Это Самарканд!»
+Она открыла коробку ножом. Сверху лежал белый конверт.
+«Дорогая Наташа! — читала она. — Пишу тебе из Самарканда.
+Я сейчас живу у дедушки и помогаю ему в саду.
+Посылаю тебе виноград из нашего сада и книгу о городе.
+Покажи книгу маме, а виноград ешь вместе с братом!
+Жду письма от тебя. Твоя Нодира».
+Брат Максим сидел рядом и ел.
+«Наташа, — сказал он, — а винограда уже нет...»
+@rq Pochtachi nima olib keldi? | Natasha uchun posilka | Maksim uchun xat | onasi uchun kitob | bobo uchun telegramma = [[почтальон принёс посылку для Наташи]]
+@rq Nodira kimnikida yashayapti? | bobosinikida | onasinikida | Natashanikida | akasinikida = [[Я сейчас живу у дедушки]]
+@rq Uzumni kim yeb qo‘ydi? | Maksim | Natasha | onasi | Nodira = [[Брат Максим сидел рядом и ел.]]
+@listen Pochtada
+A: Здравствуйте! Я хочу послать письмо в Москву.
+B: Хорошо. У вас есть конверт?
+A: Конверт есть, но нет марки.
+B: Вот марка. Напишите здесь адрес и индекс.
+A: Ручки у меня тоже нет. Дайте мне, пожалуйста, ручку.
+B: Возьмите. Кто получатель?
+A: Моя сестра Анна. Она живёт рядом с парком.
+B: Письмо будет в Москве через неделю.
+@lq [3] Mijozda nima yo‘q? | marka | konvert | xat | manzil = [[Конверт есть, но нет марки.]]
+@lq [7] Xat kimga? | opasi Annaga | akasiga | onasiga | do‘stiga = [[Моя сестра Анна.]]
+@lq [8] Xat qachon yetib boradi? | bir haftadan keyin | ertaga | bir oydan keyin | bugun = [[Письмо будет в Москве через неделю.]]
+@write Do‘stingizga qisqa xat yozing: qayerdan yozyapsiz, kimnikida yashayapsiz, nima yuboryapsiz. | Дорогой Иван! Пишу тебе из Ташкента. Сейчас я живу у бабушки и помогаю ей. Вчера я купил марку и конверт. Посылаю тебе книгу о городе. Жду письма от тебя. Твой Сардор. | 22

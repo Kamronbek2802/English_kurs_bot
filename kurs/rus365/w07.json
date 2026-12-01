@@ -1,0 +1,4755 @@
+[
+ {
+  "day": 43,
+  "title": "Я читаю — hozirgi zamon: я, ты, он",
+  "focus": "O‘zingiz, do‘stingiz va boshqa odam nima qilayotganini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Я читаю — hozirgi zamon: я, ты, он",
+    "min": 12,
+    "explain": "Ruscha fe’lning lug‘atdagi shakli (infinitiv) odatda **-ть** bilan tugaydi: [[читать]] — o‘qimoq, [[делать]] — qilmoq.\nHozirgi zamonda **-ть** tushadi va shaxs qo‘shimchasi qo‘shiladi. Bu — **I tuslanish**:\n\nя — **-ю**: [[я читаю]] — o‘qiyman, o‘qiyapman\nты — **-ешь**: [[ты читаешь]] — o‘qiysan\nон, она — **-ет**: [[он читает]] — u o‘qiydi\n\nO‘zbekcha «o‘qiyman» va «o‘qiyapman» ruschada **bitta** shakl: [[Я читаю.]]\n[[Я делаю уроки.]] — Dars qilyapman.\n[[Ты знаешь текст?]] — Matnni bilasanmi?\n[[Анна работает в банке.]] — Anna bankda ishlaydi.\n[[Иван отдыхает дома.]] — Ivan uyda dam olyapti.\n[[Что ты делаешь?]] — Nima qilyapsan?\n[[Я завтракаю в семь часов.]] — Soat yettida nonushta qilaman.\n\nSavolda «-mi» yo‘q, faqat ohang ko‘tariladi: [[Ты работаешь?]] — Ishlaysanmi?\nInkor — fe’ldan oldin **не**: [[Я не работаю.]] — Men ishlamayman.\n\nImlo: **ты** shaklining oxirida doim **ь** yoziladi: [[знаешь]], [[делаешь]].\nUrg‘u: chitAyu, dElayu, rabOtayu — [[читаю]], [[делаю]], [[работаю]].\n⚠️ [[кабинет]] — o‘zbekchadagidek «ish xonasi», lekin shifokor xonasi va maktabdagi fan xonasi ham.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я чита___ журнал.]]",
+      "opts": [
+       "ешь",
+       "ю",
+       "ет",
+       "ть"
+      ],
+      "a": "ю",
+      "why": "я → **-ю**: [[Я читаю журнал.]]",
+      "sayA": "Я читаю журнал."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ты зна___ урок?]]",
+      "opts": [
+       "ет",
+       "ю",
+       "ешь",
+       "еш"
+      ],
+      "a": "ешь",
+      "why": "ты → **-ешь**, oxirida ь: [[Ты знаешь урок?]]",
+      "sayA": "Ты знаешь урок?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Нодира работа___ в школе.]]",
+      "opts": [
+       "ю",
+       "ет",
+       "ть",
+       "ешь"
+      ],
+      "a": "ет",
+      "why": "Нодира — она → **-ет**: [[Нодира работает в школе.]]",
+      "sayA": "Нодира работает в школе."
+     },
+     {
+      "t": "mcq",
+      "q": "«Men ishlamayman»:",
+      "opts": [
+       "Я не работаю.",
+       "Я нет работаю.",
+       "Я работаю не.",
+       "Не я работаешь."
+      ],
+      "a": "Я не работаю.",
+      "why": "**не** fe’ldan oldin: [[Я не работаю.]]",
+      "sayA": "Я не работаю."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Что ты делаешь?]] — ma’nosi?",
+      "opts": [
+       "U nima qilyapti?",
+       "Nima qilyapsan?",
+       "Bu nima?",
+       "Nima qilyapman?"
+      ],
+      "a": "Nima qilyapsan?",
+      "why": "[[делаешь]] — ты shakli.",
+      "say": "Что ты делаешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Ivan uyda dam olyapti»:",
+      "opts": [
+       "Иван отдыхает дома.",
+       "Иван отдыхаю дома.",
+       "Иван отдыхаешь дома.",
+       "Иван отдыхать дома."
+      ],
+      "a": "Иван отдыхает дома.",
+      "why": "Иван — он: [[Иван отдыхает дома.]]",
+      "sayA": "Иван отдыхает дома."
+     },
+     {
+      "t": "gap",
+      "q": "«Men dars qilyapman»: Я ___ уроки. (делать)",
+      "a": "делаю",
+      "why": "[[Я делаю уроки.]]",
+      "sayA": "Я делаю уроки."
+     },
+     {
+      "t": "gap",
+      "q": "«U (qiz) uyda tushlik qiladi»: Она ___ дома. (обедать)",
+      "a": "обедает",
+      "why": "[[Она обедает дома.]]",
+      "sayA": "Она обедает дома."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "делать",
+      "pos": "",
+      "uz": "qilmoq",
+      "ex": "Что ты делаешь сегодня? — Bugun nima qilasan?",
+      "pic": "🛠️"
+     },
+     {
+      "w": "читать",
+      "pos": "",
+      "uz": "o‘qimoq (kitob, matn)",
+      "ex": "Я читаю журнал дома. — Men uyda jurnal o‘qiyman",
+      "pic": "📖"
+     },
+     {
+      "w": "работать",
+      "pos": "",
+      "uz": "ishlamoq",
+      "ex": "Он работает в банке. — U bankda ishlaydi",
+      "pic": "💼"
+     },
+     {
+      "w": "знать",
+      "pos": "",
+      "uz": "bilmoq",
+      "ex": "Я знаю этот текст. — Men bu matnni bilaman",
+      "pic": "🧠"
+     },
+     {
+      "w": "завтракать",
+      "pos": "",
+      "uz": "nonushta qilmoq",
+      "ex": "Я завтракаю в восемь часов. — Soat sakkizda nonushta qilaman",
+      "pic": "🍳"
+     },
+     {
+      "w": "обедать",
+      "pos": "",
+      "uz": "tushlik qilmoq",
+      "ex": "Мадина обедает в школе. — Madina maktabda tushlik qiladi",
+      "pic": "🍲"
+     },
+     {
+      "w": "ужинать",
+      "pos": "",
+      "uz": "kechki ovqat yemoq",
+      "ex": "Ты ужинаешь дома? — Kechki ovqatni uyda yeysanmi?",
+      "pic": "🍽️"
+     },
+     {
+      "w": "отдыхать",
+      "pos": "",
+      "uz": "dam olmoq",
+      "ex": "В субботу он отдыхает. — Shanba kuni u dam oladi",
+      "pic": "🛋️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«ishlamoq» ruschada qaysi?",
+      "opts": [
+       "восток",
+       "девушка",
+       "банк",
+       "работать"
+      ],
+      "a": "работать",
+      "why": "[[Он работает в банке.]] — U bankda ishlaydi.",
+      "sayA": "работать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[делать]] — ma’nosi?",
+      "opts": [
+       "ko‘zgu, oyna",
+       "qilmoq",
+       "kurs",
+       "chap tomonda"
+      ],
+      "a": "qilmoq",
+      "why": "[[Что ты делаешь сегодня?]] — Bugun nima qilasan?.",
+      "say": "делать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обедать]] — ma’nosi?",
+      "opts": [
+       "gilam",
+       "siz (hurmat; ko‘pchilik)",
+       "tushlik qilmoq",
+       "ko‘rpa"
+      ],
+      "a": "tushlik qilmoq",
+      "why": "[[Мадина обедает в школе.]] — Madina maktabda tushlik qiladi.",
+      "say": "обедать"
+     },
+     {
+      "t": "mcq",
+      "q": "«nonushta qilmoq» ruschada qaysi?",
+      "opts": [
+       "завтракать",
+       "невеста",
+       "пятница",
+       "чашка"
+      ],
+      "a": "завтракать",
+      "why": "[[Я завтракаю в восемь часов.]] — Soat sakkizda nonushta qilaman.",
+      "sayA": "завтракать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[завтракать]] — ma’nosi?",
+      "opts": [
+       "shkaf, javon",
+       "ko‘cha",
+       "nonushta qilmoq",
+       "rahmat"
+      ],
+      "a": "nonushta qilmoq",
+      "why": "[[Я завтракаю в восемь часов.]] — Soat sakkizda nonushta qilaman.",
+      "say": "завтракать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ужинать]] — ma’nosi?",
+      "opts": [
+       "ona (rasmiyroq)",
+       "tushunarli, ravshan",
+       "sumka",
+       "kechki ovqat yemoq"
+      ],
+      "a": "kechki ovqat yemoq",
+      "why": "[[Ты ужинаешь дома?]] — Kechki ovqatni uyda yeysanmi?.",
+      "say": "ужинать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отдыхать]] — ma’nosi?",
+      "opts": [
+       "dam olmoq",
+       "soat (asbob)",
+       "sochiq",
+       "to‘tiqush"
+      ],
+      "a": "dam olmoq",
+      "why": "[[В субботу он отдыхает.]] — Shanba kuni u dam oladi.",
+      "say": "отдыхать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kechqurun (vaqt qismi)",
+       "dam olmoq",
+       "sport",
+       "oshxona"
+      ],
+      "a": "dam olmoq",
+      "why": "[[отдыхать]] — dam olmoq.",
+      "say": "отдыхать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[работать]] — ma’nosi?",
+      "opts": [
+       "kechqurun (vaqt qismi)",
+       "qiz (farzand)",
+       "ishlamoq",
+       "joy, o‘rin"
+      ],
+      "a": "ishlamoq",
+      "why": "[[Он работает в банке.]] — U bankda ishlaydi.",
+      "say": "работать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tushlik qilmoq",
+       "bank",
+       "ishlar qalay",
+       "er"
+      ],
+      "a": "tushlik qilmoq",
+      "why": "[[обедать]] — tushlik qilmoq.",
+      "say": "обедать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tushlik qilmoq» ruschada qaysi?",
+      "opts": [
+       "суббота",
+       "обедать",
+       "мост",
+       "лист"
+      ],
+      "a": "обедать",
+      "why": "[[Мадина обедает в школе.]] — Madina maktabda tushlik qiladi.",
+      "sayA": "обедать"
+     },
+     {
+      "t": "mcq",
+      "q": "«bilmoq» ruschada qaysi?",
+      "opts": [
+       "тетрадь",
+       "пожалуйста",
+       "знать",
+       "слон"
+      ],
+      "a": "знать",
+      "why": "[[Я знаю этот текст.]] — Men bu matnni bilaman.",
+      "sayA": "знать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qilmoq» ruschada qaysi?",
+      "opts": [
+       "мальчик",
+       "делать",
+       "стол",
+       "самолёт"
+      ],
+      "a": "делать",
+      "why": "[[Что ты делаешь сегодня?]] — Bugun nima qilasan?.",
+      "sayA": "делать"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘qimoq (kitob, matn)» ruschada qaysi?",
+      "opts": [
+       "племянник",
+       "лист",
+       "читать",
+       "я"
+      ],
+      "a": "читать",
+      "why": "[[Я читаю журнал дома.]] — Men uyda jurnal o‘qiyman.",
+      "sayA": "читать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[знать]] — ma’nosi?",
+      "opts": [
+       "daftar",
+       "kechqurun (vaqt qismi)",
+       "bilmoq",
+       "o‘ng tomonda"
+      ],
+      "a": "bilmoq",
+      "why": "[[Я знаю этот текст.]] — Men bu matnni bilaman.",
+      "say": "знать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hovuz, ko‘lcha",
+       "kechki ovqat yemoq",
+       "to‘rt",
+       "o‘g‘il"
+      ],
+      "a": "kechki ovqat yemoq",
+      "why": "[[ужинать]] — kechki ovqat yemoq.",
+      "say": "ужинать"
+     },
+     {
+      "t": "mcq",
+      "q": "«dam olmoq» ruschada qaysi?",
+      "opts": [
+       "отдыхать",
+       "цифра",
+       "родители",
+       "здание"
+      ],
+      "a": "отдыхать",
+      "why": "[[В субботу он отдыхает.]] — Shanba kuni u dam oladi.",
+      "sayA": "отдыхать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tun",
+       "o‘n ikki",
+       "daraxt, yog‘och",
+       "bilmoq"
+      ],
+      "a": "bilmoq",
+      "why": "[[знать]] — bilmoq.",
+      "say": "знать"
+     },
+     {
+      "t": "mcq",
+      "q": "«kechki ovqat yemoq» ruschada qaysi?",
+      "opts": [
+       "четыре",
+       "ужинать",
+       "угол",
+       "слово"
+      ],
+      "a": "ужинать",
+      "why": "[[Ты ужинаешь дома?]] — Kechki ovqatni uyda yeysanmi?.",
+      "sayA": "ужинать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[читать]] — ma’nosi?",
+      "opts": [
+       "o‘qimoq (kitob, matn)",
+       "yo‘q",
+       "hafta",
+       "oy (osmonda)"
+      ],
+      "a": "o‘qimoq (kitob, matn)",
+      "why": "[[Я читаю журнал дома.]] — Men uyda jurnal o‘qiyman.",
+      "say": "читать"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Меня зовут Тимур. Сегодня понедельник.\nЯ завтракаю в семь часов.\nМоя сестра Лола ещё не завтракает: она читает.\nМой папа работает в банке, а мама — в школе.\nПапа обедает в ресторане, а мама обедает в школе.\nВечером мама отдыхает, а я делаю уроки.\nПапа ужинает и читает журнал.\nА кот? Кот не работает. Он всегда отдыхает!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Lola ertalab nima qilyapti?",
+      "opts": [
+       "nonushta qilyapti",
+       "ishlayapti",
+       "o‘qiyapti",
+       "dars qilyapti"
+      ],
+      "a": "o‘qiyapti",
+      "why": "[[Она читает.]]",
+      "sayA": "Она читает."
+     },
+     {
+      "t": "mcq",
+      "q": "Otasi qayerda tushlik qiladi?",
+      "opts": [
+       "bankda",
+       "uyda",
+       "restoranda",
+       "maktabda"
+      ],
+      "a": "restoranda",
+      "why": "[[Папа обедает в ресторане.]]",
+      "sayA": "Папа обедает в ресторане."
+     },
+     {
+      "t": "mcq",
+      "q": "Kim ishlamaydi?",
+      "opts": [
+       "onasi",
+       "otasi",
+       "mushuk",
+       "hamma ishlaydi"
+      ],
+      "a": "mushuk",
+      "why": "[[Кот не работает.]]",
+      "sayA": "Кот не работает."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Что ты делаешь?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Привет, Максим! Что ты делаешь?\nB: Привет! Я завтракаю.\nA: Завтракаешь? Сейчас одиннадцать часов!\nB: Да, сегодня воскресенье, я отдыхаю. А ты?\nA: А я делаю уроки.\nB: А где Ольга?\nA: Она в комнате. Читает журнал.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А где Ольга?",
+       "Да, сегодня воскресенье, я отдыхаю. А ты?",
+       "Привет, Максим! Что ты делаешь?",
+       "А я делаю уроки."
+      ],
+      "a": "Привет, Максим! Что ты делаешь?",
+      "why": "[[Привет, Максим! Что ты делаешь?]]",
+      "say": "Привет, Максим! Что ты делаешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А я делаю уроки.",
+       "Привет! Я завтракаю.",
+       "Она в комнате. Читает журнал.",
+       "Да, сегодня воскресенье, я отдыхаю. А ты?"
+      ],
+      "a": "Привет! Я завтракаю.",
+      "why": "[[Привет! Я завтракаю.]]",
+      "say": "Привет! Я завтракаю."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет, Максим! Что ты делаешь?",
+       "Завтракаешь? Сейчас одиннадцать часов!",
+       "Она в комнате. Читает журнал.",
+       "А я делаю уроки."
+      ],
+      "a": "Завтракаешь? Сейчас одиннадцать часов!",
+      "why": "[[Завтракаешь? Сейчас одиннадцать часов!]]",
+      "say": "Завтракаешь? Сейчас одиннадцать часов!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А где Ольга?",
+       "А я делаю уроки.",
+       "Она в комнате. Читает журнал.",
+       "Да, сегодня воскресенье, я отдыхаю. А ты?"
+      ],
+      "a": "Да, сегодня воскресенье, я отдыхаю. А ты?",
+      "why": "[[Да, сегодня воскресенье, я отдыхаю. А ты?]]",
+      "say": "Да, сегодня воскресенье, я отдыхаю. А ты?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А я делаю уроки.",
+       "Она в комнате. Читает журнал.",
+       "Да, сегодня воскресенье, я отдыхаю. А ты?",
+       "Завтракаешь? Сейчас одиннадцать часов!"
+      ],
+      "a": "А я делаю уроки.",
+      "why": "[[А я делаю уроки.]]",
+      "say": "А я делаю уроки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, сегодня воскресенье, я отдыхаю. А ты?",
+       "Она в комнате. Читает журнал.",
+       "Привет! Я завтракаю.",
+       "А где Ольга?"
+      ],
+      "a": "А где Ольга?",
+      "why": "[[А где Ольга?]]",
+      "say": "А где Ольга?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, сегодня воскресенье, я отдыхаю. А ты?",
+       "А я делаю уроки.",
+       "А где Ольга?",
+       "Она в комнате. Читает журнал."
+      ],
+      "a": "Она в комнате. Читает журнал.",
+      "why": "[[Она в комнате. Читает журнал.]]",
+      "say": "Она в комнате. Читает журнал."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim nima qilyapti?",
+      "opts": [
+       "o‘qiyapti",
+       "ishlayapti",
+       "nonushta qilyapti",
+       "dars qilyapti"
+      ],
+      "a": "nonushta qilyapti",
+      "why": "[[Я завтракаю.]]",
+      "say": "Привет! Я завтракаю."
+     },
+     {
+      "t": "mcq",
+      "q": "Hozir soat necha va qaysi kun?",
+      "opts": [
+       "12, yakshanba",
+       "11, shanba",
+       "10, dushanba",
+       "11, yakshanba"
+      ],
+      "a": "11, yakshanba",
+      "why": "[[Сейчас одиннадцать часов.]] [[Сегодня воскресенье.]]",
+      "say": "Завтракаешь? Сейчас одиннадцать часов! Да, сегодня воскресенье, я отдыхаю. А ты?"
+     },
+     {
+      "t": "mcq",
+      "q": "Olga qayerda?",
+      "opts": [
+       "ishda",
+       "xonada",
+       "maktabda",
+       "oshxonada"
+      ],
+      "a": "xonada",
+      "why": "[[Она в комнате.]]",
+      "say": "Она в комнате. Читает журнал."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Men soat yettida nonushta qilaman. Opam maktabda ishlaydi. Sen nima qilyapsan?",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Я завтракаю в семь часов. Моя сестра работает в школе. Что ты делаешь?",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 44,
+  "title": "Мы читаем — hozirgi zamon: мы, вы, они",
+  "focus": "«Biz», «siz», «ular» nima qilishini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Мы читаем — hozirgi zamon: мы, вы, они",
+    "min": 12,
+    "explain": "Kecha birlikni o‘rgandik, bugun — ko‘plik:\n\nмы — **-ем**: [[мы читаем]] — biz o‘qiymiz\nвы — **-ете**: [[вы читаете]] — siz o‘qiysiz\nони — **-ют**: [[они читают]] — ular o‘qiydilar\n\n**To‘liq jadval:** [[я думаю]], [[ты думаешь]], [[он думает]], [[мы думаем]], [[вы думаете]], [[они думают]]\n\n[[Мы слушаем радио.]] — Biz radio tinglayapmiz.\n[[Вы понимаете вопрос?]] — Savolni tushunyapsizmi?\n[[Дети гуляют в парке.]] — Bolalar bog‘da sayr qilyapti.\n[[Учитель спрашивает, а мы отвечаем.]] — O‘qituvchi so‘raydi, biz javob beramiz.\n[[Они играют в футбол.]] — Ular futbol o‘ynayapti.\n\nO‘zbekchada «bolalar o‘ynayapti» — birlik ham bo‘ladi. Ruschada ega ko‘plikda bo‘lsa, fe’l ham **ko‘plikda**: [[Дети играют.]]\n[[гулять]] ham shu tarzda: [[я гуляю]], [[ты гуляешь]], [[они гуляют]].\n**Вы** — bir kishiga hurmat bilan ham aytiladi: [[Анна, что вы делаете?]] — Anna, nima qilyapsiz?\nIkki ega **и** bilan bog‘lansa — они: [[Анна и Иван гуляют.]]\n\nUrg‘u: dUmayu, slUshayu, ponimAyu, otvechAyu, igrAyu.\n⚠️ [[думать]] — «o‘ylamoq». [[играть]] — «o‘ynamoq» (o‘yin, sport); «raqsga o‘ynamoq» ma’nosida ishlatilmaydi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мы слуша___ радио.]]",
+      "opts": [
+       "ет",
+       "ете",
+       "ют",
+       "ем"
+      ],
+      "a": "ем",
+      "why": "мы → **-ем**: [[Мы слушаем радио.]]",
+      "sayA": "Мы слушаем радио."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дети гуля___ в парке.]]",
+      "opts": [
+       "ете",
+       "ет",
+       "ем",
+       "ют"
+      ],
+      "a": "ют",
+      "why": "Дети — они → **-ют**: [[Дети гуляют в парке.]]",
+      "sayA": "Дети гуляют в парке."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вы понима___ вопрос?]]",
+      "opts": [
+       "ешь",
+       "ете",
+       "ем",
+       "ют"
+      ],
+      "a": "ете",
+      "why": "вы → **-ете**: [[Вы понимаете вопрос?]]",
+      "sayA": "Вы понимаете вопрос?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Anna va Ivan ishlayapti»:",
+      "opts": [
+       "Анна и Иван работаем.",
+       "Анна и Иван работаете.",
+       "Анна и Иван работает.",
+       "Анна и Иван работают."
+      ],
+      "a": "Анна и Иван работают.",
+      "why": "Ikki kishi — они: [[Анна и Иван работают.]]",
+      "sayA": "Анна и Иван работают."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Учитель спрашивает, а мы отвечаем.]] — kim javob beradi?",
+      "opts": [
+       "ular",
+       "biz",
+       "o‘qituvchi",
+       "siz"
+      ],
+      "a": "biz",
+      "why": "[[мы отвечаем]] — biz javob beramiz.",
+      "say": "Учитель спрашивает, а мы отвечаем."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ думают.]]",
+      "opts": [
+       "Они",
+       "Он",
+       "Вы",
+       "Мы"
+      ],
+      "a": "Они",
+      "why": "**-ют** — они: [[Они думают.]]",
+      "sayA": "Они думают."
+     },
+     {
+      "t": "gap",
+      "q": "«Biz tushunyapmiz»: Мы ___. (понимать)",
+      "a": "понимаем",
+      "why": "[[Мы понимаем.]]",
+      "sayA": "Мы понимаем."
+     },
+     {
+      "t": "gap",
+      "q": "«Ular futbol o‘ynayapti»: Они ___ в футбол. (играть)",
+      "a": "играют",
+      "why": "[[Они играют в футбол.]]",
+      "sayA": "Они играют в футбол."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "слушать",
+      "pos": "",
+      "uz": "tinglamoq",
+      "ex": "Мы слушаем радио дома. — Biz uyda radio tinglaymiz",
+      "pic": "🎧"
+     },
+     {
+      "w": "думать",
+      "pos": "",
+      "uz": "o‘ylamoq",
+      "ex": "О чём ты думаешь? — Nima haqida o‘ylayapsan?",
+      "pic": "🤔"
+     },
+     {
+      "w": "понимать",
+      "pos": "",
+      "uz": "tushunmoq",
+      "ex": "Вы понимаете мой вопрос? — Savolimni tushunyapsizmi?",
+      "pic": "💡"
+     },
+     {
+      "w": "спрашивать",
+      "pos": "",
+      "uz": "so‘ramoq (savol berib)",
+      "ex": "Учитель часто спрашивает. — O‘qituvchi tez-tez so‘raydi",
+      "pic": "🙋"
+     },
+     {
+      "w": "отвечать",
+      "pos": "",
+      "uz": "javob bermoq",
+      "ex": "Мы отвечаем на уроке. — Biz darsda javob beramiz",
+      "pic": "💬"
+     },
+     {
+      "w": "гулять",
+      "pos": "",
+      "uz": "sayr qilmoq",
+      "ex": "Дети гуляют в парке. — Bolalar bog‘da sayr qilyapti",
+      "pic": "🚶"
+     },
+     {
+      "w": "играть",
+      "pos": "",
+      "uz": "o‘ynamoq",
+      "ex": "Они играют в футбол. — Ular futbol o‘ynayapti",
+      "pic": "⚽"
+     },
+     {
+      "w": "помогать",
+      "pos": "",
+      "uz": "yordam bermoq",
+      "ex": "Мы всегда помогаем дома. — Biz uyda doim yordam beramiz",
+      "pic": "🤝"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«so‘ramoq (savol berib)» ruschada qaysi?",
+      "opts": [
+       "до свидания",
+       "подъезд",
+       "мать",
+       "спрашивать"
+      ],
+      "a": "спрашивать",
+      "why": "[[Учитель часто спрашивает.]] — O‘qituvchi tez-tez so‘raydi.",
+      "sayA": "спрашивать"
+     },
+     {
+      "t": "mcq",
+      "q": "«sayr qilmoq» ruschada qaysi?",
+      "opts": [
+       "кошка",
+       "спасибо",
+       "гулять",
+       "атом"
+      ],
+      "a": "гулять",
+      "why": "[[Дети гуляют в парке.]] — Bolalar bog‘da sayr qilyapti.",
+      "sayA": "гулять"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "soat (asbob)",
+       "o‘rdak",
+       "o‘ynamoq",
+       "yuz"
+      ],
+      "a": "o‘ynamoq",
+      "why": "[[играть]] — o‘ynamoq.",
+      "say": "играть"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘ynamoq» ruschada qaysi?",
+      "opts": [
+       "берег",
+       "играть",
+       "четыреста",
+       "сумка"
+      ],
+      "a": "играть",
+      "why": "[[Они играют в футбол.]] — Ular futbol o‘ynayapti.",
+      "sayA": "играть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отвечать]] — ma’nosi?",
+      "opts": [
+       "javob bermoq",
+       "daftar",
+       "uch yuz",
+       "lift"
+      ],
+      "a": "javob bermoq",
+      "why": "[[Мы отвечаем на уроке.]] — Biz darsda javob beramiz.",
+      "say": "отвечать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[играть]] — ma’nosi?",
+      "opts": [
+       "o‘ynamoq",
+       "kim",
+       "qaychi",
+       "vokzal"
+      ],
+      "a": "o‘ynamoq",
+      "why": "[[Они играют в футбол.]] — Ular futbol o‘ynayapti.",
+      "say": "играть"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yordam bermoq",
+       "kim",
+       "kitob",
+       "konditsioner"
+      ],
+      "a": "yordam bermoq",
+      "why": "[[помогать]] — yordam bermoq.",
+      "say": "помогать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tinglamoq» ruschada qaysi?",
+      "opts": [
+       "четверг",
+       "меня зовут",
+       "слушать",
+       "не"
+      ],
+      "a": "слушать",
+      "why": "[[Мы слушаем радио дома.]] — Biz uyda radio tinglaymiz.",
+      "sayA": "слушать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "va",
+       "sayr qilmoq",
+       "ishlamoq",
+       "lolaqizg‘aldoq"
+      ],
+      "a": "sayr qilmoq",
+      "why": "[[гулять]] — sayr qilmoq.",
+      "say": "гулять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[думать]] — ma’nosi?",
+      "opts": [
+       "bank",
+       "o‘ylamoq",
+       "lolaqizg‘aldoq",
+       "hamkasb"
+      ],
+      "a": "o‘ylamoq",
+      "why": "[[О чём ты думаешь?]] — Nima haqida o‘ylayapsan?.",
+      "say": "думать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[слушать]] — ma’nosi?",
+      "opts": [
+       "bolalar",
+       "tinglamoq",
+       "o‘n",
+       "chap tomonda"
+      ],
+      "a": "tinglamoq",
+      "why": "[[Мы слушаем радио дома.]] — Biz uyda radio tinglaymiz.",
+      "say": "слушать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kvartira, xonadon",
+       "qanday, qalay",
+       "tushunmoq",
+       "chorak"
+      ],
+      "a": "tushunmoq",
+      "why": "[[понимать]] — tushunmoq.",
+      "say": "понимать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[понимать]] — ma’nosi?",
+      "opts": [
+       "garaj",
+       "barg; varaq",
+       "ota-ona",
+       "tushunmoq"
+      ],
+      "a": "tushunmoq",
+      "why": "[[Вы понимаете мой вопрос?]] — Savolimni tushunyapsizmi?.",
+      "say": "понимать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[спрашивать]] — ma’nosi?",
+      "opts": [
+       "oy (osmonda)",
+       "so‘ramoq (savol berib)",
+       "yuz",
+       "soniya"
+      ],
+      "a": "so‘ramoq (savol berib)",
+      "why": "[[Учитель часто спрашивает.]] — O‘qituvchi tez-tez so‘raydi.",
+      "say": "спрашивать"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘ylamoq» ruschada qaysi?",
+      "opts": [
+       "автобус",
+       "юг",
+       "пляж",
+       "думать"
+      ],
+      "a": "думать",
+      "why": "[[О чём ты думаешь?]] — Nima haqida o‘ylayapsan?.",
+      "sayA": "думать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[помогать]] — ma’nosi?",
+      "opts": [
+       "burun",
+       "yordam bermoq",
+       "siz (hurmat; ko‘pchilik)",
+       "yuz"
+      ],
+      "a": "yordam bermoq",
+      "why": "[[Мы всегда помогаем дома.]] — Biz uyda doim yordam beramiz.",
+      "say": "помогать"
+     },
+     {
+      "t": "mcq",
+      "q": "«javob bermoq» ruschada qaysi?",
+      "opts": [
+       "отвечать",
+       "ворона",
+       "половина",
+       "семья"
+      ],
+      "a": "отвечать",
+      "why": "[[Мы отвечаем на уроке.]] — Biz darsda javob beramiz.",
+      "sayA": "отвечать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tushunmoq» ruschada qaysi?",
+      "opts": [
+       "понимать",
+       "рубль",
+       "коллега",
+       "внизу"
+      ],
+      "a": "понимать",
+      "why": "[[Вы понимаете мой вопрос?]] — Savolimni tushunyapsizmi?.",
+      "sayA": "понимать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[гулять]] — ma’nosi?",
+      "opts": [
+       "to‘tiqush",
+       "chorak",
+       "erkak",
+       "sayr qilmoq"
+      ],
+      "a": "sayr qilmoq",
+      "why": "[[Дети гуляют в парке.]] — Bolalar bog‘da sayr qilyapti.",
+      "say": "гулять"
+     },
+     {
+      "t": "mcq",
+      "q": "«yordam bermoq» ruschada qaysi?",
+      "opts": [
+       "жираф",
+       "помогать",
+       "тридцать",
+       "север"
+      ],
+      "a": "помогать",
+      "why": "[[Мы всегда помогаем дома.]] — Biz uyda doim yordam beramiz.",
+      "sayA": "помогать"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сейчас урок. Учитель спрашивает, а мы отвечаем.\nМаксим и Наташа знают текст и хорошо отвечают.\nСардор думает. Он не понимает вопрос.\n— Сардор, что вы делаете? Вы думаете или отдыхаете?\n— Я думаю!\n— А о чём вы думаете?\n— О футболе. В три часа мы играем в парке!\nУчитель и дети думают: «Да, Сардор хорошо думает… но не об уроке!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Kim yaxshi javob beryapti?",
+      "opts": [
+       "hech kim",
+       "Sardor",
+       "Maksim va Natasha",
+       "faqat Maksim"
+      ],
+      "a": "Maksim va Natasha",
+      "why": "[[Максим и Наташа хорошо отвечают.]]",
+      "sayA": "Максим и Наташа хорошо отвечают."
+     },
+     {
+      "t": "mcq",
+      "q": "Sardor nima haqida o‘ylayapti?",
+      "opts": [
+       "o‘qituvchi haqida",
+       "futbol haqida",
+       "matn haqida",
+       "dars haqida"
+      ],
+      "a": "futbol haqida",
+      "why": "[[О футболе.]]",
+      "sayA": "О футболе."
+     },
+     {
+      "t": "mcq",
+      "q": "Ular soat nechada o‘ynaydi?",
+      "opts": [
+       "uchda",
+       "to‘rtda",
+       "beshda",
+       "ikkida"
+      ],
+      "a": "uchda",
+      "why": "[[В три часа мы играем в парке.]]",
+      "sayA": "В три часа мы играем в парке."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "В парке",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Что вы здесь делаете?\nB: Добрый день! Мы гуляем.\nA: А где ваши дети?\nB: Вот они, играют в футбол.\nA: Они хорошо играют! А Алишер?\nB: Алишер не играет. Он слушает радио и отдыхает.\nA: Понимаю. Я тоже сегодня отдыхаю!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Что вы здесь делаете?",
+       "Они хорошо играют! А Алишер?",
+       "А где ваши дети?",
+       "Вот они, играют в футбол."
+      ],
+      "a": "Здравствуйте! Что вы здесь делаете?",
+      "why": "[[Здравствуйте! Что вы здесь делаете?]]",
+      "say": "Здравствуйте! Что вы здесь делаете?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Что вы здесь делаете?",
+       "Добрый день! Мы гуляем.",
+       "Вот они, играют в футбол.",
+       "Они хорошо играют! А Алишер?"
+      ],
+      "a": "Добрый день! Мы гуляем.",
+      "why": "[[Добрый день! Мы гуляем.]]",
+      "say": "Добрый день! Мы гуляем."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Они хорошо играют! А Алишер?",
+       "А где ваши дети?",
+       "Вот они, играют в футбол.",
+       "Здравствуйте! Что вы здесь делаете?"
+      ],
+      "a": "А где ваши дети?",
+      "why": "[[А где ваши дети?]]",
+      "say": "А где ваши дети?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Они хорошо играют! А Алишер?",
+       "А где ваши дети?",
+       "Здравствуйте! Что вы здесь делаете?",
+       "Вот они, играют в футбол."
+      ],
+      "a": "Вот они, играют в футбол.",
+      "why": "[[Вот они, играют в футбол.]]",
+      "say": "Вот они, играют в футбол."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот они, играют в футбол.",
+       "Добрый день! Мы гуляем.",
+       "Алишер не играет. Он слушает радио и отдыхает.",
+       "Они хорошо играют! А Алишер?"
+      ],
+      "a": "Они хорошо играют! А Алишер?",
+      "why": "[[Они хорошо играют! А Алишер?]]",
+      "say": "Они хорошо играют! А Алишер?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Что вы здесь делаете?",
+       "Алишер не играет. Он слушает радио и отдыхает.",
+       "Добрый день! Мы гуляем.",
+       "А где ваши дети?"
+      ],
+      "a": "Алишер не играет. Он слушает радио и отдыхает.",
+      "why": "[[Алишер не играет. Он слушает радио и отдыхает.]]",
+      "say": "Алишер не играет. Он слушает радио и отдыхает."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый день! Мы гуляем.",
+       "Понимаю. Я тоже сегодня отдыхаю!",
+       "Вот они, играют в футбол.",
+       "Здравствуйте! Что вы здесь делаете?"
+      ],
+      "a": "Понимаю. Я тоже сегодня отдыхаю!",
+      "why": "[[Понимаю. Я тоже сегодня отдыхаю!]]",
+      "say": "Понимаю. Я тоже сегодня отдыхаю!"
+     },
+     {
+      "t": "mcq",
+      "q": "Ular nima qilyapti?",
+      "opts": [
+       "o‘qiyapti",
+       "ishlayapti",
+       "tushlik qilyapti",
+       "sayr qilyapti"
+      ],
+      "a": "sayr qilyapti",
+      "why": "[[Мы гуляем.]]",
+      "say": "Добрый день! Мы гуляем."
+     },
+     {
+      "t": "mcq",
+      "q": "Bolalar nima qilyapti?",
+      "opts": [
+       "radio tinglayapti",
+       "futbol o‘ynayapti",
+       "dars qilyapti",
+       "javob beryapti"
+      ],
+      "a": "futbol o‘ynayapti",
+      "why": "[[Вот они, играют в футбол.]]",
+      "say": "Вот они, играют в футбол."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisher nima qilyapti?",
+      "opts": [
+       "futbol o‘ynayapti",
+       "o‘qiyapti",
+       "ishlayapti",
+       "radio tinglab dam olyapti"
+      ],
+      "a": "radio tinglab dam olyapti",
+      "why": "[[Он слушает радио и отдыхает.]]",
+      "say": "Алишер не играет. Он слушает радио и отдыхает."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Biz bog‘da sayr qilyapmiz. Bolalar futbol o‘ynayapti. Siz nima qilyapsiz?",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Мы гуляем в парке. Дети играют в футбол. Что вы делаете?",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 45,
+  "title": "Я живу — undoshli o‘zak: жить, ждать",
+  "focus": "Qayerda yashashingizni va nimani kutayotganingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Я живу — undoshli o‘zak: жить, ждать",
+    "min": 12,
+    "explain": "Ba’zi fe’llarda hozirgi zamon o‘zagi boshqacha bo‘ladi. [[жить]] (yashamoq) da **в** paydo bo‘ladi:\n\n[[я живу]] — yashayman\n[[ты живёшь]] — yashaysan\n[[он живёт]] — yashaydi\n[[мы живём]] — yashaymiz\n[[вы живёте]] — yashaysiz\n[[они живут]] — yashaydilar\n\n**Qoida:** undoshdan keyin **-у** va **-ут** (-ю, -ют emas). Urg‘u qo‘shimchaga tushsa, **е** o‘rniga **ё**.\n[[ждать]] (kutmoq): [[жду]], [[ждёшь]], [[ждёт]], [[ждём]], [[ждёте]], [[ждут]]\n[[петь]] (kuylamoq): [[пою]], [[поёшь]], [[поёт]], [[поём]], [[поёте]], [[поют]] — unlidan keyin **-ю**.\n[[мыть]] (yuvmoq): [[мою]], [[моешь]], [[моет]], [[моем]], [[моете]], [[моют]] — urg‘u o‘zakda, shuning uchun **е**.\n\n[[Где вы живёте?]] — Qayerda yashaysiz?\n[[Я живу в Ташкенте.]] — Men Toshkentda yashayman.\n[[Мы живём на втором этаже.]] — Biz ikkinchi qavatda yashaymiz.\n[[Они ждут автобус.]] — Ular avtobus kutyapti.\n[[Дети моют руки.]] — Bolalar qo‘lini yuvyapti.\n[[Она хорошо поёт.]] — U yaxshi kuylaydi.\n\n⚠️ [[район]] — tuman ham, shahardagi «mavze, atrof» ham.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я жив___ в Бухаре.]]",
+      "opts": [
+       "ёт",
+       "у",
+       "ут",
+       "ю"
+      ],
+      "a": "у",
+      "why": "Undoshdan keyin **-у**: [[Я живу в Бухаре.]]",
+      "sayA": "Я живу в Бухаре."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Они жд___ автобус.]]",
+      "opts": [
+       "ёт",
+       "ём",
+       "ут",
+       "ют"
+      ],
+      "a": "ут",
+      "why": "Undoshdan keyin **-ут**: [[Они ждут автобус.]]",
+      "sayA": "Они ждут автобус."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Где вы жив___?]]",
+      "opts": [
+       "ешь",
+       "ём",
+       "ёте",
+       "ут"
+      ],
+      "a": "ёте",
+      "why": "вы → **-ёте**: [[Где вы живёте?]]",
+      "sayA": "Где вы живёте?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дети мо___ руки.]]",
+      "opts": [
+       "ут",
+       "ют",
+       "ет",
+       "ем"
+      ],
+      "a": "ют",
+      "why": "Unlidan keyin **-ют**: [[Дети моют руки.]]",
+      "sayA": "Дети моют руки."
+     },
+     {
+      "t": "mcq",
+      "q": "«U (qiz) yaxshi kuylaydi»:",
+      "opts": [
+       "Она хорошо поют.",
+       "Она хорошо поёт.",
+       "Она хорошо петь.",
+       "Она хорошо пою."
+      ],
+      "a": "Она хорошо поёт.",
+      "why": "[[петь]] → [[она поёт]]",
+      "sayA": "петь"
+     },
+     {
+      "t": "mcq",
+      "q": "«Sen qayerda yashaysan?»:",
+      "opts": [
+       "Где ты живу?",
+       "Где ты живёшь?",
+       "Где ты живёт?",
+       "Где ты жить?"
+      ],
+      "a": "Где ты живёшь?",
+      "why": "ты → **-ёшь**: [[Где ты живёшь?]]",
+      "sayA": "Где ты живёшь?"
+     },
+     {
+      "t": "gap",
+      "q": "«Biz Samarqandda yashaymiz»: Мы ___ в Самарканде. (жить)",
+      "a": "живём|живем",
+      "why": "[[Мы живём в Самарканде.]]",
+      "sayA": "Мы живём в Самарканде."
+     },
+     {
+      "t": "gap",
+      "q": "«Men avtobus kutyapman»: Я ___ автобус. (ждать)",
+      "a": "жду",
+      "why": "[[Я жду автобус.]]",
+      "sayA": "Я жду автобус."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "жить",
+      "pos": "",
+      "uz": "yashamoq",
+      "ex": "Я живу в Ташкенте. — Men Toshkentda yashayman",
+      "pic": "🏘️"
+     },
+     {
+      "w": "ждать",
+      "pos": "",
+      "uz": "kutmoq",
+      "ex": "Мы ждём автобус. — Biz avtobus kutyapmiz",
+      "pic": "🚏"
+     },
+     {
+      "w": "петь",
+      "pos": "",
+      "uz": "kuylamoq",
+      "ex": "Дети поют песни. — Bolalar qo‘shiq kuylayapti",
+      "pic": "🎤"
+     },
+     {
+      "w": "мыть",
+      "pos": "",
+      "uz": "yuvmoq",
+      "ex": "Мы моем руки. — Biz qo‘limizni yuvyapmiz",
+      "pic": "🧼"
+     },
+     {
+      "w": "мыло",
+      "pos": "",
+      "uz": "sovun",
+      "ex": "Где моё мыло? — Sovunim qayerda?",
+      "pic": "🧼"
+     },
+     {
+      "w": "район",
+      "pos": "",
+      "uz": "tuman, mavze",
+      "ex": "Мы живём в этом районе. — Biz shu mavzeda yashaymiz",
+      "pic": "🏙️"
+     },
+     {
+      "w": "душ",
+      "pos": "",
+      "uz": "dush",
+      "ex": "Утром я принимаю душ. — Ertalab dush qabul qilaman",
+      "pic": "🚿"
+     },
+     {
+      "w": "принимать",
+      "pos": "",
+      "uz": "qabul qilmoq",
+      "ex": "Он принимает душ вечером. — U kechqurun dush qabul qiladi",
+      "pic": "🚿"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yashamoq",
+       "ko‘cha",
+       "qoshiq",
+       "stadion"
+      ],
+      "a": "yashamoq",
+      "why": "[[жить]] — yashamoq.",
+      "say": "жить"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kuylamoq",
+       "baraban, nog‘ora",
+       "guldon, vaza",
+       "nonushta qilmoq"
+      ],
+      "a": "kuylamoq",
+      "why": "[[петь]] — kuylamoq.",
+      "say": "петь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ждать]] — ma’nosi?",
+      "opts": [
+       "rubl",
+       "kutmoq",
+       "o‘rmon",
+       "ota (rasmiyroq)"
+      ],
+      "a": "kutmoq",
+      "why": "[[Мы ждём автобус.]] — Biz avtobus kutyapmiz.",
+      "say": "ждать"
+     },
+     {
+      "t": "mcq",
+      "q": "«yashamoq» ruschada qaysi?",
+      "opts": [
+       "берег",
+       "шум",
+       "мать",
+       "жить"
+      ],
+      "a": "жить",
+      "why": "[[Я живу в Ташкенте.]] — Men Toshkentda yashayman.",
+      "sayA": "жить"
+     },
+     {
+      "t": "mcq",
+      "q": "«dush» ruschada qaysi?",
+      "opts": [
+       "ворона",
+       "душ",
+       "карандаш",
+       "жить"
+      ],
+      "a": "душ",
+      "why": "[[Утром я принимаю душ.]] — Ertalab dush qabul qilaman.",
+      "sayA": "душ"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мыло]] — ma’nosi?",
+      "opts": [
+       "sovun",
+       "yuz",
+       "pastda",
+       "divan"
+      ],
+      "a": "sovun",
+      "why": "[[Где моё мыло?]] — Sovunim qayerda?.",
+      "say": "мыло"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жить]] — ma’nosi?",
+      "opts": [
+       "muzey",
+       "plyaj",
+       "to‘tiqush",
+       "yashamoq"
+      ],
+      "a": "yashamoq",
+      "why": "[[Я живу в Ташкенте.]] — Men Toshkentda yashayman.",
+      "say": "жить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[район]] — ma’nosi?",
+      "opts": [
+       "samolyot",
+       "tuman, mavze",
+       "mehmonxona, otel",
+       "choynak"
+      ],
+      "a": "tuman, mavze",
+      "why": "[[Мы живём в этом районе.]] — Biz shu mavzeda yashaymiz.",
+      "say": "район"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мыть]] — ma’nosi?",
+      "opts": [
+       "ota-ona",
+       "buvi",
+       "er-xotin",
+       "yuvmoq"
+      ],
+      "a": "yuvmoq",
+      "why": "[[Мы моем руки.]] — Biz qo‘limizni yuvyapmiz.",
+      "say": "мыть"
+     },
+     {
+      "t": "mcq",
+      "q": "«kutmoq» ruschada qaysi?",
+      "opts": [
+       "поздно",
+       "ждать",
+       "минута",
+       "полночь"
+      ],
+      "a": "ждать",
+      "why": "[[Мы ждём автобус.]] — Biz avtobus kutyapmiz.",
+      "sayA": "ждать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qabul qilmoq» ruschada qaysi?",
+      "opts": [
+       "здравствуйте",
+       "курс",
+       "принимать",
+       "окно"
+      ],
+      "a": "принимать",
+      "why": "[[Он принимает душ вечером.]] — U kechqurun dush qabul qiladi.",
+      "sayA": "принимать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xayr (rasmiy)",
+       "tushunmoq",
+       "stadion",
+       "tuman, mavze"
+      ],
+      "a": "tuman, mavze",
+      "why": "[[район]] — tuman, mavze.",
+      "say": "район"
+     },
+     {
+      "t": "mcq",
+      "q": "[[душ]] — ma’nosi?",
+      "opts": [
+       "janub",
+       "o‘g‘il bola",
+       "gazeta",
+       "dush"
+      ],
+      "a": "dush",
+      "why": "[[Утром я принимаю душ.]] — Ertalab dush qabul qilaman.",
+      "say": "душ"
+     },
+     {
+      "t": "mcq",
+      "q": "[[принимать]] — ma’nosi?",
+      "opts": [
+       "egizaklar",
+       "aktyor",
+       "hovli",
+       "qabul qilmoq"
+      ],
+      "a": "qabul qilmoq",
+      "why": "[[Он принимает душ вечером.]] — U kechqurun dush qabul qiladi.",
+      "say": "принимать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[петь]] — ma’nosi?",
+      "opts": [
+       "mana",
+       "kuylamoq",
+       "xat",
+       "nonushta qilmoq"
+      ],
+      "a": "kuylamoq",
+      "why": "[[Дети поют песни.]] — Bolalar qo‘shiq kuylayapti.",
+      "say": "петь"
+     },
+     {
+      "t": "mcq",
+      "q": "«sovun» ruschada qaysi?",
+      "opts": [
+       "сестра",
+       "там",
+       "мыло",
+       "мать"
+      ],
+      "a": "мыло",
+      "why": "[[Где моё мыло?]] — Sovunim qayerda?.",
+      "sayA": "мыло"
+     },
+     {
+      "t": "mcq",
+      "q": "«tuman, mavze» ruschada qaysi?",
+      "opts": [
+       "санаторий",
+       "район",
+       "утро",
+       "книга"
+      ],
+      "a": "район",
+      "why": "[[Мы живём в этом районе.]] — Biz shu mavzeda yashaymiz.",
+      "sayA": "район"
+     },
+     {
+      "t": "mcq",
+      "q": "«yuvmoq» ruschada qaysi?",
+      "opts": [
+       "кит",
+       "женщина",
+       "четыре",
+       "мыть"
+      ],
+      "a": "мыть",
+      "why": "[[Мы моем руки.]] — Biz qo‘limizni yuvyapmiz.",
+      "sayA": "мыть"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dush",
+       "daraxt, yog‘och",
+       "kvartira, xonadon",
+       "qoshiq"
+      ],
+      "a": "dush",
+      "why": "[[душ]] — dush.",
+      "say": "душ"
+     },
+     {
+      "t": "mcq",
+      "q": "«kuylamoq» ruschada qaysi?",
+      "opts": [
+       "что",
+       "петь",
+       "мужчина",
+       "внизу"
+      ],
+      "a": "петь",
+      "why": "[[Дети поют песни.]] — Bolalar qo‘shiq kuylayapti.",
+      "sayA": "петь"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Меня зовут Мадина. Я живу в Ташкенте.\nМоя сестра Лола живёт в Москве, а брат живёт в Самарканде.\nНаш сосед Иван живёт здесь один.\nУтром Иван принимает душ и поёт. Он громко поёт!\nМой папа думает: «Это радио?»\nА потом сосед ждёт автобус и опять поёт.\nМы живём весело!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Lola qayerda yashaydi?",
+      "opts": [
+       "Moskvada",
+       "Buxoroda",
+       "Samarqandda",
+       "Toshkentda"
+      ],
+      "a": "Moskvada",
+      "why": "[[Моя сестра Лола живёт в Москве.]]",
+      "sayA": "Моя сестра Лола живёт в Москве."
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan ertalab nima qiladi?",
+      "opts": [
+       "gazeta o‘qiydi",
+       "sayr qiladi",
+       "radio tinglaydi",
+       "dush qabul qilib kuylaydi"
+      ],
+      "a": "dush qabul qilib kuylaydi",
+      "why": "[[Утром Иван принимает душ и поёт.]]",
+      "sayA": "Утром Иван принимает душ и поёт."
+     },
+     {
+      "t": "mcq",
+      "q": "Otasi nimani o‘ylaydi?",
+      "opts": [
+       "qo‘shni kasal deb",
+       "avtobus keldi deb",
+       "bu radio deb",
+       "soat kech bo‘ldi deb"
+      ],
+      "a": "bu radio deb",
+      "why": "[[Это радио?]]",
+      "sayA": "Это радио?"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "На остановке",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте, сосед! Вы тоже ждёте автобус?\nB: Да, жду. Сейчас восемь часов. Где наш автобус?\nA: А где вы работаете?\nB: Я работаю в школе. А ваш сын где живёт?\nA: Он живёт и работает в Бухаре.\nB: А кто это поёт?\nA: Это дети поют в парке!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте, сосед! Вы тоже ждёте автобус?",
+       "Я работаю в школе. А ваш сын где живёт?",
+       "Он живёт и работает в Бухаре.",
+       "А кто это поёт?"
+      ],
+      "a": "Здравствуйте, сосед! Вы тоже ждёте автобус?",
+      "why": "[[Здравствуйте, сосед! Вы тоже ждёте автобус?]]",
+      "say": "Здравствуйте, сосед! Вы тоже ждёте автобус?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А где вы работаете?",
+       "Он живёт и работает в Бухаре.",
+       "Да, жду. Сейчас восемь часов. Где наш автобус?",
+       "Здравствуйте, сосед! Вы тоже ждёте автобус?"
+      ],
+      "a": "Да, жду. Сейчас восемь часов. Где наш автобус?",
+      "why": "[[Да, жду. Сейчас восемь часов. Где наш автобус?]]",
+      "say": "Да, жду. Сейчас восемь часов. Где наш автобус?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте, сосед! Вы тоже ждёте автобус?",
+       "А где вы работаете?",
+       "Это дети поют в парке!",
+       "Он живёт и работает в Бухаре."
+      ],
+      "a": "А где вы работаете?",
+      "why": "[[А где вы работаете?]]",
+      "say": "А где вы работаете?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я работаю в школе. А ваш сын где живёт?",
+       "А кто это поёт?",
+       "Здравствуйте, сосед! Вы тоже ждёте автобус?",
+       "Да, жду. Сейчас восемь часов. Где наш автобус?"
+      ],
+      "a": "Я работаю в школе. А ваш сын где живёт?",
+      "why": "[[Я работаю в школе. А ваш сын где живёт?]]",
+      "say": "Я работаю в школе. А ваш сын где живёт?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это дети поют в парке!",
+       "Здравствуйте, сосед! Вы тоже ждёте автобус?",
+       "А кто это поёт?",
+       "Он живёт и работает в Бухаре."
+      ],
+      "a": "Он живёт и работает в Бухаре.",
+      "why": "[[Он живёт и работает в Бухаре.]]",
+      "say": "Он живёт и работает в Бухаре."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А где вы работаете?",
+       "Он живёт и работает в Бухаре.",
+       "Здравствуйте, сосед! Вы тоже ждёте автобус?",
+       "А кто это поёт?"
+      ],
+      "a": "А кто это поёт?",
+      "why": "[[А кто это поёт?]]",
+      "say": "А кто это поёт?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, жду. Сейчас восемь часов. Где наш автобус?",
+       "Это дети поют в парке!",
+       "А кто это поёт?",
+       "Я работаю в школе. А ваш сын где живёт?"
+      ],
+      "a": "Это дети поют в парке!",
+      "why": "[[Это дети поют в парке!]]",
+      "say": "Это дети поют в парке!"
+     },
+     {
+      "t": "mcq",
+      "q": "Soat necha?",
+      "opts": [
+       "o‘n",
+       "to‘qqiz",
+       "yetti",
+       "sakkiz"
+      ],
+      "a": "sakkiz",
+      "why": "[[Сейчас восемь часов.]]",
+      "say": "Да, жду. Сейчас восемь часов. Где наш автобус?"
+     },
+     {
+      "t": "mcq",
+      "q": "O‘g‘li qayerda yashaydi?",
+      "opts": [
+       "Moskvada",
+       "Buxoroda",
+       "Toshkentda",
+       "Samarqandda"
+      ],
+      "a": "Buxoroda",
+      "why": "[[Он живёт и работает в Бухаре.]]",
+      "say": "Он живёт и работает в Бухаре."
+     },
+     {
+      "t": "mcq",
+      "q": "Kim kuylayapti?",
+      "opts": [
+       "radio",
+       "bolalar",
+       "qo‘shni",
+       "haydovchi"
+      ],
+      "a": "bolalar",
+      "why": "[[Это дети поют в парке.]]",
+      "say": "Это дети поют в парке!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Men Toshkentda yashayman. Akam Moskvada yashaydi. Biz avtobus kutyapmiz. Siz qayerda yashaysiz?",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 12,
+    "min_words": 12,
+    "model": "Я живу в Ташкенте. Мой брат живёт в Москве. Мы ждём автобус. Где вы живёте?",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 46,
+  "title": "Я пишу, я рисую — o‘zak o‘zgarishi",
+  "focus": "«писать» va «рисовать» kabi fe’llarni tuslaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Я пишу, я рисую — o‘zak o‘zgarishi",
+    "min": 12,
+    "explain": "**1. писать** — **с** harfi **ш** ga o‘zgaradi (hamma shaxsda):\n[[я пишу]], [[ты пишешь]], [[он пишет]], [[мы пишем]], [[вы пишете]], [[они пишут]]\nUrg‘u: pishU, lekin pIshesh, pIshet, pIshut.\nImlo: **ш** dan keyin **ю** yozilmaydi: [[пишу]], [[пишут]].\n\n**2. -овать / -евать** fe’llari: **-ова-** o‘rniga **-у-** (рисовать → рису-), **-ева-** o‘rniga ham **-у-** (танцевать → танцу-):\n[[рисовать]]: [[рисую]], [[рисуешь]], [[рисует]], [[рисуем]], [[рисуете]], [[рисуют]]\n[[танцевать]]: [[танцую]], [[танцуешь]], [[танцует]], [[танцуем]], [[танцуете]], [[танцуют]]\n\n[[Анна пишет письмо.]] — Anna xat yozyapti.\n[[Что вы рисуете?]] — Nima chizyapsiz?\n[[Мы рисуем план.]] — Biz reja chizyapmiz.\n[[Они хорошо танцуют.]] — Ular yaxshi raqs tushadi.\n[[Я не танцую.]] — Men raqs tushmayman.\n[[Ты пишешь рассказ?]] — Hikoya yozyapsanmi?\n[[Дети фотографируют парк.]] — Bolalar bog‘ni suratga olyapti.\n\nKo‘p chetdan kelgan fe’llar ham shunday: [[фотографировать]] — [[фотографирую]]; [[планировать]] — [[планирую]].\n⚠️ [[дневник]] — kundalik daftar; maktabda esa baho qo‘yiladigan kundalik.\n⚠️ [[рисовать]] — «rasm chizmoq». [[рис]] esa — guruch!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Анна ___ письмо.]]",
+      "opts": [
+       "пишет",
+       "писет",
+       "писат",
+       "пишут"
+      ],
+      "a": "пишет",
+      "why": "с → ш, она → **-ет**: [[Анна пишет письмо.]]",
+      "sayA": "Анна пишет письмо."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Что ты рису___?]]",
+      "opts": [
+       "ете",
+       "ешь",
+       "ет",
+       "ю"
+      ],
+      "a": "ешь",
+      "why": "ты → **-ешь**: [[Что ты рисуешь?]]",
+      "sayA": "Что ты рисуешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Они ___ в зале.]] (raqs tushmoq)",
+      "opts": [
+       "танцует",
+       "танцуем",
+       "танцевают",
+       "танцуют"
+      ],
+      "a": "танцуют",
+      "why": "**-ева-** → **-у-**: [[Они танцуют в зале.]]",
+      "sayA": "Они танцуют в зале."
+     },
+     {
+      "t": "mcq",
+      "q": "«Men hikoya yozyapman»:",
+      "opts": [
+       "Я пишу рассказ.",
+       "Я пишю рассказ.",
+       "Я пишет рассказ.",
+       "Я писую рассказ."
+      ],
+      "a": "Я пишу рассказ.",
+      "why": "**ш** dan keyin **у**: [[Я пишу рассказ.]]",
+      "sayA": "Я пишу рассказ."
+     },
+     {
+      "t": "mcq",
+      "q": "[[рисовать]] — «мы» shakli:",
+      "opts": [
+       "рисоваем",
+       "рисуем",
+       "рисуете",
+       "рисуют"
+      ],
+      "a": "рисуем",
+      "why": "**-ова-** → **-у-**: [[мы рисуем]]",
+      "say": "рисовать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вы танцуете?]] — ma’nosi?",
+      "opts": [
+       "Rasm chizasizmi?",
+       "Kuylaysizmi?",
+       "Raqs tushasizmi?",
+       "Xat yozasizmi?"
+      ],
+      "a": "Raqs tushasizmi?",
+      "why": "[[танцевать]] — raqs tushmoq.",
+      "say": "Вы танцуете?"
+     },
+     {
+      "t": "gap",
+      "q": "«Ular xat yozyapti»: Они ___ письмо. (писать)",
+      "a": "пишут",
+      "why": "[[Они пишут письмо.]]",
+      "sayA": "Они пишут письмо."
+     },
+     {
+      "t": "gap",
+      "q": "«Men rasm chizyapman»: Я ___. (рисовать)",
+      "a": "рисую",
+      "why": "[[Я рисую.]]",
+      "sayA": "Я рисую."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "писать",
+      "pos": "",
+      "uz": "yozmoq",
+      "ex": "Я пишу план. — Men reja yozyapman",
+      "pic": "✍️"
+     },
+     {
+      "w": "рисовать",
+      "pos": "",
+      "uz": "rasm chizmoq",
+      "ex": "Мой брат хорошо рисует. — Ukam yaxshi rasm chizadi",
+      "pic": "🎨"
+     },
+     {
+      "w": "танцевать",
+      "pos": "",
+      "uz": "raqs tushmoq",
+      "ex": "Наташа танцует в зале. — Natasha zalda raqs tushyapti",
+      "pic": "💃"
+     },
+     {
+      "w": "фотографировать",
+      "pos": "",
+      "uz": "suratga olmoq",
+      "ex": "Тимур фотографирует парк. — Timur bog‘ni suratga olyapti",
+      "pic": "📷"
+     },
+     {
+      "w": "дневник",
+      "pos": "",
+      "uz": "kundalik daftar",
+      "ex": "Вечером я пишу дневник. — Kechqurun kundalik yozaman",
+      "pic": "📔"
+     },
+     {
+      "w": "рассказ",
+      "pos": "",
+      "uz": "hikoya",
+      "ex": "Мы читаем рассказ. — Biz hikoya o‘qiyapmiz",
+      "pic": "📜"
+     },
+     {
+      "w": "план",
+      "pos": "",
+      "uz": "reja",
+      "ex": "Это мой план. — Bu mening rejam",
+      "pic": "🗒️"
+     },
+     {
+      "w": "рисунок",
+      "pos": "",
+      "uz": "rasm (chizilgan)",
+      "ex": "Это её рисунок. — Bu uning rasmi",
+      "pic": "🖼️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "to‘qson",
+       "stol",
+       "reja",
+       "garaj"
+      ],
+      "a": "reja",
+      "why": "[[план]] — reja.",
+      "say": "план"
+     },
+     {
+      "t": "mcq",
+      "q": "[[план]] — ma’nosi?",
+      "opts": [
+       "rahmat",
+       "yarim tun",
+       "qarg‘a",
+       "reja"
+      ],
+      "a": "reja",
+      "why": "[[Это мой план.]] — Bu mening rejam.",
+      "say": "план"
+     },
+     {
+      "t": "mcq",
+      "q": "[[танцевать]] — ma’nosi?",
+      "opts": [
+       "dorixona",
+       "ha",
+       "kim",
+       "raqs tushmoq"
+      ],
+      "a": "raqs tushmoq",
+      "why": "[[Наташа танцует в зале.]] — Natasha zalda raqs tushyapti.",
+      "say": "танцевать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рассказ]] — ma’nosi?",
+      "opts": [
+       "hikoya",
+       "ona (rasmiyroq)",
+       "shimol",
+       "mehmon"
+      ],
+      "a": "hikoya",
+      "why": "[[Мы читаем рассказ.]] — Biz hikoya o‘qiyapmiz.",
+      "say": "рассказ"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рисунок]] — ma’nosi?",
+      "opts": [
+       "barg; varaq",
+       "planetariy",
+       "rasm (chizilgan)",
+       "yosh"
+      ],
+      "a": "rasm (chizilgan)",
+      "why": "[[Это её рисунок.]] — Bu uning rasmi.",
+      "say": "рисунок"
+     },
+     {
+      "t": "mcq",
+      "q": "«rasm chizmoq» ruschada qaysi?",
+      "opts": [
+       "угол",
+       "восток",
+       "дневник",
+       "рисовать"
+      ],
+      "a": "рисовать",
+      "why": "[[Мой брат хорошо рисует.]] — Ukam yaxshi rasm chizadi.",
+      "sayA": "рисовать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рисовать]] — ma’nosi?",
+      "opts": [
+       "(soat) mili",
+       "daraxt, yog‘och",
+       "kreslo, yumshoq o‘rindiq",
+       "rasm chizmoq"
+      ],
+      "a": "rasm chizmoq",
+      "why": "[[Мой брат хорошо рисует.]] — Ukam yaxshi rasm chizadi.",
+      "say": "рисовать"
+     },
+     {
+      "t": "mcq",
+      "q": "«rasm (chizilgan)» ruschada qaysi?",
+      "opts": [
+       "план",
+       "рисунок",
+       "велосипед",
+       "лампа"
+      ],
+      "a": "рисунок",
+      "why": "[[Это её рисунок.]] — Bu uning rasmi.",
+      "sayA": "рисунок"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "opa, singil",
+       "suratga olmoq",
+       "ota (rasmiyroq)",
+       "siz (hurmat; ko‘pchilik)"
+      ],
+      "a": "suratga olmoq",
+      "why": "[[фотографировать]] — suratga olmoq.",
+      "say": "фотографировать"
+     },
+     {
+      "t": "mcq",
+      "q": "«yozmoq» ruschada qaysi?",
+      "opts": [
+       "день",
+       "имя",
+       "сколько",
+       "писать"
+      ],
+      "a": "писать",
+      "why": "[[Я пишу план.]] — Men reja yozyapman.",
+      "sayA": "писать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[фотографировать]] — ma’nosi?",
+      "opts": [
+       "salom (do‘stona)",
+       "lolaqizg‘aldoq",
+       "hamkasb",
+       "suratga olmoq"
+      ],
+      "a": "suratga olmoq",
+      "why": "[[Тимур фотографирует парк.]] — Timur bog‘ni suratga olyapti.",
+      "say": "фотографировать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dazmol",
+       "it",
+       "rasm chizmoq",
+       "tuman, mavze"
+      ],
+      "a": "rasm chizmoq",
+      "why": "[[рисовать]] — rasm chizmoq.",
+      "say": "рисовать"
+     },
+     {
+      "t": "mcq",
+      "q": "«raqs tushmoq» ruschada qaysi?",
+      "opts": [
+       "сколько",
+       "четыре",
+       "сестра",
+       "танцевать"
+      ],
+      "a": "танцевать",
+      "why": "[[Наташа танцует в зале.]] — Natasha zalda raqs tushyapti.",
+      "sayA": "танцевать"
+     },
+     {
+      "t": "mcq",
+      "q": "«reja» ruschada qaysi?",
+      "opts": [
+       "суббота",
+       "план",
+       "барабан",
+       "читать"
+      ],
+      "a": "план",
+      "why": "[[Это мой план.]] — Bu mening rejam.",
+      "sayA": "план"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yozmoq",
+       "ming",
+       "kundalik daftar",
+       "plyaj"
+      ],
+      "a": "kundalik daftar",
+      "why": "[[дневник]] — kundalik daftar.",
+      "say": "дневник"
+     },
+     {
+      "t": "mcq",
+      "q": "«hikoya» ruschada qaysi?",
+      "opts": [
+       "имя",
+       "место",
+       "рассказ",
+       "парень"
+      ],
+      "a": "рассказ",
+      "why": "[[Мы читаем рассказ.]] — Biz hikoya o‘qiyapmiz.",
+      "sayA": "рассказ"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дневник]] — ma’nosi?",
+      "opts": [
+       "kundalik daftar",
+       "xotin",
+       "yordam bermoq",
+       "dushanba"
+      ],
+      "a": "kundalik daftar",
+      "why": "[[Вечером я пишу дневник.]] — Kechqurun kundalik yozaman.",
+      "say": "дневник"
+     },
+     {
+      "t": "mcq",
+      "q": "«suratga olmoq» ruschada qaysi?",
+      "opts": [
+       "сестра",
+       "фотографировать",
+       "мыло",
+       "отец"
+      ],
+      "a": "фотографировать",
+      "why": "[[Тимур фотографирует парк.]] — Timur bog‘ni suratga olyapti.",
+      "sayA": "фотографировать"
+     },
+     {
+      "t": "mcq",
+      "q": "«kundalik daftar» ruschada qaysi?",
+      "opts": [
+       "слушать",
+       "кондиционер",
+       "писать",
+       "дневник"
+      ],
+      "a": "дневник",
+      "why": "[[Вечером я пишу дневник.]] — Kechqurun kundalik yozaman.",
+      "sayA": "дневник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[писать]] — ma’nosi?",
+      "opts": [
+       "bozor",
+       "tun",
+       "roppa-rosa",
+       "yozmoq"
+      ],
+      "a": "yozmoq",
+      "why": "[[Я пишу план.]] — Men reja yozyapman.",
+      "say": "писать"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Вечер. Мы дома и отдыхаем.\nЛола рисует. На рисунке дом, сад и наш кот.\nТимур фотографирует рисунок.\nМама пишет план: что мы делаем в понедельник.\nПапа читает рассказ, а бабушка пишет письмо.\nИграет музыка, и сестра танцует.\nА кот? Он тоже «рисует»: вот его следы на рисунке!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Lolaning rasmida nima bor?",
+      "opts": [
+       "uy, bog‘ va mushuk",
+       "maktab",
+       "faqat uy",
+       "bog‘ va it"
+      ],
+      "a": "uy, bog‘ va mushuk",
+      "why": "[[На рисунке дом, сад и наш кот.]]",
+      "sayA": "На рисунке дом, сад и наш кот."
+     },
+     {
+      "t": "mcq",
+      "q": "Onasi nima yozyapti?",
+      "opts": [
+       "reja",
+       "hikoya",
+       "kundalik",
+       "xat"
+      ],
+      "a": "reja",
+      "why": "[[Мама пишет план.]]",
+      "sayA": "Мама пишет план."
+     },
+     {
+      "t": "mcq",
+      "q": "Rasmda kimning izlari qoldi?",
+      "opts": [
+       "Timurning",
+       "Lolaning",
+       "mushukning",
+       "otasining"
+      ],
+      "a": "mushukning",
+      "why": "[[Вот его следы на рисунке.]]",
+      "sayA": "Вот его следы на рисунке."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Что вы пишете?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Иван, что вы пишете?\nB: Я пишу рассказ.\nA: О чём рассказ?\nB: О Москве. А вы что делаете?\nA: Я рисую. Вот мой рисунок.\nB: Красиво! Это парк?\nA: Да, парк. Здесь дети танцуют и поют.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Иван, что вы пишете?",
+       "Да, парк. Здесь дети танцуют и поют.",
+       "Красиво! Это парк?",
+       "О чём рассказ?"
+      ],
+      "a": "Иван, что вы пишете?",
+      "why": "[[Иван, что вы пишете?]]",
+      "say": "Иван, что вы пишете?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я пишу рассказ.",
+       "Красиво! Это парк?",
+       "Да, парк. Здесь дети танцуют и поют.",
+       "О чём рассказ?"
+      ],
+      "a": "Я пишу рассказ.",
+      "why": "[[Я пишу рассказ.]]",
+      "say": "Я пишу рассказ."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я пишу рассказ.",
+       "Я рисую. Вот мой рисунок.",
+       "О чём рассказ?",
+       "О Москве. А вы что делаете?"
+      ],
+      "a": "О чём рассказ?",
+      "why": "[[О чём рассказ?]]",
+      "say": "О чём рассказ?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я пишу рассказ.",
+       "О Москве. А вы что делаете?",
+       "Я рисую. Вот мой рисунок.",
+       "Красиво! Это парк?"
+      ],
+      "a": "О Москве. А вы что делаете?",
+      "why": "[[О Москве. А вы что делаете?]]",
+      "say": "О Москве. А вы что делаете?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "О чём рассказ?",
+       "Иван, что вы пишете?",
+       "Я рисую. Вот мой рисунок.",
+       "О Москве. А вы что делаете?"
+      ],
+      "a": "Я рисую. Вот мой рисунок.",
+      "why": "[[Я рисую. Вот мой рисунок.]]",
+      "say": "Я рисую. Вот мой рисунок."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "О Москве. А вы что делаете?",
+       "Я пишу рассказ.",
+       "Красиво! Это парк?",
+       "О чём рассказ?"
+      ],
+      "a": "Красиво! Это парк?",
+      "why": "[[Красиво! Это парк?]]",
+      "say": "Красиво! Это парк?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, парк. Здесь дети танцуют и поют.",
+       "Я рисую. Вот мой рисунок.",
+       "Я пишу рассказ.",
+       "О Москве. А вы что делаете?"
+      ],
+      "a": "Да, парк. Здесь дети танцуют и поют.",
+      "why": "[[Да, парк. Здесь дети танцуют и поют.]]",
+      "say": "Да, парк. Здесь дети танцуют и поют."
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan nima yozyapti?",
+      "opts": [
+       "hikoya",
+       "xat",
+       "kundalik",
+       "reja"
+      ],
+      "a": "hikoya",
+      "why": "[[Я пишу рассказ.]]",
+      "say": "Я пишу рассказ."
+     },
+     {
+      "t": "mcq",
+      "q": "Hikoya nima haqida?",
+      "opts": [
+       "bog‘ haqida",
+       "bolalar haqida",
+       "Toshkent haqida",
+       "Moskva haqida"
+      ],
+      "a": "Moskva haqida",
+      "why": "[[О Москве.]]",
+      "say": "О Москве. А вы что делаете?"
+     },
+     {
+      "t": "mcq",
+      "q": "Rasmda bolalar nima qilyapti?",
+      "opts": [
+       "yozyapti",
+       "raqs tushib, kuylayapti",
+       "futbol o‘ynayapti",
+       "o‘qiyapti"
+      ],
+      "a": "raqs tushib, kuylayapti",
+      "why": "[[Здесь дети танцуют и поют.]]",
+      "say": "Да, парк. Здесь дети танцуют и поют."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Men xat yozyapman. Singlim rasm chizyapti. Ular raqs tushyapti. Sen nima yozyapsan?",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Я пишу письмо. Моя сестра рисует. Они танцуют. Что ты пишешь?",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 47,
+  "title": "Я встаю рано — вставать, уставать",
+  "focus": "Kuningiz soat nechada boshlanishini va tugashini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Я встаю рано — вставать, уставать",
+    "min": 12,
+    "explain": "**-давать, -ставать, -знавать** bilan tugagan fe’llarda **-ва-** tushib qoladi, urg‘u oxirida: **-ю, -ёшь, -ёт, -ём, -ёте, -ют**.\n\n[[вставать]] (o‘rnidan turmoq): [[встаю]], [[встаёшь]], [[встаёт]], [[встаём]], [[встаёте]], [[встают]]\n[[уставать]] (charchamoq): [[устаю]], [[устаёшь]], [[устаёт]], [[устаём]], [[устаёте]], [[устают]]\n\nLekin oddiy **-ать** fe’llarida **-ва-** saqlanadi: [[опаздывать]] — [[опаздываю]], [[опаздываешь]].\nSolishtiring: [[Он встаёт.]] — U turadi. [[Он опаздывает.]] — U kechikadi.\n\n[[Когда ты встаёшь?]] — Qachon turasan?\n[[Я встаю в шесть часов.]] — Men oltida turaman.\n[[Мама встаёт рано, а папа поздно.]] — Onam erta turadi, otam kech.\n[[Вечером мы устаём.]] — Kechqurun charchaymiz.\n[[Урок начинает учитель.]] — Darsni o‘qituvchi boshlaydi.\n[[Я заканчиваю работать в пять часов.]] — Ishlashni beshda tugataman.\n\n**Fe’l + infinitiv:** [[начинать]] va [[заканчивать]] dan keyin infinitiv keladi: [[Мы начинаем работать в девять.]]\n⚠️ [[рано]] — «erta» (vaqt), [[утром]] — «ertalab», [[завтра]] — «ertaga». O‘zbekcha «erta»ning uchta ma’nosi — uchta so‘z!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я вста___ в шесть часов.]]",
+      "opts": [
+       "ёт",
+       "ю",
+       "у",
+       "ваю"
+      ],
+      "a": "ю",
+      "why": "**-ва-** tushadi: [[Я встаю в шесть часов.]]",
+      "sayA": "Я встаю в шесть часов."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мама вста___ рано.]]",
+      "opts": [
+       "ваёт",
+       "ют",
+       "ёт",
+       "ёшь"
+      ],
+      "a": "ёт",
+      "why": "она → **-ёт**: [[Мама встаёт рано.]]",
+      "sayA": "Мама встаёт рано."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он часто ___.]] (kechikmoq)",
+      "opts": [
+       "опаздаёт",
+       "опаздывают",
+       "опаздывает",
+       "опаздываю"
+      ],
+      "a": "опаздывает",
+      "why": "Oddiy **-ать**: [[Он часто опаздывает.]]",
+      "sayA": "Он часто опаздывает."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вечером мы ___.]] (charchamoq)",
+      "opts": [
+       "уставаем",
+       "устаёте",
+       "устаём",
+       "устают"
+      ],
+      "a": "устаём",
+      "why": "[[Вечером мы устаём.]]",
+      "sayA": "Вечером мы устаём."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы начинаем ___ в девять часов.]]",
+      "opts": [
+       "работаем",
+       "работать",
+       "работают",
+       "работаете"
+      ],
+      "a": "работать",
+      "why": "[[начинать]] dan keyin infinitiv: [[Мы начинаем работать в девять часов.]]",
+      "sayA": "Мы начинаем работать в девять часов."
+     },
+     {
+      "t": "mcq",
+      "q": "[[рано]] — ma’nosi?",
+      "opts": [
+       "kech",
+       "kechqurun",
+       "ertaga",
+       "erta (barvaqt)"
+      ],
+      "a": "erta (barvaqt)",
+      "why": "[[Мама встаёт рано.]]",
+      "say": "рано"
+     },
+     {
+      "t": "gap",
+      "q": "«Ular kech turadi»: Они ___ поздно. (вставать)",
+      "a": "встают",
+      "why": "[[Они встают поздно.]]",
+      "sayA": "Они встают поздно."
+     },
+     {
+      "t": "gap",
+      "q": "«Sen charchaysanmi?»: Ты ___? (уставать)",
+      "a": "устаёшь|устаешь",
+      "why": "[[Ты устаёшь?]]",
+      "sayA": "Ты устаёшь?"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "вставать",
+      "pos": "",
+      "uz": "turmoq (o‘rnidan)",
+      "ex": "Я встаю в шесть часов. — Men oltida turaman",
+      "pic": "🛏️"
+     },
+     {
+      "w": "уставать",
+      "pos": "",
+      "uz": "charchamoq",
+      "ex": "Вечером папа устаёт. — Otam kechqurun charchaydi",
+      "pic": "😫"
+     },
+     {
+      "w": "опаздывать",
+      "pos": "",
+      "uz": "kechikmoq",
+      "ex": "Мой друг часто опаздывает. — Do‘stim tez-tez kechikadi",
+      "pic": "⏰"
+     },
+     {
+      "w": "начинать",
+      "pos": "",
+      "uz": "boshlamoq",
+      "ex": "Мы начинаем урок. — Biz darsni boshlaymiz",
+      "pic": "▶️"
+     },
+     {
+      "w": "заканчивать",
+      "pos": "",
+      "uz": "tugatmoq",
+      "ex": "Он заканчивает работать поздно. — U ishlashni kech tugatadi",
+      "pic": "🏁"
+     },
+     {
+      "w": "будильник",
+      "pos": "",
+      "uz": "budilnik",
+      "ex": "Где мой будильник? — Budilnigim qayerda?",
+      "pic": "⏰"
+     },
+     {
+      "w": "зарядка",
+      "pos": "",
+      "uz": "badantarbiya",
+      "ex": "Утром у нас зарядка. — Ertalab bizda badantarbiya bor",
+      "pic": "🤸"
+     },
+     {
+      "w": "медленно",
+      "pos": "",
+      "uz": "sekin",
+      "ex": "Утром Максим медленно завтракает. — Ertalab Maksim sekin nonushta qiladi",
+      "pic": "🐢"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[начинать]] — ma’nosi?",
+      "opts": [
+       "bank",
+       "tramvay",
+       "poytaxt",
+       "boshlamoq"
+      ],
+      "a": "boshlamoq",
+      "why": "[[Мы начинаем урок.]] — Biz darsni boshlaymiz.",
+      "say": "начинать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[уставать]] — ma’nosi?",
+      "opts": [
+       "telefon",
+       "plyaj",
+       "qit’a",
+       "charchamoq"
+      ],
+      "a": "charchamoq",
+      "why": "[[Вечером папа устаёт.]] — Otam kechqurun charchaydi.",
+      "say": "уставать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[опаздывать]] — ma’nosi?",
+      "opts": [
+       "stadion",
+       "xarita; karta",
+       "kechikmoq",
+       "ertalab (vaqt qismi)"
+      ],
+      "a": "kechikmoq",
+      "why": "[[Мой друг часто опаздывает.]] — Do‘stim tez-tez kechikadi.",
+      "say": "опаздывать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[заканчивать]] — ma’nosi?",
+      "opts": [
+       "guldon, vaza",
+       "tugatmoq",
+       "dugona",
+       "rasm (chizilgan)"
+      ],
+      "a": "tugatmoq",
+      "why": "[[Он заканчивает работать поздно.]] — U ishlashni kech tugatadi.",
+      "say": "заканчивать"
+     },
+     {
+      "t": "mcq",
+      "q": "«badantarbiya» ruschada qaysi?",
+      "opts": [
+       "зарядка",
+       "день",
+       "друзья",
+       "слева"
+      ],
+      "a": "зарядка",
+      "why": "[[Утром у нас зарядка.]] — Ertalab bizda badantarbiya bor.",
+      "sayA": "зарядка"
+     },
+     {
+      "t": "mcq",
+      "q": "«charchamoq» ruschada qaysi?",
+      "opts": [
+       "уставать",
+       "пол",
+       "телефон",
+       "библиотека"
+      ],
+      "a": "уставать",
+      "why": "[[Вечером папа устаёт.]] — Otam kechqurun charchaydi.",
+      "sayA": "уставать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[зарядка]] — ma’nosi?",
+      "opts": [
+       "to‘rt yuz",
+       "olti",
+       "badantarbiya",
+       "chorak"
+      ],
+      "a": "badantarbiya",
+      "why": "[[Утром у нас зарядка.]] — Ertalab bizda badantarbiya bor.",
+      "say": "зарядка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "niqob",
+       "rubl",
+       "karavot, krovat",
+       "kechikmoq"
+      ],
+      "a": "kechikmoq",
+      "why": "[[опаздывать]] — kechikmoq.",
+      "say": "опаздывать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "turmoq (o‘rnidan)",
+       "yuz",
+       "qo‘shni (ayol)",
+       "xola, amma"
+      ],
+      "a": "turmoq (o‘rnidan)",
+      "why": "[[вставать]] — turmoq (o‘rnidan).",
+      "say": "вставать"
+     },
+     {
+      "t": "mcq",
+      "q": "«turmoq (o‘rnidan)» ruschada qaysi?",
+      "opts": [
+       "делать",
+       "не",
+       "вставать",
+       "жираф"
+      ],
+      "a": "вставать",
+      "why": "[[Я встаю в шесть часов.]] — Men oltida turaman.",
+      "sayA": "вставать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[медленно]] — ma’nosi?",
+      "opts": [
+       "sekin",
+       "qarag‘ay",
+       "qaychi",
+       "do‘kon"
+      ],
+      "a": "sekin",
+      "why": "[[Утром Максим медленно завтракает.]] — Ertalab Maksim sekin nonushta qiladi.",
+      "say": "медленно"
+     },
+     {
+      "t": "mcq",
+      "q": "[[будильник]] — ma’nosi?",
+      "opts": [
+       "do‘kon",
+       "budilnik",
+       "telefon",
+       "daqiqa"
+      ],
+      "a": "budilnik",
+      "why": "[[Где мой будильник?]] — Budilnigim qayerda?.",
+      "say": "будильник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘ng tomonda",
+       "stadion",
+       "ha",
+       "charchamoq"
+      ],
+      "a": "charchamoq",
+      "why": "[[уставать]] — charchamoq.",
+      "say": "уставать"
+     },
+     {
+      "t": "mcq",
+      "q": "«kechikmoq» ruschada qaysi?",
+      "opts": [
+       "опаздывать",
+       "воскресенье",
+       "это",
+       "стул"
+      ],
+      "a": "опаздывать",
+      "why": "[[Мой друг часто опаздывает.]] — Do‘stim tez-tez kechikadi.",
+      "sayA": "опаздывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«budilnik» ruschada qaysi?",
+      "opts": [
+       "будильник",
+       "доктор",
+       "зять",
+       "знать"
+      ],
+      "a": "будильник",
+      "why": "[[Где мой будильник?]] — Budilnigim qayerda?.",
+      "sayA": "будильник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tugatmoq",
+       "mehmonxona, otel",
+       "bino",
+       "ishlar qalay"
+      ],
+      "a": "tugatmoq",
+      "why": "[[заканчивать]] — tugatmoq.",
+      "say": "заканчивать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вставать]] — ma’nosi?",
+      "opts": [
+       "g‘arb",
+       "rasm chizmoq",
+       "vaqt",
+       "turmoq (o‘rnidan)"
+      ],
+      "a": "turmoq (o‘rnidan)",
+      "why": "[[Я встаю в шесть часов.]] — Men oltida turaman.",
+      "say": "вставать"
+     },
+     {
+      "t": "mcq",
+      "q": "«sekin» ruschada qaysi?",
+      "opts": [
+       "аптека",
+       "автобус",
+       "девяносто",
+       "медленно"
+      ],
+      "a": "медленно",
+      "why": "[[Утром Максим медленно завтракает.]] — Ertalab Maksim sekin nonushta qiladi.",
+      "sayA": "медленно"
+     },
+     {
+      "t": "mcq",
+      "q": "«boshlamoq» ruschada qaysi?",
+      "opts": [
+       "цирк",
+       "начинать",
+       "лампа",
+       "число"
+      ],
+      "a": "начинать",
+      "why": "[[Мы начинаем урок.]] — Biz darsni boshlaymiz.",
+      "sayA": "начинать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tugatmoq» ruschada qaysi?",
+      "opts": [
+       "бабушка",
+       "очки",
+       "свекровь",
+       "заканчивать"
+      ],
+      "a": "заканчивать",
+      "why": "[[Он заканчивает работать поздно.]] — U ishlashni kech tugatadi.",
+      "sayA": "заканчивать"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Мой друг Максим встаёт поздно и всегда опаздывает.\nДома есть будильник, но Максим его не понимает.\nВ понедельник урок в восемь часов.\nМы начинаем читать. А где Максим?\nВот и он! Сейчас восемь двадцать.\n— Максим, почему вы опаздываете?\n— Мой будильник тоже отдыхает!\nУчитель думает: «Да, только я здесь не отдыхаю!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Dars soat nechada?",
+      "opts": [
+       "o‘nda",
+       "yettida",
+       "sakkizda",
+       "to‘qqizda"
+      ],
+      "a": "sakkizda",
+      "why": "[[Урок в восемь часов.]]",
+      "sayA": "Урок в восемь часов."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim soat nechada keldi?",
+      "opts": [
+       "8:10",
+       "8:00",
+       "9:20",
+       "8:20"
+      ],
+      "a": "8:20",
+      "why": "[[Сейчас восемь двадцать.]]",
+      "sayA": "Сейчас восемь двадцать."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim nimani bahona qiladi?",
+      "opts": [
+       "budilnik ham dam olyapti",
+       "u dars qilyapti",
+       "u kasal",
+       "avtobus yo‘q"
+      ],
+      "a": "budilnik ham dam olyapti",
+      "why": "[[Мой будильник тоже отдыхает.]]",
+      "sayA": "Мой будильник тоже отдыхает."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Когда ты встаёшь?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Нодира, когда ты встаёшь?\nB: Я встаю рано, в шесть часов.\nA: В шесть? А я встаю в девять!\nB: А когда ты начинаешь работать?\nA: В десять. А заканчиваю в семь.\nB: Ты устаёшь?\nA: Да, вечером очень устаю.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вечером очень устаю.",
+       "В шесть? А я встаю в девять!",
+       "В десять. А заканчиваю в семь.",
+       "Нодира, когда ты встаёшь?"
+      ],
+      "a": "Нодира, когда ты встаёшь?",
+      "why": "[[Нодира, когда ты встаёшь?]]",
+      "say": "Нодира, когда ты встаёшь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нодира, когда ты встаёшь?",
+       "Я встаю рано, в шесть часов.",
+       "В шесть? А я встаю в девять!",
+       "В десять. А заканчиваю в семь."
+      ],
+      "a": "Я встаю рано, в шесть часов.",
+      "why": "[[Я встаю рано, в шесть часов.]]",
+      "say": "Я встаю рано, в шесть часов."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В шесть? А я встаю в девять!",
+       "Я встаю рано, в шесть часов.",
+       "А когда ты начинаешь работать?",
+       "Нодира, когда ты встаёшь?"
+      ],
+      "a": "В шесть? А я встаю в девять!",
+      "why": "[[В шесть? А я встаю в девять!]]",
+      "say": "В шесть? А я встаю в девять!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вечером очень устаю.",
+       "В шесть? А я встаю в девять!",
+       "В десять. А заканчиваю в семь.",
+       "А когда ты начинаешь работать?"
+      ],
+      "a": "А когда ты начинаешь работать?",
+      "why": "[[А когда ты начинаешь работать?]]",
+      "say": "А когда ты начинаешь работать?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В шесть? А я встаю в девять!",
+       "В десять. А заканчиваю в семь.",
+       "Ты устаёшь?",
+       "Да, вечером очень устаю."
+      ],
+      "a": "В десять. А заканчиваю в семь.",
+      "why": "[[В десять. А заканчиваю в семь.]]",
+      "say": "В десять. А заканчиваю в семь."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А когда ты начинаешь работать?",
+       "Я встаю рано, в шесть часов.",
+       "Ты устаёшь?",
+       "В десять. А заканчиваю в семь."
+      ],
+      "a": "Ты устаёшь?",
+      "why": "[[Ты устаёшь?]]",
+      "say": "Ты устаёшь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вечером очень устаю.",
+       "А когда ты начинаешь работать?",
+       "В шесть? А я встаю в девять!",
+       "Нодира, когда ты встаёшь?"
+      ],
+      "a": "Да, вечером очень устаю.",
+      "why": "[[Да, вечером очень устаю.]]",
+      "say": "Да, вечером очень устаю."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira qachon turadi?",
+      "opts": [
+       "beshda",
+       "oltida",
+       "yettida",
+       "to‘qqizda"
+      ],
+      "a": "oltida",
+      "why": "[[Я встаю рано, в шесть часов.]]",
+      "say": "Я встаю рано, в шесть часов."
+     },
+     {
+      "t": "mcq",
+      "q": "U ishni soat nechada tugatadi?",
+      "opts": [
+       "oltida",
+       "beshda",
+       "yettida",
+       "o‘nda"
+      ],
+      "a": "yettida",
+      "why": "[[А заканчиваю в семь.]]",
+      "say": "В десять. А заканчиваю в семь."
+     },
+     {
+      "t": "mcq",
+      "q": "U qachon charchaydi?",
+      "opts": [
+       "charchamaydi",
+       "ertalab",
+       "tushda",
+       "kechqurun"
+      ],
+      "a": "kechqurun",
+      "why": "[[Вечером очень устаю.]]",
+      "say": "Да, вечером очень устаю."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Men oltida turaman. Do‘stim kech turadi va kechikadi. Kechqurun men charchayman.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 11,
+    "min_words": 11,
+    "model": "Я встаю в шесть часов. Мой друг встаёт поздно и опаздывает. Вечером я устаю.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 48,
+  "title": "Всегда, часто, иногда — qanchalik tez-tez?",
+  "focus": "Nimani qanchalik tez-tez qilishingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Всегда, часто, иногда — qanchalik tez-tez?",
+    "min": 12,
+    "explain": "Takrorlik ravishlari (ko‘pdan ozga):\n[[всегда]] — doim\n[[обычно]] — odatda\n[[часто]] — tez-tez\n[[иногда]] — ba’zan\n[[редко]] — kamdan kam\n[[никогда]] — hech qachon\n[[каждый день]] — har kuni\n\nRavish odatda fe’ldan **oldin** keladi: [[Я часто читаю.]] — Men tez-tez o‘qiyman.\n[[Обычно я встаю в семь часов.]] — Odatda yettida turaman.\n[[Мы иногда гуляем в парке.]] — Ba’zan bog‘da sayr qilamiz.\n[[Папа редко отдыхает.]] — Otam kamdan kam dam oladi.\n[[Я каждый день пишу дневник.]] — Har kuni kundalik yozaman.\n\n⚠️ **никогда** bilan **не** ham kerak — o‘zbekchadagi «hech qachon … -ma-» kabi ikki marta inkor:\n[[Он никогда не опаздывает.]] — U hech qachon kechikmaydi.\n\n**Kun ketma-ketligi:** [[сначала]] — avval, [[потом]] — keyin.\n[[Сначала я завтракаю, потом работаю.]] — Avval nonushta qilaman, keyin ishlayman.\n\n[[Как часто ты играешь в футбол?]] — Qanchalik tez-tez futbol o‘ynaysan?\n[[вместе]] — birga: [[Мы ужинаем вместе.]] — Birga kechki ovqat yeymiz.\nAldamchi juftlik: [[часто]] — tez-tez, [[быстро]] — tez (tezlik). «Tez-tez yozaman» — [[Я часто пишу.]] «Tez yozaman» — [[Я быстро пишу.]]",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Men hech qachon kechikmayman»:",
+      "opts": [
+       "Я никогда не опаздываю.",
+       "Я иногда не опаздываю.",
+       "Я никогда опаздываю.",
+       "Я не всегда опаздываю."
+      ],
+      "a": "Я никогда не опаздываю.",
+      "why": "Ikki inkor: [[Я никогда не опаздываю.]]",
+      "sayA": "Я никогда не опаздываю."
+     },
+     {
+      "t": "mcq",
+      "q": "«U tez-tez o‘qiydi» (ko‘p marta):",
+      "opts": [
+       "Он быстро читает.",
+       "Он часто читает.",
+       "Он рано читает.",
+       "Он редко читает."
+      ],
+      "a": "Он часто читает.",
+      "why": "[[часто]] — tez-tez.",
+      "sayA": "часто"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Папа редко отдыхает.]] — ma’nosi?",
+      "opts": [
+       "Otam tez-tez dam oladi.",
+       "Otam hech qachon dam olmaydi.",
+       "Otam kamdan kam dam oladi.",
+       "Otam doim dam oladi."
+      ],
+      "a": "Otam kamdan kam dam oladi.",
+      "why": "[[редко]] — kamdan kam.",
+      "say": "Папа редко отдыхает."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сначала я завтракаю, ___ работаю.]] (keyin)",
+      "opts": [
+       "часто",
+       "всегда",
+       "сначала",
+       "потом"
+      ],
+      "a": "потом",
+      "why": "[[Сначала я завтракаю, потом работаю.]]",
+      "sayA": "Сначала я завтракаю, потом работаю."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы ___ день гуляем.]] (har)",
+      "opts": [
+       "иногда",
+       "часто",
+       "каждый",
+       "всегда"
+      ],
+      "a": "каждый",
+      "why": "[[Мы каждый день гуляем.]]",
+      "sayA": "Мы каждый день гуляем."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi biri eng ko‘p takrorni bildiradi?",
+      "opts": [
+       "всегда",
+       "иногда",
+       "редко",
+       "часто"
+      ],
+      "a": "всегда",
+      "why": "[[всегда]] — doim.",
+      "sayA": "всегда"
+     },
+     {
+      "t": "gap",
+      "q": "«Ba’zan biz bog‘da sayr qilamiz»: ___ мы гуляем в парке.",
+      "a": "Иногда",
+      "why": "[[Иногда мы гуляем в парке.]]",
+      "sayA": "Иногда мы гуляем в парке."
+     },
+     {
+      "t": "gap",
+      "q": "«U hech qachon ishlamaydi»: Он никогда ___ работает.",
+      "a": "не",
+      "why": "[[Он никогда не работает.]]",
+      "sayA": "Он никогда не работает."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "всегда",
+      "pos": "",
+      "uz": "doim",
+      "ex": "Мама всегда встаёт рано. — Onam doim erta turadi",
+      "pic": "♾️"
+     },
+     {
+      "w": "часто",
+      "pos": "",
+      "uz": "tez-tez",
+      "ex": "Я часто слушаю радио. — Tez-tez radio tinglayman",
+      "pic": "🔁"
+     },
+     {
+      "w": "обычно",
+      "pos": "",
+      "uz": "odatda",
+      "ex": "Обычно мы ужинаем дома. — Odatda uyda ovqatlanamiz",
+      "pic": "📅"
+     },
+     {
+      "w": "иногда",
+      "pos": "",
+      "uz": "ba’zan",
+      "ex": "Иногда я пою. — Ba’zan kuylayman",
+      "pic": "🎶"
+     },
+     {
+      "w": "редко",
+      "pos": "",
+      "uz": "kamdan kam",
+      "ex": "Он редко играет в футбол. — U kamdan kam futbol o‘ynaydi",
+      "pic": "🌒"
+     },
+     {
+      "w": "никогда",
+      "pos": "",
+      "uz": "hech qachon",
+      "ex": "Она никогда не опаздывает. — U hech qachon kechikmaydi",
+      "pic": "🚫"
+     },
+     {
+      "w": "потом",
+      "pos": "",
+      "uz": "keyin",
+      "ex": "Потом мы гуляем. — Keyin sayr qilamiz",
+      "pic": "➡️"
+     },
+     {
+      "w": "вместе",
+      "pos": "",
+      "uz": "birga",
+      "ex": "Мы живём вместе. — Biz birga yashaymiz",
+      "pic": "👫"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[никогда]] — ma’nosi?",
+      "opts": [
+       "xola, amma",
+       "qo‘shni (erkak)",
+       "ko‘rpa",
+       "hech qachon"
+      ],
+      "a": "hech qachon",
+      "why": "[[Она никогда не опаздывает.]] — U hech qachon kechikmaydi.",
+      "say": "никогда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[иногда]] — ma’nosi?",
+      "opts": [
+       "so‘ramoq (savol berib)",
+       "ikki yuz",
+       "ba’zan",
+       "ishlamoq"
+      ],
+      "a": "ba’zan",
+      "why": "[[Иногда я пою.]] — Ba’zan kuylayman.",
+      "say": "иногда"
+     },
+     {
+      "t": "mcq",
+      "q": "«hech qachon» ruschada qaysi?",
+      "opts": [
+       "ночь",
+       "десять",
+       "такт",
+       "никогда"
+      ],
+      "a": "никогда",
+      "why": "[[Она никогда не опаздывает.]] — U hech qachon kechikmaydi.",
+      "sayA": "никогда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обычно]] — ma’nosi?",
+      "opts": [
+       "sharq",
+       "odatda",
+       "nevara (o‘g‘il)",
+       "shunday, shunaqa"
+      ],
+      "a": "odatda",
+      "why": "[[Обычно мы ужинаем дома.]] — Odatda uyda ovqatlanamiz.",
+      "say": "обычно"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yaxshi",
+       "divan",
+       "tez-tez",
+       "er"
+      ],
+      "a": "tez-tez",
+      "why": "[[часто]] — tez-tez.",
+      "say": "часто"
+     },
+     {
+      "t": "mcq",
+      "q": "«kamdan kam» ruschada qaysi?",
+      "opts": [
+       "театр",
+       "лист",
+       "двадцать",
+       "редко"
+      ],
+      "a": "редко",
+      "why": "[[Он редко играет в футбол.]] — U kamdan kam futbol o‘ynaydi.",
+      "sayA": "редко"
+     },
+     {
+      "t": "mcq",
+      "q": "[[редко]] — ma’nosi?",
+      "opts": [
+       "kreslo, yumshoq o‘rindiq",
+       "dorixona",
+       "kamdan kam",
+       "raqs tushmoq"
+      ],
+      "a": "kamdan kam",
+      "why": "[[Он редко играет в футбол.]] — U kamdan kam futbol o‘ynaydi.",
+      "say": "редко"
+     },
+     {
+      "t": "mcq",
+      "q": "«tez-tez» ruschada qaysi?",
+      "opts": [
+       "часто",
+       "люди",
+       "спорт",
+       "заканчивать"
+      ],
+      "a": "часто",
+      "why": "[[Я часто слушаю радио.]] — Tez-tez radio tinglayman.",
+      "sayA": "часто"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yarim tun",
+       "kechikmoq",
+       "to‘rt yuz",
+       "hech qachon"
+      ],
+      "a": "hech qachon",
+      "why": "[[никогда]] — hech qachon.",
+      "say": "никогда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[часто]] — ma’nosi?",
+      "opts": [
+       "gazeta",
+       "tez-tez",
+       "iltimos; arzimaydi",
+       "olov"
+      ],
+      "a": "tez-tez",
+      "why": "[[Я часто слушаю радио.]] — Tez-tez radio tinglayman.",
+      "say": "часто"
+     },
+     {
+      "t": "mcq",
+      "q": "[[всегда]] — ma’nosi?",
+      "opts": [
+       "bu yerda",
+       "reja",
+       "doim",
+       "chap tomonda"
+      ],
+      "a": "doim",
+      "why": "[[Мама всегда встаёт рано.]] — Onam doim erta turadi.",
+      "say": "всегда"
+     },
+     {
+      "t": "mcq",
+      "q": "«ba’zan» ruschada qaysi?",
+      "opts": [
+       "родители",
+       "иногда",
+       "ночь",
+       "суббота"
+      ],
+      "a": "иногда",
+      "why": "[[Иногда я пою.]] — Ba’zan kuylayman.",
+      "sayA": "иногда"
+     },
+     {
+      "t": "mcq",
+      "q": "«odatda» ruschada qaysi?",
+      "opts": [
+       "внук",
+       "это",
+       "полночь",
+       "обычно"
+      ],
+      "a": "обычно",
+      "why": "[[Обычно мы ужинаем дома.]] — Odatda uyda ovqatlanamiz.",
+      "sayA": "обычно"
+     },
+     {
+      "t": "mcq",
+      "q": "«doim» ruschada qaysi?",
+      "opts": [
+       "пятьсот",
+       "всегда",
+       "актёр",
+       "нос"
+      ],
+      "a": "всегда",
+      "why": "[[Мама всегда встаёт рано.]] — Onam doim erta turadi.",
+      "sayA": "всегда"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bank",
+       "uch yuz",
+       "kamdan kam",
+       "baraban, nog‘ora"
+      ],
+      "a": "kamdan kam",
+      "why": "[[редко]] — kamdan kam.",
+      "say": "редко"
+     },
+     {
+      "t": "mcq",
+      "q": "«birga» ruschada qaysi?",
+      "opts": [
+       "карандаш",
+       "вместе",
+       "слон",
+       "двор"
+      ],
+      "a": "вместе",
+      "why": "[[Мы живём вместе.]] — Biz birga yashaymiz.",
+      "sayA": "вместе"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вместе]] — ma’nosi?",
+      "opts": [
+       "ha",
+       "pasport",
+       "tushunarli, ravshan",
+       "birga"
+      ],
+      "a": "birga",
+      "why": "[[Мы живём вместе.]] — Biz birga yashaymiz.",
+      "say": "вместе"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "odatda",
+       "kreslo, yumshoq o‘rindiq",
+       "park",
+       "stol"
+      ],
+      "a": "odatda",
+      "why": "[[обычно]] — odatda.",
+      "say": "обычно"
+     },
+     {
+      "t": "mcq",
+      "q": "[[потом]] — ma’nosi?",
+      "opts": [
+       "mehmonxona, otel",
+       "keyin",
+       "turmoq (o‘rnidan)",
+       "juda"
+      ],
+      "a": "keyin",
+      "why": "[[Потом мы гуляем.]] — Keyin sayr qilamiz.",
+      "say": "потом"
+     },
+     {
+      "t": "mcq",
+      "q": "«keyin» ruschada qaysi?",
+      "opts": [
+       "обычно",
+       "год",
+       "или",
+       "потом"
+      ],
+      "a": "потом",
+      "why": "[[Потом мы гуляем.]] — Keyin sayr qilamiz.",
+      "sayA": "потом"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Анна и Ольга — сёстры. Они живут вместе, но живут по-разному.\nАнна всегда встаёт рано, а Ольга обычно встаёт поздно.\nАнна никогда не опаздывает, а Ольга опаздывает часто.\nСначала Анна делает план, потом работает.\nОльга редко пишет план. Она думает: «Мой план — отдыхать!»\nНо вечером они всегда ужинают вместе.\nИногда сёстры поют и танцуют.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Kim doim erta turadi?",
+      "opts": [
+       "Anna",
+       "ikkalasi",
+       "hech kim",
+       "Olga"
+      ],
+      "a": "Anna",
+      "why": "[[Анна всегда встаёт рано.]]",
+      "sayA": "Анна всегда встаёт рано."
+     },
+     {
+      "t": "mcq",
+      "q": "Olga qanchalik kechikadi?",
+      "opts": [
+       "tez-tez",
+       "ba’zan",
+       "kamdan kam",
+       "hech qachon"
+      ],
+      "a": "tez-tez",
+      "why": "[[Ольга опаздывает часто.]]",
+      "sayA": "Ольга опаздывает часто."
+     },
+     {
+      "t": "mcq",
+      "q": "Opa-singillar kechqurun doim nima qiladi?",
+      "opts": [
+       "radio tinglaydi",
+       "reja yozadi",
+       "birga ovqatlanadi",
+       "o‘qiydi"
+      ],
+      "a": "birga ovqatlanadi",
+      "why": "[[Вечером они всегда ужинают вместе.]]",
+      "sayA": "Вечером они всегда ужинают вместе."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Как часто?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Дмитрий, как часто вы играете в футбол?\nB: Обычно в субботу. А в воскресенье я отдыхаю.\nA: А в теннис вы играете?\nB: Нет, в теннис никогда не играю.\nA: А книги читаете?\nB: Да, я читаю каждый день.\nA: А я, к сожалению, читаю редко.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, я читаю каждый день.",
+       "Дмитрий, как часто вы играете в футбол?",
+       "Нет, в теннис никогда не играю.",
+       "А в теннис вы играете?"
+      ],
+      "a": "Дмитрий, как часто вы играете в футбол?",
+      "why": "[[Дмитрий, как часто вы играете в футбол?]]",
+      "say": "Дмитрий, как часто вы играете в футбол?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А я, к сожалению, читаю редко.",
+       "Да, я читаю каждый день.",
+       "А книги читаете?",
+       "Обычно в субботу. А в воскресенье я отдыхаю."
+      ],
+      "a": "Обычно в субботу. А в воскресенье я отдыхаю.",
+      "why": "[[Обычно в субботу. А в воскресенье я отдыхаю.]]",
+      "say": "Обычно в субботу. А в воскресенье я отдыхаю."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А в теннис вы играете?",
+       "А я, к сожалению, читаю редко.",
+       "Нет, в теннис никогда не играю.",
+       "А книги читаете?"
+      ],
+      "a": "А в теннис вы играете?",
+      "why": "[[А в теннис вы играете?]]",
+      "say": "А в теннис вы играете?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А книги читаете?",
+       "А я, к сожалению, читаю редко.",
+       "Нет, в теннис никогда не играю.",
+       "Дмитрий, как часто вы играете в футбол?"
+      ],
+      "a": "Нет, в теннис никогда не играю.",
+      "why": "[[Нет, в теннис никогда не играю.]]",
+      "say": "Нет, в теннис никогда не играю."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А в теннис вы играете?",
+       "А книги читаете?",
+       "Нет, в теннис никогда не играю.",
+       "Дмитрий, как часто вы играете в футбол?"
+      ],
+      "a": "А книги читаете?",
+      "why": "[[А книги читаете?]]",
+      "say": "А книги читаете?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А книги читаете?",
+       "Нет, в теннис никогда не играю.",
+       "А я, к сожалению, читаю редко.",
+       "Да, я читаю каждый день."
+      ],
+      "a": "Да, я читаю каждый день.",
+      "why": "[[Да, я читаю каждый день.]]",
+      "say": "Да, я читаю каждый день."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А я, к сожалению, читаю редко.",
+       "Дмитрий, как часто вы играете в футбол?",
+       "Нет, в теннис никогда не играю.",
+       "А книги читаете?"
+      ],
+      "a": "А я, к сожалению, читаю редко.",
+      "why": "[[А я, к сожалению, читаю редко.]]",
+      "say": "А я, к сожалению, читаю редко."
+     },
+     {
+      "t": "mcq",
+      "q": "U qachon futbol o‘ynaydi?",
+      "opts": [
+       "yakshanba kuni",
+       "juma kuni",
+       "shanba kuni",
+       "har kuni"
+      ],
+      "a": "shanba kuni",
+      "why": "[[Обычно в субботу.]]",
+      "say": "Обычно в субботу. А в воскресенье я отдыхаю."
+     },
+     {
+      "t": "mcq",
+      "q": "U tennis o‘ynaydimi?",
+      "opts": [
+       "har kuni",
+       "tez-tez",
+       "ba’zan",
+       "hech qachon"
+      ],
+      "a": "hech qachon",
+      "why": "[[В теннис никогда не играю.]]",
+      "say": "Нет, в теннис никогда не играю."
+     },
+     {
+      "t": "mcq",
+      "q": "U qanchalik tez-tez o‘qiydi?",
+      "opts": [
+       "kamdan kam",
+       "ba’zan",
+       "har kuni",
+       "shanba kuni"
+      ],
+      "a": "har kuni",
+      "why": "[[Я читаю каждый день.]]",
+      "say": "Да, я читаю каждый день."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Odatda yettida turaman. Avval nonushta qilaman, keyin ishlayman. Men hech qachon kechikmayman.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 12,
+    "min_words": 12,
+    "model": "Обычно я встаю в семь часов. Сначала я завтракаю, потом работаю. Я никогда не опаздываю.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 49,
+  "title": "7-hafta takrori: kun tartibi",
+  "focus": "I tuslanish fe’llari bilan butun kuningizni aytib berasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 7-hafta takrori: kun tartibi",
+    "min": 12,
+    "explain": "**I tuslanish qo‘shimchalari** (unlidan keyin / undoshdan keyin):\nя — **-ю / -у**: [[читаю]], [[живу]]\nты — **-ешь / -ёшь**: [[читаешь]], [[живёшь]]\nон, она — **-ет / -ёт**: [[читает]], [[живёт]]\nмы — **-ем / -ём**: [[читаем]], [[живём]]\nвы — **-ете / -ёте**: [[читаете]], [[живёте]]\nони — **-ют / -ут**: [[читают]], [[живут]]\n\nUrg‘u qo‘shimchada bo‘lsa — **ё**: [[ждёшь]], [[поёт]], [[встаём]].\n\n**O‘zgaradigan o‘zaklar:**\n[[жить]] — [[живу]]; [[ждать]] — [[жду]]; [[петь]] — [[пою]]; [[мыть]] — [[мою]]\n[[писать]] — [[пишу]], [[пишешь]], [[пишут]]\n[[рисовать]] — [[рисую]]; [[танцевать]] — [[танцую]]\n[[вставать]] — [[встаю]]; [[уставать]] — [[устаю]]; lekin [[опаздывать]] — [[опаздываю]]\n\n**Inkor:** [[Я не работаю.]] **Ikki inkor:** [[Я никогда не опаздываю.]]\n**Fe’l + infinitiv:** [[Мы начинаем работать в девять часов.]]\n**Takrorlik:** [[всегда]], [[обычно]], [[часто]], [[иногда]], [[редко]], [[никогда]], [[каждый день]]\n**Ketma-ketlik:** [[Сначала я завтракаю, потом работаю.]]",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мои родители жив___ в Бухаре.]]",
+      "opts": [
+       "ём",
+       "ют",
+       "ут",
+       "ёт"
+      ],
+      "a": "ут",
+      "why": "Undoshdan keyin **-ут**: [[Мои родители живут в Бухаре.]]",
+      "sayA": "Мои родители живут в Бухаре."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ты вста___ рано?]]",
+      "opts": [
+       "ваешь",
+       "ёшь",
+       "ёт",
+       "ем"
+      ],
+      "a": "ёшь",
+      "why": "[[Ты встаёшь рано?]]",
+      "sayA": "Ты встаёшь рано?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вы ___ дневник?]]",
+      "opts": [
+       "пишешь",
+       "пишут",
+       "пишаете",
+       "пишете"
+      ],
+      "a": "пишете",
+      "why": "[[писать]] → [[вы пишете]]",
+      "sayA": "Вы пишете дневник?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы рису___ план.]]",
+      "opts": [
+       "ют",
+       "ете",
+       "ем",
+       "ваем"
+      ],
+      "a": "ем",
+      "why": "[[Мы рисуем план.]]",
+      "sayA": "Мы рисуем план."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ular hech qachon kechikmaydi»:",
+      "opts": [
+       "Они никогда не опаздывают.",
+       "Они никогда не опаздаёт.",
+       "Они не никогда опаздывает.",
+       "Они никогда опаздывают."
+      ],
+      "a": "Они никогда не опаздывают.",
+      "why": "[[Они никогда не опаздывают.]]",
+      "sayA": "Они никогда не опаздывают."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дети ___ руки.]]",
+      "opts": [
+       "мыют",
+       "моет",
+       "мыть",
+       "моют"
+      ],
+      "a": "моют",
+      "why": "[[мыть]] → [[они моют]]",
+      "sayA": "Дети моют руки."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он заканчивает ___ в шесть часов.]]",
+      "opts": [
+       "работает",
+       "работают",
+       "работать",
+       "работаю"
+      ],
+      "a": "работать",
+      "why": "Infinitiv kerak: [[Он заканчивает работать в шесть часов.]]",
+      "sayA": "Он заканчивает работать в шесть часов."
+     },
+     {
+      "t": "gap",
+      "q": "«Men avtobus kutyapman»: Я ___ автобус.",
+      "a": "жду",
+      "why": "[[Я жду автобус.]]",
+      "sayA": "Я жду автобус."
+     },
+     {
+      "t": "gap",
+      "q": "«Ular raqs tushyapti»: Они ___. (танцевать)",
+      "a": "танцуют",
+      "why": "[[Они танцуют.]]",
+      "sayA": "Они танцуют."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "часто",
+      "pos": "",
+      "uz": "tez-tez",
+      "ex": "Я часто слушаю радио. — Tez-tez radio tinglayman",
+      "pic": "🔁"
+     },
+     {
+      "w": "принимать",
+      "pos": "",
+      "uz": "qabul qilmoq",
+      "ex": "Он принимает душ вечером. — U kechqurun dush qabul qiladi",
+      "pic": "🚿"
+     },
+     {
+      "w": "опаздывать",
+      "pos": "",
+      "uz": "kechikmoq",
+      "ex": "Мой друг часто опаздывает. — Do‘stim tez-tez kechikadi",
+      "pic": "⏰"
+     },
+     {
+      "w": "район",
+      "pos": "",
+      "uz": "tuman, mavze",
+      "ex": "Мы живём в этом районе. — Biz shu mavzeda yashaymiz",
+      "pic": "🏙️"
+     },
+     {
+      "w": "обедать",
+      "pos": "",
+      "uz": "tushlik qilmoq",
+      "ex": "Мадина обедает в школе. — Madina maktabda tushlik qiladi",
+      "pic": "🍲"
+     },
+     {
+      "w": "медленно",
+      "pos": "",
+      "uz": "sekin",
+      "ex": "Утром Максим медленно завтракает. — Ertalab Maksim sekin nonushta qiladi",
+      "pic": "🐢"
+     },
+     {
+      "w": "отвечать",
+      "pos": "",
+      "uz": "javob bermoq",
+      "ex": "Мы отвечаем на уроке. — Biz darsda javob beramiz",
+      "pic": "💬"
+     },
+     {
+      "w": "рисовать",
+      "pos": "",
+      "uz": "rasm chizmoq",
+      "ex": "Мой брат хорошо рисует. — Ukam yaxshi rasm chizadi",
+      "pic": "🎨"
+     },
+     {
+      "w": "никогда",
+      "pos": "",
+      "uz": "hech qachon",
+      "ex": "Она никогда не опаздывает. — U hech qachon kechikmaydi",
+      "pic": "🚫"
+     },
+     {
+      "w": "жить",
+      "pos": "",
+      "uz": "yashamoq",
+      "ex": "Я живу в Ташкенте. — Men Toshkentda yashayman",
+      "pic": "🏘️"
+     },
+     {
+      "w": "мыть",
+      "pos": "",
+      "uz": "yuvmoq",
+      "ex": "Мы моем руки. — Biz qo‘limizni yuvyapmiz",
+      "pic": "🧼"
+     },
+     {
+      "w": "всегда",
+      "pos": "",
+      "uz": "doim",
+      "ex": "Мама всегда встаёт рано. — Onam doim erta turadi",
+      "pic": "♾️"
+     },
+     {
+      "w": "потом",
+      "pos": "",
+      "uz": "keyin",
+      "ex": "Потом мы гуляем. — Keyin sayr qilamiz",
+      "pic": "➡️"
+     },
+     {
+      "w": "иногда",
+      "pos": "",
+      "uz": "ba’zan",
+      "ex": "Иногда я пою. — Ba’zan kuylayman",
+      "pic": "🎶"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[отвечать]] — ma’nosi?",
+      "opts": [
+       "sport",
+       "uch yuz",
+       "ko‘rpa",
+       "javob bermoq"
+      ],
+      "a": "javob bermoq",
+      "why": "[[Мы отвечаем на уроке.]] — Biz darsda javob beramiz.",
+      "say": "отвечать"
+     },
+     {
+      "t": "mcq",
+      "q": "«doim» ruschada qaysi?",
+      "opts": [
+       "стол",
+       "здравствуйте",
+       "санаторий",
+       "всегда"
+      ],
+      "a": "всегда",
+      "why": "[[Мама всегда встаёт рано.]] — Onam doim erta turadi.",
+      "sayA": "всегда"
+     },
+     {
+      "t": "mcq",
+      "q": "«tez-tez» ruschada qaysi?",
+      "opts": [
+       "часто",
+       "справа",
+       "дневник",
+       "час"
+      ],
+      "a": "часто",
+      "why": "[[Я часто слушаю радио.]] — Tez-tez radio tinglayman.",
+      "sayA": "часто"
+     },
+     {
+      "t": "mcq",
+      "q": "[[всегда]] — ma’nosi?",
+      "opts": [
+       "doim",
+       "bola, chaqaloq",
+       "iltimos; arzimaydi",
+       "mening ismim …"
+      ],
+      "a": "doim",
+      "why": "[[Мама всегда встаёт рано.]] — Onam doim erta turadi.",
+      "say": "всегда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жить]] — ma’nosi?",
+      "opts": [
+       "reja",
+       "(soat) mili",
+       "kuyov (to‘ydagi)",
+       "yashamoq"
+      ],
+      "a": "yashamoq",
+      "why": "[[Я живу в Ташкенте.]] — Men Toshkentda yashayman.",
+      "say": "жить"
+     },
+     {
+      "t": "mcq",
+      "q": "«qabul qilmoq» ruschada qaysi?",
+      "opts": [
+       "принимать",
+       "четверть",
+       "воскресенье",
+       "дочь"
+      ],
+      "a": "принимать",
+      "why": "[[Он принимает душ вечером.]] — U kechqurun dush qabul qiladi.",
+      "sayA": "принимать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рисовать]] — ma’nosi?",
+      "opts": [
+       "bekat",
+       "rasm chizmoq",
+       "poytaxt",
+       "oltmish"
+      ],
+      "a": "rasm chizmoq",
+      "why": "[[Мой брат хорошо рисует.]] — Ukam yaxshi rasm chizadi.",
+      "say": "рисовать"
+     },
+     {
+      "t": "mcq",
+      "q": "«yuvmoq» ruschada qaysi?",
+      "opts": [
+       "аудитория",
+       "мыть",
+       "мост",
+       "буква"
+      ],
+      "a": "мыть",
+      "why": "[[Мы моем руки.]] — Biz qo‘limizni yuvyapmiz.",
+      "sayA": "мыть"
+     },
+     {
+      "t": "mcq",
+      "q": "«ba’zan» ruschada qaysi?",
+      "opts": [
+       "больница",
+       "иногда",
+       "и",
+       "спрашивать"
+      ],
+      "a": "иногда",
+      "why": "[[Иногда я пою.]] — Ba’zan kuylayman.",
+      "sayA": "иногда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мыть]] — ma’nosi?",
+      "opts": [
+       "yuvmoq",
+       "biz",
+       "xayr (do‘stona)",
+       "qo‘shni (erkak)"
+      ],
+      "a": "yuvmoq",
+      "why": "[[Мы моем руки.]] — Biz qo‘limizni yuvyapmiz.",
+      "say": "мыть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[никогда]] — ma’nosi?",
+      "opts": [
+       "aeroport",
+       "hech qachon",
+       "daqiqa",
+       "joy, o‘rin"
+      ],
+      "a": "hech qachon",
+      "why": "[[Она никогда не опаздывает.]] — U hech qachon kechikmaydi.",
+      "say": "никогда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[опаздывать]] — ma’nosi?",
+      "opts": [
+       "kechikmoq",
+       "tugatmoq",
+       "seshanba",
+       "qavat"
+      ],
+      "a": "kechikmoq",
+      "why": "[[Мой друг часто опаздывает.]] — Do‘stim tez-tez kechikadi.",
+      "say": "опаздывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«kechikmoq» ruschada qaysi?",
+      "opts": [
+       "учитель",
+       "маска",
+       "луна",
+       "опаздывать"
+      ],
+      "a": "опаздывать",
+      "why": "[[Мой друг часто опаздывает.]] — Do‘stim tez-tez kechikadi.",
+      "sayA": "опаздывать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[иногда]] — ma’nosi?",
+      "opts": [
+       "oltmish",
+       "ba’zan",
+       "aktyor",
+       "daftar"
+      ],
+      "a": "ba’zan",
+      "why": "[[Иногда я пою.]] — Ba’zan kuylayman.",
+      "say": "иногда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[медленно]] — ma’nosi?",
+      "opts": [
+       "kasalxona",
+       "er",
+       "sekin",
+       "aeroport"
+      ],
+      "a": "sekin",
+      "why": "[[Утром Максим медленно завтракает.]] — Ertalab Maksim sekin nonushta qiladi.",
+      "say": "медленно"
+     },
+     {
+      "t": "mcq",
+      "q": "«javob bermoq» ruschada qaysi?",
+      "opts": [
+       "сто",
+       "кот",
+       "отвечать",
+       "цифра"
+      ],
+      "a": "отвечать",
+      "why": "[[Мы отвечаем на уроке.]] — Biz darsda javob beramiz.",
+      "sayA": "отвечать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обедать]] — ma’nosi?",
+      "opts": [
+       "u yerda",
+       "doim",
+       "tushlik qilmoq",
+       "so‘ramoq (savol berib)"
+      ],
+      "a": "tushlik qilmoq",
+      "why": "[[Мадина обедает в школе.]] — Madina maktabda tushlik qiladi.",
+      "say": "обедать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[принимать]] — ma’nosi?",
+      "opts": [
+       "qabul qilmoq",
+       "ba’zan",
+       "zavod",
+       "kechki ovqat yemoq"
+      ],
+      "a": "qabul qilmoq",
+      "why": "[[Он принимает душ вечером.]] — U kechqurun dush qabul qiladi.",
+      "say": "принимать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qabul qilmoq",
+       "garaj",
+       "o‘rmon",
+       "qaychi"
+      ],
+      "a": "qabul qilmoq",
+      "why": "[[принимать]] — qabul qilmoq.",
+      "say": "принимать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tuman, mavze",
+       "so‘ramoq (savol berib)",
+       "gilam",
+       "telefon"
+      ],
+      "a": "tuman, mavze",
+      "why": "[[район]] — tuman, mavze.",
+      "say": "район"
+     },
+     {
+      "t": "mcq",
+      "q": "«yashamoq» ruschada qaysi?",
+      "opts": [
+       "десять",
+       "рисовать",
+       "девяносто",
+       "жить"
+      ],
+      "a": "жить",
+      "why": "[[Я живу в Ташкенте.]] — Men Toshkentda yashayman.",
+      "sayA": "жить"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "u yerda",
+       "o‘rmon",
+       "yil",
+       "keyin"
+      ],
+      "a": "keyin",
+      "why": "[[потом]] — keyin.",
+      "say": "потом"
+     },
+     {
+      "t": "mcq",
+      "q": "[[район]] — ma’nosi?",
+      "opts": [
+       "tuman, mavze",
+       "emas",
+       "eshik",
+       "sumka"
+      ],
+      "a": "tuman, mavze",
+      "why": "[[Мы живём в этом районе.]] — Biz shu mavzeda yashaymiz.",
+      "say": "район"
+     },
+     {
+      "t": "mcq",
+      "q": "[[потом]] — ma’nosi?",
+      "opts": [
+       "keyin",
+       "raqam belgisi",
+       "badantarbiya",
+       "qo‘shni (erkak)"
+      ],
+      "a": "keyin",
+      "why": "[[Потом мы гуляем.]] — Keyin sayr qilamiz.",
+      "say": "потом"
+     },
+     {
+      "t": "mcq",
+      "q": "«hech qachon» ruschada qaysi?",
+      "opts": [
+       "нота",
+       "никогда",
+       "двести",
+       "друзья"
+      ],
+      "a": "никогда",
+      "why": "[[Она никогда не опаздывает.]] — U hech qachon kechikmaydi.",
+      "sayA": "никогда"
+     },
+     {
+      "t": "mcq",
+      "q": "«tushlik qilmoq» ruschada qaysi?",
+      "opts": [
+       "телевизор",
+       "фотография",
+       "обедать",
+       "дедушка"
+      ],
+      "a": "обедать",
+      "why": "[[Мадина обедает в школе.]] — Madina maktabda tushlik qiladi.",
+      "sayA": "обедать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[часто]] — ma’nosi?",
+      "opts": [
+       "tez-tez",
+       "xat",
+       "nevara (qiz)",
+       "koinot"
+      ],
+      "a": "tez-tez",
+      "why": "[[Я часто слушаю радио.]] — Tez-tez radio tinglayman.",
+      "say": "часто"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "finjon",
+       "shahar",
+       "yashamoq",
+       "o‘g‘il"
+      ],
+      "a": "yashamoq",
+      "why": "[[жить]] — yashamoq.",
+      "say": "жить"
+     },
+     {
+      "t": "mcq",
+      "q": "«tuman, mavze» ruschada qaysi?",
+      "opts": [
+       "тут",
+       "район",
+       "друзья",
+       "рано"
+      ],
+      "a": "район",
+      "why": "[[Мы живём в этом районе.]] — Biz shu mavzeda yashaymiz.",
+      "sayA": "район"
+     },
+     {
+      "t": "mcq",
+      "q": "«rasm chizmoq» ruschada qaysi?",
+      "opts": [
+       "рисовать",
+       "щётка",
+       "попугай",
+       "сто"
+      ],
+      "a": "рисовать",
+      "why": "[[Мой брат хорошо рисует.]] — Ukam yaxshi rasm chizadi.",
+      "sayA": "рисовать"
+     },
+     {
+      "t": "mcq",
+      "q": "«keyin» ruschada qaysi?",
+      "opts": [
+       "кухня",
+       "доктор",
+       "полдень",
+       "потом"
+      ],
+      "a": "потом",
+      "why": "[[Потом мы гуляем.]] — Keyin sayr qilamiz.",
+      "sayA": "потом"
+     },
+     {
+      "t": "mcq",
+      "q": "«sekin» ruschada qaysi?",
+      "opts": [
+       "актёр",
+       "медленно",
+       "карта",
+       "стрелка"
+      ],
+      "a": "медленно",
+      "why": "[[Утром Максим медленно завтракает.]] — Ertalab Maksim sekin nonushta qiladi.",
+      "sayA": "медленно"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Меня зовут Алишер. Я врач и живу в Самарканде.\nОбычно я встаю рано, в шесть часов. Сначала принимаю душ, потом завтракаю.\nАвтобус я жду недолго и никогда не опаздываю.\nЯ начинаю работать в восемь часов, а в час обедаю.\nЯ много работаю и вечером устаю.\nМы ужинаем вместе. Моя сестра часто рисует, а брат иногда поёт.\nПотом я читаю рассказ или пишу дневник.\nВ воскресенье я не работаю. Я отдыхаю и гуляю в парке.\nА вы? Как вы живёте?",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Alisher turgach avval nima qiladi?",
+      "opts": [
+       "kundalik yozadi",
+       "avtobus kutadi",
+       "dush qabul qiladi",
+       "nonushta qiladi"
+      ],
+      "a": "dush qabul qiladi",
+      "why": "[[Сначала принимаю душ, потом завтракаю.]]",
+      "sayA": "Сначала принимаю душ, потом завтракаю."
+     },
+     {
+      "t": "mcq",
+      "q": "U soat nechada tushlik qiladi?",
+      "opts": [
+       "birda",
+       "o‘n ikkida",
+       "ikkida",
+       "sakkizda"
+      ],
+      "a": "birda",
+      "why": "[[В час обедаю.]]",
+      "sayA": "В час обедаю."
+     },
+     {
+      "t": "mcq",
+      "q": "Kim ba’zan kuylaydi?",
+      "opts": [
+       "opasi",
+       "akasi (ukasi)",
+       "Alisherning o‘zi",
+       "onasi"
+      ],
+      "a": "akasi (ukasi)",
+      "why": "[[Брат иногда поёт.]]",
+      "sayA": "Брат иногда поёт."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Как вы живёте?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Добрый вечер! Где вы живёте?\nB: Я живу в Ташкенте, а работаю в школе.\nA: Когда вы встаёте?\nB: Обычно в шесть. Уроки мы начинаем в восемь.\nA: А что вы делаете вечером?\nB: Вечером я читаю, иногда рисую.\nA: А в субботу?\nB: В субботу мы гуляем. Мой сын играет в футбол, а дочь поёт и танцует.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А в субботу?",
+       "Обычно в шесть. Уроки мы начинаем в восемь.",
+       "Вечером я читаю, иногда рисую.",
+       "Добрый вечер! Где вы живёте?"
+      ],
+      "a": "Добрый вечер! Где вы живёте?",
+      "why": "[[Добрый вечер! Где вы живёте?]]",
+      "say": "Добрый вечер! Где вы живёте?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! Где вы живёте?",
+       "Когда вы встаёте?",
+       "В субботу мы гуляем. Мой сын играет в футбол, а дочь поёт и танцует.",
+       "Я живу в Ташкенте, а работаю в школе."
+      ],
+      "a": "Я живу в Ташкенте, а работаю в школе.",
+      "why": "[[Я живу в Ташкенте, а работаю в школе.]]",
+      "say": "Я живу в Ташкенте, а работаю в школе."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А в субботу?",
+       "А что вы делаете вечером?",
+       "Когда вы встаёте?",
+       "Обычно в шесть. Уроки мы начинаем в восемь."
+      ],
+      "a": "Когда вы встаёте?",
+      "why": "[[Когда вы встаёте?]]",
+      "say": "Когда вы встаёте?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Когда вы встаёте?",
+       "Добрый вечер! Где вы живёте?",
+       "В субботу мы гуляем. Мой сын играет в футбол, а дочь поёт и танцует.",
+       "Обычно в шесть. Уроки мы начинаем в восемь."
+      ],
+      "a": "Обычно в шесть. Уроки мы начинаем в восемь.",
+      "why": "[[Обычно в шесть. Уроки мы начинаем в восемь.]]",
+      "say": "Обычно в шесть. Уроки мы начинаем в восемь."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вечером я читаю, иногда рисую.",
+       "А в субботу?",
+       "А что вы делаете вечером?",
+       "Я живу в Ташкенте, а работаю в школе."
+      ],
+      "a": "А что вы делаете вечером?",
+      "why": "[[А что вы делаете вечером?]]",
+      "say": "А что вы делаете вечером?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Когда вы встаёте?",
+       "Вечером я читаю, иногда рисую.",
+       "Обычно в шесть. Уроки мы начинаем в восемь.",
+       "А в субботу?"
+      ],
+      "a": "Вечером я читаю, иногда рисую.",
+      "why": "[[Вечером я читаю, иногда рисую.]]",
+      "say": "Вечером я читаю, иногда рисую."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Когда вы встаёте?",
+       "Обычно в шесть. Уроки мы начинаем в восемь.",
+       "А в субботу?",
+       "Добрый вечер! Где вы живёте?"
+      ],
+      "a": "А в субботу?",
+      "why": "[[А в субботу?]]",
+      "say": "А в субботу?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Когда вы встаёте?",
+       "А в субботу?",
+       "В субботу мы гуляем. Мой сын играет в футбол, а дочь поёт и танцует.",
+       "Я живу в Ташкенте, а работаю в школе."
+      ],
+      "a": "В субботу мы гуляем. Мой сын играет в футбол, а дочь поёт и танцует.",
+      "why": "[[В субботу мы гуляем. Мой сын играет в футбол, а дочь поёт и танцует.]]",
+      "say": "В субботу мы гуляем. Мой сын играет в футбол, а дочь поёт и танцует."
+     },
+     {
+      "t": "mcq",
+      "q": "Darslar soat nechada boshlanadi?",
+      "opts": [
+       "sakkizda",
+       "oltida",
+       "to‘qqizda",
+       "yettida"
+      ],
+      "a": "sakkizda",
+      "why": "[[Уроки мы начинаем в восемь.]]",
+      "say": "Обычно в шесть. Уроки мы начинаем в восемь."
+     },
+     {
+      "t": "mcq",
+      "q": "U kechqurun ba’zan nima qiladi?",
+      "opts": [
+       "yozadi",
+       "futbol o‘ynaydi",
+       "rasm chizadi",
+       "kuylaydi"
+      ],
+      "a": "rasm chizadi",
+      "why": "[[Вечером я читаю, иногда рисую.]]",
+      "say": "Вечером я читаю, иногда рисую."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘g‘li shanba kuni nima qiladi?",
+      "opts": [
+       "ishlaydi",
+       "kuylaydi",
+       "raqs tushadi",
+       "futbol o‘ynaydi"
+      ],
+      "a": "futbol o‘ynaydi",
+      "why": "[[Мой сын играет в футбол.]]",
+      "say": "В субботу мы гуляем. Мой сын играет в футбол, а дочь поёт и танцует."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kuningiz haqida 4–5 gap yozing: qachon turasiz, nima qilasiz, kechqurun nima bilan bandsiz.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 14,
+    "min_words": 14,
+    "model": "Обычно я встаю в семь часов. Сначала я завтракаю, потом работаю. В час я обедаю. Вечером я читаю и пишу дневник.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

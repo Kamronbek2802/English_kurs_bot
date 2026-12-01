@@ -1,0 +1,4677 @@
+[
+ {
+  "day": 15,
+  "title": "Кто это? Что это? — Kim? Nima?",
+  "focus": "Odam va narsalar haqida «Bu kim?», «Bu nima?» deb so‘raysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Кто это? Что это? — Kim? Nima?",
+    "min": 12,
+    "explain": "[[Кто?]] — kim, [[Что?]] — nima. O‘qilishi: [[что]] «shto» deb aytiladi.\n\n[[Кто это?]] — Bu kim?\n[[Что это?]] — Bu nima?\n[[Это бабушка.]] — Bu buvi. [[Это стол.]] — Bu stol.\n\n**O‘zbekchada «-dir» ham, inglizchadagi «is» ham yo‘q:** [[Это семья.]] — Bu oila. Oraga hech narsa qo‘shilmaydi.\n\n**Muhim farq!** Rus tilida **кто** faqat odamga emas, **hayvonga ham** aytiladi (jonli):\n[[Кто это? Это кошка.]] — Bu nima? Bu mushuk. (so‘zma-so‘z: bu kim?)\n[[Что это? Это письмо.]] — Bu nima? Bu xat. (jonsiz)\n\n**Inkor — не** (so‘zdan oldin): [[Это не бабушка.]] — Bu buvi emas.\n[[Это не дедушка, а муж.]] — Bu bobo emas, balki er.\n**Ha/yo‘q savol** — ohang bilan: [[Это жена?]] — Bu xotinmi? [[Да, это жена.]] [[Нет, это не жена.]]\n\n⚠️ [[нет]] — «yo‘q» (javob), [[не]] — «emas» (so‘z oldida).\nUrg‘u: сем**ьЯ**, бАбушка, дЕдушка, женА, ребЁнок, человЕк.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[___ это? Это дедушка.]]",
+      "opts": [
+       "Что",
+       "Да",
+       "Не",
+       "Кто"
+      ],
+      "a": "Кто",
+      "why": "Odam haqida: [[Кто это?]]",
+      "sayA": "Кто это? Это дедушка."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ это? Это телефон.]]",
+      "opts": [
+       "Не",
+       "Что",
+       "Нет",
+       "Кто"
+      ],
+      "a": "Что",
+      "why": "Narsa haqida: [[Что это?]]",
+      "sayA": "Что это? Это телефон."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ это? Это кошка.]]",
+      "opts": [
+       "Нет",
+       "Что",
+       "Кто",
+       "Не"
+      ],
+      "a": "Кто",
+      "why": "Hayvon ham jonli: [[Кто это?]]",
+      "sayA": "Кто это? Это кошка."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ муж, а брат.]]",
+      "opts": [
+       "нет",
+       "что",
+       "не",
+       "да"
+      ],
+      "a": "не",
+      "why": "So‘z oldida inkor: [[не]].",
+      "sayA": "Это не муж, а брат."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это не бабушка.]] — ma’nosi?",
+      "opts": [
+       "Buvi yo‘q.",
+       "Bu buvi.",
+       "Bu buvi emas.",
+       "Bu buvimi?"
+      ],
+      "a": "Bu buvi emas.",
+      "why": "[[не]] — emas.",
+      "say": "Это не бабушка."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ha, bu xotin»:",
+      "opts": [
+       "Да, это не жена.",
+       "Нет, это жена.",
+       "Да, это жена.",
+       "Кто это? Жена?"
+      ],
+      "a": "Да, это жена.",
+      "why": "[[Да, это жена.]]",
+      "sayA": "Да, это жена."
+     },
+     {
+      "t": "gap",
+      "q": "[[Кто ___?]] (Bu kim?)",
+      "a": "это",
+      "why": "[[Кто это?]]",
+      "sayA": "Кто это?"
+     },
+     {
+      "t": "gap",
+      "q": "«Bu bola»: [[Это ___.]]",
+      "a": "ребёнок|ребенок",
+      "why": "[[ребёнок]] — bola.",
+      "sayA": "Это ребёнок."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "семья",
+      "pos": "",
+      "uz": "oila",
+      "ex": "Это семья. — Bu oila",
+      "pic": "👨‍👩‍👧‍👦"
+     },
+     {
+      "w": "бабушка",
+      "pos": "",
+      "uz": "buvi",
+      "ex": "Кто это? Это бабушка. — Bu kim? Bu buvi",
+      "pic": "👵"
+     },
+     {
+      "w": "дедушка",
+      "pos": "",
+      "uz": "bobo, buva",
+      "ex": "Вот дедушка Иван. — Mana Ivan bobo",
+      "pic": "👴"
+     },
+     {
+      "w": "муж",
+      "pos": "",
+      "uz": "er",
+      "ex": "Это не муж, это брат. — Bu er emas, bu aka",
+      "pic": "👨"
+     },
+     {
+      "w": "жена",
+      "pos": "",
+      "uz": "xotin",
+      "ex": "Анна — жена, Иван — муж. — Anna — xotin, Ivan — er",
+      "pic": "👩"
+     },
+     {
+      "w": "ребёнок",
+      "pos": "",
+      "uz": "bola, chaqaloq",
+      "ex": "Кто это? Это ребёнок. — Bu kim? Bu bola",
+      "pic": "👶"
+     },
+     {
+      "w": "человек",
+      "pos": "",
+      "uz": "odam, inson",
+      "ex": "Это не кошка, это человек. — Bu mushuk emas, bu odam",
+      "pic": "🧍"
+     },
+     {
+      "w": "кошка",
+      "pos": "",
+      "uz": "mushuk",
+      "ex": "Это кошка, а не собака. — Bu mushuk, it emas",
+      "pic": "🐈"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«mushuk» ruschada qaysi?",
+      "opts": [
+       "автобус",
+       "кошка",
+       "семья",
+       "телефон"
+      ],
+      "a": "кошка",
+      "why": "[[Это кошка, а не собака.]] — Bu mushuk, it emas.",
+      "sayA": "кошка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жена]] — ma’nosi?",
+      "opts": [
+       "qarg‘a",
+       "tramvay",
+       "uyqu, tush",
+       "xotin"
+      ],
+      "a": "xotin",
+      "why": "[[Анна — жена, Иван — муж.]] — Anna — xotin, Ivan — er.",
+      "say": "жена"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "olov",
+       "pasport",
+       "raqam belgisi",
+       "odam, inson"
+      ],
+      "a": "odam, inson",
+      "why": "[[человек]] — odam, inson.",
+      "say": "человек"
+     },
+     {
+      "t": "mcq",
+      "q": "«xotin» ruschada qaysi?",
+      "opts": [
+       "как дела",
+       "космос",
+       "жена",
+       "номер"
+      ],
+      "a": "жена",
+      "why": "[[Анна — жена, Иван — муж.]] — Anna — xotin, Ivan — er.",
+      "sayA": "жена"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mushuk (erkak)",
+       "poytaxt",
+       "bobo, buva",
+       "samolyot"
+      ],
+      "a": "bobo, buva",
+      "why": "[[дедушка]] — bobo, buva.",
+      "say": "дедушка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дедушка]] — ma’nosi?",
+      "opts": [
+       "cho‘tka",
+       "teatr",
+       "koinot",
+       "bobo, buva"
+      ],
+      "a": "bobo, buva",
+      "why": "[[Вот дедушка Иван.]] — Mana Ivan bobo.",
+      "say": "дедушка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[человек]] — ma’nosi?",
+      "opts": [
+       "savol",
+       "odam, inson",
+       "pasport",
+       "harf"
+      ],
+      "a": "odam, inson",
+      "why": "[[Это не кошка, это человек.]] — Bu mushuk emas, bu odam.",
+      "say": "человек"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dunyo; tinchlik",
+       "e’lon",
+       "salom (do‘stona)",
+       "er"
+      ],
+      "a": "er",
+      "why": "[[муж]] — er.",
+      "say": "муж"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кошка]] — ma’nosi?",
+      "opts": [
+       "quti, yashik",
+       "mushuk",
+       "shovqin",
+       "kassa"
+      ],
+      "a": "mushuk",
+      "why": "[[Это кошка, а не собака.]] — Bu mushuk, it emas.",
+      "say": "кошка"
+     },
+     {
+      "t": "mcq",
+      "q": "«er» ruschada qaysi?",
+      "opts": [
+       "музей",
+       "муж",
+       "щётка",
+       "автор"
+      ],
+      "a": "муж",
+      "why": "[[Это не муж, это брат.]] — Bu er emas, bu aka.",
+      "sayA": "муж"
+     },
+     {
+      "t": "mcq",
+      "q": "«bola, chaqaloq» ruschada qaysi?",
+      "opts": [
+       "жена",
+       "ребёнок",
+       "как",
+       "сосна"
+      ],
+      "a": "ребёнок",
+      "why": "[[Кто это? Это ребёнок.]] — Bu kim? Bu bola.",
+      "sayA": "ребёнок"
+     },
+     {
+      "t": "mcq",
+      "q": "«odam, inson» ruschada qaysi?",
+      "opts": [
+       "человек",
+       "до свидания",
+       "подъезд",
+       "барабан"
+      ],
+      "a": "человек",
+      "why": "[[Это не кошка, это человек.]] — Bu mushuk emas, bu odam.",
+      "sayA": "человек"
+     },
+     {
+      "t": "mcq",
+      "q": "«buvi» ruschada qaysi?",
+      "opts": [
+       "кто",
+       "сосна",
+       "ключ",
+       "бабушка"
+      ],
+      "a": "бабушка",
+      "why": "[[Кто это? Это бабушка.]] — Bu kim? Bu buvi.",
+      "sayA": "бабушка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[муж]] — ma’nosi?",
+      "opts": [
+       "muzey",
+       "koinot",
+       "er",
+       "kalit"
+      ],
+      "a": "er",
+      "why": "[[Это не муж, это брат.]] — Bu er emas, bu aka.",
+      "say": "муж"
+     },
+     {
+      "t": "mcq",
+      "q": "«bobo, buva» ruschada qaysi?",
+      "opts": [
+       "дедушка",
+       "так",
+       "актёр",
+       "ребёнок"
+      ],
+      "a": "дедушка",
+      "why": "[[Вот дедушка Иван.]] — Mana Ivan bobo.",
+      "sayA": "дедушка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[бабушка]] — ma’nosi?",
+      "opts": [
+       "sumka",
+       "kim",
+       "buvi",
+       "oy (osmonda)"
+      ],
+      "a": "buvi",
+      "why": "[[Кто это? Это бабушка.]] — Bu kim? Bu buvi.",
+      "say": "бабушка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bola, chaqaloq",
+       "barg; varaq",
+       "park",
+       "muzey"
+      ],
+      "a": "bola, chaqaloq",
+      "why": "[[ребёнок]] — bola, chaqaloq.",
+      "say": "ребёнок"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ребёнок]] — ma’nosi?",
+      "opts": [
+       "bu",
+       "nima",
+       "sumka",
+       "bola, chaqaloq"
+      ],
+      "a": "bola, chaqaloq",
+      "why": "[[Кто это? Это ребёнок.]] — Bu kim? Bu bola.",
+      "say": "ребёнок"
+     },
+     {
+      "t": "mcq",
+      "q": "«oila» ruschada qaysi?",
+      "opts": [
+       "очень",
+       "театр",
+       "здравствуйте",
+       "семья"
+      ],
+      "a": "семья",
+      "why": "[[Это семья.]] — Bu oila.",
+      "sayA": "семья"
+     },
+     {
+      "t": "mcq",
+      "q": "[[семья]] — ma’nosi?",
+      "opts": [
+       "bayroq",
+       "yomon",
+       "oila",
+       "shifokor"
+      ],
+      "a": "oila",
+      "why": "[[Это семья.]] — Bu oila.",
+      "say": "семья"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "— Привет, Тимур! Что это?\n— Привет! Это фото. Вот семья.\n— Кто это?\n— Это бабушка и дедушка.\n— А это? Это брат?\n— Нет, это не брат, а папа.\n— А кто тут? Ребёнок?\n— Нет, это кошка Мурка!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Timur nimani ko‘rsatyapti?",
+      "opts": [
+       "xatni",
+       "suratni",
+       "telefonni",
+       "kitobni"
+      ],
+      "a": "suratni",
+      "why": "[[Это фото.]]",
+      "sayA": "Это фото."
+     },
+     {
+      "t": "mcq",
+      "q": "Aka deb o‘ylangan odam aslida kim?",
+      "opts": [
+       "bobo",
+       "er",
+       "do‘st",
+       "ota"
+      ],
+      "a": "ota",
+      "why": "[[Нет, это не брат, а папа.]]",
+      "sayA": "Нет, это не брат, а папа."
+     },
+     {
+      "t": "mcq",
+      "q": "Murka kim?",
+      "opts": [
+       "ona",
+       "mushuk",
+       "buvi",
+       "bola"
+      ],
+      "a": "mushuk",
+      "why": "[[Нет, это кошка Мурка!]]",
+      "sayA": "Нет, это кошка Мурка!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Bu kim, bu nima?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Кто это?\nB: Это дедушка.\nA: А это бабушка?\nB: Нет, это не бабушка, это тётя Оля.\nA: А что это?\nB: Это торт!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Кто это?",
+       "А это бабушка?",
+       "Это торт!",
+       "Это дедушка."
+      ],
+      "a": "Кто это?",
+      "why": "[[Кто это?]]",
+      "say": "Кто это?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А это бабушка?",
+       "Это дедушка.",
+       "А что это?",
+       "Это торт!"
+      ],
+      "a": "Это дедушка.",
+      "why": "[[Это дедушка.]]",
+      "say": "Это дедушка."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А что это?",
+       "Это торт!",
+       "А это бабушка?",
+       "Кто это?"
+      ],
+      "a": "А это бабушка?",
+      "why": "[[А это бабушка?]]",
+      "say": "А это бабушка?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, это не бабушка, это тётя Оля.",
+       "Это торт!",
+       "А что это?",
+       "Это дедушка."
+      ],
+      "a": "Нет, это не бабушка, это тётя Оля.",
+      "why": "[[Нет, это не бабушка, это тётя Оля.]]",
+      "say": "Нет, это не бабушка, это тётя Оля."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, это не бабушка, это тётя Оля.",
+       "Это дедушка.",
+       "А что это?",
+       "А это бабушка?"
+      ],
+      "a": "А что это?",
+      "why": "[[А что это?]]",
+      "say": "А что это?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это торт!",
+       "А что это?",
+       "А это бабушка?",
+       "Нет, это не бабушка, это тётя Оля."
+      ],
+      "a": "Это торт!",
+      "why": "[[Это торт!]]",
+      "say": "Это торт!"
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi odam kim?",
+      "opts": [
+       "bobo",
+       "er",
+       "aka",
+       "buvi"
+      ],
+      "a": "bobo",
+      "why": "[[Это дедушка.]]",
+      "say": "Это дедушка."
+     },
+     {
+      "t": "mcq",
+      "q": "Ikkinchi odam kim?",
+      "opts": [
+       "ona",
+       "Olya xola",
+       "xotin",
+       "buvi"
+      ],
+      "a": "Olya xola",
+      "why": "[[Нет, это не бабушка, это тётя Оля.]]",
+      "say": "Нет, это не бабушка, это тётя Оля."
+     },
+     {
+      "t": "mcq",
+      "q": "Bu nima?",
+      "opts": [
+       "xat",
+       "surat",
+       "tort",
+       "telefon"
+      ],
+      "a": "tort",
+      "why": "[[Это торт!]]",
+      "say": "Это торт!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu oila. Bu buvi, bu bobo. Bu aka emas. Bu nima?",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 8,
+    "min_words": 8,
+    "model": "Это семья. Это бабушка, это дедушка. Это не брат. Что это?",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 16,
+  "title": "Он, она, оно — uch rod",
+  "focus": "So‘zning oxiriga qarab rodini topasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Он, она, оно — uch rod",
+    "min": 12,
+    "explain": "O‘zbekchada rod (jins) yo‘q. Rus tilida esa **har bir ot** uch roddan birida — narsalar ham!\n\n**1. Mujskoy (он)** — undosh yoki **-й** bilan tugaydi: [[брат]], [[стол]], [[чай]]\n**2. Jenskiy (она)** — **-а / -я** bilan tugaydi: [[сестра]], [[фамилия]], [[книга]]\n**3. Sredniy (оно)** — **-о / -е** bilan tugaydi: [[лицо]], [[письмо]], [[море]]\n\n**O‘zbekcha «u» — bitta, ruschada uchta:**\n[[Вот стол. Он тут.]] — Mana stol. U shu yerda.\n[[Вот книга. Она тут.]] — Mana kitob. U shu yerda.\n[[Вот письмо. Оно тут.]] — Mana xat. U shu yerda.\n[[Это Алишер. Он студент.]] — Bu Alisher. U talaba.\n[[Это Лола. Она врач.]] — Bu Lola. U shifokor.\n\n**Istisno: -мя bilan tugasa — sredniy:** [[имя]] (ism), [[время]] (vaqt) — **оно**.\n\n⚠️ [[фамилия]] — bu «oila» emas, **familiya**! Oila — [[семья]]. (O‘zbekchada «familiya» xuddi shu ma’noda.)\n⚠️ [[фото]] — sredniy (оно), [[фотография]] — jenskiy (она); ma’nosi bir xil.\nUrg‘u: сестрА, тЁтя, Имя, фамИлия, фотогрАфия, лицО, письмО.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Вот сестра. ___ тут.]]",
+      "opts": [
+       "Она",
+       "Он",
+       "Оно",
+       "Что"
+      ],
+      "a": "Она",
+      "why": "-а: jenskiy, [[она]].",
+      "sayA": "Вот сестра. Она тут."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вот письмо. ___ тут.]]",
+      "opts": [
+       "Она",
+       "Кто",
+       "Он",
+       "Оно"
+      ],
+      "a": "Оно",
+      "why": "-о: sredniy, [[оно]].",
+      "sayA": "Вот письмо. Оно тут."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вот телефон. ___ там.]]",
+      "opts": [
+       "Кто",
+       "Оно",
+       "Она",
+       "Он"
+      ],
+      "a": "Он",
+      "why": "Undosh: mujskoy, [[он]].",
+      "sayA": "Вот телефон. Он там."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi so‘z sredniy rodda (оно)?",
+      "opts": [
+       "фамилия",
+       "сестра",
+       "тётя",
+       "имя"
+      ],
+      "a": "имя",
+      "why": "-мя istisno: [[имя]] — оно.",
+      "sayA": "имя"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi so‘z jenskiy rodda (она)?",
+      "opts": [
+       "лицо",
+       "фотография",
+       "чай",
+       "брат"
+      ],
+      "a": "фотография",
+      "why": "-я: [[фотография]].",
+      "sayA": "фотография"
+     },
+     {
+      "t": "mcq",
+      "q": "[[фамилия]] — ma’nosi?",
+      "opts": [
+       "oila",
+       "xola",
+       "familiya",
+       "ism"
+      ],
+      "a": "familiya",
+      "why": "Oila — [[семья]].",
+      "say": "фамилия"
+     },
+     {
+      "t": "gap",
+      "q": "[[Это тётя Нодира. ___ врач.]] (u)",
+      "a": "она",
+      "why": "Ayol kishi: [[она]].",
+      "sayA": "Это тётя Нодира. она врач."
+     },
+     {
+      "t": "gap",
+      "q": "[[Вот лицо. ___ тут.]] (u)",
+      "a": "оно",
+      "why": "-о: [[оно]].",
+      "sayA": "Вот лицо. оно тут."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "брат",
+      "pos": "",
+      "uz": "aka, uka",
+      "ex": "Это брат. Он студент. — Bu aka. U talaba",
+      "pic": "👦"
+     },
+     {
+      "w": "сестра",
+      "pos": "",
+      "uz": "opa, singil",
+      "ex": "Вот сестра Лола. — Mana opam (singlim) Lola",
+      "pic": "👧"
+     },
+     {
+      "w": "тётя",
+      "pos": "",
+      "uz": "xola, amma",
+      "ex": "Это тётя. Она врач. — Bu xola. U shifokor",
+      "pic": "👩‍🦰"
+     },
+     {
+      "w": "сестрёнка",
+      "pos": "",
+      "uz": "singil (erkalab)",
+      "ex": "Вот сестрёнка. Она тут. — Mana singilcha. U shu yerda",
+      "pic": "👧"
+     },
+     {
+      "w": "фамилия",
+      "pos": "",
+      "uz": "familiya",
+      "ex": "Каримов — это фамилия. — Karimov — bu familiya",
+      "pic": "🪪"
+     },
+     {
+      "w": "фотография",
+      "pos": "",
+      "uz": "surat, fotosurat",
+      "ex": "Вот фотография. Она тут. — Mana surat. U shu yerda",
+      "pic": "🖼️"
+     },
+     {
+      "w": "лицо",
+      "pos": "",
+      "uz": "yuz",
+      "ex": "Это лицо, а это рука. — Bu yuz, bu esa qo‘l",
+      "pic": "🙂"
+     },
+     {
+      "w": "письмо",
+      "pos": "",
+      "uz": "xat",
+      "ex": "Это письмо. Вот оно. — Bu xat. Mana u",
+      "pic": "✉️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[фотография]] — ma’nosi?",
+      "opts": [
+       "baraban, nog‘ora",
+       "qanday, qalay",
+       "kalit",
+       "surat, fotosurat"
+      ],
+      "a": "surat, fotosurat",
+      "why": "[[Вот фотография. Она тут.]] — Mana surat. U shu yerda.",
+      "say": "фотография"
+     },
+     {
+      "t": "mcq",
+      "q": "«familiya» ruschada qaysi?",
+      "opts": [
+       "или",
+       "парк",
+       "фамилия",
+       "письмо"
+      ],
+      "a": "фамилия",
+      "why": "[[Каримов — это фамилия.]] — Karimov — bu familiya.",
+      "sayA": "фамилия"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лицо]] — ma’nosi?",
+      "opts": [
+       "tramvay",
+       "yuz",
+       "mashina, avtomobil",
+       "yoki"
+      ],
+      "a": "yuz",
+      "why": "[[Это лицо, а это рука.]] — Bu yuz, bu esa qo‘l.",
+      "say": "лицо"
+     },
+     {
+      "t": "mcq",
+      "q": "«yuz» ruschada qaysi?",
+      "opts": [
+       "лицо",
+       "привет",
+       "такт",
+       "паспорт"
+      ],
+      "a": "лицо",
+      "why": "[[Это лицо, а это рука.]] — Bu yuz, bu esa qo‘l.",
+      "sayA": "лицо"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тётя]] — ma’nosi?",
+      "opts": [
+       "yaxshi",
+       "surat, foto",
+       "xola, amma",
+       "kirish yo‘lagi"
+      ],
+      "a": "xola, amma",
+      "why": "[[Это тётя. Она врач.]] — Bu xola. U shifokor.",
+      "say": "тётя"
+     },
+     {
+      "t": "mcq",
+      "q": "«singil (erkalab)» ruschada qaysi?",
+      "opts": [
+       "как",
+       "я",
+       "журнал",
+       "сестрёнка"
+      ],
+      "a": "сестрёнка",
+      "why": "[[Вот сестрёнка. Она тут.]] — Mana singilcha. U shu yerda.",
+      "sayA": "сестрёнка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "savol",
+       "bobo, buva",
+       "quti, yashik",
+       "xat"
+      ],
+      "a": "xat",
+      "why": "[[письмо]] — xat.",
+      "say": "письмо"
+     },
+     {
+      "t": "mcq",
+      "q": "«xola, amma» ruschada qaysi?",
+      "opts": [
+       "трактор",
+       "самолёт",
+       "тётя",
+       "журнал"
+      ],
+      "a": "тётя",
+      "why": "[[Это тётя. Она врач.]] — Bu xola. U shifokor.",
+      "sayA": "тётя"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сестра]] — ma’nosi?",
+      "opts": [
+       "uyqu, tush",
+       "sahifa",
+       "sen",
+       "opa, singil"
+      ],
+      "a": "opa, singil",
+      "why": "[[Вот сестра Лола.]] — Mana opam (singlim) Lola.",
+      "say": "сестра"
+     },
+     {
+      "t": "mcq",
+      "q": "[[брат]] — ma’nosi?",
+      "opts": [
+       "mening ismim …",
+       "olov",
+       "aka, uka",
+       "muallif"
+      ],
+      "a": "aka, uka",
+      "why": "[[Это брат. Он студент.]] — Bu aka. U talaba.",
+      "say": "брат"
+     },
+     {
+      "t": "mcq",
+      "q": "«opa, singil» ruschada qaysi?",
+      "opts": [
+       "меня зовут",
+       "бабушка",
+       "сестра",
+       "маска"
+      ],
+      "a": "сестра",
+      "why": "[[Вот сестра Лола.]] — Mana opam (singlim) Lola.",
+      "sayA": "сестра"
+     },
+     {
+      "t": "mcq",
+      "q": "«surat, fotosurat» ruschada qaysi?",
+      "opts": [
+       "лист",
+       "почта",
+       "ребёнок",
+       "фотография"
+      ],
+      "a": "фотография",
+      "why": "[[Вот фотография. Она тут.]] — Mana surat. U shu yerda.",
+      "sayA": "фотография"
+     },
+     {
+      "t": "mcq",
+      "q": "[[письмо]] — ma’nosi?",
+      "opts": [
+       "xat",
+       "u yerda",
+       "yaxshi",
+       "sen"
+      ],
+      "a": "xat",
+      "why": "[[Это письмо. Вот оно.]] — Bu xat. Mana u.",
+      "say": "письмо"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kirish yo‘lagi",
+       "xola, amma",
+       "lolaqizg‘aldoq",
+       "mashina, avtomobil"
+      ],
+      "a": "xola, amma",
+      "why": "[[тётя]] — xola, amma.",
+      "say": "тётя"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сестрёнка]] — ma’nosi?",
+      "opts": [
+       "singil (erkalab)",
+       "harf",
+       "ham",
+       "dunyo; tinchlik"
+      ],
+      "a": "singil (erkalab)",
+      "why": "[[Вот сестрёнка. Она тут.]] — Mana singilcha. U shu yerda.",
+      "say": "сестрёнка"
+     },
+     {
+      "t": "mcq",
+      "q": "«aka, uka» ruschada qaysi?",
+      "opts": [
+       "нос",
+       "брат",
+       "барабан",
+       "я"
+      ],
+      "a": "брат",
+      "why": "[[Это брат. Он студент.]] — Bu aka. U talaba.",
+      "sayA": "брат"
+     },
+     {
+      "t": "mcq",
+      "q": "[[фамилия]] — ma’nosi?",
+      "opts": [
+       "familiya",
+       "opa, singil",
+       "bobo, buva",
+       "xat"
+      ],
+      "a": "familiya",
+      "why": "[[Каримов — это фамилия.]] — Karimov — bu familiya.",
+      "say": "фамилия"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qarg‘a",
+       "yaxshi",
+       "surat, fotosurat",
+       "baraban, nog‘ora"
+      ],
+      "a": "surat, fotosurat",
+      "why": "[[фотография]] — surat, fotosurat.",
+      "say": "фотография"
+     },
+     {
+      "t": "mcq",
+      "q": "«xat» ruschada qaysi?",
+      "opts": [
+       "письмо",
+       "такт",
+       "самолёт",
+       "да"
+      ],
+      "a": "письмо",
+      "why": "[[Это письмо. Вот оно.]] — Bu xat. Mana u.",
+      "sayA": "письмо"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "takt (musiqada)",
+       "raqam belgisi",
+       "yuz",
+       "shovqin"
+      ],
+      "a": "yuz",
+      "why": "[[лицо]] — yuz.",
+      "say": "лицо"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Вот фотография. Это семья.\nЭто брат. Он студент.\nА это сестра. Она врач.\nТут тётя Нодира. Она не врач, она инженер.\nА вот письмо. Оно там.\nИмя — Алишер. Фамилия — Каримов.\nКто это? Это дедушка!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Opa (singil) kim?",
+      "opts": [
+       "talaba",
+       "o‘qituvchi",
+       "shifokor",
+       "muhandis"
+      ],
+      "a": "shifokor",
+      "why": "[[А это сестра. Она врач.]]",
+      "sayA": "А это сестра. Она врач."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira xola kim?",
+      "opts": [
+       "aytilmagan",
+       "shifokor",
+       "muhandis",
+       "talaba"
+      ],
+      "a": "muhandis",
+      "why": "[[Она не врач, она инженер.]]",
+      "sayA": "Она не врач, она инженер."
+     },
+     {
+      "t": "mcq",
+      "q": "«Karimov» — bu nima?",
+      "opts": [
+       "ism",
+       "familiya",
+       "oila",
+       "shahar"
+      ],
+      "a": "familiya",
+      "why": "[[Фамилия — Каримов.]]",
+      "sayA": "Фамилия — Каримов."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ism va familiya",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Это имя или фамилия?\nB: Сардор — это имя.\nA: А это кто? Брат?\nB: Да, это брат. Он инженер.\nA: А вот сестра?\nB: Нет, это не сестра. Это тётя.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А вот сестра?",
+       "Да, это брат. Он инженер.",
+       "Это имя или фамилия?",
+       "Нет, это не сестра. Это тётя."
+      ],
+      "a": "Это имя или фамилия?",
+      "why": "[[Это имя или фамилия?]]",
+      "say": "Это имя или фамилия?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А это кто? Брат?",
+       "Это имя или фамилия?",
+       "Да, это брат. Он инженер.",
+       "Сардор — это имя."
+      ],
+      "a": "Сардор — это имя.",
+      "why": "[[Сардор — это имя.]]",
+      "say": "Сардор — это имя."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А это кто? Брат?",
+       "Нет, это не сестра. Это тётя.",
+       "Да, это брат. Он инженер.",
+       "Сардор — это имя."
+      ],
+      "a": "А это кто? Брат?",
+      "why": "[[А это кто? Брат?]]",
+      "say": "А это кто? Брат?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, это брат. Он инженер.",
+       "Сардор — это имя.",
+       "Это имя или фамилия?",
+       "Нет, это не сестра. Это тётя."
+      ],
+      "a": "Да, это брат. Он инженер.",
+      "why": "[[Да, это брат. Он инженер.]]",
+      "say": "Да, это брат. Он инженер."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, это не сестра. Это тётя.",
+       "Да, это брат. Он инженер.",
+       "Сардор — это имя.",
+       "А вот сестра?"
+      ],
+      "a": "А вот сестра?",
+      "why": "[[А вот сестра?]]",
+      "say": "А вот сестра?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это имя или фамилия?",
+       "Сардор — это имя.",
+       "А это кто? Брат?",
+       "Нет, это не сестра. Это тётя."
+      ],
+      "a": "Нет, это не сестра. Это тётя.",
+      "why": "[[Нет, это не сестра. Это тётя.]]",
+      "say": "Нет, это не сестра. Это тётя."
+     },
+     {
+      "t": "mcq",
+      "q": "«Sardor» — bu nima?",
+      "opts": [
+       "kasb",
+       "shahar",
+       "familiya",
+       "ism"
+      ],
+      "a": "ism",
+      "why": "[[Сардор — это имя.]]",
+      "say": "Сардор — это имя."
+     },
+     {
+      "t": "mcq",
+      "q": "Aka kim?",
+      "opts": [
+       "muhandis",
+       "shifokor",
+       "talaba",
+       "bobo"
+      ],
+      "a": "muhandis",
+      "why": "[[Да, это брат. Он инженер.]]",
+      "say": "Да, это брат. Он инженер."
+     },
+     {
+      "t": "mcq",
+      "q": "U kim ekan?",
+      "opts": [
+       "opa",
+       "xola",
+       "buvi",
+       "xotin"
+      ],
+      "a": "xola",
+      "why": "[[Нет, это не сестра. Это тётя.]]",
+      "say": "Нет, это не сестра. Это тётя."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu aka. U talaba. Bu xola. U shifokor. Mana xat. U shu yerda.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Это брат. Он студент. Это тётя. Она врач. Вот письмо. Оно тут.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 17,
+  "title": "Rod: -ь va «aldamchi» so‘zlar",
+  "focus": "папа, мать, гость kabi so‘zlarning rodini bilib olasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Rod: -ь va «aldamchi» so‘zlar",
+    "min": 12,
+    "explain": "**1. Erkakni bildirgan so‘zlar — doim mujskoy (он)**, -а / -я bilan tugasa ham:\n[[папа]], [[дедушка]], [[дядя]] — **он**\n[[Это дядя. Он инженер.]] — Bu tog‘a (amaki). U muhandis.\n\n**2. -ь bilan tugagan so‘zlar** mujskoy ham, jenskiy ham bo‘ladi — **yodlanadi**:\n\n**он:** [[гость]] (mehmon), [[учитель]] (o‘qituvchi), [[день]] (kun), [[словарь]] (lug‘at)\n**она:** [[мать]] (ona), [[дочь]] (qiz farzand), [[жизнь]] (hayot), [[ночь]] (tun), [[тетрадь]] (daftar)\n\n**Yordam beradigan belgi:**\n• **-тель** → mujskoy: [[учитель]]\n• **-жь, -чь, -шь, -щь** → doim jenskiy: [[дочь]], [[ночь]]\n\n[[Это мать. Она врач.]] — Bu ona. U shifokor.\n[[Это учитель. Он тут.]] — Bu o‘qituvchi. U shu yerda.\n[[Вот дочь. А вот сын.]] — Mana qiz. Mana o‘g‘il.\n\n[[мама]] va [[папа]] — og‘zaki, iliq so‘zlar; [[мать]] va [[отец]] — rasmiyroq.\n⚠️ [[кофе]] — «-е» bilan tugasa ham adabiy tilda mujskoy: **он**.\nUrg‘u: дЯдя, отЕц, учИтель.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Это папа. ___ врач.]]",
+      "opts": [
+       "Он",
+       "Оно",
+       "Что",
+       "Она"
+      ],
+      "a": "Он",
+      "why": "Erkak kishi: [[он]].",
+      "sayA": "Это папа. Он врач."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это дочь. ___ студентка.]]",
+      "opts": [
+       "Он",
+       "Она",
+       "Кто",
+       "Оно"
+      ],
+      "a": "Она",
+      "why": "-чь doim jenskiy: [[она]].",
+      "sayA": "Это дочь. Она студентка."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi so‘z mujskoy rodda (он)?",
+      "opts": [
+       "ночь",
+       "жизнь",
+       "мать",
+       "гость"
+      ],
+      "a": "гость",
+      "why": "[[гость]] — он.",
+      "sayA": "гость"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi so‘z jenskiy rodda (она)?",
+      "opts": [
+       "день",
+       "учитель",
+       "дядя",
+       "жизнь"
+      ],
+      "a": "жизнь",
+      "why": "[[жизнь]] — она.",
+      "sayA": "жизнь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вот учитель. ___ тут.]]",
+      "opts": [
+       "Не",
+       "Оно",
+       "Он",
+       "Она"
+      ],
+      "a": "Он",
+      "why": "-тель: mujskoy.",
+      "sayA": "Вот учитель. Он тут."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi qatorda hammasi «он»?",
+      "opts": [
+       "мать, отец, день",
+       "тётя, папа, сын",
+       "дядя, отец, гость",
+       "дядя, дочь, сын"
+      ],
+      "a": "дядя, отец, гость",
+      "why": "[[дядя]], [[отец]], [[гость]] — mujskoy.",
+      "sayA": "дядя"
+     },
+     {
+      "t": "gap",
+      "q": "[[Это мать. ___ врач.]] (u)",
+      "a": "она",
+      "why": "[[мать]] — она.",
+      "sayA": "Это мать. она врач."
+     },
+     {
+      "t": "gap",
+      "q": "«Bu tog‘a»: [[Это ___.]]",
+      "a": "дядя",
+      "why": "[[дядя]] — tog‘a, amaki.",
+      "sayA": "Это дядя."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "дядя",
+      "pos": "",
+      "uz": "tog‘a, amaki",
+      "ex": "Это дядя. Он инженер. — Bu amaki. U muhandis",
+      "pic": "🧔"
+     },
+     {
+      "w": "мать",
+      "pos": "",
+      "uz": "ona (rasmiyroq)",
+      "ex": "Это мать. Она врач. — Bu ona. U shifokor",
+      "pic": "👩‍👧"
+     },
+     {
+      "w": "отец",
+      "pos": "",
+      "uz": "ota (rasmiyroq)",
+      "ex": "Он отец, она мать. — U ota, u ona",
+      "pic": "👨‍👦"
+     },
+     {
+      "w": "дочь",
+      "pos": "",
+      "uz": "qiz (farzand)",
+      "ex": "Нодира — мать, Лола — дочь. — Nodira — ona, Lola — qiz",
+      "pic": "👧"
+     },
+     {
+      "w": "сын",
+      "pos": "",
+      "uz": "o‘g‘il",
+      "ex": "Это сын, он студент. — Bu o‘g‘il, u talaba",
+      "pic": "👦"
+     },
+     {
+      "w": "тесть",
+      "pos": "",
+      "uz": "qaynota (xotinining otasi)",
+      "ex": "Это тесть. Он врач. — Bu qaynota. U shifokor",
+      "pic": "👴"
+     },
+     {
+      "w": "учитель",
+      "pos": "",
+      "uz": "o‘qituvchi",
+      "ex": "Дмитрий не врач, он учитель. — Dmitriy shifokor emas, u o‘qituvchi",
+      "pic": "👨‍🏫"
+     },
+     {
+      "w": "жизнь",
+      "pos": "",
+      "uz": "hayot",
+      "ex": "Семья — это жизнь. — Oila — bu hayot",
+      "pic": "🌱"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«ota (rasmiyroq)» ruschada qaysi?",
+      "opts": [
+       "отец",
+       "паспорт",
+       "цифра",
+       "самолёт"
+      ],
+      "a": "отец",
+      "why": "[[Он отец, она мать.]] — U ota, u ona.",
+      "sayA": "отец"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaynota (xotinining otasi)» ruschada qaysi?",
+      "opts": [
+       "атом",
+       "пока",
+       "тесть",
+       "сумка"
+      ],
+      "a": "тесть",
+      "why": "[[Это тесть. Он врач.]] — Bu qaynota. U shifokor.",
+      "sayA": "тесть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дядя]] — ma’nosi?",
+      "opts": [
+       "surat, fotosurat",
+       "shu yerda",
+       "tog‘a, amaki",
+       "va"
+      ],
+      "a": "tog‘a, amaki",
+      "why": "[[Это дядя. Он инженер.]] — Bu amaki. U muhandis.",
+      "say": "дядя"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xotin",
+       "pasport",
+       "xayr (do‘stona)",
+       "qiz (farzand)"
+      ],
+      "a": "qiz (farzand)",
+      "why": "[[дочь]] — qiz (farzand).",
+      "say": "дочь"
+     },
+     {
+      "t": "mcq",
+      "q": "«qiz (farzand)» ruschada qaysi?",
+      "opts": [
+       "дочь",
+       "это",
+       "автобус",
+       "что"
+      ],
+      "a": "дочь",
+      "why": "[[Нодира — мать, Лола — дочь.]] — Nodira — ona, Lola — qiz.",
+      "sayA": "дочь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жизнь]] — ma’nosi?",
+      "opts": [
+       "xotin",
+       "hayot",
+       "kit",
+       "quti, yashik"
+      ],
+      "a": "hayot",
+      "why": "[[Семья — это жизнь.]] — Oila — bu hayot.",
+      "say": "жизнь"
+     },
+     {
+      "t": "mcq",
+      "q": "«tog‘a, amaki» ruschada qaysi?",
+      "opts": [
+       "страница",
+       "муж",
+       "отец",
+       "дядя"
+      ],
+      "a": "дядя",
+      "why": "[[Это дядя. Он инженер.]] — Bu amaki. U muhandis.",
+      "sayA": "дядя"
+     },
+     {
+      "t": "mcq",
+      "q": "[[учитель]] — ma’nosi?",
+      "opts": [
+       "baraban, nog‘ora",
+       "odam, inson",
+       "oila",
+       "o‘qituvchi"
+      ],
+      "a": "o‘qituvchi",
+      "why": "[[Дмитрий не врач, он учитель.]] — Dmitriy shifokor emas, u o‘qituvchi.",
+      "say": "учитель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сын]] — ma’nosi?",
+      "opts": [
+       "o‘g‘il",
+       "surat, fotosurat",
+       "bayroq",
+       "singil (erkalab)"
+      ],
+      "a": "o‘g‘il",
+      "why": "[[Это сын, он студент.]] — Bu o‘g‘il, u talaba.",
+      "say": "сын"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мать]] — ma’nosi?",
+      "opts": [
+       "so‘z",
+       "sahifa",
+       "ona (rasmiyroq)",
+       "barg; varaq"
+      ],
+      "a": "ona (rasmiyroq)",
+      "why": "[[Это мать. Она врач.]] — Bu ona. U shifokor.",
+      "say": "мать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sport",
+       "va",
+       "teatr",
+       "o‘qituvchi"
+      ],
+      "a": "o‘qituvchi",
+      "why": "[[учитель]] — o‘qituvchi.",
+      "say": "учитель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тесть]] — ma’nosi?",
+      "opts": [
+       "singil (erkalab)",
+       "jirafa",
+       "kassa",
+       "qaynota (xotinining otasi)"
+      ],
+      "a": "qaynota (xotinining otasi)",
+      "why": "[[Это тесть. Он врач.]] — Bu qaynota. U shifokor.",
+      "say": "тесть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дочь]] — ma’nosi?",
+      "opts": [
+       "salom (do‘stona)",
+       "qiz (farzand)",
+       "nima",
+       "ishlar qalay"
+      ],
+      "a": "qiz (farzand)",
+      "why": "[[Нодира — мать, Лола — дочь.]] — Nodira — ona, Lola — qiz.",
+      "say": "дочь"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘g‘il» ruschada qaysi?",
+      "opts": [
+       "шум",
+       "сын",
+       "сосна",
+       "тут"
+      ],
+      "a": "сын",
+      "why": "[[Это сын, он студент.]] — Bu o‘g‘il, u talaba.",
+      "sayA": "сын"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘qituvchi» ruschada qaysi?",
+      "opts": [
+       "луна",
+       "пожалуйста",
+       "учитель",
+       "до свидания"
+      ],
+      "a": "учитель",
+      "why": "[[Дмитрий не врач, он учитель.]] — Dmitriy shifokor emas, u o‘qituvchi.",
+      "sayA": "учитель"
+     },
+     {
+      "t": "mcq",
+      "q": "«ona (rasmiyroq)» ruschada qaysi?",
+      "opts": [
+       "мать",
+       "как дела",
+       "человек",
+       "словарь"
+      ],
+      "a": "мать",
+      "why": "[[Это мать. Она врач.]] — Bu ona. U shifokor.",
+      "sayA": "мать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "odamlar",
+       "teatr",
+       "tulki",
+       "ona (rasmiyroq)"
+      ],
+      "a": "ona (rasmiyroq)",
+      "why": "[[мать]] — ona (rasmiyroq).",
+      "say": "мать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "opa, singil",
+       "tog‘a, amaki",
+       "so‘z",
+       "odam, inson"
+      ],
+      "a": "tog‘a, amaki",
+      "why": "[[дядя]] — tog‘a, amaki.",
+      "say": "дядя"
+     },
+     {
+      "t": "mcq",
+      "q": "«hayot» ruschada qaysi?",
+      "opts": [
+       "меня зовут",
+       "флаг",
+       "подъезд",
+       "жизнь"
+      ],
+      "a": "жизнь",
+      "why": "[[Семья — это жизнь.]] — Oila — bu hayot.",
+      "sayA": "жизнь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отец]] — ma’nosi?",
+      "opts": [
+       "telefon",
+       "ota (rasmiyroq)",
+       "aka, uka",
+       "hayot"
+      ],
+      "a": "ota (rasmiyroq)",
+      "why": "[[Он отец, она мать.]] — U ota, u ona.",
+      "say": "отец"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "— Добрый день! Это семья?\n— Да. Вот отец, он учитель.\n— А это кто? Мать?\n— Да, мать. Она врач.\n— А тут сын и дочь?\n— Нет, это не сын, это гость.\n— Как его зовут?\n— Его зовут Максим. А дочь — Ольга.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ota kim?",
+      "opts": [
+       "talaba",
+       "muhandis",
+       "o‘qituvchi",
+       "shifokor"
+      ],
+      "a": "o‘qituvchi",
+      "why": "[[Вот отец, он учитель.]]",
+      "sayA": "Вот отец, он учитель."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim kim?",
+      "opts": [
+       "mehmon",
+       "o‘g‘il",
+       "ota",
+       "aka"
+      ],
+      "a": "mehmon",
+      "why": "[[Нет, это не сын, это гость.]]",
+      "sayA": "Нет, это не сын, это гость."
+     },
+     {
+      "t": "mcq",
+      "q": "Olga kim?",
+      "opts": [
+       "qiz (farzand)",
+       "mehmon",
+       "xola",
+       "ona"
+      ],
+      "a": "qiz (farzand)",
+      "why": "[[А дочь — Ольга.]]",
+      "sayA": "А дочь — Ольга."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Mehmon kim?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Кто это? Это учитель?\nB: Нет, это не учитель. Это дядя Иван.\nA: А это кто?\nB: Это сын. Он студент.\nA: И дочь тут?\nB: Да, вот она. Её зовут Наташа.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это сын. Он студент.",
+       "Нет, это не учитель. Это дядя Иван.",
+       "А это кто?",
+       "Кто это? Это учитель?"
+      ],
+      "a": "Кто это? Это учитель?",
+      "why": "[[Кто это? Это учитель?]]",
+      "say": "Кто это? Это учитель?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вот она. Её зовут Наташа.",
+       "Нет, это не учитель. Это дядя Иван.",
+       "А это кто?",
+       "И дочь тут?"
+      ],
+      "a": "Нет, это не учитель. Это дядя Иван.",
+      "why": "[[Нет, это не учитель. Это дядя Иван.]]",
+      "say": "Нет, это не учитель. Это дядя Иван."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это сын. Он студент.",
+       "Да, вот она. Её зовут Наташа.",
+       "Кто это? Это учитель?",
+       "А это кто?"
+      ],
+      "a": "А это кто?",
+      "why": "[[А это кто?]]",
+      "say": "А это кто?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А это кто?",
+       "И дочь тут?",
+       "Нет, это не учитель. Это дядя Иван.",
+       "Это сын. Он студент."
+      ],
+      "a": "Это сын. Он студент.",
+      "why": "[[Это сын. Он студент.]]",
+      "say": "Это сын. Он студент."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А это кто?",
+       "Это сын. Он студент.",
+       "И дочь тут?",
+       "Да, вот она. Её зовут Наташа."
+      ],
+      "a": "И дочь тут?",
+      "why": "[[И дочь тут?]]",
+      "say": "И дочь тут?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вот она. Её зовут Наташа.",
+       "Это сын. Он студент.",
+       "И дочь тут?",
+       "Кто это? Это учитель?"
+      ],
+      "a": "Да, вот она. Её зовут Наташа.",
+      "why": "[[Да, вот она. Её зовут Наташа.]]",
+      "say": "Да, вот она. Её зовут Наташа."
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan kim?",
+      "opts": [
+       "tog‘a (amaki)",
+       "ota",
+       "o‘g‘il",
+       "o‘qituvchi"
+      ],
+      "a": "tog‘a (amaki)",
+      "why": "[[Нет, это не учитель. Это дядя Иван.]]",
+      "say": "Нет, это не учитель. Это дядя Иван."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘g‘il kim?",
+      "opts": [
+       "shifokor",
+       "mehmon",
+       "talaba",
+       "o‘qituvchi"
+      ],
+      "a": "talaba",
+      "why": "[[Это сын. Он студент.]]",
+      "say": "Это сын. Он студент."
+     },
+     {
+      "t": "mcq",
+      "q": "Qizning ismi nima?",
+      "opts": [
+       "Лола",
+       "Наташа",
+       "Ольга",
+       "Анна"
+      ],
+      "a": "Наташа",
+      "why": "[[Её зовут Наташа.]]",
+      "say": "Да, вот она. Её зовут Наташа."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu ota. U o‘qituvchi. Bu ona. U shifokor. Bu qiz, bu esa o‘g‘il.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 11,
+    "min_words": 11,
+    "model": "Это отец. Он учитель. Это мать. Она врач. Это дочь, а это сын.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 18,
+  "title": "Мой, моя, моё — mening",
+  "focus": "«Mening akam, mening opam, mening ismim» deysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Мой, моя, моё — mening",
+    "min": 12,
+    "explain": "O‘zbekchada «mening» o‘zgarmaydi, otga esa -m qo‘shiladi: aka**m**, opa**m**. Ruschada teskarisi: **ot o‘zgarmaydi, «mening» o‘zgaradi** — otning rodiga qarab.\n\n**он → мой:** [[мой брат]] — akam, [[мой друг]] — do‘stim\n**она → моя:** [[моя сестра]] — opam, [[моя подруга]] — dugonam\n**оно → моё:** [[моё имя]] — ismim, [[моё письмо]] — xatim\n\nXuddi shunday **твой, твоя, твоё** — sening:\n[[твой внук]] — nevarang, [[твоя соседка]] — qo‘shning, [[твоё имя]] — isming\n\n**Gapirayotgan odamning jinsi muhim emas!** Alisher ham, Lola ham [[моя мама]] deydi.\n\n[[Это мой сосед.]] — Bu mening qo‘shnim.\n[[Это твоя внучка?]] — Bu sening nevarangmi?\n[[Да, это моя внучка.]] — Ha, bu mening nevaram.\n[[Это мой дядя, а это моя тётя.]] — Bu amakim, bu esa xolam.\n[[Кто твой друг?]] — Do‘sting kim?\n\n**Esda tuting:** [[мой папа]], [[мой дедушка]] (erkak!), [[моя мать]], [[моя дочь]] (jenskiy -ь).\n\n⚠️ [[коллега]] — hamkasb: erkakka [[мой коллега]], ayolga [[моя коллега]].\n⚠️ [[друг]] — o‘g‘il bola yoki erkak do‘st, [[подруга]] — qiz do‘st (dugona).\nUrg‘u: моЯ, твоЯ, сосЕд, внУчка, племЯнник.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Это ___ брат.]] (mening)",
+      "opts": [
+       "моё",
+       "твоя",
+       "мой",
+       "моя"
+      ],
+      "a": "мой",
+      "why": "[[брат]] — он: [[мой брат]].",
+      "sayA": "Это мой брат."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ сестра.]] (mening)",
+      "opts": [
+       "твой",
+       "мой",
+       "моя",
+       "моё"
+      ],
+      "a": "моя",
+      "why": "[[сестра]] — она: [[моя сестра]].",
+      "sayA": "Это моя сестра."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вот ___ письмо.]] (mening)",
+      "opts": [
+       "твой",
+       "моя",
+       "моё",
+       "мой"
+      ],
+      "a": "моё",
+      "why": "[[письмо]] — оно: [[моё письмо]].",
+      "sayA": "Вот моё письмо."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ дедушка.]] (sening)",
+      "opts": [
+       "твоё",
+       "твоя",
+       "моя",
+       "твой"
+      ],
+      "a": "твой",
+      "why": "[[дедушка]] — erkak, он: [[твой дедушка]].",
+      "sayA": "Это твой дедушка."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ дочь.]] (mening)",
+      "opts": [
+       "моё",
+       "твоё",
+       "мой",
+       "моя"
+      ],
+      "a": "моя",
+      "why": "[[дочь]] — она: [[моя дочь]].",
+      "sayA": "Это моя дочь."
+     },
+     {
+      "t": "mcq",
+      "q": "«Isming nima?» — qaysi savolda xato yo‘q?",
+      "opts": [
+       "Как твой имя?",
+       "Как имя твой?",
+       "Как твоя имя?",
+       "Как твоё имя?"
+      ],
+      "a": "Как твоё имя?",
+      "why": "[[имя]] — оно: [[твоё имя]].",
+      "sayA": "имя"
+     },
+     {
+      "t": "gap",
+      "q": "[[Это ___ подруга.]] (mening)",
+      "a": "моя",
+      "why": "[[моя подруга]]",
+      "sayA": "Это моя подруга."
+     },
+     {
+      "t": "gap",
+      "q": "[[Это ___ сосед?]] (sening)",
+      "a": "твой",
+      "why": "[[твой сосед]]",
+      "sayA": "Это твой сосед?"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "внук",
+      "pos": "",
+      "uz": "nevara (o‘g‘il)",
+      "ex": "Это мой внук Сардор. — Bu nevaram Sardor",
+      "pic": "👶"
+     },
+     {
+      "w": "внучка",
+      "pos": "",
+      "uz": "nevara (qiz)",
+      "ex": "Моя внучка — студентка. — Mening nevaram — talaba qiz",
+      "pic": "👧"
+     },
+     {
+      "w": "друг",
+      "pos": "",
+      "uz": "do‘st",
+      "ex": "Это мой друг Максим. — Bu mening do‘stim Maksim",
+      "pic": "🤝"
+     },
+     {
+      "w": "подруга",
+      "pos": "",
+      "uz": "dugona",
+      "ex": "Анна — моя подруга. — Anna — mening dugonam",
+      "pic": "👭"
+     },
+     {
+      "w": "сосед",
+      "pos": "",
+      "uz": "qo‘shni (erkak)",
+      "ex": "Твой сосед — врач? — Sening qo‘shning shifokormi?",
+      "pic": "🏘️"
+     },
+     {
+      "w": "соседка",
+      "pos": "",
+      "uz": "qo‘shni (ayol)",
+      "ex": "Это моя соседка Ольга. — Bu mening qo‘shnim Olga",
+      "pic": "👩‍🦱"
+     },
+     {
+      "w": "коллега",
+      "pos": "",
+      "uz": "hamkasb",
+      "ex": "Это мой коллега Иван. — Bu mening hamkasbim Ivan",
+      "pic": "💼"
+     },
+     {
+      "w": "племянник",
+      "pos": "",
+      "uz": "jiyan (o‘g‘il)",
+      "ex": "Тимур — мой племянник. — Temur — mening jiyanim",
+      "pic": "👦"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[коллега]] — ma’nosi?",
+      "opts": [
+       "sport",
+       "hamkasb",
+       "kit",
+       "hayot"
+      ],
+      "a": "hamkasb",
+      "why": "[[Это мой коллега Иван.]] — Bu mening hamkasbim Ivan.",
+      "say": "коллега"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "raqam; xona",
+       "bu",
+       "qo‘shni (ayol)",
+       "sahifa"
+      ],
+      "a": "qo‘shni (ayol)",
+      "why": "[[соседка]] — qo‘shni (ayol).",
+      "say": "соседка"
+     },
+     {
+      "t": "mcq",
+      "q": "«hamkasb» ruschada qaysi?",
+      "opts": [
+       "кто",
+       "паспорт",
+       "луна",
+       "коллега"
+      ],
+      "a": "коллега",
+      "why": "[[Это мой коллега Иван.]] — Bu mening hamkasbim Ivan.",
+      "sayA": "коллега"
+     },
+     {
+      "t": "mcq",
+      "q": "«dugona» ruschada qaysi?",
+      "opts": [
+       "космос",
+       "фамилия",
+       "и",
+       "подруга"
+      ],
+      "a": "подруга",
+      "why": "[[Анна — моя подруга.]] — Anna — mening dugonam.",
+      "sayA": "подруга"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "do‘st",
+       "dugona",
+       "nevara (qiz)",
+       "tulki"
+      ],
+      "a": "do‘st",
+      "why": "[[друг]] — do‘st.",
+      "say": "друг"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘shni (erkak)» ruschada qaysi?",
+      "opts": [
+       "сосед",
+       "нормально",
+       "маска",
+       "утка"
+      ],
+      "a": "сосед",
+      "why": "[[Твой сосед — врач?]] — Sening qo‘shning shifokormi?.",
+      "sayA": "сосед"
+     },
+     {
+      "t": "mcq",
+      "q": "«jiyan (o‘g‘il)» ruschada qaysi?",
+      "opts": [
+       "брат",
+       "курс",
+       "племянник",
+       "кто"
+      ],
+      "a": "племянник",
+      "why": "[[Тимур — мой племянник.]] — Temur — mening jiyanim.",
+      "sayA": "племянник"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘shni (ayol)» ruschada qaysi?",
+      "opts": [
+       "что",
+       "соседка",
+       "ящик",
+       "нормально"
+      ],
+      "a": "соседка",
+      "why": "[[Это моя соседка Ольга.]] — Bu mening qo‘shnim Olga.",
+      "sayA": "соседка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nevara (o‘g‘il)",
+       "aka, uka",
+       "men",
+       "pasport"
+      ],
+      "a": "nevara (o‘g‘il)",
+      "why": "[[внук]] — nevara (o‘g‘il).",
+      "say": "внук"
+     },
+     {
+      "t": "mcq",
+      "q": "[[соседка]] — ma’nosi?",
+      "opts": [
+       "emas",
+       "kurs",
+       "qo‘shni (ayol)",
+       "jurnal"
+      ],
+      "a": "qo‘shni (ayol)",
+      "why": "[[Это моя соседка Ольга.]] — Bu mening qo‘shnim Olga.",
+      "say": "соседка"
+     },
+     {
+      "t": "mcq",
+      "q": "«nevara (qiz)» ruschada qaysi?",
+      "opts": [
+       "газета",
+       "внучка",
+       "нет",
+       "спасибо"
+      ],
+      "a": "внучка",
+      "why": "[[Моя внучка — студентка.]] — Mening nevaram — talaba qiz.",
+      "sayA": "внучка"
+     },
+     {
+      "t": "mcq",
+      "q": "«do‘st» ruschada qaysi?",
+      "opts": [
+       "это",
+       "очень",
+       "друг",
+       "нет"
+      ],
+      "a": "друг",
+      "why": "[[Это мой друг Максим.]] — Bu mening do‘stim Maksim.",
+      "sayA": "друг"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jirafa",
+       "nevara (qiz)",
+       "biz",
+       "gazeta"
+      ],
+      "a": "nevara (qiz)",
+      "why": "[[внучка]] — nevara (qiz).",
+      "say": "внучка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сосед]] — ma’nosi?",
+      "opts": [
+       "qo‘shni (erkak)",
+       "mening ismim …",
+       "avtobus",
+       "qanday, qalay"
+      ],
+      "a": "qo‘shni (erkak)",
+      "why": "[[Твой сосед — врач?]] — Sening qo‘shning shifokormi?.",
+      "say": "сосед"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подруга]] — ma’nosi?",
+      "opts": [
+       "gitara",
+       "va",
+       "dugona",
+       "siz (hurmat; ko‘pchilik)"
+      ],
+      "a": "dugona",
+      "why": "[[Анна — моя подруга.]] — Anna — mening dugonam.",
+      "say": "подруга"
+     },
+     {
+      "t": "mcq",
+      "q": "[[друг]] — ma’nosi?",
+      "opts": [
+       "rahmat",
+       "dugona",
+       "do‘st",
+       "iltimos; arzimaydi"
+      ],
+      "a": "do‘st",
+      "why": "[[Это мой друг Максим.]] — Bu mening do‘stim Maksim.",
+      "say": "друг"
+     },
+     {
+      "t": "mcq",
+      "q": "[[внучка]] — ma’nosi?",
+      "opts": [
+       "jirafa",
+       "nevara (qiz)",
+       "cho‘tka",
+       "tushunarli, ravshan"
+      ],
+      "a": "nevara (qiz)",
+      "why": "[[Моя внучка — студентка.]] — Mening nevaram — talaba qiz.",
+      "say": "внучка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[внук]] — ma’nosi?",
+      "opts": [
+       "kit",
+       "nevara (o‘g‘il)",
+       "nevara (qiz)",
+       "yoki"
+      ],
+      "a": "nevara (o‘g‘il)",
+      "why": "[[Это мой внук Сардор.]] — Bu nevaram Sardor.",
+      "say": "внук"
+     },
+     {
+      "t": "mcq",
+      "q": "«nevara (o‘g‘il)» ruschada qaysi?",
+      "opts": [
+       "сосед",
+       "мать",
+       "внук",
+       "столица"
+      ],
+      "a": "внук",
+      "why": "[[Это мой внук Сардор.]] — Bu nevaram Sardor.",
+      "sayA": "внук"
+     },
+     {
+      "t": "mcq",
+      "q": "[[племянник]] — ma’nosi?",
+      "opts": [
+       "iltimos; arzimaydi",
+       "sen",
+       "jiyan (o‘g‘il)",
+       "surat, fotosurat"
+      ],
+      "a": "jiyan (o‘g‘il)",
+      "why": "[[Тимур — мой племянник.]] — Temur — mening jiyanim.",
+      "say": "племянник"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "— Привет! Меня зовут Лола. А как твоё имя?\n— Меня зовут Анна. Это твой брат?\n— Нет, это мой друг Алишер. Он студент.\n— А это кто? Твоя мама?\n— Нет, это моя соседка. А вот моя мама.\n— Очень приятно! А кто твой папа?\n— Мой папа — учитель. А твой?\n— И мой папа учитель!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Alisher Lolaga kim bo‘ladi?",
+      "opts": [
+       "do‘st",
+       "jiyan",
+       "qo‘shni",
+       "aka"
+      ],
+      "a": "do‘st",
+      "why": "[[Нет, это мой друг Алишер.]]",
+      "sayA": "Нет, это мой друг Алишер."
+     },
+     {
+      "t": "mcq",
+      "q": "Anna kimni Lolaning onasi deb o‘yladi?",
+      "opts": [
+       "qo‘shnini",
+       "opasini",
+       "xolani",
+       "o‘qituvchini"
+      ],
+      "a": "qo‘shnini",
+      "why": "[[Нет, это моя соседка.]]",
+      "sayA": "Нет, это моя соседка."
+     },
+     {
+      "t": "mcq",
+      "q": "Kimning otasi o‘qituvchi?",
+      "opts": [
+       "hech kimniki",
+       "ikkalasiniki",
+       "faqat Lolaniki",
+       "faqat Annaniki"
+      ],
+      "a": "ikkalasiniki",
+      "why": "[[И мой папа учитель!]]",
+      "sayA": "И мой папа учитель!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Bu kimning rasmi?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Тимур, это твоя сестра?\nB: Нет, это моя подруга Мадина.\nA: А это твой внук?\nB: Да, это мой внук. Его зовут Сардор.\nA: А это твой сосед?\nB: Нет, это мой коллега Дмитрий.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, это мой внук. Его зовут Сардор.",
+       "А это твой сосед?",
+       "Нет, это мой коллега Дмитрий.",
+       "Тимур, это твоя сестра?"
+      ],
+      "a": "Тимур, это твоя сестра?",
+      "why": "[[Тимур, это твоя сестра?]]",
+      "say": "Тимур, это твоя сестра?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А это твой внук?",
+       "Нет, это моя подруга Мадина.",
+       "Тимур, это твоя сестра?",
+       "Нет, это мой коллега Дмитрий."
+      ],
+      "a": "Нет, это моя подруга Мадина.",
+      "why": "[[Нет, это моя подруга Мадина.]]",
+      "say": "Нет, это моя подруга Мадина."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, это мой коллега Дмитрий.",
+       "А это твой сосед?",
+       "А это твой внук?",
+       "Тимур, это твоя сестра?"
+      ],
+      "a": "А это твой внук?",
+      "why": "[[А это твой внук?]]",
+      "say": "А это твой внук?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, это мой внук. Его зовут Сардор.",
+       "Нет, это моя подруга Мадина.",
+       "А это твой внук?",
+       "Нет, это мой коллега Дмитрий."
+      ],
+      "a": "Да, это мой внук. Его зовут Сардор.",
+      "why": "[[Да, это мой внук. Его зовут Сардор.]]",
+      "say": "Да, это мой внук. Его зовут Сардор."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А это твой сосед?",
+       "Нет, это моя подруга Мадина.",
+       "Нет, это мой коллега Дмитрий.",
+       "Да, это мой внук. Его зовут Сардор."
+      ],
+      "a": "А это твой сосед?",
+      "why": "[[А это твой сосед?]]",
+      "say": "А это твой сосед?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А это твой сосед?",
+       "А это твой внук?",
+       "Тимур, это твоя сестра?",
+       "Нет, это мой коллега Дмитрий."
+      ],
+      "a": "Нет, это мой коллега Дмитрий.",
+      "why": "[[Нет, это мой коллега Дмитрий.]]",
+      "say": "Нет, это мой коллега Дмитрий."
+     },
+     {
+      "t": "mcq",
+      "q": "Madina Temurga kim?",
+      "opts": [
+       "qo‘shni",
+       "opa",
+       "dugona (do‘st)",
+       "nevara"
+      ],
+      "a": "dugona (do‘st)",
+      "why": "[[Нет, это моя подруга Мадина.]]",
+      "say": "Нет, это моя подруга Мадина."
+     },
+     {
+      "t": "mcq",
+      "q": "Nevaraning ismi nima?",
+      "opts": [
+       "Дмитрий",
+       "Сардор",
+       "Максим",
+       "Тимур"
+      ],
+      "a": "Сардор",
+      "why": "[[Его зовут Сардор.]]",
+      "say": "Да, это мой внук. Его зовут Сардор."
+     },
+     {
+      "t": "mcq",
+      "q": "Dmitriy kim?",
+      "opts": [
+       "jiyan",
+       "hamkasb",
+       "aka",
+       "qo‘shni"
+      ],
+      "a": "hamkasb",
+      "why": "[[Нет, это мой коллега Дмитрий.]]",
+      "say": "Нет, это мой коллега Дмитрий."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu mening akam. Bu mening dugonam. Bu sening qo‘shningmi? Yo‘q, bu mening amakim.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Это мой брат. Это моя подруга. Это твой сосед? Нет, это мой дядя.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 19,
+  "title": "Мои родители — ko‘plikda «mening»",
+  "focus": "«Mening ota-onam, mening bolalarim» deysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Мои родители — ko‘plikda «mening»",
+    "min": 12,
+    "explain": "Ko‘plikda rod **farqlanmaydi** — hammasi uchun bitta shakl:\n\n**мой / моя / моё → мои**\n**твой / твоя / твоё → твои**\n**он / она / оно → они** (ular)\n\n[[мой друг]] → [[мои друзья]] — do‘stim → do‘stlarim\n[[моя сестра и мой брат]] → [[мои родственники]]\n[[Это мои родители. Они врачи.]] — Bu mening ota-onam. Ular shifokor.\n[[Это твои дети?]] — Bular sening bolalaringmi?\n[[Да, это мои дети.]] — Ha, bular mening bolalarim.\n[[Вот мои друзья. Они студенты.]] — Mana do‘stlarim. Ular talaba.\n\n**[[это]] ko‘plikda ham o‘zgarmaydi:** [[Это мой сын.]] — [[Это мои дети.]] («bu» ham, «bular» ham).\n\n**Alohida yodlanadigan ko‘plik (bugun shu so‘zlar):**\n[[ребёнок]] — bola → [[дети]] — bolalar\n[[человек]] — odam → [[люди]] — odamlar\n[[друг]] — do‘st → [[друзья]] — do‘stlar\n\n⚠️ [[родители]] — ota-ona (ikkalasi), [[родственник]] — qarindosh. Adashtirmang!\n⚠️ [[мальчик]] — o‘g‘il bola, lekin [[мой сын]] — o‘g‘lim. [[девочка]] — qizcha, [[моя дочь]] — qizim. O‘zbekcha «qizim» ni «моя девочка» deb emas, shunday ayting.\nUrg‘u: моИ, твоИ, родИтели, рОдственник, дрУг → друзьЯ.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Это ___ родители.]] (mening)",
+      "opts": [
+       "моя",
+       "моё",
+       "мои",
+       "мой"
+      ],
+      "a": "мои",
+      "why": "Ko‘plik: [[мои родители]].",
+      "sayA": "Это мои родители."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вот твои дети. ___ тут.]]",
+      "opts": [
+       "Оно",
+       "Она",
+       "Они",
+       "Он"
+      ],
+      "a": "Они",
+      "why": "Ko‘plik: [[они]].",
+      "sayA": "Вот твои дети. Они тут."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ друзья?]] (sening)",
+      "opts": [
+       "твои",
+       "твой",
+       "твоё",
+       "твоя"
+      ],
+      "a": "твои",
+      "why": "[[твои друзья]]",
+      "sayA": "Это твои друзья?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Bolalar»:",
+      "opts": [
+       "ребёнок",
+       "дети",
+       "родители",
+       "люди"
+      ],
+      "a": "дети",
+      "why": "[[ребёнок]] so‘zining ko‘pligi — [[дети]].",
+      "sayA": "ребёнок"
+     },
+     {
+      "t": "mcq",
+      "q": "[[родственник]] — ma’nosi?",
+      "opts": [
+       "qo‘shni",
+       "qarindosh",
+       "ota-ona",
+       "do‘st"
+      ],
+      "a": "qarindosh",
+      "why": "Ota-ona — [[родители]].",
+      "say": "родственник"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri?",
+      "opts": [
+       "Это мой друзья.",
+       "Это мои друзья.",
+       "Это моя друзья.",
+       "Эти мой друзья."
+      ],
+      "a": "Это мои друзья.",
+      "why": "[[Это мои друзья.]]",
+      "sayA": "Это мои друзья."
+     },
+     {
+      "t": "gap",
+      "q": "[[Вот ___ родственники.]] (mening)",
+      "a": "мои",
+      "why": "Ko‘plik: [[мои]].",
+      "sayA": "Вот мои родственники."
+     },
+     {
+      "t": "gap",
+      "q": "«Mening bolalarim»: [[Это мои ___.]]",
+      "a": "дети",
+      "why": "[[дети]] — bolalar.",
+      "sayA": "Это мои дети."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "родители",
+      "pos": "",
+      "uz": "ota-ona",
+      "ex": "Это мои родители. — Bu mening ota-onam",
+      "pic": "👫"
+     },
+     {
+      "w": "дети",
+      "pos": "",
+      "uz": "bolalar",
+      "ex": "Твои дети тоже тут? — Bolalaring ham shu yerdami?",
+      "pic": "🧒"
+     },
+     {
+      "w": "друзья",
+      "pos": "",
+      "uz": "do‘stlar",
+      "ex": "Мои друзья — студенты. — Mening do‘stlarim — talabalar",
+      "pic": "🧑‍🤝‍🧑"
+     },
+     {
+      "w": "супруги",
+      "pos": "",
+      "uz": "er-xotin",
+      "ex": "Анна и Максим — супруги. — Anna va Maksim — er-xotin",
+      "pic": "💑"
+     },
+     {
+      "w": "родственник",
+      "pos": "",
+      "uz": "qarindosh",
+      "ex": "Он мой родственник. — U mening qarindoshim",
+      "pic": "🌳"
+     },
+     {
+      "w": "близнецы",
+      "pos": "",
+      "uz": "egizaklar",
+      "ex": "Мадина и Лола — близнецы. — Madina va Lola — egizaklar",
+      "pic": "👯"
+     },
+     {
+      "w": "мальчик",
+      "pos": "",
+      "uz": "o‘g‘il bola",
+      "ex": "Мальчик — мой брат. — O‘g‘il bola — mening ukam",
+      "pic": "👦"
+     },
+     {
+      "w": "девочка",
+      "pos": "",
+      "uz": "qizcha, qiz bola",
+      "ex": "Девочка — моя внучка. — Qizcha — mening nevaram",
+      "pic": "👧"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[дети]] — ma’nosi?",
+      "opts": [
+       "raqam; xona",
+       "bolalar",
+       "dugona",
+       "fil"
+      ],
+      "a": "bolalar",
+      "why": "[[Твои дети тоже тут?]] — Bolalaring ham shu yerdami?.",
+      "say": "дети"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yaxshi, joyida",
+       "qarindosh",
+       "mashina, avtomobil",
+       "qo‘shni (ayol)"
+      ],
+      "a": "qarindosh",
+      "why": "[[родственник]] — qarindosh.",
+      "say": "родственник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[родители]] — ma’nosi?",
+      "opts": [
+       "cho‘tka",
+       "odamlar",
+       "ota-ona",
+       "xayr (do‘stona)"
+      ],
+      "a": "ota-ona",
+      "why": "[[Это мои родители.]] — Bu mening ota-onam.",
+      "say": "родители"
+     },
+     {
+      "t": "mcq",
+      "q": "«do‘stlar» ruschada qaysi?",
+      "opts": [
+       "щётка",
+       "словарь",
+       "друзья",
+       "мак"
+      ],
+      "a": "друзья",
+      "why": "[[Мои друзья — студенты.]] — Mening do‘stlarim — talabalar.",
+      "sayA": "друзья"
+     },
+     {
+      "t": "mcq",
+      "q": "[[друзья]] — ma’nosi?",
+      "opts": [
+       "jurnal",
+       "do‘stlar",
+       "sen",
+       "fil"
+      ],
+      "a": "do‘stlar",
+      "why": "[[Мои друзья — студенты.]] — Mening do‘stlarim — talabalar.",
+      "say": "друзья"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘g‘il bola» ruschada qaysi?",
+      "opts": [
+       "лицо",
+       "мальчик",
+       "дети",
+       "жена"
+      ],
+      "a": "мальчик",
+      "why": "[[Мальчик — мой брат.]] — O‘g‘il bola — mening ukam.",
+      "sayA": "мальчик"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tog‘a, amaki",
+       "iltimos; arzimaydi",
+       "qaynota (xotinining otasi)",
+       "er-xotin"
+      ],
+      "a": "er-xotin",
+      "why": "[[супруги]] — er-xotin.",
+      "say": "супруги"
+     },
+     {
+      "t": "mcq",
+      "q": "«qarindosh» ruschada qaysi?",
+      "opts": [
+       "мы",
+       "родственник",
+       "кот",
+       "хорошо"
+      ],
+      "a": "родственник",
+      "why": "[[Он мой родственник.]] — U mening qarindoshim.",
+      "sayA": "родственник"
+     },
+     {
+      "t": "mcq",
+      "q": "«bolalar» ruschada qaysi?",
+      "opts": [
+       "я",
+       "родители",
+       "пожалуйста",
+       "дети"
+      ],
+      "a": "дети",
+      "why": "[[Твои дети тоже тут?]] — Bolalaring ham shu yerdami?.",
+      "sayA": "дети"
+     },
+     {
+      "t": "mcq",
+      "q": "«egizaklar» ruschada qaysi?",
+      "opts": [
+       "слово",
+       "утка",
+       "близнецы",
+       "автор"
+      ],
+      "a": "близнецы",
+      "why": "[[Мадина и Лола — близнецы.]] — Madina va Lola — egizaklar.",
+      "sayA": "близнецы"
+     },
+     {
+      "t": "mcq",
+      "q": "«qizcha, qiz bola» ruschada qaysi?",
+      "opts": [
+       "учитель",
+       "парк",
+       "девочка",
+       "объявление"
+      ],
+      "a": "девочка",
+      "why": "[[Девочка — моя внучка.]] — Qizcha — mening nevaram.",
+      "sayA": "девочка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[супруги]] — ma’nosi?",
+      "opts": [
+       "kassa",
+       "ona (rasmiyroq)",
+       "er-xotin",
+       "aka, uka"
+      ],
+      "a": "er-xotin",
+      "why": "[[Анна и Максим — супруги.]] — Anna va Maksim — er-xotin.",
+      "say": "супруги"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yaxshi",
+       "surat, fotosurat",
+       "do‘stlar",
+       "qizcha, qiz bola"
+      ],
+      "a": "do‘stlar",
+      "why": "[[друзья]] — do‘stlar.",
+      "say": "друзья"
+     },
+     {
+      "t": "mcq",
+      "q": "«ota-ona» ruschada qaysi?",
+      "opts": [
+       "трамвай",
+       "машина",
+       "родители",
+       "лиса"
+      ],
+      "a": "родители",
+      "why": "[[Это мои родители.]] — Bu mening ota-onam.",
+      "sayA": "родители"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мальчик]] — ma’nosi?",
+      "opts": [
+       "juda",
+       "hayot",
+       "xat",
+       "o‘g‘il bola"
+      ],
+      "a": "o‘g‘il bola",
+      "why": "[[Мальчик — мой брат.]] — O‘g‘il bola — mening ukam.",
+      "say": "мальчик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[родственник]] — ma’nosi?",
+      "opts": [
+       "nota",
+       "savol",
+       "oy (osmonda)",
+       "qarindosh"
+      ],
+      "a": "qarindosh",
+      "why": "[[Он мой родственник.]] — U mening qarindoshim.",
+      "say": "родственник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[близнецы]] — ma’nosi?",
+      "opts": [
+       "mana",
+       "egizaklar",
+       "niqob",
+       "xotin"
+      ],
+      "a": "egizaklar",
+      "why": "[[Мадина и Лола — близнецы.]] — Madina va Lola — egizaklar.",
+      "say": "близнецы"
+     },
+     {
+      "t": "mcq",
+      "q": "[[девочка]] — ma’nosi?",
+      "opts": [
+       "jirafa",
+       "sport",
+       "odam, inson",
+       "qizcha, qiz bola"
+      ],
+      "a": "qizcha, qiz bola",
+      "why": "[[Девочка — моя внучка.]] — Qizcha — mening nevaram.",
+      "say": "девочка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "opa, singil",
+       "jirafa",
+       "bolalar",
+       "burun"
+      ],
+      "a": "bolalar",
+      "why": "[[дети]] — bolalar.",
+      "say": "дети"
+     },
+     {
+      "t": "mcq",
+      "q": "«er-xotin» ruschada qaysi?",
+      "opts": [
+       "жираф",
+       "театр",
+       "супруги",
+       "щётка"
+      ],
+      "a": "супруги",
+      "why": "[[Анна и Максим — супруги.]] — Anna va Maksim — er-xotin.",
+      "sayA": "супруги"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Меня зовут Нодира. Это моя семья.\nВот мои родители. Мой папа — инженер, моя мама — врач.\nА это мои дети: Алишер и Мадина.\nОни близнецы!\nАлишер — мальчик, Мадина — девочка.\nТут мои друзья — Анна и Максим. Они муж и жена.\nА это мой родственник Тимур. Он студент.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Nodiraning onasi kim?",
+      "opts": [
+       "muhandis",
+       "shifokor",
+       "talaba",
+       "o‘qituvchi"
+      ],
+      "a": "shifokor",
+      "why": "[[моя мама — врач]]",
+      "sayA": "моя мама — врач"
+     },
+     {
+      "t": "mcq",
+      "q": "Alisher bilan Madina kim?",
+      "opts": [
+       "egizaklar",
+       "ota-ona",
+       "do‘stlar",
+       "er-xotin"
+      ],
+      "a": "egizaklar",
+      "why": "[[Они близнецы!]]",
+      "sayA": "Они близнецы!"
+     },
+     {
+      "t": "mcq",
+      "q": "Anna bilan Maksim kim?",
+      "opts": [
+       "er-xotin",
+       "aka-singil",
+       "ota-ona",
+       "egizaklar"
+      ],
+      "a": "er-xotin",
+      "why": "[[Они муж и жена.]]",
+      "sayA": "Они муж и жена."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Suratdagi odamlar",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Лола, кто это?\nB: Это мои родители.\nA: А дети? Кто они?\nB: Это мои внуки Сардор и Мадина. Они близнецы.\nA: А это твои друзья?\nB: Нет, это не друзья, это мой сосед и моя соседка.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это мои внуки Сардор и Мадина. Они близнецы.",
+       "А это твои друзья?",
+       "Нет, это не друзья, это мой сосед и моя соседка.",
+       "Лола, кто это?"
+      ],
+      "a": "Лола, кто это?",
+      "why": "[[Лола, кто это?]]",
+      "say": "Лола, кто это?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Лола, кто это?",
+       "Нет, это не друзья, это мой сосед и моя соседка.",
+       "Это мои внуки Сардор и Мадина. Они близнецы.",
+       "Это мои родители."
+      ],
+      "a": "Это мои родители.",
+      "why": "[[Это мои родители.]]",
+      "say": "Это мои родители."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А это твои друзья?",
+       "Это мои родители.",
+       "А дети? Кто они?",
+       "Нет, это не друзья, это мой сосед и моя соседка."
+      ],
+      "a": "А дети? Кто они?",
+      "why": "[[А дети? Кто они?]]",
+      "say": "А дети? Кто они?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это мои внуки Сардор и Мадина. Они близнецы.",
+       "Лола, кто это?",
+       "Это мои родители.",
+       "Нет, это не друзья, это мой сосед и моя соседка."
+      ],
+      "a": "Это мои внуки Сардор и Мадина. Они близнецы.",
+      "why": "[[Это мои внуки Сардор и Мадина. Они близнецы.]]",
+      "say": "Это мои внуки Сардор и Мадина. Они близнецы."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это мои родители.",
+       "А это твои друзья?",
+       "Лола, кто это?",
+       "Это мои внуки Сардор и Мадина. Они близнецы."
+      ],
+      "a": "А это твои друзья?",
+      "why": "[[А это твои друзья?]]",
+      "say": "А это твои друзья?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Лола, кто это?",
+       "А дети? Кто они?",
+       "А это твои друзья?",
+       "Нет, это не друзья, это мой сосед и моя соседка."
+      ],
+      "a": "Нет, это не друзья, это мой сосед и моя соседка.",
+      "why": "[[Нет, это не друзья, это мой сосед и моя соседка.]]",
+      "say": "Нет, это не друзья, это мой сосед и моя соседка."
+     },
+     {
+      "t": "mcq",
+      "q": "Bu odamlar kim?",
+      "opts": [
+       "ota-onasi",
+       "qo‘shnilari",
+       "bolalari",
+       "do‘stlari"
+      ],
+      "a": "ota-onasi",
+      "why": "[[Это мои родители.]]",
+      "say": "Это мои родители."
+     },
+     {
+      "t": "mcq",
+      "q": "Bolalar haqida nima deyildi?",
+      "opts": [
+       "egizaklar",
+       "do‘stlar",
+       "qo‘shnilar",
+       "talabalar"
+      ],
+      "a": "egizaklar",
+      "why": "[[Они близнецы.]]",
+      "say": "Это мои внуки Сардор и Мадина. Они близнецы."
+     },
+     {
+      "t": "mcq",
+      "q": "Oxirgi rasmda kim?",
+      "opts": [
+       "do‘stlar",
+       "ota-ona",
+       "nevaralar",
+       "ikki qo‘shni"
+      ],
+      "a": "ikki qo‘shni",
+      "why": "[[это мой сосед и моя соседка]]",
+      "say": "Нет, это не друзья, это мой сосед и моя соседка."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu mening ota-onam. Ular shifokor. Bular mening bolalarim. Bular sening do‘stlaringmi?",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 10,
+    "min_words": 10,
+    "model": "Это мои родители. Они врачи. Это мои дети. Это твои друзья?",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 20,
+  "title": "Наш, ваш, его, её, их; чей?",
+  "focus": "«Kimning?» deb so‘raysiz va «bizning, sizning, uning» deb javob berasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Наш, ваш, его, её, их; чей?",
+    "min": 12,
+    "explain": "**наш** (bizning) va **ваш** (sizning) rodga qarab o‘zgaradi:\n\n**он:** [[наш дом]], [[ваш сын]]\n**она:** [[наша семья]], [[ваша дочь]]\n**оно:** [[наше имя]], [[ваше письмо]]\n**они:** [[наши дети]], [[ваши родители]]\n\n**его, её, их o‘zgarmaydi** (qaysi ot bo‘lishidan qat’i nazar):\n[[его брат, его сестра, его письмо, его дети]] — uning (erkakning)\n[[её брат, её сестра, её дети]] — uning (ayolning)\n[[их сын, их дочь, их друзья]] — ularning\n⚠️ [[его]] «yevo» deb o‘qiladi: yozuvda **г**, talaffuzda **в**.\n\n**Kimning? — чей:**\n**он:** [[Чей это брат?]] **она:** [[Чья это дочь?]]\n**оно:** [[Чьё это письмо?]] **они:** [[Чьи это дети?]]\n\n[[Чья это фотография? — Это её фотография.]] — Bu kimning surati? — Uning surati.\n[[Чьи это дети? — Наши.]] — Bular kimning bolalari? — Bizniki.\n\n**Bu odam, shu odam:** [[этот парень]] — bu yigit, [[эта женщина]] — bu ayol, [[эти дети]] — bu bolalar.\n**ваш** — bir kishiga hurmat («Siz») yoki ko‘pchilikka; **твой** — «sen» degan odamga.\n⚠️ O‘zbekcha «uning» bitta, ruschada egasi **erkakmi yoki ayolmi** farqlanadi: [[его]] / [[её]].\n⚠️ [[зять]] faqat qizining eri emas, opa-singlining eri ham (kuyov, pochcha).\nUrg‘u: жЕнщина, мужчИна («mushshina» deb o‘qiladi), дЕвушка, женИх, невЕста.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Это ___ семья.]] (bizning)",
+      "opts": [
+       "наша",
+       "наши",
+       "наше",
+       "наш"
+      ],
+      "a": "наша",
+      "why": "[[семья]] — она: [[наша семья]].",
+      "sayA": "Это наша семья."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ письмо?]] (sizning)",
+      "opts": [
+       "ваше",
+       "ваша",
+       "ваш",
+       "ваши"
+      ],
+      "a": "ваше",
+      "why": "[[письмо]] — оно: [[ваше письмо]].",
+      "sayA": "Это ваше письмо?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ это дочь?]] (kimning)",
+      "opts": [
+       "Чей",
+       "Чья",
+       "Чьё",
+       "Чьи"
+      ],
+      "a": "Чья",
+      "why": "[[дочь]] — она: [[чья]].",
+      "sayA": "Чья это дочь?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ это дети?]] (kimning)",
+      "opts": [
+       "Чья",
+       "Чьё",
+       "Чей",
+       "Чьи"
+      ],
+      "a": "Чьи",
+      "why": "Ko‘plik: [[чьи]].",
+      "sayA": "Чьи это дети?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это Анна, а это ___ муж.]] (uning)",
+      "opts": [
+       "их",
+       "её",
+       "наша",
+       "его"
+      ],
+      "a": "её",
+      "why": "Egasi — ayol: [[её муж]].",
+      "sayA": "Это Анна, а это её муж."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это Сардор и Лола. Вот ___ сын.]] (ularning)",
+      "opts": [
+       "их",
+       "её",
+       "ваши",
+       "его"
+      ],
+      "a": "их",
+      "why": "Egalari ikki kishi: [[их сын]].",
+      "sayA": "Это Сардор и Лола. Вот их сын."
+     },
+     {
+      "t": "gap",
+      "q": "[[Это ___ дети.]] (bizning)",
+      "a": "наши",
+      "why": "Ko‘plik: [[наши]].",
+      "sayA": "Это наши дети."
+     },
+     {
+      "t": "gap",
+      "q": "[[Это Иван, а это ___ жена.]] (uning)",
+      "a": "его",
+      "why": "Egasi — erkak: [[его жена]].",
+      "sayA": "Это Иван, а это его жена."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "женщина",
+      "pos": "",
+      "uz": "ayol",
+      "ex": "Кто эта женщина? — Bu ayol kim?",
+      "pic": "👩"
+     },
+     {
+      "w": "мужчина",
+      "pos": "",
+      "uz": "erkak",
+      "ex": "Этот мужчина — наш сосед. — Bu erkak — qo‘shnimiz",
+      "pic": "👨"
+     },
+     {
+      "w": "девушка",
+      "pos": "",
+      "uz": "qiz (yosh, katta)",
+      "ex": "Эта девушка — моя сестра. — Bu qiz — mening singlim",
+      "pic": "👱‍♀️"
+     },
+     {
+      "w": "парень",
+      "pos": "",
+      "uz": "yigit",
+      "ex": "Кто этот парень? — Bu yigit kim?",
+      "pic": "🧑"
+     },
+     {
+      "w": "жених",
+      "pos": "",
+      "uz": "kuyov (to‘ydagi)",
+      "ex": "Её жених — врач. — Uning bo‘lajak eri — shifokor",
+      "pic": "🤵"
+     },
+     {
+      "w": "невеста",
+      "pos": "",
+      "uz": "kelin",
+      "ex": "Это его невеста Нодира. — Bu uning qallig‘i (kelin) Nodira",
+      "pic": "👰"
+     },
+     {
+      "w": "зять",
+      "pos": "",
+      "uz": "kuyov, qizining eri",
+      "ex": "Это наш зять Алишер. — Bu bizning kuyovimiz Alisher",
+      "pic": "🧔"
+     },
+     {
+      "w": "свекровь",
+      "pos": "",
+      "uz": "qaynona (erining onasi)",
+      "ex": "Ольга — её свекровь. — Olga — uning qaynonasi",
+      "pic": "👵"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[женщина]] — ma’nosi?",
+      "opts": [
+       "qo‘shni (ayol)",
+       "ayol",
+       "siz (hurmat; ko‘pchilik)",
+       "tulki"
+      ],
+      "a": "ayol",
+      "why": "[[Кто эта женщина?]] — Bu ayol kim?.",
+      "say": "женщина"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свекровь]] — ma’nosi?",
+      "opts": [
+       "ota-ona",
+       "qaynona (erining onasi)",
+       "qaynota (xotinining otasi)",
+       "lug‘at (kitob)"
+      ],
+      "a": "qaynona (erining onasi)",
+      "why": "[[Ольга — её свекровь.]] — Olga — uning qaynonasi.",
+      "say": "свекровь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[девушка]] — ma’nosi?",
+      "opts": [
+       "qiz (yosh, katta)",
+       "ona (rasmiyroq)",
+       "sirk",
+       "niqob"
+      ],
+      "a": "qiz (yosh, katta)",
+      "why": "[[Эта девушка — моя сестра.]] — Bu qiz — mening singlim.",
+      "say": "девушка"
+     },
+     {
+      "t": "mcq",
+      "q": "«ayol» ruschada qaysi?",
+      "opts": [
+       "сон",
+       "женщина",
+       "супруги",
+       "близнецы"
+      ],
+      "a": "женщина",
+      "why": "[[Кто эта женщина?]] — Bu ayol kim?.",
+      "sayA": "женщина"
+     },
+     {
+      "t": "mcq",
+      "q": "«kelin» ruschada qaysi?",
+      "opts": [
+       "невеста",
+       "музей",
+       "гитара",
+       "трактор"
+      ],
+      "a": "невеста",
+      "why": "[[Это его невеста Нодира.]] — Bu uning qallig‘i (kelin) Nodira.",
+      "sayA": "невеста"
+     },
+     {
+      "t": "mcq",
+      "q": "[[парень]] — ma’nosi?",
+      "opts": [
+       "dunyo; tinchlik",
+       "tushunarli, ravshan",
+       "ayol",
+       "yigit"
+      ],
+      "a": "yigit",
+      "why": "[[Кто этот парень?]] — Bu yigit kim?.",
+      "say": "парень"
+     },
+     {
+      "t": "mcq",
+      "q": "[[зять]] — ma’nosi?",
+      "opts": [
+       "kuyov, qizining eri",
+       "iltimos; arzimaydi",
+       "gitara",
+       "o‘qituvchi"
+      ],
+      "a": "kuyov, qizining eri",
+      "why": "[[Это наш зять Алишер.]] — Bu bizning kuyovimiz Alisher.",
+      "say": "зять"
+     },
+     {
+      "t": "mcq",
+      "q": "«erkak» ruschada qaysi?",
+      "opts": [
+       "музей",
+       "словарь",
+       "жираф",
+       "мужчина"
+      ],
+      "a": "мужчина",
+      "why": "[[Этот мужчина — наш сосед.]] — Bu erkak — qo‘shnimiz.",
+      "sayA": "мужчина"
+     },
+     {
+      "t": "mcq",
+      "q": "[[невеста]] — ma’nosi?",
+      "opts": [
+       "shar",
+       "qiz (yosh, katta)",
+       "atom",
+       "kelin"
+      ],
+      "a": "kelin",
+      "why": "[[Это его невеста Нодира.]] — Bu uning qallig‘i (kelin) Nodira.",
+      "say": "невеста"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мужчина]] — ma’nosi?",
+      "opts": [
+       "uyqu, tush",
+       "qiz (yosh, katta)",
+       "erkak",
+       "nevara (qiz)"
+      ],
+      "a": "erkak",
+      "why": "[[Этот мужчина — наш сосед.]] — Bu erkak — qo‘shnimiz.",
+      "say": "мужчина"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kurs",
+       "emas",
+       "qaynona (erining onasi)",
+       "ona (rasmiyroq)"
+      ],
+      "a": "qaynona (erining onasi)",
+      "why": "[[свекровь]] — qaynona (erining onasi).",
+      "say": "свекровь"
+     },
+     {
+      "t": "mcq",
+      "q": "«yigit» ruschada qaysi?",
+      "opts": [
+       "дедушка",
+       "вы",
+       "парень",
+       "журнал"
+      ],
+      "a": "парень",
+      "why": "[[Кто этот парень?]] — Bu yigit kim?.",
+      "sayA": "парень"
+     },
+     {
+      "t": "mcq",
+      "q": "«kuyov, qizining eri» ruschada qaysi?",
+      "opts": [
+       "зять",
+       "невеста",
+       "девушка",
+       "родители"
+      ],
+      "a": "зять",
+      "why": "[[Это наш зять Алишер.]] — Bu bizning kuyovimiz Alisher.",
+      "sayA": "зять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жених]] — ma’nosi?",
+      "opts": [
+       "samolyot",
+       "qarg‘a",
+       "kuyov (to‘ydagi)",
+       "it"
+      ],
+      "a": "kuyov (to‘ydagi)",
+      "why": "[[Её жених — врач.]] — Uning bo‘lajak eri — shifokor.",
+      "say": "жених"
+     },
+     {
+      "t": "mcq",
+      "q": "«qiz (yosh, katta)» ruschada qaysi?",
+      "opts": [
+       "да",
+       "девушка",
+       "жираф",
+       "фамилия"
+      ],
+      "a": "девушка",
+      "why": "[[Эта девушка — моя сестра.]] — Bu qiz — mening singlim.",
+      "sayA": "девушка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "raqam belgisi",
+       "erkak",
+       "takt (musiqada)",
+       "yaxshi"
+      ],
+      "a": "erkak",
+      "why": "[[мужчина]] — erkak.",
+      "say": "мужчина"
+     },
+     {
+      "t": "mcq",
+      "q": "«kuyov (to‘ydagi)» ruschada qaysi?",
+      "opts": [
+       "жених",
+       "цифра",
+       "дочь",
+       "или"
+      ],
+      "a": "жених",
+      "why": "[[Её жених — врач.]] — Uning bo‘lajak eri — shifokor.",
+      "sayA": "жених"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qo‘shni (ayol)",
+       "ayol",
+       "gazeta",
+       "cho‘tka"
+      ],
+      "a": "ayol",
+      "why": "[[женщина]] — ayol.",
+      "say": "женщина"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaynona (erining onasi)» ruschada qaysi?",
+      "opts": [
+       "свекровь",
+       "нота",
+       "родители",
+       "или"
+      ],
+      "a": "свекровь",
+      "why": "[[Ольга — её свекровь.]] — Olga — uning qaynonasi.",
+      "sayA": "свекровь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qiz (yosh, katta)",
+       "qaynota (xotinining otasi)",
+       "familiya",
+       "tulki"
+      ],
+      "a": "qiz (yosh, katta)",
+      "why": "[[девушка]] — qiz (yosh, katta).",
+      "say": "девушка"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "— Здравствуйте! Чья это фотография?\n— Это наша фотография. Тут наша семья.\n— А кто эта женщина?\n— Это моя сестра Анна, а это её муж Иван.\n— А чьи это дети? Ваши?\n— Нет, это их дети. А это мой сын Максим и его невеста.\n— Как её зовут?\n— Её зовут Наташа. Она врач.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ivan kim?",
+      "opts": [
+       "Natashaning otasi",
+       "Maksimning akasi",
+       "Annaning eri",
+       "Annaning o‘g‘li"
+      ],
+      "a": "Annaning eri",
+      "why": "[[это её муж Иван]]",
+      "sayA": "это её муж Иван"
+     },
+     {
+      "t": "mcq",
+      "q": "Bolalar kimniki?",
+      "opts": [
+       "Anna va Ivanning",
+       "Maksimning",
+       "gapiruvchining",
+       "Natashaning"
+      ],
+      "a": "Anna va Ivanning",
+      "why": "[[Нет, это их дети.]]",
+      "sayA": "Нет, это их дети."
+     },
+     {
+      "t": "mcq",
+      "q": "Natasha kim?",
+      "opts": [
+       "Maksimning kelini",
+       "Maksimning qaynonasi",
+       "Ivanning opasi",
+       "Annaning qizi"
+      ],
+      "a": "Maksimning kelini",
+      "why": "[[А это мой сын Максим и его невеста.]]",
+      "sayA": "А это мой сын Максим и его невеста."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "To‘yda",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Кто это?\nB: Это жених Тимур, а это его невеста Мадина.\nA: А кто эта женщина?\nB: Это её мать, наша соседка.\nA: А этот парень — твой друг?\nB: Да, это наш друг Дмитрий. А это его девушка.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это жених Тимур, а это его невеста Мадина.",
+       "А кто эта женщина?",
+       "Да, это наш друг Дмитрий. А это его девушка.",
+       "Кто это?"
+      ],
+      "a": "Кто это?",
+      "why": "[[Кто это?]]",
+      "say": "Кто это?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это жених Тимур, а это его невеста Мадина.",
+       "Да, это наш друг Дмитрий. А это его девушка.",
+       "А этот парень — твой друг?",
+       "Это её мать, наша соседка."
+      ],
+      "a": "Это жених Тимур, а это его невеста Мадина.",
+      "why": "[[Это жених Тимур, а это его невеста Мадина.]]",
+      "say": "Это жених Тимур, а это его невеста Мадина."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А этот парень — твой друг?",
+       "Да, это наш друг Дмитрий. А это его девушка.",
+       "А кто эта женщина?",
+       "Это её мать, наша соседка."
+      ],
+      "a": "А кто эта женщина?",
+      "why": "[[А кто эта женщина?]]",
+      "say": "А кто эта женщина?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А этот парень — твой друг?",
+       "Да, это наш друг Дмитрий. А это его девушка.",
+       "Кто это?",
+       "Это её мать, наша соседка."
+      ],
+      "a": "Это её мать, наша соседка.",
+      "why": "[[Это её мать, наша соседка.]]",
+      "say": "Это её мать, наша соседка."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А этот парень — твой друг?",
+       "Это жених Тимур, а это его невеста Мадина.",
+       "Кто это?",
+       "Это её мать, наша соседка."
+      ],
+      "a": "А этот парень — твой друг?",
+      "why": "[[А этот парень — твой друг?]]",
+      "say": "А этот парень — твой друг?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, это наш друг Дмитрий. А это его девушка.",
+       "Это жених Тимур, а это его невеста Мадина.",
+       "Кто это?",
+       "А кто эта женщина?"
+      ],
+      "a": "Да, это наш друг Дмитрий. А это его девушка.",
+      "why": "[[Да, это наш друг Дмитрий. А это его девушка.]]",
+      "say": "Да, это наш друг Дмитрий. А это его девушка."
+     },
+     {
+      "t": "mcq",
+      "q": "Kelinning ismi nima?",
+      "opts": [
+       "Анна",
+       "Ольга",
+       "Лола",
+       "Мадина"
+      ],
+      "a": "Мадина",
+      "why": "[[его невеста Мадина]]",
+      "say": "Это жених Тимур, а это его невеста Мадина."
+     },
+     {
+      "t": "mcq",
+      "q": "Ayol kim?",
+      "opts": [
+       "opasi",
+       "kelinning onasi",
+       "xolasi",
+       "kuyovning onasi"
+      ],
+      "a": "kelinning onasi",
+      "why": "[[Это её мать, наша соседка.]]",
+      "say": "Это её мать, наша соседка."
+     },
+     {
+      "t": "mcq",
+      "q": "Dmitriy kim?",
+      "opts": [
+       "do‘st",
+       "kuyov",
+       "aka",
+       "qo‘shni"
+      ],
+      "a": "do‘st",
+      "why": "[[Да, это наш друг Дмитрий.]]",
+      "say": "Да, это наш друг Дмитрий. А это его девушка."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu bizning oilamiz. Bu kimning o‘g‘li? Bu Lola, bu esa uning eri. Bular ularning bolalari.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 12,
+    "min_words": 12,
+    "model": "Это наша семья. Чей это сын? Это Лола, а это её муж. Это их дети.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 21,
+  "title": "Takror: men va oilam",
+  "focus": "Haftada o‘rgangan rod, «mening», «kimning» qoidalarini mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Takror: men va oilam",
+    "min": 12,
+    "explain": "**1. Savollar:** [[Кто?]] — kim (odam, hayvon); [[Что?]] — nima (narsa).\n\n**2. Rod:**\n**он:** undosh, -й: [[брат]], [[чай]]\n**она:** -а, -я: [[сестра]], [[фамилия]]\n**оно:** -о, -е, -мя: [[лицо]], [[море]], [[имя]]\n**-ь:** [[гость]], [[учитель]], [[зять]], [[день]] — он; [[мать]], [[дочь]], [[жизнь]] — она\n**Erkak — doim он:** [[папа]], [[дядя]], [[дедушка]]\n\n**3. Egalik jadvali** (он / она / оно / они):\nmening: мой, моя, моё, мои\nsening: твой, твоя, твоё, твои\nbizning: наш, наша, наше, наши\nsizning: ваш, ваша, ваше, ваши\nkimning: чей, чья, чьё, чьи\nuning / ularning (o‘zgarmaydi): его, её, их\n\n**4. Alohida ko‘plik:** [[ребёнок]] — [[дети]], [[человек]] — [[люди]], [[друг]] — [[друзья]].\n\n[[Это моя тётя, а это её сын.]] — Bu xolam, bu esa uning o‘g‘li.\n[[Чьё это имя? — Моё.]] — Bu kimning ismi? — Meniki.\n[[Чьи это родители? — Его.]] — Bular kimning ota-onasi? — Uniki.\n[[Вот наша семья. Мы друзья!]] — Mana oilamiz. Biz do‘stmiz!\n\n⚠️ [[фамилия]] — familiya, oila esa [[семья]]. [[невеста]] — kelin, [[невестка]] — o‘g‘ilning xotini.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Это ___ имя.]] (mening)",
+      "opts": [
+       "моё",
+       "мой",
+       "моя",
+       "мои"
+      ],
+      "a": "моё",
+      "why": "[[имя]] — оно: [[моё имя]].",
+      "sayA": "Это моё имя."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ дядя.]] (sening)",
+      "opts": [
+       "твои",
+       "твой",
+       "твоё",
+       "твоя"
+      ],
+      "a": "твой",
+      "why": "Erkak kishi: [[твой дядя]].",
+      "sayA": "Это твой дядя."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ дочь.]] (bizning)",
+      "opts": [
+       "наше",
+       "наша",
+       "наш",
+       "наши"
+      ],
+      "a": "наша",
+      "why": "[[наша дочь]]",
+      "sayA": "Это наша дочь."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ это письмо?]] (kimning)",
+      "opts": [
+       "Чьё",
+       "Чьи",
+       "Чей",
+       "Чья"
+      ],
+      "a": "Чьё",
+      "why": "[[письмо]] — оно.",
+      "sayA": "Чьё это письмо?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вот учитель и его дети. ___ тут.]] (ular)",
+      "opts": [
+       "Он",
+       "Она",
+       "Они",
+       "Оно"
+      ],
+      "a": "Они",
+      "why": "Ko‘plik: [[они]].",
+      "sayA": "Вот учитель и его дети. Они тут."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi so‘z jenskiy rodda (она)?",
+      "opts": [
+       "учитель",
+       "гость",
+       "мать",
+       "зять"
+      ],
+      "a": "мать",
+      "why": "[[мать]] — она.",
+      "sayA": "мать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это Лола. А это ___ жених.]] (uning)",
+      "opts": [
+       "наша",
+       "его",
+       "её",
+       "их"
+      ],
+      "a": "её",
+      "why": "Egasi — ayol: [[её]].",
+      "sayA": "Это Лола. А это её жених."
+     },
+     {
+      "t": "gap",
+      "q": "[[Это ___ родители.]] (sizning)",
+      "a": "ваши",
+      "why": "[[ваши родители]]",
+      "sayA": "Это ваши родители."
+     },
+     {
+      "t": "gap",
+      "q": "[[___ это брат?]] (kimning)",
+      "a": "чей",
+      "why": "[[Чей это брат?]]",
+      "sayA": "чей это брат?"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "кошка",
+      "pos": "",
+      "uz": "mushuk",
+      "ex": "Это кошка, а не собака. — Bu mushuk, it emas",
+      "pic": "🐈"
+     },
+     {
+      "w": "фамилия",
+      "pos": "",
+      "uz": "familiya",
+      "ex": "Каримов — это фамилия. — Karimov — bu familiya",
+      "pic": "🪪"
+     },
+     {
+      "w": "мальчик",
+      "pos": "",
+      "uz": "o‘g‘il bola",
+      "ex": "Мальчик — мой брат. — O‘g‘il bola — mening ukam",
+      "pic": "👦"
+     },
+     {
+      "w": "женщина",
+      "pos": "",
+      "uz": "ayol",
+      "ex": "Кто эта женщина? — Bu ayol kim?",
+      "pic": "👩"
+     },
+     {
+      "w": "сосед",
+      "pos": "",
+      "uz": "qo‘shni (erkak)",
+      "ex": "Твой сосед — врач? — Sening qo‘shning shifokormi?",
+      "pic": "🏘️"
+     },
+     {
+      "w": "жених",
+      "pos": "",
+      "uz": "kuyov (to‘ydagi)",
+      "ex": "Её жених — врач. — Uning bo‘lajak eri — shifokor",
+      "pic": "🤵"
+     },
+     {
+      "w": "мать",
+      "pos": "",
+      "uz": "ona (rasmiyroq)",
+      "ex": "Это мать. Она врач. — Bu ona. U shifokor",
+      "pic": "👩‍👧"
+     },
+     {
+      "w": "дети",
+      "pos": "",
+      "uz": "bolalar",
+      "ex": "Твои дети тоже тут? — Bolalaring ham shu yerdami?",
+      "pic": "🧒"
+     },
+     {
+      "w": "тесть",
+      "pos": "",
+      "uz": "qaynota (xotinining otasi)",
+      "ex": "Это тесть. Он врач. — Bu qaynota. U shifokor",
+      "pic": "👴"
+     },
+     {
+      "w": "жизнь",
+      "pos": "",
+      "uz": "hayot",
+      "ex": "Семья — это жизнь. — Oila — bu hayot",
+      "pic": "🌱"
+     },
+     {
+      "w": "внучка",
+      "pos": "",
+      "uz": "nevara (qiz)",
+      "ex": "Моя внучка — студентка. — Mening nevaram — talaba qiz",
+      "pic": "👧"
+     },
+     {
+      "w": "свекровь",
+      "pos": "",
+      "uz": "qaynona (erining onasi)",
+      "ex": "Ольга — её свекровь. — Olga — uning qaynonasi",
+      "pic": "👵"
+     },
+     {
+      "w": "лицо",
+      "pos": "",
+      "uz": "yuz",
+      "ex": "Это лицо, а это рука. — Bu yuz, bu esa qo‘l",
+      "pic": "🙂"
+     },
+     {
+      "w": "письмо",
+      "pos": "",
+      "uz": "xat",
+      "ex": "Это письмо. Вот оно. — Bu xat. Mana u",
+      "pic": "✉️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«xat» ruschada qaysi?",
+      "opts": [
+       "письмо",
+       "жених",
+       "музей",
+       "как дела"
+      ],
+      "a": "письмо",
+      "why": "[[Это письмо. Вот оно.]] — Bu xat. Mana u.",
+      "sayA": "письмо"
+     },
+     {
+      "t": "mcq",
+      "q": "«familiya» ruschada qaysi?",
+      "opts": [
+       "сумка",
+       "кит",
+       "друзья",
+       "фамилия"
+      ],
+      "a": "фамилия",
+      "why": "[[Каримов — это фамилия.]] — Karimov — bu familiya.",
+      "sayA": "фамилия"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мать]] — ma’nosi?",
+      "opts": [
+       "surat, fotosurat",
+       "xayr (rasmiy)",
+       "odam, inson",
+       "ona (rasmiyroq)"
+      ],
+      "a": "ona (rasmiyroq)",
+      "why": "[[Это мать. Она врач.]] — Bu ona. U shifokor.",
+      "say": "мать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaynona (erining onasi)» ruschada qaysi?",
+      "opts": [
+       "человек",
+       "свекровь",
+       "щётка",
+       "нос"
+      ],
+      "a": "свекровь",
+      "why": "[[Ольга — её свекровь.]] — Olga — uning qaynonasi.",
+      "sayA": "свекровь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тесть]] — ma’nosi?",
+      "opts": [
+       "muallif",
+       "qaynota (xotinining otasi)",
+       "sumka",
+       "park"
+      ],
+      "a": "qaynota (xotinining otasi)",
+      "why": "[[Это тесть. Он врач.]] — Bu qaynota. U shifokor.",
+      "say": "тесть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[письмо]] — ma’nosi?",
+      "opts": [
+       "u yerda",
+       "fil",
+       "sirk",
+       "xat"
+      ],
+      "a": "xat",
+      "why": "[[Это письмо. Вот оно.]] — Bu xat. Mana u.",
+      "say": "письмо"
+     },
+     {
+      "t": "mcq",
+      "q": "«kuyov (to‘ydagi)» ruschada qaysi?",
+      "opts": [
+       "жених",
+       "слово",
+       "номер",
+       "курс"
+      ],
+      "a": "жених",
+      "why": "[[Её жених — врач.]] — Uning bo‘lajak eri — shifokor.",
+      "sayA": "жених"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hayot",
+       "yuz",
+       "sport",
+       "raqam belgisi"
+      ],
+      "a": "hayot",
+      "why": "[[жизнь]] — hayot.",
+      "say": "жизнь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qaynota (xotinining otasi)",
+       "rahmat",
+       "ayol",
+       "oila"
+      ],
+      "a": "qaynota (xotinining otasi)",
+      "why": "[[тесть]] — qaynota (xotinining otasi).",
+      "say": "тесть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лицо]] — ma’nosi?",
+      "opts": [
+       "harf",
+       "mashina, avtomobil",
+       "do‘st",
+       "yuz"
+      ],
+      "a": "yuz",
+      "why": "[[Это лицо, а это рука.]] — Bu yuz, bu esa qo‘l.",
+      "say": "лицо"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кошка]] — ma’nosi?",
+      "opts": [
+       "mushuk",
+       "hayot",
+       "ota (rasmiyroq)",
+       "nevara (qiz)"
+      ],
+      "a": "mushuk",
+      "why": "[[Это кошка, а не собака.]] — Bu mushuk, it emas.",
+      "say": "кошка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[женщина]] — ma’nosi?",
+      "opts": [
+       "ayol",
+       "kim",
+       "harf",
+       "surat, foto"
+      ],
+      "a": "ayol",
+      "why": "[[Кто эта женщина?]] — Bu ayol kim?.",
+      "say": "женщина"
+     },
+     {
+      "t": "mcq",
+      "q": "«yuz» ruschada qaysi?",
+      "opts": [
+       "супруги",
+       "лицо",
+       "столица",
+       "подруга"
+      ],
+      "a": "лицо",
+      "why": "[[Это лицо, а это рука.]] — Bu yuz, bu esa qo‘l.",
+      "sayA": "лицо"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свекровь]] — ma’nosi?",
+      "opts": [
+       "surat, fotosurat",
+       "pasport",
+       "xat",
+       "qaynona (erining onasi)"
+      ],
+      "a": "qaynona (erining onasi)",
+      "why": "[[Ольга — её свекровь.]] — Olga — uning qaynonasi.",
+      "say": "свекровь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мальчик]] — ma’nosi?",
+      "opts": [
+       "o‘qituvchi",
+       "nevara (qiz)",
+       "o‘g‘il bola",
+       "mashina, avtomobil"
+      ],
+      "a": "o‘g‘il bola",
+      "why": "[[Мальчик — мой брат.]] — O‘g‘il bola — mening ukam.",
+      "say": "мальчик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жизнь]] — ma’nosi?",
+      "opts": [
+       "qiz (farzand)",
+       "so‘z",
+       "salom, assalomu alaykum (rasmiy)",
+       "hayot"
+      ],
+      "a": "hayot",
+      "why": "[[Семья — это жизнь.]] — Oila — bu hayot.",
+      "say": "жизнь"
+     },
+     {
+      "t": "mcq",
+      "q": "«hayot» ruschada qaysi?",
+      "opts": [
+       "жизнь",
+       "тётя",
+       "паспорт",
+       "кит"
+      ],
+      "a": "жизнь",
+      "why": "[[Семья — это жизнь.]] — Oila — bu hayot.",
+      "sayA": "жизнь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "juda",
+       "qo‘shni (erkak)",
+       "mana",
+       "qiz (yosh, katta)"
+      ],
+      "a": "qo‘shni (erkak)",
+      "why": "[[сосед]] — qo‘shni (erkak).",
+      "say": "сосед"
+     },
+     {
+      "t": "mcq",
+      "q": "«nevara (qiz)» ruschada qaysi?",
+      "opts": [
+       "нос",
+       "тётя",
+       "кто",
+       "внучка"
+      ],
+      "a": "внучка",
+      "why": "[[Моя внучка — студентка.]] — Mening nevaram — talaba qiz.",
+      "sayA": "внучка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[фамилия]] — ma’nosi?",
+      "opts": [
+       "familiya",
+       "barg; varaq",
+       "salom, assalomu alaykum (rasmiy)",
+       "yigit"
+      ],
+      "a": "familiya",
+      "why": "[[Каримов — это фамилия.]] — Karimov — bu familiya.",
+      "say": "фамилия"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жених]] — ma’nosi?",
+      "opts": [
+       "kuyov (to‘ydagi)",
+       "salom (do‘stona)",
+       "rahmat",
+       "olov"
+      ],
+      "a": "kuyov (to‘ydagi)",
+      "why": "[[Её жених — врач.]] — Uning bo‘lajak eri — shifokor.",
+      "say": "жених"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaynota (xotinining otasi)» ruschada qaysi?",
+      "opts": [
+       "атом",
+       "тесть",
+       "флаг",
+       "невеста"
+      ],
+      "a": "тесть",
+      "why": "[[Это тесть. Он врач.]] — Bu qaynota. U shifokor.",
+      "sayA": "тесть"
+     },
+     {
+      "t": "mcq",
+      "q": "«ayol» ruschada qaysi?",
+      "opts": [
+       "вы",
+       "или",
+       "женщина",
+       "и"
+      ],
+      "a": "женщина",
+      "why": "[[Кто эта женщина?]] — Bu ayol kim?.",
+      "sayA": "женщина"
+     },
+     {
+      "t": "mcq",
+      "q": "«ona (rasmiyroq)» ruschada qaysi?",
+      "opts": [
+       "ящик",
+       "мать",
+       "лист",
+       "такт"
+      ],
+      "a": "мать",
+      "why": "[[Это мать. Она врач.]] — Bu ona. U shifokor.",
+      "sayA": "мать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[внучка]] — ma’nosi?",
+      "opts": [
+       "nevara (qiz)",
+       "bola, chaqaloq",
+       "aktyor",
+       "surat, fotosurat"
+      ],
+      "a": "nevara (qiz)",
+      "why": "[[Моя внучка — студентка.]] — Mening nevaram — talaba qiz.",
+      "say": "внучка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дети]] — ma’nosi?",
+      "opts": [
+       "telefon",
+       "bolalar",
+       "kassa",
+       "bayroq"
+      ],
+      "a": "bolalar",
+      "why": "[[Твои дети тоже тут?]] — Bolalaring ham shu yerdami?.",
+      "say": "дети"
+     },
+     {
+      "t": "mcq",
+      "q": "«bolalar» ruschada qaysi?",
+      "opts": [
+       "нота",
+       "дети",
+       "парень",
+       "щётка"
+      ],
+      "a": "дети",
+      "why": "[[Твои дети тоже тут?]] — Bolalaring ham shu yerdami?.",
+      "sayA": "дети"
+     },
+     {
+      "t": "mcq",
+      "q": "«mushuk» ruschada qaysi?",
+      "opts": [
+       "кошка",
+       "жираф",
+       "страница",
+       "сын"
+      ],
+      "a": "кошка",
+      "why": "[[Это кошка, а не собака.]] — Bu mushuk, it emas.",
+      "sayA": "кошка"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘shni (erkak)» ruschada qaysi?",
+      "opts": [
+       "сосед",
+       "подъезд",
+       "ты",
+       "ребёнок"
+      ],
+      "a": "сосед",
+      "why": "[[Твой сосед — врач?]] — Sening qo‘shning shifokormi?.",
+      "sayA": "сосед"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сосед]] — ma’nosi?",
+      "opts": [
+       "qiz (yosh, katta)",
+       "qo‘shni (erkak)",
+       "gazeta",
+       "lolaqizg‘aldoq"
+      ],
+      "a": "qo‘shni (erkak)",
+      "why": "[[Твой сосед — врач?]] — Sening qo‘shning shifokormi?.",
+      "say": "сосед"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘g‘il bola» ruschada qaysi?",
+      "opts": [
+       "лицо",
+       "что",
+       "мальчик",
+       "ворона"
+      ],
+      "a": "мальчик",
+      "why": "[[Мальчик — мой брат.]] — O‘g‘il bola — mening ukam.",
+      "sayA": "мальчик"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "biz",
+       "gazeta",
+       "kuyov (to‘ydagi)",
+       "takt (musiqada)"
+      ],
+      "a": "kuyov (to‘ydagi)",
+      "why": "[[жених]] — kuyov (to‘ydagi).",
+      "say": "жених"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Здравствуйте! Меня зовут Алишер. Моя фамилия — Каримов.\nВот моя семья. Это мои родители.\nМой отец — учитель, моя мать — врач.\nА это мой брат Тимур. Он студент. Его друг — Максим.\nЭто моя сестра Лола и её муж Сардор. Он наш зять.\nА вот их дети: мальчик и девочка. Они близнецы!\nКто эта женщина? Это моя бабушка. А дедушка тут, вот он.\nА чья это кошка? Наша! Её имя — Мурка.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Alisherning onasi kim?",
+      "opts": [
+       "talaba",
+       "o‘qituvchi",
+       "muhandis",
+       "shifokor"
+      ],
+      "a": "shifokor",
+      "why": "[[моя мать — врач]]",
+      "sayA": "моя мать — врач"
+     },
+     {
+      "t": "mcq",
+      "q": "Sardor kim?",
+      "opts": [
+       "Lolaning eri",
+       "Maksimning otasi",
+       "Alisherning akasi",
+       "Temurning do‘sti"
+      ],
+      "a": "Lolaning eri",
+      "why": "[[Это моя сестра Лола и её муж Сардор.]]",
+      "sayA": "Это моя сестра Лола и её муж Сардор."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim kim?",
+      "opts": [
+       "Temurning do‘sti",
+       "qo‘shni",
+       "Alisherning ukasi",
+       "Lolaning o‘g‘li"
+      ],
+      "a": "Temurning do‘sti",
+      "why": "[[Его друг — Максим.]]",
+      "sayA": "Его друг — Максим."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Oila rasmi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мадина, это твоя семья?\nB: Да, это мои родители и мой брат.\nA: А чей это ребёнок?\nB: Это его сын, мой племянник. Его имя — Алишер.\nA: А кто эта женщина? Твоя тётя?\nB: Нет, это не тётя. Это наша бабушка.\nA: Бабушка?! А кто этот мужчина?\nB: Это её муж, мой дедушка. Он врач.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это его сын, мой племянник. Его имя — Алишер.",
+       "Нет, это не тётя. Это наша бабушка.",
+       "А кто эта женщина? Твоя тётя?",
+       "Мадина, это твоя семья?"
+      ],
+      "a": "Мадина, это твоя семья?",
+      "why": "[[Мадина, это твоя семья?]]",
+      "say": "Мадина, это твоя семья?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, это мои родители и мой брат.",
+       "А кто эта женщина? Твоя тётя?",
+       "Нет, это не тётя. Это наша бабушка.",
+       "Мадина, это твоя семья?"
+      ],
+      "a": "Да, это мои родители и мой брат.",
+      "why": "[[Да, это мои родители и мой брат.]]",
+      "say": "Да, это мои родители и мой брат."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А чей это ребёнок?",
+       "Бабушка?! А кто этот мужчина?",
+       "Это её муж, мой дедушка. Он врач.",
+       "Это его сын, мой племянник. Его имя — Алишер."
+      ],
+      "a": "А чей это ребёнок?",
+      "why": "[[А чей это ребёнок?]]",
+      "say": "А чей это ребёнок?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А кто эта женщина? Твоя тётя?",
+       "Это его сын, мой племянник. Его имя — Алишер.",
+       "Да, это мои родители и мой брат.",
+       "А чей это ребёнок?"
+      ],
+      "a": "Это его сын, мой племянник. Его имя — Алишер.",
+      "why": "[[Это его сын, мой племянник. Его имя — Алишер.]]",
+      "say": "Это его сын, мой племянник. Его имя — Алишер."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это её муж, мой дедушка. Он врач.",
+       "Нет, это не тётя. Это наша бабушка.",
+       "А кто эта женщина? Твоя тётя?",
+       "А чей это ребёнок?"
+      ],
+      "a": "А кто эта женщина? Твоя тётя?",
+      "why": "[[А кто эта женщина? Твоя тётя?]]",
+      "say": "А кто эта женщина? Твоя тётя?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Бабушка?! А кто этот мужчина?",
+       "Нет, это не тётя. Это наша бабушка.",
+       "А кто эта женщина? Твоя тётя?",
+       "Это его сын, мой племянник. Его имя — Алишер."
+      ],
+      "a": "Нет, это не тётя. Это наша бабушка.",
+      "why": "[[Нет, это не тётя. Это наша бабушка.]]",
+      "say": "Нет, это не тётя. Это наша бабушка."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А чей это ребёнок?",
+       "Это его сын, мой племянник. Его имя — Алишер.",
+       "Мадина, это твоя семья?",
+       "Бабушка?! А кто этот мужчина?"
+      ],
+      "a": "Бабушка?! А кто этот мужчина?",
+      "why": "[[Бабушка?! А кто этот мужчина?]]",
+      "say": "Бабушка?! А кто этот мужчина?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Бабушка?! А кто этот мужчина?",
+       "А кто эта женщина? Твоя тётя?",
+       "Это её муж, мой дедушка. Он врач.",
+       "Да, это мои родители и мой брат."
+      ],
+      "a": "Это её муж, мой дедушка. Он врач.",
+      "why": "[[Это её муж, мой дедушка. Он врач.]]",
+      "say": "Это её муж, мой дедушка. Он врач."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisher kim?",
+      "opts": [
+       "jiyan",
+       "o‘g‘il",
+       "qo‘shni",
+       "aka"
+      ],
+      "a": "jiyan",
+      "why": "[[Это его сын, мой племянник.]]",
+      "say": "Это его сын, мой племянник. Его имя — Алишер."
+     },
+     {
+      "t": "mcq",
+      "q": "Ayol kim ekan?",
+      "opts": [
+       "buvi",
+       "opa",
+       "xola",
+       "ona"
+      ],
+      "a": "buvi",
+      "why": "[[Это наша бабушка.]]",
+      "say": "Нет, это не тётя. Это наша бабушка."
+     },
+     {
+      "t": "mcq",
+      "q": "Bobo kim?",
+      "opts": [
+       "o‘qituvchi",
+       "muhandis",
+       "shifokor",
+       "talaba"
+      ],
+      "a": "shifokor",
+      "why": "[[Это её муж, мой дедушка. Он врач.]]",
+      "say": "Это её муж, мой дедушка. Он врач."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Oilangizni tanishtiring: ota-ona, aka-uka, opa-singil, ularning kimligi (5–6 gap).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Меня зовут Лола. Это моя семья. Вот мои родители. Мой отец — инженер, моя мать — врач. Это мой брат Тимур. Он студент.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

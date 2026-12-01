@@ -1,0 +1,4755 @@
+[
+ {
+  "day": 127,
+  "title": "Нет урока, нет словаря",
+  "focus": "Nima yo‘qligini aytasiz: erkak va o‘rta roddagi otlarning roditelniy kelishigi.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Нет урока, нет словаря",
+    "min": 12,
+    "explain": "**Roditelniy kelishik** (kimning? nimaning? kim yo‘q? nima yo‘q?) — savoli [[кого?]] [[чего?]]\n[[нет]] «yo‘q» so‘zidan keyin ot doim shu kelishikda turadi.\n\n**Erkak rod:**\nundosh → **-а**: [[урок]] — [[нет урока]], [[звонок]] — [[нет звонка]]\n**-ь**, **-й** → **-я**: [[словарь]] — [[нет словаря]], [[музей]] — [[нет музея]]\n\n**O‘rta rod:**\n**-о** → **-а**: [[окно]] — [[нет окна]]\n**-е** → **-я**: [[упражнение]] — [[нет упражнения]]. Lekin ц, ж, ш, щ, ч dan keyin **-а**: [[полотенце]] — [[нет полотенца]]\n\n**Taqqoslang:**\n[[Здесь есть словарь.]] — Bu yerda lug‘at bor.\n[[Здесь нет словаря.]] — Bu yerda lug‘at yo‘q.\n[[В классе нет мела.]] — Sinfda bo‘r yo‘q.\n[[Сегодня нет звонка.]] — Bugun qo‘ng‘iroq yo‘q.\n[[Учителя нет в школе.]] — O‘qituvchi maktabda yo‘q.\n[[У меня нет расписания.]] — Menda dars jadvali yo‘q.\n\nO‘zbekchada «yo‘q» oldida ot o‘zgarmaydi (lug‘at yo‘q), ruschada esa qo‘shimcha oladi.\n**Qochuvchi unli:** zvonOk — zvonkA: [[звонок]], [[звонка]]; [[день]] — [[нет дня]].\n⚠️ **Aldamchi so‘zlar:** [[предмет]] — ham «buyum», ham «o‘quv fani». [[перемена]] — «tanaffus» va «o‘zgarish». [[доска]] — doska, lekin oddiy «taxta» ham.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Сегодня нет урок___.]]",
+      "opts": [
+       "е",
+       "у",
+       "ом",
+       "а"
+      ],
+      "a": "а",
+      "why": "Erkak rod, undosh → **-а**: [[Сегодня нет урока.]]",
+      "sayA": "Сегодня нет урока."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В классе нет словар___.]]",
+      "opts": [
+       "е",
+       "я",
+       "ю",
+       "ь"
+      ],
+      "a": "я",
+      "why": "**-ь** → **-я**: [[В классе нет словаря.]]",
+      "sayA": "В классе нет словаря."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Здесь нет окн___.]]",
+      "opts": [
+       "о",
+       "у",
+       "а",
+       "е"
+      ],
+      "a": "а",
+      "why": "O‘rta rod, **-о** → **-а**: [[Здесь нет окна.]]",
+      "sayA": "Здесь нет окна."
+     },
+     {
+      "t": "mcq",
+      "q": "«Qo‘ng‘iroq yo‘q»:",
+      "opts": [
+       "Нет звонок.",
+       "Нет звонком.",
+       "Нет звонка.",
+       "Нет звонку."
+      ],
+      "a": "Нет звонка.",
+      "why": "О unlisi tushib qoladi: [[Нет звонка.]]",
+      "sayA": "Нет звонка."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Учителя нет в классе.]] — ma’nosi?",
+      "opts": [
+       "Sinf o‘qituvchisiz emas.",
+       "O‘qituvchining sinfi bor.",
+       "O‘qituvchi sinfda.",
+       "O‘qituvchi sinfda yo‘q."
+      ],
+      "a": "O‘qituvchi sinfda yo‘q.",
+      "why": "[[нет]] + roditelniy — kimdir yo‘q.",
+      "say": "Учителя нет в классе."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap xato?",
+      "opts": [
+       "У него дневник.",
+       "У него есть дневник.",
+       "У него нет дневника.",
+       "У него нет дневник."
+      ],
+      "a": "У него нет дневник.",
+      "why": "[[нет]] dan keyin roditelniy: [[У него нет дневника.]]",
+      "sayA": "нет"
+     },
+     {
+      "t": "gap",
+      "q": "«Menda dars jadvali yo‘q»: У меня нет ___.",
+      "a": "расписания",
+      "why": "**-ие** → **-ия**: [[У меня нет расписания.]]",
+      "sayA": "У меня нет расписания."
+     },
+     {
+      "t": "gap",
+      "q": "«Sinfda bo‘r yo‘q»: В классе нет ___.",
+      "a": "мела",
+      "why": "Undosh → **-а**: [[В классе нет мела.]]",
+      "sayA": "В классе нет мела."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "доска",
+      "pos": "",
+      "uz": "doska, taxta",
+      "ex": "Он пишет на доске. — U doskaga yozyapti",
+      "pic": "🧑‍🏫"
+     },
+     {
+      "w": "мел",
+      "pos": "",
+      "uz": "bo‘r",
+      "ex": "Белый мел лежит на столе. — Oq bo‘r stolda yotibdi",
+      "pic": "🖍️"
+     },
+     {
+      "w": "губка",
+      "pos": "",
+      "uz": "gubka (doska uchun)",
+      "ex": "У доски нет губки. — Doska yonida gubka yo‘q",
+      "pic": "🧽"
+     },
+     {
+      "w": "парта",
+      "pos": "",
+      "uz": "parta",
+      "ex": "Моя парта стоит у окна. — Mening partam deraza yonida turibdi",
+      "pic": "🪑"
+     },
+     {
+      "w": "учительская",
+      "pos": "",
+      "uz": "o‘qituvchilar xonasi",
+      "ex": "Учительская — в конце коридора. — O‘qituvchilar xonasi yo‘lak oxirida",
+      "pic": "🚪"
+     },
+     {
+      "w": "предмет",
+      "pos": "",
+      "uz": "fan (o‘quv fani)",
+      "ex": "Мой любимый предмет — история. — Mening sevimli fanim — tarix",
+      "pic": "📚"
+     },
+     {
+      "w": "перемена",
+      "pos": "",
+      "uz": "tanaffus",
+      "ex": "Сейчас большая перемена. — Hozir katta tanaffus",
+      "pic": "🏃"
+     },
+     {
+      "w": "фломастер",
+      "pos": "",
+      "uz": "flomaster",
+      "ex": "Дай мне синий фломастер. — Menga ko‘k flomaster ber",
+      "pic": "🖍️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[парта]] — ma’nosi?",
+      "opts": [
+       "kamar",
+       "yaxshi",
+       "parta",
+       "latta"
+      ],
+      "a": "parta",
+      "why": "[[Моя парта стоит у окна.]] — Mening partam deraza yonida turibdi.",
+      "say": "парта"
+     },
+     {
+      "t": "mcq",
+      "q": "[[перемена]] — ma’nosi?",
+      "opts": [
+       "yo‘tal",
+       "ko‘rpa",
+       "tanaffus",
+       "qoshiq"
+      ],
+      "a": "tanaffus",
+      "why": "[[Сейчас большая перемена.]] — Hozir katta tanaffus.",
+      "say": "перемена"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘qituvchilar xonasi» ruschada qaysi?",
+      "opts": [
+       "учительская",
+       "везти",
+       "утро",
+       "синий"
+      ],
+      "a": "учительская",
+      "why": "[[Учительская — в конце коридора.]] — O‘qituvchilar xonasi yo‘lak oxirida.",
+      "sayA": "учительская"
+     },
+     {
+      "t": "mcq",
+      "q": "[[учительская]] — ma’nosi?",
+      "opts": [
+       "ukol",
+       "o‘ynamoq",
+       "oyoq",
+       "o‘qituvchilar xonasi"
+      ],
+      "a": "o‘qituvchilar xonasi",
+      "why": "[[Учительская — в конце коридора.]] — O‘qituvchilar xonasi yo‘lak oxirida.",
+      "say": "учительская"
+     },
+     {
+      "t": "mcq",
+      "q": "«parta» ruschada qaysi?",
+      "opts": [
+       "игрушка",
+       "парта",
+       "число",
+       "выходной"
+      ],
+      "a": "парта",
+      "why": "[[Моя парта стоит у окна.]] — Mening partam deraza yonida turibdi.",
+      "sayA": "парта"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bolg‘a",
+       "uyqu, tush",
+       "e’lon",
+       "parta"
+      ],
+      "a": "parta",
+      "why": "[[парта]] — parta.",
+      "say": "парта"
+     },
+     {
+      "t": "mcq",
+      "q": "[[предмет]] — ma’nosi?",
+      "opts": [
+       "fan (o‘quv fani)",
+       "yordam bermoq",
+       "kechki ovqat yemoq",
+       "salom, assalomu alaykum (rasmiy)"
+      ],
+      "a": "fan (o‘quv fani)",
+      "why": "[[Мой любимый предмет — история.]] — Mening sevimli fanim — tarix.",
+      "say": "предмет"
+     },
+     {
+      "t": "mcq",
+      "q": "«tanaffus» ruschada qaysi?",
+      "opts": [
+       "карандаш",
+       "перемена",
+       "фломастер",
+       "электричка"
+      ],
+      "a": "перемена",
+      "why": "[[Сейчас большая перемена.]] — Hozir katta tanaffus.",
+      "sayA": "перемена"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tanaffus",
+       "tish shifokori",
+       "manzil",
+       "kamdan kam"
+      ],
+      "a": "tanaffus",
+      "why": "[[перемена]] — tanaffus.",
+      "say": "перемена"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "osmon",
+       "kompyuter",
+       "o‘qituvchilar xonasi",
+       "yotoqxona"
+      ],
+      "a": "o‘qituvchilar xonasi",
+      "why": "[[учительская]] — o‘qituvchilar xonasi.",
+      "say": "учительская"
+     },
+     {
+      "t": "mcq",
+      "q": "[[фломастер]] — ma’nosi?",
+      "opts": [
+       "dushanba",
+       "kalit",
+       "mevalar",
+       "flomaster"
+      ],
+      "a": "flomaster",
+      "why": "[[Дай мне синий фломастер.]] — Menga ko‘k flomaster ber.",
+      "say": "фломастер"
+     },
+     {
+      "t": "mcq",
+      "q": "«bo‘r» ruschada qaysi?",
+      "opts": [
+       "картина",
+       "расписание",
+       "мел",
+       "обувь"
+      ],
+      "a": "мел",
+      "why": "[[Белый мел лежит на столе.]] — Oq bo‘r stolda yotibdi.",
+      "sayA": "мел"
+     },
+     {
+      "t": "mcq",
+      "q": "«doska, taxta» ruschada qaysi?",
+      "opts": [
+       "доска",
+       "шапка",
+       "минута",
+       "вовремя"
+      ],
+      "a": "доска",
+      "why": "[[Он пишет на доске.]] — U doskaga yozyapti.",
+      "sayA": "доска"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мел]] — ma’nosi?",
+      "opts": [
+       "bo‘r",
+       "tarjimon",
+       "arzon (arzonga)",
+       "kalendar, taqvim"
+      ],
+      "a": "bo‘r",
+      "why": "[[Белый мел лежит на столе.]] — Oq bo‘r stolda yotibdi.",
+      "say": "мел"
+     },
+     {
+      "t": "mcq",
+      "q": "«fan (o‘quv fani)» ruschada qaysi?",
+      "opts": [
+       "ноль",
+       "предмет",
+       "год",
+       "голова"
+      ],
+      "a": "предмет",
+      "why": "[[Мой любимый предмет — история.]] — Mening sevimli fanim — tarix.",
+      "sayA": "предмет"
+     },
+     {
+      "t": "mcq",
+      "q": "«gubka (doska uchun)» ruschada qaysi?",
+      "opts": [
+       "как",
+       "дорога",
+       "губка",
+       "назад"
+      ],
+      "a": "губка",
+      "why": "[[У доски нет губки.]] — Doska yonida gubka yo‘q.",
+      "sayA": "губка"
+     },
+     {
+      "t": "mcq",
+      "q": "«flomaster» ruschada qaysi?",
+      "opts": [
+       "стакан",
+       "цифра",
+       "фломастер",
+       "костюм"
+      ],
+      "a": "фломастер",
+      "why": "[[Дай мне синий фломастер.]] — Menga ko‘k flomaster ber.",
+      "sayA": "фломастер"
+     },
+     {
+      "t": "mcq",
+      "q": "[[губка]] — ma’nosi?",
+      "opts": [
+       "quchoqlamoq",
+       "gubka (doska uchun)",
+       "o‘ramoq, qadoqlamoq",
+       "ko‘zboyamachi, fokuschi"
+      ],
+      "a": "gubka (doska uchun)",
+      "why": "[[У доски нет губки.]] — Doska yonida gubka yo‘q.",
+      "say": "губка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[доска]] — ma’nosi?",
+      "opts": [
+       "mototsikl",
+       "doska, taxta",
+       "mehribon, rahmdil",
+       "sabr"
+      ],
+      "a": "doska, taxta",
+      "why": "[[Он пишет на доске.]] — U doskaga yozyapti.",
+      "say": "доска"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qizil",
+       "tanaffus",
+       "flomaster",
+       "men"
+      ],
+      "a": "flomaster",
+      "why": "[[фломастер]] — flomaster.",
+      "say": "фломастер"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сегодня понедельник. Тимур сидит в классе и ждёт.\nУже девять часов, но учителя нет.\nНет и звонка. Очень странно!\nТимур смотрит на доску: мела там тоже нет.\nОн открыл дневник и увидел расписание: математика, история, музыка.\n«Где Алишер? Где Мадина?» — думает он.\nВдруг дверь открыла старая учительница.\n— Тимур, что ты здесь делаешь? Сегодня нет урока.\n— Почему? Сегодня понедельник!\n— Да, но сегодня первое мая. Иди домой!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Tongda Timur kimni kutyapti?",
+      "opts": [
+       "Alisherni",
+       "o‘qituvchini",
+       "onasini",
+       "shifokorni"
+      ],
+      "a": "o‘qituvchini",
+      "why": "[[учителя нет]]",
+      "sayA": "учителя нет"
+     },
+     {
+      "t": "mcq",
+      "q": "Doskada nima yo‘q?",
+      "opts": [
+       "lug‘at",
+       "kundalik",
+       "jadval",
+       "bo‘r"
+      ],
+      "a": "bo‘r",
+      "why": "[[мела там тоже нет]]",
+      "sayA": "мела там тоже нет"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega dars yo‘q?",
+      "opts": [
+       "1-may bo‘lgani uchun",
+       "o‘qituvchi kasal",
+       "hali erta",
+       "yakshanba bo‘lgani uchun"
+      ],
+      "a": "1-may bo‘lgani uchun",
+      "why": "[[сегодня первое мая]]",
+      "sayA": "сегодня первое мая"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Bo‘r qayerda?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мадина, у тебя есть словарь?\nB: Нет, словаря нет. Он дома на столе.\nA: А дневник у тебя есть?\nB: Да, вот мой дневник.\nA: Какой у нас сейчас предмет?\nB: История. Но учителя ещё нет.\nA: И мела нет! Иди, пожалуйста, в учительскую.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мадина, у тебя есть словарь?",
+       "Нет, словаря нет. Он дома на столе.",
+       "Какой у нас сейчас предмет?",
+       "Да, вот мой дневник."
+      ],
+      "a": "Мадина, у тебя есть словарь?",
+      "why": "[[Мадина, у тебя есть словарь?]]",
+      "say": "Мадина, у тебя есть словарь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Какой у нас сейчас предмет?",
+       "Да, вот мой дневник.",
+       "Нет, словаря нет. Он дома на столе.",
+       "Мадина, у тебя есть словарь?"
+      ],
+      "a": "Нет, словаря нет. Он дома на столе.",
+      "why": "[[Нет, словаря нет. Он дома на столе.]]",
+      "say": "Нет, словаря нет. Он дома на столе."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мадина, у тебя есть словарь?",
+       "Какой у нас сейчас предмет?",
+       "А дневник у тебя есть?",
+       "Да, вот мой дневник."
+      ],
+      "a": "А дневник у тебя есть?",
+      "why": "[[А дневник у тебя есть?]]",
+      "say": "А дневник у тебя есть?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Какой у нас сейчас предмет?",
+       "Да, вот мой дневник.",
+       "Мадина, у тебя есть словарь?",
+       "История. Но учителя ещё нет."
+      ],
+      "a": "Да, вот мой дневник.",
+      "why": "[[Да, вот мой дневник.]]",
+      "say": "Да, вот мой дневник."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И мела нет! Иди, пожалуйста, в учительскую.",
+       "А дневник у тебя есть?",
+       "Мадина, у тебя есть словарь?",
+       "Какой у нас сейчас предмет?"
+      ],
+      "a": "Какой у нас сейчас предмет?",
+      "why": "[[Какой у нас сейчас предмет?]]",
+      "say": "Какой у нас сейчас предмет?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мадина, у тебя есть словарь?",
+       "А дневник у тебя есть?",
+       "История. Но учителя ещё нет.",
+       "Да, вот мой дневник."
+      ],
+      "a": "История. Но учителя ещё нет.",
+      "why": "[[История. Но учителя ещё нет.]]",
+      "say": "История. Но учителя ещё нет."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А дневник у тебя есть?",
+       "Мадина, у тебя есть словарь?",
+       "И мела нет! Иди, пожалуйста, в учительскую.",
+       "Какой у нас сейчас предмет?"
+      ],
+      "a": "И мела нет! Иди, пожалуйста, в учительскую.",
+      "why": "[[И мела нет! Иди, пожалуйста, в учительскую.]]",
+      "say": "И мела нет! Иди, пожалуйста, в учительскую."
+     },
+     {
+      "t": "mcq",
+      "q": "Madinaning lug‘ati qayerda?",
+      "opts": [
+       "sinfda",
+       "kutubxonada",
+       "sumkada",
+       "uyda, stolda"
+      ],
+      "a": "uyda, stolda",
+      "why": "[[Он дома на столе.]]",
+      "say": "Нет, словаря нет. Он дома на столе."
+     },
+     {
+      "t": "mcq",
+      "q": "Hozir qaysi fan?",
+      "opts": [
+       "musiqa",
+       "rus tili",
+       "matematika",
+       "tarix"
+      ],
+      "a": "tarix",
+      "why": "[[История.]]",
+      "say": "История. Но учителя ещё нет."
+     },
+     {
+      "t": "mcq",
+      "q": "Yana nima yo‘q?",
+      "opts": [
+       "stol",
+       "bo‘r",
+       "doska",
+       "jadval"
+      ],
+      "a": "bo‘r",
+      "why": "[[И мела нет!]]",
+      "say": "И мела нет! Иди, пожалуйста, в учительскую."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Sinfingizda nima bor va nima yo‘qligini yozing (4–5 gap).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 18,
+    "min_words": 18,
+    "model": "В нашем классе есть доска, стол и шкаф. Мела сегодня нет. Расписание висит на стене. Словаря у меня нет, он дома. Учителя тоже ещё нет.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 128,
+  "title": "Нет ручки, нет тетради",
+  "focus": "Ayol roddagi otlarni roditelniyga qo‘yib, nima bo‘lmagani va bo‘lmasligini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Нет ручки, нет тетради",
+    "min": 12,
+    "explain": "**Ayol rod, roditelniy kelishik:**\n**-а** → **-ы**: [[школа]] — [[нет школы]], [[страница]] — [[нет страницы]]\n**-я** → **-и**: [[неделя]] — [[нет недели]]\n**-ь** → **-и**: [[тетрадь]] — [[нет тетради]]\n**-ия** → **-ии**: [[линия]] — [[нет линии]]\n\n**Imlo qoidasi:** г, к, х, ж, ч, ш, щ dan keyin **ы** emas, **и** yoziladi:\n[[ручка]] — [[нет ручки]], [[книга]] — [[нет книги]], [[линейка]] — [[нет линейки]]\n\n**Uch zamonda:**\nhozir: [[У меня нет ручки.]] — Menda ruchka yo‘q.\no‘tgan: [[У меня не было ручки.]] — Menda ruchka yo‘q edi.\nkelasi: [[Завтра не будет контрольной работы.]] — Ertaga nazorat ishi bo‘lmaydi.\n\n[[не было]] va [[не будет]] rodga qarab o‘zgarmaydi:\n[[Не было урока.]] [[Не было оценки.]] [[Не было окна.]] — hammasida [[не было]].\n[[Вчера Анны не было в школе.]] — Kecha Anna maktabda yo‘q edi.\n[[Завтра музыки не будет.]] — Ertaga musiqa bo‘lmaydi.\n\nUrg‘u: [[не было]] da urg‘u **не** ga tushadi: nE bylo; [[не будет]] esa: ne bUdet.\n⚠️ **Aldamchi so‘z:** [[оценка]] — maktabdagi «baho» (narx emas: «narx» — [[цена]]).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[У меня нет ручк___.]]",
+      "opts": [
+       "у",
+       "ы",
+       "а",
+       "и"
+      ],
+      "a": "и",
+      "why": "К dan keyin **и**: [[У меня нет ручки.]]",
+      "sayA": "У меня нет ручки."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В портфеле нет тетрад___.]]",
+      "opts": [
+       "и",
+       "ью",
+       "ы",
+       "я"
+      ],
+      "a": "и",
+      "why": "**-ь** → **-и**: [[В портфеле нет тетради.]]",
+      "sayA": "В портфеле нет тетради."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В нашем селе нет школ___.]]",
+      "opts": [
+       "а",
+       "и",
+       "у",
+       "ы"
+      ],
+      "a": "ы",
+      "why": "**-а** → **-ы**: [[В нашем селе нет школы.]]",
+      "sayA": "В нашем селе нет школы."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вчера у Анны не ___ линейки.]]",
+      "opts": [
+       "были",
+       "было",
+       "был",
+       "была"
+      ],
+      "a": "было",
+      "why": "[[не было]] o‘zgarmaydi: [[Вчера у Анны не было линейки.]]",
+      "sayA": "Вчера у Анны не было линейки."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ertaga dars bo‘lmaydi»:",
+      "opts": [
+       "Завтра не будет урок.",
+       "Завтра не было урока.",
+       "Завтра нет будет урока.",
+       "Завтра не будет урока."
+      ],
+      "a": "Завтра не будет урока.",
+      "why": "[[не будет]] + roditelniy: [[Завтра не будет урока.]]",
+      "sayA": "не будет"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вчера Лолы не было в школе.]] — ma’nosi?",
+      "opts": [
+       "Kecha Lola maktabga bordi.",
+       "Kecha Lola maktabda yo‘q edi.",
+       "Lola hozir maktabda yo‘q.",
+       "Ertaga Lola maktabda bo‘lmaydi."
+      ],
+      "a": "Kecha Lola maktabda yo‘q edi.",
+      "why": "[[не было]] — o‘tgan zamon.",
+      "say": "Вчера Лолы не было в школе."
+     },
+     {
+      "t": "gap",
+      "q": "«Menda chizg‘ich yo‘q»: У меня нет ___.",
+      "a": "линейки",
+      "why": "К dan keyin **и**: [[У меня нет линейки.]]",
+      "sayA": "У меня нет линейки."
+     },
+     {
+      "t": "gap",
+      "q": "«Bu sahifada xato yo‘q»: На этой странице нет ___.",
+      "a": "ошибки|ошибок",
+      "why": "К dan keyin **и**: [[На этой странице нет ошибки.]]",
+      "sayA": "На этой странице нет ошибки."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "пенал",
+      "pos": "",
+      "uz": "penal, qalamdon",
+      "ex": "В пенале нет ластика. — Penalda o‘chirg‘ich yo‘q",
+      "pic": "🖊️"
+     },
+     {
+      "w": "ластик",
+      "pos": "",
+      "uz": "o‘chirg‘ich",
+      "ex": "Дай мне, пожалуйста, ластик. — Menga o‘chirg‘ich ber, iltimos",
+      "pic": "🧽"
+     },
+     {
+      "w": "точилка",
+      "pos": "",
+      "uz": "qalamtarosh",
+      "ex": "Точилка лежит на парте. — Qalamtarosh partada yotibdi",
+      "pic": "✏️"
+     },
+     {
+      "w": "закладка",
+      "pos": "",
+      "uz": "xatcho‘p",
+      "ex": "В книге нет закладки. — Kitobda xatcho‘p yo‘q",
+      "pic": "🔖"
+     },
+     {
+      "w": "обложка",
+      "pos": "",
+      "uz": "muqova",
+      "ex": "У тетради красивая обложка. — Daftarning muqovasi chiroyli",
+      "pic": "📔"
+     },
+     {
+      "w": "оценка",
+      "pos": "",
+      "uz": "baho",
+      "ex": "Какая у тебя оценка? — Sening bahong qanday?",
+      "pic": "💯"
+     },
+     {
+      "w": "ошибка",
+      "pos": "",
+      "uz": "xato",
+      "ex": "В слове есть ошибка. — So‘zda xato bor",
+      "pic": "❌"
+     },
+     {
+      "w": "скрепка",
+      "pos": "",
+      "uz": "qog‘oz qisqichi (skrepka)",
+      "ex": "На столе нет скрепки. — Stolda skrepka yo‘q",
+      "pic": "📎"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[оценка]] — ma’nosi?",
+      "opts": [
+       "o‘tgan kuni",
+       "albom",
+       "baho",
+       "qimmat; aziz"
+      ],
+      "a": "baho",
+      "why": "[[Какая у тебя оценка?]] — Sening bahong qanday?.",
+      "say": "оценка"
+     },
+     {
+      "t": "mcq",
+      "q": "«qog‘oz qisqichi (skrepka)» ruschada qaysi?",
+      "opts": [
+       "скрепка",
+       "четыре",
+       "приглашать",
+       "понятно"
+      ],
+      "a": "скрепка",
+      "why": "[[На столе нет скрепки.]] — Stolda skrepka yo‘q.",
+      "sayA": "скрепка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пенал]] — ma’nosi?",
+      "opts": [
+       "tarvuz",
+       "devor, panjara",
+       "ochmoq",
+       "penal, qalamdon"
+      ],
+      "a": "penal, qalamdon",
+      "why": "[[В пенале нет ластика.]] — Penalda o‘chirg‘ich yo‘q.",
+      "say": "пенал"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘chirg‘ich",
+       "savat",
+       "xushmuomalalik bilan",
+       "bo‘yamoq"
+      ],
+      "a": "o‘chirg‘ich",
+      "why": "[[ластик]] — o‘chirg‘ich.",
+      "say": "ластик"
+     },
+     {
+      "t": "mcq",
+      "q": "«xato» ruschada qaysi?",
+      "opts": [
+       "озеро",
+       "ошибка",
+       "ворона",
+       "опаздывать"
+      ],
+      "a": "ошибка",
+      "why": "[[В слове есть ошибка.]] — So‘zda xato bor.",
+      "sayA": "ошибка"
+     },
+     {
+      "t": "mcq",
+      "q": "«penal, qalamdon» ruschada qaysi?",
+      "opts": [
+       "ждать",
+       "готовить",
+       "чистить",
+       "пенал"
+      ],
+      "a": "пенал",
+      "why": "[[В пенале нет ластика.]] — Penalda o‘chirg‘ich yo‘q.",
+      "sayA": "пенал"
+     },
+     {
+      "t": "mcq",
+      "q": "[[точилка]] — ma’nosi?",
+      "opts": [
+       "o‘yinchoq",
+       "penal, qalamdon",
+       "qalamtarosh",
+       "sport"
+      ],
+      "a": "qalamtarosh",
+      "why": "[[Точилка лежит на парте.]] — Qalamtarosh partada yotibdi.",
+      "say": "точилка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[скрепка]] — ma’nosi?",
+      "opts": [
+       "qirg‘oq",
+       "sovun",
+       "viza",
+       "qog‘oz qisqichi (skrepka)"
+      ],
+      "a": "qog‘oz qisqichi (skrepka)",
+      "why": "[[На столе нет скрепки.]] — Stolda skrepka yo‘q.",
+      "say": "скрепка"
+     },
+     {
+      "t": "mcq",
+      "q": "«xatcho‘p» ruschada qaysi?",
+      "opts": [
+       "экскурсовод",
+       "кошка",
+       "закладка",
+       "танцевать"
+      ],
+      "a": "закладка",
+      "why": "[[В книге нет закладки.]] — Kitobda xatcho‘p yo‘q.",
+      "sayA": "закладка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ошибка]] — ma’nosi?",
+      "opts": [
+       "nevara (o‘g‘il)",
+       "tuxum",
+       "indinga",
+       "xato"
+      ],
+      "a": "xato",
+      "why": "[[В слове есть ошибка.]] — So‘zda xato bor.",
+      "say": "ошибка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tanimoq, tanib qolmoq",
+       "ancha oldin, anchadan beri",
+       "hamkasb",
+       "qog‘oz qisqichi (skrepka)"
+      ],
+      "a": "qog‘oz qisqichi (skrepka)",
+      "why": "[[скрепка]] — qog‘oz qisqichi (skrepka).",
+      "say": "скрепка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "baho",
+       "o‘rmon",
+       "sayr qilmoq",
+       "yozmoq"
+      ],
+      "a": "baho",
+      "why": "[[оценка]] — baho.",
+      "say": "оценка"
+     },
+     {
+      "t": "mcq",
+      "q": "«baho» ruschada qaysi?",
+      "opts": [
+       "оценка",
+       "сосна",
+       "фрукты",
+       "бинт"
+      ],
+      "a": "оценка",
+      "why": "[[Какая у тебя оценка?]] — Sening bahong qanday?.",
+      "sayA": "оценка"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘chirg‘ich» ruschada qaysi?",
+      "opts": [
+       "ходить",
+       "киоск",
+       "ластик",
+       "ужин"
+      ],
+      "a": "ластик",
+      "why": "[[Дай мне, пожалуйста, ластик.]] — Menga o‘chirg‘ich ber, iltimos.",
+      "sayA": "ластик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обложка]] — ma’nosi?",
+      "opts": [
+       "ekskursiya",
+       "bog‘",
+       "muallif",
+       "muqova"
+      ],
+      "a": "muqova",
+      "why": "[[У тетради красивая обложка.]] — Daftarning muqovasi chiroyli.",
+      "say": "обложка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ластик]] — ma’nosi?",
+      "opts": [
+       "piyoda",
+       "o‘chirg‘ich",
+       "shahar",
+       "boshlamoq"
+      ],
+      "a": "o‘chirg‘ich",
+      "why": "[[Дай мне, пожалуйста, ластик.]] — Menga o‘chirg‘ich ber, iltimos.",
+      "say": "ластик"
+     },
+     {
+      "t": "mcq",
+      "q": "«muqova» ruschada qaysi?",
+      "opts": [
+       "долго",
+       "платформа",
+       "градус",
+       "обложка"
+      ],
+      "a": "обложка",
+      "why": "[[У тетради красивая обложка.]] — Daftarning muqovasi chiroyli.",
+      "sayA": "обложка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kostyum",
+       "iltimos; arzimaydi",
+       "(soat) mili",
+       "penal, qalamdon"
+      ],
+      "a": "penal, qalamdon",
+      "why": "[[пенал]] — penal, qalamdon.",
+      "say": "пенал"
+     },
+     {
+      "t": "mcq",
+      "q": "«qalamtarosh» ruschada qaysi?",
+      "opts": [
+       "переход",
+       "турист",
+       "точилка",
+       "груша"
+      ],
+      "a": "точилка",
+      "why": "[[Точилка лежит на парте.]] — Qalamtarosh partada yotibdi.",
+      "sayA": "точилка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[закладка]] — ma’nosi?",
+      "opts": [
+       "xatcho‘p",
+       "nok",
+       "oshxona",
+       "yemoq"
+      ],
+      "a": "xatcho‘p",
+      "why": "[[В книге нет закладки.]] — Kitobda xatcho‘p yo‘q.",
+      "say": "закладка"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Вчера у Нодиры был трудный день.\nУтром она увидела, что ручки в портфеле нет.\nНе было и линейки, и точилки.\n«Мадина, дай мне, пожалуйста, ручку!» — сказала она.\nНо у Мадины тоже не было ручки.\nУчитель начал диктант. Нодира писала карандашом.\nВ тексте была только одна ошибка!\nОна хотела исправить её, но ластика не было.\nУчитель посмотрел на страницу и сказал: «Хорошая работа!»\nДома мама спросила: «Какая у тебя оценка?» — «Пять!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Nodira diktantni nima bilan yozdi?",
+      "opts": [
+       "bo‘r bilan",
+       "ruchka bilan",
+       "flomaster bilan",
+       "qalam bilan"
+      ],
+      "a": "qalam bilan",
+      "why": "[[Нодира писала карандашом.]]",
+      "sayA": "Нодира писала карандашом."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodiraning matnida nechta xato bor edi?",
+      "opts": [
+       "bitta",
+       "xato yo‘q edi",
+       "ikkita",
+       "beshta"
+      ],
+      "a": "bitta",
+      "why": "[[В тексте была только одна ошибка!]]",
+      "sayA": "В тексте была только одна ошибка!"
+     },
+     {
+      "t": "mcq",
+      "q": "U qanday baho oldi?",
+      "opts": [
+       "uch",
+       "ikki",
+       "besh",
+       "to‘rt"
+      ],
+      "a": "besh",
+      "why": "[[«Какая у тебя оценка?» — «Пять!»]]",
+      "sayA": "«Какая у тебя оценка?» — «Пять!»"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Partada",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Максим, у тебя есть линейка?\nB: Линейки нет, но есть карандаш и точилка.\nA: А ластик?\nB: Вчера был, а сегодня нет ластика.\nA: Завтра будет контрольная?\nB: Нет, завтра контрольной не будет.\nA: Отлично! Смотри, какая у меня оценка!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А ластик?",
+       "Линейки нет, но есть карандаш и точилка.",
+       "Максим, у тебя есть линейка?",
+       "Завтра будет контрольная?"
+      ],
+      "a": "Максим, у тебя есть линейка?",
+      "why": "[[Максим, у тебя есть линейка?]]",
+      "say": "Максим, у тебя есть линейка?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вчера был, а сегодня нет ластика.",
+       "Нет, завтра контрольной не будет.",
+       "Линейки нет, но есть карандаш и точилка.",
+       "Завтра будет контрольная?"
+      ],
+      "a": "Линейки нет, но есть карандаш и точилка.",
+      "why": "[[Линейки нет, но есть карандаш и точилка.]]",
+      "say": "Линейки нет, но есть карандаш и точилка."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим, у тебя есть линейка?",
+       "Отлично! Смотри, какая у меня оценка!",
+       "А ластик?",
+       "Нет, завтра контрольной не будет."
+      ],
+      "a": "А ластик?",
+      "why": "[[А ластик?]]",
+      "say": "А ластик?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим, у тебя есть линейка?",
+       "Линейки нет, но есть карандаш и точилка.",
+       "Вчера был, а сегодня нет ластика.",
+       "Нет, завтра контрольной не будет."
+      ],
+      "a": "Вчера был, а сегодня нет ластика.",
+      "why": "[[Вчера был, а сегодня нет ластика.]]",
+      "say": "Вчера был, а сегодня нет ластика."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Линейки нет, но есть карандаш и точилка.",
+       "Завтра будет контрольная?",
+       "Отлично! Смотри, какая у меня оценка!",
+       "Вчера был, а сегодня нет ластика."
+      ],
+      "a": "Завтра будет контрольная?",
+      "why": "[[Завтра будет контрольная?]]",
+      "say": "Завтра будет контрольная?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А ластик?",
+       "Вчера был, а сегодня нет ластика.",
+       "Нет, завтра контрольной не будет.",
+       "Линейки нет, но есть карандаш и точилка."
+      ],
+      "a": "Нет, завтра контрольной не будет.",
+      "why": "[[Нет, завтра контрольной не будет.]]",
+      "say": "Нет, завтра контрольной не будет."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Отлично! Смотри, какая у меня оценка!",
+       "Линейки нет, но есть карандаш и точилка.",
+       "А ластик?",
+       "Вчера был, а сегодня нет ластика."
+      ],
+      "a": "Отлично! Смотри, какая у меня оценка!",
+      "why": "[[Отлично! Смотри, какая у меня оценка!]]",
+      "say": "Отлично! Смотри, какая у меня оценка!"
+     },
+     {
+      "t": "mcq",
+      "q": "Maksimda nima yo‘q?",
+      "opts": [
+       "qalamtarosh",
+       "chizg‘ich",
+       "qalam",
+       "daftar"
+      ],
+      "a": "chizg‘ich",
+      "why": "[[Линейки нет]]",
+      "say": "Линейки нет, но есть карандаш и точилка."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘chirg‘ich haqida nima deyildi?",
+      "opts": [
+       "u doim uyda",
+       "bugun bor, kecha yo‘q edi",
+       "u doskada",
+       "kecha bor edi, bugun yo‘q"
+      ],
+      "a": "kecha bor edi, bugun yo‘q",
+      "why": "[[Вчера был, а сегодня нет ластика.]]",
+      "say": "Вчера был, а сегодня нет ластика."
+     },
+     {
+      "t": "mcq",
+      "q": "Ertaga nima bo‘lmaydi?",
+      "opts": [
+       "dars",
+       "diktant",
+       "nazorat ishi",
+       "tanaffus"
+      ],
+      "a": "nazorat ishi",
+      "why": "[[завтра контрольной не будет]]",
+      "say": "Нет, завтра контрольной не будет."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kecha maktabda yoki ishda sizda nima yo‘q edi, ertaga nima bo‘lmaydi? Yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 18,
+    "min_words": 18,
+    "model": "Вчера у меня не было ручки и линейки. Я писал карандашом. Ластика тоже не было. Сегодня у меня всё есть. Завтра не будет урока музыки.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 129,
+  "title": "У кого есть глобус?",
+  "focus": "Kimda nima borligini va kimning oldida ekaningizni aytasiz: у + roditelniy.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: У кого есть глобус?",
+    "min": 12,
+    "explain": "[[у]] predlogi doim roditelniy kelishikni oladi. Uning ikki ma’nosi bor.\n\n**1. Kimda nima bor:** [[У кого есть глобус?]] — Kimda globus bor?\n[[У брата есть рюкзак.]] — Akamda ryukzak bor.\n[[У сестры нет рюкзака.]] — Opamda ryukzak yo‘q.\n[[У Анны новый учебник.]] — Annada yangi darslik bor.\n\n**2. Kimning oldida, uyida, qayer yonida:**\n[[Я был у врача.]] — Men shifokorda (uning qabulida) bo‘ldim.\n[[Летом я жил у бабушки.]] — Yozda buvimnikida yashadim.\n[[Стол стоит у окна.]] — Stol deraza yonida turibdi.\n\n**Olmoshlar:** [[у меня]], [[у тебя]], [[у него]], [[у неё]], [[у нас]], [[у вас]], [[у них]]\nPredlogdan keyin **н** qo‘shiladi: [[у него]], [[у неё]], [[у них]].\n\n**Mening, sening (roditelniy):**\nerkak va o‘rta rod — **-его**: [[у моего брата]], [[у твоего друга]], [[у нашего учителя]]\nayol rod — **-ей**: [[у моей сестры]], [[у твоей мамы]], [[у нашей школы]]\n**-его** da «г» harfi «v» deb o‘qiladi: [[моего]] — mayevO.\n\n⚠️ O‘zbekchada «akam**da**», ruschada esa qo‘shimcha emas, predlog: [[у брата]].\n⚠️ **Aldamchi so‘z:** [[староста]] — faqat guruh yoki sinf sardori. U **-а** bilan tugaydi, lekin o‘g‘il bola ham bo‘ladi: [[наш староста]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[У ___ есть глобус?]] (kimda)",
+      "opts": [
+       "кого",
+       "кто",
+       "кем",
+       "кому"
+      ],
+      "a": "кого",
+      "why": "[[у]] + roditelniy: [[У кого есть глобус?]]",
+      "sayA": "У кого есть глобус?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[У брат___ новый рюкзак.]]",
+      "opts": [
+       "у",
+       "е",
+       "а",
+       "ом"
+      ],
+      "a": "а",
+      "why": "Roditelniy: [[У брата новый рюкзак.]]",
+      "sayA": "У брата новый рюкзак."
+     },
+     {
+      "t": "mcq",
+      "q": "[[У ___ нет карандаша.]] (u qiz)",
+      "opts": [
+       "она",
+       "её",
+       "ней",
+       "неё"
+      ],
+      "a": "неё",
+      "why": "Predlogdan keyin **н**: [[У неё нет карандаша.]]",
+      "sayA": "У неё нет карандаша."
+     },
+     {
+      "t": "mcq",
+      "q": "[[У мо___ сестры есть велосипед.]]",
+      "opts": [
+       "ю",
+       "ей",
+       "ему",
+       "его"
+      ],
+      "a": "ей",
+      "why": "Ayol rod: [[У моей сестры есть велосипед.]]",
+      "sayA": "У моей сестры есть велосипед."
+     },
+     {
+      "t": "mcq",
+      "q": "«Men shifokorda edim» (qabulida):",
+      "opts": [
+       "Я был врачом.",
+       "Я был врачу.",
+       "Я был у врачу.",
+       "Я был у врача."
+      ],
+      "a": "Я был у врача.",
+      "why": "Kimning oldida — [[у]] + roditelniy: [[Я был у врача.]]",
+      "sayA": "у"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Парта стоит у окна.]] — ma’nosi?",
+      "opts": [
+       "Parta derazaga qaragan.",
+       "Parta deraza ostida yotibdi.",
+       "Derazada parta yo‘q.",
+       "Parta deraza yonida turibdi."
+      ],
+      "a": "Parta deraza yonida turibdi.",
+      "why": "[[у окна]] — deraza yonida.",
+      "say": "Парта стоит у окна."
+     },
+     {
+      "t": "gap",
+      "q": "«Do‘stimda ryukzak bor» (мой друг): У ___ друга есть рюкзак.",
+      "a": "моего",
+      "why": "Erkak rod — **-его**: [[У моего друга есть рюкзак.]]",
+      "sayA": "У моего друга есть рюкзак."
+     },
+     {
+      "t": "gap",
+      "q": "«Yozda biz buvimiznikida yashadik»: Летом мы жили у ___.",
+      "a": "бабушки",
+      "why": "К dan keyin **и**: [[Летом мы жили у бабушки.]]",
+      "sayA": "Летом мы жили у бабушки."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "первоклассник",
+      "pos": "",
+      "uz": "birinchi sinf o‘quvchisi",
+      "ex": "У первоклассника большой рюкзак. — Birinchi sinf o‘quvchisining ryukzagi katta",
+      "pic": "🧒"
+     },
+     {
+      "w": "завуч",
+      "pos": "",
+      "uz": "zavuch (direktor o‘rinbosari)",
+      "ex": "Вчера я был у завуча. — Kecha men zavuchning oldida edim",
+      "pic": "👩‍💼"
+     },
+     {
+      "w": "староста",
+      "pos": "",
+      "uz": "sinf sardori",
+      "ex": "Наш староста — Сардор. — Bizning sardorimiz — Sardor",
+      "pic": "🧑‍🎓"
+     },
+     {
+      "w": "отличник",
+      "pos": "",
+      "uz": "a’lochi",
+      "ex": "Мой брат — отличник. — Akam — a’lochi",
+      "pic": "🏅"
+     },
+     {
+      "w": "директор",
+      "pos": "",
+      "uz": "direktor",
+      "ex": "Мы были у директора. — Biz direktorning oldida edik",
+      "pic": "👔"
+     },
+     {
+      "w": "указка",
+      "pos": "",
+      "uz": "ko‘rsatkich tayoqcha",
+      "ex": "У учителя длинная указка. — O‘qituvchida uzun ko‘rsatkich tayoqcha bor",
+      "pic": "🪄"
+     },
+     {
+      "w": "глобус",
+      "pos": "",
+      "uz": "globus",
+      "ex": "На шкафу стоит глобус. — Shkaf ustida globus turibdi",
+      "pic": "🌐"
+     },
+     {
+      "w": "рюкзак",
+      "pos": "",
+      "uz": "ryukzak, orqa sumka",
+      "ex": "Чей это рюкзак? — Bu kimning ryukzagi?",
+      "pic": "🎒"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dog‘",
+       "ryukzak, orqa sumka",
+       "qop",
+       "tinglamoq"
+      ],
+      "a": "ryukzak, orqa sumka",
+      "why": "[[рюкзак]] — ryukzak, orqa sumka.",
+      "say": "рюкзак"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отличник]] — ma’nosi?",
+      "opts": [
+       "kundalik daftar",
+       "poliklinika",
+       "a’lochi",
+       "yopmoq"
+      ],
+      "a": "a’lochi",
+      "why": "[[Мой брат — отличник.]] — Akam — a’lochi.",
+      "say": "отличник"
+     },
+     {
+      "t": "mcq",
+      "q": "«birinchi sinf o‘quvchisi» ruschada qaysi?",
+      "opts": [
+       "электричка",
+       "парта",
+       "первоклассник",
+       "глаз"
+      ],
+      "a": "первоклассник",
+      "why": "[[У первоклассника большой рюкзак.]] — Birinchi sinf o‘quvchisining ryukzagi katta.",
+      "sayA": "первоклассник"
+     },
+     {
+      "t": "mcq",
+      "q": "«direktor» ruschada qaysi?",
+      "opts": [
+       "пассажир",
+       "тележка",
+       "обсуждать",
+       "директор"
+      ],
+      "a": "директор",
+      "why": "[[Мы были у директора.]] — Biz direktorning oldida edik.",
+      "sayA": "директор"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘rsatkich tayoqcha» ruschada qaysi?",
+      "opts": [
+       "спасибо",
+       "шарф",
+       "сериал",
+       "указка"
+      ],
+      "a": "указка",
+      "why": "[[У учителя длинная указка.]] — O‘qituvchida uzun ko‘rsatkich tayoqcha bor.",
+      "sayA": "указка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[глобус]] — ma’nosi?",
+      "opts": [
+       "globus",
+       "tepada",
+       "reys",
+       "divan"
+      ],
+      "a": "globus",
+      "why": "[[На шкафу стоит глобус.]] — Shkaf ustida globus turibdi.",
+      "say": "глобус"
+     },
+     {
+      "t": "mcq",
+      "q": "[[директор]] — ma’nosi?",
+      "opts": [
+       "rejalashtirmoq",
+       "g‘oya, fikr",
+       "yo‘nalish, marshrut",
+       "direktor"
+      ],
+      "a": "direktor",
+      "why": "[[Мы были у директора.]] — Biz direktorning oldida edik.",
+      "say": "директор"
+     },
+     {
+      "t": "mcq",
+      "q": "[[первоклассник]] — ma’nosi?",
+      "opts": [
+       "gulqog‘oz",
+       "sharbat",
+       "ona (rasmiyroq)",
+       "birinchi sinf o‘quvchisi"
+      ],
+      "a": "birinchi sinf o‘quvchisi",
+      "why": "[[У первоклассника большой рюкзак.]] — Birinchi sinf o‘quvchisining ryukzagi katta.",
+      "say": "первоклассник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[указка]] — ma’nosi?",
+      "opts": [
+       "flomaster",
+       "ko‘rsatkich tayoqcha",
+       "chaqirmoq",
+       "ha"
+      ],
+      "a": "ko‘rsatkich tayoqcha",
+      "why": "[[У учителя длинная указка.]] — O‘qituvchida uzun ko‘rsatkich tayoqcha bor.",
+      "say": "указка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "rasm chizmoq",
+       "yaqinda",
+       "a’lochi",
+       "qovoq"
+      ],
+      "a": "a’lochi",
+      "why": "[[отличник]] — a’lochi.",
+      "say": "отличник"
+     },
+     {
+      "t": "mcq",
+      "q": "«sinf sardori» ruschada qaysi?",
+      "opts": [
+       "открытка",
+       "прогулка",
+       "кондиционер",
+       "староста"
+      ],
+      "a": "староста",
+      "why": "[[Наш староста — Сардор.]] — Bizning sardorimiz — Sardor.",
+      "sayA": "староста"
+     },
+     {
+      "t": "mcq",
+      "q": "«globus» ruschada qaysi?",
+      "opts": [
+       "сум",
+       "перерыв",
+       "глобус",
+       "антенна"
+      ],
+      "a": "глобус",
+      "why": "[[На шкафу стоит глобус.]] — Shkaf ustida globus turibdi.",
+      "sayA": "глобус"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘ttiz",
+       "raqam belgisi",
+       "stul",
+       "zavuch (direktor o‘rinbosari)"
+      ],
+      "a": "zavuch (direktor o‘rinbosari)",
+      "why": "[[завуч]] — zavuch (direktor o‘rinbosari).",
+      "say": "завуч"
+     },
+     {
+      "t": "mcq",
+      "q": "«ryukzak, orqa sumka» ruschada qaysi?",
+      "opts": [
+       "рюкзак",
+       "фотографировать",
+       "директор",
+       "выигрывать"
+      ],
+      "a": "рюкзак",
+      "why": "[[Чей это рюкзак?]] — Bu kimning ryukzagi?.",
+      "sayA": "рюкзак"
+     },
+     {
+      "t": "mcq",
+      "q": "[[староста]] — ma’nosi?",
+      "opts": [
+       "xayr (do‘stona)",
+       "televizor",
+       "kechki ovqat",
+       "sinf sardori"
+      ],
+      "a": "sinf sardori",
+      "why": "[[Наш староста — Сардор.]] — Bizning sardorimiz — Sardor.",
+      "say": "староста"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рюкзак]] — ma’nosi?",
+      "opts": [
+       "xarita; karta",
+       "ryukzak, orqa sumka",
+       "shahar",
+       "oltmish"
+      ],
+      "a": "ryukzak, orqa sumka",
+      "why": "[[Чей это рюкзак?]] — Bu kimning ryukzagi?.",
+      "say": "рюкзак"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sinf sardori",
+       "laboratoriya",
+       "dam olmoq",
+       "qirg‘oq"
+      ],
+      "a": "sinf sardori",
+      "why": "[[староста]] — sinf sardori.",
+      "say": "староста"
+     },
+     {
+      "t": "mcq",
+      "q": "[[завуч]] — ma’nosi?",
+      "opts": [
+       "muzqaymoq",
+       "soat (vaqt)",
+       "zavuch (direktor o‘rinbosari)",
+       "o‘tirmoq"
+      ],
+      "a": "zavuch (direktor o‘rinbosari)",
+      "why": "[[Вчера я был у завуча.]] — Kecha men zavuchning oldida edim.",
+      "say": "завуч"
+     },
+     {
+      "t": "mcq",
+      "q": "«a’lochi» ruschada qaysi?",
+      "opts": [
+       "отличник",
+       "весы",
+       "учить",
+       "поворот"
+      ],
+      "a": "отличник",
+      "why": "[[Мой брат — отличник.]] — Akam — a’lochi.",
+      "sayA": "отличник"
+     },
+     {
+      "t": "mcq",
+      "q": "«zavuch (direktor o‘rinbosari)» ruschada qaysi?",
+      "opts": [
+       "рука",
+       "картина",
+       "завуч",
+       "мать"
+      ],
+      "a": "завуч",
+      "why": "[[Вчера я был у завуча.]] — Kecha men zavuchning oldida edim.",
+      "sayA": "завуч"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В классе пропал глобус. Учитель спросил: «У кого глобус?»\nВсе молчали. У Алишера глобуса не было, у Мадины тоже.\nСтароста Сардор сказал: «Вчера глобус стоял у окна».\nУчитель пошёл в кабинет директора.\nНо и у директора глобуса не было.\nА маленький Тимур сидел в коридоре и читал.\nРядом с ним лежал рюкзак, большой и круглый.\n«Тимур, что у тебя в рюкзаке?» — спросил учитель.\n«Глобус... Я дома показал маме, где живёт мой дедушка!»\nУчитель не кричал. Он сказал: «Хорошо, теперь покажи нам!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Kecha globus qayerda turgan edi?",
+      "opts": [
+       "deraza yonida",
+       "shkafda",
+       "yo‘lakda",
+       "direktorda"
+      ],
+      "a": "deraza yonida",
+      "why": "[[Вчера глобус стоял у окна]]",
+      "sayA": "Вчера глобус стоял у окна"
+     },
+     {
+      "t": "mcq",
+      "q": "Timur globusni kimga ko‘rsatgan edi?",
+      "opts": [
+       "Sardorga",
+       "onasiga",
+       "bobosiga",
+       "direktorga"
+      ],
+      "a": "onasiga",
+      "why": "[[Я дома показал маме]]",
+      "sayA": "Я дома показал маме"
+     },
+     {
+      "t": "mcq",
+      "q": "Globus kimda ekan?",
+      "opts": [
+       "direktorda",
+       "Timurda",
+       "Alisherda",
+       "Madinada"
+      ],
+      "a": "Timurda",
+      "why": "[[«Тимур, что у тебя в рюкзаке?» — «Глобус...»]]",
+      "sayA": "«Тимур, что у тебя в рюкзаке?» — «Глобус...»"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Kimda bor?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: У кого есть красный карандаш?\nB: У Мадины есть. Она сидит у окна.\nA: А учебник истории у неё есть?\nB: Нет, учебник у моего брата.\nA: Где твой брат? Его нет в классе.\nB: Он сейчас у директора. Он староста.\nA: Понятно. Я подожду его в коридоре.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А учебник истории у неё есть?",
+       "Нет, учебник у моего брата.",
+       "У кого есть красный карандаш?",
+       "Он сейчас у директора. Он староста."
+      ],
+      "a": "У кого есть красный карандаш?",
+      "why": "[[У кого есть красный карандаш?]]",
+      "say": "У кого есть красный карандаш?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Понятно. Я подожду его в коридоре.",
+       "У Мадины есть. Она сидит у окна.",
+       "У кого есть красный карандаш?",
+       "Где твой брат? Его нет в классе."
+      ],
+      "a": "У Мадины есть. Она сидит у окна.",
+      "why": "[[У Мадины есть. Она сидит у окна.]]",
+      "say": "У Мадины есть. Она сидит у окна."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, учебник у моего брата.",
+       "Он сейчас у директора. Он староста.",
+       "Понятно. Я подожду его в коридоре.",
+       "А учебник истории у неё есть?"
+      ],
+      "a": "А учебник истории у неё есть?",
+      "why": "[[А учебник истории у неё есть?]]",
+      "say": "А учебник истории у неё есть?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он сейчас у директора. Он староста.",
+       "Нет, учебник у моего брата.",
+       "Где твой брат? Его нет в классе.",
+       "У Мадины есть. Она сидит у окна."
+      ],
+      "a": "Нет, учебник у моего брата.",
+      "why": "[[Нет, учебник у моего брата.]]",
+      "say": "Нет, учебник у моего брата."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, учебник у моего брата.",
+       "Понятно. Я подожду его в коридоре.",
+       "Где твой брат? Его нет в классе.",
+       "У Мадины есть. Она сидит у окна."
+      ],
+      "a": "Где твой брат? Его нет в классе.",
+      "why": "[[Где твой брат? Его нет в классе.]]",
+      "say": "Где твой брат? Его нет в классе."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, учебник у моего брата.",
+       "У Мадины есть. Она сидит у окна.",
+       "А учебник истории у неё есть?",
+       "Он сейчас у директора. Он староста."
+      ],
+      "a": "Он сейчас у директора. Он староста.",
+      "why": "[[Он сейчас у директора. Он староста.]]",
+      "say": "Он сейчас у директора. Он староста."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Где твой брат? Его нет в классе.",
+       "Понятно. Я подожду его в коридоре.",
+       "Он сейчас у директора. Он староста.",
+       "У кого есть красный карандаш?"
+      ],
+      "a": "Понятно. Я подожду его в коридоре.",
+      "why": "[[Понятно. Я подожду его в коридоре.]]",
+      "say": "Понятно. Я подожду его в коридоре."
+     },
+     {
+      "t": "mcq",
+      "q": "Madina qayerda o‘tiribdi?",
+      "opts": [
+       "deraza yonida",
+       "doska yonida",
+       "eshik yonida",
+       "yo‘lakda"
+      ],
+      "a": "deraza yonida",
+      "why": "[[Она сидит у окна.]]",
+      "say": "У Мадины есть. Она сидит у окна."
+     },
+     {
+      "t": "mcq",
+      "q": "Tarix darsligi kimda?",
+      "opts": [
+       "o‘qituvchida",
+       "akasida",
+       "Madinada",
+       "direktorda"
+      ],
+      "a": "akasida",
+      "why": "[[учебник у моего брата]]",
+      "say": "Нет, учебник у моего брата."
+     },
+     {
+      "t": "mcq",
+      "q": "Akasi hozir qayerda?",
+      "opts": [
+       "shifokorda",
+       "uyda",
+       "direktorning oldida",
+       "yo‘lakda"
+      ],
+      "a": "direktorning oldida",
+      "why": "[[Он сейчас у директора.]]",
+      "say": "Он сейчас у директора. Он староста."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Oilangizda va do‘stlaringizda nima bor, nima yo‘q? «у» bilan yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 18,
+    "min_words": 18,
+    "model": "У моего брата есть новый рюкзак. У моей сестры нет велосипеда, но есть книга. У нас дома большой глобус. Летом мы были у бабушки. У неё красивый сад.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 130,
+  "title": "Откуда ты? Из Ташкента!",
+  "focus": "Qayerdan ekaningizni va qayerdan kelayotganingizni aytasiz: из, с + roditelniy.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Откуда ты? Из Ташкента!",
+    "min": 12,
+    "explain": "[[Откуда?]] — Qayerdan? Javobda [[из]] yoki [[с]] + roditelniy turadi.\n\n**Juftliklar (yod oling):**\n[[в]] bo‘lsa → [[из]]: [[в школе]] — [[из школы]], [[в Ташкенте]] — [[из Ташкента]], [[в буфете]] — [[из буфета]]\n[[на]] bo‘lsa → [[с]]: [[на стадионе]] — [[со стадиона]], [[на работе]] — [[с работы]], [[на уроке]] — [[с урока]]\n\n**Uch savol:**\n[[Где ты был? В школе.]] — predlojniy\n[[Куда ты идёшь? В школу.]] — vinitelniy\n[[Откуда ты идёшь? Из школы.]] — roditelniy\n\n**Misollar:**\n[[Анна из Москвы.]] — Anna moskvalik.\n[[Мы едем из посёлка в город.]] — Biz posyolkadan shaharga ketyapmiz.\n[[Дети идут с урока.]] — Bolalar darsdan kelyapti.\n[[Возьми книгу из рюкзака.]] — Kitobni ryukzakdan ol.\n[[Возьми книгу со стола.]] — Kitobni stol ustidan ol.\n\nС, з, ш + undosh bilan boshlangan so‘z oldidan [[с]] o‘rniga [[со]]: [[со стола]], [[со стадиона]].\n**Nimadan qilingan** ma’nosi ham [[из]]: [[суп из курицы]] — tovuqdan sho‘rva, [[стол из дерева]] — yog‘ochdan stol.\n\nO‘zbekchada hammasiga bitta «-dan» yetadi, ruschada esa predlogni [[в]] yoki [[на]] ga qarab tanlaysiz.\n⚠️ **Aldamchi so‘z:** [[с]] predlogi ikki xil: [[с братом]] (tvoritelniy) — aka bilan, [[с урока]] (roditelniy) — darsdan.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я иду ___ школы.]]",
+      "opts": [
+       "в",
+       "из",
+       "на",
+       "с"
+      ],
+      "a": "из",
+      "why": "В школе → из школы: [[Я иду из школы.]]",
+      "sayA": "Я иду из школы."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Папа едет ___ работы.]]",
+      "opts": [
+       "с",
+       "из",
+       "на",
+       "в"
+      ],
+      "a": "с",
+      "why": "На работе → с работы: [[Папа едет с работы.]]",
+      "sayA": "Папа едет с работы."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ольга из Москв___.]]",
+      "opts": [
+       "ой",
+       "е",
+       "ы",
+       "у"
+      ],
+      "a": "ы",
+      "why": "Roditelniy: [[Ольга из Москвы.]]",
+      "sayA": "Ольга из Москвы."
+     },
+     {
+      "t": "mcq",
+      "q": "«Kitobni stol ustidan ol»:",
+      "opts": [
+       "Возьми книгу из стола.",
+       "Возьми книгу со стола.",
+       "Возьми книгу со столом.",
+       "Возьми книгу на столе."
+      ],
+      "a": "Возьми книгу со стола.",
+      "why": "На столе → со стола: [[Возьми книгу со стола.]]",
+      "sayA": "Возьми книгу со стола."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ ты идёшь? — Из лаборатории.]]",
+      "opts": [
+       "Где",
+       "Откуда",
+       "Когда",
+       "Куда"
+      ],
+      "a": "Откуда",
+      "why": "Qayerdan — [[откуда]]: [[Откуда ты идёшь? — Из лаборатории.]]",
+      "sayA": "Откуда ты идёшь? — Из лаборатории."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дети идут с урока.]] — ma’nosi?",
+      "opts": [
+       "Bolalar darsga ketyapti.",
+       "Bolalar darsda o‘tiribdi.",
+       "Bolalar dars bilan band.",
+       "Bolalar darsdan kelyapti."
+      ],
+      "a": "Bolalar darsdan kelyapti.",
+      "why": "[[с урока]] — darsdan.",
+      "say": "Дети идут с урока."
+     },
+     {
+      "t": "gap",
+      "q": "«Biz Samarqanddanmiz»: Мы из ___.",
+      "a": "Самарканда",
+      "why": "Erkak rod → **-а**: [[Мы из Самарканда.]]",
+      "sayA": "Мы из Самарканда."
+     },
+     {
+      "t": "gap",
+      "q": "«Onam ishdan kelyapti»: Мама идёт с ___.",
+      "a": "работы",
+      "why": "Ayol rod → **-ы**: [[Мама идёт с работы.]]",
+      "sayA": "Мама идёт с работы."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "буфет",
+      "pos": "",
+      "uz": "bufet",
+      "ex": "Мы идём из буфета. — Biz bufetdan kelyapmiz",
+      "pic": "🥪"
+     },
+     {
+      "w": "спортзал",
+      "pos": "",
+      "uz": "sport zali",
+      "ex": "Дети бегут из спортзала. — Bolalar sport zalidan yugurib kelyapti",
+      "pic": "🏀"
+     },
+     {
+      "w": "столовая",
+      "pos": "",
+      "uz": "oshxona (maktab, ishxona)",
+      "ex": "Мы идём из столовой. — Biz oshxonadan kelyapmiz",
+      "pic": "🍲"
+     },
+     {
+      "w": "раздевалка",
+      "pos": "",
+      "uz": "kiyim yechish xonasi",
+      "ex": "Моя куртка в раздевалке. — Kurtkam kiyim yechish xonasida",
+      "pic": "🧥"
+     },
+     {
+      "w": "коридор",
+      "pos": "",
+      "uz": "yo‘lak, koridor",
+      "ex": "В коридоре тихо. — Yo‘lakda jim",
+      "pic": "🚪"
+     },
+     {
+      "w": "посёлок",
+      "pos": "",
+      "uz": "posyolka, kichik aholi joyi",
+      "ex": "Мой друг из посёлка. — Do‘stim posyolkadan",
+      "pic": "🏘️"
+     },
+     {
+      "w": "ученик",
+      "pos": "",
+      "uz": "o‘quvchi",
+      "ex": "Новый ученик сидит рядом. — Yangi o‘quvchi yonimda o‘tiribdi",
+      "pic": "🧒"
+     },
+     {
+      "w": "командировка",
+      "pos": "",
+      "uz": "xizmat safari",
+      "ex": "Папа едет из командировки. — Dadam xizmat safaridan qaytyapti",
+      "pic": "💼"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«sport zali» ruschada qaysi?",
+      "opts": [
+       "шум",
+       "дружить",
+       "спортзал",
+       "обои"
+      ],
+      "a": "спортзал",
+      "why": "[[Дети бегут из спортзала.]] — Bolalar sport zalidan yugurib kelyapti.",
+      "sayA": "спортзал"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tez-tez",
+       "chorraha",
+       "issiq (havo, kun)",
+       "bufet"
+      ],
+      "a": "bufet",
+      "why": "[[буфет]] — bufet.",
+      "say": "буфет"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘quvchi» ruschada qaysi?",
+      "opts": [
+       "маска",
+       "дети",
+       "ученик",
+       "сидеть"
+      ],
+      "a": "ученик",
+      "why": "[[Новый ученик сидит рядом.]] — Yangi o‘quvchi yonimda o‘tiribdi.",
+      "sayA": "ученик"
+     },
+     {
+      "t": "mcq",
+      "q": "«oshxona (maktab, ishxona)» ruschada qaysi?",
+      "opts": [
+       "столовая",
+       "маршрутка",
+       "сон",
+       "насморк"
+      ],
+      "a": "столовая",
+      "why": "[[Мы идём из столовой.]] — Biz oshxonadan kelyapmiz.",
+      "sayA": "столовая"
+     },
+     {
+      "t": "mcq",
+      "q": "«yo‘lak, koridor» ruschada qaysi?",
+      "opts": [
+       "библиотека",
+       "коридор",
+       "одноклассница",
+       "обложка"
+      ],
+      "a": "коридор",
+      "why": "[[В коридоре тихо.]] — Yo‘lakda jim.",
+      "sayA": "коридор"
+     },
+     {
+      "t": "mcq",
+      "q": "«posyolka, kichik aholi joyi» ruschada qaysi?",
+      "opts": [
+       "шашлык",
+       "словарь",
+       "нога",
+       "посёлок"
+      ],
+      "a": "посёлок",
+      "why": "[[Мой друг из посёлка.]] — Do‘stim posyolkadan.",
+      "sayA": "посёлок"
+     },
+     {
+      "t": "mcq",
+      "q": "[[раздевалка]] — ma’nosi?",
+      "opts": [
+       "favvora",
+       "retsept",
+       "kiyim yechish xonasi",
+       "suhbatlashmoq"
+      ],
+      "a": "kiyim yechish xonasi",
+      "why": "[[Моя куртка в раздевалке.]] — Kurtkam kiyim yechish xonasida.",
+      "say": "раздевалка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ученик]] — ma’nosi?",
+      "opts": [
+       "karavot, krovat",
+       "bufet",
+       "o‘quvchi",
+       "kundalik daftar"
+      ],
+      "a": "o‘quvchi",
+      "why": "[[Новый ученик сидит рядом.]] — Yangi o‘quvchi yonimda o‘tiribdi.",
+      "say": "ученик"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ko‘zboyamachi, fokuschi",
+       "kechqurun (vaqt qismi)",
+       "kutubxona",
+       "o‘quvchi"
+      ],
+      "a": "o‘quvchi",
+      "why": "[[ученик]] — o‘quvchi.",
+      "say": "ученик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[буфет]] — ma’nosi?",
+      "opts": [
+       "gapirib bermoq, hikoya qilmoq",
+       "bufet",
+       "natija",
+       "shim"
+      ],
+      "a": "bufet",
+      "why": "[[Мы идём из буфета.]] — Biz bufetdan kelyapmiz.",
+      "say": "буфет"
+     },
+     {
+      "t": "mcq",
+      "q": "[[командировка]] — ma’nosi?",
+      "opts": [
+       "baland ovozda",
+       "retsept",
+       "xizmat safari",
+       "pishloq"
+      ],
+      "a": "xizmat safari",
+      "why": "[[Папа едет из командировки.]] — Dadam xizmat safaridan qaytyapti.",
+      "say": "командировка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kiyim yechish xonasi",
+       "quruvchi",
+       "krossvord",
+       "yuk, bagaj"
+      ],
+      "a": "kiyim yechish xonasi",
+      "why": "[[раздевалка]] — kiyim yechish xonasi.",
+      "say": "раздевалка"
+     },
+     {
+      "t": "mcq",
+      "q": "«xizmat safari» ruschada qaysi?",
+      "opts": [
+       "командировка",
+       "спортзал",
+       "ночь",
+       "платформа"
+      ],
+      "a": "командировка",
+      "why": "[[Папа едет из командировки.]] — Dadam xizmat safaridan qaytyapti.",
+      "sayA": "командировка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[посёлок]] — ma’nosi?",
+      "opts": [
+       "posyolka, kichik aholi joyi",
+       "tortmoq (vaznini)",
+       "kasal bo‘lmoq, og‘rimoq",
+       "zavod"
+      ],
+      "a": "posyolka, kichik aholi joyi",
+      "why": "[[Мой друг из посёлка.]] — Do‘stim posyolkadan.",
+      "say": "посёлок"
+     },
+     {
+      "t": "mcq",
+      "q": "«bufet» ruschada qaysi?",
+      "opts": [
+       "буфет",
+       "гость",
+       "глава",
+       "центр"
+      ],
+      "a": "буфет",
+      "why": "[[Мы идём из буфета.]] — Biz bufetdan kelyapmiz.",
+      "sayA": "буфет"
+     },
+     {
+      "t": "mcq",
+      "q": "[[коридор]] — ma’nosi?",
+      "opts": [
+       "yo‘lak, koridor",
+       "vokzal",
+       "so‘ramoq (iltimos qilib)",
+       "eslab turmoq, yodda saqlamoq"
+      ],
+      "a": "yo‘lak, koridor",
+      "why": "[[В коридоре тихо.]] — Yo‘lakda jim.",
+      "say": "коридор"
+     },
+     {
+      "t": "mcq",
+      "q": "[[спортзал]] — ma’nosi?",
+      "opts": [
+       "sport zali",
+       "burun",
+       "odamlar",
+       "vitamin"
+      ],
+      "a": "sport zali",
+      "why": "[[Дети бегут из спортзала.]] — Bolalar sport zalidan yugurib kelyapti.",
+      "say": "спортзал"
+     },
+     {
+      "t": "mcq",
+      "q": "[[столовая]] — ma’nosi?",
+      "opts": [
+       "sotib olmoq",
+       "daraxt, yog‘och",
+       "oshxona (maktab, ishxona)",
+       "tuz solmoq"
+      ],
+      "a": "oshxona (maktab, ishxona)",
+      "why": "[[Мы идём из столовой.]] — Biz oshxonadan kelyapmiz.",
+      "say": "столовая"
+     },
+     {
+      "t": "mcq",
+      "q": "«kiyim yechish xonasi» ruschada qaysi?",
+      "opts": [
+       "деревня",
+       "раздевалка",
+       "тут",
+       "район"
+      ],
+      "a": "раздевалка",
+      "why": "[[Моя куртка в раздевалке.]] — Kurtkam kiyim yechish xonasida.",
+      "sayA": "раздевалка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yashil",
+       "ko‘chish",
+       "turniket",
+       "posyolka, kichik aholi joyi"
+      ],
+      "a": "posyolka, kichik aholi joyi",
+      "why": "[[посёлок]] — posyolka, kichik aholi joyi.",
+      "say": "посёлок"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В нашем классе новый ученик. Его зовут Дмитрий.\nОн из России, из маленького посёлка.\nЕго папа инженер. Он работал в Бухаре, а сейчас работает в Ташкенте.\nВ первый день Дмитрий не знал, где что.\nНа перемене Сардор показал ему школу.\n«Это спортзал, а это лаборатория. Из лаборатории иди прямо по коридору — там буфет».\nПосле обеда Дмитрий шёл из буфета и не мог найти класс.\nОн открыл дверь — это была раздевалка!\nОн открыл дверь напротив — там сидел директор.\n«Откуда ты, мальчик?» — спросил директор. «Из буфета!» — ответил Дмитрий.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Dmitriy qayerdan?",
+      "opts": [
+       "Buxorodan",
+       "Toshkentdan",
+       "Rossiyadagi kichik posyolkadan",
+       "Moskvadan"
+      ],
+      "a": "Rossiyadagi kichik posyolkadan",
+      "why": "[[Он из России, из маленького посёлка.]]",
+      "sayA": "Он из России, из маленького посёлка."
+     },
+     {
+      "t": "mcq",
+      "q": "Unga maktabni kim ko‘rsatdi?",
+      "opts": [
+       "direktor",
+       "Sardor",
+       "otasi",
+       "o‘qituvchi"
+      ],
+      "a": "Sardor",
+      "why": "[[Сардор показал ему школу]]",
+      "sayA": "Сардор показал ему школу"
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi eshik ortida nima bor edi?",
+      "opts": [
+       "bufet",
+       "sinf",
+       "sport zali",
+       "kiyim yechish xonasi"
+      ],
+      "a": "kiyim yechish xonasi",
+      "why": "[[Он открыл дверь — это была раздевалка!]]",
+      "sayA": "Он открыл дверь — это была раздевалка!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yo‘lakda",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Привет, Лола! Откуда ты идёшь?\nB: Из лаборатории. У нас была химия.\nA: А я иду из спортзала. Очень хочу пить!\nB: В буфете есть вода и сок.\nA: Спасибо! А где твоя подруга Ольга?\nB: Она ещё не пришла с урока.\nA: Скажи ей, что я буду в раздевалке.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В буфете есть вода и сок.",
+       "Привет, Лола! Откуда ты идёшь?",
+       "Спасибо! А где твоя подруга Ольга?",
+       "Из лаборатории. У нас была химия."
+      ],
+      "a": "Привет, Лола! Откуда ты идёшь?",
+      "why": "[[Привет, Лола! Откуда ты идёшь?]]",
+      "say": "Привет, Лола! Откуда ты идёшь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А я иду из спортзала. Очень хочу пить!",
+       "В буфете есть вода и сок.",
+       "Спасибо! А где твоя подруга Ольга?",
+       "Из лаборатории. У нас была химия."
+      ],
+      "a": "Из лаборатории. У нас была химия.",
+      "why": "[[Из лаборатории. У нас была химия.]]",
+      "say": "Из лаборатории. У нас была химия."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В буфете есть вода и сок.",
+       "А я иду из спортзала. Очень хочу пить!",
+       "Из лаборатории. У нас была химия.",
+       "Привет, Лола! Откуда ты идёшь?"
+      ],
+      "a": "А я иду из спортзала. Очень хочу пить!",
+      "why": "[[А я иду из спортзала. Очень хочу пить!]]",
+      "say": "А я иду из спортзала. Очень хочу пить!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В буфете есть вода и сок.",
+       "Она ещё не пришла с урока.",
+       "Привет, Лола! Откуда ты идёшь?",
+       "Скажи ей, что я буду в раздевалке."
+      ],
+      "a": "В буфете есть вода и сок.",
+      "why": "[[В буфете есть вода и сок.]]",
+      "say": "В буфете есть вода и сок."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Из лаборатории. У нас была химия.",
+       "Скажи ей, что я буду в раздевалке.",
+       "Привет, Лола! Откуда ты идёшь?",
+       "Спасибо! А где твоя подруга Ольга?"
+      ],
+      "a": "Спасибо! А где твоя подруга Ольга?",
+      "why": "[[Спасибо! А где твоя подруга Ольга?]]",
+      "say": "Спасибо! А где твоя подруга Ольга?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет, Лола! Откуда ты идёшь?",
+       "Спасибо! А где твоя подруга Ольга?",
+       "Она ещё не пришла с урока.",
+       "А я иду из спортзала. Очень хочу пить!"
+      ],
+      "a": "Она ещё не пришла с урока.",
+      "why": "[[Она ещё не пришла с урока.]]",
+      "say": "Она ещё не пришла с урока."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Скажи ей, что я буду в раздевалке.",
+       "Спасибо! А где твоя подруга Ольга?",
+       "Она ещё не пришла с урока.",
+       "Привет, Лола! Откуда ты идёшь?"
+      ],
+      "a": "Скажи ей, что я буду в раздевалке.",
+      "why": "[[Скажи ей, что я буду в раздевалке.]]",
+      "say": "Скажи ей, что я буду в раздевалке."
+     },
+     {
+      "t": "mcq",
+      "q": "Lola qayerdan kelyapti?",
+      "opts": [
+       "uydan",
+       "laboratoriyadan",
+       "sport zalidan",
+       "bufetdan"
+      ],
+      "a": "laboratoriyadan",
+      "why": "[[Из лаборатории.]]",
+      "say": "Из лаборатории. У нас была химия."
+     },
+     {
+      "t": "mcq",
+      "q": "A nimani xohlaydi?",
+      "opts": [
+       "uxlashni",
+       "ovqatlanishni",
+       "ichishni",
+       "o‘ynashni"
+      ],
+      "a": "ichishni",
+      "why": "[[Очень хочу пить!]]",
+      "say": "А я иду из спортзала. Очень хочу пить!"
+     },
+     {
+      "t": "mcq",
+      "q": "A qayerda bo‘ladi?",
+      "opts": [
+       "bufetda",
+       "sinfda",
+       "yo‘lakda",
+       "kiyim yechish xonasida"
+      ],
+      "a": "kiyim yechish xonasida",
+      "why": "[[я буду в раздевалке]]",
+      "say": "Скажи ей, что я буду в раздевалке."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Siz qayerdansiz, do‘stingiz qayerdan, bugun qayerdan kelyapsiz? Yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 18,
+    "min_words": 18,
+    "model": "Меня зовут Лола, я из Бухары. Мой друг Максим из Москвы. Его мама врач, она едет с работы вечером. Сейчас я иду из школы, а Максим — из спортзала.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 131,
+  "title": "Письмо от друга: от, до, около",
+  "focus": "Kimdan narsa olganingizni va qayerdan qayergacha borishni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Письмо от друга: от, до, около",
+    "min": 12,
+    "explain": "Yana uchta predlog roditelniy oladi: [[от]], [[до]], [[около]].\n\n**от — kimdan, nimadan (boshlanish nuqtasi):**\n[[письмо от друга]] — do‘stdan xat\n[[Это совет от врача.]] — Bu shifokordan maslahat.\n[[подарок от сестры]] — opadan sovg‘a\n[[Я получил записку от Анны.]] — Annadan xatcha oldim.\n\n**до — …gacha:**\n[[до урока]] — darsgacha; [[до конца]] — oxirigacha\n[[Как дойти до школы?]] — Maktabgacha qanday borsa bo‘ladi?\n\n**от … до — …dan …gacha:**\n[[от дома до школы]] — uydan maktabgacha\n[[От дома до парка десять минут.]] — Uydan bog‘gacha o‘n daqiqa.\n[[от начала до конца]] — boshidan oxirigacha\n\n**около — yonida, yaqinida:** [[около школы]] — maktab yonida, [[около окна]] — deraza yonida\n\n**из, с, от — farqi:**\njoy ichidan — [[из школы]]; ustidan yoki [[на]] joydan — [[со стола]]; **odamdan** — [[от учителя]]\nO‘zbekchada hammasi «-dan»: maktabdan, stoldan, o‘qituvchidan.\n\nOlmosh: [[от меня]], [[от тебя]], [[от него]], [[от неё]], [[от нас]], [[от вас]], [[от них]].\n⚠️ **Aldamchi so‘z:** [[замечание]] — tanbeh, izoh; «zamechatelno» bilan adashtirmang: [[замечательно]] — ajoyib.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я получил письмо ___ брата.]]",
+      "opts": [
+       "от",
+       "из",
+       "с",
+       "на"
+      ],
+      "a": "от",
+      "why": "Odamdan — [[от]]: [[Я получил письмо от брата.]]",
+      "sayA": "Я получил письмо от брата."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ дома до школы пять минут.]]",
+      "opts": [
+       "Без",
+       "Около",
+       "От",
+       "У"
+      ],
+      "a": "От",
+      "why": "[[От дома до школы пять минут.]]",
+      "sayA": "От дома до школы пять минут."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это совет от врач___.]]",
+      "opts": [
+       "а",
+       "у",
+       "ом",
+       "е"
+      ],
+      "a": "а",
+      "why": "Roditelniy: [[Это совет от врача.]]",
+      "sayA": "Это совет от врача."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы ждали тебя около школ___.]]",
+      "opts": [
+       "ы",
+       "у",
+       "е",
+       "ой"
+      ],
+      "a": "ы",
+      "why": "[[около]] + roditelniy: [[Мы ждали тебя около школы.]]",
+      "sayA": "Мы ждали тебя около школы."
+     },
+     {
+      "t": "mcq",
+      "q": "«Men kitobni oxirigacha o‘qidim»:",
+      "opts": [
+       "Я прочитал книгу у конца.",
+       "Я прочитал книгу до конца.",
+       "Я прочитал книгу от конца.",
+       "Я прочитал книгу до конец."
+      ],
+      "a": "Я прочитал книгу до конца.",
+      "why": "…gacha — [[до]] + roditelniy: [[Я прочитал книгу до конца.]]",
+      "sayA": "до"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Эта записка от неё.]] — ma’nosi?",
+      "opts": [
+       "Bu xatcha undan (qizdan).",
+       "Bu xatcha unda yo‘q.",
+       "Bu xatcha unga (qizga).",
+       "Bu xatcha u haqida."
+      ],
+      "a": "Bu xatcha undan (qizdan).",
+      "why": "[[от неё]] — undan.",
+      "say": "Эта записка от неё."
+     },
+     {
+      "t": "gap",
+      "q": "«Bu opamdan sovg‘a» (сестра): Это подарок от ___.",
+      "a": "сестры",
+      "why": "**-а** → **-ы**: [[Это подарок от сестры.]]",
+      "sayA": "Это подарок от сестры."
+     },
+     {
+      "t": "gap",
+      "q": "«Darsgacha besh daqiqa bor»: До ___ пять минут.",
+      "a": "урока",
+      "why": "[[до]] + roditelniy: [[До урока пять минут.]]",
+      "sayA": "до"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "записка",
+      "pos": "",
+      "uz": "xatcha, kichik maktub",
+      "ex": "Это записка от мамы. — Bu onamdan xatcha",
+      "pic": "📝"
+     },
+     {
+      "w": "совет",
+      "pos": "",
+      "uz": "maslahat",
+      "ex": "Спасибо за хороший совет! — Yaxshi maslahat uchun rahmat",
+      "pic": "💡"
+     },
+     {
+      "w": "поздравление",
+      "pos": "",
+      "uz": "tabrik",
+      "ex": "Мы читаем поздравление от друга. — Do‘stimizdan kelgan tabrikni o‘qiyapmiz",
+      "pic": "🎉"
+     },
+     {
+      "w": "похвала",
+      "pos": "",
+      "uz": "maqtov",
+      "ex": "Похвала учителя — это приятно. — O‘qituvchining maqtovi yoqimli",
+      "pic": "👏"
+     },
+     {
+      "w": "подсказка",
+      "pos": "",
+      "uz": "ishora, aytib berish",
+      "ex": "Мне нужна подсказка. — Menga ishora kerak",
+      "pic": "🤫"
+     },
+     {
+      "w": "замечание",
+      "pos": "",
+      "uz": "tanbeh, izoh",
+      "ex": "Вот замечание от учителя. — Mana o‘qituvchidan tanbeh",
+      "pic": "☝️"
+     },
+     {
+      "w": "начало",
+      "pos": "",
+      "uz": "boshlanish, boshi",
+      "ex": "Я помню начало фильма. — Filmning boshini eslayman",
+      "pic": "🏁"
+     },
+     {
+      "w": "конец",
+      "pos": "",
+      "uz": "oxir, yakun",
+      "ex": "Это ещё не конец. — Bu hali oxiri emas",
+      "pic": "🔚"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hayot",
+       "sohil ko‘chasi, sayilgoh",
+       "ayoz",
+       "boshlanish, boshi"
+      ],
+      "a": "boshlanish, boshi",
+      "why": "[[начало]] — boshlanish, boshi.",
+      "say": "начало"
+     },
+     {
+      "t": "mcq",
+      "q": "«tanbeh, izoh» ruschada qaysi?",
+      "opts": [
+       "замечание",
+       "плакать",
+       "машина",
+       "ровесник"
+      ],
+      "a": "замечание",
+      "why": "[[Вот замечание от учителя.]] — Mana o‘qituvchidan tanbeh.",
+      "sayA": "замечание"
+     },
+     {
+      "t": "mcq",
+      "q": "«maqtov» ruschada qaysi?",
+      "opts": [
+       "напротив",
+       "похвала",
+       "до свидания",
+       "слон"
+      ],
+      "a": "похвала",
+      "why": "[[Похвала учителя — это приятно.]] — O‘qituvchining maqtovi yoqimli.",
+      "sayA": "похвала"
+     },
+     {
+      "t": "mcq",
+      "q": "[[начало]] — ma’nosi?",
+      "opts": [
+       "daraja (harorat)",
+       "mo‘yqalam",
+       "qo‘l",
+       "boshlanish, boshi"
+      ],
+      "a": "boshlanish, boshi",
+      "why": "[[Я помню начало фильма.]] — Filmning boshini eslayman.",
+      "say": "начало"
+     },
+     {
+      "t": "mcq",
+      "q": "[[совет]] — ma’nosi?",
+      "opts": [
+       "yig‘ishtirish, tozalash",
+       "dengiz",
+       "tanaffus",
+       "maslahat"
+      ],
+      "a": "maslahat",
+      "why": "[[Спасибо за хороший совет!]] — Yaxshi maslahat uchun rahmat.",
+      "say": "совет"
+     },
+     {
+      "t": "mcq",
+      "q": "«boshlanish, boshi» ruschada qaysi?",
+      "opts": [
+       "луна",
+       "начало",
+       "пылесос",
+       "указка"
+      ],
+      "a": "начало",
+      "why": "[[Я помню начало фильма.]] — Filmning boshini eslayman.",
+      "sayA": "начало"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подсказка]] — ma’nosi?",
+      "opts": [
+       "ishora, aytib berish",
+       "o‘ynamoq",
+       "qarag‘ay",
+       "(soat) mili"
+      ],
+      "a": "ishora, aytib berish",
+      "why": "[[Мне нужна подсказка.]] — Menga ishora kerak.",
+      "say": "подсказка"
+     },
+     {
+      "t": "mcq",
+      "q": "«maslahat» ruschada qaysi?",
+      "opts": [
+       "живот",
+       "совет",
+       "лестница",
+       "готовить"
+      ],
+      "a": "совет",
+      "why": "[[Спасибо за хороший совет!]] — Yaxshi maslahat uchun rahmat.",
+      "sayA": "совет"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "rezavor meva",
+       "devor, panjara",
+       "sariq",
+       "maqtov"
+      ],
+      "a": "maqtov",
+      "why": "[[похвала]] — maqtov.",
+      "say": "похвала"
+     },
+     {
+      "t": "mcq",
+      "q": "[[похвала]] — ma’nosi?",
+      "opts": [
+       "raqam belgisi",
+       "maqtov",
+       "bayram",
+       "tarelka"
+      ],
+      "a": "maqtov",
+      "why": "[[Похвала учителя — это приятно.]] — O‘qituvchining maqtovi yoqimli.",
+      "say": "похвала"
+     },
+     {
+      "t": "mcq",
+      "q": "«tabrik» ruschada qaysi?",
+      "opts": [
+       "утюг",
+       "поздравление",
+       "указатель",
+       "партнёр"
+      ],
+      "a": "поздравление",
+      "why": "[[Мы читаем поздравление от друга.]] — Do‘stimizdan kelgan tabrikni o‘qiyapmiz.",
+      "sayA": "поздравление"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bog‘",
+       "kalendar, taqvim",
+       "ism",
+       "maslahat"
+      ],
+      "a": "maslahat",
+      "why": "[[совет]] — maslahat.",
+      "say": "совет"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kinoteatr",
+       "tabrik",
+       "ofitsiant",
+       "devor, panjara"
+      ],
+      "a": "tabrik",
+      "why": "[[поздравление]] — tabrik.",
+      "say": "поздравление"
+     },
+     {
+      "t": "mcq",
+      "q": "«xatcha, kichik maktub» ruschada qaysi?",
+      "opts": [
+       "бронировать",
+       "жить",
+       "кроссворд",
+       "записка"
+      ],
+      "a": "записка",
+      "why": "[[Это записка от мамы.]] — Bu onamdan xatcha.",
+      "sayA": "записка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[записка]] — ma’nosi?",
+      "opts": [
+       "kutib olmoq, uchratmoq",
+       "qoida",
+       "hamyon",
+       "xatcha, kichik maktub"
+      ],
+      "a": "xatcha, kichik maktub",
+      "why": "[[Это записка от мамы.]] — Bu onamdan xatcha.",
+      "say": "записка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[замечание]] — ma’nosi?",
+      "opts": [
+       "baland ovozda",
+       "ryukzak, orqa sumka",
+       "tanbeh, izoh",
+       "litr"
+      ],
+      "a": "tanbeh, izoh",
+      "why": "[[Вот замечание от учителя.]] — Mana o‘qituvchidan tanbeh.",
+      "say": "замечание"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поздравление]] — ma’nosi?",
+      "opts": [
+       "uzoq emas",
+       "poliklinika",
+       "nevara (qiz)",
+       "tabrik"
+      ],
+      "a": "tabrik",
+      "why": "[[Мы читаем поздравление от друга.]] — Do‘stimizdan kelgan tabrikni o‘qiyapmiz.",
+      "say": "поздравление"
+     },
+     {
+      "t": "mcq",
+      "q": "[[конец]] — ma’nosi?",
+      "opts": [
+       "takt (musiqada)",
+       "oxir, yakun",
+       "kutubxona",
+       "shaxmat"
+      ],
+      "a": "oxir, yakun",
+      "why": "[[Это ещё не конец.]] — Bu hali oxiri emas.",
+      "say": "конец"
+     },
+     {
+      "t": "mcq",
+      "q": "«ishora, aytib berish» ruschada qaysi?",
+      "opts": [
+       "больница",
+       "чистить",
+       "подсказка",
+       "бухгалтер"
+      ],
+      "a": "подсказка",
+      "why": "[[Мне нужна подсказка.]] — Menga ishora kerak.",
+      "sayA": "подсказка"
+     },
+     {
+      "t": "mcq",
+      "q": "«oxir, yakun» ruschada qaysi?",
+      "opts": [
+       "видеть",
+       "барабан",
+       "далеко",
+       "конец"
+      ],
+      "a": "конец",
+      "why": "[[Это ещё не конец.]] — Bu hali oxiri emas.",
+      "sayA": "конец"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Утром Мадина нашла в тетради записку.\nЗаписка была от Алишера: «Жди меня около школы в три часа. Есть сюрприз!»\nОт начала до конца урока Мадина думала о сюрпризе.\nУчитель сказал ей: «Мадина, смотри на доску!»\nЭто было первое замечание в году.\nВ три часа она стояла около школы. Алишера не было.\nДо дома пять минут, но Мадина ждала.\nВдруг она увидела Алишера, Лолу и Тимура.\nУ Лолы был торт, а у Тимура — большое поздравление от класса.\n«С днём рождения, Мадина!» — сказали они вместе.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Xatcha kimdan edi?",
+      "opts": [
+       "o‘qituvchidan",
+       "Timurdan",
+       "Loladan",
+       "Alisherdan"
+      ],
+      "a": "Alisherdan",
+      "why": "[[Записка была от Алишера]]",
+      "sayA": "Записка была от Алишера"
+     },
+     {
+      "t": "mcq",
+      "q": "Madina qayerda kutdi?",
+      "opts": [
+       "sinfda",
+       "bog‘da",
+       "uyda",
+       "maktab yonida"
+      ],
+      "a": "maktab yonida",
+      "why": "[[она стояла около школы]]",
+      "sayA": "она стояла около школы"
+     },
+     {
+      "t": "mcq",
+      "q": "Lolada nima bor edi?",
+      "opts": [
+       "tort",
+       "xatcha",
+       "kitob",
+       "tabriknoma"
+      ],
+      "a": "tort",
+      "why": "[[У Лолы был торт]]",
+      "sayA": "У Лолы был торт"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Maslahat",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Наташа, от кого это письмо?\nB: От подруги. Она живёт в Бухаре.\nA: Что она пишет?\nB: У неё есть для меня совет: читай книги по-русски от начала до конца.\nA: Хороший совет! А далеко от Ташкента до Бухары?\nB: На поезде примерно четыре часа.\nA: Летом мы вместе поедем к ней!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хороший совет! А далеко от Ташкента до Бухары?",
+       "От подруги. Она живёт в Бухаре.",
+       "Наташа, от кого это письмо?",
+       "На поезде примерно четыре часа."
+      ],
+      "a": "Наташа, от кого это письмо?",
+      "why": "[[Наташа, от кого это письмо?]]",
+      "say": "Наташа, от кого это письмо?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "От подруги. Она живёт в Бухаре.",
+       "Наташа, от кого это письмо?",
+       "На поезде примерно четыре часа.",
+       "У неё есть для меня совет: читай книги по-русски от начала до конца."
+      ],
+      "a": "От подруги. Она живёт в Бухаре.",
+      "why": "[[От подруги. Она живёт в Бухаре.]]",
+      "say": "От подруги. Она живёт в Бухаре."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Что она пишет?",
+       "У неё есть для меня совет: читай книги по-русски от начала до конца.",
+       "От подруги. Она живёт в Бухаре.",
+       "Хороший совет! А далеко от Ташкента до Бухары?"
+      ],
+      "a": "Что она пишет?",
+      "why": "[[Что она пишет?]]",
+      "say": "Что она пишет?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "От подруги. Она живёт в Бухаре.",
+       "У неё есть для меня совет: читай книги по-русски от начала до конца.",
+       "На поезде примерно четыре часа.",
+       "Что она пишет?"
+      ],
+      "a": "У неё есть для меня совет: читай книги по-русски от начала до конца.",
+      "why": "[[У неё есть для меня совет: читай книги по-русски от начала до конца.]]",
+      "say": "У неё есть для меня совет: читай книги по-русски от начала до конца."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "На поезде примерно четыре часа.",
+       "Что она пишет?",
+       "Хороший совет! А далеко от Ташкента до Бухары?",
+       "От подруги. Она живёт в Бухаре."
+      ],
+      "a": "Хороший совет! А далеко от Ташкента до Бухары?",
+      "why": "[[Хороший совет! А далеко от Ташкента до Бухары?]]",
+      "say": "Хороший совет! А далеко от Ташкента до Бухары?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Что она пишет?",
+       "На поезде примерно четыре часа.",
+       "У неё есть для меня совет: читай книги по-русски от начала до конца.",
+       "Наташа, от кого это письмо?"
+      ],
+      "a": "На поезде примерно четыре часа.",
+      "why": "[[На поезде примерно четыре часа.]]",
+      "say": "На поезде примерно четыре часа."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наташа, от кого это письмо?",
+       "Летом мы вместе поедем к ней!",
+       "От подруги. Она живёт в Бухаре.",
+       "Хороший совет! А далеко от Ташкента до Бухары?"
+      ],
+      "a": "Летом мы вместе поедем к ней!",
+      "why": "[[Летом мы вместе поедем к ней!]]",
+      "say": "Летом мы вместе поедем к ней!"
+     },
+     {
+      "t": "mcq",
+      "q": "Xat kimdan?",
+      "opts": [
+       "Buxorodagi dugonasidan",
+       "o‘qituvchidan",
+       "buvisidan",
+       "opasidan"
+      ],
+      "a": "Buxorodagi dugonasidan",
+      "why": "[[От подруги. Она живёт в Бухаре.]]",
+      "say": "От подруги. Она живёт в Бухаре."
+     },
+     {
+      "t": "mcq",
+      "q": "Dugonasi nimani maslahat berdi?",
+      "opts": [
+       "poyezdda kelishni",
+       "film ko‘rishni",
+       "ko‘p yozishni",
+       "kitoblarni boshidan oxirigacha o‘qishni"
+      ],
+      "a": "kitoblarni boshidan oxirigacha o‘qishni",
+      "why": "[[читай книги по-русски от начала до конца]]",
+      "say": "У неё есть для меня совет: читай книги по-русски от начала до конца."
+     },
+     {
+      "t": "mcq",
+      "q": "Toshkentdan Buxorogacha poyezdda qancha?",
+      "opts": [
+       "taxminan to‘rt soat",
+       "olti soat",
+       "ikki soat",
+       "bir kun"
+      ],
+      "a": "taxminan to‘rt soat",
+      "why": "[[На поезде примерно четыре часа.]]",
+      "say": "На поезде примерно четыре часа."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kimdan sovg‘a, xat yoki maslahat oldingiz? Uydan maktabgacha (ishgacha) qancha? Yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 18,
+    "min_words": 18,
+    "model": "Вчера я получил письмо от друга. Он живёт около Самарканда. У него есть совет от учителя: читать каждый день. От моего дома до школы десять минут. До урока я читаю книгу.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 132,
+  "title": "После урока: после, без, для",
+  "focus": "Darsdan keyin nima qilishingizni, nima kimniki va kim uchun ekanini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: После урока: после, без, для",
+    "min": 12,
+    "explain": "**Uchta predlog + roditelniy:**\n[[после]] — keyin: [[после урока]] — darsdan keyin, [[после школы]] — maktabdan keyin\n[[без]] — …siz: [[без ошибки]] — xatosiz, [[чай без сахара]] — shakarsiz choy\n[[для]] — uchun: [[для сестры]] — opam uchun, [[для экзамена]] — imtihon uchun\n\n[[После диктанта мы пойдём домой.]] — Diktantdan keyin uyga boramiz.\n[[Он решил задачу без подсказки.]] — U masalani ishorasiz yechdi.\n[[Эта тетрадь для диктанта.]] — Bu daftar diktant uchun.\nQarama-qarshisi: [[до урока]] — darsgacha, [[после урока]] — darsdan keyin.\n\n**Kimniki? — predlogsiz roditelniy:**\n[[тетрадь Анны]] — Annaning daftari\n[[книга брата]] — akamning kitobi\n[[учебник истории]] — tarix darsligi\n[[начало урока]] — darsning boshi\n[[Это машина моего папы.]] — Bu dadamning mashinasi.\n\n**So‘z tartibi teskari!** O‘zbekchada egasi oldin (Annaning daftari), ruschada egasi **keyin** ([[тетрадь Анны]]).\n\n**Sifatlar:** erkak va o‘rta rod **-ого / -его**: [[без нового учебника]]; ayol rod **-ой / -ей**: [[для младшей сестры]].\nOlmosh: [[без меня]], [[для тебя]], [[для него]], [[после неё]], [[без нас]], [[для вас]].\n⚠️ **Aldamchi so‘z:** [[пример]] — misol. [[задача]] — masala va vazifa.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[После урок___ мы идём в буфет.]]",
+      "opts": [
+       "е",
+       "у",
+       "а",
+       "ом"
+      ],
+      "a": "а",
+      "why": "[[после]] + roditelniy: [[После урока мы идём в буфет.]]",
+      "sayA": "После урока мы идём в буфет."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я пью чай без сахар___.]]",
+      "opts": [
+       "ом",
+       "а",
+       "ы",
+       "е"
+      ],
+      "a": "а",
+      "why": "[[без]] + roditelniy: [[Я пью чай без сахара.]]",
+      "sayA": "Я пью чай без сахара."
+     },
+     {
+      "t": "mcq",
+      "q": "«Annaning daftari»:",
+      "opts": [
+       "Анны тетради",
+       "тетрадь Анны",
+       "тетрадь Анне",
+       "тетради Анна"
+      ],
+      "a": "тетрадь Анны",
+      "why": "Egasi keyin, roditelniyda: [[тетрадь Анны]]",
+      "sayA": "тетрадь Анны"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Этот подарок для ___.]] (u bola)",
+      "opts": [
+       "нему",
+       "им",
+       "него",
+       "его"
+      ],
+      "a": "него",
+      "why": "Predlogdan keyin **н**: [[Этот подарок для него.]]",
+      "sayA": "Этот подарок для него."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это комната моей сестр___.]]",
+      "opts": [
+       "у",
+       "ы",
+       "а",
+       "е"
+      ],
+      "a": "ы",
+      "why": "Roditelniy: [[Это комната моей сестры.]]",
+      "sayA": "Это комната моей сестры."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он написал диктант без ошибки.]] — ma’nosi?",
+      "opts": [
+       "U diktantdan keyin xato topdi.",
+       "U diktantda xato qildi.",
+       "U diktantni yozmadi.",
+       "U diktantni xatosiz yozdi."
+      ],
+      "a": "U diktantni xatosiz yozdi.",
+      "why": "[[без ошибки]] — xatosiz.",
+      "say": "Он написал диктант без ошибки."
+     },
+     {
+      "t": "gap",
+      "q": "«Maktabdan keyin men uyga boraman»: После ___ я иду домой.",
+      "a": "школы",
+      "why": "**-а** → **-ы**: [[После школы я иду домой.]]",
+      "sayA": "После школы я иду домой."
+     },
+     {
+      "t": "gap",
+      "q": "«Bu akamning kitobi»: Это книга ___.",
+      "a": "брата",
+      "why": "Predlogsiz roditelniy: [[Это книга брата.]]",
+      "sayA": "Это книга брата."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "экзамен",
+      "pos": "",
+      "uz": "imtihon",
+      "ex": "Завтра экзамен по истории. — Ertaga tarixdan imtihon",
+      "pic": "📝"
+     },
+     {
+      "w": "каникулы",
+      "pos": "",
+      "uz": "ta’til",
+      "ex": "Летом у нас длинные каникулы. — Yozda ta’tilimiz uzun",
+      "pic": "🏖️"
+     },
+     {
+      "w": "подготовка",
+      "pos": "",
+      "uz": "tayyorgarlik",
+      "ex": "Подготовка к экзамену была долгая. — Imtihonga tayyorgarlik uzoq bo‘ldi",
+      "pic": "⏳"
+     },
+     {
+      "w": "пример",
+      "pos": "",
+      "uz": "misol",
+      "ex": "Учитель написал пример. — O‘qituvchi misol yozdi",
+      "pic": "➕"
+     },
+     {
+      "w": "формула",
+      "pos": "",
+      "uz": "formula",
+      "ex": "Он решил задачу без формулы. — U masalani formulasiz yechdi",
+      "pic": "📐"
+     },
+     {
+      "w": "упражнение",
+      "pos": "",
+      "uz": "mashq",
+      "ex": "Это упражнение очень лёгкое. — Bu mashq juda oson",
+      "pic": "📐"
+     },
+     {
+      "w": "диктант",
+      "pos": "",
+      "uz": "diktant",
+      "ex": "Мы писали диктант без словаря. — Biz diktantni lug‘atsiz yozdik",
+      "pic": "✍️"
+     },
+     {
+      "w": "повторение",
+      "pos": "",
+      "uz": "takrorlash",
+      "ex": "Завтра урок повторения. — Ertaga takrorlash darsi",
+      "pic": "🔁"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«formula» ruschada qaysi?",
+      "opts": [
+       "формула",
+       "сироп",
+       "мечта",
+       "эскалатор"
+      ],
+      "a": "формула",
+      "why": "[[Он решил задачу без формулы.]] — U masalani formulasiz yechdi.",
+      "sayA": "формула"
+     },
+     {
+      "t": "mcq",
+      "q": "«ta’til» ruschada qaysi?",
+      "opts": [
+       "акварель",
+       "барабан",
+       "экзамен",
+       "каникулы"
+      ],
+      "a": "каникулы",
+      "why": "[[Летом у нас длинные каникулы.]] — Yozda ta’tilimiz uzun.",
+      "sayA": "каникулы"
+     },
+     {
+      "t": "mcq",
+      "q": "«diktant» ruschada qaysi?",
+      "opts": [
+       "читать",
+       "каникулы",
+       "диктант",
+       "фокусник"
+      ],
+      "a": "диктант",
+      "why": "[[Мы писали диктант без словаря.]] — Biz diktantni lug‘atsiz yozdik.",
+      "sayA": "диктант"
+     },
+     {
+      "t": "mcq",
+      "q": "«tayyorgarlik» ruschada qaysi?",
+      "opts": [
+       "учить",
+       "подготовка",
+       "кроссворд",
+       "часы"
+      ],
+      "a": "подготовка",
+      "why": "[[Подготовка к экзамену была долгая.]] — Imtihonga tayyorgarlik uzoq bo‘ldi.",
+      "sayA": "подготовка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yillik (sana)",
+       "misol",
+       "o‘z vaqtida",
+       "tog‘a, amaki"
+      ],
+      "a": "misol",
+      "why": "[[пример]] — misol.",
+      "say": "пример"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "diktant",
+       "zerikarli",
+       "atir",
+       "kun"
+      ],
+      "a": "diktant",
+      "why": "[[диктант]] — diktant.",
+      "say": "диктант"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shimol",
+       "dengiz",
+       "takrorlash",
+       "(transportda) borib turmoq"
+      ],
+      "a": "takrorlash",
+      "why": "[[повторение]] — takrorlash.",
+      "say": "повторение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[упражнение]] — ma’nosi?",
+      "opts": [
+       "o‘z vaqtida",
+       "shaxmat",
+       "mashq",
+       "keyinga qoldirmoq"
+      ],
+      "a": "mashq",
+      "why": "[[Это упражнение очень лёгкое.]] — Bu mashq juda oson.",
+      "say": "упражнение"
+     },
+     {
+      "t": "mcq",
+      "q": "«misol» ruschada qaysi?",
+      "opts": [
+       "умный",
+       "отвечать",
+       "завтракать",
+       "пример"
+      ],
+      "a": "пример",
+      "why": "[[Учитель написал пример.]] — O‘qituvchi misol yozdi.",
+      "sayA": "пример"
+     },
+     {
+      "t": "mcq",
+      "q": "[[формула]] — ma’nosi?",
+      "opts": [
+       "sakkiz",
+       "ish, yumush",
+       "formula",
+       "qalam (oddiy)"
+      ],
+      "a": "formula",
+      "why": "[[Он решил задачу без формулы.]] — U masalani formulasiz yechdi.",
+      "say": "формула"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пример]] — ma’nosi?",
+      "opts": [
+       "misol",
+       "yerto‘la",
+       "antenna",
+       "pastda"
+      ],
+      "a": "misol",
+      "why": "[[Учитель написал пример.]] — O‘qituvchi misol yozdi.",
+      "say": "пример"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подготовка]] — ma’nosi?",
+      "opts": [
+       "dori",
+       "tayyorgarlik",
+       "(transportda) bormoq",
+       "bino"
+      ],
+      "a": "tayyorgarlik",
+      "why": "[[Подготовка к экзамену была долгая.]] — Imtihonga tayyorgarlik uzoq bo‘ldi.",
+      "say": "подготовка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "eslatmoq",
+       "ta’til",
+       "sovg‘a",
+       "loto (o‘yin)"
+      ],
+      "a": "ta’til",
+      "why": "[[каникулы]] — ta’til.",
+      "say": "каникулы"
+     },
+     {
+      "t": "mcq",
+      "q": "[[экзамен]] — ma’nosi?",
+      "opts": [
+       "savol",
+       "uzum",
+       "ekskursiya boshlovchisi, gid",
+       "imtihon"
+      ],
+      "a": "imtihon",
+      "why": "[[Завтра экзамен по истории.]] — Ertaga tarixdan imtihon.",
+      "say": "экзамен"
+     },
+     {
+      "t": "mcq",
+      "q": "[[каникулы]] — ma’nosi?",
+      "opts": [
+       "roman",
+       "ta’til",
+       "tanaffus",
+       "xushmuomala, odobli"
+      ],
+      "a": "ta’til",
+      "why": "[[Летом у нас длинные каникулы.]] — Yozda ta’tilimiz uzun.",
+      "say": "каникулы"
+     },
+     {
+      "t": "mcq",
+      "q": "«takrorlash» ruschada qaysi?",
+      "opts": [
+       "повторение",
+       "мебель",
+       "кондуктор",
+       "континент"
+      ],
+      "a": "повторение",
+      "why": "[[Завтра урок повторения.]] — Ertaga takrorlash darsi.",
+      "sayA": "повторение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[повторение]] — ma’nosi?",
+      "opts": [
+       "tabrik",
+       "portfel",
+       "takrorlash",
+       "esdalik sovg‘a"
+      ],
+      "a": "takrorlash",
+      "why": "[[Завтра урок повторения.]] — Ertaga takrorlash darsi.",
+      "say": "повторение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[диктант]] — ma’nosi?",
+      "opts": [
+       "diktant",
+       "doim",
+       "filarmoniya",
+       "pochtachi"
+      ],
+      "a": "diktant",
+      "why": "[[Мы писали диктант без словаря.]] — Biz diktantni lug‘atsiz yozdik.",
+      "say": "диктант"
+     },
+     {
+      "t": "mcq",
+      "q": "«mashq» ruschada qaysi?",
+      "opts": [
+       "давление",
+       "упражнение",
+       "подвал",
+       "клуб"
+      ],
+      "a": "упражнение",
+      "why": "[[Это упражнение очень лёгкое.]] — Bu mashq juda oson.",
+      "sayA": "упражнение"
+     },
+     {
+      "t": "mcq",
+      "q": "«imtihon» ruschada qaysi?",
+      "opts": [
+       "пол",
+       "продавщица",
+       "экзамен",
+       "сестрёнка"
+      ],
+      "a": "экзамен",
+      "why": "[[Завтра экзамен по истории.]] — Ertaga tarixdan imtihon.",
+      "sayA": "экзамен"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "После урока математики Тимур сидел в классе один.\nПеред ним лежала трудная задача.\nБез учебника и без подсказки он не знал ответа.\nНа столе лежала тетрадь Анны. Там был готовый ответ!\nТимур посмотрел на тетрадь, потом на дверь.\n«Нет, — подумал он, — я решу задачу сам».\nОн прочитал правило, потом пример. Потом ещё один пример.\nПосле примера было уже легко, и он написал ответ.\nАнна открыла дверь: «Тимур, ты здесь? Это тетрадь для тебя!\nЯ написала там правило. Но ответ там неправильный».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Timurning oldida nima yotgan edi?",
+      "opts": [
+       "kundalik",
+       "qiyin masala",
+       "lug‘at",
+       "diktant"
+      ],
+      "a": "qiyin masala",
+      "why": "[[Перед ним лежала трудная задача.]]",
+      "sayA": "Перед ним лежала трудная задача."
+     },
+     {
+      "t": "mcq",
+      "q": "Timur masalani qanday yechdi?",
+      "opts": [
+       "qoida va misolni o‘qib, o‘zi",
+       "darslikdan ko‘chirib",
+       "o‘qituvchi yordamida",
+       "Annaning javobidan"
+      ],
+      "a": "qoida va misolni o‘qib, o‘zi",
+      "why": "[[Он прочитал правило, потом пример.]]",
+      "sayA": "Он прочитал правило, потом пример."
+     },
+     {
+      "t": "mcq",
+      "q": "Annaning daftaridagi javob qanday edi?",
+      "opts": [
+       "to‘g‘ri",
+       "o‘chirilgan",
+       "chala",
+       "noto‘g‘ri"
+      ],
+      "a": "noto‘g‘ri",
+      "why": "[[ответ там неправильный]]",
+      "sayA": "ответ там неправильный"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ta’tildan oldin",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Ольга, что ты будешь делать после урока?\nB: Пойду в библиотеку. Мне нужен учебник истории.\nA: Для экзамена?\nB: Да, экзамен будет в пятницу.\nA: А чья это тетрадь на столе?\nB: Это тетрадь Максима. Она лежит здесь с утра.\nA: После экзамена — каникулы! Поедем к морю?",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это тетрадь Максима. Она лежит здесь с утра.",
+       "Ольга, что ты будешь делать после урока?",
+       "После экзамена — каникулы! Поедем к морю?",
+       "Для экзамена?"
+      ],
+      "a": "Ольга, что ты будешь делать после урока?",
+      "why": "[[Ольга, что ты будешь делать после урока?]]",
+      "say": "Ольга, что ты будешь делать после урока?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это тетрадь Максима. Она лежит здесь с утра.",
+       "Ольга, что ты будешь делать после урока?",
+       "После экзамена — каникулы! Поедем к морю?",
+       "Пойду в библиотеку. Мне нужен учебник истории."
+      ],
+      "a": "Пойду в библиотеку. Мне нужен учебник истории.",
+      "why": "[[Пойду в библиотеку. Мне нужен учебник истории.]]",
+      "say": "Пойду в библиотеку. Мне нужен учебник истории."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, экзамен будет в пятницу.",
+       "А чья это тетрадь на столе?",
+       "Это тетрадь Максима. Она лежит здесь с утра.",
+       "Для экзамена?"
+      ],
+      "a": "Для экзамена?",
+      "why": "[[Для экзамена?]]",
+      "say": "Для экзамена?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Для экзамена?",
+       "После экзамена — каникулы! Поедем к морю?",
+       "Пойду в библиотеку. Мне нужен учебник истории.",
+       "Да, экзамен будет в пятницу."
+      ],
+      "a": "Да, экзамен будет в пятницу.",
+      "why": "[[Да, экзамен будет в пятницу.]]",
+      "say": "Да, экзамен будет в пятницу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, экзамен будет в пятницу.",
+       "А чья это тетрадь на столе?",
+       "После экзамена — каникулы! Поедем к морю?",
+       "Это тетрадь Максима. Она лежит здесь с утра."
+      ],
+      "a": "А чья это тетрадь на столе?",
+      "why": "[[А чья это тетрадь на столе?]]",
+      "say": "А чья это тетрадь на столе?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это тетрадь Максима. Она лежит здесь с утра.",
+       "Ольга, что ты будешь делать после урока?",
+       "А чья это тетрадь на столе?",
+       "Пойду в библиотеку. Мне нужен учебник истории."
+      ],
+      "a": "Это тетрадь Максима. Она лежит здесь с утра.",
+      "why": "[[Это тетрадь Максима. Она лежит здесь с утра.]]",
+      "say": "Это тетрадь Максима. Она лежит здесь с утра."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А чья это тетрадь на столе?",
+       "Ольга, что ты будешь делать после урока?",
+       "После экзамена — каникулы! Поедем к морю?",
+       "Для экзамена?"
+      ],
+      "a": "После экзамена — каникулы! Поедем к морю?",
+      "why": "[[После экзамена — каникулы! Поедем к морю?]]",
+      "say": "После экзамена — каникулы! Поедем к морю?"
+     },
+     {
+      "t": "mcq",
+      "q": "Olga qayerga boradi?",
+      "opts": [
+       "kutubxonaga",
+       "bozorga",
+       "dengizga",
+       "uyga"
+      ],
+      "a": "kutubxonaga",
+      "why": "[[Пойду в библиотеку.]]",
+      "say": "Пойду в библиотеку. Мне нужен учебник истории."
+     },
+     {
+      "t": "mcq",
+      "q": "Imtihon qachon?",
+      "opts": [
+       "bugun",
+       "juma kuni",
+       "ertaga",
+       "dushanba kuni"
+      ],
+      "a": "juma kuni",
+      "why": "[[экзамен будет в пятницу]]",
+      "say": "Да, экзамен будет в пятницу."
+     },
+     {
+      "t": "mcq",
+      "q": "Stoldagi daftar kimniki?",
+      "opts": [
+       "o‘qituvchiniki",
+       "Maksimniki",
+       "Annaniki",
+       "Olganiki"
+      ],
+      "a": "Maksimniki",
+      "why": "[[Это тетрадь Максима.]]",
+      "say": "Это тетрадь Максима. Она лежит здесь с утра."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Maktabdan yoki ishdan keyin nima qilasiz? «после, без, для» bilan yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 18,
+    "min_words": 18,
+    "model": "После школы я иду домой и обедаю. После обеда я читаю учебник истории. Я пью чай без сахара. Вечером я делаю подарок для сестры. Это тетрадь моего брата.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 133,
+  "title": "19-hafta takrori: maktab va roditelniy",
+  "focus": "Roditelniy kelishikning hamma qo‘shimchasi va predloglarini bir joyga jamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 19-hafta takrori: maktab va roditelniy",
+    "min": 12,
+    "explain": "**Roditelniy kelishik — jadval (birlik):**\nerkak, undosh → **-а**: [[урока]], [[директора]], [[звонка]]\nerkak, **-ь / -й** → **-я**: [[словаря]], [[учителя]], [[музея]]\no‘rta, **-о** → **-а**, **-е** → **-я**: [[окна]], [[расписания]]\nayol, **-а** → **-ы**, **-я** → **-и**, **-ь** → **-и**: [[школы]], [[недели]], [[тетради]]\nг, к, х, ж, ч, ш, щ dan keyin **и**: [[ручки]], [[книги]]\n\n**Qayerda ishlatiladi:**\nyo‘qlik: [[нет урока]], [[не было урока]], [[не будет урока]]\nkimda: [[у брата]], [[у моей сестры]], [[у него]]\nqayerdan: [[из школы]], [[с работы]], [[со стола]]\nkimdan: [[от учителя]]\n…gacha: [[до урока]]; [[от дома до школы]]\nkeyin, …siz, uchun, yonida: [[после урока]], [[без ошибки]], [[для мамы]], [[около парка]]\nkimniki: [[тетрадь Анны]], [[учебник истории]]\n\n**Olmoshlar:** [[меня]], [[тебя]], [[него]], [[неё]], [[нас]], [[вас]], [[них]] (predlog bilan)\n[[Без него мы не начнём.]] — Usiz boshlamaymiz.\n[[После урока не было звонка.]] — Darsdan keyin qo‘ng‘iroq bo‘lmadi.\n\n⚠️ **Aldamchilar:** [[предмет]] — fan, buyum; [[перемена]] — tanaffus; [[оценка]] — baho; [[замечание]] — tanbeh; [[задача]] — masala.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[В классе нет ни мела, ни доск___.]]",
+      "opts": [
+       "а",
+       "у",
+       "ы",
+       "и"
+      ],
+      "a": "и",
+      "why": "К dan keyin **и**: [[В классе нет ни мела, ни доски.]]",
+      "sayA": "В классе нет ни мела, ни доски."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вчера звонка не ___.]]",
+      "opts": [
+       "была",
+       "будет",
+       "было",
+       "был"
+      ],
+      "a": "было",
+      "why": "[[не было]] o‘zgarmaydi: [[Вчера звонка не было.]]",
+      "sayA": "Вчера звонка не было."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы идём ___ буфета в класс.]]",
+      "opts": [
+       "с",
+       "от",
+       "у",
+       "из"
+      ],
+      "a": "из",
+      "why": "В буфете → из буфета: [[Мы идём из буфета в класс.]]",
+      "sayA": "Мы идём из буфета в класс."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Эта похвала ___ учителя.]]",
+      "opts": [
+       "из",
+       "от",
+       "с",
+       "до"
+      ],
+      "a": "от",
+      "why": "Odamdan — [[от]]: [[Эта похвала от учителя.]]",
+      "sayA": "Эта похвала от учителя."
+     },
+     {
+      "t": "mcq",
+      "q": "«Akamning ryukzagi»:",
+      "opts": [
+       "рюкзак брату",
+       "брат рюкзака",
+       "рюкзак брата",
+       "брата рюкзаком"
+      ],
+      "a": "рюкзак брата",
+      "why": "Egasi keyin, roditelniyda: [[рюкзак брата]]",
+      "sayA": "рюкзак брата"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Подождите, без ___ мы не начнём!]] (u qiz)",
+      "opts": [
+       "ней",
+       "её",
+       "ей",
+       "неё"
+      ],
+      "a": "неё",
+      "why": "Predlogdan keyin **н**: [[Подождите, без неё мы не начнём!]]",
+      "sayA": "Подождите, без неё мы не начнём!"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap xato?",
+      "opts": [
+       "У нашего учителя есть глобус.",
+       "У моего брата есть глобус.",
+       "У моей брата есть глобус.",
+       "У моей сестры есть глобус."
+      ],
+      "a": "У моей брата есть глобус.",
+      "why": "Erkak rod — **-его**: [[У моего брата есть глобус.]]",
+      "sayA": "У моего брата есть глобус."
+     },
+     {
+      "t": "gap",
+      "q": "«Diktantdan keyin tanaffus»: После ___ — перемена.",
+      "a": "диктанта",
+      "why": "[[после]] + roditelniy: [[После диктанта — перемена.]]",
+      "sayA": "после"
+     },
+     {
+      "t": "gap",
+      "q": "«Ertaga imtihon bo‘lmaydi»: Завтра не будет ___.",
+      "a": "экзамена",
+      "why": "[[не будет]] + roditelniy: [[Завтра не будет экзамена.]]",
+      "sayA": "не будет"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "буфет",
+      "pos": "",
+      "uz": "bufet",
+      "ex": "Мы идём из буфета. — Biz bufetdan kelyapmiz",
+      "pic": "🥪"
+     },
+     {
+      "w": "учительская",
+      "pos": "",
+      "uz": "o‘qituvchilar xonasi",
+      "ex": "Учительская — в конце коридора. — O‘qituvchilar xonasi yo‘lak oxirida",
+      "pic": "🚪"
+     },
+     {
+      "w": "пример",
+      "pos": "",
+      "uz": "misol",
+      "ex": "Учитель написал пример. — O‘qituvchi misol yozdi",
+      "pic": "➕"
+     },
+     {
+      "w": "повторение",
+      "pos": "",
+      "uz": "takrorlash",
+      "ex": "Завтра урок повторения. — Ertaga takrorlash darsi",
+      "pic": "🔁"
+     },
+     {
+      "w": "парта",
+      "pos": "",
+      "uz": "parta",
+      "ex": "Моя парта стоит у окна. — Mening partam deraza yonida turibdi",
+      "pic": "🪑"
+     },
+     {
+      "w": "ученик",
+      "pos": "",
+      "uz": "o‘quvchi",
+      "ex": "Новый ученик сидит рядом. — Yangi o‘quvchi yonimda o‘tiribdi",
+      "pic": "🧒"
+     },
+     {
+      "w": "указка",
+      "pos": "",
+      "uz": "ko‘rsatkich tayoqcha",
+      "ex": "У учителя длинная указка. — O‘qituvchida uzun ko‘rsatkich tayoqcha bor",
+      "pic": "🪄"
+     },
+     {
+      "w": "записка",
+      "pos": "",
+      "uz": "xatcha, kichik maktub",
+      "ex": "Это записка от мамы. — Bu onamdan xatcha",
+      "pic": "📝"
+     },
+     {
+      "w": "поздравление",
+      "pos": "",
+      "uz": "tabrik",
+      "ex": "Мы читаем поздравление от друга. — Do‘stimizdan kelgan tabrikni o‘qiyapmiz",
+      "pic": "🎉"
+     },
+     {
+      "w": "обложка",
+      "pos": "",
+      "uz": "muqova",
+      "ex": "У тетради красивая обложка. — Daftarning muqovasi chiroyli",
+      "pic": "📔"
+     },
+     {
+      "w": "первоклассник",
+      "pos": "",
+      "uz": "birinchi sinf o‘quvchisi",
+      "ex": "У первоклассника большой рюкзак. — Birinchi sinf o‘quvchisining ryukzagi katta",
+      "pic": "🧒"
+     },
+     {
+      "w": "совет",
+      "pos": "",
+      "uz": "maslahat",
+      "ex": "Спасибо за хороший совет! — Yaxshi maslahat uchun rahmat",
+      "pic": "💡"
+     },
+     {
+      "w": "столовая",
+      "pos": "",
+      "uz": "oshxona (maktab, ishxona)",
+      "ex": "Мы идём из столовой. — Biz oshxonadan kelyapmiz",
+      "pic": "🍲"
+     },
+     {
+      "w": "диктант",
+      "pos": "",
+      "uz": "diktant",
+      "ex": "Мы писали диктант без словаря. — Biz diktantni lug‘atsiz yozdik",
+      "pic": "✍️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[записка]] — ma’nosi?",
+      "opts": [
+       "to‘lamoq",
+       "xatcha, kichik maktub",
+       "restoran",
+       "direktor"
+      ],
+      "a": "xatcha, kichik maktub",
+      "why": "[[Это записка от мамы.]] — Bu onamdan xatcha.",
+      "say": "записка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[диктант]] — ma’nosi?",
+      "opts": [
+       "kit",
+       "nok",
+       "diktant",
+       "emas"
+      ],
+      "a": "diktant",
+      "why": "[[Мы писали диктант без словаря.]] — Biz diktantni lug‘atsiz yozdik.",
+      "say": "диктант"
+     },
+     {
+      "t": "mcq",
+      "q": "«takrorlash» ruschada qaysi?",
+      "opts": [
+       "ремень",
+       "гость",
+       "гитара",
+       "повторение"
+      ],
+      "a": "повторение",
+      "why": "[[Завтра урок повторения.]] — Ertaga takrorlash darsi.",
+      "sayA": "повторение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "misol",
+       "do‘st",
+       "o‘ylamoq",
+       "poytaxt"
+      ],
+      "a": "misol",
+      "why": "[[пример]] — misol.",
+      "say": "пример"
+     },
+     {
+      "t": "mcq",
+      "q": "«xatcha, kichik maktub» ruschada qaysi?",
+      "opts": [
+       "рядом",
+       "карта",
+       "записка",
+       "штраф"
+      ],
+      "a": "записка",
+      "why": "[[Это записка от мамы.]] — Bu onamdan xatcha.",
+      "sayA": "записка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[буфет]] — ma’nosi?",
+      "opts": [
+       "bufet",
+       "nok",
+       "emas",
+       "qahva"
+      ],
+      "a": "bufet",
+      "why": "[[Мы идём из буфета.]] — Biz bufetdan kelyapmiz.",
+      "say": "буфет"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поздравление]] — ma’nosi?",
+      "opts": [
+       "tabrik",
+       "keng",
+       "chorshanba",
+       "keyin"
+      ],
+      "a": "tabrik",
+      "why": "[[Мы читаем поздравление от друга.]] — Do‘stimizdan kelgan tabrikni o‘qiyapmiz.",
+      "say": "поздравление"
+     },
+     {
+      "t": "mcq",
+      "q": "«parta» ruschada qaysi?",
+      "opts": [
+       "парта",
+       "букет",
+       "узнавать",
+       "туда"
+      ],
+      "a": "парта",
+      "why": "[[Моя парта стоит у окна.]] — Mening partam deraza yonida turibdi.",
+      "sayA": "парта"
+     },
+     {
+      "t": "mcq",
+      "q": "«muqova» ruschada qaysi?",
+      "opts": [
+       "недалеко",
+       "друзья",
+       "обложка",
+       "осмотр"
+      ],
+      "a": "обложка",
+      "why": "[[У тетради красивая обложка.]] — Daftarning muqovasi chiroyli.",
+      "sayA": "обложка"
+     },
+     {
+      "t": "mcq",
+      "q": "«maslahat» ruschada qaysi?",
+      "opts": [
+       "таможня",
+       "красный",
+       "совет",
+       "грипп"
+      ],
+      "a": "совет",
+      "why": "[[Спасибо за хороший совет!]] — Yaxshi maslahat uchun rahmat.",
+      "sayA": "совет"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "muqova",
+       "odam, inson",
+       "dog‘",
+       "muzey"
+      ],
+      "a": "muqova",
+      "why": "[[обложка]] — muqova.",
+      "say": "обложка"
+     },
+     {
+      "t": "mcq",
+      "q": "«oshxona (maktab, ishxona)» ruschada qaysi?",
+      "opts": [
+       "номер",
+       "история",
+       "почтальон",
+       "столовая"
+      ],
+      "a": "столовая",
+      "why": "[[Мы идём из столовой.]] — Biz oshxonadan kelyapmiz.",
+      "sayA": "столовая"
+     },
+     {
+      "t": "mcq",
+      "q": "[[указка]] — ma’nosi?",
+      "opts": [
+       "ko‘rsatkich tayoqcha",
+       "kechqurun (vaqt qismi)",
+       "shashlik, kabob",
+       "tugatmoq"
+      ],
+      "a": "ko‘rsatkich tayoqcha",
+      "why": "[[У учителя длинная указка.]] — O‘qituvchida uzun ko‘rsatkich tayoqcha bor.",
+      "say": "указка"
+     },
+     {
+      "t": "mcq",
+      "q": "«tabrik» ruschada qaysi?",
+      "opts": [
+       "кассир",
+       "ребёнок",
+       "напоминать",
+       "поздравление"
+      ],
+      "a": "поздравление",
+      "why": "[[Мы читаем поздравление от друга.]] — Do‘stimizdan kelgan tabrikni o‘qiyapmiz.",
+      "sayA": "поздравление"
+     },
+     {
+      "t": "mcq",
+      "q": "«diktant» ruschada qaysi?",
+      "opts": [
+       "варить",
+       "будильник",
+       "напарник",
+       "диктант"
+      ],
+      "a": "диктант",
+      "why": "[[Мы писали диктант без словаря.]] — Biz diktantni lug‘atsiz yozdik.",
+      "sayA": "диктант"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обложка]] — ma’nosi?",
+      "opts": [
+       "kuch",
+       "muqova",
+       "yuk, bagaj",
+       "svetofor"
+      ],
+      "a": "muqova",
+      "why": "[[У тетради красивая обложка.]] — Daftarning muqovasi chiroyli.",
+      "say": "обложка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пример]] — ma’nosi?",
+      "opts": [
+       "piyoz",
+       "har (bir)",
+       "stakan",
+       "misol"
+      ],
+      "a": "misol",
+      "why": "[[Учитель написал пример.]] — O‘qituvchi misol yozdi.",
+      "say": "пример"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kiyim yechish xonasi",
+       "dugona",
+       "transport almashtirish",
+       "maslahat"
+      ],
+      "a": "maslahat",
+      "why": "[[совет]] — maslahat.",
+      "say": "совет"
+     },
+     {
+      "t": "mcq",
+      "q": "[[совет]] — ma’nosi?",
+      "opts": [
+       "e’lon",
+       "uzum",
+       "maslahat",
+       "reys"
+      ],
+      "a": "maslahat",
+      "why": "[[Спасибо за хороший совет!]] — Yaxshi maslahat uchun rahmat.",
+      "say": "совет"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘rsatkich tayoqcha» ruschada qaysi?",
+      "opts": [
+       "подружка",
+       "указка",
+       "кроссворд",
+       "банка"
+      ],
+      "a": "указка",
+      "why": "[[У учителя длинная указка.]] — O‘qituvchida uzun ko‘rsatkich tayoqcha bor.",
+      "sayA": "указка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[первоклассник]] — ma’nosi?",
+      "opts": [
+       "birinchi sinf o‘quvchisi",
+       "yuz",
+       "kilogramm",
+       "yechmoq, hal qilmoq"
+      ],
+      "a": "birinchi sinf o‘quvchisi",
+      "why": "[[У первоклассника большой рюкзак.]] — Birinchi sinf o‘quvchisining ryukzagi katta.",
+      "say": "первоклассник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[столовая]] — ma’nosi?",
+      "opts": [
+       "nevara (qiz)",
+       "aktyor",
+       "juma",
+       "oshxona (maktab, ishxona)"
+      ],
+      "a": "oshxona (maktab, ishxona)",
+      "why": "[[Мы идём из столовой.]] — Biz oshxonadan kelyapmiz.",
+      "say": "столовая"
+     },
+     {
+      "t": "mcq",
+      "q": "«birinchi sinf o‘quvchisi» ruschada qaysi?",
+      "opts": [
+       "партнёр",
+       "первоклассник",
+       "учитель",
+       "университет"
+      ],
+      "a": "первоклассник",
+      "why": "[[У первоклассника большой рюкзак.]] — Birinchi sinf o‘quvchisining ryukzagi katta.",
+      "sayA": "первоклассник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[парта]] — ma’nosi?",
+      "opts": [
+       "kesib o‘tmoq",
+       "rejalashtirmoq",
+       "parta",
+       "takt (musiqada)"
+      ],
+      "a": "parta",
+      "why": "[[Моя парта стоит у окна.]] — Mening partam deraza yonida turibdi.",
+      "say": "парта"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘qituvchilar xonasi» ruschada qaysi?",
+      "opts": [
+       "учительская",
+       "путешествие",
+       "музей",
+       "отель"
+      ],
+      "a": "учительская",
+      "why": "[[Учительская — в конце коридора.]] — O‘qituvchilar xonasi yo‘lak oxirida.",
+      "sayA": "учительская"
+     },
+     {
+      "t": "mcq",
+      "q": "«misol» ruschada qaysi?",
+      "opts": [
+       "подвал",
+       "варить",
+       "пример",
+       "тур"
+      ],
+      "a": "пример",
+      "why": "[[Учитель написал пример.]] — O‘qituvchi misol yozdi.",
+      "sayA": "пример"
+     },
+     {
+      "t": "mcq",
+      "q": "«bufet» ruschada qaysi?",
+      "opts": [
+       "внук",
+       "помогать",
+       "разговор",
+       "буфет"
+      ],
+      "a": "буфет",
+      "why": "[[Мы идём из буфета.]] — Biz bufetdan kelyapmiz.",
+      "sayA": "буфет"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘quvchi» ruschada qaysi?",
+      "opts": [
+       "беседка",
+       "книга",
+       "ученик",
+       "долго"
+      ],
+      "a": "ученик",
+      "why": "[[Новый ученик сидит рядом.]] — Yangi o‘quvchi yonimda o‘tiribdi.",
+      "sayA": "ученик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[повторение]] — ma’nosi?",
+      "opts": [
+       "sotuvchi (ayol)",
+       "maydon",
+       "takrorlash",
+       "aktyor"
+      ],
+      "a": "takrorlash",
+      "why": "[[Завтра урок повторения.]] — Ertaga takrorlash darsi.",
+      "say": "повторение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ko‘rik",
+       "takrorlash",
+       "yelim",
+       "hayot"
+      ],
+      "a": "takrorlash",
+      "why": "[[повторение]] — takrorlash.",
+      "say": "повторение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ученик]] — ma’nosi?",
+      "opts": [
+       "xatcha, kichik maktub",
+       "qimmat (qimmatga)",
+       "er-xotin",
+       "o‘quvchi"
+      ],
+      "a": "o‘quvchi",
+      "why": "[[Новый ученик сидит рядом.]] — Yangi o‘quvchi yonimda o‘tiribdi.",
+      "say": "ученик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[учительская]] — ma’nosi?",
+      "opts": [
+       "o‘qituvchilar xonasi",
+       "o‘rmon",
+       "uy bekasi, ega (ayol)",
+       "nikoh to‘yi"
+      ],
+      "a": "o‘qituvchilar xonasi",
+      "why": "[[Учительская — в конце коридора.]] — O‘qituvchilar xonasi yo‘lak oxirida.",
+      "say": "учительская"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В нашей школе есть маленький музей. Его сделал старый учитель истории.\nВот первая парта школы. Она из дерева, около неё стоит стул директора.\nВот дневник ученика. На первой странице — плохая оценка и замечание от учителя.\nЭто дневник моего дедушки! Он всегда говорил, что был отличником.\nПосле урока я рассказал ему о музее.\n«Дедушка, у тебя в дневнике замечание!» — сказал я.\nДедушка ответил: «Да, я помню. Я пел на уроке математики».\n«А потом?» — «Потом была похвала от учителя музыки!»\nОн открыл старый шкаф и взял оттуда тетрадь без обложки.\nТам было правило, пример, ещё один пример. И ни одной ошибки.\n«Это для твоего музея», — сказал дедушка.\nТеперь у нас в музее есть дневник дедушки и его тетрадь.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Muzeyni kim tashkil qilgan?",
+      "opts": [
+       "bobo",
+       "tarix o‘qituvchisi",
+       "direktor",
+       "musiqa o‘qituvchisi"
+      ],
+      "a": "tarix o‘qituvchisi",
+      "why": "[[Его сделал старый учитель истории.]]",
+      "sayA": "Его сделал старый учитель истории."
+     },
+     {
+      "t": "mcq",
+      "q": "Bobo nima uchun tanbeh olgan?",
+      "opts": [
+       "daftari yo‘qligi uchun",
+       "xato yozgani uchun",
+       "matematika darsida kuylagani uchun",
+       "darsga kech kelgani uchun"
+      ],
+      "a": "matematika darsida kuylagani uchun",
+      "why": "[[Я пел на уроке математики]]",
+      "sayA": "Я пел на уроке математики"
+     },
+     {
+      "t": "mcq",
+      "q": "Bobo muzeyga nima berdi?",
+      "opts": [
+       "parta",
+       "yangi lug‘at",
+       "muqovasiz daftar",
+       "stul"
+      ],
+      "a": "muqovasiz daftar",
+      "why": "[[тетрадь без обложки]]",
+      "sayA": "тетрадь без обложки"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Maktabdan keyin",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Алишер, откуда ты идёшь?\nB: Из школы. После урока я был у директора.\nA: У директора? Почему?\nB: Всё хорошо, мама. Это была похвала!\nA: За что?\nB: Я написал диктант без ошибки, а потом решил трудную задачу.\nA: Молодец! Вот конверт, это письмо от бабушки для тебя.\nB: Ура! Прочитаю после обеда.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Алишер, откуда ты идёшь?",
+       "Ура! Прочитаю после обеда.",
+       "Я написал диктант без ошибки, а потом решил трудную задачу.",
+       "У директора? Почему?"
+      ],
+      "a": "Алишер, откуда ты идёшь?",
+      "why": "[[Алишер, откуда ты идёшь?]]",
+      "say": "Алишер, откуда ты идёшь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я написал диктант без ошибки, а потом решил трудную задачу.",
+       "У директора? Почему?",
+       "Всё хорошо, мама. Это была похвала!",
+       "Из школы. После урока я был у директора."
+      ],
+      "a": "Из школы. После урока я был у директора.",
+      "why": "[[Из школы. После урока я был у директора.]]",
+      "say": "Из школы. После урока я был у директора."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Из школы. После урока я был у директора.",
+       "Всё хорошо, мама. Это была похвала!",
+       "У директора? Почему?",
+       "Молодец! Вот конверт, это письмо от бабушки для тебя."
+      ],
+      "a": "У директора? Почему?",
+      "why": "[[У директора? Почему?]]",
+      "say": "У директора? Почему?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "За что?",
+       "Алишер, откуда ты идёшь?",
+       "Ура! Прочитаю после обеда.",
+       "Всё хорошо, мама. Это была похвала!"
+      ],
+      "a": "Всё хорошо, мама. Это была похвала!",
+      "why": "[[Всё хорошо, мама. Это была похвала!]]",
+      "say": "Всё хорошо, мама. Это была похвала!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "У директора? Почему?",
+       "Алишер, откуда ты идёшь?",
+       "Всё хорошо, мама. Это была похвала!",
+       "За что?"
+      ],
+      "a": "За что?",
+      "why": "[[За что?]]",
+      "say": "За что?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Молодец! Вот конверт, это письмо от бабушки для тебя.",
+       "За что?",
+       "Я написал диктант без ошибки, а потом решил трудную задачу.",
+       "Ура! Прочитаю после обеда."
+      ],
+      "a": "Я написал диктант без ошибки, а потом решил трудную задачу.",
+      "why": "[[Я написал диктант без ошибки, а потом решил трудную задачу.]]",
+      "say": "Я написал диктант без ошибки, а потом решил трудную задачу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Всё хорошо, мама. Это была похвала!",
+       "Алишер, откуда ты идёшь?",
+       "Молодец! Вот конверт, это письмо от бабушки для тебя.",
+       "Я написал диктант без ошибки, а потом решил трудную задачу."
+      ],
+      "a": "Молодец! Вот конверт, это письмо от бабушки для тебя.",
+      "why": "[[Молодец! Вот конверт, это письмо от бабушки для тебя.]]",
+      "say": "Молодец! Вот конверт, это письмо от бабушки для тебя."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Всё хорошо, мама. Это была похвала!",
+       "Ура! Прочитаю после обеда.",
+       "Я написал диктант без ошибки, а потом решил трудную задачу.",
+       "Алишер, откуда ты идёшь?"
+      ],
+      "a": "Ура! Прочитаю после обеда.",
+      "why": "[[Ура! Прочитаю после обеда.]]",
+      "say": "Ура! Прочитаю после обеда."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisher darsdan keyin qayerda edi?",
+      "opts": [
+       "do‘stinikida",
+       "sport zalida",
+       "bufetda",
+       "direktorning oldida"
+      ],
+      "a": "direktorning oldida",
+      "why": "[[После урока я был у директора.]]",
+      "say": "Из школы. После урока я был у директора."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisher nimani xatosiz yozdi?",
+      "opts": [
+       "xatni",
+       "diktantni",
+       "misolni",
+       "inshoni"
+      ],
+      "a": "diktantni",
+      "why": "[[Я написал диктант без ошибки]]",
+      "say": "Я написал диктант без ошибки, а потом решил трудную задачу."
+     },
+     {
+      "t": "mcq",
+      "q": "Xat kimdan?",
+      "opts": [
+       "do‘stidan",
+       "buvisidan",
+       "direktordan",
+       "onasidan"
+      ],
+      "a": "buvisidan",
+      "why": "[[это письмо от бабушки для тебя]]",
+      "say": "Молодец! Вот конверт, это письмо от бабушки для тебя."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Maktabingiz (yoki kursingiz) haqida yozing: nima bor, nima yo‘q, kimda nima bor, darsdan keyin nima qilasiz.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 22,
+    "min_words": 22,
+    "model": "Наша школа около парка. У нас есть спортзал и буфет, но нет музея. У моего друга новый рюкзак. Вчера не было урока истории. После школы я иду из класса домой. От школы до дома десять минут. Вечером я читаю письмо от сестры.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

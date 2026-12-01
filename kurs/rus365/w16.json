@@ -1,0 +1,4833 @@
+[
+ {
+  "day": 106,
+  "title": "С братом, с учителем — kim bilan?",
+  "focus": "«Kim bilan?» savoliga erkak va o‘rta roddagi otlar bilan javob berasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: С братом, с учителем — kim bilan?",
+    "min": 12,
+    "explain": "Tvoritelniy kelishik: [[с кем?]] — kim bilan? [[с чем?]] — nima bilan?\nHamroh yoki qo‘shimcha: **с** + tvoritelniy.\n\n**Erkak, undosh → -ом:** брат → [[с братом]], друг → [[с другом]], Иван → [[с Иваном]]\n**Erkak, -ь / -й → -ем:** учитель → [[с учителем]], Дмитрий → [[с Дмитрием]]; urg‘uli bo‘lsa **-ём:** словарь → [[со словарём]]\n**O‘rta, -о → -ом, -е → -ем:** молоко → [[с молоком]], варенье → [[с вареньем]]\n**ж, ш, ч, щ, ц dan keyin:** urg‘uli **-ом**: врач → [[с врачом]], отец → [[с отцом]]; urg‘usiz **-ем**: товарищ → [[с товарищем]], месяц → [[с месяцем]]\n\nUnli tushadi: отец → [[с отцом]], день → [[с днём]].\n\n[[Я гуляю с братом.]] — Akam bilan sayr qilyapman.\n[[Нодира говорит с учителем.]] — Nodira o‘qituvchi bilan gaplashyapti.\n[[Мы играем в футбол с Тимуром.]] — Biz Timur bilan futbol o‘ynaymiz.\n[[Чай с сахаром, пожалуйста.]] — Shakarli choy bering, iltimos.\n[[С кем ты живёшь?]] — Kim bilan yashaysan?\n\nO‘zbekchada «bilan» otdan keyin turadi, ruschada **с** otdan oldin turadi va ot ham o‘zgaradi.\n⚠️ [[приятель]] — oshna, tanish (yaqin do‘st — [[друг]]). [[партнёр]] — sherik, faqat biznesda emas, o‘yin va raqsda ham.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я гуляю с брат___.]]",
+      "opts": [
+       "ой",
+       "ом",
+       "ем",
+       "а"
+      ],
+      "a": "ом",
+      "why": "Undosh → **-ом**: [[с братом]]",
+      "sayA": "Я гуляю с братом."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мама говорит с учител___.]]",
+      "opts": [
+       "ом",
+       "ью",
+       "ем",
+       "ой"
+      ],
+      "a": "ем",
+      "why": "-ь → **-ем**: [[с учителем]]",
+      "sayA": "Мама говорит с учителем."
+     },
+     {
+      "t": "mcq",
+      "q": "«Dadam bilan» ([[отец]]):",
+      "opts": [
+       "с отцем",
+       "с отца",
+       "с отецом",
+       "с отцом"
+      ],
+      "a": "с отцом",
+      "why": "Unli tushadi, urg‘u oxirida: [[с отцом]]",
+      "say": "отец"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я пью кофе с молоком.]] — ma’nosi?",
+      "opts": [
+       "Men sut sotib olaman.",
+       "Men qahva ham, sut ham ichmayman.",
+       "Men qahvani sutsiz ichaman.",
+       "Men sutli qahva ichaman."
+      ],
+      "a": "Men sutli qahva ichaman.",
+      "why": "[[кофе с молоком]] — sutli qahva.",
+      "say": "Я пью кофе с молоком."
+     },
+     {
+      "t": "mcq",
+      "q": "[[— С кем ты дружишь?]] Javob:",
+      "opts": [
+       "Тимур.",
+       "С Тимуром.",
+       "С Тимур.",
+       "С Тимура."
+      ],
+      "a": "С Тимуром.",
+      "why": "Kim bilan? — [[С Тимуром.]]",
+      "say": "— С кем ты дружишь?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Shifokor bilan» ([[врач]]):",
+      "opts": [
+       "с врачой",
+       "с врачом",
+       "с врачем",
+       "с врача"
+      ],
+      "a": "с врачом",
+      "why": "Urg‘uli: [[с врачом]]",
+      "say": "врач"
+     },
+     {
+      "t": "gap",
+      "q": "«Men Ivan bilan ishlayman»: [[Я работаю с ___.]]",
+      "a": "Иваном",
+      "why": "Undosh → **-ом**: [[с Иваном]]",
+      "sayA": "Я работаю с Иваном."
+     },
+     {
+      "t": "gap",
+      "q": "«Limonli choy» ([[лимон]]): [[Чай с ___, пожалуйста.]]",
+      "a": "лимоном",
+      "why": "[[чай с лимоном]]",
+      "sayA": "Чай с лимоном, пожалуйста."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "одноклассник",
+      "pos": "",
+      "uz": "sinfdosh",
+      "ex": "Я делаю уроки с одноклассником. — Darslarni sinfdoshim bilan qilaman",
+      "pic": "🧑‍🎓"
+     },
+     {
+      "w": "напарник",
+      "pos": "",
+      "uz": "sherik (ishda)",
+      "ex": "Водитель разговаривает с напарником. — Haydovchi sherigi bilan suhbatlashyapti",
+      "pic": "💼"
+     },
+     {
+      "w": "приятель",
+      "pos": "",
+      "uz": "oshna, o‘rtoq",
+      "ex": "Вчера я гулял с приятелем. — Kecha oshnam bilan sayr qildim",
+      "pic": "🙋‍♂️"
+     },
+     {
+      "w": "партнёр",
+      "pos": "",
+      "uz": "sherik, hamkor",
+      "ex": "Она танцует с новым партнёром. — U yangi sherigi bilan raqsga tushyapti",
+      "pic": "💃"
+     },
+     {
+      "w": "дружить",
+      "pos": "",
+      "uz": "do‘st bo‘lmoq",
+      "ex": "Мы дружим с Алишером. — Biz Alisher bilan do‘stmiz",
+      "pic": "🤝"
+     },
+     {
+      "w": "разговаривать",
+      "pos": "",
+      "uz": "suhbatlashmoq",
+      "ex": "Папа разговаривает с врачом. — Dadam shifokor bilan suhbatlashyapti",
+      "pic": "🗣️"
+     },
+     {
+      "w": "собеседник",
+      "pos": "",
+      "uz": "suhbatdosh",
+      "ex": "Он вежливо говорит с собеседником. — U suhbatdoshi bilan xushmuomala gaplashadi",
+      "pic": "🗣️"
+     },
+     {
+      "w": "болтать",
+      "pos": "",
+      "uz": "valaqlashmoq",
+      "ex": "Не болтай с соседом на уроке! — Darsda qo‘shning bilan valaqlashma!",
+      "pic": "💬"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«oshna, o‘rtoq» ruschada qaysi?",
+      "opts": [
+       "приятель",
+       "светофор",
+       "скидка",
+       "муж"
+      ],
+      "a": "приятель",
+      "why": "[[Вчера я гулял с приятелем.]] — Kecha oshnam bilan sayr qildim.",
+      "sayA": "приятель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дружить]] — ma’nosi?",
+      "opts": [
+       "sviter",
+       "litr",
+       "do‘st bo‘lmoq",
+       "suhbatdosh"
+      ],
+      "a": "do‘st bo‘lmoq",
+      "why": "[[Мы дружим с Алишером.]] — Biz Alisher bilan do‘stmiz.",
+      "say": "дружить"
+     },
+     {
+      "t": "mcq",
+      "q": "«sherik, hamkor» ruschada qaysi?",
+      "opts": [
+       "капуста",
+       "банк",
+       "наконец",
+       "партнёр"
+      ],
+      "a": "партнёр",
+      "why": "[[Она танцует с новым партнёром.]] — U yangi sherigi bilan raqsga tushyapti.",
+      "sayA": "партнёр"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приятель]] — ma’nosi?",
+      "opts": [
+       "eshik",
+       "sanatoriy",
+       "oshna, o‘rtoq",
+       "retsept"
+      ],
+      "a": "oshna, o‘rtoq",
+      "why": "[[Вчера я гулял с приятелем.]] — Kecha oshnam bilan sayr qildim.",
+      "say": "приятель"
+     },
+     {
+      "t": "mcq",
+      "q": "«sherik (ishda)» ruschada qaysi?",
+      "opts": [
+       "балкон",
+       "напарник",
+       "гараж",
+       "находить"
+      ],
+      "a": "напарник",
+      "why": "[[Водитель разговаривает с напарником.]] — Haydovchi sherigi bilan suhbatlashyapti.",
+      "sayA": "напарник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[болтать]] — ma’nosi?",
+      "opts": [
+       "uyga",
+       "tun",
+       "xayr (do‘stona)",
+       "valaqlashmoq"
+      ],
+      "a": "valaqlashmoq",
+      "why": "[[Не болтай с соседом на уроке!]] — Darsda qo‘shning bilan valaqlashma!.",
+      "say": "болтать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yarmarka",
+       "yutmoq (o‘yinda)",
+       "do‘st bo‘lmoq",
+       "mol, mahsulot"
+      ],
+      "a": "do‘st bo‘lmoq",
+      "why": "[[дружить]] — do‘st bo‘lmoq.",
+      "say": "дружить"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tez-tez",
+       "bo‘lak, parcha",
+       "ota-ona",
+       "oshna, o‘rtoq"
+      ],
+      "a": "oshna, o‘rtoq",
+      "why": "[[приятель]] — oshna, o‘rtoq.",
+      "say": "приятель"
+     },
+     {
+      "t": "mcq",
+      "q": "«valaqlashmoq» ruschada qaysi?",
+      "opts": [
+       "обратно",
+       "напарник",
+       "болтать",
+       "гроза"
+      ],
+      "a": "болтать",
+      "why": "[[Не болтай с соседом на уроке!]] — Darsda qo‘shning bilan valaqlashma!.",
+      "sayA": "болтать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[разговаривать]] — ma’nosi?",
+      "opts": [
+       "mototsikl",
+       "xiyobonli keng ko‘cha",
+       "soat (asbob)",
+       "suhbatlashmoq"
+      ],
+      "a": "suhbatlashmoq",
+      "why": "[[Папа разговаривает с врачом.]] — Dadam shifokor bilan suhbatlashyapti.",
+      "say": "разговаривать"
+     },
+     {
+      "t": "mcq",
+      "q": "«suhbatdosh» ruschada qaysi?",
+      "opts": [
+       "гитара",
+       "сум",
+       "собеседник",
+       "навигатор"
+      ],
+      "a": "собеседник",
+      "why": "[[Он вежливо говорит с собеседником.]] — U suhbatdoshi bilan xushmuomala gaplashadi.",
+      "sayA": "собеседник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[одноклассник]] — ma’nosi?",
+      "opts": [
+       "olov",
+       "sinfdosh",
+       "ba’zan",
+       "jazirama, issiq"
+      ],
+      "a": "sinfdosh",
+      "why": "[[Я делаю уроки с одноклассником.]] — Darslarni sinfdoshim bilan qilaman.",
+      "say": "одноклассник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[собеседник]] — ma’nosi?",
+      "opts": [
+       "roppa-rosa",
+       "safar",
+       "bayroq",
+       "suhbatdosh"
+      ],
+      "a": "suhbatdosh",
+      "why": "[[Он вежливо говорит с собеседником.]] — U suhbatdoshi bilan xushmuomala gaplashadi.",
+      "say": "собеседник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[партнёр]] — ma’nosi?",
+      "opts": [
+       "garaj",
+       "kun",
+       "sherik, hamkor",
+       "limonad"
+      ],
+      "a": "sherik, hamkor",
+      "why": "[[Она танцует с новым партнёром.]] — U yangi sherigi bilan raqsga tushyapti.",
+      "say": "партнёр"
+     },
+     {
+      "t": "mcq",
+      "q": "[[напарник]] — ma’nosi?",
+      "opts": [
+       "zavod",
+       "qo‘lqop (besh barmoqli)",
+       "mushuk (erkak)",
+       "sherik (ishda)"
+      ],
+      "a": "sherik (ishda)",
+      "why": "[[Водитель разговаривает с напарником.]] — Haydovchi sherigi bilan suhbatlashyapti.",
+      "say": "напарник"
+     },
+     {
+      "t": "mcq",
+      "q": "«sinfdosh» ruschada qaysi?",
+      "opts": [
+       "одноклассник",
+       "взвешивать",
+       "прохожий",
+       "зебра"
+      ],
+      "a": "одноклассник",
+      "why": "[[Я делаю уроки с одноклассником.]] — Darslarni sinfdoshim bilan qilaman.",
+      "sayA": "одноклассник"
+     },
+     {
+      "t": "mcq",
+      "q": "«do‘st bo‘lmoq» ruschada qaysi?",
+      "opts": [
+       "до свидания",
+       "бассейн",
+       "градус",
+       "дружить"
+      ],
+      "a": "дружить",
+      "why": "[[Мы дружим с Алишером.]] — Biz Alisher bilan do‘stmiz.",
+      "sayA": "дружить"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "uzoq (vaqt)",
+       "xaridor",
+       "ko‘tarib bormoq",
+       "sinfdosh"
+      ],
+      "a": "sinfdosh",
+      "why": "[[одноклассник]] — sinfdosh.",
+      "say": "одноклассник"
+     },
+     {
+      "t": "mcq",
+      "q": "«suhbatlashmoq» ruschada qaysi?",
+      "opts": [
+       "самолёт",
+       "здесь",
+       "барабан",
+       "разговаривать"
+      ],
+      "a": "разговаривать",
+      "why": "[[Папа разговаривает с врачом.]] — Dadam shifokor bilan suhbatlashyapti.",
+      "sayA": "разговаривать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dugona",
+       "besh yuz",
+       "masxaraboz, kloun",
+       "suhbatlashmoq"
+      ],
+      "a": "suhbatlashmoq",
+      "why": "[[разговаривать]] — suhbatlashmoq.",
+      "say": "разговаривать"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Алишер и Тимур — одноклассники. Они давно дружат.\nВ классе Алишер сидит с Тимуром, в столовой они тоже вместе.\nАлишер любит математику, а Тимур — английский язык.\nОни часто делают уроки вместе и часто спорят.\nТимур пьёт чай с лимоном, а Алишер — с молоком.\n«Чай с молоком — это не чай!» — говорит Тимур.\nВчера Тимур обедал дома с Алишером и с его отцом.\nНа столе был суп с мясом и чай.\nОтец спросил: «Тимур, чай с лимоном или с молоком?»\n«С молоком, пожалуйста», — ответил Тимур.\nАлишер долго смотрел на него.\n«А что? — сказал Тимур. — С другом спорю, а с его отцом — нет!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Alisher va Timur kimlar?",
+      "opts": [
+       "aka-uka",
+       "qo‘shnilar",
+       "hamkasblar",
+       "sinfdoshlar"
+      ],
+      "a": "sinfdoshlar",
+      "why": "[[Алишер и Тимур — одноклассники.]]",
+      "sayA": "Алишер и Тимур — одноклассники."
+     },
+     {
+      "t": "mcq",
+      "q": "Timur odatda choyni nima bilan ichadi?",
+      "opts": [
+       "asal bilan",
+       "shakar bilan",
+       "limon bilan",
+       "sut bilan"
+      ],
+      "a": "limon bilan",
+      "why": "[[Тимур пьёт чай с лимоном]]",
+      "sayA": "Тимур пьёт чай с лимоном"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega Timur sutli choy so‘radi?",
+      "opts": [
+       "limonni yoqtirmaydi",
+       "do‘stining otasi bilan bahslashmaydi",
+       "limon yo‘q edi",
+       "sutli choyni yaxshi ko‘radi"
+      ],
+      "a": "do‘stining otasi bilan bahslashmaydi",
+      "why": "[[С другом спорю, а с его отцом — нет!]]",
+      "sayA": "С другом спорю, а с его отцом — нет!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Вчера в кино",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Максим, с кем ты был вчера в кино?\nB: С Дмитрием. Мы вместе работаем.\nA: А, твой коллега! А какой был фильм?\nB: Комедия. Потом мы пили кофе и разговаривали.\nA: Кофе с молоком?\nB: Я с молоком, а Дмитрий с сахаром.\nA: А я вчера весь вечер спорил с братом.\nB: Опять? Не спорь с братом, приятель, он умный!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А я вчера весь вечер спорил с братом.",
+       "Опять? Не спорь с братом, приятель, он умный!",
+       "Максим, с кем ты был вчера в кино?",
+       "Комедия. Потом мы пили кофе и разговаривали."
+      ],
+      "a": "Максим, с кем ты был вчера в кино?",
+      "why": "[[Максим, с кем ты был вчера в кино?]]",
+      "say": "Максим, с кем ты был вчера в кино?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим, с кем ты был вчера в кино?",
+       "С Дмитрием. Мы вместе работаем.",
+       "Кофе с молоком?",
+       "Я с молоком, а Дмитрий с сахаром."
+      ],
+      "a": "С Дмитрием. Мы вместе работаем.",
+      "why": "[[С Дмитрием. Мы вместе работаем.]]",
+      "say": "С Дмитрием. Мы вместе работаем."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Опять? Не спорь с братом, приятель, он умный!",
+       "С Дмитрием. Мы вместе работаем.",
+       "Комедия. Потом мы пили кофе и разговаривали.",
+       "А, твой коллега! А какой был фильм?"
+      ],
+      "a": "А, твой коллега! А какой был фильм?",
+      "why": "[[А, твой коллега! А какой был фильм?]]",
+      "say": "А, твой коллега! А какой был фильм?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим, с кем ты был вчера в кино?",
+       "А я вчера весь вечер спорил с братом.",
+       "А, твой коллега! А какой был фильм?",
+       "Комедия. Потом мы пили кофе и разговаривали."
+      ],
+      "a": "Комедия. Потом мы пили кофе и разговаривали.",
+      "why": "[[Комедия. Потом мы пили кофе и разговаривали.]]",
+      "say": "Комедия. Потом мы пили кофе и разговаривали."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Опять? Не спорь с братом, приятель, он умный!",
+       "А я вчера весь вечер спорил с братом.",
+       "Кофе с молоком?",
+       "А, твой коллега! А какой был фильм?"
+      ],
+      "a": "Кофе с молоком?",
+      "why": "[[Кофе с молоком?]]",
+      "say": "Кофе с молоком?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я с молоком, а Дмитрий с сахаром.",
+       "Максим, с кем ты был вчера в кино?",
+       "С Дмитрием. Мы вместе работаем.",
+       "Комедия. Потом мы пили кофе и разговаривали."
+      ],
+      "a": "Я с молоком, а Дмитрий с сахаром.",
+      "why": "[[Я с молоком, а Дмитрий с сахаром.]]",
+      "say": "Я с молоком, а Дмитрий с сахаром."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Комедия. Потом мы пили кофе и разговаривали.",
+       "Я с молоком, а Дмитрий с сахаром.",
+       "С Дмитрием. Мы вместе работаем.",
+       "А я вчера весь вечер спорил с братом."
+      ],
+      "a": "А я вчера весь вечер спорил с братом.",
+      "why": "[[А я вчера весь вечер спорил с братом.]]",
+      "say": "А я вчера весь вечер спорил с братом."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Опять? Не спорь с братом, приятель, он умный!",
+       "А я вчера весь вечер спорил с братом.",
+       "Кофе с молоком?",
+       "Максим, с кем ты был вчера в кино?"
+      ],
+      "a": "Опять? Не спорь с братом, приятель, он умный!",
+      "why": "[[Опять? Не спорь с братом, приятель, он умный!]]",
+      "say": "Опять? Не спорь с братом, приятель, он умный!"
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim kinoda kim bilan bo‘lgan?",
+      "opts": [
+       "yolg‘iz",
+       "Dmitriy bilan",
+       "Ivan bilan",
+       "akasi bilan"
+      ],
+      "a": "Dmitriy bilan",
+      "why": "[[С Дмитрием.]]",
+      "say": "С Дмитрием. Мы вместе работаем."
+     },
+     {
+      "t": "mcq",
+      "q": "Dmitriy qahvani qanday ichdi?",
+      "opts": [
+       "limon bilan",
+       "sut bilan",
+       "shakar bilan",
+       "asal bilan"
+      ],
+      "a": "shakar bilan",
+      "why": "[[а Дмитрий с сахаром]]",
+      "say": "Я с молоком, а Дмитрий с сахаром."
+     },
+     {
+      "t": "mcq",
+      "q": "A kecha kechqurun nima qildi?",
+      "opts": [
+       "akasi (ukasi) bilan bahslashdi",
+       "kino ko‘rdi",
+       "ishladi",
+       "do‘sti bilan sayr qildi"
+      ],
+      "a": "akasi (ukasi) bilan bahslashdi",
+      "why": "[[спорил с братом]]",
+      "say": "А я вчера весь вечер спорил с братом."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Do‘stingiz haqida 5 gap yozing: kim bilan o‘tirasiz, o‘ynaysiz, nima bilan choy ichasiz.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 20,
+    "min_words": 20,
+    "model": "Мой хороший друг — Сардор. Я сижу в классе с Сардором. Мы вместе играем в футбол. Иногда я спорю с другом, но недолго. Мы любим чай с лимоном.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 107,
+  "title": "С мамой, с Наташей, с дочерью",
+  "focus": "Ayol rodidagi otlar bilan «kim bilan?» savoliga javob berasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: С мамой, с Наташей, с дочерью",
+    "min": 12,
+    "explain": "**-а → -ой:** мама → [[с мамой]], сестра → [[с сестрой]], Ольга → [[с Ольгой]]\n**-я → -ей:** тётя → [[с тётей]], Мария → [[с Марией]]; urg‘uli bo‘lsa **-ёй:** семья → [[с семьёй]]\n**ж, ш, ч, щ, ц + а:** urg‘usiz **-ей**: Наташа → [[с Наташей]], учительница → [[с учительницей]]; urg‘uli **-ой**: свеча → [[со свечой]]\n**-ь (ayol rodi) → -ью:** соль → [[с солью]], дверь → [[с дверью]]\nMaxsus: мать → [[с матерью]], дочь → [[с дочерью]]\n\n**Erkak, lekin -а / -я:** папа → [[с папой]], дедушка → [[с дедушкой]], дядя → [[с дядей]], коллега → [[с коллегой]]\n\n[[Я гуляю с сестрой.]] — Opam bilan sayr qilyapman.\n[[Ольга живёт с бабушкой.]] — Olga buvisi bilan yashaydi.\n[[Отец играет с дочерью.]] — Ota qizi bilan o‘ynayapti.\n[[Мадина говорит с Наташей.]] — Madina Natasha bilan gaplashyapti.\n[[Мы едем на дачу с семьёй.]] — Biz oila bilan dala hovliga ketyapmiz.\n[[Я пью чай с мятой.]] — Men yalpizli choy ichaman.\n\nIkki undosh bilan boshlansa, talaffuz uchun ba’zan **со**: [[со сметаной]], [[со мной]].\nUrg‘u: племЯнник, одноклАссница, встрЕча.\n⚠️ [[пара]] — juftlik; universitetda esa 80–90 daqiqalik dars: [[У нас сегодня одна пара.]]",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я гуляю с сестр___.]]",
+      "opts": [
+       "ом",
+       "ью",
+       "ей",
+       "ой"
+      ],
+      "a": "ой",
+      "why": "-а → **-ой**: [[с сестрой]]",
+      "sayA": "Я гуляю с сестрой."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он говорит с Наташ___.]]",
+      "opts": [
+       "ью",
+       "ей",
+       "ой",
+       "ом"
+      ],
+      "a": "ей",
+      "why": "ш dan keyin urg‘usiz: [[с Наташей]]",
+      "sayA": "Он говорит с Наташей."
+     },
+     {
+      "t": "mcq",
+      "q": "«Qizi bilan» ([[дочь]]):",
+      "opts": [
+       "с дочей",
+       "с дочью",
+       "с дочерем",
+       "с дочерью"
+      ],
+      "a": "с дочерью",
+      "why": "Maxsus shakl: [[с дочерью]]",
+      "say": "дочь"
+     },
+     {
+      "t": "mcq",
+      "q": "«Dadam bilan» ([[папа]]):",
+      "opts": [
+       "с папе",
+       "с папом",
+       "с папу",
+       "с папой"
+      ],
+      "a": "с папой",
+      "why": "-а bilan tugaydi: [[с папой]]",
+      "say": "папа"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ольга живёт с бабушкой.]] — ma’nosi?",
+      "opts": [
+       "Olga buvisini sevadi.",
+       "Buvisi Olgani kutyapti.",
+       "Olga buvisini ko‘rdi.",
+       "Olga buvisi bilan yashaydi."
+      ],
+      "a": "Olga buvisi bilan yashaydi.",
+      "why": "[[с бабушкой]] — buvisi bilan.",
+      "say": "Ольга живёт с бабушкой."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi shakl XATO?",
+      "opts": [
+       "с тётей",
+       "с семьёй",
+       "с дядей",
+       "с тётем"
+      ],
+      "a": "с тётем",
+      "why": "тётя → [[с тётей]]",
+      "sayA": "с тётей"
+     },
+     {
+      "t": "gap",
+      "q": "«Men Anna bilan ishlayman»: [[Я работаю с ___.]]",
+      "a": "Анной",
+      "why": "[[с Анной]]",
+      "sayA": "Я работаю с Анной."
+     },
+     {
+      "t": "gap",
+      "q": "«Yalpizli choy» ([[мята]]): [[Чай с ___, пожалуйста.]]",
+      "a": "мятой",
+      "why": "[[чай с мятой]]",
+      "sayA": "Чай с мятой, пожалуйста."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "няня",
+      "pos": "",
+      "uz": "enaga",
+      "ex": "Девочка гуляет с няней. — Qizcha enagasi bilan sayr qilyapti",
+      "pic": "👩‍🍼"
+     },
+     {
+      "w": "одноклассница",
+      "pos": "",
+      "uz": "sinfdosh qiz",
+      "ex": "Лола сидит с одноклассницей. — Lola sinfdosh qiz bilan o‘tiradi",
+      "pic": "👩‍🎓"
+     },
+     {
+      "w": "ровесник",
+      "pos": "",
+      "uz": "tengdosh",
+      "ex": "Сын играет с ровесником. — O‘g‘lim tengdoshi bilan o‘ynayapti",
+      "pic": "👬"
+     },
+     {
+      "w": "племянница",
+      "pos": "",
+      "uz": "jiyan (qiz)",
+      "ex": "Тётя гуляет с племянницей. — Xola jiyani bilan sayr qilyapti",
+      "pic": "👧"
+     },
+     {
+      "w": "подружка",
+      "pos": "",
+      "uz": "dugona, o‘rtoq qiz",
+      "ex": "Лола болтает с подружкой. — Lola dugonasi bilan valaqlashyapti",
+      "pic": "👯"
+     },
+     {
+      "w": "попутчица",
+      "pos": "",
+      "uz": "hamroh, yo‘ldosh (ayol)",
+      "ex": "В поезде я говорила с попутчицей. — Poyezdda yo‘ldoshim bilan gaplashdim",
+      "pic": "🚆"
+     },
+     {
+      "w": "встреча",
+      "pos": "",
+      "uz": "uchrashuv",
+      "ex": "Завтра у меня встреча с Ольгой. — Ertaga Olga bilan uchrashuvim bor",
+      "pic": "☕"
+     },
+     {
+      "w": "знакомая",
+      "pos": "",
+      "uz": "tanish (ayol)",
+      "ex": "Мама пьёт чай со знакомой. — Onam tanishi bilan choy ichyapti",
+      "pic": "👩"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qidirmoq, izlamoq",
+       "nevara (o‘g‘il)",
+       "hamroh, yo‘ldosh (ayol)",
+       "tarvuz"
+      ],
+      "a": "hamroh, yo‘ldosh (ayol)",
+      "why": "[[попутчица]] — hamroh, yo‘ldosh (ayol).",
+      "say": "попутчица"
+     },
+     {
+      "t": "mcq",
+      "q": "[[попутчица]] — ma’nosi?",
+      "opts": [
+       "hamroh, yo‘ldosh (ayol)",
+       "to‘qimoq (jun ip bilan)",
+       "supurgi",
+       "birga"
+      ],
+      "a": "hamroh, yo‘ldosh (ayol)",
+      "why": "[[В поезде я говорила с попутчицей.]] — Poyezdda yo‘ldoshim bilan gaplashdim.",
+      "say": "попутчица"
+     },
+     {
+      "t": "mcq",
+      "q": "«jiyan (qiz)» ruschada qaysi?",
+      "opts": [
+       "молоко",
+       "утка",
+       "племянница",
+       "рассказывать"
+      ],
+      "a": "племянница",
+      "why": "[[Тётя гуляет с племянницей.]] — Xola jiyani bilan sayr qilyapti.",
+      "sayA": "племянница"
+     },
+     {
+      "t": "mcq",
+      "q": "[[знакомая]] — ma’nosi?",
+      "opts": [
+       "yoqmoq",
+       "tanish (ayol)",
+       "qarag‘ay",
+       "tutmoq (baliq va h.k.)"
+      ],
+      "a": "tanish (ayol)",
+      "why": "[[Мама пьёт чай со знакомой.]] — Onam tanishi bilan choy ichyapti.",
+      "say": "знакомая"
+     },
+     {
+      "t": "mcq",
+      "q": "«sinfdosh qiz» ruschada qaysi?",
+      "opts": [
+       "говорить",
+       "клуб",
+       "бульвар",
+       "одноклассница"
+      ],
+      "a": "одноклассница",
+      "why": "[[Лола сидит с одноклассницей.]] — Lola sinfdosh qiz bilan o‘tiradi.",
+      "sayA": "одноклассница"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jiyan (qiz)",
+       "xushchaqchaq",
+       "mana",
+       "orqaga, qaytib"
+      ],
+      "a": "jiyan (qiz)",
+      "why": "[[племянница]] — jiyan (qiz).",
+      "say": "племянница"
+     },
+     {
+      "t": "mcq",
+      "q": "«uchrashuv» ruschada qaysi?",
+      "opts": [
+       "кинотеатр",
+       "сестрёнка",
+       "понедельник",
+       "встреча"
+      ],
+      "a": "встреча",
+      "why": "[[Завтра у меня встреча с Ольгой.]] — Ertaga Olga bilan uchrashuvim bor.",
+      "sayA": "встреча"
+     },
+     {
+      "t": "mcq",
+      "q": "[[племянница]] — ma’nosi?",
+      "opts": [
+       "o‘rmon",
+       "jiyan (qiz)",
+       "kiyim, kiyim-kechak",
+       "e’lon"
+      ],
+      "a": "jiyan (qiz)",
+      "why": "[[Тётя гуляет с племянницей.]] — Xola jiyani bilan sayr qilyapti.",
+      "say": "племянница"
+     },
+     {
+      "t": "mcq",
+      "q": "[[встреча]] — ma’nosi?",
+      "opts": [
+       "uchrashuv",
+       "o‘g‘il",
+       "retsept",
+       "tarix; voqea"
+      ],
+      "a": "uchrashuv",
+      "why": "[[Завтра у меня встреча с Ольгой.]] — Ertaga Olga bilan uchrashuvim bor.",
+      "say": "встреча"
+     },
+     {
+      "t": "mcq",
+      "q": "«hamroh, yo‘ldosh (ayol)» ruschada qaysi?",
+      "opts": [
+       "попутчица",
+       "парк",
+       "подруга",
+       "ехать"
+      ],
+      "a": "попутчица",
+      "why": "[[В поезде я говорила с попутчицей.]] — Poyezdda yo‘ldoshim bilan gaplashdim.",
+      "sayA": "попутчица"
+     },
+     {
+      "t": "mcq",
+      "q": "«enaga» ruschada qaysi?",
+      "opts": [
+       "свежий",
+       "няня",
+       "акварель",
+       "сувенир"
+      ],
+      "a": "няня",
+      "why": "[[Девочка гуляет с няней.]] — Qizcha enagasi bilan sayr qilyapti.",
+      "sayA": "няня"
+     },
+     {
+      "t": "mcq",
+      "q": "«tanish (ayol)» ruschada qaysi?",
+      "opts": [
+       "белый",
+       "аэропорт",
+       "касса",
+       "знакомая"
+      ],
+      "a": "знакомая",
+      "why": "[[Мама пьёт чай со знакомой.]] — Onam tanishi bilan choy ichyapti.",
+      "sayA": "знакомая"
+     },
+     {
+      "t": "mcq",
+      "q": "«dugona, o‘rtoq qiz» ruschada qaysi?",
+      "opts": [
+       "плохо",
+       "подружка",
+       "ящик",
+       "читать"
+      ],
+      "a": "подружка",
+      "why": "[[Лола болтает с подружкой.]] — Lola dugonasi bilan valaqlashyapti.",
+      "sayA": "подружка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[одноклассница]] — ma’nosi?",
+      "opts": [
+       "gapirmoq",
+       "sinfdosh qiz",
+       "qizcha, qiz bola",
+       "quti, yashik"
+      ],
+      "a": "sinfdosh qiz",
+      "why": "[[Лола сидит с одноклассницей.]] — Lola sinfdosh qiz bilan o‘tiradi.",
+      "say": "одноклассница"
+     },
+     {
+      "t": "mcq",
+      "q": "«tengdosh» ruschada qaysi?",
+      "opts": [
+       "гость",
+       "ремень",
+       "ровесник",
+       "зять"
+      ],
+      "a": "ровесник",
+      "why": "[[Сын играет с ровесником.]] — O‘g‘lim tengdoshi bilan o‘ynayapti.",
+      "sayA": "ровесник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ровесник]] — ma’nosi?",
+      "opts": [
+       "muzey",
+       "er-xotin",
+       "shovqinli",
+       "tengdosh"
+      ],
+      "a": "tengdosh",
+      "why": "[[Сын играет с ровесником.]] — O‘g‘lim tengdoshi bilan o‘ynayapti.",
+      "say": "ровесник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hayot",
+       "dam olish, hordiq",
+       "uchrashuv",
+       "tepada"
+      ],
+      "a": "uchrashuv",
+      "why": "[[встреча]] — uchrashuv.",
+      "say": "встреча"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подружка]] — ma’nosi?",
+      "opts": [
+       "erkak",
+       "dugona, o‘rtoq qiz",
+       "qovun",
+       "jadval"
+      ],
+      "a": "dugona, o‘rtoq qiz",
+      "why": "[[Лола болтает с подружкой.]] — Lola dugonasi bilan valaqlashyapti.",
+      "say": "подружка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[няня]] — ma’nosi?",
+      "opts": [
+       "kreslo, yumshoq o‘rindiq",
+       "tramvay",
+       "daraja (harorat)",
+       "enaga"
+      ],
+      "a": "enaga",
+      "why": "[[Девочка гуляет с няней.]] — Qizcha enagasi bilan sayr qilyapti.",
+      "say": "няня"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dugona, o‘rtoq qiz",
+       "kalendar, taqvim",
+       "kamar",
+       "roppa-rosa"
+      ],
+      "a": "dugona, o‘rtoq qiz",
+      "why": "[[подружка]] — dugona, o‘rtoq qiz.",
+      "say": "подружка"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сегодня суббота. Вся семья в парке.\nНаташа гуляет с племянницей. Девочка бегает и поёт.\nБабушка сидит с соседкой и разговаривает.\nДедушка кормит птиц с внуком: внук бросает хлеб, а дедушка считает.\nПапа играет в теннис с дядей, а мама пьёт чай с тётей Ольгой.\nБрат Максим стоит один и ждёт.\nНаташа спрашивает: «Максим, с кем у тебя встреча?»\n«С одноклассницей, с Анной», — тихо отвечает Максим.\nЧерез минуту Анна уже там. В руке у неё большой пакет.\n«Привет! Вот пирог с вишней», — говорит она.\nТеперь вся семья сидит вместе: бабушка с соседкой, дедушка с внуком…\nИ все хотят пирог с вишней!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Buvi kim bilan suhbatlashyapti?",
+      "opts": [
+       "nevarasi bilan",
+       "Natasha bilan",
+       "qo‘shni ayol bilan",
+       "xolasi bilan"
+      ],
+      "a": "qo‘shni ayol bilan",
+      "why": "[[Бабушка сидит с соседкой и разговаривает.]]",
+      "sayA": "Бабушка сидит с соседкой и разговаривает."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim kimni kutyapti?",
+      "opts": [
+       "sinfdosh qiz Annani",
+       "jiyanini",
+       "amakisini",
+       "qo‘shnisini"
+      ],
+      "a": "sinfdosh qiz Annani",
+      "why": "[[С одноклассницей, с Анной]]",
+      "sayA": "С одноклассницей, с Анной"
+     },
+     {
+      "t": "mcq",
+      "q": "Anna nima olib keldi?",
+      "opts": [
+       "gul",
+       "olchali pirog",
+       "non",
+       "limonli choy"
+      ],
+      "a": "olchali pirog",
+      "why": "[[Вот пирог с вишней]]",
+      "sayA": "Вот пирог с вишней"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Концерт",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мадина, с кем ты идёшь на концерт?\nB: С сестрой и с Лолой. Лола — моя одноклассница.\nA: А с мамой?\nB: Нет, мама сегодня дома с бабушкой.\nA: А папа?\nB: У него встреча с коллегой. А ты с кем идёшь?\nA: Я сегодня гуляю с племянницей в зоопарке.\nB: Отлично! Сфотографируй слона!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "С сестрой и с Лолой. Лола — моя одноклассница.",
+       "Отлично! Сфотографируй слона!",
+       "Я сегодня гуляю с племянницей в зоопарке.",
+       "Мадина, с кем ты идёшь на концерт?"
+      ],
+      "a": "Мадина, с кем ты идёшь на концерт?",
+      "why": "[[Мадина, с кем ты идёшь на концерт?]]",
+      "say": "Мадина, с кем ты идёшь на концерт?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "С сестрой и с Лолой. Лола — моя одноклассница.",
+       "А папа?",
+       "У него встреча с коллегой. А ты с кем идёшь?",
+       "Отлично! Сфотографируй слона!"
+      ],
+      "a": "С сестрой и с Лолой. Лола — моя одноклассница.",
+      "why": "[[С сестрой и с Лолой. Лола — моя одноклассница.]]",
+      "say": "С сестрой и с Лолой. Лола — моя одноклассница."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, мама сегодня дома с бабушкой.",
+       "А с мамой?",
+       "Отлично! Сфотографируй слона!",
+       "А папа?"
+      ],
+      "a": "А с мамой?",
+      "why": "[[А с мамой?]]",
+      "say": "А с мамой?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, мама сегодня дома с бабушкой.",
+       "У него встреча с коллегой. А ты с кем идёшь?",
+       "Мадина, с кем ты идёшь на концерт?",
+       "Отлично! Сфотографируй слона!"
+      ],
+      "a": "Нет, мама сегодня дома с бабушкой.",
+      "why": "[[Нет, мама сегодня дома с бабушкой.]]",
+      "say": "Нет, мама сегодня дома с бабушкой."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А папа?",
+       "У него встреча с коллегой. А ты с кем идёшь?",
+       "Я сегодня гуляю с племянницей в зоопарке.",
+       "Нет, мама сегодня дома с бабушкой."
+      ],
+      "a": "А папа?",
+      "why": "[[А папа?]]",
+      "say": "А папа?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "У него встреча с коллегой. А ты с кем идёшь?",
+       "А папа?",
+       "Нет, мама сегодня дома с бабушкой.",
+       "А с мамой?"
+      ],
+      "a": "У него встреча с коллегой. А ты с кем идёшь?",
+      "why": "[[У него встреча с коллегой. А ты с кем идёшь?]]",
+      "say": "У него встреча с коллегой. А ты с кем идёшь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я сегодня гуляю с племянницей в зоопарке.",
+       "Отлично! Сфотографируй слона!",
+       "С сестрой и с Лолой. Лола — моя одноклассница.",
+       "Нет, мама сегодня дома с бабушкой."
+      ],
+      "a": "Я сегодня гуляю с племянницей в зоопарке.",
+      "why": "[[Я сегодня гуляю с племянницей в зоопарке.]]",
+      "say": "Я сегодня гуляю с племянницей в зоопарке."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А с мамой?",
+       "Отлично! Сфотографируй слона!",
+       "Я сегодня гуляю с племянницей в зоопарке.",
+       "С сестрой и с Лолой. Лола — моя одноклассница."
+      ],
+      "a": "Отлично! Сфотографируй слона!",
+      "why": "[[Отлично! Сфотографируй слона!]]",
+      "say": "Отлично! Сфотографируй слона!"
+     },
+     {
+      "t": "mcq",
+      "q": "Lola kim?",
+      "opts": [
+       "Madinaning opasi",
+       "jiyani",
+       "Madinaning sinfdoshi",
+       "qo‘shnisi"
+      ],
+      "a": "Madinaning sinfdoshi",
+      "why": "[[Лола — моя одноклассница.]]",
+      "say": "С сестрой и с Лолой. Лола — моя одноклассница."
+     },
+     {
+      "t": "mcq",
+      "q": "Onasi qayerda?",
+      "opts": [
+       "konsertda",
+       "ishda",
+       "uyda, buvisi bilan",
+       "hayvonot bog‘ida"
+      ],
+      "a": "uyda, buvisi bilan",
+      "why": "[[мама сегодня дома с бабушкой]]",
+      "say": "Нет, мама сегодня дома с бабушкой."
+     },
+     {
+      "t": "mcq",
+      "q": "A bugun qayerda sayr qiladi?",
+      "opts": [
+       "konsertda",
+       "parkda",
+       "hayvonot bog‘ida",
+       "markazda"
+      ],
+      "a": "hayvonot bog‘ida",
+      "why": "[[гуляю с племянницей в зоопарке]]",
+      "say": "Я сегодня гуляю с племянницей в зоопарке."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Dam olish kuningiz haqida yozing: oila a’zolaringiz bilan nima qilasiz (5 gap).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 20,
+    "min_words": 20,
+    "model": "В воскресенье я дома с семьёй. Утром я готовлю завтрак с мамой. Потом гуляю с сестрой. Папа играет с племянницей. Вечером мы пьём чай с соседкой.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 108,
+  "title": "Со мной, с тобой, с моим другом",
+  "focus": "«Men bilan», «sen bilan», «mening do‘stim bilan» deysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Со мной, с тобой, с моим другом",
+    "min": 12,
+    "explain": "**Olmoshlar:**\nя → [[со мной]] · ты → [[с тобой]] · он, оно → [[с ним]] · она → [[с ней]]\nмы → [[с нами]] · вы → [[с вами]] · они → [[с ними]]\nкто → [[с кем?]] · что → [[с чем?]]\nPredlogdan keyin **н** qo‘shiladi: [[с ним]], [[с ней]], [[с ними]].\n\n**Egalik:** мой → [[с моим братом]], моя → [[с моей сестрой]], наш → [[с нашим другом]], наша → [[с нашей мамой]]\n[[его]], [[её]], [[их]] o‘zgarmaydi: [[с его братом]].\n**Sifat:** erkak/o‘rta **-ым / -им**, ayol **-ой / -ей**: [[с новым другом]], [[с новой подругой]], [[с маленьким братом]], [[с младшей сестрой]]\n\n[[Иди со мной!]] — Men bilan yur!\n[[Это Иван, я работаю с ним.]] — Bu Ivan, men u bilan ishlayman.\n[[Мы были в походе с ними.]] — Biz ular bilan yurishda bo‘ldik.\n[[Я говорил с твоей мамой.]] — Men onang bilan gaplashdim.\n[[Что с тобой?]] — Senga nima bo‘ldi?\n[[Мы с тобой — друзья.]] — Biz sen bilan do‘stmiz.\n\n«Akam bilan men» — ruschada [[мы с братом]] (so‘zma-so‘z «biz akam bilan»): bu ko‘pincha ikki kishi.\n⚠️ [[компания]] — firma ham, do‘stlar davrasi ham. [[поход]] — piyoda sayohat.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Иди со ___ в парк!]]",
+      "opts": [
+       "я",
+       "меня",
+       "мной",
+       "мне"
+      ],
+      "a": "мной",
+      "why": "я → [[со мной]]",
+      "sayA": "Иди со мной в парк!"
+     },
+     {
+      "t": "mcq",
+      "q": "«U (qiz) bilan»:",
+      "opts": [
+       "с её",
+       "с она",
+       "с ней",
+       "с ним"
+      ],
+      "a": "с ней",
+      "why": "она → [[с ней]]",
+      "sayA": "с ней"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это Иван. Я работаю с ___.]]",
+      "opts": [
+       "его",
+       "ним",
+       "им",
+       "ней"
+      ],
+      "a": "ним",
+      "why": "Predlogdan keyin н: [[с ним]]",
+      "sayA": "Это Иван. Я работаю с ним."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Что с тобой?]] — ma’nosi?",
+      "opts": [
+       "Senga nima bo‘ldi?",
+       "Qayerdasan?",
+       "Kim bilansan?",
+       "Nima olding?"
+      ],
+      "a": "Senga nima bo‘ldi?",
+      "why": "Ibora: [[Что с тобой?]]",
+      "say": "Что с тобой?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Mening akam bilan»:",
+      "opts": [
+       "с моим брат",
+       "с моей братом",
+       "с моим братом",
+       "с мой братом"
+      ],
+      "a": "с моим братом",
+      "why": "Erkak rodi: [[с моим братом]]",
+      "sayA": "с моим братом"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Лола гуляет с нов___ подругой.]]",
+      "opts": [
+       "ым",
+       "ую",
+       "ая",
+       "ой"
+      ],
+      "a": "ой",
+      "why": "Ayol rodi: [[с новой подругой]]",
+      "sayA": "Лола гуляет с новой подругой."
+     },
+     {
+      "t": "gap",
+      "q": "«Biz ular bilan do‘stmiz»: [[Мы дружим с ___.]]",
+      "a": "ними",
+      "why": "они → [[с ними]]",
+      "sayA": "Мы дружим с ними."
+     },
+     {
+      "t": "gap",
+      "q": "«Mening singlim bilan» ([[моя]]): [[Он работает с ___ сестрой.]]",
+      "a": "моей",
+      "why": "[[с моей сестрой]]",
+      "sayA": "Он работает с моей сестрой."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "компания",
+      "pos": "",
+      "uz": "davra; kompaniya",
+      "ex": "С вами всегда весёлая компания. — Siz bilan doim davra quvnoq",
+      "pic": "🎉"
+     },
+     {
+      "w": "вечеринка",
+      "pos": "",
+      "uz": "kecha, bazm",
+      "ex": "Иди с нами на вечеринку! — Biz bilan kechaga yur!",
+      "pic": "🥳"
+     },
+     {
+      "w": "поход",
+      "pos": "",
+      "uz": "piyoda sayohat, yurish",
+      "ex": "Я был с ними в походе. — Men ular bilan yurishda bo‘ldim",
+      "pic": "🥾"
+     },
+     {
+      "w": "лагерь",
+      "pos": "",
+      "uz": "oromgoh, lager",
+      "ex": "Летом я был с ними в лагере. — Yozda ular bilan oromgohda bo‘ldim",
+      "pic": "🏕️"
+     },
+     {
+      "w": "лото",
+      "pos": "",
+      "uz": "loto (o‘yin)",
+      "ex": "Бабушка играет с нами в лото. — Buvim biz bilan loto o‘ynaydi",
+      "pic": "🎱"
+     },
+     {
+      "w": "шашки",
+      "pos": "",
+      "uz": "shashka",
+      "ex": "Дедушка играет со мной в шашки. — Bobom men bilan shashka o‘ynaydi",
+      "pic": "⚫"
+     },
+     {
+      "w": "праздник",
+      "pos": "",
+      "uz": "bayram",
+      "ex": "Это наш семейный праздник. — Bu bizning oilaviy bayramimiz",
+      "pic": "🎊"
+     },
+     {
+      "w": "соперник",
+      "pos": "",
+      "uz": "raqib (o‘yinda)",
+      "ex": "Я играю с сильным соперником. — Men kuchli raqib bilan o‘ynayapman",
+      "pic": "🤺"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xayr (rasmiy)",
+       "davra; kompaniya",
+       "parda",
+       "ichmoq"
+      ],
+      "a": "davra; kompaniya",
+      "why": "[[компания]] — davra; kompaniya.",
+      "say": "компания"
+     },
+     {
+      "t": "mcq",
+      "q": "[[праздник]] — ma’nosi?",
+      "opts": [
+       "bayram",
+       "hamkasb",
+       "qimmat; aziz",
+       "ko‘rgazma"
+      ],
+      "a": "bayram",
+      "why": "[[Это наш семейный праздник.]] — Bu bizning oilaviy bayramimiz.",
+      "say": "праздник"
+     },
+     {
+      "t": "mcq",
+      "q": "«kecha, bazm» ruschada qaysi?",
+      "opts": [
+       "место",
+       "курс",
+       "вечеринка",
+       "корзина"
+      ],
+      "a": "вечеринка",
+      "why": "[[Иди с нами на вечеринку!]] — Biz bilan kechaga yur!.",
+      "sayA": "вечеринка"
+     },
+     {
+      "t": "mcq",
+      "q": "«shashka» ruschada qaysi?",
+      "opts": [
+       "туман",
+       "находить",
+       "четыре",
+       "шашки"
+      ],
+      "a": "шашки",
+      "why": "[[Дедушка играет со мной в шашки.]] — Bobom men bilan shashka o‘ynaydi.",
+      "sayA": "шашки"
+     },
+     {
+      "t": "mcq",
+      "q": "[[соперник]] — ma’nosi?",
+      "opts": [
+       "raqib (o‘yinda)",
+       "ham",
+       "konsert",
+       "metro"
+      ],
+      "a": "raqib (o‘yinda)",
+      "why": "[[Я играю с сильным соперником.]] — Men kuchli raqib bilan o‘ynayapman.",
+      "say": "соперник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tun",
+       "shar",
+       "aravacha",
+       "kecha, bazm"
+      ],
+      "a": "kecha, bazm",
+      "why": "[[вечеринка]] — kecha, bazm.",
+      "say": "вечеринка"
+     },
+     {
+      "t": "mcq",
+      "q": "«oromgoh, lager» ruschada qaysi?",
+      "opts": [
+       "поход",
+       "покупать",
+       "плохо",
+       "лагерь"
+      ],
+      "a": "лагерь",
+      "why": "[[Летом я был с ними в лагере.]] — Yozda ular bilan oromgohda bo‘ldim.",
+      "sayA": "лагерь"
+     },
+     {
+      "t": "mcq",
+      "q": "«loto (o‘yin)» ruschada qaysi?",
+      "opts": [
+       "газета",
+       "зять",
+       "одежда",
+       "лото"
+      ],
+      "a": "лото",
+      "why": "[[Бабушка играет с нами в лото.]] — Buvim biz bilan loto o‘ynaydi.",
+      "sayA": "лото"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лагерь]] — ma’nosi?",
+      "opts": [
+       "attraksion",
+       "yechmoq, hal qilmoq",
+       "hazillashmoq",
+       "oromgoh, lager"
+      ],
+      "a": "oromgoh, lager",
+      "why": "[[Летом я был с ними в лагере.]] — Yozda ular bilan oromgohda bo‘ldim.",
+      "say": "лагерь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поход]] — ma’nosi?",
+      "opts": [
+       "sahifa",
+       "paket, xalta",
+       "enaga",
+       "piyoda sayohat, yurish"
+      ],
+      "a": "piyoda sayohat, yurish",
+      "why": "[[Я был с ними в походе.]] — Men ular bilan yurishda bo‘ldim.",
+      "say": "поход"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вечеринка]] — ma’nosi?",
+      "opts": [
+       "hayot",
+       "mening ismim …",
+       "kecha, bazm",
+       "takrorlamoq"
+      ],
+      "a": "kecha, bazm",
+      "why": "[[Иди с нами на вечеринку!]] — Biz bilan kechaga yur!.",
+      "say": "вечеринка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лото]] — ma’nosi?",
+      "opts": [
+       "nonushta qilmoq",
+       "iltimos; arzimaydi",
+       "banka (idish)",
+       "loto (o‘yin)"
+      ],
+      "a": "loto (o‘yin)",
+      "why": "[[Бабушка играет с нами в лото.]] — Buvim biz bilan loto o‘ynaydi.",
+      "say": "лото"
+     },
+     {
+      "t": "mcq",
+      "q": "«raqib (o‘yinda)» ruschada qaysi?",
+      "opts": [
+       "соперник",
+       "гость",
+       "белый",
+       "ворона"
+      ],
+      "a": "соперник",
+      "why": "[[Я играю с сильным соперником.]] — Men kuchli raqib bilan o‘ynayapman.",
+      "sayA": "соперник"
+     },
+     {
+      "t": "mcq",
+      "q": "«piyoda sayohat, yurish» ruschada qaysi?",
+      "opts": [
+       "белый",
+       "одноклассник",
+       "поход",
+       "триста"
+      ],
+      "a": "поход",
+      "why": "[[Я был с ними в походе.]] — Men ular bilan yurishda bo‘ldim.",
+      "sayA": "поход"
+     },
+     {
+      "t": "mcq",
+      "q": "«bayram» ruschada qaysi?",
+      "opts": [
+       "кит",
+       "кружка",
+       "шапка",
+       "праздник"
+      ],
+      "a": "праздник",
+      "why": "[[Это наш семейный праздник.]] — Bu bizning oilaviy bayramimiz.",
+      "sayA": "праздник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "orqaga, qaytib",
+       "shashka",
+       "so‘ramoq (savol berib)",
+       "jiyan (qiz)"
+      ],
+      "a": "shashka",
+      "why": "[[шашки]] — shashka.",
+      "say": "шашки"
+     },
+     {
+      "t": "mcq",
+      "q": "[[компания]] — ma’nosi?",
+      "opts": [
+       "o‘ng tomonda",
+       "davra; kompaniya",
+       "sotib olmoq",
+       "planetariy"
+      ],
+      "a": "davra; kompaniya",
+      "why": "[[С вами всегда весёлая компания.]] — Siz bilan doim davra quvnoq.",
+      "say": "компания"
+     },
+     {
+      "t": "mcq",
+      "q": "[[шашки]] — ma’nosi?",
+      "opts": [
+       "oyoq kiyim",
+       "piyoda",
+       "egizaklar",
+       "shashka"
+      ],
+      "a": "shashka",
+      "why": "[[Дедушка играет со мной в шашки.]] — Bobom men bilan shashka o‘ynaydi.",
+      "say": "шашки"
+     },
+     {
+      "t": "mcq",
+      "q": "«davra; kompaniya» ruschada qaysi?",
+      "opts": [
+       "узкий",
+       "напарник",
+       "до свидания",
+       "компания"
+      ],
+      "a": "компания",
+      "why": "[[С вами всегда весёлая компания.]] — Siz bilan doim davra quvnoq.",
+      "sayA": "компания"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kechikmoq",
+       "raqib (o‘yinda)",
+       "narx yozuvi, narx yorlig‘i",
+       "ishlar qalay"
+      ],
+      "a": "raqib (o‘yinda)",
+      "why": "[[соперник]] — raqib (o‘yinda).",
+      "say": "соперник"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Летом Сардор ходил в поход в горы.\nС ним были его брат Тимур и приятель Алишер.\nДнём они много ходили и фотографировали.\nВечером готовили суп, и Тимур играл с Сардором в шахматы.\nНочью они спали в палатке. Вдруг Алишер услышал шум.\n«Сардор, ты со мной?» — тихо спросил он.\n«Да, я с тобой. Что с тобой, Алишер?»\n«Там кто-то есть! Он ест наш хлеб!»\nСардор взял фонарь и открыл палатку.\nПеред ними стояла маленькая собака и ела хлеб с сыром.\nУтром она пошла с ними и всю дорогу шла рядом с Алишером.\nТеперь собака живёт с ним, и её зовут Палатка.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Sardor kimlar bilan sayohatga chiqdi?",
+      "opts": [
+       "sinfdoshi Lola bilan",
+       "dadasi bilan",
+       "Madina bilan",
+       "akasi yoki ukasi Timur va oshnasi Alisher bilan"
+      ],
+      "a": "akasi yoki ukasi Timur va oshnasi Alisher bilan",
+      "why": "[[С ним были его брат Тимур и приятель Алишер.]]",
+      "sayA": "С ним были его брат Тимур и приятель Алишер."
+     },
+     {
+      "t": "mcq",
+      "q": "Kechasi nonni kim yedi?",
+      "opts": [
+       "kichik it",
+       "mushuk",
+       "Timur",
+       "Alisher"
+      ],
+      "a": "kichik it",
+      "why": "[[стояла маленькая собака и ела хлеб с сыром]]",
+      "sayA": "стояла маленькая собака и ела хлеб с сыром"
+     },
+     {
+      "t": "mcq",
+      "q": "It hozir kim bilan yashaydi?",
+      "opts": [
+       "hech kim bilan",
+       "Timur bilan",
+       "Sardor bilan",
+       "Alisher bilan"
+      ],
+      "a": "Alisher bilan",
+      "why": "[[Теперь собака живёт с ним]]",
+      "sayA": "Теперь собака живёт с ним"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Пикник",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Лола, иди с нами на пикник!\nB: С вами? А кто идёт?\nA: Я, Наташа и Максим.\nB: С Максимом? Я его не знаю.\nA: Это мой коллега. С ним всегда весело!\nB: Хорошо! А шахматы есть? Я люблю играть.\nA: Максим очень хорошо играет, играй с ним.\nB: Отлично! Я иду с моей младшей сестрой.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Лола, иди с нами на пикник!",
+       "Максим очень хорошо играет, играй с ним.",
+       "Это мой коллега. С ним всегда весело!",
+       "С Максимом? Я его не знаю."
+      ],
+      "a": "Лола, иди с нами на пикник!",
+      "why": "[[Лола, иди с нами на пикник!]]",
+      "say": "Лола, иди с нами на пикник!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо! А шахматы есть? Я люблю играть.",
+       "Лола, иди с нами на пикник!",
+       "Это мой коллега. С ним всегда весело!",
+       "С вами? А кто идёт?"
+      ],
+      "a": "С вами? А кто идёт?",
+      "why": "[[С вами? А кто идёт?]]",
+      "say": "С вами? А кто идёт?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо! А шахматы есть? Я люблю играть.",
+       "С Максимом? Я его не знаю.",
+       "Это мой коллега. С ним всегда весело!",
+       "Я, Наташа и Максим."
+      ],
+      "a": "Я, Наташа и Максим.",
+      "why": "[[Я, Наташа и Максим.]]",
+      "say": "Я, Наташа и Максим."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "С Максимом? Я его не знаю.",
+       "Лола, иди с нами на пикник!",
+       "Я, Наташа и Максим.",
+       "С вами? А кто идёт?"
+      ],
+      "a": "С Максимом? Я его не знаю.",
+      "why": "[[С Максимом? Я его не знаю.]]",
+      "say": "С Максимом? Я его не знаю."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо! А шахматы есть? Я люблю играть.",
+       "Я, Наташа и Максим.",
+       "С вами? А кто идёт?",
+       "Это мой коллега. С ним всегда весело!"
+      ],
+      "a": "Это мой коллега. С ним всегда весело!",
+      "why": "[[Это мой коллега. С ним всегда весело!]]",
+      "say": "Это мой коллега. С ним всегда весело!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "С вами? А кто идёт?",
+       "Я, Наташа и Максим.",
+       "Хорошо! А шахматы есть? Я люблю играть.",
+       "Максим очень хорошо играет, играй с ним."
+      ],
+      "a": "Хорошо! А шахматы есть? Я люблю играть.",
+      "why": "[[Хорошо! А шахматы есть? Я люблю играть.]]",
+      "say": "Хорошо! А шахматы есть? Я люблю играть."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим очень хорошо играет, играй с ним.",
+       "С вами? А кто идёт?",
+       "Отлично! Я иду с моей младшей сестрой.",
+       "Хорошо! А шахматы есть? Я люблю играть."
+      ],
+      "a": "Максим очень хорошо играет, играй с ним.",
+      "why": "[[Максим очень хорошо играет, играй с ним.]]",
+      "say": "Максим очень хорошо играет, играй с ним."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим очень хорошо играет, играй с ним.",
+       "С Максимом? Я его не знаю.",
+       "Отлично! Я иду с моей младшей сестрой.",
+       "Я, Наташа и Максим."
+      ],
+      "a": "Отлично! Я иду с моей младшей сестрой.",
+      "why": "[[Отлично! Я иду с моей младшей сестрой.]]",
+      "say": "Отлично! Я иду с моей младшей сестрой."
+     },
+     {
+      "t": "mcq",
+      "q": "Piknikka kimlar boradi?",
+      "opts": [
+       "A va Sardor",
+       "Maksim va Olga",
+       "A, Natasha va Maksim",
+       "faqat Lola"
+      ],
+      "a": "A, Natasha va Maksim",
+      "why": "[[Я, Наташа и Максим.]]",
+      "say": "Я, Наташа и Максим."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim A ga kim?",
+      "opts": [
+       "akasi",
+       "qo‘shnisi",
+       "sinfdoshi",
+       "hamkasbi"
+      ],
+      "a": "hamkasbi",
+      "why": "[[Это мой коллега.]]",
+      "say": "Это мой коллега. С ним всегда весело!"
+     },
+     {
+      "t": "mcq",
+      "q": "Lola kim bilan boradi?",
+      "opts": [
+       "akasi bilan",
+       "dugonasi bilan",
+       "yolg‘iz",
+       "singlisi bilan"
+      ],
+      "a": "singlisi bilan",
+      "why": "[[с моей младшей сестрой]]",
+      "say": "Отлично! Я иду с моей младшей сестрой."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Do‘stingizni sayr yoki piknikka chaqiring: 5 gap, olmoshlar bilan (со мной, с нами, с ним).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 20,
+    "min_words": 20,
+    "model": "Привет, Тимур! Сегодня у нас пикник. Иди с нами! Со мной идут мой брат и Анна. С ними всегда весело. Возьми шахматы, я хочу играть с тобой!",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 109,
+  "title": "Ручкой, ножом — nima bilan?",
+  "focus": "Ish qurolini aytasiz: «ruchka bilan yozaman», «pichoq bilan kesaman».",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Ручкой, ножом — nima bilan?",
+    "min": 12,
+    "explain": "**Qurol, asbob (чем?)** — tvoritelniy, **с kerak emas**:\n[[Я пишу ручкой.]] — Ruchka bilan yozyapman.\n[[Мама режет хлеб ножом.]] — Oyim nonni pichoq bilan kesyapti.\n[[Он открыл дверь ключом.]] — U eshikni kalit bilan ochdi.\n[[Мы едим суп ложкой.]] — Sho‘rvani qoshiq bilan yeymiz.\n[[Лола рисует кистью.]] — Lola mo‘yqalam bilan chizyapti.\n\n**Hamroh, qo‘shimcha (с чем?)** — **с** bilan:\n[[чай с лимоном]] — limonli choy; [[хлеб с маслом]] — yog‘li non; [[суп с мясом]] — go‘shtli sho‘rva\n\nO‘zbekchada ikkalasi ham «bilan» — ruschada farq bor: [[Он пишет ручкой.]] (asbob), [[Он стоит с ручкой.]] (qo‘lida ruchka bor).\n\n**Yasalishi:** нож → [[ножом]], ключ → [[ключом]], карандаш → [[карандашом]] (urg‘uli -ом); молоток → [[молотком]] (о tushadi); щётка → [[щёткой]]; мыло → [[мылом]]; клей → [[клеем]]; кисть → [[кистью]]; гвоздь → [[гвоздём]]\n[[Мой руки мылом!]] — Qo‘lingni sovun bilan yuv!\n\nSavol: [[Чем ты пишешь?]] — Nima bilan yozyapsan?\n⚠️ [[ручка]] — ruchka ham, eshik tutqichi ham; [[кисть]] — mo‘yqalam ham, qo‘l panjasi ham. [[щётка]] — har qanday cho‘tka.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я пишу ___.]] (ruchka bilan)",
+      "opts": [
+       "ручкой",
+       "с ручкой",
+       "ручку",
+       "ручка"
+      ],
+      "a": "ручкой",
+      "why": "Asbob — **с** siz: [[ручкой]]",
+      "sayA": "Я пишу ручкой."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мама режет хлеб ___.]] (pichoq bilan)",
+      "opts": [
+       "ножем",
+       "ножом",
+       "ножой",
+       "с ножом"
+      ],
+      "a": "ножом",
+      "why": "Urg‘uli: [[ножом]]",
+      "sayA": "Мама режет хлеб ножом."
+     },
+     {
+      "t": "mcq",
+      "q": "«Limonli choy»:",
+      "opts": [
+       "чай с лимона",
+       "чай с лимоном",
+       "чай лимоном",
+       "чай с лимон"
+      ],
+      "a": "чай с лимоном",
+      "why": "Qo‘shimcha — **с** bilan: [[чай с лимоном]]",
+      "sayA": "чай с лимоном"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он открыл дверь ключом.]] — ma’nosi?",
+      "opts": [
+       "U eshikni kalit bilan ochdi.",
+       "U kalitni eshikda qoldirdi.",
+       "U eshikni yopdi.",
+       "U eshikning kalitini topdi."
+      ],
+      "a": "U eshikni kalit bilan ochdi.",
+      "why": "[[ключом]] — kalit bilan.",
+      "say": "Он открыл дверь ключом."
+     },
+     {
+      "t": "mcq",
+      "q": "«Mo‘yqalam bilan chizaman»:",
+      "opts": [
+       "Я рисую кисть.",
+       "Я рисую с кистью.",
+       "Я рисую кистью.",
+       "Я рисую кистем."
+      ],
+      "a": "Я рисую кистью.",
+      "why": "-ь (ayol rodi) → **-ью**: [[кистью]]",
+      "sayA": "кистью"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshikdagi [[ручка]] nima?",
+      "opts": [
+       "kalit",
+       "qo‘ng‘iroq",
+       "tutqich",
+       "qulf"
+      ],
+      "a": "tutqich",
+      "why": "[[ручка]] — ruchka va eshik tutqichi.",
+      "say": "ручка"
+     },
+     {
+      "t": "gap",
+      "q": "«Qo‘lingni sovun bilan yuv!» ([[мыло]]): [[Мой руки ___!]]",
+      "a": "мылом",
+      "why": "[[мылом]]",
+      "sayA": "Мой руки мылом!"
+     },
+     {
+      "t": "gap",
+      "q": "«Dadam bolg‘a bilan ishlayapti» ([[молоток]]): [[Папа работает ___.]]",
+      "a": "молотком",
+      "why": "о tushadi: [[молотком]]",
+      "sayA": "Папа работает молотком."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "топор",
+      "pos": "",
+      "uz": "bolta",
+      "ex": "Дедушка работает топором. — Bobom bolta bilan ishlayapti",
+      "pic": "🪓"
+     },
+     {
+      "w": "молоток",
+      "pos": "",
+      "uz": "bolg‘a",
+      "ex": "Дедушка работает молотком. — Bobom bolg‘a bilan ishlayapti",
+      "pic": "🔨"
+     },
+     {
+      "w": "кисть",
+      "pos": "",
+      "uz": "mo‘yqalam",
+      "ex": "Художник рисует кистью. — Rassom mo‘yqalam bilan chizyapti",
+      "pic": "🖌️"
+     },
+     {
+      "w": "линейка",
+      "pos": "",
+      "uz": "chizg‘ich",
+      "ex": "Рисуй дом карандашом и линейкой. — Uyni qalam va chizg‘ich bilan chiz",
+      "pic": "📏"
+     },
+     {
+      "w": "лопата",
+      "pos": "",
+      "uz": "belkurak",
+      "ex": "В саду папа работает лопатой. — Bog‘da dadam belkurak bilan ishlayapti",
+      "pic": "🌱"
+     },
+     {
+      "w": "клей",
+      "pos": "",
+      "uz": "yelim",
+      "ex": "Где мой клей? — Yelimim qayerda?",
+      "pic": "🧴"
+     },
+     {
+      "w": "гвоздь",
+      "pos": "",
+      "uz": "mix",
+      "ex": "Папа забил гвоздь молотком. — Dadam mixni bolg‘a bilan qoqdi",
+      "pic": "📌"
+     },
+     {
+      "w": "резать",
+      "pos": "",
+      "uz": "kesmoq",
+      "ex": "Режь сыр этим ножом. — Pishloqni shu pichoq bilan kes",
+      "pic": "🔪"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«belkurak» ruschada qaysi?",
+      "opts": [
+       "тихо",
+       "кричать",
+       "молоток",
+       "лопата"
+      ],
+      "a": "лопата",
+      "why": "[[В саду папа работает лопатой.]] — Bog‘da dadam belkurak bilan ishlayapti.",
+      "sayA": "лопата"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bolta",
+       "to‘q ko‘k",
+       "arzon (arzonga)",
+       "muzqaymoq"
+      ],
+      "a": "bolta",
+      "why": "[[топор]] — bolta.",
+      "say": "топор"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кисть]] — ma’nosi?",
+      "opts": [
+       "kit",
+       "dushanba",
+       "ishlamoq",
+       "mo‘yqalam"
+      ],
+      "a": "mo‘yqalam",
+      "why": "[[Художник рисует кистью.]] — Rassom mo‘yqalam bilan chizyapti.",
+      "say": "кисть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[клей]] — ma’nosi?",
+      "opts": [
+       "kinoteatr",
+       "niqob",
+       "yopmoq",
+       "yelim"
+      ],
+      "a": "yelim",
+      "why": "[[Где мой клей?]] — Yelimim qayerda?.",
+      "say": "клей"
+     },
+     {
+      "t": "mcq",
+      "q": "«kesmoq» ruschada qaysi?",
+      "opts": [
+       "жарить",
+       "резать",
+       "фонтан",
+       "обедать"
+      ],
+      "a": "резать",
+      "why": "[[Режь сыр этим ножом.]] — Pishloqni shu pichoq bilan kes.",
+      "sayA": "резать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "emas",
+       "kundalik daftar",
+       "serial",
+       "belkurak"
+      ],
+      "a": "belkurak",
+      "why": "[[лопата]] — belkurak.",
+      "say": "лопата"
+     },
+     {
+      "t": "mcq",
+      "q": "[[резать]] — ma’nosi?",
+      "opts": [
+       "go‘sht",
+       "jimjit, tinch",
+       "do‘stlar",
+       "kesmoq"
+      ],
+      "a": "kesmoq",
+      "why": "[[Режь сыр этим ножом.]] — Pishloqni shu pichoq bilan kes.",
+      "say": "резать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "chodir",
+       "mo‘yqalam",
+       "televizor",
+       "quti, yashik"
+      ],
+      "a": "mo‘yqalam",
+      "why": "[[кисть]] — mo‘yqalam.",
+      "say": "кисть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[молоток]] — ma’nosi?",
+      "opts": [
+       "nol",
+       "bolg‘a",
+       "oromgoh, lager",
+       "xotin"
+      ],
+      "a": "bolg‘a",
+      "why": "[[Дедушка работает молотком.]] — Bobom bolg‘a bilan ishlayapti.",
+      "say": "молоток"
+     },
+     {
+      "t": "mcq",
+      "q": "«bolta» ruschada qaysi?",
+      "opts": [
+       "шутить",
+       "никогда",
+       "продавец",
+       "топор"
+      ],
+      "a": "топор",
+      "why": "[[Дедушка работает топором.]] — Bobom bolta bilan ishlayapti.",
+      "sayA": "топор"
+     },
+     {
+      "t": "mcq",
+      "q": "«mix» ruschada qaysi?",
+      "opts": [
+       "атом",
+       "филармония",
+       "касса",
+       "гвоздь"
+      ],
+      "a": "гвоздь",
+      "why": "[[Папа забил гвоздь молотком.]] — Dadam mixni bolg‘a bilan qoqdi.",
+      "sayA": "гвоздь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[топор]] — ma’nosi?",
+      "opts": [
+       "oldin; orqaga",
+       "dengiz",
+       "kelin",
+       "bolta"
+      ],
+      "a": "bolta",
+      "why": "[[Дедушка работает топором.]] — Bobom bolta bilan ishlayapti.",
+      "say": "топор"
+     },
+     {
+      "t": "mcq",
+      "q": "«yelim» ruschada qaysi?",
+      "opts": [
+       "платить",
+       "среда",
+       "трактор",
+       "клей"
+      ],
+      "a": "клей",
+      "why": "[[Где мой клей?]] — Yelimim qayerda?.",
+      "sayA": "клей"
+     },
+     {
+      "t": "mcq",
+      "q": "«chizg‘ich» ruschada qaysi?",
+      "opts": [
+       "перчатки",
+       "напротив",
+       "чайник",
+       "линейка"
+      ],
+      "a": "линейка",
+      "why": "[[Рисуй дом карандашом и линейкой.]] — Uyni qalam va chizg‘ich bilan chiz.",
+      "sayA": "линейка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[гвоздь]] — ma’nosi?",
+      "opts": [
+       "mix",
+       "piyoda",
+       "narx yozuvi, narx yorlig‘i",
+       "tarix; voqea"
+      ],
+      "a": "mix",
+      "why": "[[Папа забил гвоздь молотком.]] — Dadam mixni bolg‘a bilan qoqdi.",
+      "say": "гвоздь"
+     },
+     {
+      "t": "mcq",
+      "q": "«bolg‘a» ruschada qaysi?",
+      "opts": [
+       "обычно",
+       "балкон",
+       "молоток",
+       "здание"
+      ],
+      "a": "молоток",
+      "why": "[[Дедушка работает молотком.]] — Bobom bolg‘a bilan ishlayapti.",
+      "sayA": "молоток"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yarim",
+       "muallif",
+       "yelim",
+       "sariq"
+      ],
+      "a": "yelim",
+      "why": "[[клей]] — yelim.",
+      "say": "клей"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лопата]] — ma’nosi?",
+      "opts": [
+       "odam, inson",
+       "belkurak",
+       "bu yerga",
+       "ham"
+      ],
+      "a": "belkurak",
+      "why": "[[В саду папа работает лопатой.]] — Bog‘da dadam belkurak bilan ishlayapti.",
+      "say": "лопата"
+     },
+     {
+      "t": "mcq",
+      "q": "[[линейка]] — ma’nosi?",
+      "opts": [
+       "chizg‘ich",
+       "qalam (oddiy)",
+       "budilnik",
+       "kir yuvmoq"
+      ],
+      "a": "chizg‘ich",
+      "why": "[[Рисуй дом карандашом и линейкой.]] — Uyni qalam va chizg‘ich bilan chiz.",
+      "say": "линейка"
+     },
+     {
+      "t": "mcq",
+      "q": "«mo‘yqalam» ruschada qaysi?",
+      "opts": [
+       "ориентир",
+       "кисть",
+       "четыреста",
+       "мясник"
+      ],
+      "a": "кисть",
+      "why": "[[Художник рисует кистью.]] — Rassom mo‘yqalam bilan chizyapti.",
+      "sayA": "кисть"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Дмитрий и его сын Максим делают дом. Нет, не большой: это дом, где живут птицы.\nПапа режет доску, а Максим рисует линию карандашом и линейкой.\nПотом папа берёт молоток.\n«Папа, я тоже хочу работать молотком!» — говорит Максим.\n«Хорошо. Держи гвоздь и не спеши».\nМаксим забил один гвоздь… и свой палец.\n«Ой!» — кричит он, но работает дальше.\nПотом он красит дом кистью: стены синие, а крыша красная.\n«Мойте руки мылом! Обед готов!» — говорит мама.\nНа обед — суп с мясом и хлеб с маслом.\nВечером дом уже висит в саду.\nУтром Максим смотрит в окно: в доме сидит кот!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Maksim chiziqni nima bilan chizdi?",
+      "opts": [
+       "ruchka bilan",
+       "qalam va chizg‘ich bilan",
+       "mo‘yqalam bilan",
+       "pichoq bilan"
+      ],
+      "a": "qalam va chizg‘ich bilan",
+      "why": "[[рисует линию карандашом и линейкой]]",
+      "sayA": "рисует линию карандашом и линейкой"
+     },
+     {
+      "t": "mcq",
+      "q": "Tushlikka nima bor?",
+      "opts": [
+       "go‘shtli sho‘rva va yog‘li non",
+       "baliq",
+       "pirog va choy",
+       "palov"
+      ],
+      "a": "go‘shtli sho‘rva va yog‘li non",
+      "why": "[[суп с мясом и хлеб с маслом]]",
+      "sayA": "суп с мясом и хлеб с маслом"
+     },
+     {
+      "t": "mcq",
+      "q": "Ertalab uychada kim o‘tirgan edi?",
+      "opts": [
+       "Maksim",
+       "mushuk",
+       "it",
+       "qush"
+      ],
+      "a": "mushuk",
+      "why": "[[в доме сидит кот]]",
+      "sayA": "в доме сидит кот"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Урок рисования",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Дети, сегодня мы рисуем дом.\nB: Чем рисуем? Карандашом?\nA: Сначала карандашом, потом кистью.\nB: А линейка? Вот она!\nA: Да, рисуй стены линейкой.\nB: Ой, моя кисть старая и плохая.\nA: Возьми новую на столе. И ножницы возьми.\nB: Спасибо! А клей? Ах, вот он!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо! А клей? Ах, вот он!",
+       "Сначала карандашом, потом кистью.",
+       "Дети, сегодня мы рисуем дом.",
+       "Ой, моя кисть старая и плохая."
+      ],
+      "a": "Дети, сегодня мы рисуем дом.",
+      "why": "[[Дети, сегодня мы рисуем дом.]]",
+      "say": "Дети, сегодня мы рисуем дом."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Чем рисуем? Карандашом?",
+       "Дети, сегодня мы рисуем дом.",
+       "Спасибо! А клей? Ах, вот он!",
+       "А линейка? Вот она!"
+      ],
+      "a": "Чем рисуем? Карандашом?",
+      "why": "[[Чем рисуем? Карандашом?]]",
+      "say": "Чем рисуем? Карандашом?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сначала карандашом, потом кистью.",
+       "Да, рисуй стены линейкой.",
+       "А линейка? Вот она!",
+       "Спасибо! А клей? Ах, вот он!"
+      ],
+      "a": "Сначала карандашом, потом кистью.",
+      "why": "[[Сначала карандашом, потом кистью.]]",
+      "say": "Сначала карандашом, потом кистью."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Дети, сегодня мы рисуем дом.",
+       "Сначала карандашом, потом кистью.",
+       "А линейка? Вот она!",
+       "Да, рисуй стены линейкой."
+      ],
+      "a": "А линейка? Вот она!",
+      "why": "[[А линейка? Вот она!]]",
+      "say": "А линейка? Вот она!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ой, моя кисть старая и плохая.",
+       "Да, рисуй стены линейкой.",
+       "Сначала карандашом, потом кистью.",
+       "Чем рисуем? Карандашом?"
+      ],
+      "a": "Да, рисуй стены линейкой.",
+      "why": "[[Да, рисуй стены линейкой.]]",
+      "say": "Да, рисуй стены линейкой."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ой, моя кисть старая и плохая.",
+       "Сначала карандашом, потом кистью.",
+       "Чем рисуем? Карандашом?",
+       "Возьми новую на столе. И ножницы возьми."
+      ],
+      "a": "Ой, моя кисть старая и плохая.",
+      "why": "[[Ой, моя кисть старая и плохая.]]",
+      "say": "Ой, моя кисть старая и плохая."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А линейка? Вот она!",
+       "Спасибо! А клей? Ах, вот он!",
+       "Ой, моя кисть старая и плохая.",
+       "Возьми новую на столе. И ножницы возьми."
+      ],
+      "a": "Возьми новую на столе. И ножницы возьми.",
+      "why": "[[Возьми новую на столе. И ножницы возьми.]]",
+      "say": "Возьми новую на столе. И ножницы возьми."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, рисуй стены линейкой.",
+       "Спасибо! А клей? Ах, вот он!",
+       "Чем рисуем? Карандашом?",
+       "Возьми новую на столе. И ножницы возьми."
+      ],
+      "a": "Спасибо! А клей? Ах, вот он!",
+      "why": "[[Спасибо! А клей? Ах, вот он!]]",
+      "say": "Спасибо! А клей? Ах, вот он!"
+     },
+     {
+      "t": "mcq",
+      "q": "Avval nima bilan chizishadi?",
+      "opts": [
+       "mo‘yqalam bilan",
+       "ruchka bilan",
+       "yelim bilan",
+       "qalam bilan"
+      ],
+      "a": "qalam bilan",
+      "why": "[[Сначала карандашом, потом кистью.]]",
+      "say": "Сначала карандашом, потом кистью."
+     },
+     {
+      "t": "mcq",
+      "q": "Devorlar nima bilan chiziladi?",
+      "opts": [
+       "qaychi bilan",
+       "chizg‘ich bilan",
+       "mo‘yqalam bilan",
+       "cho‘tka bilan"
+      ],
+      "a": "chizg‘ich bilan",
+      "why": "[[рисуй стены линейкой]]",
+      "say": "Да, рисуй стены линейкой."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega yangi mo‘yqalam olish kerak?",
+      "opts": [
+       "u katta",
+       "eskisi yomon",
+       "u yo‘qolgan",
+       "u uyda qolgan"
+      ],
+      "a": "eskisi yomon",
+      "why": "[[моя кисть старая и плохая]]",
+      "say": "Ой, моя кисть старая и плохая. Возьми новую на столе. И ножницы возьми."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyda yoki maktabda nima bilan nima qilishingizni yozing (5 gap).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 20,
+    "min_words": 20,
+    "model": "В школе я пишу ручкой. Дом рисую карандашом и линейкой. Дома я режу хлеб ножом. Суп ем ложкой. Папа работает молотком. Я мою руки мылом.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 110,
+  "title": "Работать кем? — kasblar",
+  "focus": "Kim bo‘lib ishlashingizni va kim bo‘lmoqchi ekaningizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Работать кем? — kasblar",
+    "min": 12,
+    "explain": "**работать кем?** — tvoritelniy, **с** siz:\n[[Он работает врачом.]] — U shifokor bo‘lib ishlaydi.\n[[Она работает учительницей.]] — U o‘qituvchi bo‘lib ishlaydi.\n\n**стать кем?** — bo‘lmoq (o‘zgarish natijasi):\n[[Я хочу стать юристом.]] — Huquqshunos bo‘lmoqchiman.\n[[Мадина стала переводчиком.]] — Madina tarjimon bo‘ldi.\n\n**быть кем?** — o‘tgan zamonda va infinitivda:\n[[Мой дедушка был инженером.]] — Bobom muhandis bo‘lgan.\n[[Она хочет быть врачом.]] — U shifokor bo‘lishni xohlaydi.\n\n**Hozirgi zamonda fe’l yo‘q — bosh kelishik:** [[Мой брат — врач.]] — Akam shifokor.\n\nSavollar: [[Кем ты работаешь?]] [[Кем ты хочешь стать?]]\nAyol haqida ham ko‘p kasb erkak rodida: [[Анна работает бухгалтером.]]\n\nO‘zbekcha «shifokor **bo‘lib** ishlaydi» — ruschada «bo‘lib» so‘zi yo‘q, qo‘shimcha yetarli: [[врачом]].\nпродавец → [[продавцом]] (е tushadi), водитель → [[водителем]]\nUrg‘u: бухгАлтер, юрИст, строИтель, парикмАхер, почтальОн, перевОдчик.\n⚠️ [[юрист]] — har qanday huquqshunos; [[адвокат]] — faqat himoyachi. [[кабинет]] — ish xonasi, shifokor xonasi ham.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мой брат работает ___.]]",
+      "opts": [
+       "врача",
+       "врач",
+       "с врачом",
+       "врачом"
+      ],
+      "a": "врачом",
+      "why": "работать + кем: [[врачом]]",
+      "sayA": "Мой брат работает врачом."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Кем ты хочешь стать?]] — ma’nosi?",
+      "opts": [
+       "Kimni kutyapsan?",
+       "Kim bilan ishlaysan?",
+       "Kim bo‘lmoqchisan?",
+       "Kimsan o‘zi?"
+      ],
+      "a": "Kim bo‘lmoqchisan?",
+      "why": "[[стать]] — bo‘lmoq.",
+      "say": "Кем ты хочешь стать?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мой дедушка был ___.]]",
+      "opts": [
+       "строителью",
+       "строителом",
+       "строителем",
+       "строителям"
+      ],
+      "a": "строителем",
+      "why": "быть + кем: [[строителем]]",
+      "sayA": "Мой дедушка был строителем."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Она работает медсестр___.]]",
+      "opts": [
+       "ой",
+       "ом",
+       "у",
+       "ей"
+      ],
+      "a": "ой",
+      "why": "-а → **-ой**: [[медсестрой]]",
+      "sayA": "Она работает медсестрой."
+     },
+     {
+      "t": "mcq",
+      "q": "«Kim bo‘lib ishlaysan?»:",
+      "opts": [
+       "Кого ты работаешь?",
+       "Кто ты работаешь?",
+       "С кем ты работаешь?",
+       "Кем ты работаешь?"
+      ],
+      "a": "Кем ты работаешь?",
+      "why": "кем? — [[Кем ты работаешь?]]",
+      "sayA": "Кем ты работаешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Anna — huquqshunos» (hozir, fe’lsiz):",
+      "opts": [
+       "Анна — с юристом.",
+       "Анна — юриста.",
+       "Анна — юристом.",
+       "Анна — юрист."
+      ],
+      "a": "Анна — юрист.",
+      "why": "Hozirgi zamon — bosh kelishik: [[Анна — юрист.]]",
+      "sayA": "Анна — юрист."
+     },
+     {
+      "t": "gap",
+      "q": "«Men dasturchi bo‘lmoqchiman»: [[Я хочу стать ___.]]",
+      "a": "программистом|программисткой",
+      "why": "[[стать программистом]]",
+      "sayA": "Я хочу стать программистом."
+     },
+     {
+      "t": "gap",
+      "q": "«U haydovchi bo‘lib ishlaydi» ([[водитель]]): [[Он работает ___.]]",
+      "a": "водителем",
+      "why": "-ь → **-ем**: [[водителем]]",
+      "sayA": "Он работает водителем."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "бухгалтер",
+      "pos": "",
+      "uz": "hisobchi, buxgalter",
+      "ex": "Моя тётя работает бухгалтером. — Xolam hisobchi bo‘lib ishlaydi",
+      "pic": "🧮"
+     },
+     {
+      "w": "юрист",
+      "pos": "",
+      "uz": "huquqshunos",
+      "ex": "Тимур хочет стать юристом. — Timur huquqshunos bo‘lmoqchi",
+      "pic": "⚖️"
+     },
+     {
+      "w": "строитель",
+      "pos": "",
+      "uz": "quruvchi",
+      "ex": "Мой дядя был строителем. — Amakim quruvchi bo‘lgan",
+      "pic": "👷"
+     },
+     {
+      "w": "парикмахер",
+      "pos": "",
+      "uz": "sartarosh",
+      "ex": "Наташа работает парикмахером. — Natasha sartarosh bo‘lib ishlaydi",
+      "pic": "💇"
+     },
+     {
+      "w": "почтальон",
+      "pos": "",
+      "uz": "pochtachi",
+      "ex": "Раньше он работал почтальоном. — Ilgari u pochtachi bo‘lib ishlagan",
+      "pic": "📬"
+     },
+     {
+      "w": "переводчик",
+      "pos": "",
+      "uz": "tarjimon",
+      "ex": "Мадина стала переводчиком. — Madina tarjimon bo‘ldi",
+      "pic": "🌐"
+     },
+     {
+      "w": "программист",
+      "pos": "",
+      "uz": "dasturchi",
+      "ex": "Программист работает дома. — Dasturchi uyda ishlaydi",
+      "pic": "💻"
+     },
+     {
+      "w": "профессия",
+      "pos": "",
+      "uz": "kasb",
+      "ex": "Какая у вас профессия? — Kasbingiz nima?",
+      "pic": "🧰"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«hisobchi, buxgalter» ruschada qaysi?",
+      "opts": [
+       "прохожий",
+       "бухгалтер",
+       "писать",
+       "мягкий"
+      ],
+      "a": "бухгалтер",
+      "why": "[[Моя тётя работает бухгалтером.]] — Xolam hisobchi bo‘lib ishlaydi.",
+      "sayA": "бухгалтер"
+     },
+     {
+      "t": "mcq",
+      "q": "«pochtachi» ruschada qaysi?",
+      "opts": [
+       "почтальон",
+       "выходной",
+       "мыть",
+       "вдруг"
+      ],
+      "a": "почтальон",
+      "why": "[[Раньше он работал почтальоном.]] — Ilgari u pochtachi bo‘lib ishlagan.",
+      "sayA": "почтальон"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hisobchi, buxgalter",
+       "lug‘at (kitob)",
+       "bilmoq",
+       "shashlik, kabob"
+      ],
+      "a": "hisobchi, buxgalter",
+      "why": "[[бухгалтер]] — hisobchi, buxgalter.",
+      "say": "бухгалтер"
+     },
+     {
+      "t": "mcq",
+      "q": "«kasb» ruschada qaysi?",
+      "opts": [
+       "компания",
+       "профессия",
+       "кусок",
+       "узкий"
+      ],
+      "a": "профессия",
+      "why": "[[Какая у вас профессия?]] — Kasbingiz nima?.",
+      "sayA": "профессия"
+     },
+     {
+      "t": "mcq",
+      "q": "«dasturchi» ruschada qaysi?",
+      "opts": [
+       "программист",
+       "рядом",
+       "зебра",
+       "спасибо"
+      ],
+      "a": "программист",
+      "why": "[[Программист работает дома.]] — Dasturchi uyda ishlaydi.",
+      "sayA": "программист"
+     },
+     {
+      "t": "mcq",
+      "q": "[[программист]] — ma’nosi?",
+      "opts": [
+       "supurmoq",
+       "dasturchi",
+       "dengiz",
+       "paket, xalta"
+      ],
+      "a": "dasturchi",
+      "why": "[[Программист работает дома.]] — Dasturchi uyda ishlaydi.",
+      "say": "программист"
+     },
+     {
+      "t": "mcq",
+      "q": "«tarjimon» ruschada qaysi?",
+      "opts": [
+       "очень",
+       "девяносто",
+       "хозяйка",
+       "переводчик"
+      ],
+      "a": "переводчик",
+      "why": "[[Мадина стала переводчиком.]] — Madina tarjimon bo‘ldi.",
+      "sayA": "переводчик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[парикмахер]] — ma’nosi?",
+      "opts": [
+       "ko‘tarib bormoq",
+       "orzu qilmoq",
+       "sartarosh",
+       "atir"
+      ],
+      "a": "sartarosh",
+      "why": "[[Наташа работает парикмахером.]] — Natasha sartarosh bo‘lib ishlaydi.",
+      "say": "парикмахер"
+     },
+     {
+      "t": "mcq",
+      "q": "[[юрист]] — ma’nosi?",
+      "opts": [
+       "huquqshunos",
+       "masxaraboz, kloun",
+       "o‘shanda, o‘sha paytda",
+       "baqirmoq"
+      ],
+      "a": "huquqshunos",
+      "why": "[[Тимур хочет стать юристом.]] — Timur huquqshunos bo‘lmoqchi.",
+      "say": "юрист"
+     },
+     {
+      "t": "mcq",
+      "q": "[[переводчик]] — ma’nosi?",
+      "opts": [
+       "jazirama, issiq",
+       "qit’a",
+       "albom",
+       "tarjimon"
+      ],
+      "a": "tarjimon",
+      "why": "[[Мадина стала переводчиком.]] — Madina tarjimon bo‘ldi.",
+      "say": "переводчик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[бухгалтер]] — ma’nosi?",
+      "opts": [
+       "sut",
+       "hisobchi, buxgalter",
+       "(transportda) olib bormoq",
+       "tog‘"
+      ],
+      "a": "hisobchi, buxgalter",
+      "why": "[[Моя тётя работает бухгалтером.]] — Xolam hisobchi bo‘lib ishlaydi.",
+      "say": "бухгалтер"
+     },
+     {
+      "t": "mcq",
+      "q": "«huquqshunos» ruschada qaysi?",
+      "opts": [
+       "ветер",
+       "юрист",
+       "электричка",
+       "кондиционер"
+      ],
+      "a": "юрист",
+      "why": "[[Тимур хочет стать юристом.]] — Timur huquqshunos bo‘lmoqchi.",
+      "sayA": "юрист"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "quruvchi",
+       "yomg‘ir",
+       "kasalxona",
+       "quchoqlamoq"
+      ],
+      "a": "quruvchi",
+      "why": "[[строитель]] — quruvchi.",
+      "say": "строитель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "davra; kompaniya",
+       "huquqshunos",
+       "yelim",
+       "klub, to‘garak"
+      ],
+      "a": "huquqshunos",
+      "why": "[[юрист]] — huquqshunos.",
+      "say": "юрист"
+     },
+     {
+      "t": "mcq",
+      "q": "[[почтальон]] — ma’nosi?",
+      "opts": [
+       "ishlamoq",
+       "it",
+       "pochtachi",
+       "xiyobonli keng ko‘cha"
+      ],
+      "a": "pochtachi",
+      "why": "[[Раньше он работал почтальоном.]] — Ilgari u pochtachi bo‘lib ishlagan.",
+      "say": "почтальон"
+     },
+     {
+      "t": "mcq",
+      "q": "[[строитель]] — ma’nosi?",
+      "opts": [
+       "kompyuter",
+       "olov",
+       "yiqilmoq, tushmoq",
+       "quruvchi"
+      ],
+      "a": "quruvchi",
+      "why": "[[Мой дядя был строителем.]] — Amakim quruvchi bo‘lgan.",
+      "say": "строитель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[профессия]] — ma’nosi?",
+      "opts": [
+       "ofitsiant",
+       "tanaffus",
+       "bu",
+       "kasb"
+      ],
+      "a": "kasb",
+      "why": "[[Какая у вас профессия?]] — Kasbingiz nima?.",
+      "say": "профессия"
+     },
+     {
+      "t": "mcq",
+      "q": "«sartarosh» ruschada qaysi?",
+      "opts": [
+       "парикмахер",
+       "подушка",
+       "ты",
+       "синий"
+      ],
+      "a": "парикмахер",
+      "why": "[[Наташа работает парикмахером.]] — Natasha sartarosh bo‘lib ishlaydi.",
+      "sayA": "парикмахер"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hamkasb",
+       "tarjimon",
+       "mehmonxona, otel",
+       "dazmollamoq"
+      ],
+      "a": "tarjimon",
+      "why": "[[переводчик]] — tarjimon.",
+      "say": "переводчик"
+     },
+     {
+      "t": "mcq",
+      "q": "«quruvchi» ruschada qaysi?",
+      "opts": [
+       "строитель",
+       "башня",
+       "всегда",
+       "варить"
+      ],
+      "a": "строитель",
+      "why": "[[Мой дядя был строителем.]] — Amakim quruvchi bo‘lgan.",
+      "sayA": "строитель"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Меня зовут Ольга. В нашей семье все любят работать.\nМой папа — строитель. Он строит школы и мосты.\nМама работает бухгалтером в банке. Она считает деньги, но не свои!\nБабушка раньше была учительницей, а дедушка работал почтальоном.\nОн знает в городе каждую улицу и каждую собаку.\nМой брат Дмитрий стал программистом. Он весь день сидит дома и разговаривает с компьютером.\nДядя Иван работает парикмахером. С ним всегда весело: он знает все новости.\nА я ещё школьница. Я хотела стать врачом, потом юристом, потом певицей.\nТеперь я изучаю языки и хочу стать переводчиком.\nА маленький брат Максим говорит: «Я хочу работать дедушкой!»\n«Почему дедушкой?» — спрашивает мама.\n«Дедушка сидит в саду, играет в шахматы и ест пирог. Хорошая профессия!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Olganing onasi kim bo‘lib ishlaydi?",
+      "opts": [
+       "sartarosh",
+       "o‘qituvchi",
+       "hisobchi",
+       "shifokor"
+      ],
+      "a": "hisobchi",
+      "why": "[[Мама работает бухгалтером в банке.]]",
+      "sayA": "Мама работает бухгалтером в банке."
+     },
+     {
+      "t": "mcq",
+      "q": "Olga hozir kim bo‘lmoqchi?",
+      "opts": [
+       "xonanda",
+       "huquqshunos",
+       "tarjimon",
+       "shifokor"
+      ],
+      "a": "tarjimon",
+      "why": "[[хочу стать переводчиком]]",
+      "sayA": "хочу стать переводчиком"
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim «kim bo‘lib» ishlamoqchi?",
+      "opts": [
+       "pochtachi",
+       "dasturchi",
+       "quruvchi",
+       "bobo"
+      ],
+      "a": "bobo",
+      "why": "[[Я хочу работать дедушкой!]]",
+      "sayA": "Я хочу работать дедушкой!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Кем ты работаешь?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Нодира, привет! Кем ты сейчас работаешь?\nB: Я работаю парикмахером в центре.\nA: А раньше ты была продавцом, да?\nB: Да, но я всегда хотела стать парикмахером.\nA: А твой брат? Он стал юристом?\nB: Нет, он стал программистом. А кем работаешь ты?\nA: Я — переводчик. Работаю с английским и русским.\nB: Прекрасная профессия!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, он стал программистом. А кем работаешь ты?",
+       "А твой брат? Он стал юристом?",
+       "Нодира, привет! Кем ты сейчас работаешь?",
+       "Я — переводчик. Работаю с английским и русским."
+      ],
+      "a": "Нодира, привет! Кем ты сейчас работаешь?",
+      "why": "[[Нодира, привет! Кем ты сейчас работаешь?]]",
+      "say": "Нодира, привет! Кем ты сейчас работаешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А твой брат? Он стал юристом?",
+       "А раньше ты была продавцом, да?",
+       "Я работаю парикмахером в центре.",
+       "Нодира, привет! Кем ты сейчас работаешь?"
+      ],
+      "a": "Я работаю парикмахером в центре.",
+      "why": "[[Я работаю парикмахером в центре.]]",
+      "say": "Я работаю парикмахером в центре."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А раньше ты была продавцом, да?",
+       "Да, но я всегда хотела стать парикмахером.",
+       "А твой брат? Он стал юристом?",
+       "Я работаю парикмахером в центре."
+      ],
+      "a": "А раньше ты была продавцом, да?",
+      "why": "[[А раньше ты была продавцом, да?]]",
+      "say": "А раньше ты была продавцом, да?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я — переводчик. Работаю с английским и русским.",
+       "Прекрасная профессия!",
+       "Да, но я всегда хотела стать парикмахером.",
+       "Нодира, привет! Кем ты сейчас работаешь?"
+      ],
+      "a": "Да, но я всегда хотела стать парикмахером.",
+      "why": "[[Да, но я всегда хотела стать парикмахером.]]",
+      "say": "Да, но я всегда хотела стать парикмахером."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я — переводчик. Работаю с английским и русским.",
+       "А раньше ты была продавцом, да?",
+       "Нодира, привет! Кем ты сейчас работаешь?",
+       "А твой брат? Он стал юристом?"
+      ],
+      "a": "А твой брат? Он стал юристом?",
+      "why": "[[А твой брат? Он стал юристом?]]",
+      "say": "А твой брат? Он стал юристом?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А твой брат? Он стал юристом?",
+       "Я — переводчик. Работаю с английским и русским.",
+       "Нет, он стал программистом. А кем работаешь ты?",
+       "А раньше ты была продавцом, да?"
+      ],
+      "a": "Нет, он стал программистом. А кем работаешь ты?",
+      "why": "[[Нет, он стал программистом. А кем работаешь ты?]]",
+      "say": "Нет, он стал программистом. А кем работаешь ты?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Прекрасная профессия!",
+       "Нет, он стал программистом. А кем работаешь ты?",
+       "Я — переводчик. Работаю с английским и русским.",
+       "А твой брат? Он стал юристом?"
+      ],
+      "a": "Я — переводчик. Работаю с английским и русским.",
+      "why": "[[Я — переводчик. Работаю с английским и русским.]]",
+      "say": "Я — переводчик. Работаю с английским и русским."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А твой брат? Он стал юристом?",
+       "Я работаю парикмахером в центре.",
+       "Прекрасная профессия!",
+       "Да, но я всегда хотела стать парикмахером."
+      ],
+      "a": "Прекрасная профессия!",
+      "why": "[[Прекрасная профессия!]]",
+      "say": "Прекрасная профессия!"
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira hozir kim bo‘lib ishlaydi?",
+      "opts": [
+       "sotuvchi",
+       "huquqshunos",
+       "sartarosh",
+       "tarjimon"
+      ],
+      "a": "sartarosh",
+      "why": "[[Я работаю парикмахером в центре.]]",
+      "say": "Я работаю парикмахером в центре."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodiraning akasi (ukasi) kim bo‘ldi?",
+      "opts": [
+       "dasturchi",
+       "huquqshunos",
+       "sartarosh",
+       "sotuvchi"
+      ],
+      "a": "dasturchi",
+      "why": "[[он стал программистом]]",
+      "say": "Нет, он стал программистом. А кем работаешь ты?"
+     },
+     {
+      "t": "mcq",
+      "q": "A ning kasbi?",
+      "opts": [
+       "quruvchi",
+       "tarjimon",
+       "o‘qituvchi",
+       "hisobchi"
+      ],
+      "a": "tarjimon",
+      "why": "[[Я — переводчик.]]",
+      "say": "Я — переводчик. Работаю с английским и русским."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Oilangizdagi kasblar va o‘zingiz kim bo‘lmoqchi ekaningiz haqida 5 gap yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 20,
+    "min_words": 20,
+    "model": "Мой папа работает водителем. Мама — учительница. Дедушка раньше был строителем. Моя сестра стала бухгалтером. А я хочу стать программистом. Это интересная профессия!",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 111,
+  "title": "Под столом, за домом — joy predloglari",
+  "focus": "Narsa qayerda turganini aniq aytasiz: tagida, orqasida, oldida, orasida.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Под столом, за домом — joy predloglari",
+    "min": 12,
+    "explain": "**Где?** — quyidagi predloglar tvoritelniy talab qiladi:\n[[над]] — tepasida (tegmay): [[Лампа над столом.]] — Chiroq stol tepasida.\n[[под]] — tagida: [[Кошка под столом.]] — Mushuk stol tagida.\n[[за]] — orqasida: [[Гараж за домом.]] — Garaj uy orqasida.\n[[перед]] — oldida: [[Машина перед домом.]] — Mashina uy oldida.\n[[между]] — orasida: [[Кафе между банком и почтой.]] — Kafe bank va pochta orasida.\n[[рядом с]] — yonida: [[Школа рядом с парком.]] — Maktab bog‘ yonida.\n\n**Solishtiring:** [[на столе]] — stol ustida (tegib turibdi), [[над столом]] — stol tepasida (havoda).\n\n**Куда?** — под, за vinitelniy bilan: [[Кот сидит под столом.]] (где?) — [[Кот идёт под стол.]] (куда?)\n\n**Ikki undosh oldida -о qo‘shilishi mumkin:** [[передо мной]] — mening oldimda, [[надо мной]] — tepamda.\nOlmosh bilan: [[за ним]], [[под ней]], [[между нами]], [[рядом с тобой]].\n\n[[Кто стоит за тобой?]] — Orqangda kim turibdi?\n[[Мы сидим за столом.]] — Biz stol atrofida o‘tiribmiz (so‘zma-so‘z «stol orqasida»).\n\nO‘zbekcha «uyning orqasi**da**» — ruschada predlog otdan oldin: [[за домом]].\nUrg‘u: забОр, крЫша, подъЕзд, двОр, ворОта, лЕстница.\n⚠️ [[подъезд]] — ko‘p qavatli uyning kirish yo‘lagi; [[двор]] — uy hovlisi ham, binolar orasidagi maydon ham; [[ворота]] — faqat ko‘plikda.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Кошка спит под стол___.]]",
+      "opts": [
+       "ом",
+       "ой",
+       "ем",
+       "е"
+      ],
+      "a": "ом",
+      "why": "под + кем/чем: [[под столом]]",
+      "sayA": "Кошка спит под столом."
+     },
+     {
+      "t": "mcq",
+      "q": "«Uyning orqasida»:",
+      "opts": [
+       "за доме",
+       "за домом",
+       "за дома",
+       "за домой"
+      ],
+      "a": "за домом",
+      "why": "за + tvoritelniy: [[за домом]]",
+      "sayA": "за домом"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Лампа над столом.]] — ma’nosi?",
+      "opts": [
+       "Chiroq stol yonida.",
+       "Chiroq stol tagida.",
+       "Chiroq stol tepasida.",
+       "Chiroq stol orqasida."
+      ],
+      "a": "Chiroq stol tepasida.",
+      "why": "[[над]] — tepasida.",
+      "say": "Лампа над столом."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Кафе ___ банком и почтой.]] (orasida)",
+      "opts": [
+       "перед",
+       "под",
+       "рядом",
+       "между"
+      ],
+      "a": "между",
+      "why": "[[между]] — orasida.",
+      "sayA": "Кафе между банком и почтой."
+     },
+     {
+      "t": "mcq",
+      "q": "«Maktab bog‘ yonida»:",
+      "opts": [
+       "Школа рядом с парк.",
+       "Школа рядом с парке.",
+       "Школа рядом с парком.",
+       "Школа рядом парком."
+      ],
+      "a": "Школа рядом с парком.",
+      "why": "[[рядом с]] + tvoritelniy.",
+      "sayA": "рядом с"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы сидим за столом.]] — ma’nosi?",
+      "opts": [
+       "Biz stol tepasida turibmiz.",
+       "Biz stol tagida o‘tiribmiz.",
+       "Biz stol atrofida o‘tiribmiz.",
+       "Biz stol ustida o‘tiribmiz."
+      ],
+      "a": "Biz stol atrofida o‘tiribmiz.",
+      "why": "Ibora: [[сидеть за столом]].",
+      "say": "Мы сидим за столом."
+     },
+     {
+      "t": "gap",
+      "q": "«Sumka stul tagida» ([[стул]]): [[Сумка под ___.]]",
+      "a": "стулом",
+      "why": "[[под стулом]]",
+      "sayA": "Сумка под стулом."
+     },
+     {
+      "t": "gap",
+      "q": "«Maktab oldida» ([[школа]]): [[Мы стоим перед ___.]]",
+      "a": "школой",
+      "why": "[[перед школой]]",
+      "sayA": "Мы стоим перед школой."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "забор",
+      "pos": "",
+      "uz": "devor, panjara",
+      "ex": "За забором большой сад. — Panjara orqasida katta bog‘ bor",
+      "pic": "🚧"
+     },
+     {
+      "w": "крыша",
+      "pos": "",
+      "uz": "tom",
+      "ex": "Птицы летают над крышей. — Qushlar tom tepasida uchyapti",
+      "pic": "🏠"
+     },
+     {
+      "w": "подвал",
+      "pos": "",
+      "uz": "yerto‘la",
+      "ex": "Подвал находится под домом. — Yerto‘la uy tagida joylashgan",
+      "pic": "🕳️"
+     },
+     {
+      "w": "столб",
+      "pos": "",
+      "uz": "ustun, simyog‘och",
+      "ex": "Машина стоит перед столбом. — Mashina ustun oldida turibdi",
+      "pic": "🪵"
+     },
+     {
+      "w": "беседка",
+      "pos": "",
+      "uz": "shiypon",
+      "ex": "За домом стоит беседка. — Uy orqasida shiypon bor",
+      "pic": "🛖"
+     },
+     {
+      "w": "клумба",
+      "pos": "",
+      "uz": "gulzor",
+      "ex": "Перед домом большая клумба. — Uy oldida katta gulzor bor",
+      "pic": "🌷"
+     },
+     {
+      "w": "антенна",
+      "pos": "",
+      "uz": "antenna",
+      "ex": "Над крышей висит антенна. — Tom tepasida antenna bor",
+      "pic": "📡"
+     },
+     {
+      "w": "лестница",
+      "pos": "",
+      "uz": "zinapoya",
+      "ex": "Под лестницей стоит велосипед. — Zina tagida velosiped turibdi",
+      "pic": "🪜"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«gulzor» ruschada qaysi?",
+      "opts": [
+       "аллея",
+       "клумба",
+       "штраф",
+       "объявление"
+      ],
+      "a": "клумба",
+      "why": "[[Перед домом большая клумба.]] — Uy oldida katta gulzor bor.",
+      "sayA": "клумба"
+     },
+     {
+      "t": "mcq",
+      "q": "«ustun, simyog‘och» ruschada qaysi?",
+      "opts": [
+       "переводчик",
+       "столб",
+       "буква",
+       "штора"
+      ],
+      "a": "столб",
+      "why": "[[Машина стоит перед столбом.]] — Mashina ustun oldida turibdi.",
+      "sayA": "столб"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dengiz",
+       "sekin",
+       "yordam bermoq",
+       "devor, panjara"
+      ],
+      "a": "devor, panjara",
+      "why": "[[забор]] — devor, panjara.",
+      "say": "забор"
+     },
+     {
+      "t": "mcq",
+      "q": "«shiypon» ruschada qaysi?",
+      "opts": [
+       "беседка",
+       "завтракать",
+       "класть",
+       "лиса"
+      ],
+      "a": "беседка",
+      "why": "[[За домом стоит беседка.]] — Uy orqasida shiypon bor.",
+      "sayA": "беседка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "oldin; orqaga",
+       "yuvmoq",
+       "aravacha",
+       "shiypon"
+      ],
+      "a": "shiypon",
+      "why": "[[беседка]] — shiypon.",
+      "say": "беседка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "konduktor",
+       "o‘ttiz",
+       "zinapoya",
+       "nol"
+      ],
+      "a": "zinapoya",
+      "why": "[[лестница]] — zinapoya.",
+      "say": "лестница"
+     },
+     {
+      "t": "mcq",
+      "q": "«tom» ruschada qaysi?",
+      "opts": [
+       "компьютер",
+       "везти",
+       "облако",
+       "крыша"
+      ],
+      "a": "крыша",
+      "why": "[[Птицы летают над крышей.]] — Qushlar tom tepasida uchyapti.",
+      "sayA": "крыша"
+     },
+     {
+      "t": "mcq",
+      "q": "[[столб]] — ma’nosi?",
+      "opts": [
+       "kompyuter",
+       "ikki yuz",
+       "jarima",
+       "ustun, simyog‘och"
+      ],
+      "a": "ustun, simyog‘och",
+      "why": "[[Машина стоит перед столбом.]] — Mashina ustun oldida turibdi.",
+      "say": "столб"
+     },
+     {
+      "t": "mcq",
+      "q": "«devor, panjara» ruschada qaysi?",
+      "opts": [
+       "забор",
+       "почтальон",
+       "пассажир",
+       "переулок"
+      ],
+      "a": "забор",
+      "why": "[[За забором большой сад.]] — Panjara orqasida katta bog‘ bor.",
+      "sayA": "забор"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подвал]] — ma’nosi?",
+      "opts": [
+       "safar",
+       "yerto‘la",
+       "piyoda sayohat, yurish",
+       "familiya"
+      ],
+      "a": "yerto‘la",
+      "why": "[[Подвал находится под домом.]] — Yerto‘la uy tagida joylashgan.",
+      "say": "подвал"
+     },
+     {
+      "t": "mcq",
+      "q": "[[антенна]] — ma’nosi?",
+      "opts": [
+       "antenna",
+       "oq",
+       "ro‘parada",
+       "samolyot"
+      ],
+      "a": "antenna",
+      "why": "[[Над крышей висит антенна.]] — Tom tepasida antenna bor.",
+      "say": "антенна"
+     },
+     {
+      "t": "mcq",
+      "q": "[[крыша]] — ma’nosi?",
+      "opts": [
+       "tom",
+       "akvarel (bo‘yoq)",
+       "oyoq kiyim",
+       "o‘rganmoq, yodlamoq"
+      ],
+      "a": "tom",
+      "why": "[[Птицы летают над крышей.]] — Qushlar tom tepasida uchyapti.",
+      "say": "крыша"
+     },
+     {
+      "t": "mcq",
+      "q": "[[беседка]] — ma’nosi?",
+      "opts": [
+       "kvartal (uylar qatori)",
+       "shiypon",
+       "o‘tirmoq",
+       "(piyoda) borib turmoq, yurmoq"
+      ],
+      "a": "shiypon",
+      "why": "[[За домом стоит беседка.]] — Uy orqasida shiypon bor.",
+      "say": "беседка"
+     },
+     {
+      "t": "mcq",
+      "q": "«antenna» ruschada qaysi?",
+      "opts": [
+       "антенна",
+       "утюг",
+       "коллега",
+       "парень"
+      ],
+      "a": "антенна",
+      "why": "[[Над крышей висит антенна.]] — Tom tepasida antenna bor.",
+      "sayA": "антенна"
+     },
+     {
+      "t": "mcq",
+      "q": "«yerto‘la» ruschada qaysi?",
+      "opts": [
+       "ярмарка",
+       "ветер",
+       "подвал",
+       "площадь"
+      ],
+      "a": "подвал",
+      "why": "[[Подвал находится под домом.]] — Yerto‘la uy tagida joylashgan.",
+      "sayA": "подвал"
+     },
+     {
+      "t": "mcq",
+      "q": "[[забор]] — ma’nosi?",
+      "opts": [
+       "transport",
+       "rahmat",
+       "devor, panjara",
+       "sariq"
+      ],
+      "a": "devor, panjara",
+      "why": "[[За забором большой сад.]] — Panjara orqasida katta bog‘ bor.",
+      "say": "забор"
+     },
+     {
+      "t": "mcq",
+      "q": "«zinapoya» ruschada qaysi?",
+      "opts": [
+       "делать",
+       "голубой",
+       "весело",
+       "лестница"
+      ],
+      "a": "лестница",
+      "why": "[[Под лестницей стоит велосипед.]] — Zina tagida velosiped turibdi.",
+      "sayA": "лестница"
+     },
+     {
+      "t": "mcq",
+      "q": "[[клумба]] — ma’nosi?",
+      "opts": [
+       "gulzor",
+       "har (bir)",
+       "yomg‘ir",
+       "chorshanba"
+      ],
+      "a": "gulzor",
+      "why": "[[Перед домом большая клумба.]] — Uy oldida katta gulzor bor.",
+      "say": "клумба"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лестница]] — ma’nosi?",
+      "opts": [
+       "zinapoya",
+       "kuyov (to‘ydagi)",
+       "krossvord",
+       "soyabon, zont"
+      ],
+      "a": "zinapoya",
+      "why": "[[Под лестницей стоит велосипед.]] — Zina tagida velosiped turibdi.",
+      "say": "лестница"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "gulzor",
+       "kulmoq",
+       "savol",
+       "tezlik"
+      ],
+      "a": "gulzor",
+      "why": "[[клумба]] — gulzor.",
+      "say": "клумба"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Мы живём в Ташкенте в большом доме.\nНаш подъезд между аптекой и магазином.\nПеред домом растут старые деревья, а за домом — двор.\nВо дворе есть скамейка. Летом на ней сидят бабушки и разговаривают.\nРядом с гаражом живёт рыжий кот. Его зовут Директор.\nУтром он сидит на заборе и смотрит на людей.\nДнём он спит под скамейкой, а вечером гуляет на крыше.\nНо вчера кот пропал. Его искали все!\nОн не сидел за гаражом, не спал под лестницей.\nСосед Иван искал над подъездом, на крыше. Пусто!\nА вечером тётя Лола открыла сумку.\nДиректор спал в сумке, рядом с колбасой!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Podyezd qayerda?",
+      "opts": [
+       "garaj orqasida",
+       "maktab yonida",
+       "bog‘ oldida",
+       "dorixona va do‘kon orasida"
+      ],
+      "a": "dorixona va do‘kon orasida",
+      "why": "[[Наш подъезд между аптекой и магазином.]]",
+      "sayA": "Наш подъезд между аптекой и магазином."
+     },
+     {
+      "t": "mcq",
+      "q": "Mushuk kunduzi qayerda uxlaydi?",
+      "opts": [
+       "tomda",
+       "panjarada",
+       "zina tagida",
+       "skameyka tagida"
+      ],
+      "a": "skameyka tagida",
+      "why": "[[Днём он спит под скамейкой]]",
+      "sayA": "Днём он спит под скамейкой"
+     },
+     {
+      "t": "mcq",
+      "q": "Mushuk qayerdan topildi?",
+      "opts": [
+       "tomdan",
+       "podyezd tepasidan",
+       "garaj orqasidan",
+       "Lola xolaning sumkasidan"
+      ],
+      "a": "Lola xolaning sumkasidan",
+      "why": "[[Директор спал в сумке]]",
+      "sayA": "Директор спал в сумке"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Где ключи?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мама, где мои ключи?\nB: Посмотри на столе, рядом с лампой.\nA: Я смотрел. Там только книга.\nB: А под столом?\nA: Под столом спит кот. Ключи не вижу.\nB: Может, они за дверью, в куртке?\nA: Нет… Ой! Вот они, под котом!\nB: Значит, кот знает, где хорошо спать!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Значит, кот знает, где хорошо спать!",
+       "Под столом спит кот. Ключи не вижу.",
+       "Мама, где мои ключи?",
+       "Посмотри на столе, рядом с лампой."
+      ],
+      "a": "Мама, где мои ключи?",
+      "why": "[[Мама, где мои ключи?]]",
+      "say": "Мама, где мои ключи?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я смотрел. Там только книга.",
+       "Под столом спит кот. Ключи не вижу.",
+       "Мама, где мои ключи?",
+       "Посмотри на столе, рядом с лампой."
+      ],
+      "a": "Посмотри на столе, рядом с лампой.",
+      "why": "[[Посмотри на столе, рядом с лампой.]]",
+      "say": "Посмотри на столе, рядом с лампой."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Посмотри на столе, рядом с лампой.",
+       "Может, они за дверью, в куртке?",
+       "Я смотрел. Там только книга.",
+       "Значит, кот знает, где хорошо спать!"
+      ],
+      "a": "Я смотрел. Там только книга.",
+      "why": "[[Я смотрел. Там только книга.]]",
+      "say": "Я смотрел. Там только книга."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мама, где мои ключи?",
+       "Значит, кот знает, где хорошо спать!",
+       "А под столом?",
+       "Под столом спит кот. Ключи не вижу."
+      ],
+      "a": "А под столом?",
+      "why": "[[А под столом?]]",
+      "say": "А под столом?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Под столом спит кот. Ключи не вижу.",
+       "Посмотри на столе, рядом с лампой.",
+       "Значит, кот знает, где хорошо спать!",
+       "Мама, где мои ключи?"
+      ],
+      "a": "Под столом спит кот. Ключи не вижу.",
+      "why": "[[Под столом спит кот. Ключи не вижу.]]",
+      "say": "Под столом спит кот. Ключи не вижу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Может, они за дверью, в куртке?",
+       "Под столом спит кот. Ключи не вижу.",
+       "Посмотри на столе, рядом с лампой.",
+       "А под столом?"
+      ],
+      "a": "Может, они за дверью, в куртке?",
+      "why": "[[Может, они за дверью, в куртке?]]",
+      "say": "Может, они за дверью, в куртке?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет… Ой! Вот они, под котом!",
+       "Мама, где мои ключи?",
+       "Значит, кот знает, где хорошо спать!",
+       "Я смотрел. Там только книга."
+      ],
+      "a": "Нет… Ой! Вот они, под котом!",
+      "why": "[[Нет… Ой! Вот они, под котом!]]",
+      "say": "Нет… Ой! Вот они, под котом!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Значит, кот знает, где хорошо спать!",
+       "А под столом?",
+       "Я смотрел. Там только книга.",
+       "Мама, где мои ключи?"
+      ],
+      "a": "Значит, кот знает, где хорошо спать!",
+      "why": "[[Значит, кот знает, где хорошо спать!]]",
+      "say": "Значит, кот знает, где хорошо спать!"
+     },
+     {
+      "t": "mcq",
+      "q": "Onasi avval qayerga qarashni aytdi?",
+      "opts": [
+       "stolga, chiroq yoniga",
+       "eshik orqasiga",
+       "kurtkaga",
+       "stol tagiga"
+      ],
+      "a": "stolga, chiroq yoniga",
+      "why": "[[Посмотри на столе, рядом с лампой.]]",
+      "say": "Посмотри на столе, рядом с лампой."
+     },
+     {
+      "t": "mcq",
+      "q": "Stol tagida kim bor?",
+      "opts": [
+       "it",
+       "hech kim",
+       "mushuk",
+       "bola"
+      ],
+      "a": "mushuk",
+      "why": "[[Под столом спит кот.]]",
+      "say": "Под столом спит кот. Ключи не вижу."
+     },
+     {
+      "t": "mcq",
+      "q": "Kalitlar qayerda ekan?",
+      "opts": [
+       "mushuk tagida",
+       "kurtkada",
+       "kitob tagida",
+       "eshik orqasida"
+      ],
+      "a": "mushuk tagida",
+      "why": "[[Вот они, под котом!]]",
+      "say": "Нет… Ой! Вот они, под котом!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyingiz va hovlingizni tasvirlang: 5 gap (над, под, за, перед, между, рядом с).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 20,
+    "min_words": 20,
+    "model": "Наш дом стоит рядом с парком. Перед домом растёт дерево. Под деревом есть скамейка. За домом двор и гараж. Моя комната между кухней и залом. Лампа висит над столом.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 112,
+  "title": "16-hafta takrori",
+  "focus": "Tvoritelniy kelishikni («kim bilan, nima bilan, kim bo‘lib») mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 16-hafta takrori",
+    "min": 12,
+    "explain": "**Qo‘shimchalar:**\nerkak/o‘rta **-ом / -ем / -ём**: [[с братом]], [[с молоком]], [[с учителем]], [[гвоздём]]\nayol **-ой / -ей / -ёй**: [[с сестрой]], [[с тётей]], [[с семьёй]]; **-ь → -ью**: [[кистью]], [[с дочерью]]\n**ж, ш, ч, щ, ц:** urg‘uli **-ом / -ой**: [[с врачом]], [[ножом]]; urg‘usiz **-ем / -ей**: [[с товарищем]], [[с Наташей]]\nerkak, -а / -я bilan: [[с папой]], [[с дядей]], [[с коллегой]]\n\n**Olmosh:** [[со мной]], [[с тобой]], [[с ним]], [[с ней]], [[с нами]], [[с вами]], [[с ними]]\n**Egalik va sifat:** [[с моим новым другом]], [[с моей младшей сестрой]]\n\n**Qachon ishlatiladi:**\nhamroh, qo‘shimcha — [[Я гуляю с сестрой.]] [[чай с лимоном]]\nasbob (**с** siz) — [[Я пишу ручкой.]] [[Он режет хлеб ножом.]]\nkasb (**с** siz) — [[Она работает врачом.]] [[Он стал юристом.]] Lekin: [[Он — юрист.]]\njoy — [[над столом]], [[под столом]], [[за домом]], [[перед школой]], [[между банком и почтой]], [[рядом с парком]]\n\n⚠️ [[ручка]] — ruchka va eshik tutqichi; [[компания]] — firma va davra; [[пара]] — juft va universitet darsi; [[подъезд]] — uyning kirish yo‘lagi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я пью чай с ___.]]",
+      "opts": [
+       "сахар",
+       "сахара",
+       "сахарем",
+       "сахаром"
+      ],
+      "a": "сахаром",
+      "why": "Qo‘shimcha: [[чай с сахаром]]",
+      "sayA": "Я пью чай с сахаром."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он открыл дверь ___.]] (kalit bilan)",
+      "opts": [
+       "ключем",
+       "ключом",
+       "ключа",
+       "ключ"
+      ],
+      "a": "ключом",
+      "why": "Asbob, urg‘uli: [[ключом]]",
+      "sayA": "Он открыл дверь ключом."
+     },
+     {
+      "t": "mcq",
+      "q": "«Opam bilan»:",
+      "opts": [
+       "с сестру",
+       "с сестре",
+       "с сестром",
+       "с сестрой"
+      ],
+      "a": "с сестрой",
+      "why": "-а → **-ой**: [[с сестрой]]",
+      "sayA": "с сестрой"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы были в кино с ___.]] (ular bilan)",
+      "opts": [
+       "им",
+       "они",
+       "ними",
+       "их"
+      ],
+      "a": "ними",
+      "why": "они → [[с ними]]",
+      "sayA": "Мы были в кино с ними."
+     },
+     {
+      "t": "mcq",
+      "q": "«Men dasturchi bo‘lmoqchiman»:",
+      "opts": [
+       "Я хочу стать программистом.",
+       "Я хочу стать с программистом.",
+       "Я хочу стать программист.",
+       "Я хочу стать программиста."
+      ],
+      "a": "Я хочу стать программистом.",
+      "why": "стать + кем: [[стать программистом]]",
+      "sayA": "стать программистом"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Гараж за домом.]] — ma’nosi?",
+      "opts": [
+       "Garaj uy oldida.",
+       "Garaj uy orqasida.",
+       "Garaj uy ichida.",
+       "Garaj uy yonida."
+      ],
+      "a": "Garaj uy orqasida.",
+      "why": "[[за]] — orqasida.",
+      "say": "Гараж за домом."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap TO‘G‘RI?",
+      "opts": [
+       "Отец гуляет с дочью.",
+       "Отец гуляет дочерью.",
+       "Отец гуляет с дочерем.",
+       "Отец гуляет с дочерью."
+      ],
+      "a": "Отец гуляет с дочерью.",
+      "why": "дочь → [[с дочерью]]",
+      "sayA": "с дочерью"
+     },
+     {
+      "t": "gap",
+      "q": "«Men bilan yur!»: [[Иди со ___!]]",
+      "a": "мной|мною",
+      "why": "я → [[со мной]]",
+      "sayA": "Иди со мной!"
+     },
+     {
+      "t": "gap",
+      "q": "«Qalam bilan chiz!» ([[карандаш]]): [[Рисуй ___!]]",
+      "a": "карандашом",
+      "why": "Asbob: [[карандашом]]",
+      "sayA": "Рисуй карандашом!"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "переводчик",
+      "pos": "",
+      "uz": "tarjimon",
+      "ex": "Мадина стала переводчиком. — Madina tarjimon bo‘ldi",
+      "pic": "🌐"
+     },
+     {
+      "w": "забор",
+      "pos": "",
+      "uz": "devor, panjara",
+      "ex": "За забором большой сад. — Panjara orqasida katta bog‘ bor",
+      "pic": "🚧"
+     },
+     {
+      "w": "клей",
+      "pos": "",
+      "uz": "yelim",
+      "ex": "Где мой клей? — Yelimim qayerda?",
+      "pic": "🧴"
+     },
+     {
+      "w": "лопата",
+      "pos": "",
+      "uz": "belkurak",
+      "ex": "В саду папа работает лопатой. — Bog‘da dadam belkurak bilan ishlayapti",
+      "pic": "🌱"
+     },
+     {
+      "w": "столб",
+      "pos": "",
+      "uz": "ustun, simyog‘och",
+      "ex": "Машина стоит перед столбом. — Mashina ustun oldida turibdi",
+      "pic": "🪵"
+     },
+     {
+      "w": "приятель",
+      "pos": "",
+      "uz": "oshna, o‘rtoq",
+      "ex": "Вчера я гулял с приятелем. — Kecha oshnam bilan sayr qildim",
+      "pic": "🙋‍♂️"
+     },
+     {
+      "w": "болтать",
+      "pos": "",
+      "uz": "valaqlashmoq",
+      "ex": "Не болтай с соседом на уроке! — Darsda qo‘shning bilan valaqlashma!",
+      "pic": "💬"
+     },
+     {
+      "w": "соперник",
+      "pos": "",
+      "uz": "raqib (o‘yinda)",
+      "ex": "Я играю с сильным соперником. — Men kuchli raqib bilan o‘ynayapman",
+      "pic": "🤺"
+     },
+     {
+      "w": "племянница",
+      "pos": "",
+      "uz": "jiyan (qiz)",
+      "ex": "Тётя гуляет с племянницей. — Xola jiyani bilan sayr qilyapti",
+      "pic": "👧"
+     },
+     {
+      "w": "встреча",
+      "pos": "",
+      "uz": "uchrashuv",
+      "ex": "Завтра у меня встреча с Ольгой. — Ertaga Olga bilan uchrashuvim bor",
+      "pic": "☕"
+     },
+     {
+      "w": "лагерь",
+      "pos": "",
+      "uz": "oromgoh, lager",
+      "ex": "Летом я был с ними в лагере. — Yozda ular bilan oromgohda bo‘ldim",
+      "pic": "🏕️"
+     },
+     {
+      "w": "напарник",
+      "pos": "",
+      "uz": "sherik (ishda)",
+      "ex": "Водитель разговаривает с напарником. — Haydovchi sherigi bilan suhbatlashyapti",
+      "pic": "💼"
+     },
+     {
+      "w": "топор",
+      "pos": "",
+      "uz": "bolta",
+      "ex": "Дедушка работает топором. — Bobom bolta bilan ishlayapti",
+      "pic": "🪓"
+     },
+     {
+      "w": "разговаривать",
+      "pos": "",
+      "uz": "suhbatlashmoq",
+      "ex": "Папа разговаривает с врачом. — Dadam shifokor bilan suhbatlashyapti",
+      "pic": "🗣️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[переводчик]] — ma’nosi?",
+      "opts": [
+       "muzlatkich",
+       "tarjimon",
+       "ekskursiya",
+       "rasm, kartina"
+      ],
+      "a": "tarjimon",
+      "why": "[[Мадина стала переводчиком.]] — Madina tarjimon bo‘ldi.",
+      "say": "переводчик"
+     },
+     {
+      "t": "mcq",
+      "q": "«raqib (o‘yinda)» ruschada qaysi?",
+      "opts": [
+       "свитер",
+       "сосед",
+       "соперник",
+       "аптека"
+      ],
+      "a": "соперник",
+      "why": "[[Я играю с сильным соперником.]] — Men kuchli raqib bilan o‘ynayapman.",
+      "sayA": "соперник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yelim",
+       "yuvmoq",
+       "mototsikl",
+       "shkaf, javon"
+      ],
+      "a": "yelim",
+      "why": "[[клей]] — yelim.",
+      "say": "клей"
+     },
+     {
+      "t": "mcq",
+      "q": "[[племянница]] — ma’nosi?",
+      "opts": [
+       "nechta, qancha",
+       "jiyan (qiz)",
+       "va",
+       "telefon"
+      ],
+      "a": "jiyan (qiz)",
+      "why": "[[Тётя гуляет с племянницей.]] — Xola jiyani bilan sayr qilyapti.",
+      "say": "племянница"
+     },
+     {
+      "t": "mcq",
+      "q": "[[напарник]] — ma’nosi?",
+      "opts": [
+       "janub",
+       "sherik (ishda)",
+       "piyoda",
+       "o‘qimoq (kitob, matn)"
+      ],
+      "a": "sherik (ishda)",
+      "why": "[[Водитель разговаривает с напарником.]] — Haydovchi sherigi bilan suhbatlashyapti.",
+      "say": "напарник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "to‘rt yuz",
+       "bahslashmoq",
+       "devor, panjara",
+       "arzon (arzonga)"
+      ],
+      "a": "devor, panjara",
+      "why": "[[забор]] — devor, panjara.",
+      "say": "забор"
+     },
+     {
+      "t": "mcq",
+      "q": "«tarjimon» ruschada qaysi?",
+      "opts": [
+       "ноль",
+       "время",
+       "переводчик",
+       "двор"
+      ],
+      "a": "переводчик",
+      "why": "[[Мадина стала переводчиком.]] — Madina tarjimon bo‘ldi.",
+      "sayA": "переводчик"
+     },
+     {
+      "t": "mcq",
+      "q": "«uchrashuv» ruschada qaysi?",
+      "opts": [
+       "падать",
+       "утро",
+       "журнал",
+       "встреча"
+      ],
+      "a": "встреча",
+      "why": "[[Завтра у меня встреча с Ольгой.]] — Ertaga Olga bilan uchrashuvim bor.",
+      "sayA": "встреча"
+     },
+     {
+      "t": "mcq",
+      "q": "[[встреча]] — ma’nosi?",
+      "opts": [
+       "ayol",
+       "tepada",
+       "uchrashuv",
+       "jiyan (qiz)"
+      ],
+      "a": "uchrashuv",
+      "why": "[[Завтра у меня встреча с Ольгой.]] — Ertaga Olga bilan uchrashuvim bor.",
+      "say": "встреча"
+     },
+     {
+      "t": "mcq",
+      "q": "[[забор]] — ma’nosi?",
+      "opts": [
+       "devor, panjara",
+       "litr",
+       "tez-tez",
+       "ha"
+      ],
+      "a": "devor, panjara",
+      "why": "[[За забором большой сад.]] — Panjara orqasida katta bog‘ bor.",
+      "say": "забор"
+     },
+     {
+      "t": "mcq",
+      "q": "«oromgoh, lager» ruschada qaysi?",
+      "opts": [
+       "ключ",
+       "молчать",
+       "недалеко",
+       "лагерь"
+      ],
+      "a": "лагерь",
+      "why": "[[Летом я был с ними в лагере.]] — Yozda ular bilan oromgohda bo‘ldim.",
+      "sayA": "лагерь"
+     },
+     {
+      "t": "mcq",
+      "q": "«devor, panjara» ruschada qaysi?",
+      "opts": [
+       "дверь",
+       "беспорядок",
+       "лестница",
+       "забор"
+      ],
+      "a": "забор",
+      "why": "[[За забором большой сад.]] — Panjara orqasida katta bog‘ bor.",
+      "sayA": "забор"
+     },
+     {
+      "t": "mcq",
+      "q": "«yelim» ruschada qaysi?",
+      "opts": [
+       "спорить",
+       "клей",
+       "обувь",
+       "окно"
+      ],
+      "a": "клей",
+      "why": "[[Где мой клей?]] — Yelimim qayerda?.",
+      "sayA": "клей"
+     },
+     {
+      "t": "mcq",
+      "q": "[[клей]] — ma’nosi?",
+      "opts": [
+       "kech",
+       "ota (rasmiyroq)",
+       "yelim",
+       "tushlik"
+      ],
+      "a": "yelim",
+      "why": "[[Где мой клей?]] — Yelimim qayerda?.",
+      "say": "клей"
+     },
+     {
+      "t": "mcq",
+      "q": "[[болтать]] — ma’nosi?",
+      "opts": [
+       "juft",
+       "o‘g‘il",
+       "valaqlashmoq",
+       "o‘yin"
+      ],
+      "a": "valaqlashmoq",
+      "why": "[[Не болтай с соседом на уроке!]] — Darsda qo‘shning bilan valaqlashma!.",
+      "say": "болтать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[соперник]] — ma’nosi?",
+      "opts": [
+       "dengiz",
+       "quruvchi",
+       "raqib (o‘yinda)",
+       "havorang, och ko‘k"
+      ],
+      "a": "raqib (o‘yinda)",
+      "why": "[[Я играю с сильным соперником.]] — Men kuchli raqib bilan o‘ynayapman.",
+      "say": "соперник"
+     },
+     {
+      "t": "mcq",
+      "q": "«valaqlashmoq» ruschada qaysi?",
+      "opts": [
+       "домой",
+       "звонок",
+       "пятница",
+       "болтать"
+      ],
+      "a": "болтать",
+      "why": "[[Не болтай с соседом на уроке!]] — Darsda qo‘shning bilan valaqlashma!.",
+      "sayA": "болтать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лопата]] — ma’nosi?",
+      "opts": [
+       "belkurak",
+       "o‘tirmoq",
+       "kesib o‘tmoq",
+       "yo‘l"
+      ],
+      "a": "belkurak",
+      "why": "[[В саду папа работает лопатой.]] — Bog‘da dadam belkurak bilan ishlayapti.",
+      "say": "лопата"
+     },
+     {
+      "t": "mcq",
+      "q": "[[столб]] — ma’nosi?",
+      "opts": [
+       "qidirmoq, izlamoq",
+       "yarim",
+       "ustun, simyog‘och",
+       "ming"
+      ],
+      "a": "ustun, simyog‘och",
+      "why": "[[Машина стоит перед столбом.]] — Mashina ustun oldida turibdi.",
+      "say": "столб"
+     },
+     {
+      "t": "mcq",
+      "q": "«oshna, o‘rtoq» ruschada qaysi?",
+      "opts": [
+       "принимать",
+       "юбка",
+       "дядя",
+       "приятель"
+      ],
+      "a": "приятель",
+      "why": "[[Вчера я гулял с приятелем.]] — Kecha oshnam bilan sayr qildim.",
+      "sayA": "приятель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лагерь]] — ma’nosi?",
+      "opts": [
+       "qo‘shni (erkak)",
+       "nima",
+       "kir yuvmoq",
+       "oromgoh, lager"
+      ],
+      "a": "oromgoh, lager",
+      "why": "[[Летом я был с ними в лагере.]] — Yozda ular bilan oromgohda bo‘ldim.",
+      "say": "лагерь"
+     },
+     {
+      "t": "mcq",
+      "q": "«suhbatlashmoq» ruschada qaysi?",
+      "opts": [
+       "разговаривать",
+       "магазин",
+       "наконец",
+       "кресло"
+      ],
+      "a": "разговаривать",
+      "why": "[[Папа разговаривает с врачом.]] — Dadam shifokor bilan suhbatlashyapti.",
+      "sayA": "разговаривать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sherik (ishda)",
+       "va",
+       "jirafa",
+       "eslab turmoq, yodda saqlamoq"
+      ],
+      "a": "sherik (ishda)",
+      "why": "[[напарник]] — sherik (ishda).",
+      "say": "напарник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nol",
+       "uchrashuv",
+       "erta, vaqtli",
+       "sabzi"
+      ],
+      "a": "uchrashuv",
+      "why": "[[встреча]] — uchrashuv.",
+      "say": "встреча"
+     },
+     {
+      "t": "mcq",
+      "q": "[[топор]] — ma’nosi?",
+      "opts": [
+       "zinapoya",
+       "salqin",
+       "bolta",
+       "ishlamoq"
+      ],
+      "a": "bolta",
+      "why": "[[Дедушка работает топором.]] — Bobom bolta bilan ishlayapti.",
+      "say": "топор"
+     },
+     {
+      "t": "mcq",
+      "q": "«belkurak» ruschada qaysi?",
+      "opts": [
+       "просить",
+       "тоже",
+       "такси",
+       "лопата"
+      ],
+      "a": "лопата",
+      "why": "[[В саду папа работает лопатой.]] — Bog‘da dadam belkurak bilan ishlayapti.",
+      "sayA": "лопата"
+     },
+     {
+      "t": "mcq",
+      "q": "«ustun, simyog‘och» ruschada qaysi?",
+      "opts": [
+       "столб",
+       "кошелёк",
+       "скорость",
+       "кухня"
+      ],
+      "a": "столб",
+      "why": "[[Машина стоит перед столбом.]] — Mashina ustun oldida turibdi.",
+      "sayA": "столб"
+     },
+     {
+      "t": "mcq",
+      "q": "«bolta» ruschada qaysi?",
+      "opts": [
+       "возраст",
+       "сад",
+       "топор",
+       "гора"
+      ],
+      "a": "топор",
+      "why": "[[Дедушка работает топором.]] — Bobom bolta bilan ishlayapti.",
+      "sayA": "топор"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приятель]] — ma’nosi?",
+      "opts": [
+       "ko‘rmoq",
+       "atir",
+       "oshna, o‘rtoq",
+       "sinfdosh qiz"
+      ],
+      "a": "oshna, o‘rtoq",
+      "why": "[[Вчера я гулял с приятелем.]] — Kecha oshnam bilan sayr qildim.",
+      "say": "приятель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[разговаривать]] — ma’nosi?",
+      "opts": [
+       "xat",
+       "qovurmoq",
+       "daraxt, yog‘och",
+       "suhbatlashmoq"
+      ],
+      "a": "suhbatlashmoq",
+      "why": "[[Папа разговаривает с врачом.]] — Dadam shifokor bilan suhbatlashyapti.",
+      "say": "разговаривать"
+     },
+     {
+      "t": "mcq",
+      "q": "«jiyan (qiz)» ruschada qaysi?",
+      "opts": [
+       "секунда",
+       "или",
+       "племянница",
+       "тоже"
+      ],
+      "a": "племянница",
+      "why": "[[Тётя гуляет с племянницей.]] — Xola jiyani bilan sayr qilyapti.",
+      "sayA": "племянница"
+     },
+     {
+      "t": "mcq",
+      "q": "«sherik (ishda)» ruschada qaysi?",
+      "opts": [
+       "ребёнок",
+       "спрашивать",
+       "напарник",
+       "далеко"
+      ],
+      "a": "напарник",
+      "why": "[[Водитель разговаривает с напарником.]] — Haydovchi sherigi bilan suhbatlashyapti.",
+      "sayA": "напарник"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Мадина работает переводчиком в большой компании. Всю неделю она занята.\nОна разговаривает с директором, спорит с бухгалтером и обедает с коллегой Анной.\nНо в воскресенье у неё другая жизнь.\nУтром она бегает в парке с соседкой Ольгой. Потом пьёт кофе с молоком и рисует кистью.\nЕё папа — врач, но в воскресенье он работает поваром!\nОн режет мясо большим ножом и готовит плов.\n«Не разговаривайте со мной! — говорит он. — Я думаю!»\nДнём приехала сестра Лола с племянником Тимуром.\nМальчик играл с Мадиной в шахматы под деревом, за домом.\n«Тимур, кем ты хочешь стать?» — спросила Мадина.\n«Раньше я хотел стать врачом, — ответил он. — Но сегодня я ел этот плов.\nТеперь я хочу стать поваром!»\nВечером вся семья сидела за столом. Над столом горела лампа, а под столом спал кот.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Madina kim bo‘lib ishlaydi?",
+      "opts": [
+       "shifokor",
+       "tarjimon",
+       "direktor",
+       "hisobchi"
+      ],
+      "a": "tarjimon",
+      "why": "[[Мадина работает переводчиком]]",
+      "sayA": "Мадина работает переводчиком"
+     },
+     {
+      "t": "mcq",
+      "q": "Madina ertalab kim bilan yuguradi?",
+      "opts": [
+       "dadasi bilan",
+       "hamkasbi Anna bilan",
+       "jiyani bilan",
+       "qo‘shnisi Olga bilan"
+      ],
+      "a": "qo‘shnisi Olga bilan",
+      "why": "[[бегает в парке с соседкой Ольгой]]",
+      "sayA": "бегает в парке с соседкой Ольгой"
+     },
+     {
+      "t": "mcq",
+      "q": "Timur va Madina shaxmatni qayerda o‘ynashdi?",
+      "opts": [
+       "parkda",
+       "uy orqasida, daraxt tagida",
+       "stol yonida, uyda",
+       "uy oldida"
+      ],
+      "a": "uy orqasida, daraxt tagida",
+      "why": "[[под деревом, за домом]]",
+      "sayA": "под деревом, за домом"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Новая работа",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Ольга, привет! Кем ты сейчас работаешь?\nB: Привет! Я работаю юристом. Наш офис рядом с метро, за банком.\nA: А с кем ты работаешь?\nB: С Дмитрием и с Анной. Мой стол между ними.\nA: С ними интересно?\nB: Да, только Дмитрий всегда спорит со мной!\nA: А обедаешь ты где?\nB: В кафе перед офисом. Иди завтра со мной, там отличный пирог с яблоком!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "С Дмитрием и с Анной. Мой стол между ними.",
+       "Ольга, привет! Кем ты сейчас работаешь?",
+       "Привет! Я работаю юристом. Наш офис рядом с метро, за банком.",
+       "Да, только Дмитрий всегда спорит со мной!"
+      ],
+      "a": "Ольга, привет! Кем ты сейчас работаешь?",
+      "why": "[[Ольга, привет! Кем ты сейчас работаешь?]]",
+      "say": "Ольга, привет! Кем ты сейчас работаешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет! Я работаю юристом. Наш офис рядом с метро, за банком.",
+       "С Дмитрием и с Анной. Мой стол между ними.",
+       "Да, только Дмитрий всегда спорит со мной!",
+       "Ольга, привет! Кем ты сейчас работаешь?"
+      ],
+      "a": "Привет! Я работаю юристом. Наш офис рядом с метро, за банком.",
+      "why": "[[Привет! Я работаю юристом. Наш офис рядом с метро, за банком.]]",
+      "say": "Привет! Я работаю юристом. Наш офис рядом с метро, за банком."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А обедаешь ты где?",
+       "А с кем ты работаешь?",
+       "Привет! Я работаю юристом. Наш офис рядом с метро, за банком.",
+       "С ними интересно?"
+      ],
+      "a": "А с кем ты работаешь?",
+      "why": "[[А с кем ты работаешь?]]",
+      "say": "А с кем ты работаешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет! Я работаю юристом. Наш офис рядом с метро, за банком.",
+       "А обедаешь ты где?",
+       "С Дмитрием и с Анной. Мой стол между ними.",
+       "Ольга, привет! Кем ты сейчас работаешь?"
+      ],
+      "a": "С Дмитрием и с Анной. Мой стол между ними.",
+      "why": "[[С Дмитрием и с Анной. Мой стол между ними.]]",
+      "say": "С Дмитрием и с Анной. Мой стол между ними."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "С ними интересно?",
+       "Да, только Дмитрий всегда спорит со мной!",
+       "С Дмитрием и с Анной. Мой стол между ними.",
+       "А с кем ты работаешь?"
+      ],
+      "a": "С ними интересно?",
+      "why": "[[С ними интересно?]]",
+      "say": "С ними интересно?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "С ними интересно?",
+       "Привет! Я работаю юристом. Наш офис рядом с метро, за банком.",
+       "Ольга, привет! Кем ты сейчас работаешь?",
+       "Да, только Дмитрий всегда спорит со мной!"
+      ],
+      "a": "Да, только Дмитрий всегда спорит со мной!",
+      "why": "[[Да, только Дмитрий всегда спорит со мной!]]",
+      "say": "Да, только Дмитрий всегда спорит со мной!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А обедаешь ты где?",
+       "Привет! Я работаю юристом. Наш офис рядом с метро, за банком.",
+       "В кафе перед офисом. Иди завтра со мной, там отличный пирог с яблоком!",
+       "С ними интересно?"
+      ],
+      "a": "А обедаешь ты где?",
+      "why": "[[А обедаешь ты где?]]",
+      "say": "А обедаешь ты где?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ольга, привет! Кем ты сейчас работаешь?",
+       "С ними интересно?",
+       "А с кем ты работаешь?",
+       "В кафе перед офисом. Иди завтра со мной, там отличный пирог с яблоком!"
+      ],
+      "a": "В кафе перед офисом. Иди завтра со мной, там отличный пирог с яблоком!",
+      "why": "[[В кафе перед офисом. Иди завтра со мной, там отличный пирог с яблоком!]]",
+      "say": "В кафе перед офисом. Иди завтра со мной, там отличный пирог с яблоком!"
+     },
+     {
+      "t": "mcq",
+      "q": "Ofis qayerda?",
+      "opts": [
+       "bank oldida",
+       "metro yonida, bank orqasida",
+       "maktab yonida",
+       "kafe orqasida"
+      ],
+      "a": "metro yonida, bank orqasida",
+      "why": "[[Наш офис рядом с метро, за банком.]]",
+      "say": "Привет! Я работаю юристом. Наш офис рядом с метро, за банком."
+     },
+     {
+      "t": "mcq",
+      "q": "Olganing stoli qayerda?",
+      "opts": [
+       "deraza tagida",
+       "Anna orqasida",
+       "eshik oldida",
+       "Dmitriy va Anna orasida"
+      ],
+      "a": "Dmitriy va Anna orasida",
+      "why": "[[Мой стол между ними.]]",
+      "say": "С Дмитрием и с Анной. Мой стол между ними."
+     },
+     {
+      "t": "mcq",
+      "q": "Dmitriy doim nima qiladi?",
+      "opts": [
+       "Olga bilan bahslashadi",
+       "Olga bilan tushlik qiladi",
+       "Anna bilan gaplashadi",
+       "kechikadi"
+      ],
+      "a": "Olga bilan bahslashadi",
+      "why": "[[Дмитрий всегда спорит со мной]]",
+      "say": "Да, только Дмитрий всегда спорит со мной!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Oddiy kuningiz haqida 6 gap yozing: kim bilan, nima bilan, kim bo‘lib, qayerda.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 25,
+    "min_words": 25,
+    "model": "Моя мама работает учительницей. Наш дом стоит рядом с парком. Утром я пью чай с лимоном и ем хлеб с сыром. В школе я сижу с Алишером и пишу синей ручкой. Днём я играю с братом за домом. Я хочу стать врачом.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,4781 @@
+[
+ {
+  "day": 57,
+  "title": "Сколько стоит? — Narx so‘rash",
+  "focus": "Bozorda narx so‘raysiz va aytilgan narxni tushunasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Сколько стоит? — Narx so‘rash",
+    "min": 12,
+    "explain": "**Narx so‘rash:** [[Сколько стоит?]] — Qancha turadi? Fe’l: [[стоить]] (II tuslanish), urg‘u: **стОить**.\n\nNarsa bitta bo‘lsa — **стоит**, ko‘p bo‘lsa — **стоят**:\n[[Сколько стоит лимон?]] — Limon qancha turadi?\n[[Сколько стоит книга?]] — Kitob qancha turadi?\n[[Сколько стоят яблоки?]] — Olmalar qancha turadi?\n[[Сколько стоят билеты?]] — Chiptalar qancha turadi?\n\n**Son va pul birligi.** Ruschada pul nomi songa qarab o‘zgaradi (o‘zbekchada o‘zgarmaydi: 1 so‘m, 2 so‘m, 5 so‘m):\n1, 21, 31 … — [[один рубль]], [[один сум]]\n2, 3, 4, 22 … — [[два рубля]], [[три сума]]\n5–20, 25–30, 100 … — [[пять рублей]], [[десять сумов]], [[сто рублей]]\nOxirgi so‘zga qarang: [[двадцать один рубль]], [[двадцать два рубля]], [[двадцать пять рублей]]. Lekin 11–14 doim -ей / -ов: [[двенадцать рублей]].\n\n**Ming:** [[одна тысяча]], [[две тысячи]], [[три тысячи]], [[пять тысяч]]. Mingdan keyin pul nomi doim **рублей / сумов**: [[пять тысяч сумов]] — besh ming so‘m.\n\n**Qimmat / arzon:** [[Это дорого.]] — Bu qimmat. [[Это дёшево.]] — Bu arzon. [[Лимон стоит дорого.]] — Limon qimmat turadi.\n\n⚠️ [[деньги]] (pul) — ruschada faqat ko‘plikda: [[Где мои деньги?]] — Pulim qani? O‘zbekcha «tanga» so‘zi bilan qarindosh, lekin ma’nosi umuman «pul». Urg‘u: **дЕньги**.\n⚠️ [[рынок]] — bozor. [[базар]] so‘zi ham bor, u og‘zaki nutqda ishlatiladi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Сколько ___ книга?]]",
+      "opts": [
+       "стою",
+       "стоит",
+       "стоят",
+       "стоишь"
+      ],
+      "a": "стоит",
+      "why": "Kitob bitta: [[Сколько стоит книга?]]",
+      "sayA": "Сколько стоит книга?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сколько ___ яблоки?]]",
+      "opts": [
+       "стоите",
+       "стоят",
+       "стоим",
+       "стоит"
+      ],
+      "a": "стоят",
+      "why": "Olmalar — ko‘plik: [[Сколько стоят яблоки?]]",
+      "sayA": "Сколько стоят яблоки?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это стоит два ___.]]",
+      "opts": [
+       "рубль",
+       "рубля",
+       "рублей",
+       "рубли"
+      ],
+      "a": "рубля",
+      "why": "2, 3, 4 dan keyin: [[два рубля]].",
+      "sayA": "Это стоит два рубля."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ручка стоит двадцать пять ___.]]",
+      "opts": [
+       "рубли",
+       "рубль",
+       "рубля",
+       "рублей"
+      ],
+      "a": "рублей",
+      "why": "Oxirgi son 5: [[двадцать пять рублей]].",
+      "sayA": "Ручка стоит двадцать пять рублей."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Чай стоит пять ___ сумов.]] (besh ming so‘m)",
+      "opts": [
+       "тысячу",
+       "тысяч",
+       "тысяча",
+       "тысячи"
+      ],
+      "a": "тысяч",
+      "why": "5 dan keyin: [[пять тысяч сумов]].",
+      "sayA": "Чай стоит пять тысяч сумов."
+     },
+     {
+      "t": "mcq",
+      "q": "«Bu juda qimmat»:",
+      "opts": [
+       "Это не дорого.",
+       "Это очень дёшево.",
+       "Это очень дорого.",
+       "Это очень много."
+      ],
+      "a": "Это очень дорого.",
+      "why": "[[дорого]] — qimmat, [[дёшево]] — arzon.",
+      "sayA": "дорого"
+     },
+     {
+      "t": "gap",
+      "q": "«Limon qancha turadi?»: Сколько ___ лимон?",
+      "a": "стоит",
+      "why": "[[Сколько стоит лимон?]]",
+      "sayA": "Сколько стоит лимон?"
+     },
+     {
+      "t": "gap",
+      "q": "«Ellik bir rubl»: пятьдесят один ___",
+      "a": "рубль",
+      "why": "Oxirgi son 1: [[пятьдесят один рубль]].",
+      "sayA": "пятьдесят один рубль"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "ценник",
+      "pos": "",
+      "uz": "narx yozuvi, narx yorlig‘i",
+      "ex": "Вот лимоны, а где ценник? — Mana limonlar, narx yozuvi qani?",
+      "pic": "🏷️"
+     },
+     {
+      "w": "цена",
+      "pos": "",
+      "uz": "narx",
+      "ex": "Какая здесь цена? — Bu yerda narx qancha?",
+      "pic": "🏷️"
+     },
+     {
+      "w": "стоить",
+      "pos": "",
+      "uz": "turmoq (narxi)",
+      "ex": "Сколько стоит этот арбуз? — Bu tarvuz qancha turadi?",
+      "pic": "💲"
+     },
+     {
+      "w": "купюра",
+      "pos": "",
+      "uz": "banknot, qog‘oz pul",
+      "ex": "Это новая купюра. — Bu yangi banknot",
+      "pic": "💵"
+     },
+     {
+      "w": "сум",
+      "pos": "",
+      "uz": "so‘m",
+      "ex": "Чай стоит две тысячи сумов. — Choy ikki ming so‘m turadi",
+      "pic": "💴"
+     },
+     {
+      "w": "сдача",
+      "pos": "",
+      "uz": "qaytim",
+      "ex": "Вот ваша сдача. — Mana qaytimingiz",
+      "pic": "🪙"
+     },
+     {
+      "w": "дорого",
+      "pos": "",
+      "uz": "qimmat (qimmatga)",
+      "ex": "Это очень дорого! — Bu juda qimmat!",
+      "pic": "📈"
+     },
+     {
+      "w": "дёшево",
+      "pos": "",
+      "uz": "arzon (arzonga)",
+      "ex": "На рынке фрукты стоят дёшево. — Bozorda mevalar arzon turadi",
+      "pic": "📉"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«so‘m» ruschada qaysi?",
+      "opts": [
+       "сум",
+       "минута",
+       "завтракать",
+       "воскресенье"
+      ],
+      "a": "сум",
+      "why": "[[Чай стоит две тысячи сумов.]] — Choy ikki ming so‘m turadi.",
+      "sayA": "сум"
+     },
+     {
+      "t": "mcq",
+      "q": "[[купюра]] — ma’nosi?",
+      "opts": [
+       "banknot, qog‘oz pul",
+       "so‘m",
+       "lift",
+       "tushlik qilmoq"
+      ],
+      "a": "banknot, qog‘oz pul",
+      "why": "[[Это новая купюра.]] — Bu yangi banknot.",
+      "say": "купюра"
+     },
+     {
+      "t": "mcq",
+      "q": "[[цена]] — ma’nosi?",
+      "opts": [
+       "narx",
+       "kassa",
+       "guruch",
+       "lug‘at (kitob)"
+      ],
+      "a": "narx",
+      "why": "[[Какая здесь цена?]] — Bu yerda narx qancha?.",
+      "say": "цена"
+     },
+     {
+      "t": "mcq",
+      "q": "«turmoq (narxi)» ruschada qaysi?",
+      "opts": [
+       "город",
+       "лист",
+       "платить",
+       "стоить"
+      ],
+      "a": "стоить",
+      "why": "[[Сколько стоит этот арбуз?]] — Bu tarvuz qancha turadi?.",
+      "sayA": "стоить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дёшево]] — ma’nosi?",
+      "opts": [
+       "erkak",
+       "arzon (arzonga)",
+       "to‘rt",
+       "stadion"
+      ],
+      "a": "arzon (arzonga)",
+      "why": "[[На рынке фрукты стоят дёшево.]] — Bozorda mevalar arzon turadi.",
+      "say": "дёшево"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сдача]] — ma’nosi?",
+      "opts": [
+       "retsept",
+       "daqiqa",
+       "qaytim",
+       "qaychi"
+      ],
+      "a": "qaytim",
+      "why": "[[Вот ваша сдача.]] — Mana qaytimingiz.",
+      "say": "сдача"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "so‘m",
+       "kechqurun (vaqt qismi)",
+       "pochta",
+       "do‘kon"
+      ],
+      "a": "so‘m",
+      "why": "[[сум]] — so‘m.",
+      "say": "сум"
+     },
+     {
+      "t": "mcq",
+      "q": "«qaytim» ruschada qaysi?",
+      "opts": [
+       "пока",
+       "супруги",
+       "сдача",
+       "мир"
+      ],
+      "a": "сдача",
+      "why": "[[Вот ваша сдача.]] — Mana qaytimingiz.",
+      "sayA": "сдача"
+     },
+     {
+      "t": "mcq",
+      "q": "«banknot, qog‘oz pul» ruschada qaysi?",
+      "opts": [
+       "купюра",
+       "лаборатория",
+       "подушка",
+       "слева"
+      ],
+      "a": "купюра",
+      "why": "[[Это новая купюра.]] — Bu yangi banknot.",
+      "sayA": "купюра"
+     },
+     {
+      "t": "mcq",
+      "q": "[[стоить]] — ma’nosi?",
+      "opts": [
+       "bayroq",
+       "hovli",
+       "kun",
+       "turmoq (narxi)"
+      ],
+      "a": "turmoq (narxi)",
+      "why": "[[Сколько стоит этот арбуз?]] — Bu tarvuz qancha turadi?.",
+      "say": "стоить"
+     },
+     {
+      "t": "mcq",
+      "q": "«qimmat (qimmatga)» ruschada qaysi?",
+      "opts": [
+       "пить",
+       "комната",
+       "цена",
+       "дорого"
+      ],
+      "a": "дорого",
+      "why": "[[Это очень дорого!]] — Bu juda qimmat!.",
+      "sayA": "дорого"
+     },
+     {
+      "t": "mcq",
+      "q": "«arzon (arzonga)» ruschada qaysi?",
+      "opts": [
+       "рубль",
+       "кот",
+       "четверть",
+       "дёшево"
+      ],
+      "a": "дёшево",
+      "why": "[[На рынке фрукты стоят дёшево.]] — Bozorda mevalar arzon turadi.",
+      "sayA": "дёшево"
+     },
+     {
+      "t": "mcq",
+      "q": "«narx yozuvi, narx yorlig‘i» ruschada qaysi?",
+      "opts": [
+       "телевизор",
+       "ценник",
+       "тесть",
+       "меня зовут"
+      ],
+      "a": "ценник",
+      "why": "[[Вот лимоны, а где ценник?]] — Mana limonlar, narx yozuvi qani?.",
+      "sayA": "ценник"
+     },
+     {
+      "t": "mcq",
+      "q": "«narx» ruschada qaysi?",
+      "opts": [
+       "ресторан",
+       "друзья",
+       "цена",
+       "окно"
+      ],
+      "a": "цена",
+      "why": "[[Какая здесь цена?]] — Bu yerda narx qancha?.",
+      "sayA": "цена"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "restoran",
+       "parda",
+       "turmoq (narxi)",
+       "o‘ylamoq"
+      ],
+      "a": "turmoq (narxi)",
+      "why": "[[стоить]] — turmoq (narxi).",
+      "say": "стоить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сум]] — ma’nosi?",
+      "opts": [
+       "so‘m",
+       "tinglamoq",
+       "yil",
+       "shimol"
+      ],
+      "a": "so‘m",
+      "why": "[[Чай стоит две тысячи сумов.]] — Choy ikki ming so‘m turadi.",
+      "say": "сум"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дорого]] — ma’nosi?",
+      "opts": [
+       "qimmat (qimmatga)",
+       "nonushta qilmoq",
+       "dush",
+       "uzuk"
+      ],
+      "a": "qimmat (qimmatga)",
+      "why": "[[Это очень дорого!]] — Bu juda qimmat!.",
+      "say": "дорого"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kasalxona",
+       "tez-tez",
+       "narx",
+       "bilmoq"
+      ],
+      "a": "narx",
+      "why": "[[цена]] — narx.",
+      "say": "цена"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "narx yozuvi, narx yorlig‘i",
+       "banknot, qog‘oz pul",
+       "pishloq",
+       "rubl"
+      ],
+      "a": "banknot, qog‘oz pul",
+      "why": "[[купюра]] — banknot, qog‘oz pul.",
+      "say": "купюра"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ценник]] — ma’nosi?",
+      "opts": [
+       "yozmoq",
+       "narx yozuvi, narx yorlig‘i",
+       "hisob (chek)",
+       "mana"
+      ],
+      "a": "narx yozuvi, narx yorlig‘i",
+      "why": "[[Вот лимоны, а где ценник?]] — Mana limonlar, narx yozuvi qani?.",
+      "say": "ценник"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сегодня воскресенье. Нодира и Лола на рынке.\nЗдесь есть яблоки, лимоны и арбузы.\n— Сколько стоят яблоки? — спрашивает Нодира.\n— Двенадцать тысяч сумов за килограмм.\n— А сколько стоит арбуз?\n— Двадцать тысяч сумов.\n— Ой, это дорого! У меня есть только пятнадцать тысяч.\n— Хорошо, — говорит Лола. — Арбуз не нужен. Где яблоки?",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Nodira va Lola qayerda?",
+      "opts": [
+       "bozorda",
+       "maktabda",
+       "uyda",
+       "do‘konda"
+      ],
+      "a": "bozorda",
+      "why": "[[Нодира и Лола на рынке.]]",
+      "sayA": "Нодира и Лола на рынке."
+     },
+     {
+      "t": "mcq",
+      "q": "Tarvuz qancha turadi?",
+      "opts": [
+       "o‘n ikki ming so‘m",
+       "yigirma ming so‘m",
+       "ikki ming so‘m",
+       "o‘n besh ming so‘m"
+      ],
+      "a": "yigirma ming so‘m",
+      "why": "[[Двадцать тысяч сумов.]]",
+      "sayA": "Двадцать тысяч сумов."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodirada qancha pul bor?",
+      "opts": [
+       "o‘n besh ming so‘m",
+       "besh ming so‘m",
+       "yigirma ming so‘m",
+       "o‘n ikki ming so‘m"
+      ],
+      "a": "o‘n besh ming so‘m",
+      "why": "[[У меня есть только пятнадцать тысяч.]]",
+      "sayA": "У меня есть только пятнадцать тысяч."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Bozorda",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Сколько стоит лимон?\nB: Добрый день! Три тысячи сумов.\nA: Это дорого. А сколько стоят яблоки?\nB: Десять тысяч за килограмм. Это дёшево!\nA: Хорошо, один килограмм, пожалуйста.\nB: Вот ваши яблоки.\nA: Спасибо! Вот деньги.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это дорого. А сколько стоят яблоки?",
+       "Здравствуйте! Сколько стоит лимон?",
+       "Добрый день! Три тысячи сумов.",
+       "Вот ваши яблоки."
+      ],
+      "a": "Здравствуйте! Сколько стоит лимон?",
+      "why": "[[Здравствуйте! Сколько стоит лимон?]]",
+      "say": "Здравствуйте! Сколько стоит лимон?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот ваши яблоки.",
+       "Спасибо! Вот деньги.",
+       "Хорошо, один килограмм, пожалуйста.",
+       "Добрый день! Три тысячи сумов."
+      ],
+      "a": "Добрый день! Три тысячи сумов.",
+      "why": "[[Добрый день! Три тысячи сумов.]]",
+      "say": "Добрый день! Три тысячи сумов."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый день! Три тысячи сумов.",
+       "Вот ваши яблоки.",
+       "Хорошо, один килограмм, пожалуйста.",
+       "Это дорого. А сколько стоят яблоки?"
+      ],
+      "a": "Это дорого. А сколько стоят яблоки?",
+      "why": "[[Это дорого. А сколько стоят яблоки?]]",
+      "say": "Это дорого. А сколько стоят яблоки?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Десять тысяч за килограмм. Это дёшево!",
+       "Здравствуйте! Сколько стоит лимон?",
+       "Это дорого. А сколько стоят яблоки?",
+       "Добрый день! Три тысячи сумов."
+      ],
+      "a": "Десять тысяч за килограмм. Это дёшево!",
+      "why": "[[Десять тысяч за килограмм. Это дёшево!]]",
+      "say": "Десять тысяч за килограмм. Это дёшево!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо, один килограмм, пожалуйста.",
+       "Вот ваши яблоки.",
+       "Десять тысяч за килограмм. Это дёшево!",
+       "Здравствуйте! Сколько стоит лимон?"
+      ],
+      "a": "Хорошо, один килограмм, пожалуйста.",
+      "why": "[[Хорошо, один килограмм, пожалуйста.]]",
+      "say": "Хорошо, один килограмм, пожалуйста."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Десять тысяч за килограмм. Это дёшево!",
+       "Здравствуйте! Сколько стоит лимон?",
+       "Это дорого. А сколько стоят яблоки?",
+       "Вот ваши яблоки."
+      ],
+      "a": "Вот ваши яблоки.",
+      "why": "[[Вот ваши яблоки.]]",
+      "say": "Вот ваши яблоки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это дорого. А сколько стоят яблоки?",
+       "Вот ваши яблоки.",
+       "Хорошо, один килограмм, пожалуйста.",
+       "Спасибо! Вот деньги."
+      ],
+      "a": "Спасибо! Вот деньги.",
+      "why": "[[Спасибо! Вот деньги.]]",
+      "say": "Спасибо! Вот деньги."
+     },
+     {
+      "t": "mcq",
+      "q": "Limon qancha turadi?",
+      "opts": [
+       "2 ming so‘m",
+       "10 ming so‘m",
+       "3 ming so‘m",
+       "5 ming so‘m"
+      ],
+      "a": "3 ming so‘m",
+      "why": "[[Три тысячи сумов.]]",
+      "say": "Добрый день! Три тысячи сумов."
+     },
+     {
+      "t": "mcq",
+      "q": "Olmaning narxi haqida sotuvchi nima deydi?",
+      "opts": [
+       "qimmat",
+       "olma yo‘q",
+       "arzon",
+       "bilmaydi"
+      ],
+      "a": "arzon",
+      "why": "[[Это дёшево!]]",
+      "say": "Десять тысяч за килограмм. Это дёшево!"
+     },
+     {
+      "t": "mcq",
+      "q": "Xaridor qancha olma oldi?",
+      "opts": [
+       "2 kilo",
+       "3 kilo",
+       "yarim kilo",
+       "1 kilo"
+      ],
+      "a": "1 kilo",
+      "why": "[[Один килограмм, пожалуйста.]]",
+      "say": "Хорошо, один килограмм, пожалуйста."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Olmalar qancha turadi? O‘n ming so‘m. Bu arzon. Tarvuz qancha turadi? Yigirma ming so‘m. Bu qimmat.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Сколько стоят яблоки? Десять тысяч сумов. Это дёшево. Сколько стоит арбуз? Двадцать тысяч сумов. Это дорого.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 58,
+  "title": "Покупаю дыню — Tushum kelishigi: что?",
+  "focus": "Bozordan nima sotib olayotganingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Покупаю дыню — Tushum kelishigi: что?",
+    "min": 12,
+    "explain": "**Vinitelniy kelishik (tushum kelishigi)** — «nimani?» savoliga javob beradi. Savoli: [[что?]] — nima? nimani? Fe’ldan keyin keladi: покупаю, беру, вижу, читаю + **nimani**.\n\n**Jonsiz narsalarda faqat ayol rodi o‘zgaradi:**\n**-а → -у**: [[груша]] — [[Я покупаю грушу.]] (Men nok olyapman.)\n**-я → -ю**: [[дыня]] — [[Я покупаю дыню.]] (Men qovun olyapman.)\n**-ь (ayol rodi) — o‘zgarmaydi**: [[морковь]] — [[Я покупаю морковь.]]\n\n**Erkak rodi (jonsiz) — o‘zgarmaydi:** [[лимон]] — [[Я покупаю лимон.]]\n**O‘rta rod — o‘zgarmaydi:** [[яблоко]] — [[Я покупаю яблоко.]]\n**Ko‘plik (jonsiz) — o‘zgarmaydi:** [[груши]] — [[Я покупаю груши.]]\n\n**O‘zbekcha bilan farqi:** o‘zbekchada -ni belgisi tushib qolishi mumkin («nok olaman»), ruschada esa -у / -ю har doim qo‘yiladi.\n\nYana misollar:\n[[Мама покупает капусту.]] — Onam karam sotib olyapti.\n[[Мы продаём тыкву.]] — Biz qovoq sotyapmiz.\n[[Что ты покупаешь?]] — Nima sotib olyapsan?\n[[Лола ест дыню.]] — Lola qovun yeyapti.\n\n**продавать** (sotmoq): tuslanishda **-ва-** tushadi: [[я продаю]], [[ты продаёшь]], [[он продаёт]], [[мы продаём]], [[вы продаёте]], [[они продают]]. **покупать** odatdagidek: [[я покупаю]], [[ты покупаешь]], [[они покупают]].\n\n⚠️ [[вода]] so‘zida urg‘u ko‘chadi: **водА**, lekin **вОду**: [[Я пью воду.]]\n⚠️ [[магазин]] — do‘kon; [[рынок]] — bozor. O‘zbekchadagi «magazin» bilan ma’nosi bir xil.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я покупаю груш___.]]",
+      "opts": [
+       "е",
+       "ы",
+       "у",
+       "а"
+      ],
+      "a": "у",
+      "why": "Ayol rodi: -а → **-у**. [[Я покупаю грушу.]]",
+      "sayA": "Я покупаю грушу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы едим дын___.]]",
+      "opts": [
+       "я",
+       "ю",
+       "у",
+       "е"
+      ],
+      "a": "ю",
+      "why": "Ayol rodi: -я → **-ю**. [[Мы едим дыню.]]",
+      "sayA": "Мы едим дыню."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мама покупает ___.]] (sabzi)",
+      "opts": [
+       "морковю",
+       "морковью",
+       "морковь",
+       "морковья"
+      ],
+      "a": "морковь",
+      "why": "-ь bilan tugagan ayol rodi o‘zgarmaydi: [[морковь]].",
+      "sayA": "Мама покупает морковь."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ты покупаешь ___?]] (limon)",
+      "opts": [
+       "лимон",
+       "лимоне",
+       "лимону",
+       "лимоню"
+      ],
+      "a": "лимон",
+      "why": "Erkak rodi, jonsiz — o‘zgarmaydi: [[лимон]].",
+      "sayA": "Ты покупаешь лимон?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Они ___ капусту.]] (sotadilar)",
+      "opts": [
+       "продаёт",
+       "продавают",
+       "продают",
+       "продаём"
+      ],
+      "a": "продают",
+      "why": "-ва- tushadi: [[они продают]].",
+      "sayA": "Они продают капусту."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri?",
+      "opts": [
+       "Он пьёт водой.",
+       "Он пьёт вода.",
+       "Он пьёт воде.",
+       "Он пьёт воду."
+      ],
+      "a": "Он пьёт воду.",
+      "why": "Nimani? — [[воду]].",
+      "sayA": "воду"
+     },
+     {
+      "t": "gap",
+      "q": "«Men karam sotib olyapman»: Я покупаю ___.",
+      "a": "капусту",
+      "why": "[[Я покупаю капусту.]]",
+      "sayA": "Я покупаю капусту."
+     },
+     {
+      "t": "gap",
+      "q": "«Biz qovoq sotyapmiz»: Мы ___ тыкву.",
+      "a": "продаём|продаем",
+      "why": "[[Мы продаём тыкву.]]",
+      "sayA": "Мы продаём тыкву."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "покупать",
+      "pos": "",
+      "uz": "sotib olmoq",
+      "ex": "Я покупаю книгу. — Men kitob sotib olyapman",
+      "pic": "🛍️"
+     },
+     {
+      "w": "продавать",
+      "pos": "",
+      "uz": "sotmoq",
+      "ex": "Дедушка продаёт дыни. — Bobom qovun sotadi",
+      "pic": "🤝"
+     },
+     {
+      "w": "дыня",
+      "pos": "",
+      "uz": "qovun",
+      "ex": "Летом мы едим дыню. — Yozda biz qovun yeymiz",
+      "pic": "🍈"
+     },
+     {
+      "w": "груша",
+      "pos": "",
+      "uz": "nok",
+      "ex": "Нодира ест грушу. — Nodira nok yeyapti",
+      "pic": "🍐"
+     },
+     {
+      "w": "капуста",
+      "pos": "",
+      "uz": "karam",
+      "ex": "Бабушка покупает капусту. — Buvim karam sotib olyapti",
+      "pic": "🥬"
+     },
+     {
+      "w": "тыква",
+      "pos": "",
+      "uz": "qovoq",
+      "ex": "Осенью мы покупаем тыкву. — Kuzda biz qovoq sotib olamiz",
+      "pic": "🎃"
+     },
+     {
+      "w": "морковь",
+      "pos": "",
+      "uz": "sabzi",
+      "ex": "Морковь лежит в корзине. — Sabzi savatda yotibdi",
+      "pic": "🥕"
+     },
+     {
+      "w": "корзина",
+      "pos": "",
+      "uz": "savat",
+      "ex": "Яблоки лежат в корзине. — Olmalar savatda yotibdi",
+      "pic": "🧺"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[тыква]] — ma’nosi?",
+      "opts": [
+       "soat (vaqt)",
+       "yuz",
+       "qovoq",
+       "sayr qilmoq"
+      ],
+      "a": "qovoq",
+      "why": "[[Осенью мы покупаем тыкву.]] — Kuzda biz qovoq sotib olamiz.",
+      "say": "тыква"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nok",
+       "er",
+       "ko‘rpa",
+       "it"
+      ],
+      "a": "nok",
+      "why": "[[груша]] — nok.",
+      "say": "груша"
+     },
+     {
+      "t": "mcq",
+      "q": "«qovoq» ruschada qaysi?",
+      "opts": [
+       "сколько",
+       "мост",
+       "видеть",
+       "тыква"
+      ],
+      "a": "тыква",
+      "why": "[[Осенью мы покупаем тыкву.]] — Kuzda biz qovoq sotib olamiz.",
+      "sayA": "тыква"
+     },
+     {
+      "t": "mcq",
+      "q": "[[морковь]] — ma’nosi?",
+      "opts": [
+       "do‘kon",
+       "sabzi",
+       "balkon",
+       "parda"
+      ],
+      "a": "sabzi",
+      "why": "[[Морковь лежит в корзине.]] — Sabzi savatda yotibdi.",
+      "say": "морковь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[груша]] — ma’nosi?",
+      "opts": [
+       "nok",
+       "tush payti",
+       "kamdan kam",
+       "kompyuter"
+      ],
+      "a": "nok",
+      "why": "[[Нодира ест грушу.]] — Nodira nok yeyapti.",
+      "say": "груша"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "vaqt",
+       "savat",
+       "yog‘, sariyog‘",
+       "qirg‘oq"
+      ],
+      "a": "savat",
+      "why": "[[корзина]] — savat.",
+      "say": "корзина"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "biz",
+       "qovun",
+       "auditoriya",
+       "xola, amma"
+      ],
+      "a": "qovun",
+      "why": "[[дыня]] — qovun.",
+      "say": "дыня"
+     },
+     {
+      "t": "mcq",
+      "q": "«savat» ruschada qaysi?",
+      "opts": [
+       "кольцо",
+       "картина",
+       "корзина",
+       "улица"
+      ],
+      "a": "корзина",
+      "why": "[[Яблоки лежат в корзине.]] — Olmalar savatda yotibdi.",
+      "sayA": "корзина"
+     },
+     {
+      "t": "mcq",
+      "q": "[[капуста]] — ma’nosi?",
+      "opts": [
+       "tuxum",
+       "karam",
+       "sen",
+       "hamkasb"
+      ],
+      "a": "karam",
+      "why": "[[Бабушка покупает капусту.]] — Buvim karam sotib olyapti.",
+      "say": "капуста"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дыня]] — ma’nosi?",
+      "opts": [
+       "niqob",
+       "qovun",
+       "soat (asbob)",
+       "singil (erkalab)"
+      ],
+      "a": "qovun",
+      "why": "[[Летом мы едим дыню.]] — Yozda biz qovun yeymiz.",
+      "say": "дыня"
+     },
+     {
+      "t": "mcq",
+      "q": "«sotib olmoq» ruschada qaysi?",
+      "opts": [
+       "жираф",
+       "не",
+       "чашка",
+       "покупать"
+      ],
+      "a": "покупать",
+      "why": "[[Я покупаю книгу.]] — Men kitob sotib olyapman.",
+      "sayA": "покупать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qovun» ruschada qaysi?",
+      "opts": [
+       "не",
+       "брат",
+       "рассказ",
+       "дыня"
+      ],
+      "a": "дыня",
+      "why": "[[Летом мы едим дыню.]] — Yozda biz qovun yeymiz.",
+      "sayA": "дыня"
+     },
+     {
+      "t": "mcq",
+      "q": "«karam» ruschada qaysi?",
+      "opts": [
+       "двенадцать",
+       "мужчина",
+       "обычно",
+       "капуста"
+      ],
+      "a": "капуста",
+      "why": "[[Бабушка покупает капусту.]] — Buvim karam sotib olyapti.",
+      "sayA": "капуста"
+     },
+     {
+      "t": "mcq",
+      "q": "«sotmoq» ruschada qaysi?",
+      "opts": [
+       "продавать",
+       "дедушка",
+       "больница",
+       "время"
+      ],
+      "a": "продавать",
+      "why": "[[Дедушка продаёт дыни.]] — Bobom qovun sotadi.",
+      "sayA": "продавать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[покупать]] — ma’nosi?",
+      "opts": [
+       "g‘arb",
+       "shunday, shunaqa",
+       "tuxum",
+       "sotib olmoq"
+      ],
+      "a": "sotib olmoq",
+      "why": "[[Я покупаю книгу.]] — Men kitob sotib olyapman.",
+      "say": "покупать"
+     },
+     {
+      "t": "mcq",
+      "q": "«nok» ruschada qaysi?",
+      "opts": [
+       "груша",
+       "комната",
+       "меню",
+       "жена"
+      ],
+      "a": "груша",
+      "why": "[[Нодира ест грушу.]] — Nodira nok yeyapti.",
+      "sayA": "груша"
+     },
+     {
+      "t": "mcq",
+      "q": "«sabzi» ruschada qaysi?",
+      "opts": [
+       "ужин",
+       "адрес",
+       "подушка",
+       "морковь"
+      ],
+      "a": "морковь",
+      "why": "[[Морковь лежит в корзине.]] — Sabzi savatda yotibdi.",
+      "sayA": "морковь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[продавать]] — ma’nosi?",
+      "opts": [
+       "shkaf, javon",
+       "ofitsiant",
+       "sotmoq",
+       "hisob (chek)"
+      ],
+      "a": "sotmoq",
+      "why": "[[Дедушка продаёт дыни.]] — Bobom qovun sotadi.",
+      "say": "продавать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qaramoq, tomosha qilmoq",
+       "shar",
+       "karam",
+       "chorak"
+      ],
+      "a": "karam",
+      "why": "[[капуста]] — karam.",
+      "say": "капуста"
+     },
+     {
+      "t": "mcq",
+      "q": "[[корзина]] — ma’nosi?",
+      "opts": [
+       "samolyot",
+       "yil",
+       "salom (do‘stona)",
+       "savat"
+      ],
+      "a": "savat",
+      "why": "[[Яблоки лежат в корзине.]] — Olmalar savatda yotibdi.",
+      "say": "корзина"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сегодня дома праздник, и вся семья на рынке.\nМама покупает морковь и капусту.\nПапа покупает рис и мясо.\nМадина видит дыню: «Мама, я хочу дыню!»\nТимур хочет грушу и арбуз.\nБабушка говорит: «А я хочу тыкву!»\nКорзина уже полная.\nПапа говорит: «Мы покупаем весь рынок?»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ona nima sotib olyapti?",
+      "opts": [
+       "guruch va go‘sht",
+       "nok va tarvuz",
+       "qovun va qovoq",
+       "sabzi va karam"
+      ],
+      "a": "sabzi va karam",
+      "why": "[[Мама покупает морковь и капусту.]]",
+      "sayA": "Мама покупает морковь и капусту."
+     },
+     {
+      "t": "mcq",
+      "q": "Buvi nima xohlaydi?",
+      "opts": [
+       "nok",
+       "qovun",
+       "qovoq",
+       "karam"
+      ],
+      "a": "qovoq",
+      "why": "[[А я хочу тыкву!]]",
+      "sayA": "А я хочу тыкву!"
+     },
+     {
+      "t": "mcq",
+      "q": "Dadaning gapi nimani bildiradi?",
+      "opts": [
+       "bozor yopiq",
+       "pul topildi",
+       "savat bo‘sh",
+       "juda ko‘p narsa olinyapti"
+      ],
+      "a": "juda ko‘p narsa olinyapti",
+      "why": "[[Мы покупаем весь рынок?]]",
+      "sayA": "Мы покупаем весь рынок?"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Nima sotib olyapsan?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Привет, Алишер! Что ты покупаешь?\nB: Привет! Я покупаю дыню и морковь.\nA: Дыня дорогая?\nB: Нет, она стоит дёшево. А что ты покупаешь?\nA: Я покупаю грушу и капусту.\nB: Где твоя корзина?\nA: Ой! Моя корзина дома.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет! Я покупаю дыню и морковь.",
+       "Где твоя корзина?",
+       "Привет, Алишер! Что ты покупаешь?",
+       "Нет, она стоит дёшево. А что ты покупаешь?"
+      ],
+      "a": "Привет, Алишер! Что ты покупаешь?",
+      "why": "[[Привет, Алишер! Что ты покупаешь?]]",
+      "say": "Привет, Алишер! Что ты покупаешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ой! Моя корзина дома.",
+       "Привет! Я покупаю дыню и морковь.",
+       "Привет, Алишер! Что ты покупаешь?",
+       "Дыня дорогая?"
+      ],
+      "a": "Привет! Я покупаю дыню и морковь.",
+      "why": "[[Привет! Я покупаю дыню и морковь.]]",
+      "say": "Привет! Я покупаю дыню и морковь."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Где твоя корзина?",
+       "Нет, она стоит дёшево. А что ты покупаешь?",
+       "Я покупаю грушу и капусту.",
+       "Дыня дорогая?"
+      ],
+      "a": "Дыня дорогая?",
+      "why": "[[Дыня дорогая?]]",
+      "say": "Дыня дорогая?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, она стоит дёшево. А что ты покупаешь?",
+       "Я покупаю грушу и капусту.",
+       "Дыня дорогая?",
+       "Привет! Я покупаю дыню и морковь."
+      ],
+      "a": "Нет, она стоит дёшево. А что ты покупаешь?",
+      "why": "[[Нет, она стоит дёшево. А что ты покупаешь?]]",
+      "say": "Нет, она стоит дёшево. А что ты покупаешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я покупаю грушу и капусту.",
+       "Где твоя корзина?",
+       "Ой! Моя корзина дома.",
+       "Привет, Алишер! Что ты покупаешь?"
+      ],
+      "a": "Я покупаю грушу и капусту.",
+      "why": "[[Я покупаю грушу и капусту.]]",
+      "say": "Я покупаю грушу и капусту."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, она стоит дёшево. А что ты покупаешь?",
+       "Привет, Алишер! Что ты покупаешь?",
+       "Где твоя корзина?",
+       "Ой! Моя корзина дома."
+      ],
+      "a": "Где твоя корзина?",
+      "why": "[[Где твоя корзина?]]",
+      "say": "Где твоя корзина?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Дыня дорогая?",
+       "Я покупаю грушу и капусту.",
+       "Ой! Моя корзина дома.",
+       "Привет, Алишер! Что ты покупаешь?"
+      ],
+      "a": "Ой! Моя корзина дома.",
+      "why": "[[Ой! Моя корзина дома.]]",
+      "say": "Ой! Моя корзина дома."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisher nima olyapti?",
+      "opts": [
+       "nok va karam",
+       "qovoq va sabzi",
+       "qovun va nok",
+       "qovun va sabzi"
+      ],
+      "a": "qovun va sabzi",
+      "why": "[[Я покупаю дыню и морковь.]]",
+      "say": "Привет! Я покупаю дыню и морковь."
+     },
+     {
+      "t": "mcq",
+      "q": "Suhbatdoshi nima olyapti?",
+      "opts": [
+       "faqat karam",
+       "qovun va sabzi",
+       "nok va karam",
+       "nok va tarvuz"
+      ],
+      "a": "nok va karam",
+      "why": "[[Я покупаю грушу и капусту.]]",
+      "say": "Я покупаю грушу и капусту."
+     },
+     {
+      "t": "mcq",
+      "q": "Uning savati qayerda?",
+      "opts": [
+       "bozorda",
+       "mashinada",
+       "uyda",
+       "do‘konda"
+      ],
+      "a": "uyda",
+      "why": "[[Моя корзина дома.]]",
+      "say": "Ой! Моя корзина дома."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Men bozordaman. Men nok va qovun sotib olyapman. Onam karam sotib olyapti. Bobom qovoq sotyapti.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 13,
+    "min_words": 13,
+    "model": "Я на рынке. Я покупаю грушу и дыню. Мама покупает капусту. Дедушка продаёт тыкву.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 59,
+  "title": "Ищу кошелёк — Tushum kelishigi bilan fe’llar",
+  "focus": "Nimani qidirayotganingiz va tanlayotganingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Ищу кошелёк — Tushum kelishigi bilan fe’llar",
+    "min": 12,
+    "explain": "Ko‘p fe’llar **nimani?** (что?) savolini talab qiladi. Bugun to‘rtta yangi fe’l:\n\n**брать** (olmoq) — o‘zak o‘zgaradi: **бр- → бер-**\n[[я беру]], [[ты берёшь]], [[он берёт]], [[мы берём]], [[вы берёте]], [[они берут]]\n\n**искать** (qidirmoq) — **ск → щ**\n[[я ищу]], [[ты ищешь]], [[он ищет]], [[мы ищем]], [[вы ищете]], [[они ищут]]\n(imlo: щ dan keyin **у** va **е**, hech qachon «ю» emas). Urg‘u: **ищУ**, lekin **Ищешь**.\n\n**выбирать** (tanlamoq): [[я выбираю]], [[ты выбираешь]], [[они выбирают]]\n**взвешивать** (tortmoq, vaznini o‘lchamoq): [[я взвешиваю]], [[он взвешивает]]\n\nMisollar:\n[[Я беру пакет.]] — Men paket olyapman.\n[[Мама ищет сумку.]] — Onam sumkani qidiryapti.\n[[Лола выбирает дыню.]] — Lola qovun tanlayapti.\n[[Что вы ищете?]] — Nima qidiryapsiz?\n[[Я не беру капусту.]] — Men karam olmayapman.\n\n**этот / эта** tushum kelishigida: **эта → эту**; этот, это, эти (jonsiz) o‘zgarmaydi:\n[[Я беру эту грушу.]] — Men mana bu nokni olaman.\n[[Я беру этот пакет.]] — Men bu paketni olaman.\n**моя → мою, твоя → твою**: [[Я ищу мою сумку.]] — Men sumkamni qidiryapman.\n\n⚠️ [[брать]] va [[покупать]]: ikkalasi ham o‘zbekcha «olmoq», lekin [[покупать]] — pul to‘lab sotib olmoq, [[брать]] — qo‘lga olmoq (do‘konda «shuni olaman» ham): [[Я беру!]] — Olaman!\n⚠️ [[весы]] (tarozi) — faqat ko‘plikda ishlatiladi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я ___ кошелёк.]] (qidiryapman)",
+      "opts": [
+       "ищю",
+       "искаю",
+       "ищу",
+       "ищет"
+      ],
+      "a": "ищу",
+      "why": "ск → щ, щ dan keyin **у**: [[Я ищу кошелёк.]]",
+      "sayA": "Я ищу кошелёк."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы ___ эту дыню.]] (olamiz)",
+      "opts": [
+       "берём",
+       "брём",
+       "бераем",
+       "берут"
+      ],
+      "a": "берём",
+      "why": "[[мы берём]].",
+      "sayA": "Мы берём эту дыню."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я беру ___ грушу.]]",
+      "opts": [
+       "это",
+       "этот",
+       "эту",
+       "эта"
+      ],
+      "a": "эту",
+      "why": "эта → **эту**: [[Я беру эту грушу.]]",
+      "sayA": "Я беру эту грушу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Нодира ищет ___ сумку.]] (mening)",
+      "opts": [
+       "моя",
+       "мою",
+       "мой",
+       "моё"
+      ],
+      "a": "мою",
+      "why": "моя → **мою**: [[мою сумку]].",
+      "sayA": "Нодира ищет мою сумку."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Что вы ___?]] (qidiryapsiz)",
+      "opts": [
+       "искаете",
+       "ищут",
+       "ищете",
+       "ищешь"
+      ],
+      "a": "ищете",
+      "why": "вы — **-ете**: [[Что вы ищете?]]",
+      "sayA": "Что вы ищете?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Продавец взвешивает ягоды.]] — ma’nosi?",
+      "opts": [
+       "Sotuvchi rezavorlarni sotyapti.",
+       "Sotuvchi rezavorlarni qidiryapti.",
+       "Sotuvchi rezavorlarni tortyapti.",
+       "Sotuvchi rezavorlarni tanlayapti."
+      ],
+      "a": "Sotuvchi rezavorlarni tortyapti.",
+      "why": "[[взвешивать]] — vaznini tortmoq.",
+      "say": "Продавец взвешивает ягоды."
+     },
+     {
+      "t": "gap",
+      "q": "«Sen nima tanlayapsan?»: Что ты ___?",
+      "a": "выбираешь",
+      "why": "[[Что ты выбираешь?]]",
+      "sayA": "Что ты выбираешь?"
+     },
+     {
+      "t": "gap",
+      "q": "«Ular paket olyaptilar» (брать): Они ___ пакет.",
+      "a": "берут",
+      "why": "[[Они берут пакет.]]",
+      "sayA": "Они берут пакет."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "брать",
+      "pos": "",
+      "uz": "olmoq",
+      "ex": "Я не хочу брать пакет. — Men paket olishni xohlamayman",
+      "pic": "🤲"
+     },
+     {
+      "w": "искать",
+      "pos": "",
+      "uz": "qidirmoq, izlamoq",
+      "ex": "Папа идёт искать кошелёк. — Dadam hamyonini qidirgani ketyapti",
+      "pic": "🔎"
+     },
+     {
+      "w": "выбирать",
+      "pos": "",
+      "uz": "tanlamoq",
+      "ex": "Мама долго выбирает тыкву. — Onam qovoqni uzoq tanlaydi",
+      "pic": "👉"
+     },
+     {
+      "w": "взвешивать",
+      "pos": "",
+      "uz": "tortmoq (vaznini)",
+      "ex": "Он взвешивает морковь. — U sabzini tortyapti",
+      "pic": "🧮"
+     },
+     {
+      "w": "кошелёк",
+      "pos": "",
+      "uz": "hamyon",
+      "ex": "Мой кошелёк в сумке. — Hamyonim sumkada",
+      "pic": "👛"
+     },
+     {
+      "w": "пакет",
+      "pos": "",
+      "uz": "paket, xalta",
+      "ex": "Сколько стоит пакет? — Paket qancha turadi?",
+      "pic": "🛍"
+     },
+     {
+      "w": "весы",
+      "pos": "",
+      "uz": "tarozi",
+      "ex": "Весы стоят на столе. — Tarozi stolda turibdi",
+      "pic": "⚖️"
+     },
+     {
+      "w": "ягода",
+      "pos": "",
+      "uz": "rezavor meva",
+      "ex": "Какая это ягода? — Bu qanday rezavor?",
+      "pic": "🫐"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«tanlamoq» ruschada qaysi?",
+      "opts": [
+       "выбирать",
+       "кошка",
+       "иногда",
+       "юг"
+      ],
+      "a": "выбирать",
+      "why": "[[Мама долго выбирает тыкву.]] — Onam qovoqni uzoq tanlaydi.",
+      "sayA": "выбирать"
+     },
+     {
+      "t": "mcq",
+      "q": "«hamyon» ruschada qaysi?",
+      "opts": [
+       "страница",
+       "словарь",
+       "кошелёк",
+       "жизнь"
+      ],
+      "a": "кошелёк",
+      "why": "[[Мой кошелёк в сумке.]] — Hamyonim sumkada.",
+      "sayA": "кошелёк"
+     },
+     {
+      "t": "mcq",
+      "q": "[[выбирать]] — ma’nosi?",
+      "opts": [
+       "yaqin",
+       "avtobus",
+       "tanlamoq",
+       "burchak"
+      ],
+      "a": "tanlamoq",
+      "why": "[[Мама долго выбирает тыкву.]] — Onam qovoqni uzoq tanlaydi.",
+      "say": "выбирать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пакет]] — ma’nosi?",
+      "opts": [
+       "qimmat (qimmatga)",
+       "hafta",
+       "mamlakat",
+       "paket, xalta"
+      ],
+      "a": "paket, xalta",
+      "why": "[[Сколько стоит пакет?]] — Paket qancha turadi?.",
+      "say": "пакет"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "burchak",
+       "park",
+       "tanlamoq",
+       "bu"
+      ],
+      "a": "tanlamoq",
+      "why": "[[выбирать]] — tanlamoq.",
+      "say": "выбирать"
+     },
+     {
+      "t": "mcq",
+      "q": "«rezavor meva» ruschada qaysi?",
+      "opts": [
+       "спрашивать",
+       "север",
+       "ягода",
+       "жить"
+      ],
+      "a": "ягода",
+      "why": "[[Какая это ягода?]] — Bu qanday rezavor?.",
+      "sayA": "ягода"
+     },
+     {
+      "t": "mcq",
+      "q": "«tarozi» ruschada qaysi?",
+      "opts": [
+       "берег",
+       "петь",
+       "весы",
+       "лук"
+      ],
+      "a": "весы",
+      "why": "[[Весы стоят на столе.]] — Tarozi stolda turibdi.",
+      "sayA": "весы"
+     },
+     {
+      "t": "mcq",
+      "q": "[[искать]] — ma’nosi?",
+      "opts": [
+       "daftar",
+       "gazeta",
+       "surat, fotosurat",
+       "qidirmoq, izlamoq"
+      ],
+      "a": "qidirmoq, izlamoq",
+      "why": "[[Папа идёт искать кошелёк.]] — Dadam hamyonini qidirgani ketyapti.",
+      "say": "искать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tortmoq (vaznini)» ruschada qaysi?",
+      "opts": [
+       "это",
+       "утка",
+       "взвешивать",
+       "ковёр"
+      ],
+      "a": "взвешивать",
+      "why": "[[Он взвешивает морковь.]] — U sabzini tortyapti.",
+      "sayA": "взвешивать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qidirmoq, izlamoq» ruschada qaysi?",
+      "opts": [
+       "искать",
+       "пол",
+       "актёр",
+       "девяносто"
+      ],
+      "a": "искать",
+      "why": "[[Папа идёт искать кошелёк.]] — Dadam hamyonini qidirgani ketyapti.",
+      "sayA": "искать"
+     },
+     {
+      "t": "mcq",
+      "q": "«paket, xalta» ruschada qaysi?",
+      "opts": [
+       "пакет",
+       "стул",
+       "стадион",
+       "юг"
+      ],
+      "a": "пакет",
+      "why": "[[Сколько стоит пакет?]] — Paket qancha turadi?.",
+      "sayA": "пакет"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кошелёк]] — ma’nosi?",
+      "opts": [
+       "hamyon",
+       "sevmoq, yaxshi ko‘rmoq",
+       "kechqurun (vaqt qismi)",
+       "salom, assalomu alaykum (rasmiy)"
+      ],
+      "a": "hamyon",
+      "why": "[[Мой кошелёк в сумке.]] — Hamyonim sumkada.",
+      "say": "кошелёк"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "daraxt, yog‘och",
+       "o‘qimoq (kitob, matn)",
+       "tarozi",
+       "ko‘zgu, oyna"
+      ],
+      "a": "tarozi",
+      "why": "[[весы]] — tarozi.",
+      "say": "весы"
+     },
+     {
+      "t": "mcq",
+      "q": "[[взвешивать]] — ma’nosi?",
+      "opts": [
+       "qaynota (xotinining otasi)",
+       "suratga olmoq",
+       "tortmoq (vaznini)",
+       "harf"
+      ],
+      "a": "tortmoq (vaznini)",
+      "why": "[[Он взвешивает морковь.]] — U sabzini tortyapti.",
+      "say": "взвешивать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hamyon",
+       "go‘sht",
+       "uzoq",
+       "ham"
+      ],
+      "a": "hamyon",
+      "why": "[[кошелёк]] — hamyon.",
+      "say": "кошелёк"
+     },
+     {
+      "t": "mcq",
+      "q": "[[брать]] — ma’nosi?",
+      "opts": [
+       "yomon",
+       "olmoq",
+       "cho‘tka",
+       "ayol"
+      ],
+      "a": "olmoq",
+      "why": "[[Я не хочу брать пакет.]] — Men paket olishni xohlamayman.",
+      "say": "брать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[весы]] — ma’nosi?",
+      "opts": [
+       "xola, amma",
+       "kechqurun (vaqt qismi)",
+       "tarozi",
+       "burchak"
+      ],
+      "a": "tarozi",
+      "why": "[[Весы стоят на столе.]] — Tarozi stolda turibdi.",
+      "say": "весы"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "siz (hurmat; ko‘pchilik)",
+       "chorak",
+       "qidirmoq, izlamoq",
+       "ota (rasmiyroq)"
+      ],
+      "a": "qidirmoq, izlamoq",
+      "why": "[[искать]] — qidirmoq, izlamoq.",
+      "say": "искать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ягода]] — ma’nosi?",
+      "opts": [
+       "sanatoriy",
+       "qoshiq",
+       "xat",
+       "rezavor meva"
+      ],
+      "a": "rezavor meva",
+      "why": "[[Какая это ягода?]] — Bu qanday rezavor?.",
+      "say": "ягода"
+     },
+     {
+      "t": "mcq",
+      "q": "«olmoq» ruschada qaysi?",
+      "opts": [
+       "самолёт",
+       "брать",
+       "вкусно",
+       "мясо"
+      ],
+      "a": "брать",
+      "why": "[[Я не хочу брать пакет.]] — Men paket olishni xohlamayman.",
+      "sayA": "брать"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Максим выбирает арбуз. Он очень долго выбирает.\nЭтот большой, этот маленький… Сложно!\n— Я беру этот арбуз! — говорит он.\nВесы показывают: восемь килограммов.\nМаксим ищет кошелёк. Он смотрит в сумку, но там только пакет.\n— Где мой кошелёк? Я ищу, ищу…\n— Молодой человек, — говорит продавец, — ваш кошелёк лежит на арбузе!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Maksim nima tanlayapti?",
+      "opts": [
+       "paket",
+       "rezavor",
+       "qovun",
+       "tarvuz"
+      ],
+      "a": "tarvuz",
+      "why": "[[Максим выбирает арбуз.]]",
+      "sayA": "Максим выбирает арбуз."
+     },
+     {
+      "t": "mcq",
+      "q": "Tarvuz necha kilo?",
+      "opts": [
+       "sakkiz",
+       "yetti",
+       "olti",
+       "o‘n"
+      ],
+      "a": "sakkiz",
+      "why": "[[Весы показывают: восемь килограммов.]]",
+      "sayA": "Весы показывают: восемь килограммов."
+     },
+     {
+      "t": "mcq",
+      "q": "Hamyon qayerda ekan?",
+      "opts": [
+       "uyda",
+       "sumkada",
+       "tarvuz ustida",
+       "paketda"
+      ],
+      "a": "tarvuz ustida",
+      "why": "[[Ваш кошелёк лежит на арбузе!]]",
+      "sayA": "Ваш кошелёк лежит на арбузе!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yo‘qolgan hamyon",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Лола, что ты ищешь?\nB: Я ищу мой кошелёк.\nA: Он не в сумке?\nB: Нет. В сумке только пакет и телефон.\nA: А что лежит на весах?\nB: Ой, это мой кошелёк! Спасибо!\nA: Хорошо. Теперь мы берём ягоды?\nB: Да, берём!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет. В сумке только пакет и телефон.",
+       "Лола, что ты ищешь?",
+       "Он не в сумке?",
+       "А что лежит на весах?"
+      ],
+      "a": "Лола, что ты ищешь?",
+      "why": "[[Лола, что ты ищешь?]]",
+      "say": "Лола, что ты ищешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, берём!",
+       "Я ищу мой кошелёк.",
+       "А что лежит на весах?",
+       "Лола, что ты ищешь?"
+      ],
+      "a": "Я ищу мой кошелёк.",
+      "why": "[[Я ищу мой кошелёк.]]",
+      "say": "Я ищу мой кошелёк."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ой, это мой кошелёк! Спасибо!",
+       "Лола, что ты ищешь?",
+       "Он не в сумке?",
+       "Хорошо. Теперь мы берём ягоды?"
+      ],
+      "a": "Он не в сумке?",
+      "why": "[[Он не в сумке?]]",
+      "say": "Он не в сумке?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет. В сумке только пакет и телефон.",
+       "Я ищу мой кошелёк.",
+       "Ой, это мой кошелёк! Спасибо!",
+       "Он не в сумке?"
+      ],
+      "a": "Нет. В сумке только пакет и телефон.",
+      "why": "[[Нет. В сумке только пакет и телефон.]]",
+      "say": "Нет. В сумке только пакет и телефон."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет. В сумке только пакет и телефон.",
+       "Хорошо. Теперь мы берём ягоды?",
+       "Он не в сумке?",
+       "А что лежит на весах?"
+      ],
+      "a": "А что лежит на весах?",
+      "why": "[[А что лежит на весах?]]",
+      "say": "А что лежит на весах?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я ищу мой кошелёк.",
+       "Хорошо. Теперь мы берём ягоды?",
+       "Да, берём!",
+       "Ой, это мой кошелёк! Спасибо!"
+      ],
+      "a": "Ой, это мой кошелёк! Спасибо!",
+      "why": "[[Ой, это мой кошелёк! Спасибо!]]",
+      "say": "Ой, это мой кошелёк! Спасибо!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я ищу мой кошелёк.",
+       "Хорошо. Теперь мы берём ягоды?",
+       "Лола, что ты ищешь?",
+       "А что лежит на весах?"
+      ],
+      "a": "Хорошо. Теперь мы берём ягоды?",
+      "why": "[[Хорошо. Теперь мы берём ягоды?]]",
+      "say": "Хорошо. Теперь мы берём ягоды?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я ищу мой кошелёк.",
+       "Нет. В сумке только пакет и телефон.",
+       "Он не в сумке?",
+       "Да, берём!"
+      ],
+      "a": "Да, берём!",
+      "why": "[[Да, берём!]]",
+      "say": "Да, берём!"
+     },
+     {
+      "t": "mcq",
+      "q": "Lola nima qidiryapti?",
+      "opts": [
+       "hamyonini",
+       "paketini",
+       "sumkasini",
+       "telefonini"
+      ],
+      "a": "hamyonini",
+      "why": "[[Я ищу мой кошелёк.]]",
+      "say": "Я ищу мой кошелёк."
+     },
+     {
+      "t": "mcq",
+      "q": "Sumkada nima bor?",
+      "opts": [
+       "paket va telefon",
+       "rezavorlar",
+       "telefon va pul",
+       "hamyon va paket"
+      ],
+      "a": "paket va telefon",
+      "why": "[[В сумке только пакет и телефон.]]",
+      "say": "Нет. В сумке только пакет и телефон."
+     },
+     {
+      "t": "mcq",
+      "q": "Hamyon qayerda ekan?",
+      "opts": [
+       "sumkada",
+       "uyda",
+       "tarozi ustida",
+       "stol tagida"
+      ],
+      "a": "tarozi ustida",
+      "why": "[[А что лежит на весах?]] [[Ой, это мой кошелёк!]]",
+      "say": "А что лежит на весах? Ой, это мой кошелёк! Спасибо!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Men bozordaman. Men qovun tanlayapman. Onam hamyonini qidiryapti. Biz mana bu qovunni va paketni olamiz.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 14,
+    "min_words": 14,
+    "model": "Я на рынке. Я выбираю дыню. Мама ищет кошелёк. Мы берём эту дыню и пакет.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 60,
+  "title": "Жду брата — Tushum kelishigi: кого?",
+  "focus": "Kimni kutayotganingiz va ko‘rayotganingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Жду брата — Tushum kelishigi: кого?",
+    "min": 12,
+    "explain": "**Jonli (odam, hayvon) otlar** vinitelniy kelishikda [[кого?]] — «kimni?» savoliga javob beradi.\n\n**Erkak rodidagi jonli otlar o‘zgaradi:**\n**undosh → -а**: [[брат]] — [[Я вижу брата.]] (Men akamni ko‘ryapman.)\n**-ь / -й → -я**: [[учитель]] — [[Я вижу учителя.]] (Men o‘qituvchini ko‘ryapman.)\nAyrim otlarda oxirgi **е / о tushadi**: [[продавец]] — [[Я вижу продавца.]], [[отец]] — [[Я жду отца.]]\n\n**Solishtiring:**\njonsiz: [[Я вижу рынок.]] — Men bozorni ko‘ryapman. (o‘zgarmadi)\njonli: [[Я вижу брата.]] — Men akamni ko‘ryapman. (-а)\nHayvon ham jonli: [[кот]] — [[Я вижу кота.]] (Men mushukni ko‘ryapman.)\n\n**папа, дедушка** kabi -а ga tugagan erkak otlari ayol rodidagidek o‘zgaradi: [[Я жду папу.]] — Dadamni kutyapman. [[Я люблю дедушку.]] — Bobomni yaxshi ko‘raman.\n\n**мой → моего, твой → твоего, этот → этого** (jonli erkak rodi): [[Я жду моего брата.]], [[Я знаю этого человека.]]\n\n**ждать** (kutmoq): [[я жду]], [[ты ждёшь]], [[он ждёт]], [[мы ждём]], [[вы ждёте]], [[они ждут]]\n**звать** (chaqirmoq): [[я зову]], [[ты зовёшь]], [[он зовёт]], [[они зовут]]\n\n[[Кого ты ждёшь?]] — Kimni kutyapsan? [[Я жду друга.]] — Do‘stimni kutyapman.\n[[Мы встречаем гостя.]] — Biz mehmonni kutib olyapmiz.\n\n⚠️ [[Меня зовут Анвар.]] — so‘zma-so‘z «Meni Anvar deb chaqirishadi»: [[меня]] — «meni», bu ham vinitelniy kelishik!\n⚠️ [[ждать]] va [[встречать]]: [[ждать]] — kutmoq (kelishini), [[встречать]] — kutib olmoq, uchratmoq.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я жду брат___.]]",
+      "opts": [
+       "ом",
+       "а",
+       "у",
+       "е"
+      ],
+      "a": "а",
+      "why": "Jonli erkak rodi: **-а**. [[Я жду брата.]]",
+      "sayA": "Я жду брата."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы видим учител___.]]",
+      "opts": [
+       "а",
+       "ь",
+       "я",
+       "ю"
+      ],
+      "a": "я",
+      "why": "-ь → **-я**: [[учителя]].",
+      "sayA": "Мы видим учителя."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Тимур видит ___.]] (sotuvchini)",
+      "opts": [
+       "продавцу",
+       "продавеца",
+       "продавец",
+       "продавца"
+      ],
+      "a": "продавца",
+      "why": "е tushadi: [[продавца]].",
+      "sayA": "Тимур видит продавца."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Лола видит ___.]] (bozorni)",
+      "opts": [
+       "рынку",
+       "рынка",
+       "рынок",
+       "рынке"
+      ],
+      "a": "рынок",
+      "why": "Jonsiz erkak rodi o‘zgarmaydi: [[рынок]].",
+      "sayA": "Лола видит рынок."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ ты ждёшь? — Друга.]]",
+      "opts": [
+       "Кому",
+       "Что",
+       "Кого",
+       "Кто"
+      ],
+      "a": "Кого",
+      "why": "Kimni? — [[кого]].",
+      "sayA": "Кого ты ждёшь? — Друга."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я жду пап___.]]",
+      "opts": [
+       "у",
+       "ы",
+       "е",
+       "а"
+      ],
+      "a": "у",
+      "why": "-а → **-у**: [[папу]].",
+      "sayA": "Я жду папу."
+     },
+     {
+      "t": "gap",
+      "q": "«Men do‘stimni kutyapman» (ждать): Я ___ друга.",
+      "a": "жду",
+      "why": "[[Я жду друга.]]",
+      "sayA": "Я жду друга."
+     },
+     {
+      "t": "gap",
+      "q": "«Biz kassirni ko‘ryapmiz»: Мы видим ___.",
+      "a": "кассира",
+      "why": "[[Мы видим кассира.]]",
+      "sayA": "Мы видим кассира."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "продавец",
+      "pos": "",
+      "uz": "sotuvchi (erkak)",
+      "ex": "Я хорошо знаю этого продавца. — Men bu sotuvchini yaxshi bilaman",
+      "pic": "🧑‍💼"
+     },
+     {
+      "w": "покупатель",
+      "pos": "",
+      "uz": "xaridor",
+      "ex": "Продавец ждёт покупателя. — Sotuvchi xaridorni kutyapti",
+      "pic": "🧍"
+     },
+     {
+      "w": "кассир",
+      "pos": "",
+      "uz": "kassir",
+      "ex": "Кассир считает деньги. — Kassir pul sanayapti",
+      "pic": "🧾"
+     },
+     {
+      "w": "фермер",
+      "pos": "",
+      "uz": "fermer",
+      "ex": "Этот фермер продаёт капусту. — Bu fermer karam sotadi",
+      "pic": "👨‍🌾"
+     },
+     {
+      "w": "мясник",
+      "pos": "",
+      "uz": "qassob",
+      "ex": "Мясник продаёт мясо. — Qassob go‘sht sotadi",
+      "pic": "🥩"
+     },
+     {
+      "w": "встречать",
+      "pos": "",
+      "uz": "kutib olmoq, uchratmoq",
+      "ex": "Утром я часто встречаю соседа. — Ertalab ko‘pincha qo‘shnimni uchrataman",
+      "pic": "👋"
+     },
+     {
+      "w": "звать",
+      "pos": "",
+      "uz": "chaqirmoq",
+      "ex": "Надо звать охранника! — Qo‘riqchini chaqirish kerak!",
+      "pic": "📣"
+     },
+     {
+      "w": "охранник",
+      "pos": "",
+      "uz": "qo‘riqchi",
+      "ex": "Мы видим охранника. — Biz qo‘riqchini ko‘ryapmiz",
+      "pic": "💂"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[продавец]] — ma’nosi?",
+      "opts": [
+       "sotmoq",
+       "shanba",
+       "qarindosh",
+       "sotuvchi (erkak)"
+      ],
+      "a": "sotuvchi (erkak)",
+      "why": "[[Я хорошо знаю этого продавца.]] — Men bu sotuvchini yaxshi bilaman.",
+      "say": "продавец"
+     },
+     {
+      "t": "mcq",
+      "q": "«kutib olmoq, uchratmoq» ruschada qaysi?",
+      "opts": [
+       "такт",
+       "да",
+       "театр",
+       "встречать"
+      ],
+      "a": "встречать",
+      "why": "[[Утром я часто встречаю соседа.]] — Ertalab ko‘pincha qo‘shnimni uchrataman.",
+      "sayA": "встречать"
+     },
+     {
+      "t": "mcq",
+      "q": "«kassir» ruschada qaysi?",
+      "opts": [
+       "сосна",
+       "библиотека",
+       "кассир",
+       "пятница"
+      ],
+      "a": "кассир",
+      "why": "[[Кассир считает деньги.]] — Kassir pul sanayapti.",
+      "sayA": "кассир"
+     },
+     {
+      "t": "mcq",
+      "q": "«sotuvchi (erkak)» ruschada qaysi?",
+      "opts": [
+       "официант",
+       "кухня",
+       "журнал",
+       "продавец"
+      ],
+      "a": "продавец",
+      "why": "[[Я хорошо знаю этого продавца.]] — Men bu sotuvchini yaxshi bilaman.",
+      "sayA": "продавец"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кассир]] — ma’nosi?",
+      "opts": [
+       "u yerda",
+       "dunyo; tinchlik",
+       "chaqirmoq",
+       "kassir"
+      ],
+      "a": "kassir",
+      "why": "[[Кассир считает деньги.]] — Kassir pul sanayapti.",
+      "say": "кассир"
+     },
+     {
+      "t": "mcq",
+      "q": "[[покупатель]] — ma’nosi?",
+      "opts": [
+       "sanatoriy",
+       "bobo, buva",
+       "go‘sht",
+       "xaridor"
+      ],
+      "a": "xaridor",
+      "why": "[[Продавец ждёт покупателя.]] — Sotuvchi xaridorni kutyapti.",
+      "say": "покупатель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kassir",
+       "muallif",
+       "piyoz",
+       "daqiqa"
+      ],
+      "a": "kassir",
+      "why": "[[кассир]] — kassir.",
+      "say": "кассир"
+     },
+     {
+      "t": "mcq",
+      "q": "[[фермер]] — ma’nosi?",
+      "opts": [
+       "qishloq",
+       "ertalab (vaqt qismi)",
+       "payshanba",
+       "fermer"
+      ],
+      "a": "fermer",
+      "why": "[[Этот фермер продаёт капусту.]] — Bu fermer karam sotadi.",
+      "say": "фермер"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мясник]] — ma’nosi?",
+      "opts": [
+       "plyaj",
+       "olmoq",
+       "lampa, chiroq",
+       "qassob"
+      ],
+      "a": "qassob",
+      "why": "[[Мясник продаёт мясо.]] — Qassob go‘sht sotadi.",
+      "say": "мясник"
+     },
+     {
+      "t": "mcq",
+      "q": "«xaridor» ruschada qaysi?",
+      "opts": [
+       "сад",
+       "лук",
+       "вечер",
+       "покупатель"
+      ],
+      "a": "покупатель",
+      "why": "[[Продавец ждёт покупателя.]] — Sotuvchi xaridorni kutyapti.",
+      "sayA": "покупатель"
+     },
+     {
+      "t": "mcq",
+      "q": "«qassob» ruschada qaysi?",
+      "opts": [
+       "мясник",
+       "взвешивать",
+       "готовить",
+       "покупатель"
+      ],
+      "a": "мясник",
+      "why": "[[Мясник продаёт мясо.]] — Qassob go‘sht sotadi.",
+      "sayA": "мясник"
+     },
+     {
+      "t": "mcq",
+      "q": "«chaqirmoq» ruschada qaysi?",
+      "opts": [
+       "фермер",
+       "лифт",
+       "звать",
+       "пятьдесят"
+      ],
+      "a": "звать",
+      "why": "[[Надо звать охранника!]] — Qo‘riqchini chaqirish kerak!.",
+      "sayA": "звать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[встречать]] — ma’nosi?",
+      "opts": [
+       "kutib olmoq, uchratmoq",
+       "juda",
+       "keyin",
+       "erkak"
+      ],
+      "a": "kutib olmoq, uchratmoq",
+      "why": "[[Утром я часто встречаю соседа.]] — Ertalab ko‘pincha qo‘shnimni uchrataman.",
+      "say": "встречать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nevara (o‘g‘il)",
+       "harf",
+       "muzqaymoq",
+       "qo‘riqchi"
+      ],
+      "a": "qo‘riqchi",
+      "why": "[[охранник]] — qo‘riqchi.",
+      "say": "охранник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yarim tun",
+       "oltmish",
+       "dorixona",
+       "xaridor"
+      ],
+      "a": "xaridor",
+      "why": "[[покупатель]] — xaridor.",
+      "say": "покупатель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[охранник]] — ma’nosi?",
+      "opts": [
+       "rasm, kartina",
+       "g‘arb",
+       "to‘lamoq",
+       "qo‘riqchi"
+      ],
+      "a": "qo‘riqchi",
+      "why": "[[Мы видим охранника.]] — Biz qo‘riqchini ko‘ryapmiz.",
+      "say": "охранник"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘riqchi» ruschada qaysi?",
+      "opts": [
+       "тесть",
+       "книга",
+       "охранник",
+       "фамилия"
+      ],
+      "a": "охранник",
+      "why": "[[Мы видим охранника.]] — Biz qo‘riqchini ko‘ryapmiz.",
+      "sayA": "охранник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[звать]] — ma’nosi?",
+      "opts": [
+       "chaqirmoq",
+       "sport",
+       "ellik",
+       "yigirma"
+      ],
+      "a": "chaqirmoq",
+      "why": "[[Надо звать охранника!]] — Qo‘riqchini chaqirish kerak!.",
+      "say": "звать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qassob",
+       "ko‘rpa",
+       "juda",
+       "kitob"
+      ],
+      "a": "qassob",
+      "why": "[[мясник]] — qassob.",
+      "say": "мясник"
+     },
+     {
+      "t": "mcq",
+      "q": "«fermer» ruschada qaysi?",
+      "opts": [
+       "отдыхать",
+       "цена",
+       "этаж",
+       "фермер"
+      ],
+      "a": "фермер",
+      "why": "[[Этот фермер продаёт капусту.]] — Bu fermer karam sotadi.",
+      "sayA": "фермер"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сардор стоит на рынке и ждёт друга.\nОн ждёт Алишера уже час.\nСардор видит фермера. Фермер продаёт морковь.\nПотом он видит продавца и покупателя. Они говорят очень громко.\nОхранник тоже смотрит на Сардора: «Кого вы ждёте?»\n— Я жду моего друга.\nВдруг телефон: «Сардор, где ты? Я тоже жду! Я на рынке… в Самарканде!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Sardor kimni kutyapti?",
+      "opts": [
+       "do‘sti Alisherni",
+       "fermerni",
+       "qo‘riqchini",
+       "akasini"
+      ],
+      "a": "do‘sti Alisherni",
+      "why": "[[Он ждёт Алишера уже час.]]",
+      "sayA": "Он ждёт Алишера уже час."
+     },
+     {
+      "t": "mcq",
+      "q": "Fermer nima sotyapti?",
+      "opts": [
+       "karam",
+       "qovoq",
+       "sabzi",
+       "nok"
+      ],
+      "a": "sabzi",
+      "why": "[[Фермер продаёт морковь.]]",
+      "sayA": "Фермер продаёт морковь."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisher qayerda ekan?",
+      "opts": [
+       "Toshkent bozorida",
+       "uyda",
+       "Samarqand bozorida",
+       "do‘konda"
+      ],
+      "a": "Samarqand bozorida",
+      "why": "[[Я на рынке… в Самарканде!]]",
+      "sayA": "Я на рынке… в Самарканде!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Kimni kutyapsan?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуй, Максим! Кого ты ждёшь?\nB: Я жду брата. Он в магазине.\nA: Ты видишь этого продавца?\nB: Да, вижу. Кто это?\nA: Это мой дедушка! Он продаёт груши.\nB: Правда? Я тоже хочу грушу!\nA: Хорошо, я зову дедушку.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуй, Максим! Кого ты ждёшь?",
+       "Это мой дедушка! Он продаёт груши.",
+       "Ты видишь этого продавца?",
+       "Правда? Я тоже хочу грушу!"
+      ],
+      "a": "Здравствуй, Максим! Кого ты ждёшь?",
+      "why": "[[Здравствуй, Максим! Кого ты ждёшь?]]",
+      "say": "Здравствуй, Максим! Кого ты ждёшь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вижу. Кто это?",
+       "Хорошо, я зову дедушку.",
+       "Здравствуй, Максим! Кого ты ждёшь?",
+       "Я жду брата. Он в магазине."
+      ],
+      "a": "Я жду брата. Он в магазине.",
+      "why": "[[Я жду брата. Он в магазине.]]",
+      "say": "Я жду брата. Он в магазине."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Правда? Я тоже хочу грушу!",
+       "Ты видишь этого продавца?",
+       "Здравствуй, Максим! Кого ты ждёшь?",
+       "Я жду брата. Он в магазине."
+      ],
+      "a": "Ты видишь этого продавца?",
+      "why": "[[Ты видишь этого продавца?]]",
+      "say": "Ты видишь этого продавца?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я жду брата. Он в магазине.",
+       "Здравствуй, Максим! Кого ты ждёшь?",
+       "Хорошо, я зову дедушку.",
+       "Да, вижу. Кто это?"
+      ],
+      "a": "Да, вижу. Кто это?",
+      "why": "[[Да, вижу. Кто это?]]",
+      "say": "Да, вижу. Кто это?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я жду брата. Он в магазине.",
+       "Правда? Я тоже хочу грушу!",
+       "Ты видишь этого продавца?",
+       "Это мой дедушка! Он продаёт груши."
+      ],
+      "a": "Это мой дедушка! Он продаёт груши.",
+      "why": "[[Это мой дедушка! Он продаёт груши.]]",
+      "say": "Это мой дедушка! Он продаёт груши."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо, я зову дедушку.",
+       "Здравствуй, Максим! Кого ты ждёшь?",
+       "Это мой дедушка! Он продаёт груши.",
+       "Правда? Я тоже хочу грушу!"
+      ],
+      "a": "Правда? Я тоже хочу грушу!",
+      "why": "[[Правда? Я тоже хочу грушу!]]",
+      "say": "Правда? Я тоже хочу грушу!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуй, Максим! Кого ты ждёшь?",
+       "Хорошо, я зову дедушку.",
+       "Правда? Я тоже хочу грушу!",
+       "Это мой дедушка! Он продаёт груши."
+      ],
+      "a": "Хорошо, я зову дедушку.",
+      "why": "[[Хорошо, я зову дедушку.]]",
+      "say": "Хорошо, я зову дедушку."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim kimni kutyapti?",
+      "opts": [
+       "do‘stini",
+       "bobosini",
+       "sotuvchini",
+       "akasini"
+      ],
+      "a": "akasini",
+      "why": "[[Я жду брата.]]",
+      "say": "Я жду брата. Он в магазине."
+     },
+     {
+      "t": "mcq",
+      "q": "Sotuvchi kim ekan?",
+      "opts": [
+       "qo‘riqchi",
+       "Maksimning akasi",
+       "fermer qo‘shni",
+       "suhbatdoshning bobosi"
+      ],
+      "a": "suhbatdoshning bobosi",
+      "why": "[[Это мой дедушка!]]",
+      "say": "Это мой дедушка! Он продаёт груши."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim nima xohlaydi?",
+      "opts": [
+       "rezavor",
+       "qovun",
+       "sabzi",
+       "nok"
+      ],
+      "a": "nok",
+      "why": "[[Я тоже хочу грушу!]]",
+      "say": "Правда? Я тоже хочу грушу!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Men bozordaman. Men akamni kutyapman. Men sotuvchini va xaridorni ko‘ryapman. Akam do‘stini chaqiryapti.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 13,
+    "min_words": 13,
+    "model": "Я на рынке. Я жду брата. Я вижу продавца и покупателя. Брат зовёт друга.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 61,
+  "title": "Я вас слушаю — Meni, seni, uni",
+  "focus": "Ayollar va olmoshlarni tushum kelishigida ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Я вас слушаю — Meni, seni, uni",
+    "min": 12,
+    "explain": "**1. Ayol rodidagi jonli otlar** jonsizlari kabi o‘zgaradi: **-а → -у, -я → -ю**, **-ь o‘zgarmaydi**:\n[[мама]] — [[Я жду маму.]] (Onamni kutyapman.)\n[[Мадина]] — [[Я вижу Мадину.]] (Madinani ko‘ryapman.)\n[[тётя]] — [[Мы зовём тётю.]] (Xolamizni chaqiryapmiz.)\n[[моя сестра]] — [[Я жду мою сестру.]] (Opamni kutyapman.)\n\n**2. Kishilik olmoshlari — кого?**\n[[я]] — [[меня]] (meni)\n[[ты]] — [[тебя]] (seni)\n[[он]], [[оно]] — [[его]] (uni; o‘qilishi «йиво»: **г harfi «в» o‘qiladi**, urg‘u: **егО**)\n[[она]] — [[её]] (uni)\n[[мы]] — [[нас]] (bizni)\n[[вы]] — [[вас]] (sizni)\n[[они]] — [[их]] (ularni)\n\nOlmosh ko‘pincha fe’ldan **oldin** keladi:\n[[Я тебя слушаю.]] — Seni eshityapman.\n[[Он вас ждёт.]] — U sizni kutyapti.\n[[Я их не знаю.]] — Men ularni bilmayman.\n[[Мама нас зовёт.]] — Onam bizni chaqiryapti.\n\n**его / её** jonsiz narsaga ham aytiladi, rodga qarab: [[Где пакет? Я его ищу.]] — Paket qani? Uni qidiryapman. [[Вот дыня. Мы её берём.]] — Mana qovun. Uni olamiz.\n\n**Rod:** [[тележка]] va [[очередь]] — ayol rodi: [[Я беру тележку.]], [[Я вижу очередь.]]\n\n**Fe’llar:** [[узнавать]] (tanimoq; -ва- tushadi) — [[я узнаю]], [[ты узнаёшь]], [[они узнают]]; urg‘u: **узнаЮ**. [[спрашивать]] (so‘ramoq, savol bermoq) — [[я спрашиваю]]; [[помнить]] (eslab turmoq, II tuslanish) — [[я помню]], [[ты помнишь]], [[они помнят]].\n⚠️ [[спрашивать]] + **кого** (vinitelniy): o‘zbekchada «sotuvchi**dan** so‘rayman», ruschada «kimni»: [[Я спрашиваю продавца.]]",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я жду мам___.]]",
+      "opts": [
+       "у",
+       "а",
+       "е",
+       "ы"
+      ],
+      "a": "у",
+      "why": "-а → **-у**: [[Я жду маму.]]",
+      "sayA": "Я жду маму."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он ___ не знает.]] (seni)",
+      "opts": [
+       "твой",
+       "ты",
+       "тебя",
+       "тебе"
+      ],
+      "a": "тебя",
+      "why": "ты → [[тебя]].",
+      "sayA": "Он тебя не знает."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Где Лола? Я ___ ищу.]]",
+      "opts": [
+       "их",
+       "его",
+       "она",
+       "её"
+      ],
+      "a": "её",
+      "why": "она → [[её]].",
+      "sayA": "Где Лола? Я её ищу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Где пакет? Я ___ не вижу.]]",
+      "opts": [
+       "он",
+       "их",
+       "её",
+       "его"
+      ],
+      "a": "его",
+      "why": "Пакет — он → [[его]].",
+      "sayA": "Где пакет? Я его не вижу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это мои друзья. Вы ___ помните?]]",
+      "opts": [
+       "его",
+       "нас",
+       "они",
+       "их"
+      ],
+      "a": "их",
+      "why": "они → [[их]].",
+      "sayA": "Это мои друзья. Вы их помните?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Sotuvchidan so‘rayapman» gapining ruschasi:",
+      "opts": [
+       "Я спрашиваю продавце.",
+       "Я спрашиваю продавца.",
+       "Я спрашиваю у продавец.",
+       "Я спрашиваю продавец."
+      ],
+      "a": "Я спрашиваю продавца.",
+      "why": "спрашивать + кого: [[Я спрашиваю продавца.]]",
+      "sayA": "Я спрашиваю продавца."
+     },
+     {
+      "t": "gap",
+      "q": "«Onam bizni chaqiryapti»: Мама ___ зовёт.",
+      "a": "нас",
+      "why": "[[Мама нас зовёт.]]",
+      "sayA": "Мама нас зовёт."
+     },
+     {
+      "t": "gap",
+      "q": "«Men opamni kutyapman»: Я жду мою ___.",
+      "a": "сестру",
+      "why": "[[Я жду мою сестру.]]",
+      "sayA": "Я жду мою сестру."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "продавщица",
+      "pos": "",
+      "uz": "sotuvchi (ayol)",
+      "ex": "Я спрашиваю продавщицу о цене. — Sotuvchi ayoldan narxini so‘rayapman",
+      "pic": "👩‍💼"
+     },
+     {
+      "w": "хозяйка",
+      "pos": "",
+      "uz": "uy bekasi, ega (ayol)",
+      "ex": "Хозяйка встречает гостя. — Uy bekasi mehmonni kutib olyapti",
+      "pic": "👩‍🍳"
+     },
+     {
+      "w": "узнавать",
+      "pos": "",
+      "uz": "tanimoq, tanib qolmoq",
+      "ex": "Сосед меня не узнаёт. — Qo‘shni meni tanimayapti",
+      "pic": "👀"
+     },
+     {
+      "w": "помнить",
+      "pos": "",
+      "uz": "eslab turmoq, yodda saqlamoq",
+      "ex": "Я вас хорошо помню. — Men sizni yaxshi eslayman",
+      "pic": "🧠"
+     },
+     {
+      "w": "приглашать",
+      "pos": "",
+      "uz": "taklif qilmoq, chaqirmoq",
+      "ex": "Мы приглашаем тётю на обед. — Biz xolamizni tushlikka taklif qilyapmiz",
+      "pic": "💌"
+     },
+     {
+      "w": "тележка",
+      "pos": "",
+      "uz": "aravacha",
+      "ex": "Бабушка берёт тележку. — Buvim aravacha olyapti",
+      "pic": "🛒"
+     },
+     {
+      "w": "очередь",
+      "pos": "",
+      "uz": "navbat",
+      "ex": "На рынке сегодня большая очередь. — Bugun bozorda navbat katta",
+      "pic": "🚶"
+     },
+     {
+      "w": "скидка",
+      "pos": "",
+      "uz": "chegirma",
+      "ex": "У нас сегодня скидка! — Bugun bizda chegirma bor!",
+      "pic": "🏷"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[скидка]] — ma’nosi?",
+      "opts": [
+       "ham",
+       "chegirma",
+       "it",
+       "sotuvchi (erkak)"
+      ],
+      "a": "chegirma",
+      "why": "[[У нас сегодня скидка!]] — Bugun bizda chegirma bor!.",
+      "say": "скидка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[очередь]] — ma’nosi?",
+      "opts": [
+       "navbat",
+       "ko‘zoynak",
+       "baraban, nog‘ora",
+       "qoshiq"
+      ],
+      "a": "navbat",
+      "why": "[[На рынке сегодня большая очередь.]] — Bugun bozorda navbat katta.",
+      "say": "очередь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "vaqt",
+       "shu yerda",
+       "uy bekasi, ega (ayol)",
+       "guldon, vaza"
+      ],
+      "a": "uy bekasi, ega (ayol)",
+      "why": "[[хозяйка]] — uy bekasi, ega (ayol).",
+      "say": "хозяйка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[узнавать]] — ma’nosi?",
+      "opts": [
+       "pul",
+       "lampa, chiroq",
+       "tanimoq, tanib qolmoq",
+       "bobo, buva"
+      ],
+      "a": "tanimoq, tanib qolmoq",
+      "why": "[[Сосед меня не узнаёт.]] — Qo‘shni meni tanimayapti.",
+      "say": "узнавать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "aravacha",
+       "bilmoq",
+       "restoran",
+       "qo‘riqchi"
+      ],
+      "a": "aravacha",
+      "why": "[[тележка]] — aravacha.",
+      "say": "тележка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тележка]] — ma’nosi?",
+      "opts": [
+       "kasalxona",
+       "rasm chizmoq",
+       "aravacha",
+       "ming"
+      ],
+      "a": "aravacha",
+      "why": "[[Бабушка берёт тележку.]] — Buvim aravacha olyapti.",
+      "say": "тележка"
+     },
+     {
+      "t": "mcq",
+      "q": "«navbat» ruschada qaysi?",
+      "opts": [
+       "очередь",
+       "скидка",
+       "танцевать",
+       "аптека"
+      ],
+      "a": "очередь",
+      "why": "[[На рынке сегодня большая очередь.]] — Bugun bozorda navbat katta.",
+      "sayA": "очередь"
+     },
+     {
+      "t": "mcq",
+      "q": "«eslab turmoq, yodda saqlamoq» ruschada qaysi?",
+      "opts": [
+       "помнить",
+       "ты",
+       "звать",
+       "ковёр"
+      ],
+      "a": "помнить",
+      "why": "[[Я вас хорошо помню.]] — Men sizni yaxshi eslayman.",
+      "sayA": "помнить"
+     },
+     {
+      "t": "mcq",
+      "q": "«sotuvchi (ayol)» ruschada qaysi?",
+      "opts": [
+       "продавщица",
+       "и",
+       "нормально",
+       "искать"
+      ],
+      "a": "продавщица",
+      "why": "[[Я спрашиваю продавщицу о цене.]] — Sotuvchi ayoldan narxini so‘rayapman.",
+      "sayA": "продавщица"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qo‘shni (erkak)",
+       "daqiqa",
+       "eslab turmoq, yodda saqlamoq",
+       "sotuvchi (erkak)"
+      ],
+      "a": "eslab turmoq, yodda saqlamoq",
+      "why": "[[помнить]] — eslab turmoq, yodda saqlamoq.",
+      "say": "помнить"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qalam (oddiy)",
+       "chegirma",
+       "u yerda",
+       "raqam; xona"
+      ],
+      "a": "chegirma",
+      "why": "[[скидка]] — chegirma.",
+      "say": "скидка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[хозяйка]] — ma’nosi?",
+      "opts": [
+       "karavot, krovat",
+       "uy bekasi, ega (ayol)",
+       "sotmoq",
+       "qiz (farzand)"
+      ],
+      "a": "uy bekasi, ega (ayol)",
+      "why": "[[Хозяйка встречает гостя.]] — Uy bekasi mehmonni kutib olyapti.",
+      "say": "хозяйка"
+     },
+     {
+      "t": "mcq",
+      "q": "«taklif qilmoq, chaqirmoq» ruschada qaysi?",
+      "opts": [
+       "вокзал",
+       "мыло",
+       "приглашать",
+       "жираф"
+      ],
+      "a": "приглашать",
+      "why": "[[Мы приглашаем тётю на обед.]] — Biz xolamizni tushlikka taklif qilyapmiz.",
+      "sayA": "приглашать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tanimoq, tanib qolmoq» ruschada qaysi?",
+      "opts": [
+       "узнавать",
+       "есть",
+       "фрукты",
+       "холодильник"
+      ],
+      "a": "узнавать",
+      "why": "[[Сосед меня не узнаёт.]] — Qo‘shni meni tanimayapti.",
+      "sayA": "узнавать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[продавщица]] — ma’nosi?",
+      "opts": [
+       "muzlatkich",
+       "sotuvchi (ayol)",
+       "dunyo; tinchlik",
+       "aeroport"
+      ],
+      "a": "sotuvchi (ayol)",
+      "why": "[[Я спрашиваю продавщицу о цене.]] — Sotuvchi ayoldan narxini so‘rayapman.",
+      "say": "продавщица"
+     },
+     {
+      "t": "mcq",
+      "q": "«chegirma» ruschada qaysi?",
+      "opts": [
+       "огонь",
+       "скидка",
+       "кофе",
+       "пятьдесят"
+      ],
+      "a": "скидка",
+      "why": "[[У нас сегодня скидка!]] — Bugun bizda chegirma bor!.",
+      "sayA": "скидка"
+     },
+     {
+      "t": "mcq",
+      "q": "«aravacha» ruschada qaysi?",
+      "opts": [
+       "пятьсот",
+       "тележка",
+       "зеркало",
+       "ты"
+      ],
+      "a": "тележка",
+      "why": "[[Бабушка берёт тележку.]] — Buvim aravacha olyapti.",
+      "sayA": "тележка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приглашать]] — ma’nosi?",
+      "opts": [
+       "soat (asbob)",
+       "keyin",
+       "taklif qilmoq, chaqirmoq",
+       "shu yerda"
+      ],
+      "a": "taklif qilmoq, chaqirmoq",
+      "why": "[[Мы приглашаем тётю на обед.]] — Biz xolamizni tushlikka taklif qilyapmiz.",
+      "say": "приглашать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[помнить]] — ma’nosi?",
+      "opts": [
+       "rubl",
+       "raqs tushmoq",
+       "eslab turmoq, yodda saqlamoq",
+       "karam"
+      ],
+      "a": "eslab turmoq, yodda saqlamoq",
+      "why": "[[Я вас хорошо помню.]] — Men sizni yaxshi eslayman.",
+      "say": "помнить"
+     },
+     {
+      "t": "mcq",
+      "q": "«uy bekasi, ega (ayol)» ruschada qaysi?",
+      "opts": [
+       "хозяйка",
+       "сосед",
+       "продавец",
+       "слушать"
+      ],
+      "a": "хозяйка",
+      "why": "[[Хозяйка встречает гостя.]] — Uy bekasi mehmonni kutib olyapti.",
+      "sayA": "хозяйка"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В магазине скидка и очень большая очередь.\nНаташа берёт тележку и ищет маму.\nОна спрашивает продавщицу: «Вы не видите мою маму?»\n— Я её не знаю, — говорит продавщица.\nНаташа спрашивает охранника, но он её маму тоже не помнит.\nА мама стоит в очереди и ищет Наташу!\n— Мама, я тебя жду!\n— Нет, Наташа, это я тебя жду… и деньги. Кошелёк в твоей сумке!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Natasha kimni qidiryapti?",
+      "opts": [
+       "sotuvchini",
+       "onasini",
+       "do‘stini",
+       "opasini"
+      ],
+      "a": "onasini",
+      "why": "[[Наташа берёт тележку и ищет маму.]]",
+      "sayA": "Наташа берёт тележку и ищет маму."
+     },
+     {
+      "t": "mcq",
+      "q": "Onasi qayerda?",
+      "opts": [
+       "bozorda",
+       "mashinada",
+       "navbatda",
+       "uyda"
+      ],
+      "a": "navbatda",
+      "why": "[[А мама стоит в очереди.]]",
+      "sayA": "А мама стоит в очереди."
+     },
+     {
+      "t": "mcq",
+      "q": "Hamyon qayerda?",
+      "opts": [
+       "kassada",
+       "aravachada",
+       "Natashaning sumkasida",
+       "onasining sumkasida"
+      ],
+      "a": "Natashaning sumkasida",
+      "why": "[[Кошелёк в твоей сумке!]]",
+      "sayA": "Кошелёк в твоей сумке!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Do‘konda",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Я вас слушаю.\nB: Здравствуйте! Вы меня помните?\nA: Да, я вас помню. Ольга — ваша сестра?\nB: Да! Она здесь? Я её ищу.\nA: Она стоит в очереди. Вы её видите?\nB: Да, вижу, спасибо! Ольга, я тебя жду!\nA: Сегодня у нас скидка. Приглашаем вас!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вижу, спасибо! Ольга, я тебя жду!",
+       "Сегодня у нас скидка. Приглашаем вас!",
+       "Здравствуйте! Я вас слушаю.",
+       "Здравствуйте! Вы меня помните?"
+      ],
+      "a": "Здравствуйте! Я вас слушаю.",
+      "why": "[[Здравствуйте! Я вас слушаю.]]",
+      "say": "Здравствуйте! Я вас слушаю."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Вы меня помните?",
+       "Да, я вас помню. Ольга — ваша сестра?",
+       "Сегодня у нас скидка. Приглашаем вас!",
+       "Здравствуйте! Я вас слушаю."
+      ],
+      "a": "Здравствуйте! Вы меня помните?",
+      "why": "[[Здравствуйте! Вы меня помните?]]",
+      "say": "Здравствуйте! Вы меня помните?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, я вас помню. Ольга — ваша сестра?",
+       "Здравствуйте! Вы меня помните?",
+       "Сегодня у нас скидка. Приглашаем вас!",
+       "Да! Она здесь? Я её ищу."
+      ],
+      "a": "Да, я вас помню. Ольга — ваша сестра?",
+      "why": "[[Да, я вас помню. Ольга — ваша сестра?]]",
+      "say": "Да, я вас помню. Ольга — ваша сестра?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да! Она здесь? Я её ищу.",
+       "Да, вижу, спасибо! Ольга, я тебя жду!",
+       "Да, я вас помню. Ольга — ваша сестра?",
+       "Сегодня у нас скидка. Приглашаем вас!"
+      ],
+      "a": "Да! Она здесь? Я её ищу.",
+      "why": "[[Да! Она здесь? Я её ищу.]]",
+      "say": "Да! Она здесь? Я её ищу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Я вас слушаю.",
+       "Да, вижу, спасибо! Ольга, я тебя жду!",
+       "Она стоит в очереди. Вы её видите?",
+       "Здравствуйте! Вы меня помните?"
+      ],
+      "a": "Она стоит в очереди. Вы её видите?",
+      "why": "[[Она стоит в очереди. Вы её видите?]]",
+      "say": "Она стоит в очереди. Вы её видите?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вижу, спасибо! Ольга, я тебя жду!",
+       "Сегодня у нас скидка. Приглашаем вас!",
+       "Да! Она здесь? Я её ищу.",
+       "Здравствуйте! Я вас слушаю."
+      ],
+      "a": "Да, вижу, спасибо! Ольга, я тебя жду!",
+      "why": "[[Да, вижу, спасибо! Ольга, я тебя жду!]]",
+      "say": "Да, вижу, спасибо! Ольга, я тебя жду!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Вы меня помните?",
+       "Она стоит в очереди. Вы её видите?",
+       "Да, я вас помню. Ольга — ваша сестра?",
+       "Сегодня у нас скидка. Приглашаем вас!"
+      ],
+      "a": "Сегодня у нас скидка. Приглашаем вас!",
+      "why": "[[Сегодня у нас скидка. Приглашаем вас!]]",
+      "say": "Сегодня у нас скидка. Приглашаем вас!"
+     },
+     {
+      "t": "mcq",
+      "q": "B nimani so‘raydi?",
+      "opts": [
+       "Meni kutyapsizmi?",
+       "Meni eslaysizmi?",
+       "Meni ko‘ryapsizmi?",
+       "Meni eshityapsizmi?"
+      ],
+      "a": "Meni eslaysizmi?",
+      "why": "[[Вы меня помните?]]",
+      "say": "Здравствуйте! Вы меня помните?"
+     },
+     {
+      "t": "mcq",
+      "q": "B kimni qidiryapti?",
+      "opts": [
+       "do‘stini",
+       "Olgani",
+       "onasini",
+       "sotuvchini"
+      ],
+      "a": "Olgani",
+      "why": "[[Я её ищу.]]",
+      "say": "Да! Она здесь? Я её ищу."
+     },
+     {
+      "t": "mcq",
+      "q": "Bugun do‘konda nima bor?",
+      "opts": [
+       "chegirma",
+       "yangi kassa",
+       "konsert",
+       "bayram"
+      ],
+      "a": "chegirma",
+      "why": "[[Сегодня у нас скидка.]]",
+      "say": "Сегодня у нас скидка. Приглашаем вас!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Men do‘kondaman. Men opamni qidiryapman. Sotuvchi ayol uni bilmaydi. Onam bizni kutyapti. Men ularni ko‘ryapman.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Я в магазине. Я ищу мою сестру. Продавщица её не знает. Мама нас ждёт. Я их вижу.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 62,
+  "title": "Дайте, пожалуйста! — Xarid qilish",
+  "focus": "Kerakli narsani so‘raysiz, miqdorini aytib, pulini to‘laysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Дайте, пожалуйста! — Xarid qilish",
+    "min": 12,
+    "explain": "**Bozordagi tayyor iboralar:**\n[[Дайте, пожалуйста, дыню.]] — Iltimos, qovun bering.\n[[Покажите, пожалуйста, эту корзину.]] — Mana bu savatni ko‘rsating, iltimos.\n[[Можно скидку?]] — Chegirma bo‘ladimi?\n[[Сколько с меня?]] — Mendan qancha bo‘ldi?\n[[Я беру!]] — Olaman!\n**Дайте, покажите** dan keyin — vinitelniy kelishik: **что?**\n\n**один / одна / одно** tushum kelishigida — faqat **одна → одну**:\n[[Дайте одну грушу.]] — Bitta nok bering.\n[[Дайте один лимон.]] — Bitta limon bering.\n[[Дайте одно яблоко.]] — Bitta olma bering.\n**два** (erkak va o‘rta rod), **две** (ayol rodi): [[два лимона]], [[две груши]].\n\n**Miqdor:**\n[[один килограмм]], [[два килограмма]], [[пять килограммов]] (og‘zaki: [[пять килограмм]])\n[[одна пачка]], [[две пачки]] (imlo: ч, к dan keyin **и**)\n[[одна банка]], [[две банки]]\nTayyor birikmalar (buni keyin batafsil o‘rganamiz): [[пачка чая]] — bir pachka choy, [[банка мёда]] — bir banka asal, [[половина дыни]] — yarimta qovun.\n**Yarim:** [[половина]] — yarmi; [[полкило]] — yarim kilo.\n\n**стоить / платить + тысячу:** 1000 — [[тысяча]], lekin nimani? — [[тысячу]]: [[Чай стоит тысячу сумов.]], [[Я плачу тысячу рублей.]]\n\n**платить за + что?** (… uchun to‘lamoq): [[Я плачу за дыню.]] — Qovun uchun to‘layapman. т → ч: [[я плачу]], [[ты платишь]], [[он платит]], [[они платят]]. Urg‘u: **плачУ**, **плАтишь**.\n\n⚠️ **плачУ** — to‘layapman, **плАчу** — yig‘layapman ([[плакать]]). Yozilishi bir xil, urg‘usi boshqa!\n⚠️ [[банка]] — banka (idish), pul saqlanadigan bank esa — [[банк]].\n⚠️ [[товар]] — mol, mahsulot (do‘kondagi). O‘zbekcha «mol» kabi qoramolni bildirmaydi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Дайте, пожалуйста, ___ грушу.]]",
+      "opts": [
+       "одну",
+       "одна",
+       "одно",
+       "один"
+      ],
+      "a": "одну",
+      "why": "одна → **одну**: [[одну грушу]].",
+      "sayA": "Дайте, пожалуйста, одну грушу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Покажите эту корзин___.]]",
+      "opts": [
+       "у",
+       "е",
+       "ы",
+       "а"
+      ],
+      "a": "у",
+      "why": "Ko‘rsating (nimani?) — [[корзину]].",
+      "sayA": "Покажите эту корзину."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я плачу ___ тыкву.]] (uchun)",
+      "opts": [
+       "о",
+       "на",
+       "в",
+       "за"
+      ],
+      "a": "за",
+      "why": "платить **за** + что: [[Я плачу за тыкву.]]",
+      "sayA": "Я плачу за тыкву."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Книга стоит ___ рублей.]] (ming)",
+      "opts": [
+       "тысячей",
+       "тысяча",
+       "тысячу",
+       "тысяче"
+      ],
+      "a": "тысячу",
+      "why": "Qancha turadi (nimani?) — [[тысячу]].",
+      "sayA": "Книга стоит тысячу рублей."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дайте ___ груши.]] (ikkita)",
+      "opts": [
+       "двух",
+       "два",
+       "одну",
+       "две"
+      ],
+      "a": "две",
+      "why": "Груша — ayol rodi: [[две груши]].",
+      "sayA": "Дайте две груши."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сколько с меня?]] — ma’nosi?",
+      "opts": [
+       "Mendan qancha bo‘ldi?",
+       "Men nechanchiman?",
+       "Menda qancha bor?",
+       "Bu qachon bo‘ladi?"
+      ],
+      "a": "Mendan qancha bo‘ldi?",
+      "why": "Xarid oxirida to‘lov so‘raladi: [[Сколько с меня?]]",
+      "say": "Сколько с меня?"
+     },
+     {
+      "t": "gap",
+      "q": "«Men qovun uchun to‘layapman» (платить): Я ___ за дыню.",
+      "a": "плачу",
+      "why": "[[Я плачу за дыню.]]",
+      "sayA": "Я плачу за дыню."
+     },
+     {
+      "t": "gap",
+      "q": "«Ikki kilogramm bering»: Дайте два ___.",
+      "a": "килограмма",
+      "why": "2 dan keyin: [[два килограмма]].",
+      "sayA": "два килограмма"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "литр",
+      "pos": "",
+      "uz": "litr",
+      "ex": "Дайте, пожалуйста, литр молока. — Iltimos, bir litr sut bering",
+      "pic": "🥛"
+     },
+     {
+      "w": "килограмм",
+      "pos": "",
+      "uz": "kilogramm",
+      "ex": "Дайте килограмм, пожалуйста. — Bir kilogramm bering, iltimos",
+      "pic": "🏋️"
+     },
+     {
+      "w": "грамм",
+      "pos": "",
+      "uz": "gramm",
+      "ex": "Ягода весит один грамм. — Rezavor bir gramm keladi",
+      "pic": "🔬"
+     },
+     {
+      "w": "пачка",
+      "pos": "",
+      "uz": "pachka, quti",
+      "ex": "Я беру одну пачку чая. — Men bir pachka choy olaman",
+      "pic": "📦"
+     },
+     {
+      "w": "банка",
+      "pos": "",
+      "uz": "banka (idish)",
+      "ex": "Дайте одну банку мёда. — Bir banka asal bering",
+      "pic": "🫙"
+     },
+     {
+      "w": "мешок",
+      "pos": "",
+      "uz": "qop",
+      "ex": "Фермер продаёт мешок картошки. — Fermer bir qop kartoshka sotyapti",
+      "pic": "💰"
+     },
+     {
+      "w": "товар",
+      "pos": "",
+      "uz": "mol, mahsulot",
+      "ex": "Продавец показывает товар. — Sotuvchi molni ko‘rsatyapti",
+      "pic": "📦"
+     },
+     {
+      "w": "кусок",
+      "pos": "",
+      "uz": "bo‘lak, parcha",
+      "ex": "Дайте, пожалуйста, один кусок сыра. — Iltimos, bir bo‘lak pishloq bering",
+      "pic": "🧀"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qop",
+       "qovun",
+       "qimmat (qimmatga)",
+       "parda"
+      ],
+      "a": "qop",
+      "why": "[[мешок]] — qop.",
+      "say": "мешок"
+     },
+     {
+      "t": "mcq",
+      "q": "«qop» ruschada qaysi?",
+      "opts": [
+       "женщина",
+       "завтрак",
+       "внизу",
+       "мешок"
+      ],
+      "a": "мешок",
+      "why": "[[Фермер продаёт мешок картошки.]] — Fermer bir qop kartoshka sotyapti.",
+      "sayA": "мешок"
+     },
+     {
+      "t": "mcq",
+      "q": "«litr» ruschada qaysi?",
+      "opts": [
+       "рисунок",
+       "литр",
+       "цифра",
+       "минута"
+      ],
+      "a": "литр",
+      "why": "[[Дайте, пожалуйста, литр молока.]] — Iltimos, bir litr sut bering.",
+      "sayA": "литр"
+     },
+     {
+      "t": "mcq",
+      "q": "«bo‘lak, parcha» ruschada qaysi?",
+      "opts": [
+       "кусок",
+       "завод",
+       "полночь",
+       "пятьсот"
+      ],
+      "a": "кусок",
+      "why": "[[Дайте, пожалуйста, один кусок сыра.]] — Iltimos, bir bo‘lak pishloq bering.",
+      "sayA": "кусок"
+     },
+     {
+      "t": "mcq",
+      "q": "«kilogramm» ruschada qaysi?",
+      "opts": [
+       "день",
+       "килограмм",
+       "космос",
+       "объявление"
+      ],
+      "a": "килограмм",
+      "why": "[[Дайте килограмм, пожалуйста.]] — Bir kilogramm bering, iltimos.",
+      "sayA": "килограмм"
+     },
+     {
+      "t": "mcq",
+      "q": "[[товар]] — ma’nosi?",
+      "opts": [
+       "kit",
+       "sekin",
+       "mol, mahsulot",
+       "nevara (o‘g‘il)"
+      ],
+      "a": "mol, mahsulot",
+      "why": "[[Продавец показывает товар.]] — Sotuvchi molni ko‘rsatyapti.",
+      "say": "товар"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мешок]] — ma’nosi?",
+      "opts": [
+       "aktyor",
+       "sahifa",
+       "yomon",
+       "qop"
+      ],
+      "a": "qop",
+      "why": "[[Фермер продаёт мешок картошки.]] — Fermer bir qop kartoshka sotyapti.",
+      "say": "мешок"
+     },
+     {
+      "t": "mcq",
+      "q": "[[грамм]] — ma’nosi?",
+      "opts": [
+       "ota-ona",
+       "bayroq",
+       "telefon",
+       "gramm"
+      ],
+      "a": "gramm",
+      "why": "[[Ягода весит один грамм.]] — Rezavor bir gramm keladi.",
+      "say": "грамм"
+     },
+     {
+      "t": "mcq",
+      "q": "«pachka, quti» ruschada qaysi?",
+      "opts": [
+       "не",
+       "корзина",
+       "джинсы",
+       "пачка"
+      ],
+      "a": "пачка",
+      "why": "[[Я беру одну пачку чая.]] — Men bir pachka choy olaman.",
+      "sayA": "пачка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[килограмм]] — ma’nosi?",
+      "opts": [
+       "soat (asbob)",
+       "o‘n ikki",
+       "aka, uka",
+       "kilogramm"
+      ],
+      "a": "kilogramm",
+      "why": "[[Дайте килограмм, пожалуйста.]] — Bir kilogramm bering, iltimos.",
+      "say": "килограмм"
+     },
+     {
+      "t": "mcq",
+      "q": "«banka (idish)» ruschada qaysi?",
+      "opts": [
+       "банка",
+       "ворона",
+       "карта",
+       "ценник"
+      ],
+      "a": "банка",
+      "why": "[[Дайте одну банку мёда.]] — Bir banka asal bering.",
+      "sayA": "банка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кусок]] — ma’nosi?",
+      "opts": [
+       "karavot, krovat",
+       "bo‘lak, parcha",
+       "paket, xalta",
+       "tuman, mavze"
+      ],
+      "a": "bo‘lak, parcha",
+      "why": "[[Дайте, пожалуйста, один кусок сыра.]] — Iltimos, bir bo‘lak pishloq bering.",
+      "say": "кусок"
+     },
+     {
+      "t": "mcq",
+      "q": "[[литр]] — ma’nosi?",
+      "opts": [
+       "opa, singil",
+       "(soat) mili",
+       "tushunmoq",
+       "litr"
+      ],
+      "a": "litr",
+      "why": "[[Дайте, пожалуйста, литр молока.]] — Iltimos, bir litr sut bering.",
+      "say": "литр"
+     },
+     {
+      "t": "mcq",
+      "q": "«gramm» ruschada qaysi?",
+      "opts": [
+       "общежитие",
+       "фермер",
+       "грамм",
+       "план"
+      ],
+      "a": "грамм",
+      "why": "[[Ягода весит один грамм.]] — Rezavor bir gramm keladi.",
+      "sayA": "грамм"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "divan",
+       "dush",
+       "mehmon",
+       "pachka, quti"
+      ],
+      "a": "pachka, quti",
+      "why": "[[пачка]] — pachka, quti.",
+      "say": "пачка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[банка]] — ma’nosi?",
+      "opts": [
+       "qavat",
+       "banka (idish)",
+       "va",
+       "tez-tez"
+      ],
+      "a": "banka (idish)",
+      "why": "[[Дайте одну банку мёда.]] — Bir banka asal bering.",
+      "say": "банка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пачка]] — ma’nosi?",
+      "opts": [
+       "raqam; xona",
+       "pachka, quti",
+       "tuz solmoq",
+       "eshik"
+      ],
+      "a": "pachka, quti",
+      "why": "[[Я беру одну пачку чая.]] — Men bir pachka choy olaman.",
+      "say": "пачка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bo‘lak, parcha",
+       "olov",
+       "chegirma",
+       "o‘g‘il"
+      ],
+      "a": "bo‘lak, parcha",
+      "why": "[[кусок]] — bo‘lak, parcha.",
+      "say": "кусок"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sekin",
+       "yaxshi",
+       "mol, mahsulot",
+       "sabzi"
+      ],
+      "a": "mol, mahsulot",
+      "why": "[[товар]] — mol, mahsulot.",
+      "say": "товар"
+     },
+     {
+      "t": "mcq",
+      "q": "«mol, mahsulot» ruschada qaysi?",
+      "opts": [
+       "нота",
+       "доктор",
+       "жена",
+       "товар"
+      ],
+      "a": "товар",
+      "why": "[[Продавец показывает товар.]] — Sotuvchi molni ko‘rsatyapti.",
+      "sayA": "товар"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "— Добрый день! Сколько стоит дыня?\n— Тридцать тысяч сумов.\n— Это дорого! Можно скидку?\n— Хорошо, для вас двадцать пять тысяч.\n— А половина сколько стоит?\n— Тринадцать тысяч.\nИван думает и говорит: «Дайте, пожалуйста, половину».\nОн платит, потом видит брата. Брат тоже держит половину дыни!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Qovunning birinchi narxi qancha?",
+      "opts": [
+       "20 ming so‘m",
+       "30 ming so‘m",
+       "25 ming so‘m",
+       "13 ming so‘m"
+      ],
+      "a": "30 ming so‘m",
+      "why": "[[Тридцать тысяч сумов.]]",
+      "sayA": "Тридцать тысяч сумов."
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan nima sotib oldi?",
+      "opts": [
+       "yarimta qovun",
+       "hech narsa",
+       "bitta qovun",
+       "ikkita qovun"
+      ],
+      "a": "yarimta qovun",
+      "why": "[[Дайте, пожалуйста, половину.]]",
+      "sayA": "Дайте, пожалуйста, половину."
+     },
+     {
+      "t": "mcq",
+      "q": "Akasining qo‘lida nima bor?",
+      "opts": [
+       "bir qop kartoshka",
+       "bir banka asal",
+       "yarimta qovun",
+       "butun tarvuz"
+      ],
+      "a": "yarimta qovun",
+      "why": "[[Брат тоже держит половину дыни!]]",
+      "sayA": "Брат тоже держит половину дыни!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Xarid",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Слушаю вас! Что хотите?\nB: Дайте, пожалуйста, одну банку мёда и две пачки чая.\nA: Вот, пожалуйста. Это хороший товар!\nB: Сколько с меня?\nA: Шестьдесят тысяч сумов.\nB: Можно скидку?\nA: Хорошо, пятьдесят пять.\nB: Спасибо! Вот деньги, я плачу.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Шестьдесят тысяч сумов.",
+       "Слушаю вас! Что хотите?",
+       "Вот, пожалуйста. Это хороший товар!",
+       "Хорошо, пятьдесят пять."
+      ],
+      "a": "Слушаю вас! Что хотите?",
+      "why": "[[Слушаю вас! Что хотите?]]",
+      "say": "Слушаю вас! Что хотите?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сколько с меня?",
+       "Спасибо! Вот деньги, я плачу.",
+       "Дайте, пожалуйста, одну банку мёда и две пачки чая.",
+       "Хорошо, пятьдесят пять."
+      ],
+      "a": "Дайте, пожалуйста, одну банку мёда и две пачки чая.",
+      "why": "[[Дайте, пожалуйста, одну банку мёда и две пачки чая.]]",
+      "say": "Дайте, пожалуйста, одну банку мёда и две пачки чая."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Слушаю вас! Что хотите?",
+       "Спасибо! Вот деньги, я плачу.",
+       "Вот, пожалуйста. Это хороший товар!",
+       "Можно скидку?"
+      ],
+      "a": "Вот, пожалуйста. Это хороший товар!",
+      "why": "[[Вот, пожалуйста. Это хороший товар!]]",
+      "say": "Вот, пожалуйста. Это хороший товар!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Дайте, пожалуйста, одну банку мёда и две пачки чая.",
+       "Шестьдесят тысяч сумов.",
+       "Сколько с меня?",
+       "Вот, пожалуйста. Это хороший товар!"
+      ],
+      "a": "Сколько с меня?",
+      "why": "[[Сколько с меня?]]",
+      "say": "Сколько с меня?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Шестьдесят тысяч сумов.",
+       "Вот, пожалуйста. Это хороший товар!",
+       "Слушаю вас! Что хотите?",
+       "Спасибо! Вот деньги, я плачу."
+      ],
+      "a": "Шестьдесят тысяч сумов.",
+      "why": "[[Шестьдесят тысяч сумов.]]",
+      "say": "Шестьдесят тысяч сумов."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот, пожалуйста. Это хороший товар!",
+       "Дайте, пожалуйста, одну банку мёда и две пачки чая.",
+       "Можно скидку?",
+       "Слушаю вас! Что хотите?"
+      ],
+      "a": "Можно скидку?",
+      "why": "[[Можно скидку?]]",
+      "say": "Можно скидку?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сколько с меня?",
+       "Хорошо, пятьдесят пять.",
+       "Вот, пожалуйста. Это хороший товар!",
+       "Дайте, пожалуйста, одну банку мёда и две пачки чая."
+      ],
+      "a": "Хорошо, пятьдесят пять.",
+      "why": "[[Хорошо, пятьдесят пять.]]",
+      "say": "Хорошо, пятьдесят пять."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Слушаю вас! Что хотите?",
+       "Сколько с меня?",
+       "Спасибо! Вот деньги, я плачу.",
+       "Вот, пожалуйста. Это хороший товар!"
+      ],
+      "a": "Спасибо! Вот деньги, я плачу.",
+      "why": "[[Спасибо! Вот деньги, я плачу.]]",
+      "say": "Спасибо! Вот деньги, я плачу."
+     },
+     {
+      "t": "mcq",
+      "q": "Xaridor nechta pachka choy so‘radi?",
+      "opts": [
+       "to‘rtta",
+       "uchta",
+       "bitta",
+       "ikkita"
+      ],
+      "a": "ikkita",
+      "why": "[[Две пачки чая.]]",
+      "say": "Дайте, пожалуйста, одну банку мёда и две пачки чая."
+     },
+     {
+      "t": "mcq",
+      "q": "Avval qancha so‘raldi?",
+      "opts": [
+       "60 ming so‘m",
+       "65 ming so‘m",
+       "50 ming so‘m",
+       "55 ming so‘m"
+      ],
+      "a": "60 ming so‘m",
+      "why": "[[Шестьдесят тысяч сумов.]]",
+      "say": "Шестьдесят тысяч сумов."
+     },
+     {
+      "t": "mcq",
+      "q": "Xaridor chegirma oldimi?",
+      "opts": [
+       "ha, 15 ming so‘m",
+       "ha, 5 ming so‘m",
+       "yo‘q",
+       "ha, 10 ming so‘m"
+      ],
+      "a": "ha, 5 ming so‘m",
+      "why": "[[Хорошо, пятьдесят пять.]]",
+      "say": "Можно скидку? Хорошо, пятьдесят пять."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Do‘konda xarid qilyapsiz: salomlashing, narxini so‘rang, bitta nok va ikki kilogramm bering deng, qancha bo‘lganini so‘rang.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 14,
+    "min_words": 14,
+    "model": "Здравствуйте! Сколько стоят груши? Дайте, пожалуйста, одну грушу и два килограмма моркови. Сколько с меня? Вот деньги.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 63,
+  "title": "9-hafta takrori",
+  "focus": "Vinitelniy kelishik va bozordagi suhbatni mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 9-hafta takrori",
+    "min": 12,
+    "explain": "**Vinitelniy kelishik: что? кого?**\n**Ayol rodi (jonli ham, jonsiz ham):** -а → **-у**, -я → **-ю**, -ь — o‘zgarmaydi: [[грушу]], [[маму]], [[дыню]], [[тётю]], [[морковь]]\n**Erkak rodi, jonsiz** — o‘zgarmaydi: [[лимон]], [[рынок]], [[пакет]]\n**Erkak rodi, jonli** — **-а / -я**: [[брата]], [[друга]], [[продавца]], [[покупателя]]\n**O‘rta rod** — o‘zgarmaydi: [[яблоко]], [[мясо]]\n**Ko‘plik, jonsiz** — o‘zgarmaydi: [[груши]], [[деньги]]\n**-а ga tugagan erkak otlari:** [[папу]], [[дедушку]]\n\n**Olmoshlar:** [[меня]], [[тебя]], [[его]], [[её]], [[нас]], [[вас]], [[их]]\n**эта → эту, моя → мою, одна → одну**; jonli erkak rodi: [[этого брата]], [[моего друга]]\n\n**Fe’llar:** [[я беру]], [[я ищу]], [[я жду]], [[я зову]], [[я продаю]], [[я плачу]] — ты: [[берёшь]], [[ищешь]], [[ждёшь]], [[зовёшь]], [[продаёшь]], [[платишь]]\n\n**Narx:** [[Сколько стоит дыня?]], [[Сколько стоят груши?]]\n[[один рубль]], [[два рубля]], [[пять рублей]]; [[один сум]], [[три сума]], [[десять сумов]]; [[одна тысяча]], [[две тысячи]], [[пять тысяч]]\n\n**Predloglar:** платить **за** + что: [[Я плачу за дыню.]] спрашивать + кого: [[Я спрашиваю продавца.]]\n\n**Aldamchi so‘zlar:** [[магазин]] — do‘kon, [[банка]] — idish, [[товар]] — mol (mahsulot), **плачУ** — to‘layapman / **плАчу** — yig‘layapman.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мы ждём тёт___.]]",
+      "opts": [
+       "и",
+       "е",
+       "ю",
+       "я"
+      ],
+      "a": "ю",
+      "why": "-я → **-ю**: [[тётю]].",
+      "sayA": "Мы ждём тётю."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я вижу ___.]] (do‘stni)",
+      "opts": [
+       "друг",
+       "другу",
+       "друге",
+       "друга"
+      ],
+      "a": "друга",
+      "why": "Jonli erkak rodi: [[друга]].",
+      "sayA": "Я вижу друга."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он ищет ___.]] (hamyonni)",
+      "opts": [
+       "кошелёк",
+       "кошельку",
+       "кошельке",
+       "кошелька"
+      ],
+      "a": "кошелёк",
+      "why": "Jonsiz erkak rodi o‘zgarmaydi: [[кошелёк]].",
+      "sayA": "Он ищет кошелёк."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сколько ___ эти груши?]]",
+      "opts": [
+       "стою",
+       "стоим",
+       "стоят",
+       "стоит"
+      ],
+      "a": "стоят",
+      "why": "Ko‘plik: [[стоят]].",
+      "sayA": "Сколько стоят эти груши?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Где твоя корзина? Я ___ не вижу.]]",
+      "opts": [
+       "его",
+       "она",
+       "её",
+       "их"
+      ],
+      "a": "её",
+      "why": "Корзина — она → [[её]].",
+      "sayA": "Где твоя корзина? Я её не вижу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Билет стоит сорок три ___.]]",
+      "opts": [
+       "рубля",
+       "рублей",
+       "рубль",
+       "рублю"
+      ],
+      "a": "рубля",
+      "why": "Oxirgi son 3: [[сорок три рубля]].",
+      "sayA": "Билет стоит сорок три рубля."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri?",
+      "opts": [
+       "Я покупаю морковь и капусту.",
+       "Я покупаю морковь и капуста.",
+       "Я покупаю моркову и капусту.",
+       "Я покупаю моркове и капусте."
+      ],
+      "a": "Я покупаю морковь и капусту.",
+      "why": "морковь o‘zgarmaydi, капуста → [[капусту]].",
+      "sayA": "капусту"
+     },
+     {
+      "t": "gap",
+      "q": "«Siz kimni kutyapsiz?»: ___ вы ждёте?",
+      "a": "Кого|кого",
+      "why": "[[Кого вы ждёте?]]",
+      "sayA": "Кого вы ждёте?"
+     },
+     {
+      "t": "gap",
+      "q": "«Bitta banka bering, iltimos»: Дайте, пожалуйста, одну ___.",
+      "a": "банку",
+      "why": "[[одну банку]].",
+      "sayA": "одну банку"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "продавец",
+      "pos": "",
+      "uz": "sotuvchi (erkak)",
+      "ex": "Я хорошо знаю этого продавца. — Men bu sotuvchini yaxshi bilaman",
+      "pic": "🧑‍💼"
+     },
+     {
+      "w": "сум",
+      "pos": "",
+      "uz": "so‘m",
+      "ex": "Чай стоит две тысячи сумов. — Choy ikki ming so‘m turadi",
+      "pic": "💴"
+     },
+     {
+      "w": "весы",
+      "pos": "",
+      "uz": "tarozi",
+      "ex": "Весы стоят на столе. — Tarozi stolda turibdi",
+      "pic": "⚖️"
+     },
+     {
+      "w": "помнить",
+      "pos": "",
+      "uz": "eslab turmoq, yodda saqlamoq",
+      "ex": "Я вас хорошо помню. — Men sizni yaxshi eslayman",
+      "pic": "🧠"
+     },
+     {
+      "w": "тележка",
+      "pos": "",
+      "uz": "aravacha",
+      "ex": "Бабушка берёт тележку. — Buvim aravacha olyapti",
+      "pic": "🛒"
+     },
+     {
+      "w": "тыква",
+      "pos": "",
+      "uz": "qovoq",
+      "ex": "Осенью мы покупаем тыкву. — Kuzda biz qovoq sotib olamiz",
+      "pic": "🎃"
+     },
+     {
+      "w": "покупатель",
+      "pos": "",
+      "uz": "xaridor",
+      "ex": "Продавец ждёт покупателя. — Sotuvchi xaridorni kutyapti",
+      "pic": "🧍"
+     },
+     {
+      "w": "звать",
+      "pos": "",
+      "uz": "chaqirmoq",
+      "ex": "Надо звать охранника! — Qo‘riqchini chaqirish kerak!",
+      "pic": "📣"
+     },
+     {
+      "w": "мешок",
+      "pos": "",
+      "uz": "qop",
+      "ex": "Фермер продаёт мешок картошки. — Fermer bir qop kartoshka sotyapti",
+      "pic": "💰"
+     },
+     {
+      "w": "цена",
+      "pos": "",
+      "uz": "narx",
+      "ex": "Какая здесь цена? — Bu yerda narx qancha?",
+      "pic": "🏷️"
+     },
+     {
+      "w": "капуста",
+      "pos": "",
+      "uz": "karam",
+      "ex": "Бабушка покупает капусту. — Buvim karam sotib olyapti",
+      "pic": "🥬"
+     },
+     {
+      "w": "приглашать",
+      "pos": "",
+      "uz": "taklif qilmoq, chaqirmoq",
+      "ex": "Мы приглашаем тётю на обед. — Biz xolamizni tushlikka taklif qilyapmiz",
+      "pic": "💌"
+     },
+     {
+      "w": "кассир",
+      "pos": "",
+      "uz": "kassir",
+      "ex": "Кассир считает деньги. — Kassir pul sanayapti",
+      "pic": "🧾"
+     },
+     {
+      "w": "брать",
+      "pos": "",
+      "uz": "olmoq",
+      "ex": "Я не хочу брать пакет. — Men paket olishni xohlamayman",
+      "pic": "🤲"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[брать]] — ma’nosi?",
+      "opts": [
+       "shkaf, javon",
+       "emas",
+       "ishlamoq",
+       "olmoq"
+      ],
+      "a": "olmoq",
+      "why": "[[Я не хочу брать пакет.]] — Men paket olishni xohlamayman.",
+      "say": "брать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xayr (rasmiy)",
+       "uch yuz",
+       "ona (rasmiyroq)",
+       "olmoq"
+      ],
+      "a": "olmoq",
+      "why": "[[брать]] — olmoq.",
+      "say": "брать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тележка]] — ma’nosi?",
+      "opts": [
+       "yomon",
+       "qirq",
+       "bank",
+       "aravacha"
+      ],
+      "a": "aravacha",
+      "why": "[[Бабушка берёт тележку.]] — Buvim aravacha olyapti.",
+      "say": "тележка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qovoq",
+       "yomon",
+       "son",
+       "finjon"
+      ],
+      "a": "qovoq",
+      "why": "[[тыква]] — qovoq.",
+      "say": "тыква"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сум]] — ma’nosi?",
+      "opts": [
+       "so‘m",
+       "tushunarli, ravshan",
+       "kitob",
+       "qaynota (xotinining otasi)"
+      ],
+      "a": "so‘m",
+      "why": "[[Чай стоит две тысячи сумов.]] — Choy ikki ming so‘m turadi.",
+      "say": "сум"
+     },
+     {
+      "t": "mcq",
+      "q": "«so‘m» ruschada qaysi?",
+      "opts": [
+       "делать",
+       "звать",
+       "помогать",
+       "сум"
+      ],
+      "a": "сум",
+      "why": "[[Чай стоит две тысячи сумов.]] — Choy ikki ming so‘m turadi.",
+      "sayA": "сум"
+     },
+     {
+      "t": "mcq",
+      "q": "[[продавец]] — ma’nosi?",
+      "opts": [
+       "sotuvchi (erkak)",
+       "to‘qson",
+       "nechta, qancha",
+       "janub"
+      ],
+      "a": "sotuvchi (erkak)",
+      "why": "[[Я хорошо знаю этого продавца.]] — Men bu sotuvchini yaxshi bilaman.",
+      "say": "продавец"
+     },
+     {
+      "t": "mcq",
+      "q": "«tarozi» ruschada qaysi?",
+      "opts": [
+       "кто",
+       "весы",
+       "сорок",
+       "официант"
+      ],
+      "a": "весы",
+      "why": "[[Весы стоят на столе.]] — Tarozi stolda turibdi.",
+      "sayA": "весы"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тыква]] — ma’nosi?",
+      "opts": [
+       "ayol",
+       "bekat",
+       "ko‘prik",
+       "qovoq"
+      ],
+      "a": "qovoq",
+      "why": "[[Осенью мы покупаем тыкву.]] — Kuzda biz qovoq sotib olamiz.",
+      "say": "тыква"
+     },
+     {
+      "t": "mcq",
+      "q": "«xaridor» ruschada qaysi?",
+      "opts": [
+       "покупатель",
+       "продавать",
+       "до свидания",
+       "подъезд"
+      ],
+      "a": "покупатель",
+      "why": "[[Продавец ждёт покупателя.]] — Sotuvchi xaridorni kutyapti.",
+      "sayA": "покупатель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "er-xotin",
+       "sakkiz",
+       "karam",
+       "stul"
+      ],
+      "a": "karam",
+      "why": "[[капуста]] — karam.",
+      "say": "капуста"
+     },
+     {
+      "t": "mcq",
+      "q": "«narx» ruschada qaysi?",
+      "opts": [
+       "банка",
+       "диван",
+       "цена",
+       "родственник"
+      ],
+      "a": "цена",
+      "why": "[[Какая здесь цена?]] — Bu yerda narx qancha?.",
+      "sayA": "цена"
+     },
+     {
+      "t": "mcq",
+      "q": "«karam» ruschada qaysi?",
+      "opts": [
+       "искать",
+       "капуста",
+       "помнить",
+       "квартира"
+      ],
+      "a": "капуста",
+      "why": "[[Бабушка покупает капусту.]] — Buvim karam sotib olyapti.",
+      "sayA": "капуста"
+     },
+     {
+      "t": "mcq",
+      "q": "«taklif qilmoq, chaqirmoq» ruschada qaysi?",
+      "opts": [
+       "рассказ",
+       "приглашать",
+       "утро",
+       "гараж"
+      ],
+      "a": "приглашать",
+      "why": "[[Мы приглашаем тётю на обед.]] — Biz xolamizni tushlikka taklif qilyapmiz.",
+      "sayA": "приглашать"
+     },
+     {
+      "t": "mcq",
+      "q": "«sotuvchi (erkak)» ruschada qaysi?",
+      "opts": [
+       "кот",
+       "огонь",
+       "продавец",
+       "рынок"
+      ],
+      "a": "продавец",
+      "why": "[[Я хорошо знаю этого продавца.]] — Men bu sotuvchini yaxshi bilaman.",
+      "sayA": "продавец"
+     },
+     {
+      "t": "mcq",
+      "q": "[[капуста]] — ma’nosi?",
+      "opts": [
+       "kutubxona",
+       "gramm",
+       "karam",
+       "sakkiz"
+      ],
+      "a": "karam",
+      "why": "[[Бабушка покупает капусту.]] — Buvim karam sotib olyapti.",
+      "say": "капуста"
+     },
+     {
+      "t": "mcq",
+      "q": "«olmoq» ruschada qaysi?",
+      "opts": [
+       "жених",
+       "редко",
+       "имя",
+       "брать"
+      ],
+      "a": "брать",
+      "why": "[[Я не хочу брать пакет.]] — Men paket olishni xohlamayman.",
+      "sayA": "брать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кассир]] — ma’nosi?",
+      "opts": [
+       "muammo",
+       "kassir",
+       "koinot",
+       "kasalxona"
+      ],
+      "a": "kassir",
+      "why": "[[Кассир считает деньги.]] — Kassir pul sanayapti.",
+      "say": "кассир"
+     },
+     {
+      "t": "mcq",
+      "q": "«qovoq» ruschada qaysi?",
+      "opts": [
+       "почта",
+       "лампа",
+       "тыква",
+       "телефон"
+      ],
+      "a": "тыква",
+      "why": "[[Осенью мы покупаем тыкву.]] — Kuzda biz qovoq sotib olamiz.",
+      "sayA": "тыква"
+     },
+     {
+      "t": "mcq",
+      "q": "[[помнить]] — ma’nosi?",
+      "opts": [
+       "qo‘shni (erkak)",
+       "kamdan kam",
+       "stakan",
+       "eslab turmoq, yodda saqlamoq"
+      ],
+      "a": "eslab turmoq, yodda saqlamoq",
+      "why": "[[Я вас хорошо помню.]] — Men sizni yaxshi eslayman.",
+      "say": "помнить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[звать]] — ma’nosi?",
+      "opts": [
+       "chaqirmoq",
+       "yemoq",
+       "e’lon",
+       "raqam; xona"
+      ],
+      "a": "chaqirmoq",
+      "why": "[[Надо звать охранника!]] — Qo‘riqchini chaqirish kerak!.",
+      "say": "звать"
+     },
+     {
+      "t": "mcq",
+      "q": "«chaqirmoq» ruschada qaysi?",
+      "opts": [
+       "автобус",
+       "этаж",
+       "шкаф",
+       "звать"
+      ],
+      "a": "звать",
+      "why": "[[Надо звать охранника!]] — Qo‘riqchini chaqirish kerak!.",
+      "sayA": "звать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[покупатель]] — ma’nosi?",
+      "opts": [
+       "men",
+       "bo‘lak, parcha",
+       "hikoya",
+       "xaridor"
+      ],
+      "a": "xaridor",
+      "why": "[[Продавец ждёт покупателя.]] — Sotuvchi xaridorni kutyapti.",
+      "say": "покупатель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[весы]] — ma’nosi?",
+      "opts": [
+       "o‘tirmoq",
+       "stadion",
+       "qovoq",
+       "tarozi"
+      ],
+      "a": "tarozi",
+      "why": "[[Весы стоят на столе.]] — Tarozi stolda turibdi.",
+      "say": "весы"
+     },
+     {
+      "t": "mcq",
+      "q": "«qop» ruschada qaysi?",
+      "opts": [
+       "мешок",
+       "актёр",
+       "мак",
+       "сорок"
+      ],
+      "a": "мешок",
+      "why": "[[Фермер продаёт мешок картошки.]] — Fermer bir qop kartoshka sotyapti.",
+      "sayA": "мешок"
+     },
+     {
+      "t": "mcq",
+      "q": "«eslab turmoq, yodda saqlamoq» ruschada qaysi?",
+      "opts": [
+       "помнить",
+       "ясно",
+       "товар",
+       "журнал"
+      ],
+      "a": "помнить",
+      "why": "[[Я вас хорошо помню.]] — Men sizni yaxshi eslayman.",
+      "sayA": "помнить"
+     },
+     {
+      "t": "mcq",
+      "q": "«aravacha» ruschada qaysi?",
+      "opts": [
+       "тележка",
+       "сестрёнка",
+       "всегда",
+       "ноль"
+      ],
+      "a": "тележка",
+      "why": "[[Бабушка берёт тележку.]] — Buvim aravacha olyapti.",
+      "sayA": "тележка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sen",
+       "tarozi",
+       "sanchqi",
+       "mol, mahsulot"
+      ],
+      "a": "tarozi",
+      "why": "[[весы]] — tarozi.",
+      "say": "весы"
+     },
+     {
+      "t": "mcq",
+      "q": "[[цена]] — ma’nosi?",
+      "opts": [
+       "mushuk",
+       "qirq",
+       "narx",
+       "kech"
+      ],
+      "a": "narx",
+      "why": "[[Какая здесь цена?]] — Bu yerda narx qancha?.",
+      "say": "цена"
+     },
+     {
+      "t": "mcq",
+      "q": "«kassir» ruschada qaysi?",
+      "opts": [
+       "дорого",
+       "кассир",
+       "тетрадь",
+       "племянник"
+      ],
+      "a": "кассир",
+      "why": "[[Кассир считает деньги.]] — Kassir pul sanayapti.",
+      "sayA": "кассир"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приглашать]] — ma’nosi?",
+      "opts": [
+       "mashina, avtomobil",
+       "yakshanba",
+       "qanday, qalay",
+       "taklif qilmoq, chaqirmoq"
+      ],
+      "a": "taklif qilmoq, chaqirmoq",
+      "why": "[[Мы приглашаем тётю на обед.]] — Biz xolamizni tushlikka taklif qilyapmiz.",
+      "say": "приглашать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мешок]] — ma’nosi?",
+      "opts": [
+       "raqs tushmoq",
+       "kuyov (to‘ydagi)",
+       "qop",
+       "juda"
+      ],
+      "a": "qop",
+      "why": "[[Фермер продаёт мешок картошки.]] — Fermer bir qop kartoshka sotyapti.",
+      "say": "мешок"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В воскресенье Дмитрий и Ольга на рынке. Они приглашают друга на обед.\nСегодня Дмитрий готовит плов. Он ищет морковь, рис и мясо.\nОльга покупает дыню и груши.\nДмитрий спрашивает продавца: «Сколько стоит рис?»\n— Двадцать тысяч сумов килограмм. Хороший товар!\n— Я беру два килограмма.\nДмитрий платит за рис, Ольга платит за фрукты.\nПотом они ждут друга дома. Дмитрий смотрит на стол: «Ольга, где морковь?»\n— Я её не вижу. Она на рынке…\nВ этот момент гость звонит в дверь. Он держит пакет: «Привет! Я не знаю, что вы готовите, но вот морковь!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Dmitriy nima pishiradi?",
+      "opts": [
+       "kompot",
+       "salat",
+       "palov",
+       "sho‘rva"
+      ],
+      "a": "palov",
+      "why": "[[Сегодня Дмитрий готовит плов.]]",
+      "sayA": "Сегодня Дмитрий готовит плов."
+     },
+     {
+      "t": "mcq",
+      "q": "Bir kilo guruch qancha turadi?",
+      "opts": [
+       "20 ming so‘m",
+       "12 ming so‘m",
+       "2 ming so‘m",
+       "40 ming so‘m"
+      ],
+      "a": "20 ming so‘m",
+      "why": "[[Двадцать тысяч сумов килограмм.]]",
+      "sayA": "Двадцать тысяч сумов килограмм."
+     },
+     {
+      "t": "mcq",
+      "q": "Mehmon nima olib keldi?",
+      "opts": [
+       "guruch",
+       "go‘sht",
+       "qovun",
+       "sabzi"
+      ],
+      "a": "sabzi",
+      "why": "[[Вот морковь!]]",
+      "sayA": "Вот морковь!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Katta xarid",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Нодира, что ты покупаешь?\nB: Я беру капусту, тыкву и одну дыню.\nA: А где твой брат?\nB: Он стоит в очереди. Ты его видишь?\nA: Да, вижу. Кого он зовёт?\nB: Он зовёт меня! У него наш кошелёк?\nA: Нет, кошелёк у меня. Вот он.\nB: Спасибо! Теперь мы платим за овощи.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вижу. Кого он зовёт?",
+       "Нодира, что ты покупаешь?",
+       "Спасибо! Теперь мы платим за овощи.",
+       "Он стоит в очереди. Ты его видишь?"
+      ],
+      "a": "Нодира, что ты покупаешь?",
+      "why": "[[Нодира, что ты покупаешь?]]",
+      "say": "Нодира, что ты покупаешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо! Теперь мы платим за овощи.",
+       "Нет, кошелёк у меня. Вот он.",
+       "Я беру капусту, тыкву и одну дыню.",
+       "А где твой брат?"
+      ],
+      "a": "Я беру капусту, тыкву и одну дыню.",
+      "why": "[[Я беру капусту, тыкву и одну дыню.]]",
+      "say": "Я беру капусту, тыкву и одну дыню."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А где твой брат?",
+       "Он зовёт меня! У него наш кошелёк?",
+       "Спасибо! Теперь мы платим за овощи.",
+       "Нодира, что ты покупаешь?"
+      ],
+      "a": "А где твой брат?",
+      "why": "[[А где твой брат?]]",
+      "say": "А где твой брат?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он зовёт меня! У него наш кошелёк?",
+       "Он стоит в очереди. Ты его видишь?",
+       "Нет, кошелёк у меня. Вот он.",
+       "Нодира, что ты покупаешь?"
+      ],
+      "a": "Он стоит в очереди. Ты его видишь?",
+      "why": "[[Он стоит в очереди. Ты его видишь?]]",
+      "say": "Он стоит в очереди. Ты его видишь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо! Теперь мы платим за овощи.",
+       "Он стоит в очереди. Ты его видишь?",
+       "Да, вижу. Кого он зовёт?",
+       "Нодира, что ты покупаешь?"
+      ],
+      "a": "Да, вижу. Кого он зовёт?",
+      "why": "[[Да, вижу. Кого он зовёт?]]",
+      "say": "Да, вижу. Кого он зовёт?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я беру капусту, тыкву и одну дыню.",
+       "Да, вижу. Кого он зовёт?",
+       "Спасибо! Теперь мы платим за овощи.",
+       "Он зовёт меня! У него наш кошелёк?"
+      ],
+      "a": "Он зовёт меня! У него наш кошелёк?",
+      "why": "[[Он зовёт меня! У него наш кошелёк?]]",
+      "say": "Он зовёт меня! У него наш кошелёк?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нодира, что ты покупаешь?",
+       "Он зовёт меня! У него наш кошелёк?",
+       "Нет, кошелёк у меня. Вот он.",
+       "Да, вижу. Кого он зовёт?"
+      ],
+      "a": "Нет, кошелёк у меня. Вот он.",
+      "why": "[[Нет, кошелёк у меня. Вот он.]]",
+      "say": "Нет, кошелёк у меня. Вот он."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он стоит в очереди. Ты его видишь?",
+       "Спасибо! Теперь мы платим за овощи.",
+       "А где твой брат?",
+       "Он зовёт меня! У него наш кошелёк?"
+      ],
+      "a": "Спасибо! Теперь мы платим за овощи.",
+      "why": "[[Спасибо! Теперь мы платим за овощи.]]",
+      "say": "Спасибо! Теперь мы платим за овощи."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira nima olyapti?",
+      "opts": [
+       "karam, qovoq va qovun",
+       "tarvuz va qovoq",
+       "karam, sabzi va nok",
+       "faqat qovun"
+      ],
+      "a": "karam, qovoq va qovun",
+      "why": "[[Я беру капусту, тыкву и одну дыню.]]",
+      "say": "Я беру капусту, тыкву и одну дыню."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodiraning akasi qayerda?",
+      "opts": [
+       "do‘kon oldida",
+       "mashinada",
+       "navbatda",
+       "uyda"
+      ],
+      "a": "navbatda",
+      "why": "[[Он стоит в очереди.]]",
+      "say": "Он стоит в очереди. Ты его видишь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Ular endi nima qiladi?",
+      "opts": [
+       "uyda kutadi",
+       "sabzavotlar uchun pul to‘laydi",
+       "akasini qidiradi",
+       "qovun tanlaydi"
+      ],
+      "a": "sabzavotlar uchun pul to‘laydi",
+      "why": "[[Теперь мы платим за овощи.]]",
+      "say": "Спасибо! Теперь мы платим за овощи."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bozorda nima olayotganingiz, kimni kutayotganingiz va narxlar haqida 5–6 gap yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Я на рынке. Я жду брата. Я покупаю капусту, грушу и морковь. Дыня стоит тридцать тысяч сумов. Это дорого. Я её не беру.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

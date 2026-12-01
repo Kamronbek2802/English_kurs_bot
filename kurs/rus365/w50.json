@@ -1,0 +1,4956 @@
+[
+ {
+  "day": 344,
+  "title": "Insho: kirish",
+  "focus": "O‘quvchini qiziqtiradigan kirish yozib, masalani qo‘yasiz va tezisga olib kelasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Insho: kirish",
+    "min": 12,
+    "explain": "Insho uch qismdan iborat: [[вступление]] (kirish), [[основная часть]] (asosiy qism), [[заключение]] (xulosa). Kirish qisqa bo‘ladi — butun matnning taxminan oltidan biri.\n\n**Kirishning uch qadami:**\n**1. Ilgak** — savol, holat yoki kutilmagan fikr: [[Когда вы в последний раз писали письмо от руки?]] — Oxirgi marta qachon qo‘lda xat yozgansiz?\n**2. Masala** — nima haqida bahs: [[Речь идёт не о бумаге, а о внимании.]] — Gap qog‘ozda emas, e’tiborda.\n**3. Tezis** — sizning bir gaplik javobingiz: [[Я думаю, что письмо учит нас не спешить.]] — Menimcha, xat bizni shoshmaslikka o‘rgatadi.\n\n**Masalani qo‘yish — fe’l va boshqaruv:**\n**речь идёт о** + predl.: [[Речь идёт о нашем будущем.]] — Gap kelajagimiz haqida.\n**посвящён** (а, о, ы) + dat., predlogsiz: [[Эссе посвящено дружбе.]] — Esse do‘stlikka bag‘ishlangan.\n**заключаться в** + predl.: [[Проблема заключается в том, что мы спешим.]] — Muammo shundaki, biz shoshamiz.\n**вставать перед** + tvor.: [[Этот вопрос встаёт перед каждым.]] — Bu savol har kimning oldida turadi.\n**касаться** + rod.: [[Это касается каждого из нас.]] — Bu har birimizga taalluqli.\n**задаваться** + tvor.: [[Я часто задаюсь вопросом, куда мы бежим.]] — Ko‘pincha o‘zimga savol beraman: qayoqqa chopyapmiz?\n**вызывать** + vin. (ko‘pincha **много** + rod.): [[Тема вызывает много споров.]] — Mavzu ko‘p bahsga sabab bo‘ladi.\n\n**Nimadan qochish kerak:** «dunyo yaralgandan beri…» kabi bo‘sh gaplar, lug‘atdan ta’rif ko‘chirish, «bu insho haqida yozaman» deyish.\n\n⚠️ Aldamchi: insho haqida gap ketganda [[проблема]] — «tashvish, muammo» emas, balki **muhokama qilinadigan masala**: [[проблема выбора]] — tanlov masalasi. O‘zbekcha «do‘stlik **haqida** bag‘ishlangan» demaymiz — ruschada ham predlogsiz: [[посвящено дружбе]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Моё эссе посвящено ___ выбора.]]",
+      "opts": [
+       "проблеме",
+       "проблемы",
+       "проблему",
+       "проблемой"
+      ],
+      "a": "проблеме",
+      "why": "**посвящён** + datelniy, predlogsiz.",
+      "sayA": "Моё эссе посвящено проблеме выбора."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Трудность заключается ___ том, что времени всегда мало.]]",
+      "opts": [
+       "в",
+       "на",
+       "к",
+       "о"
+      ],
+      "a": "в",
+      "why": "**заключаться в** + predlojniy.",
+      "sayA": "Трудность заключается в том, что времени всегда мало."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Рано или поздно этот вопрос встаёт перед ___ человеком.]]",
+      "opts": [
+       "каждого",
+       "каждому",
+       "каждом",
+       "каждым"
+      ],
+      "a": "каждым",
+      "why": "**перед** + tvoritelniy.",
+      "sayA": "Рано или поздно этот вопрос встаёт перед каждым человеком."
+     },
+     {
+      "t": "mcq",
+      "q": "«Gap pul haqida emas»:",
+      "opts": [
+       "Речь идёт не деньгами.",
+       "Речь идёт не из денег.",
+       "Речь идёт не о деньгах.",
+       "Речь идёт не к деньгам."
+      ],
+      "a": "Речь идёт не о деньгах.",
+      "why": "**речь идёт о** + predlojniy."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap insho tezisi bo‘la oladi?",
+      "opts": [
+       "Что такое домашнее задание?",
+       "Домашние задания полезны, только если они короткие.",
+       "Моё сочинение состоит из трёх частей.",
+       "Сегодня нам задали на дом два упражнения."
+      ],
+      "a": "Домашние задания полезны, только если они короткие.",
+      "why": "Tezis — bahslashsa bo‘ladigan aniq fikr; qolganlari savol, oddiy fakt va reja."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda boshqaruv xato?",
+      "opts": [
+       "Эта тема касается о каждом из нас.",
+       "Эта тема волнует каждого из нас.",
+       "Эта тема касается каждого из нас.",
+       "Эта тема важна для каждого из нас."
+      ],
+      "a": "Эта тема касается о каждом из нас.",
+      "why": "**касаться** + roditelniy, predlogsiz: [[касается каждого]].",
+      "sayA": "касается каждого"
+     },
+     {
+      "t": "gap",
+      "q": "«Bu mavzu ko‘p bahsga sabab bo‘ladi» (вызывать): [[Эта тема ___ много споров.]]",
+      "a": "вызывает",
+      "why": "[[Тема вызывает много споров.]]",
+      "sayA": "Эта тема вызывает много споров."
+     },
+     {
+      "t": "gap",
+      "q": "«Gap vaqt haqida bormoqda» (время): [[Речь идёт о ___.]]",
+      "a": "времени",
+      "why": "**о** + predlojniy; [[время]] — [[о времени]].",
+      "sayA": "Речь идёт о времени."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "зачин",
+      "pos": "",
+      "uz": "asar yoki matnning boshlanishi",
+      "ex": "Удачный зачин сразу привлекает внимание. — Muvaffaqiyatli boshlanish darrov e’tiborni tortadi",
+      "pic": "🎬"
+     },
+     {
+      "w": "вступительный абзац",
+      "pos": "",
+      "uz": "kirish xatboshisi",
+      "ex": "Вступительный абзац получился слишком длинным. — Kirish xatboshisi juda uzun chiqdi",
+      "pic": "📄"
+     },
+     {
+      "w": "постановка проблемы",
+      "pos": "",
+      "uz": "masalaning qo‘yilishi",
+      "ex": "Здесь не хватает чёткой постановки проблемы. — Bu yerda masalaning aniq qo‘yilishi yetishmaydi",
+      "pic": "❓"
+     },
+     {
+      "w": "формулировать тезис",
+      "pos": "",
+      "uz": "tezisni ifodalamoq",
+      "ex": "Сначала я кратко формулирую тезис. — Avval tezisni qisqacha ifodalayman",
+      "pic": "🎯"
+     },
+     {
+      "w": "раскрывать тему",
+      "pos": "",
+      "uz": "mavzuni ochib bermoq",
+      "ex": "Автор постепенно раскрывает тему. — Muallif mavzuni asta-sekin ochib beradi",
+      "pic": "🔓"
+     },
+     {
+      "w": "отправная точка",
+      "pos": "",
+      "uz": "boshlang‘ich nuqta",
+      "ex": "Отправной точкой стал один разговор. — Bir suhbat boshlang‘ich nuqta bo‘ldi",
+      "pic": "📍"
+     },
+     {
+      "w": "злободневный",
+      "pos": "",
+      "uz": "dolzarb, kunning asosiy masalasiga aylangan",
+      "ex": "Это по-настоящему злободневный вопрос. — Bu chinakam dolzarb masala",
+      "pic": "🔥"
+     },
+     {
+      "w": "избитая фраза",
+      "pos": "",
+      "uz": "siyqasi chiqqan gap",
+      "ex": "Не начинай с избитой фразы. — Siyqasi chiqqan gapdan boshlama",
+      "pic": "🥱"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«mavzuni ochib bermoq» ruschada qaysi?",
+      "opts": [
+       "раскрывать тему",
+       "обезьяна",
+       "переработка",
+       "виноград"
+      ],
+      "a": "раскрывать тему",
+      "why": "[[Автор постепенно раскрывает тему.]] — Muallif mavzuni asta-sekin ochib beradi.",
+      "sayA": "раскрывать тему"
+     },
+     {
+      "t": "mcq",
+      "q": "«dolzarb, kunning asosiy masalasiga aylangan» ruschada qaysi?",
+      "opts": [
+       "доход",
+       "записка",
+       "злободневный",
+       "дерево"
+      ],
+      "a": "злободневный",
+      "why": "[[Это по-настоящему злободневный вопрос.]] — Bu chinakam dolzarb masala.",
+      "sayA": "злободневный"
+     },
+     {
+      "t": "mcq",
+      "q": "«kirish xatboshisi» ruschada qaysi?",
+      "opts": [
+       "как дела",
+       "законный",
+       "реставратор",
+       "вступительный абзац"
+      ],
+      "a": "вступительный абзац",
+      "why": "[[Вступительный абзац получился слишком длинным.]] — Kirish xatboshisi juda uzun chiqdi.",
+      "sayA": "вступительный абзац"
+     },
+     {
+      "t": "mcq",
+      "q": "«siyqasi chiqqan gap» ruschada qaysi?",
+      "opts": [
+       "сокол",
+       "киоск",
+       "избитая фраза",
+       "совесть"
+      ],
+      "a": "избитая фраза",
+      "why": "[[Не начинай с избитой фразы.]] — Siyqasi chiqqan gapdan boshlama.",
+      "sayA": "избитая фраза"
+     },
+     {
+      "t": "mcq",
+      "q": "[[постановка проблемы]] — ma’nosi?",
+      "opts": [
+       "familiya",
+       "it",
+       "masalaning qo‘yilishi",
+       "kesilgan joy"
+      ],
+      "a": "masalaning qo‘yilishi",
+      "why": "[[Здесь не хватает чёткой постановки проблемы.]] — Bu yerda masalaning aniq qo‘yilishi yetishmaydi.",
+      "say": "постановка проблемы"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "paket, xalta",
+       "qadimiy",
+       "chek",
+       "asar yoki matnning boshlanishi"
+      ],
+      "a": "asar yoki matnning boshlanishi",
+      "why": "[[зачин]] — asar yoki matnning boshlanishi.",
+      "say": "зачин"
+     },
+     {
+      "t": "mcq",
+      "q": "«boshlang‘ich nuqta» ruschada qaysi?",
+      "opts": [
+       "бандероль",
+       "благотворительность",
+       "отправная точка",
+       "эхо"
+      ],
+      "a": "отправная точка",
+      "why": "[[Отправной точкой стал один разговор.]] — Bir suhbat boshlang‘ich nuqta bo‘ldi.",
+      "sayA": "отправная точка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ikkilik, bayt",
+       "boshlang‘ich nuqta",
+       "raddiya",
+       "sutemizuvchi"
+      ],
+      "a": "boshlang‘ich nuqta",
+      "why": "[[отправная точка]] — boshlang‘ich nuqta.",
+      "say": "отправная точка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[злободневный]] — ma’nosi?",
+      "opts": [
+       "dolzarb, kunning asosiy masalasiga aylangan",
+       "iqtisod, iqtisodiyot",
+       "ishonchnoma",
+       "kompas"
+      ],
+      "a": "dolzarb, kunning asosiy masalasiga aylangan",
+      "why": "[[Это по-настоящему злободневный вопрос.]] — Bu chinakam dolzarb masala.",
+      "say": "злободневный"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mensimaslik, e’tiborsiz qoldirmoq",
+       "aeroport",
+       "perron",
+       "tezisni ifodalamoq"
+      ],
+      "a": "tezisni ifodalamoq",
+      "why": "[[формулировать тезис]] — tezisni ifodalamoq.",
+      "say": "формулировать тезис"
+     },
+     {
+      "t": "mcq",
+      "q": "[[раскрывать тему]] — ma’nosi?",
+      "opts": [
+       "mavzuni ochib bermoq",
+       "forum, anjuman",
+       "mudir",
+       "kesmoq"
+      ],
+      "a": "mavzuni ochib bermoq",
+      "why": "[[Автор постепенно раскрывает тему.]] — Muallif mavzuni asta-sekin ochib beradi.",
+      "say": "раскрывать тему"
+     },
+     {
+      "t": "mcq",
+      "q": "[[избитая фраза]] — ma’nosi?",
+      "opts": [
+       "yonbag‘ir",
+       "o‘yinchoq",
+       "siyqasi chiqqan gap",
+       "sevmoq, yaxshi ko‘rmoq"
+      ],
+      "a": "siyqasi chiqqan gap",
+      "why": "[[Не начинай с избитой фразы.]] — Siyqasi chiqqan gapdan boshlama.",
+      "say": "избитая фраза"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вступительный абзац]] — ma’nosi?",
+      "opts": [
+       "sayr",
+       "kirish xatboshisi",
+       "ish, yumush",
+       "toshbaqa"
+      ],
+      "a": "kirish xatboshisi",
+      "why": "[[Вступительный абзац получился слишком длинным.]] — Kirish xatboshisi juda uzun chiqdi.",
+      "say": "вступительный абзац"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qanday, qalay",
+       "urg‘usiz",
+       "import",
+       "siyqasi chiqqan gap"
+      ],
+      "a": "siyqasi chiqqan gap",
+      "why": "[[избитая фраза]] — siyqasi chiqqan gap.",
+      "say": "избитая фраза"
+     },
+     {
+      "t": "mcq",
+      "q": "«asar yoki matnning boshlanishi» ruschada qaysi?",
+      "opts": [
+       "зачин",
+       "бухгалтер",
+       "бассейн",
+       "занимать"
+      ],
+      "a": "зачин",
+      "why": "[[Удачный зачин сразу привлекает внимание.]] — Muvaffaqiyatli boshlanish darrov e’tiborni tortadi.",
+      "sayA": "зачин"
+     },
+     {
+      "t": "mcq",
+      "q": "«tezisni ifodalamoq» ruschada qaysi?",
+      "opts": [
+       "держать ухо востро",
+       "сцена",
+       "здание",
+       "формулировать тезис"
+      ],
+      "a": "формулировать тезис",
+      "why": "[[Сначала я кратко формулирую тезис.]] — Avval tezisni qisqacha ifodalayman.",
+      "sayA": "формулировать тезис"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отправная точка]] — ma’nosi?",
+      "opts": [
+       "boshlang‘ich nuqta",
+       "kesmoq",
+       "termometr",
+       "o‘zan"
+      ],
+      "a": "boshlang‘ich nuqta",
+      "why": "[[Отправной точкой стал один разговор.]] — Bir suhbat boshlang‘ich nuqta bo‘ldi.",
+      "say": "отправная точка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[зачин]] — ma’nosi?",
+      "opts": [
+       "sahifa",
+       "oldindan sezish",
+       "asar yoki matnning boshlanishi",
+       "poytaxt"
+      ],
+      "a": "asar yoki matnning boshlanishi",
+      "why": "[[Удачный зачин сразу привлекает внимание.]] — Muvaffaqiyatli boshlanish darrov e’tiborni tortadi.",
+      "say": "зачин"
+     },
+     {
+      "t": "mcq",
+      "q": "[[формулировать тезис]] — ma’nosi?",
+      "opts": [
+       "eskalator",
+       "karton",
+       "yuguruvchi",
+       "tezisni ifodalamoq"
+      ],
+      "a": "tezisni ifodalamoq",
+      "why": "[[Сначала я кратко формулирую тезис.]] — Avval tezisni qisqacha ifodalayman.",
+      "say": "формулировать тезис"
+     },
+     {
+      "t": "mcq",
+      "q": "«masalaning qo‘yilishi» ruschada qaysi?",
+      "opts": [
+       "пятьсот",
+       "постановка проблемы",
+       "альтернатива",
+       "юбка"
+      ],
+      "a": "постановка проблемы",
+      "why": "[[Здесь не хватает чёткой постановки проблемы.]] — Bu yerda masalaning aniq qo‘yilishi yetishmaydi.",
+      "sayA": "постановка проблемы"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Три вступления\nНодира готовилась написать эссе на тему «Нужна ли человеку тишина?». За вечер у неё получилось три вступления, и утром она показала их Дмитрию Олеговичу, своему учителю.\nПервое начиналось так: «Во все времена люди думали о тишине. Тишина очень важна в жизни каждого человека». Учитель вздохнул: «Это избитая фраза. Замени слово „тишина“ на слово „дружба“ или „здоровье“ — и ничего не изменится. Такой зачин подходит к любой теме, а значит, не подходит ни к одной».\nВторое вступление открывалось определением из словаря. «Уже точнее, — сказал учитель, — но словарь у читателя есть и свой. Он хочет услышать тебя».\nТретье было совсем коротким: «Вчера в нашем доме на час отключили электричество. Замолчал холодильник, погас телевизор, перестал шуметь лифт. И вдруг я услышала, как в соседней комнате дышит моя маленькая сестра. Почему для этого понадобилась авария? Речь пойдёт о тишине, которую мы потеряли, сами того не заметив. Я убеждена, что она нужна нам не для отдыха, а для того, чтобы слышать друг друга».\nДмитрий Олегович улыбнулся.\n— Видишь, здесь есть всё. Сначала конкретный случай — это отправная точка. Потом вопрос, который встаёт не только перед тобой, но и перед читателем. Наконец, тезис: с ним можно спорить, его нужно доказывать. И заметь, весь вступительный абзац — меньше восьмидесяти слов.\n— А если у меня не будет такого случая? — спросила Нодира. — Электричество ведь отключают не каждый день.\n— Случаи происходят ежедневно, — ответил учитель. — Просто обычно мы слишком шумим, чтобы их заметить.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Birinchi kirish nega yoqmadi?",
+      "opts": [
+       "U juda uzun edi",
+       "U har qanday mavzuga mos keladigan siyqa gap edi",
+       "U lug‘atdan ko‘chirilgan edi",
+       "Unda imlo xatolari bor edi"
+      ],
+      "a": "U har qanday mavzuga mos keladigan siyqa gap edi",
+      "why": "[[Такой зачин подходит к любой теме.]]",
+      "sayA": "Такой зачин подходит к любой теме."
+     },
+     {
+      "t": "mcq",
+      "q": "Ikkinchi kirish nimadan boshlangan?",
+      "opts": [
+       "lug‘atdagi ta’rifdan",
+       "maqoldan",
+       "ritorik savoldan",
+       "shaxsiy voqeadan"
+      ],
+      "a": "lug‘atdagi ta’rifdan",
+      "why": "[[Второе вступление открывалось определением из словаря.]]",
+      "sayA": "Второе вступление открывалось определением из словаря."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodiraning tezisi qanday?",
+      "opts": [
+       "Shahar shovqini foydali",
+       "Sukunat bir-birimizni eshitish uchun kerak",
+       "Sukunat faqat dam olish uchun kerak",
+       "Elektr ko‘proq o‘chirilishi kerak"
+      ],
+      "a": "Sukunat bir-birimizni eshitish uchun kerak",
+      "why": "[[Она нужна нам, чтобы слышать друг друга.]]",
+      "sayA": "Она нужна нам, чтобы слышать друг друга."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘qituvchining oxirgi gapi nimani anglatadi?",
+      "opts": [
+       "Qiziq voqealar kamdan-kam bo‘ladi",
+       "Biz shovqin ichida e’tiborga loyiq voqealarni sezmaymiz",
+       "Nodira darsda ko‘p gapiradi",
+       "Insho yozish uchun uyda sukut saqlash kerak"
+      ],
+      "a": "Biz shovqin ichida e’tiborga loyiq voqealarni sezmaymiz",
+      "why": "[[Мы слишком шумим, чтобы их заметить.]]",
+      "sayA": "Мы слишком шумим, чтобы их заметить."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Как начать эссе",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Я уже час сижу над первым предложением и ничего не могу придумать.\nB: А ты напиши его в последнюю очередь, многие авторы так и делают.\nA: Как это в последнюю? Без вступления я даже не знаю, о чём писать дальше.\nB: Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд.\nA: Тезис есть: я считаю, что в школе должен быть урок финансовой грамотности.\nB: Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли.\nA: Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус.\nB: Вот тебе и готовый зачин, ничего придумывать больше не нужно.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А ты напиши его в последнюю очередь, многие авторы так и делают.",
+       "Я уже час сижу над первым предложением и ничего не могу придумать.",
+       "Вот тебе и готовый зачин, ничего придумывать больше не нужно.",
+       "Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли."
+      ],
+      "a": "Я уже час сижу над первым предложением и ничего не могу придумать.",
+      "why": "[[Я уже час сижу над первым предложением и ничего не могу придумать.]]",
+      "say": "Я уже час сижу над первым предложением и ничего не могу придумать."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А ты напиши его в последнюю очередь, многие авторы так и делают.",
+       "Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд.",
+       "Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли.",
+       "Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус."
+      ],
+      "a": "А ты напиши его в последнюю очередь, многие авторы так и делают.",
+      "why": "[[А ты напиши его в последнюю очередь, многие авторы так и делают.]]",
+      "say": "А ты напиши его в последнюю очередь, многие авторы так и делают."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд.",
+       "Как это в последнюю? Без вступления я даже не знаю, о чём писать дальше.",
+       "Я уже час сижу над первым предложением и ничего не могу придумать.",
+       "Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли."
+      ],
+      "a": "Как это в последнюю? Без вступления я даже не знаю, о чём писать дальше.",
+      "why": "[[Как это в последнюю? Без вступления я даже не знаю, о чём писать дальше.]]",
+      "say": "Как это в последнюю? Без вступления я даже не знаю, о чём писать дальше."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус.",
+       "Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд.",
+       "Я уже час сижу над первым предложением и ничего не могу придумать.",
+       "Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли."
+      ],
+      "a": "Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд.",
+      "why": "[[Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд.]]",
+      "say": "Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд.",
+       "Тезис есть: я считаю, что в школе должен быть урок финансовой грамотности.",
+       "Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус.",
+       "А ты напиши его в последнюю очередь, многие авторы так и делают."
+      ],
+      "a": "Тезис есть: я считаю, что в школе должен быть урок финансовой грамотности.",
+      "why": "[[Тезис есть: я считаю, что в школе должен быть урок финансовой грамотности.]]",
+      "say": "Тезис есть: я считаю, что в школе должен быть урок финансовой грамотности."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли.",
+       "Как это в последнюю? Без вступления я даже не знаю, о чём писать дальше.",
+       "Тезис есть: я считаю, что в школе должен быть урок финансовой грамотности.",
+       "Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус."
+      ],
+      "a": "Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли.",
+      "why": "[[Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли.]]",
+      "say": "Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Прекрасно, тогда вспомни какой-нибудь случай, который привёл тебя к этой мысли.",
+       "Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд.",
+       "Тезис есть: я считаю, что в школе должен быть урок финансовой грамотности.",
+       "Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус."
+      ],
+      "a": "Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус.",
+      "why": "[[Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус.]]",
+      "say": "Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот тебе и готовый зачин, ничего придумывать больше не нужно.",
+       "Тезис есть: я считаю, что в школе должен быть урок финансовой грамотности.",
+       "Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус.",
+       "Сформулируй для себя только тезис, этого достаточно, чтобы двигаться вперёд."
+      ],
+      "a": "Вот тебе и готовый зачин, ничего придумывать больше не нужно.",
+      "why": "[[Вот тебе и готовый зачин, ничего придумывать больше не нужно.]]",
+      "say": "Вот тебе и готовый зачин, ничего придумывать больше не нужно."
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi gapni qachon yozish tavsiya qilindi?",
+      "opts": [
+       "asosiy qismdan oldin",
+       "eng oxirida",
+       "xulosadan oldin",
+       "eng avval"
+      ],
+      "a": "eng oxirida",
+      "why": "[[Напиши его в последнюю очередь.]]",
+      "say": "А ты напиши его в последнюю очередь, многие авторы так и делают."
+     },
+     {
+      "t": "mcq",
+      "q": "So‘zlovchi nimani taklif qiladi?",
+      "opts": [
+       "maktabda moliyaviy savodxonlik darsini",
+       "maktabda ko‘proq sport darsini",
+       "uy vazifasini kamaytirishni",
+       "maktab avtobusini"
+      ],
+      "a": "maktabda moliyaviy savodxonlik darsini",
+      "why": "[[урок финансовой грамотности]]",
+      "say": "Тезис есть: я считаю, что в школе должен быть урок финансовой грамотности."
+     },
+     {
+      "t": "mcq",
+      "q": "Amakivachchasi birinchi maoshini necha kunda sarflagan?",
+      "opts": [
+       "uch kunda",
+       "bir oyda",
+       "bir kunda",
+       "bir haftada"
+      ],
+      "a": "uch kunda",
+      "why": "[[за три дня]]",
+      "say": "Мой двоюродный брат потратил первую зарплату за три дня, а потом занимал на автобус."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "«Nega odam eski buyumlarni saqlaydi?» yoki o‘zingiz tanlagan mavzuda insho kirishining ikki xil variantini yozing (biri voqeadan, biri savoldan boshlansin), oxirida qaysi biri yaxshiroqligini tushuntiring. Речь идёт о, вопрос встаёт перед, заключается в том, что iboralaridan foydalaning.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Первый вариант. Когда мы переезжали, папа без сожаления отдал соседям шкаф, диван и почти новый телевизор. Но старую кружку без ручки он завернул в полотенце и вёз на коленях через весь город. Речь идёт не о посуде, а о памяти, которую мы доверяем вещам. Я думаю, что человек хранит старое не из жадности, а из желания не потерять самого себя. Второй вариант. Почему выбросить дорогую, но чужую вещь легче, чем дешёвую, но свою? Этот вопрос встаёт перед каждым, кто хоть раз собирал коробки. Трудность заключается в том, что у вещей есть не только цена, но и прошлое. На мой взгляд, именно за прошлое мы и держимся. Мне больше нравится первый вариант. В нём есть живая картина, и читатель сам подходит к тезису. Во втором варианте вопрос хороший, но слишком общий. Зато он короче и сразу называет проблему.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 345,
+  "title": "Insho: tezis va nuqtayi nazar",
+  "focus": "O‘z fikringizni aniq tezis qilib aytasiz va ishonch darajasini to‘g‘ri tanlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Insho: tezis va nuqtayi nazar",
+    "min": 12,
+    "explain": "Tezis — inshoning yuragi: bitta gap, bitta fikr, unga qarshi chiqsa bo‘ladi. [[Чтение полезно]] — tezis emas, hamma rozi. [[Скучную книгу лучше не дочитывать]] — tezis.\n\n**Fikr bildirish qoliplari:**\n**придерживаться** + rod.: [[Я придерживаюсь другого мнения.]] — Men boshqacha fikrdaman.\n**убеждён, уверен в** + predl.: [[Я убеждён в своей правоте.]] — Haqligimga ishonchim komil.\n**убеждён, уверен (в том), что**: [[Она уверена, что это ошибка.]] — U bu xato ekaniga ishonadi.\n**согласен с** + tvor.: [[Я согласна с автором.]] — Muallifga qo‘shilaman (ayol).\n**считать** + vin. + tvor.: [[Я считаю спор полезным.]] — Bahsni foydali deb bilaman.\n**являться** + tvor.: [[Сомнение является началом мысли.]] — Shubha fikrning boshlanishidir.\n**с точки зрения** + rod.: [[С точки зрения читателя, это скучно.]] — O‘quvchi nuqtayi nazaridan bu zerikarli.\n\n**Ishonch darajasi** (kuchlidan kuchsizga):\n[[Несомненно, он прав.]] — Shubhasiz, u haq.\n[[Скорее всего, он прав.]] — Katta ehtimol bilan haq.\n[[Пожалуй, он прав.]] — Haq bo‘lsa kerak.\n[[Едва ли он прав.]] — Haq bo‘lishi dargumon (**вряд ли** — shu ma’noda). Kirish so‘z vergul bilan ajratiladi, **вряд ли, едва ли** esa ajratilmaydi.\n\n**не столько …, сколько …** — «…dan ko‘ra ko‘proq»: [[Это не столько правило, сколько привычка.]] — Bu qoidadan ko‘ra ko‘proq odat.\n\n⚠️ **по-моему** (chiziqcha bilan, «menimcha») va **по моему мнению** (chiziqchasiz, «mening fikrimcha») ni aralashtirmang. «Я считаю, что, по моему мнению…» — bir fikr ikki marta aytilgan, xato. O‘zbekcha «siz**ga** qo‘shilaman» — jo‘nalish, ruscha esa: [[Я согласен с вами.]]",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я придерживаюсь ___ мнения.]]",
+      "opts": [
+       "другое",
+       "другого",
+       "другому",
+       "другим"
+      ],
+      "a": "другого",
+      "why": "**придерживаться** + roditelniy.",
+      "sayA": "Я придерживаюсь другого мнения."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мадина полностью ___ с автором.]]",
+      "opts": [
+       "согласно",
+       "согласны",
+       "согласен",
+       "согласна"
+      ],
+      "a": "согласна",
+      "why": "Ayol kishi — [[согласна]]; **с** + tvoritelniy.",
+      "sayA": "Мадина полностью согласна с автором."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Многие считают тишину ___.]]",
+      "opts": [
+       "роскошью",
+       "роскошь",
+       "роскоши",
+       "роскошна"
+      ],
+      "a": "роскошью",
+      "why": "**считать** + vinitelniy + tvoritelniy: [[считать тишину роскошью]].",
+      "sayA": "Многие считают тишину роскошью."
+     },
+     {
+      "t": "mcq",
+      "q": "«Buni bajarish dargumon»:",
+      "opts": [
+       "Вряд ли это удастся сделать.",
+       "Несомненно, это удастся сделать.",
+       "Пожалуй, это удастся сделать.",
+       "Конечно, это удастся сделать."
+      ],
+      "a": "Вряд ли это удастся сделать.",
+      "why": "**вряд ли** — dargumon, amalga oshmasa kerak."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это не столько труд, ___ удовольствие.]]",
+      "opts": [
+       "сколько",
+       "несколько",
+       "насколько",
+       "столько"
+      ],
+      "a": "сколько",
+      "why": "**не столько …, сколько …**",
+      "sayA": "Это не столько труд, сколько удовольствие."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda ortiqcha takror bor?",
+      "opts": [
+       "По-моему, школа важна.",
+       "Я считаю, что, по моему мнению, школа важна.",
+       "По моему мнению, школа важна.",
+       "Я считаю, что школа важна."
+      ],
+      "a": "Я считаю, что, по моему мнению, школа важна.",
+      "why": "[[я считаю]] va [[по моему мнению]] — bir ma’no, bittasi yetarli.",
+      "sayA": "я считаю"
+     },
+     {
+      "t": "gap",
+      "q": "«Menimcha, bu xato» (bitta so‘z, chiziqcha bilan): [[___, это ошибка.]]",
+      "a": "по-моему",
+      "why": "[[По-моему, это ошибка.]]",
+      "sayA": "по-моему, это ошибка."
+     },
+     {
+      "t": "gap",
+      "q": "[[С точки ___ врача, это опасно.]] (nuqtayi nazaridan)",
+      "a": "зрения",
+      "why": "**с точки зрения** + roditelniy.",
+      "sayA": "С точки зрения врача, это опасно."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "отстаивать позицию",
+      "pos": "",
+      "uz": "o‘z pozitsiyasini himoya qilmoq",
+      "ex": "Он спокойно отстаивает свою позицию. — U o‘z pozitsiyasini xotirjam himoya qiladi",
+      "pic": "🛡️"
+     },
+     {
+      "w": "придерживаться мнения",
+      "pos": "",
+      "uz": "fikrda bo‘lmoq, fikrga amal qilmoq",
+      "ex": "Мы придерживаемся одинакового мнения. — Biz bir xil fikrdamiz",
+      "pic": "💭"
+     },
+     {
+      "w": "бездоказательный",
+      "pos": "",
+      "uz": "isbotsiz",
+      "ex": "Это бездоказательное утверждение. — Bu isbotsiz da’vo",
+      "pic": "🗯️"
+     },
+     {
+      "w": "неоспоримый",
+      "pos": "",
+      "uz": "bahssiz, inkor etib bo‘lmaydigan",
+      "ex": "Польза движения — неоспоримый факт. — Harakatning foydasi — bahssiz fakt",
+      "pic": "💎"
+     },
+     {
+      "w": "двоякий",
+      "pos": "",
+      "uz": "ikki xil, ikkiyoqlama",
+      "ex": "Книга оставила двоякое впечатление. — Kitob ikki xil taassurot qoldirdi",
+      "pic": "⚖️"
+     },
+     {
+      "w": "категоричность",
+      "pos": "",
+      "uz": "qat’iylik, murosasizlik",
+      "ex": "Мне не нравится её категоричность. — Menga uning murosasizligi yoqmaydi",
+      "pic": "⛔"
+     },
+     {
+      "w": "оттенок смысла",
+      "pos": "",
+      "uz": "ma’no nozikligi",
+      "ex": "Важен каждый оттенок смысла. — Ma’noning har bir nozikligi muhim",
+      "pic": "🎨"
+     },
+     {
+      "w": "расплывчатый",
+      "pos": "",
+      "uz": "noaniq, mavhum",
+      "ex": "Тезис слишком расплывчатый. — Tezis juda noaniq",
+      "pic": "🌫️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«ma’no nozikligi» ruschada qaysi?",
+      "opts": [
+       "эфир",
+       "оттенок смысла",
+       "словарь",
+       "раствор"
+      ],
+      "a": "оттенок смысла",
+      "why": "[[Важен каждый оттенок смысла.]] — Ma’noning har bir nozikligi muhim.",
+      "sayA": "оттенок смысла"
+     },
+     {
+      "t": "mcq",
+      "q": "«fikrda bo‘lmoq, fikrga amal qilmoq» ruschada qaysi?",
+      "opts": [
+       "придерживаться мнения",
+       "качели",
+       "слушать",
+       "далеко"
+      ],
+      "a": "придерживаться мнения",
+      "why": "[[Мы придерживаемся одинакового мнения.]] — Biz bir xil fikrdamiz.",
+      "sayA": "придерживаться мнения"
+     },
+     {
+      "t": "mcq",
+      "q": "«bahssiz, inkor etib bo‘lmaydigan» ruschada qaysi?",
+      "opts": [
+       "целеустремлённый",
+       "старт",
+       "неоспоримый",
+       "вдруг"
+      ],
+      "a": "неоспоримый",
+      "why": "[[Польза движения — неоспоримый факт.]] — Harakatning foydasi — bahssiz fakt.",
+      "sayA": "неоспоримый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[оттенок смысла]] — ma’nosi?",
+      "opts": [
+       "juft",
+       "hakamlar hay’ati",
+       "narx",
+       "ma’no nozikligi"
+      ],
+      "a": "ma’no nozikligi",
+      "why": "[[Важен каждый оттенок смысла.]] — Ma’noning har bir nozikligi muhim.",
+      "say": "оттенок смысла"
+     },
+     {
+      "t": "mcq",
+      "q": "[[придерживаться мнения]] — ma’nosi?",
+      "opts": [
+       "tushuncha",
+       "fikrda bo‘lmoq, fikrga amal qilmoq",
+       "olmoq (xat, baho)",
+       "sirpanchiq, tepalik"
+      ],
+      "a": "fikrda bo‘lmoq, fikrga amal qilmoq",
+      "why": "[[Мы придерживаемся одинакового мнения.]] — Biz bir xil fikrdamiz.",
+      "say": "придерживаться мнения"
+     },
+     {
+      "t": "mcq",
+      "q": "[[бездоказательный]] — ma’nosi?",
+      "opts": [
+       "poyezd kuzatuvchisi",
+       "shlem, dubulg‘a",
+       "hamshira",
+       "isbotsiz"
+      ],
+      "a": "isbotsiz",
+      "why": "[[Это бездоказательное утверждение.]] — Bu isbotsiz da’vo.",
+      "say": "бездоказательный"
+     },
+     {
+      "t": "mcq",
+      "q": "«noaniq, mavhum» ruschada qaysi?",
+      "opts": [
+       "есть",
+       "шкаф",
+       "расплывчатый",
+       "репетиция"
+      ],
+      "a": "расплывчатый",
+      "why": "[[Тезис слишком расплывчатый.]] — Tezis juda noaniq.",
+      "sayA": "расплывчатый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[расплывчатый]] — ma’nosi?",
+      "opts": [
+       "marra, finish",
+       "yo‘riqnoma",
+       "notarius",
+       "noaniq, mavhum"
+      ],
+      "a": "noaniq, mavhum",
+      "why": "[[Тезис слишком расплывчатый.]] — Tezis juda noaniq.",
+      "say": "расплывчатый"
+     },
+     {
+      "t": "mcq",
+      "q": "«isbotsiz» ruschada qaysi?",
+      "opts": [
+       "невежда",
+       "прогуливать",
+       "бездоказательный",
+       "воспитывать"
+      ],
+      "a": "бездоказательный",
+      "why": "[[Это бездоказательное утверждение.]] — Bu isbotsiz da’vo.",
+      "sayA": "бездоказательный"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘z pozitsiyasini himoya qilmoq» ruschada qaysi?",
+      "opts": [
+       "рама",
+       "отстаивать позицию",
+       "рис",
+       "учитель"
+      ],
+      "a": "отстаивать позицию",
+      "why": "[[Он спокойно отстаивает свою позицию.]] — U o‘z pozitsiyasini xotirjam himoya qiladi.",
+      "sayA": "отстаивать позицию"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "isbotsiz",
+       "juda oz, yo‘q hisobi",
+       "nota",
+       "jazirama, issiq"
+      ],
+      "a": "isbotsiz",
+      "why": "[[бездоказательный]] — isbotsiz.",
+      "say": "бездоказательный"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "uy egasi",
+       "tegishli, talabga mos",
+       "bahssiz, inkor etib bo‘lmaydigan",
+       "tabletka"
+      ],
+      "a": "bahssiz, inkor etib bo‘lmaydigan",
+      "why": "[[неоспоримый]] — bahssiz, inkor etib bo‘lmaydigan.",
+      "say": "неоспоримый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[неоспоримый]] — ma’nosi?",
+      "opts": [
+       "qishloq",
+       "kirish (imtihoni)",
+       "huquqbuzarlik",
+       "bahssiz, inkor etib bo‘lmaydigan"
+      ],
+      "a": "bahssiz, inkor etib bo‘lmaydigan",
+      "why": "[[Польза движения — неоспоримый факт.]] — Harakatning foydasi — bahssiz fakt.",
+      "say": "неоспоримый"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qat’iylik, murosasizlik",
+       "(asarda) yechim, voqea oxiri",
+       "vitamin",
+       "shu yerda"
+      ],
+      "a": "qat’iylik, murosasizlik",
+      "why": "[[категоричность]] — qat’iylik, murosasizlik.",
+      "say": "категоричность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[двоякий]] — ma’nosi?",
+      "opts": [
+       "transport almashtirish",
+       "ikki xil, ikkiyoqlama",
+       "hushyor bo‘lmoq",
+       "uy boshqaruvchisi"
+      ],
+      "a": "ikki xil, ikkiyoqlama",
+      "why": "[[Книга оставила двоякое впечатление.]] — Kitob ikki xil taassurot qoldirdi.",
+      "say": "двоякий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отстаивать позицию]] — ma’nosi?",
+      "opts": [
+       "o‘z pozitsiyasini himoya qilmoq",
+       "qobiliyat",
+       "fikr, sharh (tovar haqida)",
+       "menyu"
+      ],
+      "a": "o‘z pozitsiyasini himoya qilmoq",
+      "why": "[[Он спокойно отстаивает свою позицию.]] — U o‘z pozitsiyasini xotirjam himoya qiladi.",
+      "say": "отстаивать позицию"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qoshiq",
+       "eplamoq",
+       "to‘tiqush",
+       "ikki xil, ikkiyoqlama"
+      ],
+      "a": "ikki xil, ikkiyoqlama",
+      "why": "[[двоякий]] — ikki xil, ikkiyoqlama.",
+      "say": "двоякий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[категоричность]] — ma’nosi?",
+      "opts": [
+       "qat’iylik, murosasizlik",
+       "muammo",
+       "uzaytirmoq (muddatni)",
+       "yolvormoq"
+      ],
+      "a": "qat’iylik, murosasizlik",
+      "why": "[[Мне не нравится её категоричность.]] — Menga uning murosasizligi yoqmaydi.",
+      "say": "категоричность"
+     },
+     {
+      "t": "mcq",
+      "q": "«ikki xil, ikkiyoqlama» ruschada qaysi?",
+      "opts": [
+       "дружить",
+       "аэропорт",
+       "эпидемия",
+       "двоякий"
+      ],
+      "a": "двоякий",
+      "why": "[[Книга оставила двоякое впечатление.]] — Kitob ikki xil taassurot qoldirdi.",
+      "sayA": "двоякий"
+     },
+     {
+      "t": "mcq",
+      "q": "«qat’iylik, murosasizlik» ruschada qaysi?",
+      "opts": [
+       "исправлять",
+       "сообщать",
+       "категоричность",
+       "вникать"
+      ],
+      "a": "категоричность",
+      "why": "[[Мне не нравится её категоричность.]] — Menga uning murosasizligi yoqmaydi.",
+      "sayA": "категоричность"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Нужно ли дочитывать скучные книги?\nУ моего деда было твёрдое правило: начал книгу — дочитай до последней страницы. Он считал брошенную книгу нарушенным обещанием. Много лет я придерживался того же мнения и честно дочитывал романы, от которых хотелось спать. Сегодня я убеждён в обратном: скучную книгу можно и нужно закрывать.\nНачну с простой арифметики. Если читать по тридцать книг в год, за полвека наберётся полторы тысячи. Кажется, что это много, но в нашей районной библиотеке книг сорок тысяч. С точки зрения времени каждая лишняя страница отнимает у нас другую, может быть, самую важную.\nОднако дело не столько в количестве, сколько в честности. Человек, который заставляет себя читать, постепенно начинает видеть в чтении наказание. Вряд ли он передаст любовь к книгам своим детям. Скорее всего, они запомнят только его усталое лицо.\nВпрочем, категоричность здесь опасна. «Скучно» и «трудно» — слова с разными оттенками смысла. Трудная книга похожа на гору: сначала тяжело, зато потом открывается вид. Скучная книга похожа на бесконечный коридор без окон. Пожалуй, стоит дать любой книге пятьдесят страниц, прежде чем решать, гора перед тобой или коридор. Иногда нужно дать ей и несколько лет: роман, который я не понял в шестнадцать, в тридцать стал моим любимым.\nИтак, я не согласен с дедом, хотя и благодарен ему. Он научил меня уважать книгу, а жизнь научила уважать читателя. Закрыть книгу — не значит предать её. Несомненно, она ещё дождётся своего человека, и, возможно, этим человеком снова окажусь я.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Bobosi tashlab ketilgan kitobni nima deb bilgan?",
+      "opts": [
+       "yo‘qotilgan pul",
+       "katta xato emas",
+       "oddiy odat",
+       "buzilgan va’da"
+      ],
+      "a": "buzilgan va’da",
+      "why": "[[Он считал брошенную книгу нарушенным обещанием.]]",
+      "sayA": "Он считал брошенную книгу нарушенным обещанием."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallifning tezisi qanday?",
+      "opts": [
+       "Har bir kitobni oxirigacha o‘qish kerak",
+       "Faqat qiyin kitoblarni o‘qish kerak",
+       "Kitob o‘qish vaqtni oladi",
+       "Zerikarli kitobni yopish mumkin va kerak"
+      ],
+      "a": "Zerikarli kitobni yopish mumkin va kerak",
+      "why": "[[Скучную книгу можно и нужно закрывать.]]",
+      "sayA": "Скучную книгу можно и нужно закрывать."
+     },
+     {
+      "t": "mcq",
+      "q": "«Yo‘lak» va «tog‘» nimaning timsoli?",
+      "opts": [
+       "eski va yangi kitobning",
+       "zerikarli va qiyin kitobning",
+       "bolalik va qarilikning",
+       "uzun va qisqa kitobning"
+      ],
+      "a": "zerikarli va qiyin kitobning",
+      "why": "[[Трудная книга похожа на гору.]]",
+      "sayA": "Трудная книга похожа на гору."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallif kitobga hukm chiqarishdan oldin nima taklif qiladi?",
+      "opts": [
+       "ellik yil kutishni",
+       "do‘stdan so‘rashni",
+       "ellik bet o‘qib ko‘rishni",
+       "oxirgi betni o‘qishni"
+      ],
+      "a": "ellik bet o‘qib ko‘rishni",
+      "why": "[[Стоит дать любой книге пятьдесят страниц.]]",
+      "sayA": "Стоит дать любой книге пятьдесят страниц."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Что такое тезис",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Вы написали на полях, что мой тезис расплывчатый, а что это значит?\nB: Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить.\nA: Разве плохо, когда с тобой все согласны?\nB: Плохо, потому что тогда нечего доказывать и эссе заканчивается на первой строке.\nA: А если так: школьный спорт должен быть без оценок?\nB: Вот это уже позиция, её придётся отстаивать, и у неё найдутся противники.\nA: Например, мой тренер, он придерживается совсем другого мнения.\nB: Отлично, представьте, что вы пишете это эссе именно для него.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вы написали на полях, что мой тезис расплывчатый, а что это значит?",
+       "Например, мой тренер, он придерживается совсем другого мнения.",
+       "Разве плохо, когда с тобой все согласны?",
+       "А если так: школьный спорт должен быть без оценок?"
+      ],
+      "a": "Вы написали на полях, что мой тезис расплывчатый, а что это значит?",
+      "why": "[[Вы написали на полях, что мой тезис расплывчатый, а что это значит?]]",
+      "say": "Вы написали на полях, что мой тезис расплывчатый, а что это значит?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить.",
+       "Например, мой тренер, он придерживается совсем другого мнения.",
+       "А если так: школьный спорт должен быть без оценок?",
+       "Разве плохо, когда с тобой все согласны?"
+      ],
+      "a": "Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить.",
+      "why": "[[Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить.]]",
+      "say": "Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить.",
+       "Разве плохо, когда с тобой все согласны?",
+       "Например, мой тренер, он придерживается совсем другого мнения.",
+       "Отлично, представьте, что вы пишете это эссе именно для него."
+      ],
+      "a": "Разве плохо, когда с тобой все согласны?",
+      "why": "[[Разве плохо, когда с тобой все согласны?]]",
+      "say": "Разве плохо, когда с тобой все согласны?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вы написали на полях, что мой тезис расплывчатый, а что это значит?",
+       "Плохо, потому что тогда нечего доказывать и эссе заканчивается на первой строке.",
+       "Отлично, представьте, что вы пишете это эссе именно для него.",
+       "Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить."
+      ],
+      "a": "Плохо, потому что тогда нечего доказывать и эссе заканчивается на первой строке.",
+      "why": "[[Плохо, потому что тогда нечего доказывать и эссе заканчивается на первой строке.]]",
+      "say": "Плохо, потому что тогда нечего доказывать и эссе заканчивается на первой строке."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А если так: школьный спорт должен быть без оценок?",
+       "Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить.",
+       "Вот это уже позиция, её придётся отстаивать, и у неё найдутся противники.",
+       "Вы написали на полях, что мой тезис расплывчатый, а что это значит?"
+      ],
+      "a": "А если так: школьный спорт должен быть без оценок?",
+      "why": "[[А если так: школьный спорт должен быть без оценок?]]",
+      "say": "А если так: школьный спорт должен быть без оценок?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А если так: школьный спорт должен быть без оценок?",
+       "Вы написали на полях, что мой тезис расплывчатый, а что это значит?",
+       "Например, мой тренер, он придерживается совсем другого мнения.",
+       "Вот это уже позиция, её придётся отстаивать, и у неё найдутся противники."
+      ],
+      "a": "Вот это уже позиция, её придётся отстаивать, и у неё найдутся противники.",
+      "why": "[[Вот это уже позиция, её придётся отстаивать, и у неё найдутся противники.]]",
+      "say": "Вот это уже позиция, её придётся отстаивать, и у неё найдутся противники."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вы написали на полях, что мой тезис расплывчатый, а что это значит?",
+       "Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить.",
+       "Разве плохо, когда с тобой все согласны?",
+       "Например, мой тренер, он придерживается совсем другого мнения."
+      ],
+      "a": "Например, мой тренер, он придерживается совсем другого мнения.",
+      "why": "[[Например, мой тренер, он придерживается совсем другого мнения.]]",
+      "say": "Например, мой тренер, он придерживается совсем другого мнения."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Отлично, представьте, что вы пишете это эссе именно для него.",
+       "Плохо, потому что тогда нечего доказывать и эссе заканчивается на первой строке.",
+       "Разве плохо, когда с тобой все согласны?",
+       "Вот это уже позиция, её придётся отстаивать, и у неё найдутся противники."
+      ],
+      "a": "Отлично, представьте, что вы пишете это эссе именно для него.",
+      "why": "[[Отлично, представьте, что вы пишете это эссе именно для него.]]",
+      "say": "Отлично, представьте, что вы пишете это эссе именно для него."
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi tezisning kamchiligi nimada?",
+      "opts": [
+       "unda grammatik xato bor",
+       "unga hech kim qarshi chiqmaydi",
+       "u juda uzun",
+       "u sportga aloqador emas"
+      ],
+      "a": "unga hech kim qarshi chiqmaydi",
+      "why": "[[С этим никто не станет спорить.]]",
+      "say": "Вы пишете: спорт играет большую роль в жизни, но с этим никто не станет спорить."
+     },
+     {
+      "t": "mcq",
+      "q": "Yangi tezis qanday?",
+      "opts": [
+       "Sportga ko‘proq baho qo‘yish kerak",
+       "Maktabda sport bo‘lmasligi kerak",
+       "Sport faqat maktabda bo‘lishi kerak",
+       "Maktab sporti bahosiz bo‘lishi kerak"
+      ],
+      "a": "Maktab sporti bahosiz bo‘lishi kerak",
+      "why": "[[Школьный спорт должен быть без оценок.]]",
+      "say": "А если так: школьный спорт должен быть без оценок?"
+     },
+     {
+      "t": "mcq",
+      "q": "Inshoni kim uchun yozayotgandek tasavvur qilish kerak?",
+      "opts": [
+       "ota-onasi uchun",
+       "hakam uchun",
+       "do‘sti uchun",
+       "murabbiy uchun"
+      ],
+      "a": "murabbiy uchun",
+      "why": "[[Представьте, что вы пишете это эссе именно для него.]]",
+      "say": "Например, мой тренер, он придерживается совсем другого мнения. Отлично, представьте, что вы пишете это эссе именно для него."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "O‘zingiz uchun bahsli mavzu tanlang, tezisni ayting va uni bir necha qirradan tushuntiring. Придерживаться мнения, убеждён/убеждена, считать + tvoritelniy, вряд ли, не столько… сколько… dan foydalaning.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Нужно ли дарить дорогие подарки? Многие считают цену подарка знаком любви. Я придерживаюсь другого мнения и убеждена, что хороший подарок измеряется вниманием, а не деньгами. Прошлой весной брат подарил маме старую фотографию, которую нашёл у дальних родственников. На ней мама, ещё школьница, сидит на велосипеде и смеётся. Подарок ничего не стоил, но брат искал его целых два месяца. Мама поставила снимок на самое видное место. Вряд ли она так же обрадовалась бы дорогим часам. Конечно, я не хочу быть категоричной. Иногда человеку действительно нужна дорогая вещь, и тогда глупо дарить ему открытку. Однако подарок — это не столько предмет, сколько сообщение. С точки зрения того, кто его получает, важно прочитать в нём простые слова: я тебя помню и знаю. Если этих слов нет, никакая цена их не заменит. Пожалуй, поэтому самые любимые вещи в нашем доме — самые дешёвые.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 346,
+  "title": "Insho: dalil va misol",
+  "focus": "Tezisni dalil, misol va izoh bilan ishonchli isbotlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Insho: dalil va misol",
+    "min": 12,
+    "explain": "**Dalil xatboshisi — to‘rt qavat:** fikr → dalil → misol → izoh («bu nimani isbotlaydi?»). Izohsiz misol — shunchaki hikoya.\n\n**Dalil keltirish:**\n**приводить / привести** + vin.: [[Приведу один пример.]] — Bir misol keltiraman.\n**ссылаться / сослаться на** + vin.: [[Автор ссылается на опыт врачей.]] — Muallif shifokorlar tajribasiga tayanadi (havola qiladi).\n**опираться / опереться на** + vin.: [[Мы опираемся на факты.]] — Biz faktlarga tayanamiz.\n**свидетельствовать о** + predl.: [[Это свидетельствует о доверии.]] — Bu ishonchdan dalolat beradi.\n**подтверждать / подтвердить** + vin.: [[Опыт подтверждает эту мысль.]] — Tajriba bu fikrni tasdiqlaydi.\n**довод в пользу** + rod. / **против** + rod.: [[Это довод в пользу прогулок.]] — Bu sayr foydasiga dalil.\n**доказывать / доказать** + dat. + vin.: [[Он доказал нам свою правоту.]] — U bizga haqligini isbotladi.\n\n**Misolga o‘tish:** [[Например, мой сосед встаёт в пять утра.]] · [[Так, в нашем классе никто не опаздывает.]] (**так** — «masalan», vergul bilan) · [[Достаточно вспомнить наше детство.]] — Bolaligimizni eslash kifoya.\n\n**Izohga o‘tish:** [[Этот случай показывает, что страх проходит.]] · [[Другими словами, нужна практика.]] · [[Именно поэтому ошибки полезны.]]\n\n**данные** (ma’lumotlar) faqat ko‘plikda: [[Данные показывают рост.]] — Ma’lumotlar o‘sishni ko‘rsatadi; [[по данным опроса]] — so‘rov ma’lumotiga ko‘ra.\n\n⚠️ «Misol **keltirmoq**» — [[привести пример]], «принести пример» xato. [[доказать]] — isbotlamoq, [[показать]] — ko‘rsatmoq, [[сказать]] — aytmoq: o‘zagi bir, ma’nosi boshqa. [[факт]] hali dalil emas: u tezisga bog‘langandagina dalilga aylanadi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Автор ссылается на ___ опыт.]]",
+      "opts": [
+       "собственный",
+       "собственного",
+       "собственном",
+       "собственному"
+      ],
+      "a": "собственный",
+      "why": "**ссылаться на** + vinitelniy (jonsiz muj.): [[на собственный опыт]].",
+      "sayA": "Автор ссылается на собственный опыт."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Эти цифры свидетельствуют о больших ___.]]",
+      "opts": [
+       "переменами",
+       "переменах",
+       "перемены",
+       "переменам"
+      ],
+      "a": "переменах",
+      "why": "**свидетельствовать о** + predlojniy ko‘plik.",
+      "sayA": "Эти цифры свидетельствуют о больших переменах."
+     },
+     {
+      "t": "mcq",
+      "q": "«Bir misol keltiraman»:",
+      "opts": [
+       "Принесу один пример.",
+       "Проведу один пример.",
+       "Приду один пример.",
+       "Приведу один пример."
+      ],
+      "a": "Приведу один пример.",
+      "why": "[[привести пример]] — misol keltirmoq.",
+      "sayA": "привести пример"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это серьёзный довод в ___ чтения.]]",
+      "opts": [
+       "польза",
+       "пользой",
+       "пользу",
+       "пользе"
+      ],
+      "a": "пользу",
+      "why": "**в пользу** + roditelniy.",
+      "sayA": "Это серьёзный довод в пользу чтения."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Данные ___, что дети стали больше гулять.]]",
+      "opts": [
+       "показывает",
+       "показывала",
+       "показывают",
+       "показывать"
+      ],
+      "a": "показывают",
+      "why": "[[данные]] — faqat ko‘plik.",
+      "sayA": "Данные показывают, что дети стали больше гулять."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap misolni izohlab, tezisga bog‘laydi?",
+      "opts": [
+       "Этот случай доказывает, что терпение сильнее таланта.",
+       "Дяде тогда было сорок лет.",
+       "Часы стояли на полке у окна.",
+       "Однажды мой дядя чинил часы."
+      ],
+      "a": "Этот случай доказывает, что терпение сильнее таланта.",
+      "why": "[[Этот случай доказывает]] — misoldan fikrga qaytish.",
+      "sayA": "Этот случай доказывает"
+     },
+     {
+      "t": "gap",
+      "q": "«Biz faktlarga tayanamiz» (опираться): [[Мы ___ на факты.]]",
+      "a": "опираемся",
+      "why": "**опираться на** + vinitelniy.",
+      "sayA": "Мы опираемся на факты."
+     },
+     {
+      "t": "gap",
+      "q": "[[По ___ опроса, люди спят мало.]] (ma’lumotlariga ko‘ra)",
+      "a": "данным",
+      "why": "**по** + datelniy: [[по данным]].",
+      "sayA": "По данным опроса, люди спят мало."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "веский довод",
+      "pos": "",
+      "uz": "salmoqli dalil",
+      "ex": "Нужен более веский довод. — Salmoqliroq dalil kerak",
+      "pic": "⚖️"
+     },
+     {
+      "w": "приводить пример",
+      "pos": "",
+      "uz": "misol keltirmoq",
+      "ex": "Учитель всегда приводит простой пример. — O‘qituvchi doim oddiy misol keltiradi",
+      "pic": "📌"
+     },
+     {
+      "w": "ссылаться на источник",
+      "pos": "",
+      "uz": "manbaga havola qilmoq",
+      "ex": "Надо ссылаться на источник. — Manbaga havola qilish kerak",
+      "pic": "🔗"
+     },
+     {
+      "w": "подкреплять",
+      "pos": "",
+      "uz": "mustahkamlamoq, quvvatlamoq",
+      "ex": "Слова надо подкреплять делом. — So‘zni ish bilan mustahkamlash kerak",
+      "pic": "🧱"
+     },
+     {
+      "w": "житейский опыт",
+      "pos": "",
+      "uz": "hayotiy tajriba",
+      "ex": "Ему помог житейский опыт. — Unga hayotiy tajribasi yordam berdi",
+      "pic": "🧓"
+     },
+     {
+      "w": "частный случай",
+      "pos": "",
+      "uz": "xususiy hol",
+      "ex": "Это лишь частный случай. — Bu faqat xususiy hol",
+      "pic": "🔍"
+     },
+     {
+      "w": "наглядность",
+      "pos": "",
+      "uz": "ko‘rgazmalilik, yaqqollik",
+      "ex": "Примеры нужны для наглядности. — Misollar yaqqollik uchun kerak",
+      "pic": "👁️"
+     },
+     {
+      "w": "исчерпывающий",
+      "pos": "",
+      "uz": "to‘liq, har tomonlama (javob)",
+      "ex": "Она дала исчерпывающий ответ. — U to‘liq javob berdi",
+      "pic": "📜"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[веский довод]] — ma’nosi?",
+      "opts": [
+       "paket, xalta",
+       "salmoqli dalil",
+       "valaqlashmoq",
+       "delegatsiya, vakillar guruhi"
+      ],
+      "a": "salmoqli dalil",
+      "why": "[[Нужен более веский довод.]] — Salmoqliroq dalil kerak.",
+      "say": "веский довод"
+     },
+     {
+      "t": "mcq",
+      "q": "«salmoqli dalil» ruschada qaysi?",
+      "opts": [
+       "искать",
+       "веский довод",
+       "мероприятие",
+       "город"
+      ],
+      "a": "веский довод",
+      "why": "[[Нужен более веский довод.]] — Salmoqliroq dalil kerak.",
+      "sayA": "веский довод"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ссылаться на источник]] — ma’nosi?",
+      "opts": [
+       "(piyoda) borib turmoq, yurmoq",
+       "ko‘ngilli",
+       "manbaga havola qilmoq",
+       "muhokama"
+      ],
+      "a": "manbaga havola qilmoq",
+      "why": "[[Надо ссылаться на источник.]] — Manbaga havola qilish kerak.",
+      "say": "ссылаться на источник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[частный случай]] — ma’nosi?",
+      "opts": [
+       "pillapoya, zina",
+       "xususiy hol",
+       "juma",
+       "duduqlanmoq"
+      ],
+      "a": "xususiy hol",
+      "why": "[[Это лишь частный случай.]] — Bu faqat xususiy hol.",
+      "say": "частный случай"
+     },
+     {
+      "t": "mcq",
+      "q": "«hayotiy tajriba» ruschada qaysi?",
+      "opts": [
+       "холодильник",
+       "житейский опыт",
+       "чехол",
+       "коллектив"
+      ],
+      "a": "житейский опыт",
+      "why": "[[Ему помог житейский опыт.]] — Unga hayotiy tajribasi yordam berdi.",
+      "sayA": "житейский опыт"
+     },
+     {
+      "t": "mcq",
+      "q": "«manbaga havola qilmoq» ruschada qaysi?",
+      "opts": [
+       "гастроли",
+       "варить",
+       "период",
+       "ссылаться на источник"
+      ],
+      "a": "ссылаться на источник",
+      "why": "[[Надо ссылаться на источник.]] — Manbaga havola qilish kerak.",
+      "sayA": "ссылаться на источник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "boylik, xazina",
+       "to‘liq, har tomonlama (javob)",
+       "yo‘l qo‘ymoq; ehtimol deb bilmoq",
+       "organizm"
+      ],
+      "a": "to‘liq, har tomonlama (javob)",
+      "why": "[[исчерпывающий]] — to‘liq, har tomonlama (javob).",
+      "say": "исчерпывающий"
+     },
+     {
+      "t": "mcq",
+      "q": "«mustahkamlamoq, quvvatlamoq» ruschada qaysi?",
+      "opts": [
+       "догадка",
+       "подкреплять",
+       "рано",
+       "опасно"
+      ],
+      "a": "подкреплять",
+      "why": "[[Слова надо подкреплять делом.]] — So‘zni ish bilan mustahkamlash kerak.",
+      "sayA": "подкреплять"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "janjal, urishish",
+       "salmoqli dalil",
+       "g‘oya, fikr",
+       "dugona"
+      ],
+      "a": "salmoqli dalil",
+      "why": "[[веский довод]] — salmoqli dalil.",
+      "say": "веский довод"
+     },
+     {
+      "t": "mcq",
+      "q": "[[житейский опыт]] — ma’nosi?",
+      "opts": [
+       "hasad, havas qilmoq",
+       "soniya",
+       "qorovul",
+       "hayotiy tajriba"
+      ],
+      "a": "hayotiy tajriba",
+      "why": "[[Ему помог житейский опыт.]] — Unga hayotiy tajribasi yordam berdi.",
+      "say": "житейский опыт"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "misol keltirmoq",
+       "vakil",
+       "oromgoh, lager",
+       "ustun, simyog‘och"
+      ],
+      "a": "misol keltirmoq",
+      "why": "[[приводить пример]] — misol keltirmoq.",
+      "say": "приводить пример"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘rgazmalilik, yaqqollik» ruschada qaysi?",
+      "opts": [
+       "начинать",
+       "наглядность",
+       "лепить",
+       "водолаз"
+      ],
+      "a": "наглядность",
+      "why": "[[Примеры нужны для наглядности.]] — Misollar yaqqollik uchun kerak.",
+      "sayA": "наглядность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приводить пример]] — ma’nosi?",
+      "opts": [
+       "daqiqa",
+       "diqqat, e’tibor",
+       "tugamoq",
+       "misol keltirmoq"
+      ],
+      "a": "misol keltirmoq",
+      "why": "[[Учитель всегда приводит простой пример.]] — O‘qituvchi doim oddiy misol keltiradi.",
+      "say": "приводить пример"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подкреплять]] — ma’nosi?",
+      "opts": [
+       "tanlamoq",
+       "yomon",
+       "oshxona (maktab, ishxona)",
+       "mustahkamlamoq, quvvatlamoq"
+      ],
+      "a": "mustahkamlamoq, quvvatlamoq",
+      "why": "[[Слова надо подкреплять делом.]] — So‘zni ish bilan mustahkamlash kerak.",
+      "say": "подкреплять"
+     },
+     {
+      "t": "mcq",
+      "q": "«to‘liq, har tomonlama (javob)» ruschada qaysi?",
+      "opts": [
+       "праздник",
+       "закрывать",
+       "исчерпывающий",
+       "пальто"
+      ],
+      "a": "исчерпывающий",
+      "why": "[[Она дала исчерпывающий ответ.]] — U to‘liq javob berdi.",
+      "sayA": "исчерпывающий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[наглядность]] — ma’nosi?",
+      "opts": [
+       "bosh",
+       "ko‘rgazmalilik, yaqqollik",
+       "gid",
+       "metro"
+      ],
+      "a": "ko‘rgazmalilik, yaqqollik",
+      "why": "[[Примеры нужны для наглядности.]] — Misollar yaqqollik uchun kerak.",
+      "say": "наглядность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[исчерпывающий]] — ma’nosi?",
+      "opts": [
+       "iltimos; arzimaydi",
+       "ishga joylashish",
+       "esnamoq",
+       "to‘liq, har tomonlama (javob)"
+      ],
+      "a": "to‘liq, har tomonlama (javob)",
+      "why": "[[Она дала исчерпывающий ответ.]] — U to‘liq javob berdi.",
+      "say": "исчерпывающий"
+     },
+     {
+      "t": "mcq",
+      "q": "«xususiy hol» ruschada qaysi?",
+      "opts": [
+       "правонарушение",
+       "поручать",
+       "шапочка",
+       "частный случай"
+      ],
+      "a": "частный случай",
+      "why": "[[Это лишь частный случай.]] — Bu faqat xususiy hol.",
+      "sayA": "частный случай"
+     },
+     {
+      "t": "mcq",
+      "q": "«misol keltirmoq» ruschada qaysi?",
+      "opts": [
+       "ссора",
+       "приводить пример",
+       "держать ухо востро",
+       "час"
+      ],
+      "a": "приводить пример",
+      "why": "[[Учитель всегда приводит простой пример.]] — O‘qituvchi doim oddiy misol keltiradi.",
+      "sayA": "приводить пример"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "zararli",
+       "piyoda",
+       "xususiy hol",
+       "ichidan olmoq, chiqarib olmoq"
+      ],
+      "a": "xususiy hol",
+      "why": "[[частный случай]] — xususiy hol.",
+      "say": "частный случай"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Чему нас учит ошибка\nПринято думать, что ошибка — это шаг назад. Я попробую доказать, что без неё невозможно сделать и шага вперёд.\nПрежде всего, ошибка показывает нам границу нашего знания. Пока всё получается, мы не видим, чего не умеем. Так, моя сестра два года прекрасно пекла один и тот же пирог и считала себя мастером. Но однажды в доме сломалась духовка, и пришлось готовить на сковороде. Пирог сгорел. Только тогда сестра задумалась, почему тесто поднимается, зачем нужна сода и что значит «слабый огонь». Этот случай показывает: удача учит повторять, а неудача учит понимать.\nКроме того, ошибка объединяет людей. Достаточно вспомнить любой первый рабочий день. Новичок, который всё знает, вызывает уважение, но редко вызывает симпатию. Зато человеку, признавшемуся: «Я перепутал кабинеты», сразу хочется помочь. Другими словами, чужая ошибка даёт нам возможность быть добрыми.\nНаконец, я сошлюсь на опыт моего соседа, часового мастера. В его мастерской стоит коробка с надписью «Учителя». В ней лежат детали, которые он испортил за тридцать лет. Каждому новому ученику он показывает сначала не готовые часы, а эту коробку. «Здесь всё, что я знаю», — говорит мастер. Никакие цифры не подкрепят мою мысль лучше, чем эта фраза.\nРазумеется, ошибка ошибке рознь. Врач или пилот не может позволить себе учиться на беде. Именно поэтому они так много тренируются там, где ошибка никому не вредит. И это ещё один довод в пользу моего тезиса: умные люди не избегают ошибок, а ищут для них безопасное место.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Muallifning opasi (yoki singlisi) pishirgan pirog nega kuydi?",
+      "opts": [
+       "Duxovka buzilib, tovada pishirdi",
+       "Uyda chiroq o‘chdi",
+       "Xamirga soda solmadi",
+       "Retseptni unutdi"
+      ],
+      "a": "Duxovka buzilib, tovada pishirdi",
+      "why": "[[Сломалась духовка, и пришлось готовить на сковороде.]]",
+      "sayA": "Сломалась духовка, и пришлось готовить на сковороде."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallif fikricha, muvaffaqiyat va omadsizlik nimani o‘rgatadi?",
+      "opts": [
+       "ikkalasi ham sabrni",
+       "hech qaysisi hech narsani",
+       "muvaffaqiyat tushunishni, omadsizlik takrorlashni",
+       "muvaffaqiyat takrorlashni, omadsizlik tushunishni"
+      ],
+      "a": "muvaffaqiyat takrorlashni, omadsizlik tushunishni",
+      "why": "[[Удача учит повторять, а неудача учит понимать.]]",
+      "sayA": "Удача учит повторять, а неудача учит понимать."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ustozlar» yozuvli qutida nima bor?",
+      "opts": [
+       "usta buzib qo‘ygan detallar",
+       "asbob-uskunalar",
+       "ustozlarning rasmlari",
+       "tayyor soatlar"
+      ],
+      "a": "usta buzib qo‘ygan detallar",
+      "why": "[[В ней лежат детали, которые он испортил.]]",
+      "sayA": "В ней лежат детали, которые он испортил."
+     },
+     {
+      "t": "mcq",
+      "q": "Shifokor va uchuvchi misoli tezisga qanday xizmat qiladi?",
+      "opts": [
+       "Aqlli odamlar xato uchun xavfsiz joy izlaydi",
+       "Mashq qilish foydasiz",
+       "Xato har doim zararli",
+       "Ba’zi odamlar xato qilmaydi"
+      ],
+      "a": "Aqlli odamlar xato uchun xavfsiz joy izlaydi",
+      "why": "[[Умные люди ищут для них безопасное место.]]",
+      "sayA": "Умные люди ищут для них безопасное место."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Проверка эссе",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Я прочитал твою работу, примеров много, а доказательств почти нет.\nB: Как же так, я привела целых пять случаев из жизни?\nA: Привела, но не объяснила, что именно они доказывают, и читатель сам должен догадаться.\nB: Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?\nA: Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом.\nB: А статистика нужна? Я нашла интересные данные в интернете.\nA: Нужна, только обязательно сошлись на первоисточник, а не на чужой пересказ.\nB: Тогда три истории я вычеркну, а про бабушкин сад оставлю.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привела, но не объяснила, что именно они доказывают, и читатель сам должен догадаться.",
+       "Нужна, только обязательно сошлись на первоисточник, а не на чужой пересказ.",
+       "Я прочитал твою работу, примеров много, а доказательств почти нет.",
+       "Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?"
+      ],
+      "a": "Я прочитал твою работу, примеров много, а доказательств почти нет.",
+      "why": "[[Я прочитал твою работу, примеров много, а доказательств почти нет.]]",
+      "say": "Я прочитал твою работу, примеров много, а доказательств почти нет."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Как же так, я привела целых пять случаев из жизни?",
+       "Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом.",
+       "Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?",
+       "Я прочитал твою работу, примеров много, а доказательств почти нет."
+      ],
+      "a": "Как же так, я привела целых пять случаев из жизни?",
+      "why": "[[Как же так, я привела целых пять случаев из жизни?]]",
+      "say": "Как же так, я привела целых пять случаев из жизни?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Как же так, я привела целых пять случаев из жизни?",
+       "Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом.",
+       "Я прочитал твою работу, примеров много, а доказательств почти нет.",
+       "Привела, но не объяснила, что именно они доказывают, и читатель сам должен догадаться."
+      ],
+      "a": "Привела, но не объяснила, что именно они доказывают, и читатель сам должен догадаться.",
+      "why": "[[Привела, но не объяснила, что именно они доказывают, и читатель сам должен догадаться.]]",
+      "say": "Привела, но не объяснила, что именно они доказывают, и читатель сам должен догадаться."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я прочитал твою работу, примеров много, а доказательств почти нет.",
+       "А статистика нужна? Я нашла интересные данные в интернете.",
+       "Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом.",
+       "Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?"
+      ],
+      "a": "Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?",
+      "why": "[[Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?]]",
+      "say": "Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я прочитал твою работу, примеров много, а доказательств почти нет.",
+       "Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом.",
+       "Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?",
+       "А статистика нужна? Я нашла интересные данные в интернете."
+      ],
+      "a": "Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом.",
+      "why": "[[Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом.]]",
+      "say": "Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А статистика нужна? Я нашла интересные данные в интернете.",
+       "Привела, но не объяснила, что именно они доказывают, и читатель сам должен догадаться.",
+       "Как же так, я привела целых пять случаев из жизни?",
+       "Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом."
+      ],
+      "a": "А статистика нужна? Я нашла интересные данные в интернете.",
+      "why": "[[А статистика нужна? Я нашла интересные данные в интернете.]]",
+      "say": "А статистика нужна? Я нашла интересные данные в интернете."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?",
+       "Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом.",
+       "Тогда три истории я вычеркну, а про бабушкин сад оставлю.",
+       "Нужна, только обязательно сошлись на первоисточник, а не на чужой пересказ."
+      ],
+      "a": "Нужна, только обязательно сошлись на первоисточник, а не на чужой пересказ.",
+      "why": "[[Нужна, только обязательно сошлись на первоисточник, а не на чужой пересказ.]]",
+      "say": "Нужна, только обязательно сошлись на первоисточник, а не на чужой пересказ."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо, а сколько примеров, по-твоему, достаточно для одного довода?",
+       "А статистика нужна? Я нашла интересные данные в интернете.",
+       "Тогда три истории я вычеркну, а про бабушкин сад оставлю.",
+       "Привела, но не объяснила, что именно они доказывают, и читатель сам должен догадаться."
+      ],
+      "a": "Тогда три истории я вычеркну, а про бабушкин сад оставлю.",
+      "why": "[[Тогда три истории я вычеркну, а про бабушкин сад оставлю.]]",
+      "say": "Тогда три истории я вычеркну, а про бабушкин сад оставлю."
+     },
+     {
+      "t": "mcq",
+      "q": "Ishning kamchiligi nimada?",
+      "opts": [
+       "misollar kam",
+       "misol ko‘p, isbot deyarli yo‘q",
+       "xatolar ko‘p",
+       "matn juda qisqa"
+      ],
+      "a": "misol ko‘p, isbot deyarli yo‘q",
+      "why": "[[Примеров много, а доказательств почти нет.]]",
+      "say": "Я прочитал твою работу, примеров много, а доказательств почти нет."
+     },
+     {
+      "t": "mcq",
+      "q": "Misoldan keyin nima bo‘lishi kerak?",
+      "opts": [
+       "xulosali kamida bitta gap",
+       "yana bitta misol",
+       "statistika",
+       "savol"
+      ],
+      "a": "xulosali kamida bitta gap",
+      "why": "[[хотя бы одна фраза с выводом]]",
+      "say": "Одного яркого хватит, если после него идёт хотя бы одна фраза с выводом."
+     },
+     {
+      "t": "mcq",
+      "q": "Nechta hikoya o‘chiriladi?",
+      "opts": [
+       "uchta",
+       "ikkita",
+       "beshta",
+       "bitta"
+      ],
+      "a": "uchta",
+      "why": "[[Три истории я вычеркну.]]",
+      "say": "Тогда три истории я вычеркну, а про бабушкин сад оставлю."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bitta tezisni ikki dalil bilan isbotlang. Har bir dalilda misol va izoh bo‘lsin. Приведу пример, свидетельствует о, довод в пользу, этот случай показывает, ссылаться на dan foydalaning.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Я считаю, что каждому подростку полезно летом работать хотя бы две недели. Первый довод в пользу такой работы прост: человек узнаёт цену деньгам. Приведу пример. Прошлым летом мой одноклассник помогал в пекарне и вставал в четыре утра. Раньше он легко покупал новые кроссовки, а после первой зарплаты три дня думал, стоит ли тратить её на обувь. Этот случай показывает, что заработанные деньги учат нас выбирать. Второй довод связан с уважением. Пока мы не попробовали чужой труд, он кажется нам лёгким. Здесь я сошлюсь на собственный опыт. Две недели я мыла столы в маленьком кафе и впервые заметила, сколько людей уходит, не сказав спасибо. Теперь я всегда благодарю официантов. Такая перемена свидетельствует о многом: работа изменила не мой кошелёк, а мой взгляд. Разумеется, лето нужно и для отдыха, но две недели из тринадцати никого не утомят. Зато они научат тому, чего не найдёшь ни в одном учебнике.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 347,
+  "title": "Insho: matn bog‘lanishi",
+  "focus": "Gap va xatboshilarni silliq bog‘laysiz, ortiqcha takrorni olib tashlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Insho: matn bog‘lanishi",
+    "min": 12,
+    "explain": "Yaxshi insho g‘isht uyumi emas, devor: gaplar orasida «qorishma» — bog‘lovchi vositalar bor.\n\n**Bog‘lovchi so‘zlar:**\n**qo‘shish** — кроме того, к тому же, более того: [[Более того, это дёшево.]] — Buning ustiga, bu arzon.\n**zidlash** — однако, напротив, зато: [[Напротив, стало тише.]] — Aksincha, jimroq bo‘ldi.\n**natija** — поэтому, следовательно, таким образом: [[Следовательно, план работает.]] — Demak, reja ishlayapti.\n**aniqlash** — иными словами, то есть, точнее: [[Иными словами, мы опоздали.]] — Boshqacha aytganda, kechikdik.\n**tartib** — прежде всего, далее, наконец: [[Прежде всего, это полезно.]] — Avvalo (birinchi dalil), bu foydali. «Birinchi navbatda» ma’nosida esa vergulsiz: [[Прежде всего нужна вода.]]\n\n**Vergul:** ajratiladi — следовательно, таким образом, кроме того, наконец (tartibda), напротив. Ajratilmaydi — **поэтому, зато, тем не менее, к тому же** (gap boshida).\n**однако** gap qismi boshida «lekin», undan keyin vergul yo‘q: [[Он спорил, однако уступил.]] Gap o‘rtasida ikki yonidan vergul: [[Он, однако, уступил.]] — U, ammo, yon berdi.\n\n**Ishora so‘zlar:** [[Мы посадили сад. Этот опыт нас изменил.]] — «bog‘ ekdik» o‘rniga umumlashtiruvchi ot: [[этот опыт]], [[такой подход]], [[данный пример]]. **последний** — oxirgi aytilgan: [[Я спросил брата и отца. Последний промолчал.]] — Akamdan va otamdan so‘radim. Ikkinchisi (otam) jim qoldi.\n**Noaniq olmosh** — xato: «Максим увидел Дмитрия, когда он выходил» — kim chiqayotgan edi? Aniqroq: [[Выходя, Максим увидел Дмитрия.]]\n\n**Ortiqchasini olib tashlang:** «спуститься вниз», «впервые познакомиться», «главная суть» — ma’no ikki marta. Kerak: [[спуститься]], [[познакомиться]], [[суть]].\n\n⚠️ [[наконец]] — oxirgi bosqich, nihoyat; [[в конце концов]] — axiyri, oxir-oqibat; [[под конец]] — oxiriga borib. O‘zbekcha «demak» ga [[значит]] (so‘zlashuv) va [[следовательно]] (kitobiy) mos keladi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Vergul qayerda to‘g‘ri?",
+      "opts": [
+       "Он долго спорил, однако уступил.",
+       "Он долго спорил однако, уступил.",
+       "Он долго спорил однако уступил.",
+       "Он долго спорил, однако, уступил."
+      ],
+      "a": "Он долго спорил, однако уступил.",
+      "why": "**однако** = «но»: oldida vergul, keyin yo‘q."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мост закрыт на ремонт, ___, придётся ехать в объезд.]]",
+      "opts": [
+       "например",
+       "напротив",
+       "во-первых",
+       "следовательно"
+      ],
+      "a": "следовательно",
+      "why": "Natija: demak — [[следовательно]].",
+      "sayA": "Мост закрыт на ремонт, следовательно, придётся ехать в объезд."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Тени стало меньше, ___ летом на улице очень жарко.]]",
+      "opts": [
+       "зато",
+       "чтобы",
+       "поэтому",
+       "словно"
+      ],
+      "a": "поэтому",
+      "why": "Natija, vergulsiz: [[поэтому]].",
+      "sayA": "Тени стало меньше, поэтому летом на улице очень жарко."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi ibora to‘g‘ri, ortiqcha so‘zsiz?",
+      "opts": [
+       "спуститься в подвал",
+       "спуститься вниз в подвал",
+       "впервые познакомиться",
+       "подняться вверх на крышу"
+      ],
+      "a": "спуститься в подвал",
+      "why": "«спуститься» ning o‘zi «pastga tushmoq»."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Анна пригласила Ольгу и Нодиру. Последняя не пришла.]] — kim kelmadi?",
+      "opts": [
+       "ikkalasi ham",
+       "Nodira",
+       "Anna",
+       "Olga"
+      ],
+      "a": "Nodira",
+      "why": "[[последняя]] — oxirgi aytilgan ayol.",
+      "say": "Анна пригласила Ольгу и Нодиру. Последняя не пришла."
+     },
+     {
+      "t": "mcq",
+      "q": "«Boshqacha aytganda, hammasi tayyor»:",
+      "opts": [
+       "Кроме того, всё готово.",
+       "Иными словами, всё готово.",
+       "Тем не менее всё готово.",
+       "По крайней мере, всё готово."
+      ],
+      "a": "Иными словами, всё готово.",
+      "why": "[[иными словами]] — boshqacha aytganda.",
+      "sayA": "иными словами"
+     },
+     {
+      "t": "gap",
+      "q": "«Bundan tashqari, bu foydali»: [[___ того, это полезно.]]",
+      "a": "кроме|более",
+      "why": "[[кроме того]] — bundan tashqari.",
+      "sayA": "кроме того, это полезно."
+     },
+     {
+      "t": "gap",
+      "q": "«Shunday qilib, biz g‘alaba qildik»: [[Таким ___, мы победили.]]",
+      "a": "образом",
+      "why": "[[таким образом]] — shunday qilib.",
+      "sayA": "Таким образом, мы победили."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "связность",
+      "pos": "",
+      "uz": "bog‘liqlik (matnda)",
+      "ex": "Тексту не хватает связности. — Matnga bog‘liqlik yetishmaydi",
+      "pic": "🔗"
+     },
+     {
+      "w": "красная нить",
+      "pos": "",
+      "uz": "asosiy g‘oya (matn bo‘ylab o‘tuvchi)",
+      "ex": "Эта мысль проходит красной нитью. — Bu fikr butun matn bo‘ylab o‘tadi",
+      "pic": "🧵"
+     },
+     {
+      "w": "тавтология",
+      "pos": "",
+      "uz": "tavtologiya, ma’no takrori",
+      "ex": "Масло масляное — это тавтология. — «Yog‘li yog‘» — bu tavtologiya",
+      "pic": "🔁"
+     },
+     {
+      "w": "слово-паразит",
+      "pos": "",
+      "uz": "parazit so‘z",
+      "ex": "«Короче» — её любимое слово-паразит. — «Xullas» — uning sevimli parazit so‘zi",
+      "pic": "🦟"
+     },
+     {
+      "w": "вводное слово",
+      "pos": "",
+      "uz": "kirish so‘z",
+      "ex": "Вводное слово выделяется запятыми. — Kirish so‘z vergullar bilan ajratiladi",
+      "pic": "✍️"
+     },
+     {
+      "w": "следовательно",
+      "pos": "",
+      "uz": "demak, binobarin",
+      "ex": "Света нет, следовательно, лифт стоит. — Chiroq yo‘q, demak, lift to‘xtagan",
+      "pic": "➡️"
+     },
+     {
+      "w": "скачок мысли",
+      "pos": "",
+      "uz": "fikrning sakrashi",
+      "ex": "Здесь у автора заметен скачок мысли. — Bu yerda muallif fikri sakragani seziladi",
+      "pic": "🦘"
+     },
+     {
+      "w": "канцелярит",
+      "pos": "",
+      "uz": "idoraviy (quruq) til",
+      "ex": "Его письма испортил канцелярит. — Uning xatlarini idoraviy til buzgan",
+      "pic": "🗂️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "gajet, kichik elektron qurilma",
+       "kundalik daftar",
+       "idoraviy (quruq) til",
+       "tekshiruv (tibbiy)"
+      ],
+      "a": "idoraviy (quruq) til",
+      "why": "[[канцелярит]] — idoraviy (quruq) til.",
+      "say": "канцелярит"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "orzu qilmoq",
+       "huquqshunos",
+       "yashil",
+       "kirish so‘z"
+      ],
+      "a": "kirish so‘z",
+      "why": "[[вводное слово]] — kirish so‘z.",
+      "say": "вводное слово"
+     },
+     {
+      "t": "mcq",
+      "q": "[[слово-паразит]] — ma’nosi?",
+      "opts": [
+       "yengil; oson",
+       "parazit so‘z",
+       "omonat",
+       "yangilik, xabar"
+      ],
+      "a": "parazit so‘z",
+      "why": "[[«Короче» — её любимое слово-паразит.]] — «Xullas» — uning sevimli parazit so‘zi.",
+      "say": "слово-паразит"
+     },
+     {
+      "t": "mcq",
+      "q": "«tavtologiya, ma’no takrori» ruschada qaysi?",
+      "opts": [
+       "полицейский",
+       "тавтология",
+       "сообщать",
+       "запрос"
+      ],
+      "a": "тавтология",
+      "why": "[[Масло масляное — это тавтология.]] — «Yog‘li yog‘» — bu tavtologiya.",
+      "sayA": "тавтология"
+     },
+     {
+      "t": "mcq",
+      "q": "«bog‘liqlik (matnda)» ruschada qaysi?",
+      "opts": [
+       "осторожный",
+       "заказчик",
+       "связность",
+       "гарантийный"
+      ],
+      "a": "связность",
+      "why": "[[Тексту не хватает связности.]] — Matnga bog‘liqlik yetishmaydi.",
+      "sayA": "связность"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qayta topshirmoq",
+       "arzon (arzonga)",
+       "asosiy g‘oya (matn bo‘ylab o‘tuvchi)",
+       "terak"
+      ],
+      "a": "asosiy g‘oya (matn bo‘ylab o‘tuvchi)",
+      "why": "[[красная нить]] — asosiy g‘oya (matn bo‘ylab o‘tuvchi).",
+      "say": "красная нить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[следовательно]] — ma’nosi?",
+      "opts": [
+       "bekat",
+       "ko‘nikib, o‘rganib olmoq",
+       "qo‘llab-quvvatlash",
+       "demak, binobarin"
+      ],
+      "a": "demak, binobarin",
+      "why": "[[Света нет, следовательно, лифт стоит.]] — Chiroq yo‘q, demak, lift to‘xtagan.",
+      "say": "следовательно"
+     },
+     {
+      "t": "mcq",
+      "q": "«asosiy g‘oya (matn bo‘ylab o‘tuvchi)» ruschada qaysi?",
+      "opts": [
+       "отправление",
+       "красная нить",
+       "подвал",
+       "картина"
+      ],
+      "a": "красная нить",
+      "why": "[[Эта мысль проходит красной нитью.]] — Bu fikr butun matn bo‘ylab o‘tadi.",
+      "sayA": "красная нить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[связность]] — ma’nosi?",
+      "opts": [
+       "bog‘liqlik (matnda)",
+       "soatsoz",
+       "meros",
+       "ertalab (vaqt qismi)"
+      ],
+      "a": "bog‘liqlik (matnda)",
+      "why": "[[Тексту не хватает связности.]] — Matnga bog‘liqlik yetishmaydi.",
+      "say": "связность"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "supurgi",
+       "jiyan (qiz)",
+       "hisni tuymoq",
+       "bog‘liqlik (matnda)"
+      ],
+      "a": "bog‘liqlik (matnda)",
+      "why": "[[связность]] — bog‘liqlik (matnda).",
+      "say": "связность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[скачок мысли]] — ma’nosi?",
+      "opts": [
+       "yig‘lamoq",
+       "uzoq emas",
+       "hovli",
+       "fikrning sakrashi"
+      ],
+      "a": "fikrning sakrashi",
+      "why": "[[Здесь у автора заметен скачок мысли.]] — Bu yerda muallif fikri sakragani seziladi.",
+      "say": "скачок мысли"
+     },
+     {
+      "t": "mcq",
+      "q": "«demak, binobarin» ruschada qaysi?",
+      "opts": [
+       "кондуктор",
+       "скульптура",
+       "вот",
+       "следовательно"
+      ],
+      "a": "следовательно",
+      "why": "[[Света нет, следовательно, лифт стоит.]] — Chiroq yo‘q, demak, lift to‘xtagan.",
+      "sayA": "следовательно"
+     },
+     {
+      "t": "mcq",
+      "q": "«idoraviy (quruq) til» ruschada qaysi?",
+      "opts": [
+       "хорошо",
+       "канцелярит",
+       "экзаменатор",
+       "капельница"
+      ],
+      "a": "канцелярит",
+      "why": "[[Его письма испортил канцелярит.]] — Uning xatlarini idoraviy til buzgan.",
+      "sayA": "канцелярит"
+     },
+     {
+      "t": "mcq",
+      "q": "«kirish so‘z» ruschada qaysi?",
+      "opts": [
+       "рисовать",
+       "вводное слово",
+       "черепаха",
+       "выхлопные газы"
+      ],
+      "a": "вводное слово",
+      "why": "[[Вводное слово выделяется запятыми.]] — Kirish so‘z vergullar bilan ajratiladi.",
+      "sayA": "вводное слово"
+     },
+     {
+      "t": "mcq",
+      "q": "[[красная нить]] — ma’nosi?",
+      "opts": [
+       "erkinlik",
+       "bilmoq (hunarni), qo‘lidan kelmoq",
+       "asosiy g‘oya (matn bo‘ylab o‘tuvchi)",
+       "qizdirish, isish"
+      ],
+      "a": "asosiy g‘oya (matn bo‘ylab o‘tuvchi)",
+      "why": "[[Эта мысль проходит красной нитью.]] — Bu fikr butun matn bo‘ylab o‘tadi.",
+      "say": "красная нить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[канцелярит]] — ma’nosi?",
+      "opts": [
+       "sho‘ng‘imoq",
+       "idoraviy (quruq) til",
+       "mana",
+       "banknot, qog‘oz pul"
+      ],
+      "a": "idoraviy (quruq) til",
+      "why": "[[Его письма испортил канцелярит.]] — Uning xatlarini idoraviy til buzgan.",
+      "say": "канцелярит"
+     },
+     {
+      "t": "mcq",
+      "q": "«fikrning sakrashi» ruschada qaysi?",
+      "opts": [
+       "эвакуация",
+       "смена",
+       "скачок мысли",
+       "упрекать"
+      ],
+      "a": "скачок мысли",
+      "why": "[[Здесь у автора заметен скачок мысли.]] — Bu yerda muallif fikri sakragani seziladi.",
+      "sayA": "скачок мысли"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вводное слово]] — ma’nosi?",
+      "opts": [
+       "kirish so‘z",
+       "teatr",
+       "masala; vazifa",
+       "noshir"
+      ],
+      "a": "kirish so‘z",
+      "why": "[[Вводное слово выделяется запятыми.]] — Kirish so‘z vergullar bilan ajratiladi.",
+      "say": "вводное слово"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тавтология]] — ma’nosi?",
+      "opts": [
+       "hozirjavob, yordamsevar",
+       "tavtologiya, ma’no takrori",
+       "tezis, isbotlanadigan asosiy fikr",
+       "chaqirmoq"
+      ],
+      "a": "tavtologiya, ma’no takrori",
+      "why": "[[Масло масляное — это тавтология.]] — «Yog‘li yog‘» — bu tavtologiya.",
+      "say": "тавтология"
+     },
+     {
+      "t": "mcq",
+      "q": "«parazit so‘z» ruschada qaysi?",
+      "opts": [
+       "коллега",
+       "фонарь",
+       "слово-паразит",
+       "тихо"
+      ],
+      "a": "слово-паразит",
+      "why": "[[«Короче» — её любимое слово-паразит.]] — «Xullas» — uning sevimli parazit so‘zi.",
+      "sayA": "слово-паразит"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Зачем городу старые деревья\nВесной на нашей улице спилили старый тополь. Он мешал новой парковке. Прошло всего несколько месяцев, однако перемены заметили все.\nПрежде всего, стало жарко. Раньше в июле под тополем отдыхали продавцы, пенсионеры и бездомные кошки. Теперь в полдень там не выдерживает никто. Машины, ради которых срубили дерево, к обеду раскаляются так, что к ним невозможно прикоснуться. Следовательно, от решения пострадали даже те, кто его принимал.\nКроме того, с улицы ушло общение. Под деревом стояла скамейка, на ней играли в шахматы и обсуждали новости. Скамейку, разумеется, никто не трогал, но без тени она опустела сама. Этот пример показывает, что дерево в городе — не украшение, а своего рода комната без стен. Иными словами, вместе с тополем мы потеряли место встречи.\nМне, однако, могут сказать: посадят новые деревья. Действительно, осенью привезли десять тонких саженцев. Прекрасный поступок! Но тополю было восемьдесят лет, а саженцу — три года. Последний станет настоящим деревом, когда нынешние первоклассники выйдут на пенсию. Таким образом, мы сажаем тень не для себя, а для тех, кого ещё не знаем. Это благородно, и всё же сохранить старое дерево гораздо проще, чем вырастить новое.\nНаконец, дерево учит нас чувству времени. Его нельзя заказать с доставкой, нельзя обновить, нельзя ускорить. Мысль об этом проходит красной нитью через рассказы всех моих соседей. Каждый из них помнит тополь по-своему, но каждый начинает одинаково: «Когда я был маленьким, он уже был большим». Поэтому теперь, прежде чем рубить, стоит задать один вопрос: кто вспомнит о парковке через восемьдесят лет?",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Terak nega kesilgan?",
+      "opts": [
+       "qurib qolgan",
+       "soya tushirgan",
+       "yangi avtoturargohga xalal bergan",
+       "shamolda singan"
+      ],
+      "a": "yangi avtoturargohga xalal bergan",
+      "why": "[[Он мешал новой парковке.]]",
+      "sayA": "Он мешал новой парковке."
+     },
+     {
+      "t": "mcq",
+      "q": "Skameyka nega bo‘shab qoldi?",
+      "opts": [
+       "u sindi",
+       "qo‘shnilar ko‘chib ketdi",
+       "soya yo‘qoldi",
+       "uni olib ketishdi"
+      ],
+      "a": "soya yo‘qoldi",
+      "why": "[[Без тени она опустела сама.]]",
+      "sayA": "Без тени она опустела сама."
+     },
+     {
+      "t": "mcq",
+      "q": "«Последний» so‘zi matnda nimaga ishora qiladi?",
+      "opts": [
+       "terakka",
+       "birinchi sinf o‘quvchisiga",
+       "ko‘chatga",
+       "skameykaga"
+      ],
+      "a": "ko‘chatga",
+      "why": "[[Тополю было восемьдесят лет, а саженцу — три года.]]",
+      "sayA": "Тополю было восемьдесят лет, а саженцу — три года."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallif qaysi fikrni himoya qiladi?",
+      "opts": [
+       "Qari daraxtni saqlash yangisini o‘stirishdan oson",
+       "Shaharda avtoturargoh kerak emas",
+       "Daraxt — oddiy bezak",
+       "Yangi ko‘chat ekish befoyda"
+      ],
+      "a": "Qari daraxtni saqlash yangisini o‘stirishdan oson",
+      "why": "[[Сохранить старое дерево гораздо проще, чем вырастить новое.]]",
+      "sayA": "Сохранить старое дерево гораздо проще, чем вырастить новое."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Редактор и автор",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мысли у вас интересные, но текст распадается на отдельные кусочки.\nB: Может быть, мне просто добавить побольше слов вроде «кроме того» и «однако»?\nA: Не спешите, вводное слово — это не клей, оно только показывает связь, которая уже есть.\nB: А если связи нет, как её найти?\nA: Прочитайте подряд только первые предложения абзацев: они должны складываться в рассказ.\nB: Попробую. Ой, между вторым и третьим у меня настоящий скачок мысли.\nA: Вот именно, переставьте третий абзац в конец, и всё встанет на место.\nB: И ещё слово «данный» я употребила девять раз, сейчас уберу этот канцелярит.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не спешите, вводное слово — это не клей, оно только показывает связь, которая уже есть.",
+       "Мысли у вас интересные, но текст распадается на отдельные кусочки.",
+       "Попробую. Ой, между вторым и третьим у меня настоящий скачок мысли.",
+       "И ещё слово «данный» я употребила девять раз, сейчас уберу этот канцелярит."
+      ],
+      "a": "Мысли у вас интересные, но текст распадается на отдельные кусочки.",
+      "why": "[[Мысли у вас интересные, но текст распадается на отдельные кусочки.]]",
+      "say": "Мысли у вас интересные, но текст распадается на отдельные кусочки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Попробую. Ой, между вторым и третьим у меня настоящий скачок мысли.",
+       "Прочитайте подряд только первые предложения абзацев: они должны складываться в рассказ.",
+       "Может быть, мне просто добавить побольше слов вроде «кроме того» и «однако»?",
+       "Мысли у вас интересные, но текст распадается на отдельные кусочки."
+      ],
+      "a": "Может быть, мне просто добавить побольше слов вроде «кроме того» и «однако»?",
+      "why": "[[Может быть, мне просто добавить побольше слов вроде «кроме того» и «однако»?]]",
+      "say": "Может быть, мне просто добавить побольше слов вроде «кроме того» и «однако»?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не спешите, вводное слово — это не клей, оно только показывает связь, которая уже есть.",
+       "Мысли у вас интересные, но текст распадается на отдельные кусочки.",
+       "Вот именно, переставьте третий абзац в конец, и всё встанет на место.",
+       "Прочитайте подряд только первые предложения абзацев: они должны складываться в рассказ."
+      ],
+      "a": "Не спешите, вводное слово — это не клей, оно только показывает связь, которая уже есть.",
+      "why": "[[Не спешите, вводное слово — это не клей, оно только показывает связь, которая уже есть.]]",
+      "say": "Не спешите, вводное слово — это не клей, оно только показывает связь, которая уже есть."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Попробую. Ой, между вторым и третьим у меня настоящий скачок мысли.",
+       "А если связи нет, как её найти?",
+       "Мысли у вас интересные, но текст распадается на отдельные кусочки.",
+       "Вот именно, переставьте третий абзац в конец, и всё встанет на место."
+      ],
+      "a": "А если связи нет, как её найти?",
+      "why": "[[А если связи нет, как её найти?]]",
+      "say": "А если связи нет, как её найти?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Попробую. Ой, между вторым и третьим у меня настоящий скачок мысли.",
+       "Прочитайте подряд только первые предложения абзацев: они должны складываться в рассказ.",
+       "А если связи нет, как её найти?",
+       "Вот именно, переставьте третий абзац в конец, и всё встанет на место."
+      ],
+      "a": "Прочитайте подряд только первые предложения абзацев: они должны складываться в рассказ.",
+      "why": "[[Прочитайте подряд только первые предложения абзацев: они должны складываться в рассказ.]]",
+      "say": "Прочитайте подряд только первые предложения абзацев: они должны складываться в рассказ."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И ещё слово «данный» я употребила девять раз, сейчас уберу этот канцелярит.",
+       "Прочитайте подряд только первые предложения абзацев: они должны складываться в рассказ.",
+       "Попробую. Ой, между вторым и третьим у меня настоящий скачок мысли.",
+       "Вот именно, переставьте третий абзац в конец, и всё встанет на место."
+      ],
+      "a": "Попробую. Ой, между вторым и третьим у меня настоящий скачок мысли.",
+      "why": "[[Попробую. Ой, между вторым и третьим у меня настоящий скачок мысли.]]",
+      "say": "Попробую. Ой, между вторым и третьим у меня настоящий скачок мысли."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мысли у вас интересные, но текст распадается на отдельные кусочки.",
+       "И ещё слово «данный» я употребила девять раз, сейчас уберу этот канцелярит.",
+       "Не спешите, вводное слово — это не клей, оно только показывает связь, которая уже есть.",
+       "Вот именно, переставьте третий абзац в конец, и всё встанет на место."
+      ],
+      "a": "Вот именно, переставьте третий абзац в конец, и всё встанет на место.",
+      "why": "[[Вот именно, переставьте третий абзац в конец, и всё встанет на место.]]",
+      "say": "Вот именно, переставьте третий абзац в конец, и всё встанет на место."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не спешите, вводное слово — это не клей, оно только показывает связь, которая уже есть.",
+       "Вот именно, переставьте третий абзац в конец, и всё встанет на место.",
+       "И ещё слово «данный» я употребила девять раз, сейчас уберу этот канцелярит.",
+       "А если связи нет, как её найти?"
+      ],
+      "a": "И ещё слово «данный» я употребила девять раз, сейчас уберу этот канцелярит.",
+      "why": "[[И ещё слово «данный» я употребила девять раз, сейчас уберу этот канцелярит.]]",
+      "say": "И ещё слово «данный» я употребила девять раз, сейчас уберу этот канцелярит."
+     },
+     {
+      "t": "mcq",
+      "q": "Muharrir kirish so‘z haqida nima deydi?",
+      "opts": [
+       "u gaplarni yelimlaydi",
+       "u umuman kerak emas",
+       "u faqat mavjud bog‘lanishni ko‘rsatadi",
+       "u matnni bezaydi"
+      ],
+      "a": "u faqat mavjud bog‘lanishni ko‘rsatadi",
+      "why": "[[Оно только показывает связь, которая уже есть.]]",
+      "say": "Не спешите, вводное слово — это не клей, оно только показывает связь, которая уже есть."
+     },
+     {
+      "t": "mcq",
+      "q": "Bog‘lanishni qanday tekshirish mumkin?",
+      "opts": [
+       "faqat xatboshilarning birinchi gaplarini o‘qib",
+       "faqat xulosani o‘qib",
+       "matnni ovoz chiqarib o‘qib",
+       "so‘zlarni sanab"
+      ],
+      "a": "faqat xatboshilarning birinchi gaplarini o‘qib",
+      "why": "[[Прочитайте подряд только первые предложения абзацев.]]",
+      "say": "Прочитайте подряд только первые предложения абзацев: они должны складываться в рассказ."
+     },
+     {
+      "t": "mcq",
+      "q": "Uchinchi xatboshini nima qilish kerak?",
+      "opts": [
+       "oxiriga o‘tkazish",
+       "ikkiga bo‘lish",
+       "boshiga o‘tkazish",
+       "o‘chirish"
+      ],
+      "a": "oxiriga o‘tkazish",
+      "why": "[[Переставьте третий абзац в конец.]]",
+      "say": "Вот именно, переставьте третий абзац в конец, и всё встанет на место."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "«Shaharda nimani saqlab qolish kerak?» mavzusida uch xatboshili matn yozing. Kamida 6 ta bog‘lovchi vosita ishlating: прежде всего, кроме того, однако, иными словами, следовательно, таким образом, этот пример показывает.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "В нашем районе хотят закрыть маленький книжный магазин и открыть на его месте кафе. Я уверена, что магазин нужно сохранить. Прежде всего, это единственное место, где с детьми разговаривают о книгах. Продавец знает каждого школьника по имени и помнит, что он читал. Кроме того, раз в месяц здесь собираются люди разного возраста и обсуждают новые рассказы. На последней встрече рядом сидели студент и его бывшая учительница. Этот пример показывает, что магазин соединяет поколения. Иными словами, он давно стал нашим общим домом. Мне скажут, что кафе приносит больше денег. Это правда, однако в районе уже работают семь кафе, а книжный магазин один. Следовательно, город ничего не выиграет, а жители многое потеряют. К тому же одно другому не мешает: в углу магазина легко поставить два столика и подавать чай. Таким образом, можно сохранить книги и заработать. Нужно только захотеть сесть за один стол и спокойно поговорить.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 348,
+  "title": "Insho: qarshi fikr va yon berish",
+  "focus": "Qarshi fikrni hurmat bilan keltirib, unga asosli javob qaytarasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Insho: qarshi fikr va yon berish",
+    "min": 12,
+    "explain": "Kuchli insho qarshi fikrdan qochmaydi: **uni aytadi → haq joyini tan oladi → javob beradi.**\n\n**1. Qarshi fikrni keltirish:**\n**возразить, возражать** + dat.: [[Мне могут возразить, что это дорого.]] — Menga bu qimmat deb e’tiroz bildirishlari mumkin.\n**возражать против** + rod.: [[Никто не возражает против отдыха.]] — Hech kim damga qarshi emas.\n[[Казалось бы, всё просто.]] — Go‘yo hammasi oddiy (lekin…).\n\n**2. Yon berish:**\n[[Конечно, в этом есть доля правды.]] — Albatta, bunda haqiqat ulushi bor.\n**хотя; несмотря на то что; пусть** — garchi: [[Хотя это трудно, я попробую.]] · [[Пусть он ошибся, но он старался.]]\n**при всём, при всех** + predl. — shunga qaramay: [[При всех недостатках метод хорош.]] — Barcha kamchiliklariga qaramay, usul yaxshi.\n**как (бы) ни, сколько (бы) ни** — qanchalik … bo‘lmasin: [[Как ни странно, он прав.]] — G‘alati bo‘lsa ham, u haq. [[Сколько ни спорь, факт останется фактом.]] **бы** bilan fe’l o‘tgan zamon shaklida keladi: [[Как бы трудно ни было, мы не сдались.]]\n\n**3. Javob:**\n[[И всё же это не меняет главного.]] — Baribir bu asosiysini o‘zgartirmaydi.\n[[Однако дело не в цене.]] — Biroq gap narxda emas.\n[[С этим трудно согласиться.]] — Bunga qo‘shilish qiyin.\n\n**Mantiqiy xatolar:** [[поспешное обобщение]] (bir misoldan hamma haqida hukm), [[подмена понятий]] (tushunchani almashtirish), [[переход на личности]] (fikrni emas, odamni tanqid qilish).\n\n⚠️ [[несмотря на]] — predlog, qo‘shib: [[несмотря на дождь]]; [[не смотря]] — ravishdosh, ajratib: [[Он шёл, не смотря по сторонам.]] **ни** va **не**: yon berishda faqat **ни**. O‘zbekcha «fikr**ga** qarshi» — jo‘nalish, ruscha **против** + roditelniy: [[против этой мысли]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мне могут возразить, ___ на это нет времени.]]",
+      "opts": [
+       "куда",
+       "что",
+       "как",
+       "чтобы"
+      ],
+      "a": "что",
+      "why": "**возразить, что** — real fikr mazmuni.",
+      "sayA": "Мне могут возразить, что на это нет времени."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Соседи возражают ___ новой парковки.]]",
+      "opts": [
+       "на",
+       "к",
+       "против",
+       "о"
+      ],
+      "a": "против",
+      "why": "**возражать против** + roditelniy.",
+      "sayA": "Соседи возражают против новой парковки."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Как ___ трудно было, мы закончили вовремя.]]",
+      "opts": [
+       "ли",
+       "ни",
+       "бы",
+       "не"
+      ],
+      "a": "ни",
+      "why": "Yon berish: **как ни** — qanchalik … bo‘lmasin.",
+      "sayA": "Как ни трудно было, мы закончили вовремя."
+     },
+     {
+      "t": "mcq",
+      "q": "[[При ___ недостатках эта книга полезна.]]",
+      "opts": [
+       "всех",
+       "все",
+       "всеми",
+       "всем"
+      ],
+      "a": "всех",
+      "why": "**при** + predlojniy ko‘plik: [[при всех недостатках]].",
+      "sayA": "При всех недостатках эта книга полезна."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Несмотря на ___, что было поздно, никто не уходил.]]",
+      "opts": [
+       "того",
+       "то",
+       "тем",
+       "том"
+      ],
+      "a": "то",
+      "why": "**несмотря на то что** — vinitelniy.",
+      "sayA": "Несмотря на то, что было поздно, никто не уходил."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi fikrda «shoshma umumlashtirish» bor?",
+      "opts": [
+       "Многие не ходят в театр, потому что билеты дорогие.",
+       "Мой сосед не любит театр, значит, театр никому не нужен.",
+       "Я спросил сто человек, и половина любит театр.",
+       "Мой сосед не любит театр, но любит кино."
+      ],
+      "a": "Мой сосед не любит театр, значит, театр никому не нужен.",
+      "why": "Bir kishidan hamma haqida xulosa — [[поспешное обобщение]].",
+      "sayA": "поспешное обобщение"
+     },
+     {
+      "t": "gap",
+      "q": "«Sizga e’tiroz bildirishga ruxsat eting» (вы): [[Позвольте ___ возразить.]]",
+      "a": "вам",
+      "why": "**возразить** + datelniy.",
+      "sayA": "Позвольте вам возразить."
+     },
+     {
+      "t": "gap",
+      "q": "«Baribir men uning fikriga qo‘shilmayman»: [[И всё ___ я с ним не согласен.]]",
+      "a": "же",
+      "why": "[[и всё же]] — baribir, shunga qaramay.",
+      "sayA": "И всё же я с ним не согласен."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "встречный довод",
+      "pos": "",
+      "uz": "qarshi dalil",
+      "ex": "У неё всегда есть встречный довод. — Uning doim qarshi dalili bor",
+      "pic": "↔️"
+     },
+     {
+      "w": "идти на уступки",
+      "pos": "",
+      "uz": "yon bermoq",
+      "ex": "Мудрый спорщик идёт на уступки. — Dono bahslashuvchi yon beradi",
+      "pic": "🤝"
+     },
+     {
+      "w": "здравое зерно",
+      "pos": "",
+      "uz": "fikrdagi ma’qul jihat",
+      "ex": "В его словах есть здравое зерно. — Uning gaplarida ma’qul jihat bor",
+      "pic": "🌾"
+     },
+     {
+      "w": "однобокий",
+      "pos": "",
+      "uz": "biryoqlama",
+      "ex": "Это слишком однобокий взгляд. — Bu juda biryoqlama qarash",
+      "pic": "🕶️"
+     },
+     {
+      "w": "поспешное обобщение",
+      "pos": "",
+      "uz": "shoshma umumlashtirish",
+      "ex": "Осторожно, это поспешное обобщение. — Ehtiyot bo‘ling, bu shoshma umumlashtirish",
+      "pic": "🏃"
+     },
+     {
+      "w": "подмена понятий",
+      "pos": "",
+      "uz": "tushunchalarni almashtirish",
+      "ex": "Твой ответ — простая подмена понятий. — Javobing — oddiy tushuncha almashtirish",
+      "pic": "🎭"
+     },
+     {
+      "w": "уязвимое место",
+      "pos": "",
+      "uz": "zaif joy",
+      "ex": "Найдите уязвимое место этого плана. — Bu rejaning zaif joyini toping",
+      "pic": "🎯"
+     },
+     {
+      "w": "парировать",
+      "pos": "",
+      "uz": "(e’tirozni) mohirona qaytarmoq",
+      "ex": "Он умело парирует любое возражение. — U har qanday e’tirozni mohirona qaytaradi",
+      "pic": "🤺"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[подмена понятий]] — ma’nosi?",
+      "opts": [
+       "rezyume",
+       "qorin",
+       "tushunchalarni almashtirish",
+       "hazil"
+      ],
+      "a": "tushunchalarni almashtirish",
+      "why": "[[Твой ответ — простая подмена понятий.]] — Javobing — oddiy tushuncha almashtirish.",
+      "say": "подмена понятий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[здравое зерно]] — ma’nosi?",
+      "opts": [
+       "fikrdagi ma’qul jihat",
+       "velosiped",
+       "qaytarish",
+       "shippak (uy oyoq kiyimi)"
+      ],
+      "a": "fikrdagi ma’qul jihat",
+      "why": "[[В его словах есть здравое зерно.]] — Uning gaplarida ma’qul jihat bor.",
+      "say": "здравое зерно"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dalil, ashyoviy dalil",
+       "yoriq, darz",
+       "(e’tirozni) mohirona qaytarmoq",
+       "yo‘q"
+      ],
+      "a": "(e’tirozni) mohirona qaytarmoq",
+      "why": "[[парировать]] — (e’tirozni) mohirona qaytarmoq.",
+      "say": "парировать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tushunchalarni almashtirish",
+       "quyon (yovvoyi)",
+       "oqim",
+       "quticha (taqinchoq uchun)"
+      ],
+      "a": "tushunchalarni almashtirish",
+      "why": "[[подмена понятий]] — tushunchalarni almashtirish.",
+      "say": "подмена понятий"
+     },
+     {
+      "t": "mcq",
+      "q": "«shoshma umumlashtirish» ruschada qaysi?",
+      "opts": [
+       "бесспорный",
+       "погода",
+       "поспешное обобщение",
+       "утешать"
+      ],
+      "a": "поспешное обобщение",
+      "why": "[[Осторожно, это поспешное обобщение.]] — Ehtiyot bo‘ling, bu shoshma umumlashtirish.",
+      "sayA": "поспешное обобщение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[встречный довод]] — ma’nosi?",
+      "opts": [
+       "qarshi dalil",
+       "tinglamoq",
+       "qo‘lqop (besh barmoqli)",
+       "tezlik"
+      ],
+      "a": "qarshi dalil",
+      "why": "[[У неё всегда есть встречный довод.]] — Uning doim qarshi dalili bor.",
+      "say": "встречный довод"
+     },
+     {
+      "t": "mcq",
+      "q": "[[уязвимое место]] — ma’nosi?",
+      "opts": [
+       "kurtka",
+       "boshlovchi",
+       "shahar cheti",
+       "zaif joy"
+      ],
+      "a": "zaif joy",
+      "why": "[[Найдите уязвимое место этого плана.]] — Bu rejaning zaif joyini toping.",
+      "say": "уязвимое место"
+     },
+     {
+      "t": "mcq",
+      "q": "[[однобокий]] — ma’nosi?",
+      "opts": [
+       "sotuvchi (ayol)",
+       "foyda (pul)",
+       "sayr",
+       "biryoqlama"
+      ],
+      "a": "biryoqlama",
+      "why": "[[Это слишком однобокий взгляд.]] — Bu juda biryoqlama qarash.",
+      "say": "однобокий"
+     },
+     {
+      "t": "mcq",
+      "q": "«zaif joy» ruschada qaysi?",
+      "opts": [
+       "посылать",
+       "метафора",
+       "уязвимое место",
+       "отвечать"
+      ],
+      "a": "уязвимое место",
+      "why": "[[Найдите уязвимое место этого плана.]] — Bu rejaning zaif joyini toping.",
+      "sayA": "уязвимое место"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поспешное обобщение]] — ma’nosi?",
+      "opts": [
+       "muloyim, odobli",
+       "suzgich qanot (baliqniki)",
+       "matbuot anjumani",
+       "shoshma umumlashtirish"
+      ],
+      "a": "shoshma umumlashtirish",
+      "why": "[[Осторожно, это поспешное обобщение.]] — Ehtiyot bo‘ling, bu shoshma umumlashtirish.",
+      "say": "поспешное обобщение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[идти на уступки]] — ma’nosi?",
+      "opts": [
+       "shkafcha",
+       "g‘avvos",
+       "yon bermoq",
+       "ism"
+      ],
+      "a": "yon bermoq",
+      "why": "[[Мудрый спорщик идёт на уступки.]] — Dono bahslashuvchi yon beradi.",
+      "say": "идти на уступки"
+     },
+     {
+      "t": "mcq",
+      "q": "«(e’tirozni) mohirona qaytarmoq» ruschada qaysi?",
+      "opts": [
+       "препятствовать",
+       "парировать",
+       "начинать",
+       "срочный"
+      ],
+      "a": "парировать",
+      "why": "[[Он умело парирует любое возражение.]] — U har qanday e’tirozni mohirona qaytaradi.",
+      "sayA": "парировать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[парировать]] — ma’nosi?",
+      "opts": [
+       "oshxona (maktab, ishxona)",
+       "havola",
+       "(e’tirozni) mohirona qaytarmoq",
+       "o‘rgimchak"
+      ],
+      "a": "(e’tirozni) mohirona qaytarmoq",
+      "why": "[[Он умело парирует любое возражение.]] — U har qanday e’tirozni mohirona qaytaradi.",
+      "say": "парировать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qarshi dalil» ruschada qaysi?",
+      "opts": [
+       "подкреплять",
+       "встречный довод",
+       "ответственность",
+       "отзыв"
+      ],
+      "a": "встречный довод",
+      "why": "[[У неё всегда есть встречный довод.]] — Uning doim qarshi dalili bor.",
+      "sayA": "встречный довод"
+     },
+     {
+      "t": "mcq",
+      "q": "«yon bermoq» ruschada qaysi?",
+      "opts": [
+       "сочетаемость",
+       "сварщик",
+       "идти на уступки",
+       "почта"
+      ],
+      "a": "идти на уступки",
+      "why": "[[Мудрый спорщик идёт на уступки.]] — Dono bahslashuvchi yon beradi.",
+      "sayA": "идти на уступки"
+     },
+     {
+      "t": "mcq",
+      "q": "«fikrdagi ma’qul jihat» ruschada qaysi?",
+      "opts": [
+       "ломать голову",
+       "здравое зерно",
+       "каникулы",
+       "воспитывать"
+      ],
+      "a": "здравое зерно",
+      "why": "[[В его словах есть здравое зерно.]] — Uning gaplarida ma’qul jihat bor.",
+      "sayA": "здравое зерно"
+     },
+     {
+      "t": "mcq",
+      "q": "«biryoqlama» ruschada qaysi?",
+      "opts": [
+       "перекрёстный",
+       "однобокий",
+       "четверть",
+       "судья"
+      ],
+      "a": "однобокий",
+      "why": "[[Это слишком однобокий взгляд.]] — Bu juda biryoqlama qarash.",
+      "sayA": "однобокий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kalta, qisqa",
+       "zaif joy",
+       "ikki yuz",
+       "kesilgan joy"
+      ],
+      "a": "zaif joy",
+      "why": "[[уязвимое место]] — zaif joy.",
+      "say": "уязвимое место"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shoshma umumlashtirish",
+       "chap tomonda",
+       "qutqaruvchi",
+       "qadrdon (do‘st)"
+      ],
+      "a": "shoshma umumlashtirish",
+      "why": "[[поспешное обобщение]] — shoshma umumlashtirish.",
+      "say": "поспешное обобщение"
+     },
+     {
+      "t": "mcq",
+      "q": "«tushunchalarni almashtirish» ruschada qaysi?",
+      "opts": [
+       "толкование",
+       "парикмахер",
+       "купе",
+       "подмена понятий"
+      ],
+      "a": "подмена понятий",
+      "why": "[[Твой ответ — простая подмена понятий.]] — Javobing — oddiy tushuncha almashtirish.",
+      "sayA": "подмена понятий"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Нужно ли учить языки, если есть телефон?\nСегодня любой телефон за секунду переводит меню, вывеску и даже живую речь. Казалось бы, учить языки больше незачем. Я всё же думаю, что они нужны нам больше, чем раньше, хотя и по другой причине.\nМне могут возразить, что время дорого. Сколько часов уходит на глаголы и падежи! За эти часы можно научиться программировать, играть на гитаре, выспаться, в конце концов. В этом есть здравое зерно, и не замечать его было бы нечестно. Если вы едете на три дня к морю, телефона вам хватит.\nОднако здесь происходит подмена понятий. Мы говорим «понимать язык», а имеем в виду «понимать надпись». Надпись телефон действительно переведёт. Но переведёт ли он молчание собеседника, шутку, интонацию бабушки, которая говорит «ну-ну»? При всех своих достоинствах машина передаёт слова, а люди общаются тем, что находится между словами.\nВторое возражение серьёзнее: машины быстро учатся, и завтра они поймут даже бабушкино «ну-ну». Пусть так. Но, как бы точен ни был перевод, он остаётся окном, которое открывает кто-то другой. Выучив язык, вы открываете дверь сами. Кроме того, меняется не только разговор, но и тот, кто говорит. Мой друг Тимур застенчив на родном языке, зато по-испански он шутит и спорит. Он признался: новый язык дал ему ещё один характер. Я понимаю, что один Тимур ничего не доказывает, это было бы поспешным обобщением. Но спросите тех, кто свободно говорит на двух языках, и почти каждый вспомнит нечто похожее.\nИтак, я никого не хочу переубеждать. Переводчик в телефоне — отличный слуга. И всё же некоторые гости приходят не к слуге, а к хозяину дома.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Muallif qaysi holatda telefon yetarli deydi?",
+      "opts": [
+       "ishga kirishda",
+       "buvi bilan gaplashganda",
+       "do‘stlar bilan suhbatda",
+       "dengizga uch kunlik safarda"
+      ],
+      "a": "dengizga uch kunlik safarda",
+      "why": "[[Если вы едете на три дня к морю, телефона вам хватит.]]",
+      "sayA": "Если вы едете на три дня к морю, телефона вам хватит."
+     },
+     {
+      "t": "mcq",
+      "q": "Tushuncha almashtirish nimada?",
+      "opts": [
+       "«Tilni tushunish» deb «yozuvni tushunish» nazarda tutiladi",
+       "«Vaqt» deb «pul» nazarda tutiladi",
+       "«Hazil» deb «jiddiy gap» nazarda tutiladi",
+       "«Telefon» deb «odam» nazarda tutiladi"
+      ],
+      "a": "«Tilni tushunish» deb «yozuvni tushunish» nazarda tutiladi",
+      "why": "[[Мы имеем в виду «понимать надпись».]]",
+      "sayA": "Мы имеем в виду «понимать надпись»."
+     },
+     {
+      "t": "mcq",
+      "q": "Temur ispanchada qanday?",
+      "opts": [
+       "jim turadi",
+       "hazillashadi va bahslashadi",
+       "yomon gapiradi",
+       "uyatchan"
+      ],
+      "a": "hazillashadi va bahslashadi",
+      "why": "[[По-испански он шутит и спорит.]]",
+      "sayA": "По-испански он шутит и спорит."
+     },
+     {
+      "t": "mcq",
+      "q": "Oxirgi gapdagi «uy egasi» kim?",
+      "opts": [
+       "mashina",
+       "tilni o‘zi biladigan odam",
+       "mehmon",
+       "telefondagi tarjimon"
+      ],
+      "a": "tilni o‘zi biladigan odam",
+      "why": "Tarjimon — xizmatkor, tilni bilgan odam esa mezbon: [[к хозяину дома]].",
+      "sayA": "к хозяину дома"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Дебаты в школе",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мы считаем, что школьную форму нужно отменить, она лишает нас индивидуальности.\nB: Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?\nA: Не только от него, но одежда помогает человеку показать свой характер.\nB: В этом есть доля правды, и всё же форма экономит деньги семьи.\nA: Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды.\nB: Простите, но это поспешное обобщение, нельзя судить по одной семье.\nA: Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей.\nB: Прекрасное предложение, тогда на следующей неделе поспорим уже с цифрами в руках.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы считаем, что школьную форму нужно отменить, она лишает нас индивидуальности.",
+       "Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды.",
+       "Не только от него, но одежда помогает человеку показать свой характер.",
+       "Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей."
+      ],
+      "a": "Мы считаем, что школьную форму нужно отменить, она лишает нас индивидуальности.",
+      "why": "[[Мы считаем, что школьную форму нужно отменить, она лишает нас индивидуальности.]]",
+      "say": "Мы считаем, что школьную форму нужно отменить, она лишает нас индивидуальности."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?",
+       "Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей.",
+       "Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды.",
+       "Прекрасное предложение, тогда на следующей неделе поспорим уже с цифрами в руках."
+      ],
+      "a": "Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?",
+      "why": "[[Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?]]",
+      "say": "Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В этом есть доля правды, и всё же форма экономит деньги семьи.",
+       "Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей.",
+       "Простите, но это поспешное обобщение, нельзя судить по одной семье.",
+       "Не только от него, но одежда помогает человеку показать свой характер."
+      ],
+      "a": "Не только от него, но одежда помогает человеку показать свой характер.",
+      "why": "[[Не только от него, но одежда помогает человеку показать свой характер.]]",
+      "say": "Не только от него, но одежда помогает человеку показать свой характер."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Простите, но это поспешное обобщение, нельзя судить по одной семье.",
+       "В этом есть доля правды, и всё же форма экономит деньги семьи.",
+       "Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?",
+       "Не только от него, но одежда помогает человеку показать свой характер."
+      ],
+      "a": "В этом есть доля правды, и всё же форма экономит деньги семьи.",
+      "why": "[[В этом есть доля правды, и всё же форма экономит деньги семьи.]]",
+      "say": "В этом есть доля правды, и всё же форма экономит деньги семьи."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?",
+       "Простите, но это поспешное обобщение, нельзя судить по одной семье.",
+       "В этом есть доля правды, и всё же форма экономит деньги семьи.",
+       "Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды."
+      ],
+      "a": "Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды.",
+      "why": "[[Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды.]]",
+      "say": "Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей.",
+       "Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды.",
+       "Не только от него, но одежда помогает человеку показать свой характер.",
+       "Простите, но это поспешное обобщение, нельзя судить по одной семье."
+      ],
+      "a": "Простите, но это поспешное обобщение, нельзя судить по одной семье.",
+      "why": "[[Простите, но это поспешное обобщение, нельзя судить по одной семье.]]",
+      "say": "Простите, но это поспешное обобщение, нельзя судить по одной семье."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды.",
+       "Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?",
+       "Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей.",
+       "В этом есть доля правды, и всё же форма экономит деньги семьи."
+      ],
+      "a": "Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей.",
+      "why": "[[Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей.]]",
+      "say": "Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не только от него, но одежда помогает человеку показать свой характер.",
+       "Простите, но это поспешное обобщение, нельзя судить по одной семье.",
+       "Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?",
+       "Прекрасное предложение, тогда на следующей неделе поспорим уже с цифрами в руках."
+      ],
+      "a": "Прекрасное предложение, тогда на следующей неделе поспорим уже с цифрами в руках.",
+      "why": "[[Прекрасное предложение, тогда на следующей неделе поспорим уже с цифрами в руках.]]",
+      "say": "Прекрасное предложение, тогда на следующей неделе поспорим уже с цифрами в руках."
+     },
+     {
+      "t": "mcq",
+      "q": "Ikkinchi so‘zlovchi nima deb e’tiroz bildiradi?",
+      "opts": [
+       "O‘ziga xoslik ko‘ylak rangiga bog‘liqmi?",
+       "Forma chiroyli emasmi?",
+       "Forma juda qimmat emasmi?",
+       "Kimga forma yoqadi?"
+      ],
+      "a": "O‘ziga xoslik ko‘ylak rangiga bog‘liqmi?",
+      "why": "[[Разве индивидуальность зависит от цвета рубашки?]]",
+      "say": "Позвольте вам возразить: разве индивидуальность зависит от цвета рубашки?"
+     },
+     {
+      "t": "mcq",
+      "q": "Amakivachchasi nimani hisoblagan?",
+      "opts": [
+       "forma oddiy kiyimdan arzonligini",
+       "nechta o‘quvchi forma kiyishini",
+       "forma oddiy kiyimdan qimmatga tushganini",
+       "nechta ko‘ylagi borligini"
+      ],
+      "a": "forma oddiy kiyimdan qimmatga tushganini",
+      "why": "[[Форма обошлась ей дороже обычной одежды.]]",
+      "say": "Моя двоюродная сестра посчитала: форма обошлась ей дороже обычной одежды."
+     },
+     {
+      "t": "mcq",
+      "q": "Nima qilishga kelishildi?",
+      "opts": [
+       "bahsni to‘xtatishga",
+       "formani bekor qilishga",
+       "barcha ota-onalar orasida so‘rov o‘tkazishga",
+       "yangi forma tikishga"
+      ],
+      "a": "barcha ota-onalar orasida so‘rov o‘tkazishga",
+      "why": "[[Мы проведём опрос среди всех родителей.]]",
+      "say": "Согласен, здесь уязвимое место, мы проведём опрос среди всех родителей."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bahsli masala bo‘yicha fikringizni ayting, ikkita qarshi fikr keltiring, haq joyini tan oling va javob bering. Мне могут возразить, в этом есть доля правды, при всех, как ни, и всё же dan foydalaning.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "Я считаю, что в выходные полезно хотя бы полдня обходиться без телефона. Мне могут возразить, что телефон давно стал не игрушкой, а инструментом: в нём карты, расписание, семейные новости. В этом есть доля правды. Если заболел близкий человек, выключать связь нельзя. Однако такие дни случаются редко, а привычка хвататься за экран живёт с нами постоянно. Второе возражение звучит так: сильный человек и без запретов умеет себя ограничить. Как ни приятно в это верить, опыт говорит об обратном. Я сам десять раз обещал не открывать сообщения за ужином и десять раз нарушал слово. Помогло только одно: мы с братом стали оставлять телефоны в коридоре. Через месяц у нас снова появились настольные игры и длинные разговоры. При всех неудобствах это правило сделало выходные длиннее. Пусть кому-то оно покажется смешным, и всё же я советую попробовать. Переубеждать никого не буду: вечер без экрана сделает это лучше меня.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 349,
+  "title": "Insho: xulosa",
+  "focus": "Aytilganni umumlashtirib, esda qoladigan xulosa yozasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Insho: xulosa",
+    "min": 12,
+    "explain": "Xulosa yangi dalil keltirmaydi va kirishni so‘zma-so‘z takrorlamaydi. U «Xo‘sh, nima bo‘pti?» degan savolga javob beradi.\n\n**Xulosa qoliplari:**\n**делать / сделать вывод** (о + predl. yoki **что**): [[Можно сделать вывод, что терпение важнее.]] — Sabr muhimroq degan xulosa qilish mumkin.\n**приходить / прийти к** + dat.: [[Мы приходим к простому выводу.]] — Oddiy xulosaga kelamiz.\n**вытекать из** + rod.: [[Из этого вытекает простая истина.]] — Bundan oddiy haqiqat kelib chiqadi.\n**сводиться к** + dat.: [[Всё сводится к доверию.]] — Hammasi ishonchga borib taqaladi.\n**обобщать / обобщить** + vin.: [[Обобщая сказанное, отмечу главное.]] — Aytilganni umumlashtirib, asosiysini qayd etaman.\n**зависеть от** + rod.: [[Ответ зависит от нас.]] — Javob bizga bog‘liq.\nBoshlanish: [[Итак]], [[Таким образом]] (vergul bilan), [[В заключение]] (vergulsiz): [[В заключение хочу вернуться к началу.]]\n\n**Ravishdosh qoidasi:** harakat egasi bitta bo‘lsin. To‘g‘ri: [[Подводя итог, я повторю главное.]] Xato: «Подводя итог, мне хочется…» — [[мне]] ega emas.\n\n**Uch xil yakun:**\n**halqa** — kirishga qaytish: [[Теперь я знаю, что ответил бы тому мальчику.]]\n**ko‘lam** — shaxsiydan umumiyga: [[Так бывает не только в школе, но и в жизни.]]\n**ochiq savol**: [[Готовы ли мы слушать?]]\n\n**Faqat «keyin» emas, «demak»:** [[Значит ли это, что мечта бесполезна? Вовсе нет.]] — Bu orzu befoyda deganimi? Aslo.\n\n⚠️ [[в заключение]] (oxiri **-е**) — «yakunda»; [[в заключении]] (oxiri **-и**) — «xulosa qismida» yoki «qamoqda»: [[В заключении статьи автор спорит с собой.]] — Maqolaning xulosasida muallif o‘zi bilan bahslashadi. O‘zbekcha «xulosa» ham [[вывод]] (fikr), ham [[заключение]] (matn qismi), ham [[резюме]] (qisqa bayon) — joyiga qarab tanlang.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[В ___ хочу поблагодарить читателя.]] (yakunda)",
+      "opts": [
+       "заключении",
+       "заключение",
+       "заключением",
+       "заключения"
+      ],
+      "a": "заключение",
+      "why": "«Yakunda» — [[в заключение]], vinitelniy.",
+      "sayA": "В заключение хочу поблагодарить читателя."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы пришли ___ неожиданному выводу.]]",
+      "opts": [
+       "в",
+       "к",
+       "на",
+       "о"
+      ],
+      "a": "к",
+      "why": "**прийти к** + datelniy.",
+      "sayA": "Мы пришли к неожиданному выводу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Из сказанного ___ несколько выводов.]]",
+      "opts": [
+       "вытекая",
+       "вытекать",
+       "вытекал",
+       "вытекает"
+      ],
+      "a": "вытекает",
+      "why": "**несколько** + rod. ko‘plik — fe’l birlikda; o‘tgan zamonda «вытекало» bo‘lardi.",
+      "sayA": "Из сказанного вытекает несколько выводов."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri?",
+      "opts": [
+       "Обобщая сказанное, появился вывод.",
+       "Обобщая сказанное, мне видно главное.",
+       "Обобщая сказанное, я назову главное.",
+       "Обобщая сказанное, мысль становится яснее."
+      ],
+      "a": "Обобщая сказанное, я назову главное.",
+      "why": "Ravishdosh va fe’lning egasi bitta: [[я назову]].",
+      "sayA": "я назову"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Весь спор сводится ___ одному вопросу.]]",
+      "opts": [
+       "в",
+       "от",
+       "к",
+       "на"
+      ],
+      "a": "к",
+      "why": "**сводиться к** + datelniy.",
+      "sayA": "Весь спор сводится к одному вопросу."
+     },
+     {
+      "t": "mcq",
+      "q": "Inshoning oxirgi gapi uchun qaysi biri yaramaydi?",
+      "opts": [
+       "Есть ещё один довод, который я забыл привести.",
+       "Готовы ли мы замолчать хотя бы на минуту?",
+       "Так тишина снова научила меня слышать.",
+       "Выбор, как и прежде, остаётся за нами."
+      ],
+      "a": "Есть ещё один довод, который я забыл привести.",
+      "why": "Xulosada yangi dalil boshlanmaydi."
+     },
+     {
+      "t": "gap",
+      "q": "«Muallif qanday xulosaga keladi?»: [[К какому ___ приходит автор?]]",
+      "a": "выводу",
+      "why": "**приходить к выводу** — datelniy.",
+      "sayA": "К какому выводу приходит автор?"
+     },
+     {
+      "t": "gap",
+      "q": "«Natija o‘zimizga bog‘liq» (мы): [[Результат зависит от ___ самих.]]",
+      "a": "нас",
+      "why": "**зависеть от** + roditelniy.",
+      "sayA": "Результат зависит от нас самих."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "делать вывод",
+      "pos": "",
+      "uz": "xulosa qilmoq",
+      "ex": "Не спеши делать вывод. — Xulosa qilishga shoshilma",
+      "pic": "🧠"
+     },
+     {
+      "w": "обобщать сказанное",
+      "pos": "",
+      "uz": "aytilganni umumlashtirmoq",
+      "ex": "В конце автор обобщает сказанное. — Oxirida muallif aytilganni umumlashtiradi",
+      "pic": "🧺"
+     },
+     {
+      "w": "вытекать",
+      "pos": "",
+      "uz": "kelib chiqmoq (mantiqan)",
+      "ex": "Отсюда вытекает важная мысль. — Bundan muhim fikr kelib chiqadi",
+      "pic": "💧"
+     },
+     {
+      "w": "кольцевая композиция",
+      "pos": "",
+      "uz": "halqa kompozitsiya",
+      "ex": "В рассказе использована кольцевая композиция. — Hikoyada halqa kompozitsiya qo‘llangan",
+      "pic": "⭕"
+     },
+     {
+      "w": "открытый финал",
+      "pos": "",
+      "uz": "ochiq yakun",
+      "ex": "Мне нравится открытый финал. — Menga ochiq yakun yoqadi",
+      "pic": "🚪"
+     },
+     {
+      "w": "назидание",
+      "pos": "",
+      "uz": "pand-nasihat",
+      "ex": "Читателю не нужно назидание. — O‘quvchiga pand-nasihat kerak emas",
+      "pic": "☝️"
+     },
+     {
+      "w": "послевкусие",
+      "pos": "",
+      "uz": "ta’sir, keyin qoladigan ta’m",
+      "ex": "Книга оставила приятное послевкусие. — Kitob yoqimli ta’sir qoldirdi",
+      "pic": "🍵"
+     },
+     {
+      "w": "переосмысливать",
+      "pos": "",
+      "uz": "qayta anglab, boshqacha qaramoq",
+      "ex": "С годами мы переосмысливаем детство. — Yillar o‘tib bolalikka boshqacha qaraymiz",
+      "pic": "🔄"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qadimiy",
+       "band (she’rda)",
+       "karyera, mansabda o‘sish",
+       "aytilganni umumlashtirmoq"
+      ],
+      "a": "aytilganni umumlashtirmoq",
+      "why": "[[обобщать сказанное]] — aytilganni umumlashtirmoq.",
+      "say": "обобщать сказанное"
+     },
+     {
+      "t": "mcq",
+      "q": "«qayta anglab, boshqacha qaramoq» ruschada qaysi?",
+      "opts": [
+       "взнос",
+       "крутиться как белка в колесе",
+       "переосмысливать",
+       "устройство"
+      ],
+      "a": "переосмысливать",
+      "why": "[[С годами мы переосмысливаем детство.]] — Yillar o‘tib bolalikka boshqacha qaraymiz.",
+      "sayA": "переосмысливать"
+     },
+     {
+      "t": "mcq",
+      "q": "«xulosa qilmoq» ruschada qaysi?",
+      "opts": [
+       "схема",
+       "делать вывод",
+       "мелькнуть",
+       "градусник"
+      ],
+      "a": "делать вывод",
+      "why": "[[Не спеши делать вывод.]] — Xulosa qilishga shoshilma.",
+      "sayA": "делать вывод"
+     },
+     {
+      "t": "mcq",
+      "q": "«ochiq yakun» ruschada qaysi?",
+      "opts": [
+       "предвзятый",
+       "лаборатория",
+       "открытый финал",
+       "лист"
+      ],
+      "a": "открытый финал",
+      "why": "[[Мне нравится открытый финал.]] — Menga ochiq yakun yoqadi.",
+      "sayA": "открытый финал"
+     },
+     {
+      "t": "mcq",
+      "q": "«kelib chiqmoq (mantiqan)» ruschada qaysi?",
+      "opts": [
+       "мечта",
+       "вытекать",
+       "измерение",
+       "закладка"
+      ],
+      "a": "вытекать",
+      "why": "[[Отсюда вытекает важная мысль.]] — Bundan muhim fikr kelib chiqadi.",
+      "sayA": "вытекать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кольцевая композиция]] — ma’nosi?",
+      "opts": [
+       "afisha",
+       "janub",
+       "tumanli",
+       "halqa kompozitsiya"
+      ],
+      "a": "halqa kompozitsiya",
+      "why": "[[В рассказе использована кольцевая композиция.]] — Hikoyada halqa kompozitsiya qo‘llangan.",
+      "say": "кольцевая композиция"
+     },
+     {
+      "t": "mcq",
+      "q": "«aytilganni umumlashtirmoq» ruschada qaysi?",
+      "opts": [
+       "обобщать сказанное",
+       "электричество",
+       "смог",
+       "голова"
+      ],
+      "a": "обобщать сказанное",
+      "why": "[[В конце автор обобщает сказанное.]] — Oxirida muallif aytilganni umumlashtiradi.",
+      "sayA": "обобщать сказанное"
+     },
+     {
+      "t": "mcq",
+      "q": "[[открытый финал]] — ma’nosi?",
+      "opts": [
+       "issiq (havo, kun)",
+       "hodisa",
+       "mehribon, rahmdil",
+       "ochiq yakun"
+      ],
+      "a": "ochiq yakun",
+      "why": "[[Мне нравится открытый финал.]] — Menga ochiq yakun yoqadi.",
+      "say": "открытый финал"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "lampa, chiroq",
+       "ayiq",
+       "halqa kompozitsiya",
+       "tumanli"
+      ],
+      "a": "halqa kompozitsiya",
+      "why": "[[кольцевая композиция]] — halqa kompozitsiya.",
+      "say": "кольцевая композиция"
+     },
+     {
+      "t": "mcq",
+      "q": "[[делать вывод]] — ma’nosi?",
+      "opts": [
+       "qayta anglab, boshqacha qaramoq",
+       "xulosa qilmoq",
+       "tarqatmoq",
+       "idish-tovoq"
+      ],
+      "a": "xulosa qilmoq",
+      "why": "[[Не спеши делать вывод.]] — Xulosa qilishga shoshilma.",
+      "say": "делать вывод"
+     },
+     {
+      "t": "mcq",
+      "q": "[[послевкусие]] — ma’nosi?",
+      "opts": [
+       "inflyatsiya, pul qadrsizlanishi",
+       "ajralmas (do‘st)",
+       "planetariy",
+       "ta’sir, keyin qoladigan ta’m"
+      ],
+      "a": "ta’sir, keyin qoladigan ta’m",
+      "why": "[[Книга оставила приятное послевкусие.]] — Kitob yoqimli ta’sir qoldirdi.",
+      "say": "послевкусие"
+     },
+     {
+      "t": "mcq",
+      "q": "«halqa kompozitsiya» ruschada qaysi?",
+      "opts": [
+       "включать",
+       "кольцевая композиция",
+       "мазь",
+       "игрушка"
+      ],
+      "a": "кольцевая композиция",
+      "why": "[[В рассказе использована кольцевая композиция.]] — Hikoyada halqa kompozitsiya qo‘llangan.",
+      "sayA": "кольцевая композиция"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shaharlik",
+       "odam, inson",
+       "qozoncha, kastryulka",
+       "ochiq yakun"
+      ],
+      "a": "ochiq yakun",
+      "why": "[[открытый финал]] — ochiq yakun.",
+      "say": "открытый финал"
+     },
+     {
+      "t": "mcq",
+      "q": "[[переосмысливать]] — ma’nosi?",
+      "opts": [
+       "manzara",
+       "dunyo xaritasi",
+       "qayta anglab, boshqacha qaramoq",
+       "qahva"
+      ],
+      "a": "qayta anglab, boshqacha qaramoq",
+      "why": "[[С годами мы переосмысливаем детство.]] — Yillar o‘tib bolalikka boshqacha qaraymiz.",
+      "say": "переосмысливать"
+     },
+     {
+      "t": "mcq",
+      "q": "«ta’sir, keyin qoladigan ta’m» ruschada qaysi?",
+      "opts": [
+       "послевкусие",
+       "сдержанный",
+       "праздновать",
+       "упрёк"
+      ],
+      "a": "послевкусие",
+      "why": "[[Книга оставила приятное послевкусие.]] — Kitob yoqimli ta’sir qoldirdi.",
+      "sayA": "послевкусие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обобщать сказанное]] — ma’nosi?",
+      "opts": [
+       "aytilganni umumlashtirmoq",
+       "filarmoniya",
+       "sport zali",
+       "bolalar"
+      ],
+      "a": "aytilganni umumlashtirmoq",
+      "why": "[[В конце автор обобщает сказанное.]] — Oxirida muallif aytilganni umumlashtiradi.",
+      "say": "обобщать сказанное"
+     },
+     {
+      "t": "mcq",
+      "q": "[[назидание]] — ma’nosi?",
+      "opts": [
+       "pand-nasihat",
+       "gajet, kichik elektron qurilma",
+       "to‘rt",
+       "(gazetadagi) kichik xabar"
+      ],
+      "a": "pand-nasihat",
+      "why": "[[Читателю не нужно назидание.]] — O‘quvchiga pand-nasihat kerak emas.",
+      "say": "назидание"
+     },
+     {
+      "t": "mcq",
+      "q": "«pand-nasihat» ruschada qaysi?",
+      "opts": [
+       "квартплата",
+       "назидание",
+       "сын",
+       "увольнение"
+      ],
+      "a": "назидание",
+      "why": "[[Читателю не нужно назидание.]] — O‘quvchiga pand-nasihat kerak emas.",
+      "sayA": "назидание"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вытекать]] — ma’nosi?",
+      "opts": [
+       "quvnoq, xursand",
+       "bo‘ri",
+       "kelib chiqmoq (mantiqan)",
+       "umid"
+      ],
+      "a": "kelib chiqmoq (mantiqan)",
+      "why": "[[Отсюда вытекает важная мысль.]] — Bundan muhim fikr kelib chiqadi.",
+      "say": "вытекать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kasal bo‘lmoq, og‘rimoq",
+       "kelib chiqmoq (mantiqan)",
+       "ustaxona",
+       "ryukzak, orqa sumka"
+      ],
+      "a": "kelib chiqmoq (mantiqan)",
+      "why": "[[вытекать]] — kelib chiqmoq (mantiqan).",
+      "say": "вытекать"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Письмо, которое не пришло\nВ ящике моего стола лежит конверт без марки. Десять лет назад я написала письмо подруге, уехавшей в другой город, и не отправила: было лень идти на почту. В тот же вечер я набрала ей короткое сообщение и отправила весёлую картинку.\nС тех пор мы обменялись тысячами сообщений. Казалось бы, чего ещё желать? Мы знаем друг о друге всё: кто что ел, где был и какую обувь купил. Однако недавно, перечитывая нашу переписку, я заметила странную вещь. В ней нет ни одной мысли длиннее двух строк. Мы постоянно были на связи и почти не разговаривали.\nБумажное письмо устроено иначе. Его нельзя отправить не подумав, в нём нельзя исправить слово незаметно. Пока пишешь, собеседник словно сидит напротив и терпеливо ждёт. Именно ожидание заставляет нас выбирать главное. К тому же письмо живёт долго: бабушка до сих пор хранит открытки, которым больше шестидесяти лет, а мой прошлый телефон унёс с собой всю мою юность.\nЗначит ли это, что нужно отказаться от сообщений? Вовсе нет. Они незаменимы, когда надо спросить, купить ли хлеба. Из сказанного вытекает лишь одно: быстрые слова хороши для быстрых дел, а для дружбы нужны медленные.\nИтак, всё сводится не к бумаге, а ко времени, которое мы готовы подарить другому. Можно написать глубокое письмо и на экране, только почему-то мы этого почти никогда не делаем.\nВчера я достала старый конверт и перечитала те четыре страницы. Многое в них было наивно, но ни одной строки мне не захотелось стереть. Сегодня утром я купила марку.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Xat nega jo‘natilmagan?",
+      "opts": [
+       "Marka qimmat bo‘lgan",
+       "Manzil yo‘qolgan",
+       "Pochtaga borishga erinilgan",
+       "Dugonasi xafa bo‘lgan"
+      ],
+      "a": "Pochtaga borishga erinilgan",
+      "why": "[[Было лень идти на почту.]]",
+      "sayA": "Было лень идти на почту."
+     },
+     {
+      "t": "mcq",
+      "q": "Yozishmalarni qayta o‘qib muallif nimani sezdi?",
+      "opts": [
+       "Dugonasi javob bermagan",
+       "Ikki qatordan uzun fikr yo‘q",
+       "Xatolar ko‘p",
+       "Xabarlar juda kam"
+      ],
+      "a": "Ikki qatordan uzun fikr yo‘q",
+      "why": "[[В ней нет ни одной мысли длиннее двух строк.]]",
+      "sayA": "В ней нет ни одной мысли длиннее двух строк."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallif qanday xulosaga keladi?",
+      "opts": [
+       "Do‘stlik uchun shoshilmay aytilgan so‘z kerak",
+       "Eski do‘stlarni unutish kerak",
+       "Qog‘oz telefondan arzon",
+       "Xabarlardan voz kechish kerak"
+      ],
+      "a": "Do‘stlik uchun shoshilmay aytilgan so‘z kerak",
+      "why": "[[Быстрые слова хороши для быстрых дел, а для дружбы нужны медленные.]]",
+      "sayA": "Быстрые слова хороши для быстрых дел, а для дружбы нужны медленные."
+     },
+     {
+      "t": "mcq",
+      "q": "«Men marka sotib oldim» yakuni nimani anglatadi?",
+      "opts": [
+       "Eski xat nihoyat jo‘natiladi",
+       "Muallif marka yig‘a boshladi",
+       "Marka bugun arzonlashdi",
+       "Muallif yangi xat yozmaydi"
+      ],
+      "a": "Eski xat nihoyat jo‘natiladi",
+      "why": "Halqa yakun: boshida markasiz konvert bor edi — [[Сегодня утром я купила марку.]]",
+      "sayA": "Сегодня утром я купила марку."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Последний абзац",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Почему вы вычеркнули весь мой последний абзац? Я работала над ним два часа.\nB: Потому что вы слово в слово повторили вступление, а потом прочитали читателю мораль.\nA: Разве заключение не должно повторять главную мысль?\nB: Должно вернуться к ней, но уже с тем, что читатель узнал по дороге.\nA: То есть начало и конец похожи, как два конца одной улицы?\nB: Отличное сравнение! Улица та же, только вы теперь стоите на другой стороне.\nA: Тогда я закончу не призывом, а вопросом и оставлю открытый финал.\nB: Хорошо, только проверьте, чтобы ответ на него вытекал из вашего текста.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Потому что вы слово в слово повторили вступление, а потом прочитали читателю мораль.",
+       "Почему вы вычеркнули весь мой последний абзац? Я работала над ним два часа.",
+       "Хорошо, только проверьте, чтобы ответ на него вытекал из вашего текста.",
+       "Должно вернуться к ней, но уже с тем, что читатель узнал по дороге."
+      ],
+      "a": "Почему вы вычеркнули весь мой последний абзац? Я работала над ним два часа.",
+      "why": "[[Почему вы вычеркнули весь мой последний абзац? Я работала над ним два часа.]]",
+      "say": "Почему вы вычеркнули весь мой последний абзац? Я работала над ним два часа."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тогда я закончу не призывом, а вопросом и оставлю открытый финал.",
+       "Должно вернуться к ней, но уже с тем, что читатель узнал по дороге.",
+       "Отличное сравнение! Улица та же, только вы теперь стоите на другой стороне.",
+       "Потому что вы слово в слово повторили вступление, а потом прочитали читателю мораль."
+      ],
+      "a": "Потому что вы слово в слово повторили вступление, а потом прочитали читателю мораль.",
+      "why": "[[Потому что вы слово в слово повторили вступление, а потом прочитали читателю мораль.]]",
+      "say": "Потому что вы слово в слово повторили вступление, а потом прочитали читателю мораль."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Отличное сравнение! Улица та же, только вы теперь стоите на другой стороне.",
+       "Должно вернуться к ней, но уже с тем, что читатель узнал по дороге.",
+       "Разве заключение не должно повторять главную мысль?",
+       "То есть начало и конец похожи, как два конца одной улицы?"
+      ],
+      "a": "Разве заключение не должно повторять главную мысль?",
+      "why": "[[Разве заключение не должно повторять главную мысль?]]",
+      "say": "Разве заключение не должно повторять главную мысль?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Почему вы вычеркнули весь мой последний абзац? Я работала над ним два часа.",
+       "Потому что вы слово в слово повторили вступление, а потом прочитали читателю мораль.",
+       "Разве заключение не должно повторять главную мысль?",
+       "Должно вернуться к ней, но уже с тем, что читатель узнал по дороге."
+      ],
+      "a": "Должно вернуться к ней, но уже с тем, что читатель узнал по дороге.",
+      "why": "[[Должно вернуться к ней, но уже с тем, что читатель узнал по дороге.]]",
+      "say": "Должно вернуться к ней, но уже с тем, что читатель узнал по дороге."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тогда я закончу не призывом, а вопросом и оставлю открытый финал.",
+       "Разве заключение не должно повторять главную мысль?",
+       "То есть начало и конец похожи, как два конца одной улицы?",
+       "Должно вернуться к ней, но уже с тем, что читатель узнал по дороге."
+      ],
+      "a": "То есть начало и конец похожи, как два конца одной улицы?",
+      "why": "[[То есть начало и конец похожи, как два конца одной улицы?]]",
+      "say": "То есть начало и конец похожи, как два конца одной улицы?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тогда я закончу не призывом, а вопросом и оставлю открытый финал.",
+       "Отличное сравнение! Улица та же, только вы теперь стоите на другой стороне.",
+       "Потому что вы слово в слово повторили вступление, а потом прочитали читателю мораль.",
+       "Почему вы вычеркнули весь мой последний абзац? Я работала над ним два часа."
+      ],
+      "a": "Отличное сравнение! Улица та же, только вы теперь стоите на другой стороне.",
+      "why": "[[Отличное сравнение! Улица та же, только вы теперь стоите на другой стороне.]]",
+      "say": "Отличное сравнение! Улица та же, только вы теперь стоите на другой стороне."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Разве заключение не должно повторять главную мысль?",
+       "Должно вернуться к ней, но уже с тем, что читатель узнал по дороге.",
+       "Тогда я закончу не призывом, а вопросом и оставлю открытый финал.",
+       "Хорошо, только проверьте, чтобы ответ на него вытекал из вашего текста."
+      ],
+      "a": "Тогда я закончу не призывом, а вопросом и оставлю открытый финал.",
+      "why": "[[Тогда я закончу не призывом, а вопросом и оставлю открытый финал.]]",
+      "say": "Тогда я закончу не призывом, а вопросом и оставлю открытый финал."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "То есть начало и конец похожи, как два конца одной улицы?",
+       "Хорошо, только проверьте, чтобы ответ на него вытекал из вашего текста.",
+       "Разве заключение не должно повторять главную мысль?",
+       "Отличное сравнение! Улица та же, только вы теперь стоите на другой стороне."
+      ],
+      "a": "Хорошо, только проверьте, чтобы ответ на него вытекал из вашего текста.",
+      "why": "[[Хорошо, только проверьте, чтобы ответ на него вытекал из вашего текста.]]",
+      "say": "Хорошо, только проверьте, чтобы ответ на него вытекал из вашего текста."
+     },
+     {
+      "t": "mcq",
+      "q": "Oxirgi xatboshi nega o‘chirildi?",
+      "opts": [
+       "juda qisqa bo‘lgan",
+       "yangi dalil qo‘shilgan",
+       "imlo xatolari bo‘lgan",
+       "kirish takrorlangan va nasihat qilingan"
+      ],
+      "a": "kirish takrorlangan va nasihat qilingan",
+      "why": "[[Вы слово в слово повторили вступление.]]",
+      "say": "Потому что вы слово в слово повторили вступление, а потом прочитали читателю мораль."
+     },
+     {
+      "t": "mcq",
+      "q": "Xulosa asosiy fikrga qanday qaytishi kerak?",
+      "opts": [
+       "so‘zma-so‘z",
+       "hazil bilan",
+       "o‘quvchi yo‘l-yo‘lakay bilganlari bilan",
+       "raqamlar bilan"
+      ],
+      "a": "o‘quvchi yo‘l-yo‘lakay bilganlari bilan",
+      "why": "[[с тем, что читатель узнал по дороге]]",
+      "say": "Должно вернуться к ней, но уже с тем, что читатель узнал по дороге."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallif inshoni nima bilan tugatmoqchi?",
+      "opts": [
+       "misol bilan",
+       "chaqiriq bilan",
+       "maqol bilan",
+       "savol bilan"
+      ],
+      "a": "savol bilan",
+      "why": "[[Закончу не призывом, а вопросом.]]",
+      "say": "Тогда я закончу не призывом, а вопросом и оставлю открытый финал."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Qisqa insho yozing: xulosasi halqa kompozitsiyada bo‘lsin (kirishdagi voqeaga qaytsin). Значит ли это, из сказанного вытекает, сводится к, прийти к выводу, итак dan foydalaning.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 120,
+    "min_words": 120,
+    "model": "На кухне у тёти висит тарелка с трещиной. В детстве я не понимал, зачем хранить испорченную вещь, и однажды даже хотел её выбросить. Тётя тогда только покачала головой. Теперь мне двадцать, и я часто думаю об этой тарелке. Мы живём среди новых вещей. Сломался чайник — покупаем другой, порвалась куртка — несём домой следующую. Это удобно, и спорить с удобством трудно. Однако вместе с вещами мы привыкаем менять и людей. Поссорились — значит, пора искать нового друга. Значит ли это, что любую трещину нужно терпеть? Вовсе нет. Бывает, что тарелку уже не спасти. Из сказанного вытекает другое: прежде чем выбрасывать, стоит попробовать склеить. Я пришёл к простому выводу. Верность сводится к умению видеть за трещиной целое. Итак, на прошлой неделе я спросил тётю, откуда у неё эта тарелка. Оказалось, дядя разбил её в день их знакомства и сам же склеил. С тех пор прошло тридцать лет, и они до сих пор смеются над этой историей.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 350,
+  "title": "50-hafta takrori: insho",
+  "focus": "Kirish, tezis, dalil, bog‘lanish, qarshi fikr va xulosani bitta inshoga birlashtirasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 50-hafta takrori: insho",
+    "min": 12,
+    "explain": "**Kirish:** ilgak → masala → tezis.\n[[Речь идёт о доверии.]] (**о** + predl.) · [[Эссе посвящено дружбе.]] (dat.) · [[Проблема заключается в том, что мы спешим.]] · [[Вопрос встаёт перед каждым.]] (tvor.)\n\n**Tezis:** bahslashsa bo‘ladigan bitta aniq fikr.\n[[Я придерживаюсь другого мнения.]] (rod.) · [[Я убеждена в этом.]] (predl.) · [[Я согласен с автором.]] (tvor.) · [[Я считаю спор полезным.]] (vin. + tvor.) · [[Это не столько труд, сколько радость.]] · [[Вряд ли он прав.]]\n\n**Dalil:** fikr → dalil → misol → izoh.\n[[Приведу пример.]] · [[Автор ссылается на опыт.]] (vin.) · [[Это свидетельствует о многом.]] (predl.) · [[довод в пользу чтения]] (rod.) · [[Данные показывают рост.]]\n\n**Bog‘lanish:** прежде всего, кроме того, иными словами, следовательно, таким образом — vergul bilan; **поэтому, зато** — vergulsiz; **однако** gap boshida vergulsiz: [[Он спорил, однако уступил.]] Takrorni oling: «главная суть» emas, [[суть]].\n\n**Qarshi fikr:** [[Мне могут возразить, что это трудно.]] · [[В этом есть доля правды.]] · [[При всех недостатках план хорош.]] · [[Как ни странно, он прав.]] · [[И всё же я не согласен.]]\n\n**Xulosa:** [[Мы пришли к выводу.]] (dat.) · [[Всё сводится к терпению.]] (dat.) · [[Из этого вытекает главное.]] · [[Обобщая сказанное, я назову главное.]] (ega bitta!) · [[В заключение хочу вернуться к началу.]]\n\n**Tahrir ro‘yxati:** 1) tezis bitta gapmi? 2) har bir misoldan keyin izoh bormi? 3) xatboshilarning birinchi gaplari hikoya bo‘ladimi? 4) ravishdosh egasi to‘g‘rimi? 5) xulosada yangi dalil yo‘qmi?\n\n⚠️ Eng ko‘p uchraydigan uch xato: [[по-моему]] chiziqcha bilan; [[несмотря на]] qo‘shib; [[в заключение]] — oxiri **-е**.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Эта статья посвящена ___ молодёжи.]]",
+      "opts": [
+       "проблемами",
+       "проблемам",
+       "о проблемах",
+       "проблемы"
+      ],
+      "a": "проблемам",
+      "why": "**посвящён** + datelniy, predlogsiz.",
+      "sayA": "Эта статья посвящена проблемам молодёжи."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda boshqaruv to‘g‘ri?",
+      "opts": [
+       "Автор опирается к личному опыту.",
+       "Автор опирается на личный опыт.",
+       "Автор опирается личным опытом.",
+       "Автор опирается о личном опыте."
+      ],
+      "a": "Автор опирается на личный опыт.",
+      "why": "**опираться на** + vinitelniy."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это не столько наказание, ___ урок.]]",
+      "opts": [
+       "чем",
+       "столько",
+       "сколько",
+       "но"
+      ],
+      "a": "сколько",
+      "why": "**не столько …, сколько …**",
+      "sayA": "Это не столько наказание, сколько урок."
+     },
+     {
+      "t": "mcq",
+      "q": "[[При ___ уважении я не могу согласиться.]]",
+      "opts": [
+       "всего",
+       "всей",
+       "всём",
+       "всеми"
+      ],
+      "a": "всём",
+      "why": "**при** + predlojniy, birlik: [[при всём уважении]].",
+      "sayA": "При всём уважении я не могу согласиться."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri?",
+      "opts": [
+       "Перечитав эссе, нашлись две ошибки.",
+       "Перечитав эссе, я нашла две ошибки.",
+       "Перечитав эссе, мне понравилось начало.",
+       "Перечитав эссе, стало грустно."
+      ],
+      "a": "Перечитав эссе, я нашла две ошибки.",
+      "why": "Ravishdosh va fe’lning egasi bitta — [[я]].",
+      "sayA": "я"
+     },
+     {
+      "t": "mcq",
+      "q": "Tinish belgilari qaysi gapda to‘g‘ri?",
+      "opts": [
+       "Следовательно, нам нужен другой план.",
+       "Следовательно, нам нужен, другой план.",
+       "Следовательно нам нужен, другой план.",
+       "Следовательно нам, нужен другой план."
+      ],
+      "a": "Следовательно, нам нужен другой план.",
+      "why": "[[следовательно]] — kirish so‘z, vergul bilan ajratiladi.",
+      "sayA": "следовательно"
+     },
+     {
+      "t": "mcq",
+      "q": "«Bunda haqiqat ulushi bor» qaysi vazifani bajaradi?",
+      "opts": [
+       "yangi mavzuni boshlaydi",
+       "qarshi fikrning haq joyini tan oladi",
+       "misol keltiradi",
+       "inshoni yakunlaydi"
+      ],
+      "a": "qarshi fikrning haq joyini tan oladi",
+      "why": "[[В этом есть доля правды.]] — yon berish.",
+      "sayA": "В этом есть доля правды."
+     },
+     {
+      "t": "gap",
+      "q": "«Misol keltiraman» (привести): [[___ пример из жизни.]]",
+      "a": "приведу",
+      "why": "[[Приведу пример.]]",
+      "sayA": "приведу пример из жизни."
+     },
+     {
+      "t": "gap",
+      "q": "[[Всё сводится к простому ___.]] (qoida, правило)",
+      "a": "правилу",
+      "why": "**сводиться к** + datelniy.",
+      "sayA": "Всё сводится к простому правилу."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "расплывчатый",
+      "pos": "",
+      "uz": "noaniq, mavhum",
+      "ex": "Тезис слишком расплывчатый. — Tezis juda noaniq",
+      "pic": "🌫️"
+     },
+     {
+      "w": "наглядность",
+      "pos": "",
+      "uz": "ko‘rgazmalilik, yaqqollik",
+      "ex": "Примеры нужны для наглядности. — Misollar yaqqollik uchun kerak",
+      "pic": "👁️"
+     },
+     {
+      "w": "назидание",
+      "pos": "",
+      "uz": "pand-nasihat",
+      "ex": "Читателю не нужно назидание. — O‘quvchiga pand-nasihat kerak emas",
+      "pic": "☝️"
+     },
+     {
+      "w": "поспешное обобщение",
+      "pos": "",
+      "uz": "shoshma umumlashtirish",
+      "ex": "Осторожно, это поспешное обобщение. — Ehtiyot bo‘ling, bu shoshma umumlashtirish",
+      "pic": "🏃"
+     },
+     {
+      "w": "житейский опыт",
+      "pos": "",
+      "uz": "hayotiy tajriba",
+      "ex": "Ему помог житейский опыт. — Unga hayotiy tajribasi yordam berdi",
+      "pic": "🧓"
+     },
+     {
+      "w": "красная нить",
+      "pos": "",
+      "uz": "asosiy g‘oya (matn bo‘ylab o‘tuvchi)",
+      "ex": "Эта мысль проходит красной нитью. — Bu fikr butun matn bo‘ylab o‘tadi",
+      "pic": "🧵"
+     },
+     {
+      "w": "вытекать",
+      "pos": "",
+      "uz": "kelib chiqmoq (mantiqan)",
+      "ex": "Отсюда вытекает важная мысль. — Bundan muhim fikr kelib chiqadi",
+      "pic": "💧"
+     },
+     {
+      "w": "идти на уступки",
+      "pos": "",
+      "uz": "yon bermoq",
+      "ex": "Мудрый спорщик идёт на уступки. — Dono bahslashuvchi yon beradi",
+      "pic": "🤝"
+     },
+     {
+      "w": "частный случай",
+      "pos": "",
+      "uz": "xususiy hol",
+      "ex": "Это лишь частный случай. — Bu faqat xususiy hol",
+      "pic": "🔍"
+     },
+     {
+      "w": "парировать",
+      "pos": "",
+      "uz": "(e’tirozni) mohirona qaytarmoq",
+      "ex": "Он умело парирует любое возражение. — U har qanday e’tirozni mohirona qaytaradi",
+      "pic": "🤺"
+     },
+     {
+      "w": "вступительный абзац",
+      "pos": "",
+      "uz": "kirish xatboshisi",
+      "ex": "Вступительный абзац получился слишком длинным. — Kirish xatboshisi juda uzun chiqdi",
+      "pic": "📄"
+     },
+     {
+      "w": "следовательно",
+      "pos": "",
+      "uz": "demak, binobarin",
+      "ex": "Света нет, следовательно, лифт стоит. — Chiroq yo‘q, demak, lift to‘xtagan",
+      "pic": "➡️"
+     },
+     {
+      "w": "веский довод",
+      "pos": "",
+      "uz": "salmoqli dalil",
+      "ex": "Нужен более веский довод. — Salmoqliroq dalil kerak",
+      "pic": "⚖️"
+     },
+     {
+      "w": "приводить пример",
+      "pos": "",
+      "uz": "misol keltirmoq",
+      "ex": "Учитель всегда приводит простой пример. — O‘qituvchi doim oddiy misol keltiradi",
+      "pic": "📌"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«kirish xatboshisi» ruschada qaysi?",
+      "opts": [
+       "возраст",
+       "уныние",
+       "вступительный абзац",
+       "пропускать мимо ушей"
+      ],
+      "a": "вступительный абзац",
+      "why": "[[Вступительный абзац получился слишком длинным.]] — Kirish xatboshisi juda uzun chiqdi.",
+      "sayA": "вступительный абзац"
+     },
+     {
+      "t": "mcq",
+      "q": "[[назидание]] — ma’nosi?",
+      "opts": [
+       "piyoz",
+       "pishloq",
+       "pand-nasihat",
+       "davra; kompaniya"
+      ],
+      "a": "pand-nasihat",
+      "why": "[[Читателю не нужно назидание.]] — O‘quvchiga pand-nasihat kerak emas.",
+      "say": "назидание"
+     },
+     {
+      "t": "mcq",
+      "q": "«pand-nasihat» ruschada qaysi?",
+      "opts": [
+       "фотоаппарат",
+       "проницательный",
+       "больница",
+       "назидание"
+      ],
+      "a": "назидание",
+      "why": "[[Читателю не нужно назидание.]] — O‘quvchiga pand-nasihat kerak emas.",
+      "sayA": "назидание"
+     },
+     {
+      "t": "mcq",
+      "q": "«demak, binobarin» ruschada qaysi?",
+      "opts": [
+       "нет",
+       "аптечка",
+       "загадочный",
+       "следовательно"
+      ],
+      "a": "следовательно",
+      "why": "[[Света нет, следовательно, лифт стоит.]] — Chiroq yo‘q, demak, lift to‘xtagan.",
+      "sayA": "следовательно"
+     },
+     {
+      "t": "mcq",
+      "q": "«(e’tirozni) mohirona qaytarmoq» ruschada qaysi?",
+      "opts": [
+       "влияние",
+       "телеканал",
+       "парировать",
+       "свисток"
+      ],
+      "a": "парировать",
+      "why": "[[Он умело парирует любое возражение.]] — U har qanday e’tirozni mohirona qaytaradi.",
+      "sayA": "парировать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[расплывчатый]] — ma’nosi?",
+      "opts": [
+       "zarar",
+       "abonement (muddatli chipta)",
+       "noaniq, mavhum",
+       "devor"
+      ],
+      "a": "noaniq, mavhum",
+      "why": "[[Тезис слишком расплывчатый.]] — Tezis juda noaniq.",
+      "say": "расплывчатый"
+     },
+     {
+      "t": "mcq",
+      "q": "«asosiy g‘oya (matn bo‘ylab o‘tuvchi)» ruschada qaysi?",
+      "opts": [
+       "банк",
+       "поспешный",
+       "мозаика",
+       "красная нить"
+      ],
+      "a": "красная нить",
+      "why": "[[Эта мысль проходит красной нитью.]] — Bu fikr butun matn bo‘ylab o‘tadi.",
+      "sayA": "красная нить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вступительный абзац]] — ma’nosi?",
+      "opts": [
+       "kolbasa",
+       "kirish xatboshisi",
+       "hech qachon",
+       "daqiqa"
+      ],
+      "a": "kirish xatboshisi",
+      "why": "[[Вступительный абзац получился слишком длинным.]] — Kirish xatboshisi juda uzun chiqdi.",
+      "say": "вступительный абзац"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поспешное обобщение]] — ma’nosi?",
+      "opts": [
+       "raqam belgisi",
+       "shoshma umumlashtirish",
+       "belgi",
+       "orzu qilmoq"
+      ],
+      "a": "shoshma umumlashtirish",
+      "why": "[[Осторожно, это поспешное обобщение.]] — Ehtiyot bo‘ling, bu shoshma umumlashtirish.",
+      "say": "поспешное обобщение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[красная нить]] — ma’nosi?",
+      "opts": [
+       "otlanmoq, niyat qilmoq",
+       "asbob",
+       "asosiy g‘oya (matn bo‘ylab o‘tuvchi)",
+       "to‘ng‘illamoq"
+      ],
+      "a": "asosiy g‘oya (matn bo‘ylab o‘tuvchi)",
+      "why": "[[Эта мысль проходит красной нитью.]] — Bu fikr butun matn bo‘ylab o‘tadi.",
+      "say": "красная нить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[парировать]] — ma’nosi?",
+      "opts": [
+       "chipta, bilet",
+       "ustun, simyog‘och",
+       "tomoshabin",
+       "(e’tirozni) mohirona qaytarmoq"
+      ],
+      "a": "(e’tirozni) mohirona qaytarmoq",
+      "why": "[[Он умело парирует любое возражение.]] — U har qanday e’tirozni mohirona qaytaradi.",
+      "say": "парировать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[следовательно]] — ma’nosi?",
+      "opts": [
+       "o‘qimoq, ta’lim olmoq",
+       "suratga olmoq",
+       "transport",
+       "demak, binobarin"
+      ],
+      "a": "demak, binobarin",
+      "why": "[[Света нет, следовательно, лифт стоит.]] — Chiroq yo‘q, demak, lift to‘xtagan.",
+      "say": "следовательно"
+     },
+     {
+      "t": "mcq",
+      "q": "«misol keltirmoq» ruschada qaysi?",
+      "opts": [
+       "приводить пример",
+       "отдыхающий",
+       "оппонент",
+       "понимать"
+      ],
+      "a": "приводить пример",
+      "why": "[[Учитель всегда приводит простой пример.]] — O‘qituvchi doim oddiy misol keltiradi.",
+      "sayA": "приводить пример"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вытекать]] — ma’nosi?",
+      "opts": [
+       "qila olmoq",
+       "kelib chiqmoq (mantiqan)",
+       "esnamoq",
+       "yolg‘izlik"
+      ],
+      "a": "kelib chiqmoq (mantiqan)",
+      "why": "[[Отсюда вытекает важная мысль.]] — Bundan muhim fikr kelib chiqadi.",
+      "say": "вытекать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[идти на уступки]] — ma’nosi?",
+      "opts": [
+       "qofiya",
+       "yon bermoq",
+       "qarsak chalmoq",
+       "tez jahli chiqadigan"
+      ],
+      "a": "yon bermoq",
+      "why": "[[Мудрый спорщик идёт на уступки.]] — Dono bahslashuvchi yon beradi.",
+      "say": "идти на уступки"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sarlavha",
+       "insoflilik, odoblilik",
+       "hayotiy tajriba",
+       "sirop"
+      ],
+      "a": "hayotiy tajriba",
+      "why": "[[житейский опыт]] — hayotiy tajriba.",
+      "say": "житейский опыт"
+     },
+     {
+      "t": "mcq",
+      "q": "«shoshma umumlashtirish» ruschada qaysi?",
+      "opts": [
+       "поспешное обобщение",
+       "кухня",
+       "цель",
+       "башня"
+      ],
+      "a": "поспешное обобщение",
+      "why": "[[Осторожно, это поспешное обобщение.]] — Ehtiyot bo‘ling, bu shoshma umumlashtirish.",
+      "sayA": "поспешное обобщение"
+     },
+     {
+      "t": "mcq",
+      "q": "«yon bermoq» ruschada qaysi?",
+      "opts": [
+       "идти на уступки",
+       "красная нить",
+       "вникать",
+       "наркоз"
+      ],
+      "a": "идти на уступки",
+      "why": "[[Мудрый спорщик идёт на уступки.]] — Dono bahslashuvchi yon beradi.",
+      "sayA": "идти на уступки"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sxema",
+       "minnatdorchilik",
+       "xalaqit bermoq",
+       "ko‘rgazmalilik, yaqqollik"
+      ],
+      "a": "ko‘rgazmalilik, yaqqollik",
+      "why": "[[наглядность]] — ko‘rgazmalilik, yaqqollik.",
+      "say": "наглядность"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "galereya",
+       "qator",
+       "tor",
+       "kirish xatboshisi"
+      ],
+      "a": "kirish xatboshisi",
+      "why": "[[вступительный абзац]] — kirish xatboshisi.",
+      "say": "вступительный абзац"
+     },
+     {
+      "t": "mcq",
+      "q": "[[житейский опыт]] — ma’nosi?",
+      "opts": [
+       "konspekt",
+       "yuqtirmoq",
+       "hayotiy tajriba",
+       "shu yerda"
+      ],
+      "a": "hayotiy tajriba",
+      "why": "[[Ему помог житейский опыт.]] — Unga hayotiy tajribasi yordam berdi.",
+      "say": "житейский опыт"
+     },
+     {
+      "t": "mcq",
+      "q": "«hayotiy tajriba» ruschada qaysi?",
+      "opts": [
+       "житейский опыт",
+       "повязка",
+       "откладывать",
+       "сочувствие"
+      ],
+      "a": "житейский опыт",
+      "why": "[[Ему помог житейский опыт.]] — Unga hayotiy tajribasi yordam berdi.",
+      "sayA": "житейский опыт"
+     },
+     {
+      "t": "mcq",
+      "q": "«xususiy hol» ruschada qaysi?",
+      "opts": [
+       "рисунок",
+       "частный случай",
+       "песчаный",
+       "строительство"
+      ],
+      "a": "частный случай",
+      "why": "[[Это лишь частный случай.]] — Bu faqat xususiy hol.",
+      "sayA": "частный случай"
+     },
+     {
+      "t": "mcq",
+      "q": "[[частный случай]] — ma’nosi?",
+      "opts": [
+       "buvi",
+       "piyoz",
+       "zararli",
+       "xususiy hol"
+      ],
+      "a": "xususiy hol",
+      "why": "[[Это лишь частный случай.]] — Bu faqat xususiy hol.",
+      "say": "частный случай"
+     },
+     {
+      "t": "mcq",
+      "q": "[[наглядность]] — ma’nosi?",
+      "opts": [
+       "xijolat, noqulaylik",
+       "ko‘rgazmalilik, yaqqollik",
+       "yon berish",
+       "to‘plam, kolleksiya"
+      ],
+      "a": "ko‘rgazmalilik, yaqqollik",
+      "why": "[[Примеры нужны для наглядности.]] — Misollar yaqqollik uchun kerak.",
+      "say": "наглядность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приводить пример]] — ma’nosi?",
+      "opts": [
+       "to‘smoq, yopmoq (yo‘lni)",
+       "misol keltirmoq",
+       "shubha, ikkilanish",
+       "gulqog‘oz"
+      ],
+      "a": "misol keltirmoq",
+      "why": "[[Учитель всегда приводит простой пример.]] — O‘qituvchi doim oddiy misol keltiradi.",
+      "say": "приводить пример"
+     },
+     {
+      "t": "mcq",
+      "q": "[[веский довод]] — ma’nosi?",
+      "opts": [
+       "sahifa",
+       "illyuziya, ko‘z aldanishi",
+       "haqorat qilmoq",
+       "salmoqli dalil"
+      ],
+      "a": "salmoqli dalil",
+      "why": "[[Нужен более веский довод.]] — Salmoqliroq dalil kerak.",
+      "say": "веский довод"
+     },
+     {
+      "t": "mcq",
+      "q": "«noaniq, mavhum» ruschada qaysi?",
+      "opts": [
+       "привязанность",
+       "расплывчатый",
+       "попутчик",
+       "умный"
+      ],
+      "a": "расплывчатый",
+      "why": "[[Тезис слишком расплывчатый.]] — Tezis juda noaniq.",
+      "sayA": "расплывчатый"
+     },
+     {
+      "t": "mcq",
+      "q": "«salmoqli dalil» ruschada qaysi?",
+      "opts": [
+       "дерево",
+       "справа",
+       "раздевать",
+       "веский довод"
+      ],
+      "a": "веский довод",
+      "why": "[[Нужен более веский довод.]] — Salmoqliroq dalil kerak.",
+      "sayA": "веский довод"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qarshi odam, muxolif",
+       "noaniq, mavhum",
+       "kit",
+       "tirnalgan joy"
+      ],
+      "a": "noaniq, mavhum",
+      "why": "[[расплывчатый]] — noaniq, mavhum.",
+      "say": "расплывчатый"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘rgazmalilik, yaqqollik» ruschada qaysi?",
+      "opts": [
+       "сомнение",
+       "выхлопные газы",
+       "намекать",
+       "наглядность"
+      ],
+      "a": "наглядность",
+      "why": "[[Примеры нужны для наглядности.]] — Misollar yaqqollik uchun kerak.",
+      "sayA": "наглядность"
+     },
+     {
+      "t": "mcq",
+      "q": "«kelib chiqmoq (mantiqan)» ruschada qaysi?",
+      "opts": [
+       "водолаз",
+       "вытекать",
+       "стул",
+       "обрыв"
+      ],
+      "a": "вытекать",
+      "why": "[[Отсюда вытекает важная мысль.]] — Bundan muhim fikr kelib chiqadi.",
+      "sayA": "вытекать"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Право на скуку\n«Мне скучно», — сказал мой шестилетний племянник и лёг на ковёр лицом вниз. Сестра тут же начала предлагать: мультфильм, краски, конструктор, парк. Я же поймал себя на странной мысли: а зачем мы так торопимся спасать ребёнка от скуки? Речь пойдёт о времени, которое ничем не занято. Я убеждён, что оно необходимо и детям, и взрослым.\nПрежде всего, из скуки вырастает воображение. Приведу пример, с которого всё и началось. Сестру неожиданно позвали к телефону, и племянник остался на своём ковре один. Минут десять он вздыхал. Потом заметил, что узор похож на карту, а бахрома — на лес. К вечеру на ковре жили два народа, работала железная дорога и шла торговля пуговицами. Никакой конструктор не дал бы ему такой свободы. Этот случай показывает, что пустота — не враг игры, а её порог.\nКроме того, скука помогает услышать себя. Днём мы отвечаем на чужие вопросы, и только в очереди или в поезде, если не хвататься за телефон, всплывают собственные. Так, решение сменить профессию я принял не на тренинге, а на маленькой станции, где поезд стоял четыре часа. Иными словами, скука — это комната, в которой мы наконец остаёмся наедине с собой.\nМне могут возразить: дети, которых никто не занимает, часто находят занятия опасные или глупые. В этом есть доля правды. Подросток, которому совсем нечего делать и некуда пойти, действительно может ошибиться. Однако здесь смешивают два разных понятия: скуку и одиночество. Моему племяннику было скучно, но он знал, что за стеной есть мама. При всех опасениях давайте признаем: важно не развлекать ребёнка постоянно, а просто быть рядом.\nЗначит ли это, что пора отменить кружки и спрятать краски? Вовсе нет. Всё сводится к мере: если в расписании ребёнка нет ни одного пустого часа, в нём нет места и для него самого.\nВчера племянник снова лёг на ковёр. Сестра открыла рот, посмотрела на меня и промолчала. А через десять минут из комнаты послышался гудок поезда.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Muallifning tezisi qanday?",
+      "opts": [
+       "To‘garaklar foydasiz",
+       "Zerikish xavfli kasallik",
+       "Bolani doim band qilish kerak",
+       "Bo‘sh vaqt bolalarga ham, kattalarga ham zarur"
+      ],
+      "a": "Bo‘sh vaqt bolalarga ham, kattalarga ham zarur",
+      "why": "[[Оно необходимо и детям, и взрослым.]]",
+      "sayA": "Оно необходимо и детям, и взрослым."
+     },
+     {
+      "t": "mcq",
+      "q": "Jiyan gilam ustida nima o‘ylab topdi?",
+      "opts": [
+       "ikki xalq, temir yo‘l va tugma savdosi",
+       "yangi alifbo",
+       "dengiz va kemalar",
+       "katta qasr va bog‘"
+      ],
+      "a": "ikki xalq, temir yo‘l va tugma savdosi",
+      "why": "[[На ковре жили два народа, работала железная дорога.]]",
+      "sayA": "На ковре жили два народа, работала железная дорога."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallif qarshi fikrga qanday javob beradi?",
+      "opts": [
+       "Bolalar har doim xavfsiz",
+       "O‘smirlar hech qachon adashmaydi",
+       "Zerikish va yolg‘izlik boshqa-boshqa tushuncha",
+       "Ota-ona uyda bo‘lishi shart emas"
+      ],
+      "a": "Zerikish va yolg‘izlik boshqa-boshqa tushuncha",
+      "why": "[[Здесь смешивают два разных понятия: скуку и одиночество.]]",
+      "sayA": "Здесь смешивают два разных понятия: скуку и одиночество."
+     },
+     {
+      "t": "mcq",
+      "q": "Oxiridagi «poyezd ovozi» nimani bildiradi?",
+      "opts": [
+       "Singlisi televizor yoqdi",
+       "Muallif safarga ketdi",
+       "Uy yonidan poyezd o‘tdi",
+       "Bola yana o‘zi o‘yin o‘ylab topdi"
+      ],
+      "a": "Bola yana o‘zi o‘yin o‘ylab topdi",
+      "why": "Halqa yakun: gilamdagi temir yo‘lga ishora — [[послышался гудок поезда]].",
+      "sayA": "послышался гудок поезда"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Обсуждение эссе",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Сегодня мы разбираем работу Лолы о том, нужны ли школьникам оценки.\nB: Мне понравилось вступление: дневник, который съела собака, — отличный зачин.\nA: А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами.\nB: Чёткий, с ним можно спорить, и я лично придерживаюсь другого мнения.\nA: Довод о страхе, по-моему, самый веский, потому что он подкреплён опросом.\nB: Да, но после опроса нет ни одной фразы о том, что он доказывает.\nA: Верное замечание, а встречный довод вы заметили?\nB: Заметил: родителям без оценок трудно понять, как учится ребёнок, и Лола честно это признаёт.\nA: И всё же в заключении она вдруг заговорила о школьной столовой.\nB: Этот абзац лучше убрать: новая тема в конце разрушает всю композицию.\nA: Итак, Лола, перепишите финал, и пусть та собака появится ещё раз.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами.",
+       "Итак, Лола, перепишите финал, и пусть та собака появится ещё раз.",
+       "Сегодня мы разбираем работу Лолы о том, нужны ли школьникам оценки.",
+       "Заметил: родителям без оценок трудно понять, как учится ребёнок, и Лола честно это признаёт."
+      ],
+      "a": "Сегодня мы разбираем работу Лолы о том, нужны ли школьникам оценки.",
+      "why": "[[Сегодня мы разбираем работу Лолы о том, нужны ли школьникам оценки.]]",
+      "say": "Сегодня мы разбираем работу Лолы о том, нужны ли школьникам оценки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Чёткий, с ним можно спорить, и я лично придерживаюсь другого мнения.",
+       "Сегодня мы разбираем работу Лолы о том, нужны ли школьникам оценки.",
+       "Заметил: родителям без оценок трудно понять, как учится ребёнок, и Лола честно это признаёт.",
+       "Мне понравилось вступление: дневник, который съела собака, — отличный зачин."
+      ],
+      "a": "Мне понравилось вступление: дневник, который съела собака, — отличный зачин.",
+      "why": "[[Мне понравилось вступление: дневник, который съела собака, — отличный зачин.]]",
+      "say": "Мне понравилось вступление: дневник, который съела собака, — отличный зачин."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами.",
+       "Заметил: родителям без оценок трудно понять, как учится ребёнок, и Лола честно это признаёт.",
+       "Мне понравилось вступление: дневник, который съела собака, — отличный зачин.",
+       "Верное замечание, а встречный довод вы заметили?"
+      ],
+      "a": "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами.",
+      "why": "[[А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами.]]",
+      "say": "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Итак, Лола, перепишите финал, и пусть та собака появится ещё раз.",
+       "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами.",
+       "Мне понравилось вступление: дневник, который съела собака, — отличный зачин.",
+       "Чёткий, с ним можно спорить, и я лично придерживаюсь другого мнения."
+      ],
+      "a": "Чёткий, с ним можно спорить, и я лично придерживаюсь другого мнения.",
+      "why": "[[Чёткий, с ним можно спорить, и я лично придерживаюсь другого мнения.]]",
+      "say": "Чёткий, с ним можно спорить, и я лично придерживаюсь другого мнения."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Заметил: родителям без оценок трудно понять, как учится ребёнок, и Лола честно это признаёт.",
+       "Итак, Лола, перепишите финал, и пусть та собака появится ещё раз.",
+       "Этот абзац лучше убрать: новая тема в конце разрушает всю композицию.",
+       "Довод о страхе, по-моему, самый веский, потому что он подкреплён опросом."
+      ],
+      "a": "Довод о страхе, по-моему, самый веский, потому что он подкреплён опросом.",
+      "why": "[[Довод о страхе, по-моему, самый веский, потому что он подкреплён опросом.]]",
+      "say": "Довод о страхе, по-моему, самый веский, потому что он подкреплён опросом."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, но после опроса нет ни одной фразы о том, что он доказывает.",
+       "Чёткий, с ним можно спорить, и я лично придерживаюсь другого мнения.",
+       "Мне понравилось вступление: дневник, который съела собака, — отличный зачин.",
+       "Сегодня мы разбираем работу Лолы о том, нужны ли школьникам оценки."
+      ],
+      "a": "Да, но после опроса нет ни одной фразы о том, что он доказывает.",
+      "why": "[[Да, но после опроса нет ни одной фразы о том, что он доказывает.]]",
+      "say": "Да, но после опроса нет ни одной фразы о том, что он доказывает."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами.",
+       "Сегодня мы разбираем работу Лолы о том, нужны ли школьникам оценки.",
+       "Верное замечание, а встречный довод вы заметили?",
+       "Итак, Лола, перепишите финал, и пусть та собака появится ещё раз."
+      ],
+      "a": "Верное замечание, а встречный довод вы заметили?",
+      "why": "[[Верное замечание, а встречный довод вы заметили?]]",
+      "say": "Верное замечание, а встречный довод вы заметили?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, но после опроса нет ни одной фразы о том, что он доказывает.",
+       "Заметил: родителям без оценок трудно понять, как учится ребёнок, и Лола честно это признаёт.",
+       "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами.",
+       "Итак, Лола, перепишите финал, и пусть та собака появится ещё раз."
+      ],
+      "a": "Заметил: родителям без оценок трудно понять, как учится ребёнок, и Лола честно это признаёт.",
+      "why": "[[Заметил: родителям без оценок трудно понять, как учится ребёнок, и Лола честно это признаёт.]]",
+      "say": "Заметил: родителям без оценок трудно понять, как учится ребёнок, и Лола честно это признаёт."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И всё же в заключении она вдруг заговорила о школьной столовой.",
+       "Итак, Лола, перепишите финал, и пусть та собака появится ещё раз.",
+       "Верное замечание, а встречный довод вы заметили?",
+       "Чёткий, с ним можно спорить, и я лично придерживаюсь другого мнения."
+      ],
+      "a": "И всё же в заключении она вдруг заговорила о школьной столовой.",
+      "why": "[[И всё же в заключении она вдруг заговорила о школьной столовой.]]",
+      "say": "И всё же в заключении она вдруг заговорила о школьной столовой."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Довод о страхе, по-моему, самый веский, потому что он подкреплён опросом.",
+       "Мне понравилось вступление: дневник, который съела собака, — отличный зачин.",
+       "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами.",
+       "Этот абзац лучше убрать: новая тема в конце разрушает всю композицию."
+      ],
+      "a": "Этот абзац лучше убрать: новая тема в конце разрушает всю композицию.",
+      "why": "[[Этот абзац лучше убрать: новая тема в конце разрушает всю композицию.]]",
+      "say": "Этот абзац лучше убрать: новая тема в конце разрушает всю композицию."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, но после опроса нет ни одной фразы о том, что он доказывает.",
+       "Итак, Лола, перепишите финал, и пусть та собака появится ещё раз.",
+       "Этот абзац лучше убрать: новая тема в конце разрушает всю композицию.",
+       "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами."
+      ],
+      "a": "Итак, Лола, перепишите финал, и пусть та собака появится ещё раз.",
+      "why": "[[Итак, Лола, перепишите финал, и пусть та собака появится ещё раз.]]",
+      "say": "Итак, Лола, перепишите финал, и пусть та собака появится ещё раз."
+     },
+     {
+      "t": "mcq",
+      "q": "Lolaning tezisi qanday?",
+      "opts": [
+       "5-sinfgacha bahoni taqriz bilan almashtirish mumkin",
+       "baholarni ko‘paytirish kerak",
+       "baholar hech qachon kerak emas",
+       "5-sinfdan keyin baho kerak emas"
+      ],
+      "a": "5-sinfgacha bahoni taqriz bilan almashtirish mumkin",
+      "why": "[[До пятого класса оценки можно заменить отзывами.]]",
+      "say": "А как вам тезис? Лола пишет, что до пятого класса оценки можно заменить отзывами."
+     },
+     {
+      "t": "mcq",
+      "q": "So‘rovdan keyin nima yetishmaydi?",
+      "opts": [
+       "yana bir so‘rov",
+       "ota-onalar fikri",
+       "raqamlar",
+       "u nimani isbotlashini aytuvchi gap"
+      ],
+      "a": "u nimani isbotlashini aytuvchi gap",
+      "why": "[[Нет ни одной фразы о том, что он доказывает.]]",
+      "say": "Довод о страхе, по-моему, самый веский, потому что он подкреплён опросом. Да, но после опроса нет ни одной фразы о том, что он доказывает."
+     },
+     {
+      "t": "mcq",
+      "q": "Xulosaning kamchiligi nimada?",
+      "opts": [
+       "yangi mavzu boshlangan",
+       "kirish takrorlangan",
+       "juda qisqa",
+       "xulosa umuman yo‘q"
+      ],
+      "a": "yangi mavzu boshlangan",
+      "why": "[[Новая тема в конце разрушает всю композицию.]]",
+      "say": "И всё же в заключении она вдруг заговорила о школьной столовой. Этот абзац лучше убрать: новая тема в конце разрушает всю композицию."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "To‘liq insho yozing: «Haqiqatni doim aytish kerakmi?» yoki o‘zingiz tanlagan mavzu. Kirish (ilgak, masala, tezis), ikki dalil (misol va izoh bilan), qarshi fikr va javob, xulosa bo‘lsin.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 130,
+    "min_words": 130,
+    "model": "Когда мне было восемь лет, я сказал бабушке, что её новый суп невкусный. Бабушка улыбнулась, но больше никогда его не варила. С тех пор меня занимает вопрос: всегда ли нужно говорить правду? Я убеждён, что правду говорить нужно, но сначала стоит подумать, как и зачем. Прежде всего, ложь разрушает доверие. Приведу пример. Мой товарищ однажды обманул тренера и сказал, что болел. Обман раскрылся, и даже когда товарищ действительно заболел, ему никто не поверил. Этот случай показывает, что одна ложь обесценивает сто честных слов. Кроме того, правда помогает человеку расти. Если бы учительница только хвалила мои первые рассказы, я до сих пор повторял бы те же ошибки. Мне могут возразить, что правда бывает жестокой. В этом есть доля правды. Однако жестокой её делают не слова, а тон. Честный человек говорит не столько о чужих недостатках, сколько о том, чем он готов помочь. Итак, всё сводится не к выбору между правдой и ложью, а к выбору слов. Если бы я мог вернуться на ту кухню, я сказал бы: бабушка, давай в следующий раз сварим суп вместе.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

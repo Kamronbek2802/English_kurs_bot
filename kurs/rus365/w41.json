@@ -1,0 +1,4908 @@
+[
+ {
+  "day": 281,
+  "title": "Hikoya: fon va voqealar zanjiri",
+  "focus": "O‘tgan zamonda hikoya qilib, fon va voqealarni fe’l turi bilan ajratasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Hikoya: fon va voqealar zanjiri",
+    "min": 12,
+    "explain": "Hikoyada ikki qatlam bor: **fon** (manzara, holat, davom etayotgan ish) va **voqealar zanjiri** (biri ketidan biri sodir bo‘lgan ishlar).\n\n**Nesovershenniy vid — fon:** hikoya «to‘xtab», manzara chiziladi.\n[[Шёл дождь.]] — Yomg‘ir yog‘ayotgan edi.\n[[В окнах горел свет.]] — Derazalarda chiroq yonib turardi.\n[[Все спали.]] — Hamma uxlayotgan edi.\n\n**Sovershenniy vid — zanjir:** har bir fe’l hikoyani bir qadam oldinga suradi.\n[[Он встал, оделся и вышел.]] — U turdi, kiyindi va chiqdi.\n[[Анна открыла дверь и увидела письмо.]] — Anna eshikni ochdi va xatni ko‘rdi.\n\n**Ikki ishning munosabati:**\nNSV + NSV — parallel: [[Отец читал, а мать шила.]] — Ota o‘qirdi, ona esa tikardi.\nNSV + SV — fon ustida voqea: [[Когда мы ужинали, погас свет.]] — Kechki ovqat yeyayotganimizda chiroq o‘chdi.\nSV + SV — ketma-ket: [[Когда мы поужинали, погас свет.]] — Kechki ovqatni yeb bo‘lganimizda chiroq o‘chdi.\n\n**O‘zbekcha bilan:** «yozardi, yozayotgan edi» — ko‘pincha NSV ([[писал]]); «yozdi, yozib bo‘ldi» — ko‘pincha SV ([[написал]]).\n**Signal so‘zlar:** fon — [[обычно]], [[каждый вечер]], [[в это время]]; zanjir — [[вдруг]], [[внезапно]], [[сразу]], [[наконец]].\n\n⚠️ Aldamchi so‘z: [[роман]] — adabiy janr, lekin og‘zaki nutqda «sevgi munosabati» ham: [[У них роман.]] Yana [[рассказ]] — qisqa hikoya, [[история]] — ham «tarix», ham «voqea, hikoya».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Когда мы ужинали, вдруг ___ свет.]]",
+      "opts": [
+       "гас",
+       "погас",
+       "гаснул",
+       "гаснет"
+      ],
+      "a": "погас",
+      "why": "Fon ustida birdan bo‘lgan voqea — SV: [[погас]].",
+      "sayA": "Когда мы ужинали, вдруг погас свет."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda ikki ish **bir vaqtda** davom etgan?",
+      "opts": [
+       "Бабушка связала шарф и легла спать.",
+       "Дед прочитал газету и ушёл.",
+       "Бабушка вязала, а дед читал газету.",
+       "Бабушка встала и закрыла окно."
+      ],
+      "a": "Бабушка вязала, а дед читал газету.",
+      "why": "NSV va NSV — parallel ishlar."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он быстро встал, оделся и ___ на улицу.]]",
+      "opts": [
+       "выходил",
+       "выходит",
+       "выйдет",
+       "вышел"
+      ],
+      "a": "вышел",
+      "why": "Voqealar zanjiri — SV: [[встал, оделся и вышел]].",
+      "sayA": "Он быстро встал, оделся и вышел на улицу."
+     },
+     {
+      "t": "mcq",
+      "q": "Hikoya boshidagi manzara uchun qaysi gap mos?",
+      "opts": [
+       "Туман за минуту исчез.",
+       "Над рекой стоял густой туман.",
+       "Над рекой вдруг встал мост.",
+       "Сторож закрыл калитку и ушёл."
+      ],
+      "a": "Над рекой стоял густой туман.",
+      "why": "Holat, fon — NSV: [[стоял]].",
+      "sayA": "стоял"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Когда мы поужинали, мы пошли гулять.]] — ma’nosi?",
+      "opts": [
+       "Avval ovqatlandik, keyin sayrga chiqdik.",
+       "Sayrdan keyin ovqatlandik.",
+       "Ovqatlanmasdan sayrga chiqdik.",
+       "Ovqatlanayotib sayr qildik."
+      ],
+      "a": "Avval ovqatlandik, keyin sayrga chiqdik.",
+      "why": "SV va SV — ketma-ketlik.",
+      "say": "Когда мы поужинали, мы пошли гулять."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В тот вечер дул сильный ветер, и деревья ___.]] (fon)",
+      "opts": [
+       "шумели",
+       "пошумят",
+       "шумит",
+       "зашумят"
+      ],
+      "a": "шумели",
+      "why": "Fon — NSV, ko‘plik: [[деревья шумели]].",
+      "sayA": "В тот вечер дул сильный ветер, и деревья шумели."
+     },
+     {
+      "t": "gap",
+      "q": "«Men xat yozayotganimda telefon jiringladi» (зазвонить): Когда я писала письмо, ___ телефон.",
+      "a": "зазвонил",
+      "why": "Birdan bo‘lgan voqea — SV, rod muzhskoy: [[Когда я писала письмо, зазвонил телефон.]]",
+      "sayA": "Когда я писала письмо, зазвонил телефон."
+     },
+     {
+      "t": "gap",
+      "q": "«Qorovul eshikni yopdi va ketdi» (закрыть): Сторож ___ дверь и ушёл.",
+      "a": "закрыл",
+      "why": "Zanjir — SV: [[Сторож закрыл дверь и ушёл.]]",
+      "sayA": "Сторож закрыл дверь и ушёл."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "завязка",
+      "pos": "",
+      "uz": "(asarda) tugun, voqea boshlanishi",
+      "ex": "Завязка этого рассказа очень необычна. — Bu hikoyaning tuguni juda g‘ayrioddiy",
+      "pic": "🪢"
+     },
+     {
+      "w": "развязка",
+      "pos": "",
+      "uz": "(asarda) yechim, voqea oxiri",
+      "ex": "Развязка удивила всех читателей. — Yechim barcha o‘quvchilarni hayron qoldirdi",
+      "pic": "🎬"
+     },
+     {
+      "w": "рассказчик",
+      "pos": "",
+      "uz": "hikoya qiluvchi, roviy",
+      "ex": "Мой дедушка — прекрасный рассказчик. — Bobom ajoyib hikoyachi",
+      "pic": "🗣️"
+     },
+     {
+      "w": "калитка",
+      "pos": "",
+      "uz": "kichik bog‘ eshigi, darvozacha",
+      "ex": "Старая калитка тихо открылась. — Eski darvozacha sekin ochildi",
+      "pic": "🚪"
+     },
+     {
+      "w": "сторож",
+      "pos": "",
+      "uz": "qorovul",
+      "ex": "Ночью сад охраняет сторож. — Tunda bog‘ni qorovul qo‘riqlaydi",
+      "pic": "🔦"
+     },
+     {
+      "w": "сумерки",
+      "pos": "",
+      "uz": "g‘ira-shira, shom",
+      "ex": "В саду наступили тихие сумерки. — Bog‘ga osuda shom tushdi",
+      "pic": "🌆"
+     },
+     {
+      "w": "безлюдный",
+      "pos": "",
+      "uz": "kimsasiz, odamsiz",
+      "ex": "Вечером парк был безлюдным. — Kechqurun bog‘ kimsasiz edi",
+      "pic": "🏞️"
+     },
+     {
+      "w": "внезапно",
+      "pos": "",
+      "uz": "to‘satdan",
+      "ex": "Дождь внезапно прекратился. — Yomg‘ir to‘satdan tindi",
+      "pic": "⚡"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«to‘satdan» ruschada qaysi?",
+      "opts": [
+       "конференция",
+       "внезапно",
+       "решение",
+       "репетитор"
+      ],
+      "a": "внезапно",
+      "why": "[[Дождь внезапно прекратился.]] — Yomg‘ir to‘satdan tindi.",
+      "sayA": "внезапно"
+     },
+     {
+      "t": "mcq",
+      "q": "«kichik bog‘ eshigi, darvozacha» ruschada qaysi?",
+      "opts": [
+       "слесарь",
+       "просьба",
+       "калитка",
+       "турист"
+      ],
+      "a": "калитка",
+      "why": "[[Старая калитка тихо открылась.]] — Eski darvozacha sekin ochildi.",
+      "sayA": "калитка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[развязка]] — ma’nosi?",
+      "opts": [
+       "(asarda) yechim, voqea oxiri",
+       "va’da",
+       "ma’ruza",
+       "aka, uka"
+      ],
+      "a": "(asarda) yechim, voqea oxiri",
+      "why": "[[Развязка удивила всех читателей.]] — Yechim barcha o‘quvchilarni hayron qoldirdi.",
+      "say": "развязка"
+     },
+     {
+      "t": "mcq",
+      "q": "«kimsasiz, odamsiz» ruschada qaysi?",
+      "opts": [
+       "планетарий",
+       "рука",
+       "тайм",
+       "безлюдный"
+      ],
+      "a": "безлюдный",
+      "why": "[[Вечером парк был безлюдным.]] — Kechqurun bog‘ kimsasiz edi.",
+      "sayA": "безлюдный"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qonuniy",
+       "salqin",
+       "oqim",
+       "qorovul"
+      ],
+      "a": "qorovul",
+      "why": "[[сторож]] — qorovul.",
+      "say": "сторож"
+     },
+     {
+      "t": "mcq",
+      "q": "[[внезапно]] — ma’nosi?",
+      "opts": [
+       "bu yerga",
+       "to‘satdan",
+       "qabul (shifokorda)",
+       "omborxona (uyda)"
+      ],
+      "a": "to‘satdan",
+      "why": "[[Дождь внезапно прекратился.]] — Yomg‘ir to‘satdan tindi.",
+      "say": "внезапно"
+     },
+     {
+      "t": "mcq",
+      "q": "[[калитка]] — ma’nosi?",
+      "opts": [
+       "kichik bog‘ eshigi, darvozacha",
+       "tushlik qilmoq",
+       "ustav, nizom",
+       "sayohatchi"
+      ],
+      "a": "kichik bog‘ eshigi, darvozacha",
+      "why": "[[Старая калитка тихо открылась.]] — Eski darvozacha sekin ochildi.",
+      "say": "калитка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[завязка]] — ma’nosi?",
+      "opts": [
+       "tuman, mavze",
+       "(dasturxon) yozmoq",
+       "imlo xatosi (bosma xato)",
+       "(asarda) tugun, voqea boshlanishi"
+      ],
+      "a": "(asarda) tugun, voqea boshlanishi",
+      "why": "[[Завязка этого рассказа очень необычна.]] — Bu hikoyaning tuguni juda g‘ayrioddiy.",
+      "say": "завязка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dazmollamoq",
+       "suratga olmoq",
+       "kichik bog‘ eshigi, darvozacha",
+       "g‘ira-shira, shom"
+      ],
+      "a": "kichik bog‘ eshigi, darvozacha",
+      "why": "[[калитка]] — kichik bog‘ eshigi, darvozacha.",
+      "say": "калитка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ikki yuz",
+       "to‘satdan",
+       "cheklov",
+       "qoida"
+      ],
+      "a": "to‘satdan",
+      "why": "[[внезапно]] — to‘satdan.",
+      "say": "внезапно"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рассказчик]] — ma’nosi?",
+      "opts": [
+       "jadval",
+       "xayr (rasmiy)",
+       "tahlil (analiz)",
+       "hikoya qiluvchi, roviy"
+      ],
+      "a": "hikoya qiluvchi, roviy",
+      "why": "[[Мой дедушка — прекрасный рассказчик.]] — Bobom ajoyib hikoyachi.",
+      "say": "рассказчик"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "(asarda) yechim, voqea oxiri",
+       "forum, anjuman",
+       "stend",
+       "topshirmoq, vazifa bermoq"
+      ],
+      "a": "(asarda) yechim, voqea oxiri",
+      "why": "[[развязка]] — (asarda) yechim, voqea oxiri.",
+      "say": "развязка"
+     },
+     {
+      "t": "mcq",
+      "q": "«(asarda) tugun, voqea boshlanishi» ruschada qaysi?",
+      "opts": [
+       "завязка",
+       "склад",
+       "море",
+       "вспышка"
+      ],
+      "a": "завязка",
+      "why": "[[Завязка этого рассказа очень необычна.]] — Bu hikoyaning tuguni juda g‘ayrioddiy.",
+      "sayA": "завязка"
+     },
+     {
+      "t": "mcq",
+      "q": "«g‘ira-shira, shom» ruschada qaysi?",
+      "opts": [
+       "короткий",
+       "сумерки",
+       "привычка",
+       "привязанность"
+      ],
+      "a": "сумерки",
+      "why": "[[В саду наступили тихие сумерки.]] — Bog‘ga osuda shom tushdi.",
+      "sayA": "сумерки"
+     },
+     {
+      "t": "mcq",
+      "q": "«qorovul» ruschada qaysi?",
+      "opts": [
+       "тележка",
+       "жанр",
+       "специальность",
+       "сторож"
+      ],
+      "a": "сторож",
+      "why": "[[Ночью сад охраняет сторож.]] — Tunda bog‘ni qorovul qo‘riqlaydi.",
+      "sayA": "сторож"
+     },
+     {
+      "t": "mcq",
+      "q": "«hikoya qiluvchi, roviy» ruschada qaysi?",
+      "opts": [
+       "пенал",
+       "рассказчик",
+       "бюст",
+       "пылесос"
+      ],
+      "a": "рассказчик",
+      "why": "[[Мой дедушка — прекрасный рассказчик.]] — Bobom ajoyib hikoyachi.",
+      "sayA": "рассказчик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[безлюдный]] — ma’nosi?",
+      "opts": [
+       "gamak (osma to‘r)",
+       "kimsasiz, odamsiz",
+       "diktor",
+       "darvozabon"
+      ],
+      "a": "kimsasiz, odamsiz",
+      "why": "[[Вечером парк был безлюдным.]] — Kechqurun bog‘ kimsasiz edi.",
+      "say": "безлюдный"
+     },
+     {
+      "t": "mcq",
+      "q": "«(asarda) yechim, voqea oxiri» ruschada qaysi?",
+      "opts": [
+       "опасно",
+       "развязка",
+       "стрелка",
+       "киоск"
+      ],
+      "a": "развязка",
+      "why": "[[Развязка удивила всех читателей.]] — Yechim barcha o‘quvchilarni hayron qoldirdi.",
+      "sayA": "развязка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сторож]] — ma’nosi?",
+      "opts": [
+       "qorovul",
+       "poydevor",
+       "qahva",
+       "marshrutka (yo‘nalishli taksi)"
+      ],
+      "a": "qorovul",
+      "why": "[[Ночью сад охраняет сторож.]] — Tunda bog‘ni qorovul qo‘riqlaydi.",
+      "say": "сторож"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сумерки]] — ma’nosi?",
+      "opts": [
+       "takt (musiqada)",
+       "g‘ira-shira, shom",
+       "albom",
+       "bekat"
+      ],
+      "a": "g‘ira-shira, shom",
+      "why": "[[В саду наступили тихие сумерки.]] — Bog‘ga osuda shom tushdi.",
+      "say": "сумерки"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Осенью старый ботанический сад на окраине Самарканда закрывался рано. В тот вечер над дорожками стоял туман, мокрые листья блестели под редкими фонарями, а в маленьком домике у ворот мерцал свет. Сторож Дмитрий Иванович пил чай и слушал радио.\nВнезапно он услышал тихий стук. Старик поставил чашку, надел куртку, взял фонарь и вышел. У калитки стояла девочка лет десяти и плакала. Оказалось, что днём она гуляла здесь с классом, рисовала редкие цветы и забыла под деревом альбом.\n— Завтра найдём, — сказал сторож, но посмотрел на небо и передумал: начинался дождь.\nОни вошли в сад. Девочка шла впереди и вспоминала дорогу, а Дмитрий Иванович светил фонарём. Вокруг шумели деревья, где-то кричала птица. Альбома не было ни под дубом, ни у пруда. Наконец старик остановился возле оранжереи, засмеялся и показал рукой вверх: на подоконнике под крышей сидел его рыжий кот, а под котом лежал совершенно сухой альбом.\n— Кто же его туда положил? — удивилась девочка.\n— Садовник, наверное. А кот просто выбрал самое удобное место, — ответил сторож. На следующий день в домике у ворот появился рисунок: кот, фонарь и туман.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Voqea boshida qorovul nima qilayotgan edi?",
+      "opts": [
+       "Choy ichib, radio eshitayotgan edi.",
+       "Bog‘ni supurayotgan edi.",
+       "Uxlayotgan edi.",
+       "Gul ekayotgan edi."
+      ],
+      "a": "Choy ichib, radio eshitayotgan edi.",
+      "why": "[[Сторож Дмитрий Иванович пил чай и слушал радио.]] — fon, NSV.",
+      "sayA": "Сторож Дмитрий Иванович пил чай и слушал радио."
+     },
+     {
+      "t": "mcq",
+      "q": "Qizcha nega keldi?",
+      "opts": [
+       "Yo‘lini yo‘qotgan edi.",
+       "Gul sotib olmoqchi edi.",
+       "Bog‘da albomini unutgan edi.",
+       "Mushugini qidirardi."
+      ],
+      "a": "Bog‘da albomini unutgan edi.",
+      "why": "[[забыла под деревом альбом]]",
+      "sayA": "забыла под деревом альбом"
+     },
+     {
+      "t": "mcq",
+      "q": "Qorovul nega ertagacha kutmadi?",
+      "opts": [
+       "Qizcha ketishga shoshilardi.",
+       "Bog‘ butunlay yopilardi.",
+       "Yomg‘ir boshlanayotgan edi.",
+       "Ertaga dam olish kuni edi."
+      ],
+      "a": "Yomg‘ir boshlanayotgan edi.",
+      "why": "[[начинался дождь]]",
+      "sayA": "начинался дождь"
+     },
+     {
+      "t": "mcq",
+      "q": "Albom qayerdan topildi?",
+      "opts": [
+       "eman tagidan",
+       "mushuk tagidan, deraza tokchasidan",
+       "bog‘bonning uyidan",
+       "hovuz yonidan"
+      ],
+      "a": "mushuk tagidan, deraza tokchasidan",
+      "why": "[[под котом лежал совершенно сухой альбом]]",
+      "sayA": "под котом лежал совершенно сухой альбом"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Как начать рассказ",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Максим, я написала рассказ, но учитель говорит, что в нём нет развязки.\nB: Расскажи коротко, о чём он: кто главный герой и что с ним происходит?\nA: Парень ехал в поезде, смотрел в окно и внезапно увидел на станции своего брата.\nB: Прекрасная завязка! А почему это его так удивило, они давно не виделись?\nA: Они поссорились и пять лет не разговаривали, даже писем друг другу не писали.\nB: Тогда пусть он выйдет из поезда, подойдёт к брату и первым протянет руку.\nA: Хорошая идея, но как описать станцию, чтобы читатель почувствовал настроение героя?\nB: Напиши, что стоял туман, мерцали фонари и где-то далеко гудел другой поезд.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим, я написала рассказ, но учитель говорит, что в нём нет развязки.",
+       "Прекрасная завязка! А почему это его так удивило, они давно не виделись?",
+       "Они поссорились и пять лет не разговаривали, даже писем друг другу не писали.",
+       "Напиши, что стоял туман, мерцали фонари и где-то далеко гудел другой поезд."
+      ],
+      "a": "Максим, я написала рассказ, но учитель говорит, что в нём нет развязки.",
+      "why": "[[Максим, я написала рассказ, но учитель говорит, что в нём нет развязки.]]",
+      "say": "Максим, я написала рассказ, но учитель говорит, что в нём нет развязки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Парень ехал в поезде, смотрел в окно и внезапно увидел на станции своего брата.",
+       "Максим, я написала рассказ, но учитель говорит, что в нём нет развязки.",
+       "Расскажи коротко, о чём он: кто главный герой и что с ним происходит?",
+       "Они поссорились и пять лет не разговаривали, даже писем друг другу не писали."
+      ],
+      "a": "Расскажи коротко, о чём он: кто главный герой и что с ним происходит?",
+      "why": "[[Расскажи коротко, о чём он: кто главный герой и что с ним происходит?]]",
+      "say": "Расскажи коротко, о чём он: кто главный герой и что с ним происходит?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Они поссорились и пять лет не разговаривали, даже писем друг другу не писали.",
+       "Парень ехал в поезде, смотрел в окно и внезапно увидел на станции своего брата.",
+       "Тогда пусть он выйдет из поезда, подойдёт к брату и первым протянет руку.",
+       "Прекрасная завязка! А почему это его так удивило, они давно не виделись?"
+      ],
+      "a": "Парень ехал в поезде, смотрел в окно и внезапно увидел на станции своего брата.",
+      "why": "[[Парень ехал в поезде, смотрел в окно и внезапно увидел на станции своего брата.]]",
+      "say": "Парень ехал в поезде, смотрел в окно и внезапно увидел на станции своего брата."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Расскажи коротко, о чём он: кто главный герой и что с ним происходит?",
+       "Они поссорились и пять лет не разговаривали, даже писем друг другу не писали.",
+       "Прекрасная завязка! А почему это его так удивило, они давно не виделись?",
+       "Максим, я написала рассказ, но учитель говорит, что в нём нет развязки."
+      ],
+      "a": "Прекрасная завязка! А почему это его так удивило, они давно не виделись?",
+      "why": "[[Прекрасная завязка! А почему это его так удивило, они давно не виделись?]]",
+      "say": "Прекрасная завязка! А почему это его так удивило, они давно не виделись?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошая идея, но как описать станцию, чтобы читатель почувствовал настроение героя?",
+       "Максим, я написала рассказ, но учитель говорит, что в нём нет развязки.",
+       "Они поссорились и пять лет не разговаривали, даже писем друг другу не писали.",
+       "Напиши, что стоял туман, мерцали фонари и где-то далеко гудел другой поезд."
+      ],
+      "a": "Они поссорились и пять лет не разговаривали, даже писем друг другу не писали.",
+      "why": "[[Они поссорились и пять лет не разговаривали, даже писем друг другу не писали.]]",
+      "say": "Они поссорились и пять лет не разговаривали, даже писем друг другу не писали."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошая идея, но как описать станцию, чтобы читатель почувствовал настроение героя?",
+       "Напиши, что стоял туман, мерцали фонари и где-то далеко гудел другой поезд.",
+       "Тогда пусть он выйдет из поезда, подойдёт к брату и первым протянет руку.",
+       "Парень ехал в поезде, смотрел в окно и внезапно увидел на станции своего брата."
+      ],
+      "a": "Тогда пусть он выйдет из поезда, подойдёт к брату и первым протянет руку.",
+      "why": "[[Тогда пусть он выйдет из поезда, подойдёт к брату и первым протянет руку.]]",
+      "say": "Тогда пусть он выйдет из поезда, подойдёт к брату и первым протянет руку."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Прекрасная завязка! А почему это его так удивило, они давно не виделись?",
+       "Хорошая идея, но как описать станцию, чтобы читатель почувствовал настроение героя?",
+       "Максим, я написала рассказ, но учитель говорит, что в нём нет развязки.",
+       "Расскажи коротко, о чём он: кто главный герой и что с ним происходит?"
+      ],
+      "a": "Хорошая идея, но как описать станцию, чтобы читатель почувствовал настроение героя?",
+      "why": "[[Хорошая идея, но как описать станцию, чтобы читатель почувствовал настроение героя?]]",
+      "say": "Хорошая идея, но как описать станцию, чтобы читатель почувствовал настроение героя?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошая идея, но как описать станцию, чтобы читатель почувствовал настроение героя?",
+       "Напиши, что стоял туман, мерцали фонари и где-то далеко гудел другой поезд.",
+       "Прекрасная завязка! А почему это его так удивило, они давно не виделись?",
+       "Они поссорились и пять лет не разговаривали, даже писем друг другу не писали."
+      ],
+      "a": "Напиши, что стоял туман, мерцали фонари и где-то далеко гудел другой поезд.",
+      "why": "[[Напиши, что стоял туман, мерцали фонари и где-то далеко гудел другой поезд.]]",
+      "say": "Напиши, что стоял туман, мерцали фонари и где-то далеко гудел другой поезд."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘qituvchining fikricha, hikoyada nima yo‘q?",
+      "opts": [
+       "sarlavha",
+       "yechim",
+       "tugun",
+       "qahramon"
+      ],
+      "a": "yechim",
+      "why": "[[в нём нет развязки]]",
+      "say": "Максим, я написала рассказ, но учитель говорит, что в нём нет развязки."
+     },
+     {
+      "t": "mcq",
+      "q": "Aka-ukalar necha yil gaplashmagan?",
+      "opts": [
+       "bir yil",
+       "ikki yil",
+       "o‘n yil",
+       "besh yil"
+      ],
+      "a": "besh yil",
+      "why": "[[пять лет не разговаривали]]",
+      "say": "Они поссорились и пять лет не разговаривали, даже писем друг другу не писали."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim qahramonga nima qilishni taklif qiladi?",
+      "opts": [
+       "akasidan qochishni",
+       "birinchi bo‘lib qo‘l uzatishni",
+       "xat yozishni",
+       "poyezdda qolishni"
+      ],
+      "a": "birinchi bo‘lib qo‘l uzatishni",
+      "why": "[[первым протянет руку]]",
+      "say": "Тогда пусть он выйдет из поезда, подойдёт к брату и первым протянет руку."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bir kuni kechqurun bo‘lgan kutilmagan voqeani hikoya qiling: avval fon (NSV), keyin voqealar zanjiri (SV).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Прошлой зимой я возвращался домой поздно вечером. Шёл снег, на улице никого не было, вдалеке мерцали огни магазина. Я шёл медленно и думал о завтрашнем экзамене. Внезапно я услышал странный звук. Я остановился, посмотрел вокруг и увидел под скамейкой маленького щенка. Он дрожал и тихо скулил. Я снял шарф, завернул в него щенка и побежал домой. Мама сначала рассердилась, но потом налила в миску тёплого молока и засмеялась. Пока щенок ел, мы придумывали ему имя. На следующий день я сдал экзамен на отлично, а щенка мы назвали Снежком. С тех пор он каждый вечер встречает меня у двери.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 282,
+  "title": "Urinish va natija: решал — решил",
+  "focus": "Harakat qildi, lekin uddasidan chiqdimi — buni fe’l turi bilan aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Urinish va natija: решал — решил",
+    "min": 12,
+    "explain": "Ba’zi juftliklarda NSV — **urinish, jarayon**, SV esa **muvaffaqiyatli natija**:\n\nNSV (urinardi) — SV (uddaladi)\n[[решал задачу]] — masala ustida ishladi · [[решил задачу]] — masalani yechdi\n[[сдавал экзамен]] — imtihon topshirdi (natija noma’lum) · [[сдал экзамен]] — imtihondan o‘tdi\n[[уговаривал друга]] — do‘stini ko‘ndirishga urindi · [[уговорил друга]] — ko‘ndirdi\n[[поступал в институт]] — institutga topshirdi · [[поступил в институт]] — institutga kirdi\n[[убеждал]] — ishontirishga urindi · [[убедил]] — ishontirdi\n[[добивался успеха]] — muvaffaqiyatga intildi · [[добился успеха]] — erishdi\n[[искал ключ]] — kalit qidirdi · [[нашёл ключ]] — topdi\n[[ловил рыбу]] — baliq tutdi (jarayon) · [[поймал рыбу]] — tutib oldi\n\n**Qolip:** NSV, NSV, **но не** SV:\n[[Он долго решал задачу, но не решил.]] — Uzoq urindi, lekin yecholmadi.\n[[Мы уговаривали её, но не уговорили.]] — Ko‘ndirishga urindik, ko‘ndira olmadik.\n[[Максим искал, искал и наконец нашёл.]] — Maksim qidirdi-qidirdi va nihoyat topdi.\n\n**Vaqt:** qancha davom etdi? — [[писал два часа]] (NSV). Qancha vaqtda tugadi? — **за** + vinitelniy + SV: [[написал за два часа]].\n\n**O‘zbekcha bilan:** «topshirdim» so‘zi ikkala ma’noni beradi, ruschada esa aniq ajratiladi.\n\n**добиваться / добиться** + roditelniy: [[добиться цели]], [[добиться результата]].\n\n⚠️ Aldamchi so‘z: [[замок]]: urg‘u oxirida (замОк) — «qulf», boshida (зАмок) — «qal’a, qasr». Yozuvda bir xil!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Он три раза сдавал экзамен и только вчера ___.]]",
+      "opts": [
+       "сдаёт",
+       "сдаст",
+       "сдал",
+       "сдавал"
+      ],
+      "a": "сдал",
+      "why": "Natijaga erishdi — SV: [[вчера сдал]].",
+      "sayA": "Он три раза сдавал экзамен и только вчера сдал."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы долго уговаривали Лолу, но так и не ___ её.]]",
+      "opts": [
+       "уговаривать",
+       "уговорят",
+       "уговаривали",
+       "уговорили"
+      ],
+      "a": "уговорили",
+      "why": "Natija yo‘q: но не + SV: [[не уговорили]].",
+      "sayA": "Мы долго уговаривали Лолу, но так и не уговорили её."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он прочитал эту книгу ___ два дня.]]",
+      "opts": [
+       "по",
+       "на",
+       "до",
+       "за"
+      ],
+      "a": "за",
+      "why": "Ish shu muddatda tugadi: [[за два дня]] + SV.",
+      "sayA": "Он прочитал эту книгу за два дня."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Алишер ___ замок целый час, но ничего не вышло.]]",
+      "opts": [
+       "откроет",
+       "открыла",
+       "открыл",
+       "открывал"
+      ],
+      "a": "открывал",
+      "why": "«целый час» — davomiylik, natija yo‘q: NSV.",
+      "sayA": "Алишер открывал замок целый час, но ничего не вышло."
+     },
+     {
+      "t": "mcq",
+      "q": "«Nodira institutga hujjat topshirdi-yu, lekin kira olmadi»:",
+      "opts": [
+       "Нодира поступила в институт и поступила.",
+       "Нодира поступает в институт, но поступила.",
+       "Нодира поступила в институт, но не поступала.",
+       "Нодира поступала в институт, но не поступила."
+      ],
+      "a": "Нодира поступала в институт, но не поступила.",
+      "why": "Urinish — NSV, natija — SV: [[поступала, но не поступила]].",
+      "sayA": "поступала, но не поступила"
+     },
+     {
+      "t": "mcq",
+      "q": "[[После долгих тренировок она добилась ___.]]",
+      "opts": [
+       "успехом",
+       "успеха",
+       "успех",
+       "успеху"
+      ],
+      "a": "успеха",
+      "why": "[[добиться]] + roditelniy: [[добилась успеха]].",
+      "sayA": "После долгих тренировок она добилась успеха."
+     },
+     {
+      "t": "gap",
+      "q": "«U masalani ikki soat yechdi» (решать, jarayon): Он ___ задачу два часа.",
+      "a": "решал",
+      "why": "Davomiylik — NSV: [[Он решал задачу два часа.]]",
+      "sayA": "Он решал задачу два часа."
+     },
+     {
+      "t": "gap",
+      "q": "«Nihoyat men kalitni topdim» (найти, erkak): Наконец я ___ ключ.",
+      "a": "нашёл|нашел",
+      "why": "SV: [[Наконец я нашёл ключ.]]",
+      "sayA": "Наконец я нашёл ключ."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "чердак",
+      "pos": "",
+      "uz": "chordoq, bolaxona",
+      "ex": "На чердаке хранились старые вещи. — Chordoqda eski buyumlar saqlanardi",
+      "pic": "🏚️"
+     },
+     {
+      "w": "ступенька",
+      "pos": "",
+      "uz": "pillapoya, zina",
+      "ex": "Третья ступенька лестницы сломана. — Zinaning uchinchi pillapoyasi singan",
+      "pic": "🪜"
+     },
+     {
+      "w": "ржавый",
+      "pos": "",
+      "uz": "zanglagan",
+      "ex": "Ржавый ключ не открывал дверь. — Zanglagan kalit eshikni ochmasdi",
+      "pic": "🗝️"
+     },
+     {
+      "w": "паутина",
+      "pos": "",
+      "uz": "o‘rgimchak to‘ri",
+      "ex": "В углу чердака висела паутина. — Chordoq burchagida o‘rgimchak to‘ri osilib turardi",
+      "pic": "🕸️"
+     },
+     {
+      "w": "настойчивость",
+      "pos": "",
+      "uz": "qat’iyat, tirishqoqlik",
+      "ex": "Его настойчивость удивила даже учителя. — Uning qat’iyati o‘qituvchini ham hayratlantirdi",
+      "pic": "💪"
+     },
+     {
+      "w": "уговаривать",
+      "pos": "",
+      "uz": "ko‘ndirishga urinmoq",
+      "ex": "Мы долго уговаривали её остаться. — Biz uni qolishga uzoq ko‘ndirishga urindik",
+      "pic": "🙏"
+     },
+     {
+      "w": "добиваться",
+      "pos": "",
+      "uz": "intilmoq, erishishga urinmoq",
+      "ex": "Она упорно добивается своей цели. — U o‘z maqsadiga qat’iy intilmoqda",
+      "pic": "🎯"
+     },
+     {
+      "w": "разгадывать",
+      "pos": "",
+      "uz": "topishmoq / sir yechmoq",
+      "ex": "Дети любят разгадывать загадки. — Bolalar topishmoq yechishni yaxshi ko‘radi",
+      "pic": "🧩"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[уговаривать]] — ma’nosi?",
+      "opts": [
+       "qonuniy",
+       "dangasalik, erinchoqlik",
+       "dahshatli tush, bosinqirash",
+       "ko‘ndirishga urinmoq"
+      ],
+      "a": "ko‘ndirishga urinmoq",
+      "why": "[[Мы долго уговаривали её остаться.]] — Biz uni qolishga uzoq ko‘ndirishga urindik.",
+      "say": "уговаривать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "karusel, aylanma o‘yin",
+       "oshna, o‘rtoq",
+       "topishmoq / sir yechmoq",
+       "patnis"
+      ],
+      "a": "topishmoq / sir yechmoq",
+      "why": "[[разгадывать]] — topishmoq / sir yechmoq.",
+      "say": "разгадывать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ржавый]] — ma’nosi?",
+      "opts": [
+       "bufet",
+       "zanglagan",
+       "patnis",
+       "raqib (o‘yinda)"
+      ],
+      "a": "zanglagan",
+      "why": "[[Ржавый ключ не открывал дверь.]] — Zanglagan kalit eshikni ochmasdi.",
+      "say": "ржавый"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘ndirishga urinmoq» ruschada qaysi?",
+      "opts": [
+       "прозвище",
+       "деньги",
+       "уговаривать",
+       "конкурс"
+      ],
+      "a": "уговаривать",
+      "why": "[[Мы долго уговаривали её остаться.]] — Biz uni qolishga uzoq ko‘ndirishga urindik.",
+      "sayA": "уговаривать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qat’iyat, tirishqoqlik» ruschada qaysi?",
+      "opts": [
+       "утешать",
+       "настойчивость",
+       "игра",
+       "кладовка"
+      ],
+      "a": "настойчивость",
+      "why": "[[Его настойчивость удивила даже учителя.]] — Uning qat’iyati o‘qituvchini ham hayratlantirdi.",
+      "sayA": "настойчивость"
+     },
+     {
+      "t": "mcq",
+      "q": "[[добиваться]] — ma’nosi?",
+      "opts": [
+       "afisha",
+       "intilmoq, erishishga urinmoq",
+       "(imtihondan) yiqilmoq",
+       "park"
+      ],
+      "a": "intilmoq, erishishga urinmoq",
+      "why": "[[Она упорно добивается своей цели.]] — U o‘z maqsadiga qat’iy intilmoqda.",
+      "say": "добиваться"
+     },
+     {
+      "t": "mcq",
+      "q": "«pillapoya, zina» ruschada qaysi?",
+      "opts": [
+       "ступенька",
+       "пикник",
+       "виза",
+       "корзина"
+      ],
+      "a": "ступенька",
+      "why": "[[Третья ступенька лестницы сломана.]] — Zinaning uchinchi pillapoyasi singan.",
+      "sayA": "ступенька"
+     },
+     {
+      "t": "mcq",
+      "q": "[[паутина]] — ma’nosi?",
+      "opts": [
+       "o‘rgimchak to‘ri",
+       "do‘kon yozuvi, lavha",
+       "qizcha, qiz bola",
+       "oqsil"
+      ],
+      "a": "o‘rgimchak to‘ri",
+      "why": "[[В углу чердака висела паутина.]] — Chordoq burchagida o‘rgimchak to‘ri osilib turardi.",
+      "say": "паутина"
+     },
+     {
+      "t": "mcq",
+      "q": "«zanglagan» ruschada qaysi?",
+      "opts": [
+       "зритель",
+       "рана",
+       "ржавый",
+       "подсказка"
+      ],
+      "a": "ржавый",
+      "why": "[[Ржавый ключ не открывал дверь.]] — Zanglagan kalit eshikni ochmasdi.",
+      "sayA": "ржавый"
+     },
+     {
+      "t": "mcq",
+      "q": "«intilmoq, erishishga urinmoq» ruschada qaysi?",
+      "opts": [
+       "заказчик",
+       "столица",
+       "мультфильм",
+       "добиваться"
+      ],
+      "a": "добиваться",
+      "why": "[[Она упорно добивается своей цели.]] — U o‘z maqsadiga qat’iy intilmoqda.",
+      "sayA": "добиваться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[настойчивость]] — ma’nosi?",
+      "opts": [
+       "qat’iyat, tirishqoqlik",
+       "vayron qilmoq",
+       "bo‘yinbog‘ (hayvonniki)",
+       "ko‘zgu, oyna"
+      ],
+      "a": "qat’iyat, tirishqoqlik",
+      "why": "[[Его настойчивость удивила даже учителя.]] — Uning qat’iyati o‘qituvchini ham hayratlantirdi.",
+      "say": "настойчивость"
+     },
+     {
+      "t": "mcq",
+      "q": "«chordoq, bolaxona» ruschada qaysi?",
+      "opts": [
+       "вставать",
+       "мышца",
+       "вспыльчивый",
+       "чердак"
+      ],
+      "a": "чердак",
+      "why": "[[На чердаке хранились старые вещи.]] — Chordoqda eski buyumlar saqlanardi.",
+      "sayA": "чердак"
+     },
+     {
+      "t": "mcq",
+      "q": "«topishmoq / sir yechmoq» ruschada qaysi?",
+      "opts": [
+       "приговор",
+       "поддержка",
+       "разгадывать",
+       "это"
+      ],
+      "a": "разгадывать",
+      "why": "[[Дети любят разгадывать загадки.]] — Bolalar topishmoq yechishni yaxshi ko‘radi.",
+      "sayA": "разгадывать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[разгадывать]] — ma’nosi?",
+      "opts": [
+       "bosiq, vazmin",
+       "shogird (hunarda)",
+       "topishmoq / sir yechmoq",
+       "ustav, nizom"
+      ],
+      "a": "topishmoq / sir yechmoq",
+      "why": "[[Дети любят разгадывать загадки.]] — Bolalar topishmoq yechishni yaxshi ko‘radi.",
+      "say": "разгадывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘rgimchak to‘ri» ruschada qaysi?",
+      "opts": [
+       "мотивация",
+       "паутина",
+       "нуждающийся",
+       "окно"
+      ],
+      "a": "паутина",
+      "why": "[[В углу чердака висела паутина.]] — Chordoq burchagida o‘rgimchak to‘ri osilib turardi.",
+      "sayA": "паутина"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "to‘tiqush",
+       "rubl",
+       "piyodalar o‘tish joyi",
+       "chordoq, bolaxona"
+      ],
+      "a": "chordoq, bolaxona",
+      "why": "[[чердак]] — chordoq, bolaxona.",
+      "say": "чердак"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tarjimon",
+       "pillapoya, zina",
+       "uddalay olmoq",
+       "jiyan (o‘g‘il)"
+      ],
+      "a": "pillapoya, zina",
+      "why": "[[ступенька]] — pillapoya, zina.",
+      "say": "ступенька"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ступенька]] — ma’nosi?",
+      "opts": [
+       "tabrik",
+       "byust (ko‘krakkacha haykal)",
+       "pillapoya, zina",
+       "sizib chiqish, oqib ketish"
+      ],
+      "a": "pillapoya, zina",
+      "why": "[[Третья ступенька лестницы сломана.]] — Zinaning uchinchi pillapoyasi singan.",
+      "say": "ступенька"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "parda",
+       "intilmoq, erishishga urinmoq",
+       "o‘z vaqtida",
+       "to‘siq (uyilib qolgan tosh va daraxt)"
+      ],
+      "a": "intilmoq, erishishga urinmoq",
+      "why": "[[добиваться]] — intilmoq, erishishga urinmoq.",
+      "say": "добиваться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[чердак]] — ma’nosi?",
+      "opts": [
+       "platforma",
+       "chordoq, bolaxona",
+       "yo‘lak, trotuar",
+       "ishora qilmoq"
+      ],
+      "a": "chordoq, bolaxona",
+      "why": "[[На чердаке хранились старые вещи.]] — Chordoqda eski buyumlar saqlanardi.",
+      "say": "чердак"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "На чердаке старого дома, который купила семья Алишера, стоял сундук. Он был покрыт пылью, а на крышке висел ржавый замок. Ключа не было. Отец пробовал открыть сундук отвёрткой, долго возился, но так и не открыл. Дядя советовал сломать замок, однако мать была против: вещь явно старинная, жалко портить.\nДвенадцатилетний Алишер решил действовать иначе. Он неделю искал ключ: проверял полки, заглядывал под доски, расспрашивал соседей. Соседи пожимали плечами, зато одна бабушка вспомнила, что прежний хозяин преподавал математику и обожал загадки.\nМальчик снова поднялся на чердак и внимательно осмотрел сундук. На дне, с обратной стороны, он заметил надпись: «Седьмая ступенька помнит всё». Алишер разгадывал эту фразу недолго. Он сбежал вниз, отсчитал семь ступенек лестницы и нажал на доску. Доска сдвинулась, и под ней блеснул ключ.\nЗамок не поддавался: Алишер поворачивал ключ и так, и эдак, капал масло, ждал, снова поворачивал. Наконец что-то щёлкнуло. В сундуке лежали десятки тетрадей с задачами, а сверху — записка: «Тому, кто добился своего. Упорство важнее силы. Теперь решай!» Отец засмеялся: он открывал сундук два часа, а открыл его сын.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Nega ona qulfni sindirishga qarshi edi?",
+      "opts": [
+       "Sandiq qo‘shniniki edi.",
+       "Kaliti topilgan edi.",
+       "Sandiq qadimiy, buzish achinarli edi.",
+       "Ichida xavfli narsa bor edi."
+      ],
+      "a": "Sandiq qadimiy, buzish achinarli edi.",
+      "why": "[[вещь явно старинная, жалко портить]]",
+      "sayA": "вещь явно старинная, жалко портить"
+     },
+     {
+      "t": "mcq",
+      "q": "Kalit qayerda edi?",
+      "opts": [
+       "javonda",
+       "sandiq tagida",
+       "qo‘shni buvida",
+       "zinaning yettinchi pillapoyasi ostida"
+      ],
+      "a": "zinaning yettinchi pillapoyasi ostida",
+      "why": "[[отсчитал семь ступенек лестницы и нажал на доску]]",
+      "sayA": "отсчитал семь ступенек лестницы и нажал на доску"
+     },
+     {
+      "t": "mcq",
+      "q": "Uyning avvalgi egasi kim bo‘lgan?",
+      "opts": [
+       "yozuvchi",
+       "shifokor",
+       "usta",
+       "matematika o‘qituvchisi"
+      ],
+      "a": "matematika o‘qituvchisi",
+      "why": "[[прежний хозяин преподавал математику]]",
+      "sayA": "прежний хозяин преподавал математику"
+     },
+     {
+      "t": "mcq",
+      "q": "Oxirgi gap nimani bildiradi?",
+      "opts": [
+       "Ota urindi, natijaga esa o‘g‘il erishdi.",
+       "Sandiq ochilmay qoldi.",
+       "Ota ochdi, o‘g‘il yopdi.",
+       "Ota va o‘g‘il birga ochdi."
+      ],
+      "a": "Ota urindi, natijaga esa o‘g‘il erishdi.",
+      "why": "[[он открывал сундук два часа, а открыл его сын]] — NSV urinish, SV natija.",
+      "sayA": "он открывал сундук два часа, а открыл его сын"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Экзамен по вождению",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Тимур, поздравляю! Говорят, ты наконец получил права, это правда?\nB: Правда! Я сдавал экзамен четыре раза и только вчера сдал.\nA: Четыре раза? Вот это упорство! Я бы после второго раза сдался.\nB: Меня тоже уговаривали бросить, но я решил, что добьюсь своего.\nA: А что было самым трудным: теория, площадка или езда по городу?\nB: Площадка. Я учился парковаться целый месяц, а научился за один день.\nA: Как это? Обычно такие вещи за один день не получаются.\nB: Сестра нарисовала мне схему, я разгадывал её час и вдруг всё понял.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А что было самым трудным: теория, площадка или езда по городу?",
+       "Тимур, поздравляю! Говорят, ты наконец получил права, это правда?",
+       "Правда! Я сдавал экзамен четыре раза и только вчера сдал.",
+       "Четыре раза? Вот это упорство! Я бы после второго раза сдался."
+      ],
+      "a": "Тимур, поздравляю! Говорят, ты наконец получил права, это правда?",
+      "why": "[[Тимур, поздравляю! Говорят, ты наконец получил права, это правда?]]",
+      "say": "Тимур, поздравляю! Говорят, ты наконец получил права, это правда?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Правда! Я сдавал экзамен четыре раза и только вчера сдал.",
+       "Площадка. Я учился парковаться целый месяц, а научился за один день.",
+       "А что было самым трудным: теория, площадка или езда по городу?",
+       "Сестра нарисовала мне схему, я разгадывал её час и вдруг всё понял."
+      ],
+      "a": "Правда! Я сдавал экзамен четыре раза и только вчера сдал.",
+      "why": "[[Правда! Я сдавал экзамен четыре раза и только вчера сдал.]]",
+      "say": "Правда! Я сдавал экзамен четыре раза и только вчера сдал."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А что было самым трудным: теория, площадка или езда по городу?",
+       "Площадка. Я учился парковаться целый месяц, а научился за один день.",
+       "Четыре раза? Вот это упорство! Я бы после второго раза сдался.",
+       "Правда! Я сдавал экзамен четыре раза и только вчера сдал."
+      ],
+      "a": "Четыре раза? Вот это упорство! Я бы после второго раза сдался.",
+      "why": "[[Четыре раза? Вот это упорство! Я бы после второго раза сдался.]]",
+      "say": "Четыре раза? Вот это упорство! Я бы после второго раза сдался."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тимур, поздравляю! Говорят, ты наконец получил права, это правда?",
+       "Четыре раза? Вот это упорство! Я бы после второго раза сдался.",
+       "Меня тоже уговаривали бросить, но я решил, что добьюсь своего.",
+       "Правда! Я сдавал экзамен четыре раза и только вчера сдал."
+      ],
+      "a": "Меня тоже уговаривали бросить, но я решил, что добьюсь своего.",
+      "why": "[[Меня тоже уговаривали бросить, но я решил, что добьюсь своего.]]",
+      "say": "Меня тоже уговаривали бросить, но я решил, что добьюсь своего."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Правда! Я сдавал экзамен четыре раза и только вчера сдал.",
+       "Четыре раза? Вот это упорство! Я бы после второго раза сдался.",
+       "А что было самым трудным: теория, площадка или езда по городу?",
+       "Сестра нарисовала мне схему, я разгадывал её час и вдруг всё понял."
+      ],
+      "a": "А что было самым трудным: теория, площадка или езда по городу?",
+      "why": "[[А что было самым трудным: теория, площадка или езда по городу?]]",
+      "say": "А что было самым трудным: теория, площадка или езда по городу?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Правда! Я сдавал экзамен четыре раза и только вчера сдал.",
+       "Площадка. Я учился парковаться целый месяц, а научился за один день.",
+       "Как это? Обычно такие вещи за один день не получаются.",
+       "Четыре раза? Вот это упорство! Я бы после второго раза сдался."
+      ],
+      "a": "Площадка. Я учился парковаться целый месяц, а научился за один день.",
+      "why": "[[Площадка. Я учился парковаться целый месяц, а научился за один день.]]",
+      "say": "Площадка. Я учился парковаться целый месяц, а научился за один день."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сестра нарисовала мне схему, я разгадывал её час и вдруг всё понял.",
+       "Как это? Обычно такие вещи за один день не получаются.",
+       "Площадка. Я учился парковаться целый месяц, а научился за один день.",
+       "Правда! Я сдавал экзамен четыре раза и только вчера сдал."
+      ],
+      "a": "Как это? Обычно такие вещи за один день не получаются.",
+      "why": "[[Как это? Обычно такие вещи за один день не получаются.]]",
+      "say": "Как это? Обычно такие вещи за один день не получаются."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Четыре раза? Вот это упорство! Я бы после второго раза сдался.",
+       "Площадка. Я учился парковаться целый месяц, а научился за один день.",
+       "Сестра нарисовала мне схему, я разгадывал её час и вдруг всё понял.",
+       "Меня тоже уговаривали бросить, но я решил, что добьюсь своего."
+      ],
+      "a": "Сестра нарисовала мне схему, я разгадывал её час и вдруг всё понял.",
+      "why": "[[Сестра нарисовала мне схему, я разгадывал её час и вдруг всё понял.]]",
+      "say": "Сестра нарисовала мне схему, я разгадывал её час и вдруг всё понял."
+     },
+     {
+      "t": "mcq",
+      "q": "Timur imtihonni necha marta topshirgan?",
+      "opts": [
+       "ikki marta",
+       "bir marta",
+       "besh marta",
+       "to‘rt marta"
+      ],
+      "a": "to‘rt marta",
+      "why": "[[Я сдавал экзамен четыре раза]]",
+      "say": "Правда! Я сдавал экзамен четыре раза и только вчера сдал."
+     },
+     {
+      "t": "mcq",
+      "q": "Timurga nima eng qiyin bo‘ldi?",
+      "opts": [
+       "maydoncha (parkovka)",
+       "hujjat yig‘ish",
+       "shaharda haydash",
+       "nazariya"
+      ],
+      "a": "maydoncha (parkovka)",
+      "why": "[[Площадка.]]",
+      "say": "Площадка. Я учился парковаться целый месяц, а научился за один день."
+     },
+     {
+      "t": "mcq",
+      "q": "Unga kim yordam berdi?",
+      "opts": [
+       "singlisi chizgan sxema",
+       "do‘stining maslahati",
+       "otasi",
+       "o‘qituvchi videosi"
+      ],
+      "a": "singlisi chizgan sxema",
+      "why": "[[Сестра нарисовала мне схему]]",
+      "say": "Сестра нарисовала мне схему, я разгадывал её час и вдруг всё понял."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uzoq urinib erishgan ishingiz haqida hikoya yozing: urinishlar — NSV, natija — SV. Kamida 4 ta juft ishlating.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Три года назад я решила научиться играть на гитаре. Сначала я учила аккорды по видео, но ничего не выучила: пальцы болели, струны не слушались. Потом я искала учителя и долго не находила. Наконец нашла соседа, который играл в школьном ансамбле. Он объяснял мне одно и то же много раз и всё-таки объяснил. Я разучивала первую песню два месяца, а вторую выучила за неделю. Мама уговаривала меня бросить, потому что всем мешал шум, но не уговорила. В прошлом мае я выступала на школьном концерте и получила первый приз. Теперь мама сама просит меня сыграть. Я добивалась цели долго, зато добилась.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 283,
+  "title": "Natija saqlanganmi: открыл — открывал",
+  "focus": "Ish natijasi hozir bor-yo‘qligini fe’l turi orqali bildirasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Natija saqlanganmi: открыл — открывал",
+    "min": 12,
+    "explain": "**1. Ikki tomonlama harakat.** Ba’zi ishlarni «orqaga qaytarish» mumkin: ochish–yopish, kelish–ketish, olish–qaytarish.\n\nSV — natija **hozir ham bor**: [[Кто-то открыл окно.]] — Kimdir derazani ochdi (hozir ochiq).\nNSV — natija **bekor bo‘lgan**: [[Кто-то открывал окно.]] — Kimdir derazani ochgan (hozir yopiq).\n\n[[К тебе пришёл друг.]] — Do‘sting keldi (shu yerda).\n[[К тебе приходил друг.]] — Do‘sting kelib ketdi (hozir yo‘q).\n[[Я взял книгу в библиотеке.]] — Kitob menda.\n[[Я брал книгу в библиотеке.]] — Olgan edim, qaytardim.\n[[Он снял пальто.]] — Paltosini yechdi. [[Он снимал пальто.]] — Yechgan edi, yana kiydi.\n[[Сестра уехала в Москву.]] — Moskvada. [[Сестра ездила в Москву.]] — Borib keldi.\n\n**2. Umumiy fakt** (ish bo‘lganmi-yo‘qmi, natija muhim emas) — NSV:\n[[Вы читали этот роман?]] — Bu romanni o‘qiganmisiz?\n[[Я уже где-то видел этого человека.]] — Bu odamni qayerdadir ko‘rganman.\n\n**3. Aniq natija, kim qilgani ma’lum ish:**\n[[Кто написал этот роман?]] — Bu romanni kim yozgan? (natija — roman bor)\n\n**4. Kutilgan ish:** [[Ты уже прочитал письмо?]] — Xatni o‘qib bo‘ldingmi? (o‘qishi kerak edi — SV)\n\n**O‘zbekcha bilan:** «kelib ketdi», «olib, qaytardi», «borib keldi» — bularning hammasi bitta NSV fe’l.\n\n⚠️ Aldamchi so‘z: [[след]] — iz; [[следующий]] — keyingi; [[следователь]] — tergovchi. Bir o‘zakdan, ma’nosi har xil.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Xonaga kirdingiz: deraza yopiq, lekin sovuq. Nima deysiz?",
+      "opts": [
+       "Кто открывает окно?",
+       "Кто откроет окно?",
+       "Кто открыл окно?",
+       "Кто открывал окно?"
+      ],
+      "a": "Кто открывал окно?",
+      "why": "Ochilgan va yopilgan, natija bekor — NSV: [[Кто открывал окно?]]",
+      "sayA": "Кто открывал окно?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[К тебе приходил Максим.]] — bu gapdan nima ma’lum?",
+      "opts": [
+       "Maksim hali kelmagan.",
+       "Maksim ertaga keladi.",
+       "Maksim hozir shu yerda.",
+       "Maksim kelib, ketgan."
+      ],
+      "a": "Maksim kelib, ketgan.",
+      "why": "NSV — natija bekor: kelib ketgan.",
+      "say": "К тебе приходил Максим."
+     },
+     {
+      "t": "mcq",
+      "q": "Kitob hozir sizda. Qaysi gap to‘g‘ri?",
+      "opts": [
+       "Я возьму эту книгу в библиотеке и ещё читаю.",
+       "Я брал эту книгу в библиотеке и ещё читаю.",
+       "Я беру эту книгу в библиотеке вчера.",
+       "Я взял эту книгу в библиотеке и ещё читаю."
+      ],
+      "a": "Я взял эту книгу в библиотеке и ещё читаю.",
+      "why": "Natija saqlangan — SV: [[взял]].",
+      "sayA": "взял"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Где Анна? — Её нет, она ___ в Бухару и вернётся в среду.]]",
+      "opts": [
+       "ездила",
+       "приезжала",
+       "уехала",
+       "уезжала"
+      ],
+      "a": "уехала",
+      "why": "Hozir Buxoroda — SV: [[уехала]].",
+      "sayA": "Где Анна? — Её нет, она уехала в Бухару и вернётся в среду."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я на прошлой неделе ___ в Самарканд, очень понравилось.]] (borib keldim, ayol)",
+      "opts": [
+       "ездила",
+       "уехала",
+       "поехала",
+       "приехала"
+      ],
+      "a": "ездила",
+      "why": "Borib kelish — [[ездила]].",
+      "sayA": "Я на прошлой неделе ездила в Самарканд, очень понравилось."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Скажите, вы когда-нибудь ___ роман «Анна Каренина»?]]",
+      "opts": [
+       "прочитали",
+       "прочитаете",
+       "читали",
+       "прочтёте"
+      ],
+      "a": "читали",
+      "why": "«когда-нибудь» bilan umumiy fakt — NSV: [[читали]].",
+      "sayA": "Скажите, вы когда-нибудь читали роман «Анна Каренина»?"
+     },
+     {
+      "t": "gap",
+      "q": "«Seni do‘sting so‘rab keldi, hozir bu yerda» (прийти): К тебе ___ друг, он ждёт в коридоре.",
+      "a": "пришёл|пришел",
+      "why": "Natija saqlangan — SV: [[К тебе пришёл друг, он ждёт в коридоре.]]",
+      "sayA": "К тебе пришёл друг, он ждёт в коридоре."
+     },
+     {
+      "t": "gap",
+      "q": "«Bu romanni kim yozgan?» (написать): Кто ___ этот роман?",
+      "a": "написал",
+      "why": "Natija bor — SV: [[Кто написал этот роман?]]",
+      "sayA": "Кто написал этот роман?"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "занавеска",
+      "pos": "",
+      "uz": "parda",
+      "ex": "Кто-то сдвинул занавеску на окне. — Kimdir derazadagi pardani surib qo‘ydi",
+      "pic": "🪟"
+     },
+     {
+      "w": "след",
+      "pos": "",
+      "uz": "iz",
+      "ex": "На снегу остался чёткий след. — Qorda aniq iz qoldi",
+      "pic": "👣"
+     },
+     {
+      "w": "улика",
+      "pos": "",
+      "uz": "dalil, ashyoviy dalil",
+      "ex": "Эта улика помогла найти правду. — Bu dalil haqiqatni topishga yordam berdi",
+      "pic": "🔍"
+     },
+     {
+      "w": "подозревать",
+      "pos": "",
+      "uz": "gumon qilmoq",
+      "ex": "Никого из соседей не подозревали. — Qo‘shnilarning hech biridan gumon qilishmadi",
+      "pic": "🤨"
+     },
+     {
+      "w": "исчезать",
+      "pos": "",
+      "uz": "g‘oyib bo‘lmoq",
+      "ex": "Печенье исчезало каждую ночь. — Pecheniy har kecha g‘oyib bo‘lardi",
+      "pic": "💨"
+     },
+     {
+      "w": "загадочный",
+      "pos": "",
+      "uz": "sirli",
+      "ex": "Нам пришло загадочное письмо. — Bizga sirli xat keldi",
+      "pic": "🕵️"
+     },
+     {
+      "w": "пропажа",
+      "pos": "",
+      "uz": "yo‘qolish, yo‘qolgan narsa",
+      "ex": "Пропажу заметили только утром. — Yo‘qolganini faqat ertalab sezishdi",
+      "pic": "❓"
+     },
+     {
+      "w": "обыскивать",
+      "pos": "",
+      "uz": "tintuv qilmoq, qidirib chiqmoq",
+      "ex": "Мы обыскивали весь дом. — Biz butun uyni qidirib chiqdik",
+      "pic": "🔎"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[загадочный]] — ma’nosi?",
+      "opts": [
+       "sirli",
+       "kechqurun (vaqt qismi)",
+       "gol",
+       "hukm"
+      ],
+      "a": "sirli",
+      "why": "[[Нам пришло загадочное письмо.]] — Bizga sirli xat keldi.",
+      "say": "загадочный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[улика]] — ma’nosi?",
+      "opts": [
+       "qayta ishlash",
+       "dalil, ashyoviy dalil",
+       "telegramma",
+       "qutqaruvchi"
+      ],
+      "a": "dalil, ashyoviy dalil",
+      "why": "[[Эта улика помогла найти правду.]] — Bu dalil haqiqatni topishga yordam berdi.",
+      "say": "улика"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обыскивать]] — ma’nosi?",
+      "opts": [
+       "oldini olmoq",
+       "tintuv qilmoq, qidirib chiqmoq",
+       "matbuot xizmati",
+       "ijtimoiy tarmoq"
+      ],
+      "a": "tintuv qilmoq, qidirib chiqmoq",
+      "why": "[[Мы обыскивали весь дом.]] — Biz butun uyni qidirib chiqdik.",
+      "say": "обыскивать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qaynatib pishirmoq",
+       "tintuv qilmoq, qidirib chiqmoq",
+       "sartarosh",
+       "ishdan bo‘shash"
+      ],
+      "a": "tintuv qilmoq, qidirib chiqmoq",
+      "why": "[[обыскивать]] — tintuv qilmoq, qidirib chiqmoq.",
+      "say": "обыскивать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подозревать]] — ma’nosi?",
+      "opts": [
+       "gumon qilmoq",
+       "tanqislik, yetishmovchilik",
+       "qulf (urg‘u: замОк)",
+       "oqim"
+      ],
+      "a": "gumon qilmoq",
+      "why": "[[Никого из соседей не подозревали.]] — Qo‘shnilarning hech biridan gumon qilishmadi.",
+      "say": "подозревать"
+     },
+     {
+      "t": "mcq",
+      "q": "«yo‘qolish, yo‘qolgan narsa» ruschada qaysi?",
+      "opts": [
+       "очевидец",
+       "фрукты",
+       "пропажа",
+       "синяк"
+      ],
+      "a": "пропажа",
+      "why": "[[Пропажу заметили только утром.]] — Yo‘qolganini faqat ertalab sezishdi.",
+      "sayA": "пропажа"
+     },
+     {
+      "t": "mcq",
+      "q": "[[след]] — ma’nosi?",
+      "opts": [
+       "tikmoq",
+       "iz",
+       "to‘rt",
+       "tarvuz"
+      ],
+      "a": "iz",
+      "why": "[[На снегу остался чёткий след.]] — Qorda aniq iz qoldi.",
+      "say": "след"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "parda",
+       "kvartira, xonadon",
+       "karyera, mansabda o‘sish",
+       "hisobot"
+      ],
+      "a": "parda",
+      "why": "[[занавеска]] — parda.",
+      "say": "занавеска"
+     },
+     {
+      "t": "mcq",
+      "q": "«iz» ruschada qaysi?",
+      "opts": [
+       "скучный",
+       "запад",
+       "участие",
+       "след"
+      ],
+      "a": "след",
+      "why": "[[На снегу остался чёткий след.]] — Qorda aniq iz qoldi.",
+      "sayA": "след"
+     },
+     {
+      "t": "mcq",
+      "q": "[[исчезать]] — ma’nosi?",
+      "opts": [
+       "ro‘parada",
+       "to‘quv ignalari (sim)",
+       "g‘oyib bo‘lmoq",
+       "manzara"
+      ],
+      "a": "g‘oyib bo‘lmoq",
+      "why": "[[Печенье исчезало каждую ночь.]] — Pecheniy har kecha g‘oyib bo‘lardi.",
+      "say": "исчезать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пропажа]] — ma’nosi?",
+      "opts": [
+       "tanga",
+       "doim",
+       "yo‘qolish, yo‘qolgan narsa",
+       "erishmoq"
+      ],
+      "a": "yo‘qolish, yo‘qolgan narsa",
+      "why": "[[Пропажу заметили только утром.]] — Yo‘qolganini faqat ertalab sezishdi.",
+      "say": "пропажа"
+     },
+     {
+      "t": "mcq",
+      "q": "«gumon qilmoq» ruschada qaysi?",
+      "opts": [
+       "подозревать",
+       "бассейн",
+       "завуч",
+       "бережливый"
+      ],
+      "a": "подозревать",
+      "why": "[[Никого из соседей не подозревали.]] — Qo‘shnilarning hech biridan gumon qilishmadi.",
+      "sayA": "подозревать"
+     },
+     {
+      "t": "mcq",
+      "q": "«dalil, ashyoviy dalil» ruschada qaysi?",
+      "opts": [
+       "провинция",
+       "улика",
+       "дерево",
+       "доклад"
+      ],
+      "a": "улика",
+      "why": "[[Эта улика помогла найти правду.]] — Bu dalil haqiqatni topishga yordam berdi.",
+      "sayA": "улика"
+     },
+     {
+      "t": "mcq",
+      "q": "«sirli» ruschada qaysi?",
+      "opts": [
+       "купе",
+       "делать",
+       "загадочный",
+       "приют"
+      ],
+      "a": "загадочный",
+      "why": "[[Нам пришло загадочное письмо.]] — Bizga sirli xat keldi.",
+      "sayA": "загадочный"
+     },
+     {
+      "t": "mcq",
+      "q": "«g‘oyib bo‘lmoq» ruschada qaysi?",
+      "opts": [
+       "узкий",
+       "сидеть",
+       "записка",
+       "исчезать"
+      ],
+      "a": "исчезать",
+      "why": "[[Печенье исчезало каждую ночь.]] — Pecheniy har kecha g‘oyib bo‘lardi.",
+      "sayA": "исчезать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tintuv qilmoq, qidirib chiqmoq» ruschada qaysi?",
+      "opts": [
+       "занимать",
+       "вечеринка",
+       "плакать",
+       "обыскивать"
+      ],
+      "a": "обыскивать",
+      "why": "[[Мы обыскивали весь дом.]] — Biz butun uyni qidirib chiqdik.",
+      "sayA": "обыскивать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "iz",
+       "tanaffus",
+       "artmoq",
+       "o‘tgan (vaqt)"
+      ],
+      "a": "iz",
+      "why": "[[след]] — iz.",
+      "say": "след"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ijtimoiy tarmoq",
+       "shaxmat",
+       "dalil, ashyoviy dalil",
+       "ishlamoq"
+      ],
+      "a": "dalil, ashyoviy dalil",
+      "why": "[[улика]] — dalil, ashyoviy dalil.",
+      "say": "улика"
+     },
+     {
+      "t": "mcq",
+      "q": "[[занавеска]] — ma’nosi?",
+      "opts": [
+       "parda",
+       "tarozi",
+       "juma",
+       "taqdir"
+      ],
+      "a": "parda",
+      "why": "[[Кто-то сдвинул занавеску на окне.]] — Kimdir derazadagi pardani surib qo‘ydi.",
+      "say": "занавеска"
+     },
+     {
+      "t": "mcq",
+      "q": "«parda» ruschada qaysi?",
+      "opts": [
+       "занавеска",
+       "сокурсник",
+       "мужчина",
+       "очки"
+      ],
+      "a": "занавеска",
+      "why": "[[Кто-то сдвинул занавеску на окне.]] — Kimdir derazadagi pardani surib qo‘ydi.",
+      "sayA": "занавеска"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В субботу утром Мадина обнаружила пропажу: со стола исчез торт, который она испекла ко дню рождения брата. Накануне вечером торт стоял на кухне, под белой салфеткой. Салфетка лежала на месте, а торта не было.\nМадина любила детективы и решила вести расследование по всем правилам. Окно было закрыто, но цветок на подоконнике стоял криво, а занавеска зацепилась за ручку. «Значит, ночью кто-то открывал окно», — подумала она. На полу виднелись крошки — загадочный след вёл к двери. Мадина обыскала всю квартиру и ничего не нашла.\nПотом она начала допрос. Отец сказал, что ночью вставал и пил воду, но на кухне было темно. Брат уверял, что не входил туда с ужина. Бабушка же спокойно вязала и улыбалась.\n— Бабушка, к нам вчера никто не приходил?\n— Приходил. Сосед Иван заходил за солью, но сразу ушёл.\nМадина уже подозревала соседа, когда зазвонил телефон. Звонила тётя Ольга: «Торт у меня в холодильнике! У вас ночью было жарко, крем мог испортиться. Бабушка открывала окно, но это не помогло, и она принесла торт мне. Разве она вам не сказала?»\n— Никто меня об этом не спросил, — ответила бабушка. — Вы спрашивали только, кто приходил, а не кто уходил.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Madina deraza ochilganini qayerdan bildi?",
+      "opts": [
+       "Deraza ochiq turardi.",
+       "Gul qiyshiq turardi, parda ilinib qolgan edi.",
+       "Xona sovuq edi.",
+       "Buvi aytgan edi."
+      ],
+      "a": "Gul qiyshiq turardi, parda ilinib qolgan edi.",
+      "why": "[[цветок на подоконнике стоял криво, а занавеска зацепилась за ручку]]",
+      "sayA": "цветок на подоконнике стоял криво, а занавеска зацепилась за ручку"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega [[Кто-то открывал окно]] (NSV) deyilgan?",
+      "opts": [
+       "Deraza ertaga ochiladi.",
+       "Deraza hozir yopiq, natija bekor bo‘lgan.",
+       "Deraza hozir ochiq.",
+       "Deraza hech qachon ochilmagan."
+      ],
+      "a": "Deraza hozir yopiq, natija bekor bo‘lgan.",
+      "why": "Ikki tomonlama harakatda NSV natija saqlanmaganini bildiradi.",
+      "say": "Кто-то открывал окно"
+     },
+     {
+      "t": "mcq",
+      "q": "Qo‘shni Ivan nega kirgan edi?",
+      "opts": [
+       "tuz so‘rab",
+       "telefon qilgani",
+       "tort uchun",
+       "suv ichgani"
+      ],
+      "a": "tuz so‘rab",
+      "why": "[[Сосед Иван заходил за солью]]",
+      "sayA": "Сосед Иван заходил за солью"
+     },
+     {
+      "t": "mcq",
+      "q": "Tort nega Olga xolada edi?",
+      "opts": [
+       "Olga uni o‘zi pishirgani uchun.",
+       "Uka undan yashirgani uchun.",
+       "Kremi issiqdan buzilmasligi uchun.",
+       "Olga uni sotib olgani uchun."
+      ],
+      "a": "Kremi issiqdan buzilmasligi uchun.",
+      "why": "[[крем мог испортиться]]",
+      "sayA": "крем мог испортиться"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Кто заходил?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Сардор, пока меня не было, к нам кто-нибудь приходил?\nB: Да, заходила соседка, спрашивала про ключи, но не дождалась тебя.\nA: Странно. А кто взял с полки мою синюю папку? Её нигде нет.\nB: Я её не брал. Может быть, Нодира взяла, чтобы сделать копии?\nA: Нодира брала её вчера, но вечером вернула, я сама видела.\nB: Тогда давай искать. Ты обыскала рабочий стол и ящики?\nA: Два раза. Кстати, почему в комнате так холодно, кто открывал окно?\nB: Я открывал. Подожди, а вот и твоя папка, она упала за занавеску!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нодира брала её вчера, но вечером вернула, я сама видела.",
+       "Странно. А кто взял с полки мою синюю папку? Её нигде нет.",
+       "Сардор, пока меня не было, к нам кто-нибудь приходил?",
+       "Два раза. Кстати, почему в комнате так холодно, кто открывал окно?"
+      ],
+      "a": "Сардор, пока меня не было, к нам кто-нибудь приходил?",
+      "why": "[[Сардор, пока меня не было, к нам кто-нибудь приходил?]]",
+      "say": "Сардор, пока меня не было, к нам кто-нибудь приходил?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нодира брала её вчера, но вечером вернула, я сама видела.",
+       "Странно. А кто взял с полки мою синюю папку? Её нигде нет.",
+       "Да, заходила соседка, спрашивала про ключи, но не дождалась тебя.",
+       "Я её не брал. Может быть, Нодира взяла, чтобы сделать копии?"
+      ],
+      "a": "Да, заходила соседка, спрашивала про ключи, но не дождалась тебя.",
+      "why": "[[Да, заходила соседка, спрашивала про ключи, но не дождалась тебя.]]",
+      "say": "Да, заходила соседка, спрашивала про ключи, но не дождалась тебя."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Странно. А кто взял с полки мою синюю папку? Её нигде нет.",
+       "Тогда давай искать. Ты обыскала рабочий стол и ящики?",
+       "Я открывал. Подожди, а вот и твоя папка, она упала за занавеску!",
+       "Сардор, пока меня не было, к нам кто-нибудь приходил?"
+      ],
+      "a": "Странно. А кто взял с полки мою синюю папку? Её нигде нет.",
+      "why": "[[Странно. А кто взял с полки мою синюю папку? Её нигде нет.]]",
+      "say": "Странно. А кто взял с полки мою синюю папку? Её нигде нет."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, заходила соседка, спрашивала про ключи, но не дождалась тебя.",
+       "Я открывал. Подожди, а вот и твоя папка, она упала за занавеску!",
+       "Я её не брал. Может быть, Нодира взяла, чтобы сделать копии?",
+       "Два раза. Кстати, почему в комнате так холодно, кто открывал окно?"
+      ],
+      "a": "Я её не брал. Может быть, Нодира взяла, чтобы сделать копии?",
+      "why": "[[Я её не брал. Может быть, Нодира взяла, чтобы сделать копии?]]",
+      "say": "Я её не брал. Может быть, Нодира взяла, чтобы сделать копии?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Два раза. Кстати, почему в комнате так холодно, кто открывал окно?",
+       "Сардор, пока меня не было, к нам кто-нибудь приходил?",
+       "Нодира брала её вчера, но вечером вернула, я сама видела.",
+       "Да, заходила соседка, спрашивала про ключи, но не дождалась тебя."
+      ],
+      "a": "Нодира брала её вчера, но вечером вернула, я сама видела.",
+      "why": "[[Нодира брала её вчера, но вечером вернула, я сама видела.]]",
+      "say": "Нодира брала её вчера, но вечером вернула, я сама видела."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я открывал. Подожди, а вот и твоя папка, она упала за занавеску!",
+       "Два раза. Кстати, почему в комнате так холодно, кто открывал окно?",
+       "Тогда давай искать. Ты обыскала рабочий стол и ящики?",
+       "Нодира брала её вчера, но вечером вернула, я сама видела."
+      ],
+      "a": "Тогда давай искать. Ты обыскала рабочий стол и ящики?",
+      "why": "[[Тогда давай искать. Ты обыскала рабочий стол и ящики?]]",
+      "say": "Тогда давай искать. Ты обыскала рабочий стол и ящики?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Два раза. Кстати, почему в комнате так холодно, кто открывал окно?",
+       "Сардор, пока меня не было, к нам кто-нибудь приходил?",
+       "Я её не брал. Может быть, Нодира взяла, чтобы сделать копии?",
+       "Тогда давай искать. Ты обыскала рабочий стол и ящики?"
+      ],
+      "a": "Два раза. Кстати, почему в комнате так холодно, кто открывал окно?",
+      "why": "[[Два раза. Кстати, почему в комнате так холодно, кто открывал окно?]]",
+      "say": "Два раза. Кстати, почему в комнате так холодно, кто открывал окно?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я её не брал. Может быть, Нодира взяла, чтобы сделать копии?",
+       "Два раза. Кстати, почему в комнате так холодно, кто открывал окно?",
+       "Сардор, пока меня не было, к нам кто-нибудь приходил?",
+       "Я открывал. Подожди, а вот и твоя папка, она упала за занавеску!"
+      ],
+      "a": "Я открывал. Подожди, а вот и твоя папка, она упала за занавеску!",
+      "why": "[[Я открывал. Подожди, а вот и твоя папка, она упала за занавеску!]]",
+      "say": "Я открывал. Подожди, а вот и твоя папка, она упала за занавеску!"
+     },
+     {
+      "t": "mcq",
+      "q": "Qo‘shni nima uchun kirgan edi?",
+      "opts": [
+       "tuz uchun",
+       "papka uchun",
+       "kalitlarni so‘rab",
+       "hujjat nusxasi uchun"
+      ],
+      "a": "kalitlarni so‘rab",
+      "why": "[[спрашивала про ключи]]",
+      "say": "Да, заходила соседка, спрашивала про ключи, но не дождалась тебя."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira papkani nima qilgan?",
+      "opts": [
+       "olgan va qaytargan",
+       "yo‘qotib qo‘ygan",
+       "umuman olmagan",
+       "hali ham unda"
+      ],
+      "a": "olgan va qaytargan",
+      "why": "[[вечером вернула]]",
+      "say": "Нодира брала её вчера, но вечером вернула, я сама видела."
+     },
+     {
+      "t": "mcq",
+      "q": "Papka qayerdan topildi?",
+      "opts": [
+       "parda orqasidan",
+       "Nodiraning sumkasidan",
+       "javondan",
+       "stol tortmasidan"
+      ],
+      "a": "parda orqasidan",
+      "why": "[[она упала за занавеску]]",
+      "say": "Я открывал. Подожди, а вот и твоя папка, она упала за занавеску!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyda yoki sinfda yo‘qolgan narsa haqida qisqa detektiv hikoya yozing. «приходил / пришёл», «открывал / открыл», «брал / взял» kabi 3 juftdan foydalaning.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Вчера из нашего класса исчез глобус. Утром он стоял на шкафу, а после обеда его там не было. Учительница спросила, кто брал глобус. Максим сказал, что брал его на первом уроке, но потом вернул на место. Дверь была заперта, но на полу остались следы мела. Я подумал, что кто-то открывал кабинет на перемене. Дежурный вспомнил: приходил пятиклассник и просил карту. Мы пошли в пятый класс и увидели наш глобус на столе у Лолы. Оказалось, что она взяла его для доклада и забыла предупредить. Лола извинилась, а учительница засмеялась и поставила ей за доклад пятёрку. Так загадочная пропажа нашлась за десять минут.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 284,
+  "title": "Infinitiv va fe’l turi",
+  "focus": "Boshlash, tugatish, ulgurish fe’llaridan keyin to‘g‘ri turdagi infinitivni ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Infinitiv va fe’l turi",
+    "min": 12,
+    "explain": "**Faqat NSV infinitiv** — boshlash, davom ettirish, tugatish, odat:\n[[начинать]], [[начать]], [[стать]] — boshlamoq: [[Она начала писать роман.]] — U roman yoza boshladi.\n[[продолжать]] — davom ettirmoq: [[Он продолжал молчать.]] — U jim turishda davom etdi.\n[[кончать]], [[закончить]], [[перестать]], [[прекратить]], [[бросить]]: [[Дождь перестал идти.]] — Yomg‘ir to‘xtadi. [[Он бросил курить.]] — U chekishni tashladi.\n[[привыкнуть]], [[отвыкнуть]], [[научиться]], [[полюбить]], [[устать]], [[надоесть]]: [[Я привык рано вставать.]] — Erta turishga o‘rgandim. [[Мне надоело ждать.]] — Kutish jonimga tegdi.\n[[избегать]] — o‘zini olib qochmoq: [[Он избегает спорить.]]\n\n**Faqat SV infinitiv** — natija, ulgurish:\n[[успеть]]: [[Я успел закончить работу.]] — Ishni tugatishga ulgurdim.\n[[забыть]]: [[Она забыла выключить свет.]] — U chiroqni o‘chirishni unutdi.\n[[удаться]]: [[Мне удалось найти рукопись.]] — Qo‘lyozmani topishga muvaffaq bo‘ldim.\n[[суметь]]: [[Он сумел объяснить.]] — U tushuntira oldi.\n[[остаётся]]: [[Осталось написать последнюю главу.]] — Oxirgi bobni yozish qoldi.\n\n**нельзя:** [[Нельзя открывать окно.]] — Ochish mumkin emas (taqiq) — NSV. [[Нельзя открыть окно.]] — Ochib bo‘lmaydi (imkon yo‘q) — SV.\n\n**пора** + NSV: [[Пора ложиться спать.]] — Yotish vaqti keldi.\n\n**O‘zbekcha bilan:** «yoza boshladi, yozishni tashladi» — NSV; «yozib ulgurdi, yozib qoldi» — SV.\n\n⚠️ Aldamchi so‘z: [[бросить]] — «otmoq», lekin infinitiv bilan «tashlamoq, qo‘ymoq»: [[бросить учиться]]. [[стать]] + infinitiv — «bo‘lmoq» emas, «boshlamoq»: [[Он стал читать.]]",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Она начала ___ роман ещё в школе.]]",
+      "opts": [
+       "писать",
+       "напишет",
+       "написать",
+       "пишет"
+      ],
+      "a": "писать",
+      "why": "начать + NSV: [[начала писать]].",
+      "sayA": "Она начала писать роман ещё в школе."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я не успел ___ черновик до обеда.]]",
+      "opts": [
+       "дописывать",
+       "писал",
+       "дописать",
+       "допишу"
+      ],
+      "a": "дописать",
+      "why": "успеть + SV: [[успел дописать]].",
+      "sayA": "Я не успел дописать черновик до обеда."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мне надоело ___ вдохновения!]]",
+      "opts": [
+       "подождать",
+       "дождаться",
+       "жду",
+       "ждать"
+      ],
+      "a": "ждать",
+      "why": "надоесть + NSV: [[надоело ждать]].",
+      "sayA": "Мне надоело ждать вдохновения!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshik buzilgan, ochilmayapti. Nima deysiz?",
+      "opts": [
+       "Эту дверь нельзя открывать.",
+       "Эту дверь не надо открывать.",
+       "Эту дверь пора открывать.",
+       "Эту дверь нельзя открыть."
+      ],
+      "a": "Эту дверь нельзя открыть.",
+      "why": "Imkon yo‘q — нельзя + SV."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ему удалось ___ издателя.]]",
+      "opts": [
+       "убедить",
+       "убеждать",
+       "убедит",
+       "убеждал"
+      ],
+      "a": "убедить",
+      "why": "удаться + SV: [[удалось убедить]].",
+      "sayA": "Ему удалось убедить издателя."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap **xato**?",
+      "opts": [
+       "Он забыл написать стихи.",
+       "Он перестал написать стихи.",
+       "Он бросил писать стихи.",
+       "Он перестал писать стихи."
+      ],
+      "a": "Он перестал написать стихи.",
+      "why": "перестать + NSV: [[перестал писать]].",
+      "sayA": "перестал писать"
+     },
+     {
+      "t": "gap",
+      "q": "«Men tunda ishlashga o‘rgandim» (работать): Я привык ___ ночью.",
+      "a": "работать",
+      "why": "привыкнуть + NSV: [[Я привык работать ночью.]]",
+      "sayA": "Я привык работать ночью."
+     },
+     {
+      "t": "gap",
+      "q": "«U xatga javob berishni unutdi» (ответить): Она забыла ___ на письмо.",
+      "a": "ответить",
+      "why": "забыть + SV: [[Она забыла ответить на письмо.]]",
+      "sayA": "Она забыла ответить на письмо."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "повесть",
+      "pos": "",
+      "uz": "qissa",
+      "ex": "Осенью вышла её первая повесть. — Kuzda uning birinchi qissasi chiqdi",
+      "pic": "📖"
+     },
+     {
+      "w": "издатель",
+      "pos": "",
+      "uz": "noshir",
+      "ex": "Издатель прочитал всю повесть. — Noshir qissani boshidan oxirigacha o‘qidi",
+      "pic": "🏢"
+     },
+     {
+      "w": "вдохновение",
+      "pos": "",
+      "uz": "ilhom",
+      "ex": "К поэту пришло вдохновение. — Shoirga ilhom keldi",
+      "pic": "💡"
+     },
+     {
+      "w": "воображение",
+      "pos": "",
+      "uz": "tasavvur, xayol",
+      "ex": "У ребёнка богатое воображение. — Bolaning tasavvuri boy",
+      "pic": "🌈"
+     },
+     {
+      "w": "замысел",
+      "pos": "",
+      "uz": "g‘oya, niyat (asar rejasi)",
+      "ex": "Замысел романа появился в поезде. — Romanning g‘oyasi poyezdda tug‘ildi",
+      "pic": "🧠"
+     },
+     {
+      "w": "прекращать",
+      "pos": "",
+      "uz": "to‘xtatmoq",
+      "ex": "Нельзя прекращать работу сейчас. — Hozir ishni to‘xtatish mumkin emas",
+      "pic": "⏹️"
+     },
+     {
+      "w": "мучиться",
+      "pos": "",
+      "uz": "qiynalmoq",
+      "ex": "Он долго мучился над первой строкой. — U birinchi satr ustida uzoq qiynaldi",
+      "pic": "😣"
+     },
+     {
+      "w": "отвыкать",
+      "pos": "",
+      "uz": "odatdan chiqmoq",
+      "ex": "Мы отвыкаем писать от руки. — Biz qo‘lda yozish odatidan chiqyapmiz",
+      "pic": "✍️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«noshir» ruschada qaysi?",
+      "opts": [
+       "издатель",
+       "скульптура",
+       "сварщик",
+       "кредит"
+      ],
+      "a": "издатель",
+      "why": "[[Издатель прочитал всю повесть.]] — Noshir qissani boshidan oxirigacha o‘qidi.",
+      "sayA": "издатель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отвыкать]] — ma’nosi?",
+      "opts": [
+       "kvartira, xonadon",
+       "sudlanuvchi",
+       "huquqshunos",
+       "odatdan chiqmoq"
+      ],
+      "a": "odatdan chiqmoq",
+      "why": "[[Мы отвыкаем писать от руки.]] — Biz qo‘lda yozish odatidan chiqyapmiz.",
+      "say": "отвыкать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jizzaki",
+       "to‘xtatmoq",
+       "va’da bermoq",
+       "manba"
+      ],
+      "a": "to‘xtatmoq",
+      "why": "[[прекращать]] — to‘xtatmoq.",
+      "say": "прекращать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qissa» ruschada qaysi?",
+      "opts": [
+       "льгота",
+       "посетитель",
+       "ресторан",
+       "повесть"
+      ],
+      "a": "повесть",
+      "why": "[[Осенью вышла её первая повесть.]] — Kuzda uning birinchi qissasi chiqdi.",
+      "sayA": "повесть"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tasavvur, xayol",
+       "xotira",
+       "bezovtalik, xavotir",
+       "bo‘lak, parcha"
+      ],
+      "a": "tasavvur, xayol",
+      "why": "[[воображение]] — tasavvur, xayol.",
+      "say": "воображение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dasturchi",
+       "noshir",
+       "saralamoq",
+       "shanba"
+      ],
+      "a": "noshir",
+      "why": "[[издатель]] — noshir.",
+      "say": "издатель"
+     },
+     {
+      "t": "mcq",
+      "q": "«qiynalmoq» ruschada qaysi?",
+      "opts": [
+       "племянник",
+       "дорога",
+       "капуста",
+       "мучиться"
+      ],
+      "a": "мучиться",
+      "why": "[[Он долго мучился над первой строкой.]] — U birinchi satr ustida uzoq qiynaldi.",
+      "sayA": "мучиться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[воображение]] — ma’nosi?",
+      "opts": [
+       "bekat",
+       "kodeks, qonunlar to‘plami",
+       "ayoz",
+       "tasavvur, xayol"
+      ],
+      "a": "tasavvur, xayol",
+      "why": "[[У ребёнка богатое воображение.]] — Bolaning tasavvuri boy.",
+      "say": "воображение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[повесть]] — ma’nosi?",
+      "opts": [
+       "laqab",
+       "binoning old tomoni",
+       "qissa",
+       "rasadxona"
+      ],
+      "a": "qissa",
+      "why": "[[Осенью вышла её первая повесть.]] — Kuzda uning birinchi qissasi chiqdi.",
+      "say": "повесть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[замысел]] — ma’nosi?",
+      "opts": [
+       "isrof qilmoq",
+       "g‘oya, niyat (asar rejasi)",
+       "yolg‘on, soxta",
+       "kasalxona"
+      ],
+      "a": "g‘oya, niyat (asar rejasi)",
+      "why": "[[Замысел романа появился в поезде.]] — Romanning g‘oyasi poyezdda tug‘ildi.",
+      "say": "замысел"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мучиться]] — ma’nosi?",
+      "opts": [
+       "qiynalmoq",
+       "darvoza",
+       "laboratoriya",
+       "qavat"
+      ],
+      "a": "qiynalmoq",
+      "why": "[[Он долго мучился над первой строкой.]] — U birinchi satr ustida uzoq qiynaldi.",
+      "say": "мучиться"
+     },
+     {
+      "t": "mcq",
+      "q": "«g‘oya, niyat (asar rejasi)» ruschada qaysi?",
+      "opts": [
+       "заяц",
+       "замысел",
+       "гений",
+       "струна"
+      ],
+      "a": "замысел",
+      "why": "[[Замысел романа появился в поезде.]] — Romanning g‘oyasi poyezdda tug‘ildi.",
+      "sayA": "замысел"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вдохновение]] — ma’nosi?",
+      "opts": [
+       "qarmoq",
+       "jazo",
+       "ilhom",
+       "epizod"
+      ],
+      "a": "ilhom",
+      "why": "[[К поэту пришло вдохновение.]] — Shoirga ilhom keldi.",
+      "say": "вдохновение"
+     },
+     {
+      "t": "mcq",
+      "q": "«to‘xtatmoq» ruschada qaysi?",
+      "opts": [
+       "мера",
+       "мешок",
+       "прекращать",
+       "конверт"
+      ],
+      "a": "прекращать",
+      "why": "[[Нельзя прекращать работу сейчас.]] — Hozir ishni to‘xtatish mumkin emas.",
+      "sayA": "прекращать"
+     },
+     {
+      "t": "mcq",
+      "q": "«ilhom» ruschada qaysi?",
+      "opts": [
+       "вдохновение",
+       "индекс",
+       "здание",
+       "качели"
+      ],
+      "a": "вдохновение",
+      "why": "[[К поэту пришло вдохновение.]] — Shoirga ilhom keldi.",
+      "sayA": "вдохновение"
+     },
+     {
+      "t": "mcq",
+      "q": "«odatdan chiqmoq» ruschada qaysi?",
+      "opts": [
+       "приз",
+       "долг",
+       "правитель",
+       "отвыкать"
+      ],
+      "a": "отвыкать",
+      "why": "[[Мы отвыкаем писать от руки.]] — Biz qo‘lda yozish odatidan chiqyapmiz.",
+      "sayA": "отвыкать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[прекращать]] — ma’nosi?",
+      "opts": [
+       "to‘xtatmoq",
+       "ombor",
+       "tuzalmoq, sog‘aymoq",
+       "qimmat (qimmatga)"
+      ],
+      "a": "to‘xtatmoq",
+      "why": "[[Нельзя прекращать работу сейчас.]] — Hozir ishni to‘xtatish mumkin emas.",
+      "say": "прекращать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[издатель]] — ma’nosi?",
+      "opts": [
+       "noshir",
+       "zerikarli",
+       "suv ombori",
+       "kassir"
+      ],
+      "a": "noshir",
+      "why": "[[Издатель прочитал всю повесть.]] — Noshir qissani boshidan oxirigacha o‘qidi.",
+      "say": "издатель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "taqiqlamoq",
+       "odatdan chiqmoq",
+       "shlem, dubulg‘a",
+       "har (bir)"
+      ],
+      "a": "odatdan chiqmoq",
+      "why": "[[отвыкать]] — odatdan chiqmoq.",
+      "say": "отвыкать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tasavvur, xayol» ruschada qaysi?",
+      "opts": [
+       "акула",
+       "доставка",
+       "топливо",
+       "воображение"
+      ],
+      "a": "воображение",
+      "why": "[[У ребёнка богатое воображение.]] — Bolaning tasavvuri boy.",
+      "sayA": "воображение"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Ольга мечтала стать писательницей с пятого класса. У неё было богатое воображение, в тетрадях жили десятки героев, но ни одну историю она не успевала закончить: начинала писать с восторгом, а через неделю бросала. «Жду вдохновения», — объясняла она друзьям и откладывала рукопись в ящик.\nОднажды Ольга пришла на встречу с пожилым автором детских книг. После беседы она набралась смелости и спросила, как ему удалось издать тридцать повестей. Писатель улыбнулся:\n— Очень просто. Я перестал ждать вдохновения и начал вставать в шесть утра. Каждый день пишу одну страницу. Хорошая она или плохая — неважно. Черновик можно исправить, а пустой лист исправить нельзя.\nДома Ольга достала самую старую рукопись и решила попробовать. Первую неделю она мучилась: глаза закрывались, фразы получались деревянными. Хотелось всё прекратить. На вторую неделю она привыкла рано ложиться, а на третью вдруг заметила, что замысел повести стал ясным, герои начали спорить друг с другом, а рука не успевает записывать.\nЧерез полгода она поставила последнюю точку. Осталось только придумать название. Ольга вспомнила пожилого автора и написала на обложке: «Одна страница до завтрака». А потом впервые за много лет позволила себе поспать до девяти.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Olga nega hikoyalarini tugata olmasdi?",
+      "opts": [
+       "Vaqti yo‘q edi.",
+       "Kompyuteri yo‘q edi.",
+       "Boshlab, bir haftadan keyin tashlardi.",
+       "Tasavvuri kuchsiz edi."
+      ],
+      "a": "Boshlab, bir haftadan keyin tashlardi.",
+      "why": "[[начинала писать с восторгом, а через неделю бросала]]",
+      "sayA": "начинала писать с восторгом, а через неделю бросала"
+     },
+     {
+      "t": "mcq",
+      "q": "Yozuvchining sirri nimada?",
+      "opts": [
+       "Do‘stlari yordamida.",
+       "Faqat ilhom kelganda yozishda.",
+       "Tunda ishlashda.",
+       "Har kuni bir sahifa yozishda."
+      ],
+      "a": "Har kuni bir sahifa yozishda.",
+      "why": "[[Каждый день пишу одну страницу.]]",
+      "sayA": "Каждый день пишу одну страницу."
+     },
+     {
+      "t": "mcq",
+      "q": "Uchinchi haftada nima o‘zgardi?",
+      "opts": [
+       "Nashriyot topildi.",
+       "U kech turadigan bo‘ldi.",
+       "Asar g‘oyasi oydinlashdi.",
+       "U yozishni tashladi."
+      ],
+      "a": "Asar g‘oyasi oydinlashdi.",
+      "why": "[[замысел повести стал ясным]]",
+      "sayA": "замысел повести стал ясным"
+     },
+     {
+      "t": "mcq",
+      "q": "Qissaning nomi qanday?",
+      "opts": [
+       "«O‘ttiz qissa»",
+       "«Oxirgi nuqta»",
+       "«Ilhom kutib»",
+       "«Nonushtagacha bir sahifa»"
+      ],
+      "a": "«Nonushtagacha bir sahifa»",
+      "why": "[[«Одна страница до завтрака»]]",
+      "sayA": "«Одна страница до завтрака»"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Писательский кружок",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Дорогие друзья, сегодня поговорим о том, почему мы начинаем писать и бросаем.\nA: Первая причина — мы привыкли ждать вдохновения, а оно приходит во время работы.\nA: Вторая причина — мы пытаемся сразу написать идеальный текст и пугаемся черновика.\nA: Запомните: в черновике можно делать любые ошибки, его никто не увидит.\nA: Третья причина — мы откладываем работу на вечер, когда уже устали думать.\nA: Попробуйте писать утром хотя бы десять минут, и через месяц вы успеете закончить рассказ.\nA: И последнее: не прекращайте читать, воображение нельзя развить без хороших книг.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Запомните: в черновике можно делать любые ошибки, его никто не увидит.",
+       "Попробуйте писать утром хотя бы десять минут, и через месяц вы успеете закончить рассказ.",
+       "Вторая причина — мы пытаемся сразу написать идеальный текст и пугаемся черновика.",
+       "Дорогие друзья, сегодня поговорим о том, почему мы начинаем писать и бросаем."
+      ],
+      "a": "Дорогие друзья, сегодня поговорим о том, почему мы начинаем писать и бросаем.",
+      "why": "[[Дорогие друзья, сегодня поговорим о том, почему мы начинаем писать и бросаем.]]",
+      "say": "Дорогие друзья, сегодня поговорим о том, почему мы начинаем писать и бросаем."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вторая причина — мы пытаемся сразу написать идеальный текст и пугаемся черновика.",
+       "Запомните: в черновике можно делать любые ошибки, его никто не увидит.",
+       "Первая причина — мы привыкли ждать вдохновения, а оно приходит во время работы.",
+       "Третья причина — мы откладываем работу на вечер, когда уже устали думать."
+      ],
+      "a": "Первая причина — мы привыкли ждать вдохновения, а оно приходит во время работы.",
+      "why": "[[Первая причина — мы привыкли ждать вдохновения, а оно приходит во время работы.]]",
+      "say": "Первая причина — мы привыкли ждать вдохновения, а оно приходит во время работы."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Третья причина — мы откладываем работу на вечер, когда уже устали думать.",
+       "Вторая причина — мы пытаемся сразу написать идеальный текст и пугаемся черновика.",
+       "Попробуйте писать утром хотя бы десять минут, и через месяц вы успеете закончить рассказ.",
+       "И последнее: не прекращайте читать, воображение нельзя развить без хороших книг."
+      ],
+      "a": "Вторая причина — мы пытаемся сразу написать идеальный текст и пугаемся черновика.",
+      "why": "[[Вторая причина — мы пытаемся сразу написать идеальный текст и пугаемся черновика.]]",
+      "say": "Вторая причина — мы пытаемся сразу написать идеальный текст и пугаемся черновика."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Первая причина — мы привыкли ждать вдохновения, а оно приходит во время работы.",
+       "Вторая причина — мы пытаемся сразу написать идеальный текст и пугаемся черновика.",
+       "И последнее: не прекращайте читать, воображение нельзя развить без хороших книг.",
+       "Запомните: в черновике можно делать любые ошибки, его никто не увидит."
+      ],
+      "a": "Запомните: в черновике можно делать любые ошибки, его никто не увидит.",
+      "why": "[[Запомните: в черновике можно делать любые ошибки, его никто не увидит.]]",
+      "say": "Запомните: в черновике можно делать любые ошибки, его никто не увидит."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Дорогие друзья, сегодня поговорим о том, почему мы начинаем писать и бросаем.",
+       "Вторая причина — мы пытаемся сразу написать идеальный текст и пугаемся черновика.",
+       "Третья причина — мы откладываем работу на вечер, когда уже устали думать.",
+       "Первая причина — мы привыкли ждать вдохновения, а оно приходит во время работы."
+      ],
+      "a": "Третья причина — мы откладываем работу на вечер, когда уже устали думать.",
+      "why": "[[Третья причина — мы откладываем работу на вечер, когда уже устали думать.]]",
+      "say": "Третья причина — мы откладываем работу на вечер, когда уже устали думать."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Дорогие друзья, сегодня поговорим о том, почему мы начинаем писать и бросаем.",
+       "И последнее: не прекращайте читать, воображение нельзя развить без хороших книг.",
+       "Третья причина — мы откладываем работу на вечер, когда уже устали думать.",
+       "Попробуйте писать утром хотя бы десять минут, и через месяц вы успеете закончить рассказ."
+      ],
+      "a": "Попробуйте писать утром хотя бы десять минут, и через месяц вы успеете закончить рассказ.",
+      "why": "[[Попробуйте писать утром хотя бы десять минут, и через месяц вы успеете закончить рассказ.]]",
+      "say": "Попробуйте писать утром хотя бы десять минут, и через месяц вы успеете закончить рассказ."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Первая причина — мы привыкли ждать вдохновения, а оно приходит во время работы.",
+       "Третья причина — мы откладываем работу на вечер, когда уже устали думать.",
+       "И последнее: не прекращайте читать, воображение нельзя развить без хороших книг.",
+       "Дорогие друзья, сегодня поговорим о том, почему мы начинаем писать и бросаем."
+      ],
+      "a": "И последнее: не прекращайте читать, воображение нельзя развить без хороших книг.",
+      "why": "[[И последнее: не прекращайте читать, воображение нельзя развить без хороших книг.]]",
+      "say": "И последнее: не прекращайте читать, воображение нельзя развить без хороших книг."
+     },
+     {
+      "t": "mcq",
+      "q": "Ma’ruzachining fikricha, ilhom qachon keladi?",
+      "opts": [
+       "tunda",
+       "ish jarayonida",
+       "o‘qishdan keyin",
+       "dam olayotganda"
+      ],
+      "a": "ish jarayonida",
+      "why": "[[оно приходит во время работы]]",
+      "say": "Первая причина — мы привыкли ждать вдохновения, а оно приходит во время работы."
+     },
+     {
+      "t": "mcq",
+      "q": "Qoralama haqida nima deyiladi?",
+      "opts": [
+       "Uni hammaga ko‘rsatish kerak.",
+       "Uni yozish shart emas.",
+       "Unda har qanday xato qilish mumkin.",
+       "U mukammal bo‘lishi kerak."
+      ],
+      "a": "Unda har qanday xato qilish mumkin.",
+      "why": "[[в черновике можно делать любые ошибки]]",
+      "say": "Запомните: в черновике можно делать любые ошибки, его никто не увидит."
+     },
+     {
+      "t": "mcq",
+      "q": "Har kuni ertalab qancha yozish tavsiya etiladi?",
+      "opts": [
+       "kamida o‘n daqiqa",
+       "yarim soat",
+       "besh sahifa",
+       "bir soat"
+      ],
+      "a": "kamida o‘n daqiqa",
+      "why": "[[хотя бы десять минут]]",
+      "say": "Попробуйте писать утром хотя бы десять минут, и через месяц вы успеете закончить рассказ."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Boshlab, tashlab qo‘ygan yoki odatga aylantirgan ishingiz haqida yozing. начать, перестать, привыкнуть, успеть, забыть, удалось + infinitiv ishlating.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "В прошлом году я начал вести дневник. Раньше я часто забывал записывать важные мысли и к вечеру уже ничего не помнил. Сначала мне было трудно: я откладывал записи на завтра и не успевал ничего написать. Потом я решил писать всего три предложения перед сном. Через месяц я привык делать это каждый вечер, а телефон перестал брать в постель. Мне удалось заполнить две толстые тетради. Иногда я перечитываю их и удивляюсь, как быстро меняются мои планы. Летом я на неделю бросил писать, потому что ездил в горы, но потом продолжил. Теперь мне осталось дописать последнюю страницу и купить новую тетрадь.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 285,
+  "title": "Buyruq va inkorda fe’l turi",
+  "focus": "Taqiq, ogohlantirish va taklifni fe’l turi bilan farqlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Buyruq va inkorda fe’l turi",
+    "min": 12,
+    "explain": "**Buyruqda (ijobiy):**\nSV — bir martalik aniq ish: [[Закройте дверь.]] — Eshikni yoping. [[Позвони мне завтра.]] — Ertaga menga qo‘ng‘iroq qil.\nNSV — taklif, mehmondo‘stlik, «boshlayver»: [[Садитесь, пожалуйста.]] — O‘tiring. [[Заходите!]] — Kiravering. [[Берите пирог.]] — Pirogdan oling.\nNSV — takror, odat: [[Звоните нам каждый день.]] — Har kuni qo‘ng‘iroq qiling.\n\n**Inkor buyruqda:**\n**не** + NSV — taqiq, maslahat: [[Не открывай окно.]] — Derazani ochma. [[Не входите.]] — Kirmang.\n**не** + SV — ogohlantirish (ehtiyot bo‘l, beixtiyor qilib qo‘yma): [[Не упади!]] — Yiqilib tushma! [[Не забудь ключи!]] — Kalitni unutib qo‘yma! [[Смотри не опоздай!]] — Tag‘in kechikib qolma! [[Не потеряй билет!]] — Chiptani yo‘qotib qo‘yma! [[Не урони!]] — Tushirib yuborma!\n\n**не надо, не нужно, не стоит, хватит, довольно** + NSV:\n[[Не надо торопиться.]] — Shoshilish kerak emas. [[Не стоит рисковать.]] — Tavakkal qilish kerak emas. [[Хватит спорить!]] — Bahslashish bas!\n\n**не должен:** [[Ты не должен это делать.]] — buni qilmasliging kerak (NSV).\n\n**Birga qilamiz:** [[Давай отдохнём.]] (SV kelasi) — [[Давай не будем спорить.]] (NSV infinitiv).\n\n**O‘zbekcha bilan:** «ochma» — [[не открывай]]; «ochib qo‘yma» — [[не открой]]. «-ib qo‘yma, -ib qolma» shakli ruscha **не** + SV ga to‘g‘ri keladi.\n\n⚠️ Aldamchi so‘z: [[проводник]] — ham «yo‘lboshchi», ham «poyezd kuzatuvchisi». [[обрыв]] — «jar» (va «uzilish»).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Do‘stingiz muzda ketyapti. Ogohlantirasiz:",
+      "opts": [
+       "Осторожно, упади!",
+       "Осторожно, не падай никогда!",
+       "Осторожно, не упади!",
+       "Осторожно, падай!"
+      ],
+      "a": "Осторожно, не упади!",
+      "why": "Beixtiyor ishdan ogohlantirish — не + SV: [[Не упади!]]",
+      "sayA": "Не упади!"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Пожалуйста, не ___ окно, мне холодно.]] (taqiq)",
+      "opts": [
+       "открыть",
+       "открывайте",
+       "откройте",
+       "откроете"
+      ],
+      "a": "открывайте",
+      "why": "Taqiq — не + NSV: [[не открывайте]].",
+      "sayA": "Пожалуйста, не открывайте окно, мне холодно."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Не надо ___, у нас много времени.]]",
+      "opts": [
+       "спешить",
+       "поспешить",
+       "спеши",
+       "спешат"
+      ],
+      "a": "спешить",
+      "why": "не надо + NSV: [[не надо спешить]].",
+      "sayA": "Не надо спешить, у нас много времени."
+     },
+     {
+      "t": "mcq",
+      "q": "Mehmonga qaysi gap eng muloyim?",
+      "opts": [
+       "Чтобы прошли и сели!",
+       "Пройти и сесть!",
+       "Проходите, садитесь, пожалуйста!",
+       "Прошли и сели!"
+      ],
+      "a": "Проходите, садитесь, пожалуйста!",
+      "why": "Taklif — NSV buyruq: [[Проходите, садитесь.]]",
+      "sayA": "Проходите, садитесь."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Смотри не ___ билеты дома, завтра рано вставать!]] (unutib qoldirma)",
+      "opts": [
+       "забывать",
+       "забывает",
+       "забудешь",
+       "забудь"
+      ],
+      "a": "забудь",
+      "why": "Ogohlantirish — не + SV buyruq: [[не забудь]].",
+      "sayA": "Смотри не забудь билеты дома, завтра рано вставать!"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Хватит ___, пора идти дальше!]]",
+      "opts": [
+       "отдохни",
+       "отдыхать",
+       "отдыхаем",
+       "отдохнуть"
+      ],
+      "a": "отдыхать",
+      "why": "хватит + NSV: [[хватит отдыхать]].",
+      "sayA": "Хватит отдыхать, пора идти дальше!"
+     },
+     {
+      "t": "gap",
+      "q": "«Tushirib yuborma!» (уронить, ты): Осторожно, не ___ телефон!",
+      "a": "урони",
+      "why": "не + SV: [[Осторожно, не урони телефон!]]",
+      "sayA": "Осторожно, не урони телефон!"
+     },
+     {
+      "t": "gap",
+      "q": "«Bahslashish kerak emas» (спорить): Не стоит ___.",
+      "a": "спорить",
+      "why": "не стоит + NSV: [[Не стоит спорить.]]",
+      "sayA": "Не стоит спорить."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "обрыв",
+      "pos": "",
+      "uz": "jar, tik qirg‘oq",
+      "ex": "Тропа шла вдоль обрыва. — So‘qmoq jar yoqalab ketardi",
+      "pic": "🏞️"
+     },
+     {
+      "w": "перевал",
+      "pos": "",
+      "uz": "dovon",
+      "ex": "Мы поднялись на высокий перевал. — Biz baland dovonga chiqdik",
+      "pic": "⛰️"
+     },
+     {
+      "w": "опытный",
+      "pos": "",
+      "uz": "tajribali",
+      "ex": "Нас вёл опытный спортсмен. — Bizni tajribali sportchi boshlab borardi",
+      "pic": "🧗"
+     },
+     {
+      "w": "метель",
+      "pos": "",
+      "uz": "bo‘ron (qorli)",
+      "ex": "Ночью началась сильная метель. — Tunda kuchli qor bo‘roni boshlandi",
+      "pic": "🌨️"
+     },
+     {
+      "w": "склон",
+      "pos": "",
+      "uz": "yonbag‘ir",
+      "ex": "Мы спускались по крутому склону. — Biz tik yonbag‘irdan tushdik",
+      "pic": "⛰️"
+     },
+     {
+      "w": "спешка",
+      "pos": "",
+      "uz": "shoshilish, shoshqaloqlik",
+      "ex": "Из-за спешки мы забыли карту. — Shoshilganimizdan xaritani unutdik",
+      "pic": "🏃"
+     },
+     {
+      "w": "оступаться",
+      "pos": "",
+      "uz": "qadamni noto‘g‘ri bosmoq, qoqilmoq",
+      "ex": "Здесь легко оступиться, идите медленно. — Bu yerda qoqilish oson, sekin yuring",
+      "pic": "🥾"
+     },
+     {
+      "w": "пугаться",
+      "pos": "",
+      "uz": "qo‘rqib ketmoq, cho‘chimoq",
+      "ex": "Лошадь пугается громких звуков. — Ot baland tovushdan cho‘chiydi",
+      "pic": "😨"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«bo‘ron (qorli)» ruschada qaysi?",
+      "opts": [
+       "метель",
+       "йод",
+       "завтрак",
+       "ловить"
+      ],
+      "a": "метель",
+      "why": "[[Ночью началась сильная метель.]] — Tunda kuchli qor bo‘roni boshlandi.",
+      "sayA": "метель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "(bayram) qalpog‘i",
+       "uddalay olmoq",
+       "atrof-muhit",
+       "qadamni noto‘g‘ri bosmoq, qoqilmoq"
+      ],
+      "a": "qadamni noto‘g‘ri bosmoq, qoqilmoq",
+      "why": "[[оступаться]] — qadamni noto‘g‘ri bosmoq, qoqilmoq.",
+      "say": "оступаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«qadamni noto‘g‘ri bosmoq, qoqilmoq» ruschada qaysi?",
+      "opts": [
+       "гвоздь",
+       "портфель",
+       "оступаться",
+       "шуметь"
+      ],
+      "a": "оступаться",
+      "why": "[[Здесь легко оступиться, идите медленно.]] — Bu yerda qoqilish oson, sekin yuring.",
+      "sayA": "оступаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«yonbag‘ir» ruschada qaysi?",
+      "opts": [
+       "склон",
+       "салат",
+       "усваивать",
+       "дождь"
+      ],
+      "a": "склон",
+      "why": "[[Мы спускались по крутому склону.]] — Biz tik yonbag‘irdan tushdik.",
+      "sayA": "склон"
+     },
+     {
+      "t": "mcq",
+      "q": "«dovon» ruschada qaysi?",
+      "opts": [
+       "доверенность",
+       "супруги",
+       "подушка",
+       "перевал"
+      ],
+      "a": "перевал",
+      "why": "[[Мы поднялись на высокий перевал.]] — Biz baland dovonga chiqdik.",
+      "sayA": "перевал"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘rqib ketmoq, cho‘chimoq» ruschada qaysi?",
+      "opts": [
+       "пугаться",
+       "книга",
+       "галерея",
+       "вместе"
+      ],
+      "a": "пугаться",
+      "why": "[[Лошадь пугается громких звуков.]] — Ot baland tovushdan cho‘chiydi.",
+      "sayA": "пугаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«jar, tik qirg‘oq» ruschada qaysi?",
+      "opts": [
+       "сотрудничать",
+       "обрыв",
+       "материк",
+       "ученик"
+      ],
+      "a": "обрыв",
+      "why": "[[Тропа шла вдоль обрыва.]] — So‘qmoq jar yoqalab ketardi.",
+      "sayA": "обрыв"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bo‘ron (qorli)",
+       "o‘n",
+       "savdo",
+       "muqova"
+      ],
+      "a": "bo‘ron (qorli)",
+      "why": "[[метель]] — bo‘ron (qorli).",
+      "say": "метель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[метель]] — ma’nosi?",
+      "opts": [
+       "bufet",
+       "loja (teatrda alohida joy)",
+       "bo‘ron (qorli)",
+       "chorak"
+      ],
+      "a": "bo‘ron (qorli)",
+      "why": "[[Ночью началась сильная метель.]] — Tunda kuchli qor bo‘roni boshlandi.",
+      "say": "метель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обрыв]] — ma’nosi?",
+      "opts": [
+       "jar, tik qirg‘oq",
+       "tumshuq",
+       "qoida",
+       "lenta, tasma"
+      ],
+      "a": "jar, tik qirg‘oq",
+      "why": "[[Тропа шла вдоль обрыва.]] — So‘qmoq jar yoqalab ketardi.",
+      "say": "обрыв"
+     },
+     {
+      "t": "mcq",
+      "q": "[[склон]] — ma’nosi?",
+      "opts": [
+       "mehribonlik",
+       "yonbag‘ir",
+       "markaz",
+       "ba’zan"
+      ],
+      "a": "yonbag‘ir",
+      "why": "[[Мы спускались по крутому склону.]] — Biz tik yonbag‘irdan tushdik.",
+      "say": "склон"
+     },
+     {
+      "t": "mcq",
+      "q": "[[спешка]] — ma’nosi?",
+      "opts": [
+       "oshxona (maktab, ishxona)",
+       "o‘rganmoq, ko‘nikmoq",
+       "shoshilish, shoshqaloqlik",
+       "perron"
+      ],
+      "a": "shoshilish, shoshqaloqlik",
+      "why": "[[Из-за спешки мы забыли карту.]] — Shoshilganimizdan xaritani unutdik.",
+      "say": "спешка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "uydirma, to‘qima",
+       "so‘ng, undan keyin",
+       "direktor",
+       "yonbag‘ir"
+      ],
+      "a": "yonbag‘ir",
+      "why": "[[склон]] — yonbag‘ir.",
+      "say": "склон"
+     },
+     {
+      "t": "mcq",
+      "q": "[[оступаться]] — ma’nosi?",
+      "opts": [
+       "qarg‘a",
+       "kelishmoq",
+       "dori qutichasi",
+       "qadamni noto‘g‘ri bosmoq, qoqilmoq"
+      ],
+      "a": "qadamni noto‘g‘ri bosmoq, qoqilmoq",
+      "why": "[[Здесь легко оступиться, идите медленно.]] — Bu yerda qoqilish oson, sekin yuring.",
+      "say": "оступаться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[перевал]] — ma’nosi?",
+      "opts": [
+       "dovon",
+       "shapka, qalpoq",
+       "kamar",
+       "bo‘ri"
+      ],
+      "a": "dovon",
+      "why": "[[Мы поднялись на высокий перевал.]] — Biz baland dovonga chiqdik.",
+      "say": "перевал"
+     },
+     {
+      "t": "mcq",
+      "q": "«tajribali» ruschada qaysi?",
+      "opts": [
+       "репетиция",
+       "благотворительность",
+       "опытный",
+       "оклад"
+      ],
+      "a": "опытный",
+      "why": "[[Нас вёл опытный спортсмен.]] — Bizni tajribali sportchi boshlab borardi.",
+      "sayA": "опытный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[опытный]] — ma’nosi?",
+      "opts": [
+       "sham",
+       "tajribali",
+       "lastlar (suzish uchun)",
+       "ovqat bermoq, boqmoq"
+      ],
+      "a": "tajribali",
+      "why": "[[Нас вёл опытный спортсмен.]] — Bizni tajribali sportchi boshlab borardi.",
+      "say": "опытный"
+     },
+     {
+      "t": "mcq",
+      "q": "«shoshilish, shoshqaloqlik» ruschada qaysi?",
+      "opts": [
+       "спешка",
+       "сырьё",
+       "отвыкать",
+       "сомнение"
+      ],
+      "a": "спешка",
+      "why": "[[Из-за спешки мы забыли карту.]] — Shoshilganimizdan xaritani unutdik.",
+      "sayA": "спешка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пугаться]] — ma’nosi?",
+      "opts": [
+       "haykal, yodgorlik",
+       "qo‘rqib ketmoq, cho‘chimoq",
+       "nikoh to‘yi",
+       "maqola"
+      ],
+      "a": "qo‘rqib ketmoq, cho‘chimoq",
+      "why": "[[Лошадь пугается громких звуков.]] — Ot baland tovushdan cho‘chiydi.",
+      "say": "пугаться"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yiqilmoq, tushmoq",
+       "o‘ylamoq",
+       "turmoq (o‘rnidan)",
+       "tajribali"
+      ],
+      "a": "tajribali",
+      "why": "[[опытный]] — tajribali.",
+      "say": "опытный"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Прошлым летом наша группа шла через перевал в горах недалеко от Ташкента. Вёл нас проводник Тимур, молодой, но опытный. Перед выходом он собрал всех и сказал: «Идите по тропе, друг за другом. Не отставайте, не кричите и не подходите к обрыву. И главное — не торопитесь: спешка в горах опаснее холода».\nСначала всё шло прекрасно. Мы сделали привал у ручья, попили чаю, пофотографировались. Максим, самый нетерпеливый из нас, всё время убегал вперёд.\n— Смотри не оступись! — предупреждал его Тимур.\n— Не волнуйтесь, я в горах не первый раз! — отвечал Максим.\nПосле обеда погода испортилась. Подул ветер, и неожиданно началась метель, хотя был июнь. Тропа исчезла за минуту. Тимур приказал: «Стойте! Возьмитесь за руки и никуда не уходите». Все остановились — все, кроме Максима. Его нигде не было.\n— Не пугайтесь, — спокойно сказал проводник, достал свисток и трижды свистнул. Издалека донёсся ответ. Через двадцать минут Тимур привёл Максима, бледного и молчаливого: он сидел за камнем в двух шагах от обрыва.\n— Я хотел крикнуть, но вспомнил, что нельзя, — прошептал он.\nТимур улыбнулся и протянул ему свисток: «Возьми. Только в следующий раз не забудь: в горах первым идёт не самый быстрый, а самый внимательный».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Yo‘lboshchi nimani eng muhim deb aytdi?",
+      "opts": [
+       "Tez yurishni.",
+       "Baland gapirishni.",
+       "Issiq kiyinishni.",
+       "Shoshilmaslikni."
+      ],
+      "a": "Shoshilmaslikni.",
+      "why": "[[И главное — не торопитесь]]",
+      "sayA": "И главное — не торопитесь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Смотри не оступись!]] gapida nega SV ishlatilgan?",
+      "opts": [
+       "Ish allaqachon tugagan.",
+       "Takroriy ish haqida so‘z boryapti.",
+       "Taklif bildirilyapti.",
+       "Beixtiyor bo‘ladigan ishdan ogohlantirilyapti."
+      ],
+      "a": "Beixtiyor bo‘ladigan ishdan ogohlantirilyapti.",
+      "why": "не + SV — ogohlantirish.",
+      "say": "Смотри не оступись!"
+     },
+     {
+      "t": "mcq",
+      "q": "Bo‘ronda Maksim qayerda edi?",
+      "opts": [
+       "guruh orqasida",
+       "jar yaqinida, tosh ortida",
+       "soy bo‘yida",
+       "tog‘ uyida"
+      ],
+      "a": "jar yaqinida, tosh ortida",
+      "why": "[[он сидел за камнем в двух шагах от обрыва]]",
+      "sayA": "он сидел за камнем в двух шагах от обрыва"
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim nega baqirmadi?",
+      "opts": [
+       "Uxlab qolgan edi.",
+       "Ovozi chiqmay qoldi.",
+       "Uyaldi.",
+       "Mumkin emasligini esladi."
+      ],
+      "a": "Mumkin emasligini esladi.",
+      "why": "[[вспомнил, что нельзя]]",
+      "sayA": "вспомнил, что нельзя"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Советы перед походом",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Наташа, завтра выходим в шесть. Смотри не проспи!\nB: Не волнуйся, я поставила три будильника. Что ещё взять с собой?\nA: Возьми тёплую куртку и воду. Много еды не бери, рюкзак должен быть лёгким.\nB: А если начнётся метель? По радио сегодня предупреждали о ветре.\nA: Тогда не паникуй и слушай проводника. Без него никуда не уходи.\nB: Хорошо. А обувь? Не хочу оступиться на камнях, как в прошлый раз.\nA: Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные.\nB: Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наташа, завтра выходим в шесть. Смотри не проспи!",
+       "Не волнуйся, я поставила три будильника. Что ещё взять с собой?",
+       "Возьми тёплую куртку и воду. Много еды не бери, рюкзак должен быть лёгким.",
+       "А если начнётся метель? По радио сегодня предупреждали о ветре."
+      ],
+      "a": "Наташа, завтра выходим в шесть. Смотри не проспи!",
+      "why": "[[Наташа, завтра выходим в шесть. Смотри не проспи!]]",
+      "say": "Наташа, завтра выходим в шесть. Смотри не проспи!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные.",
+       "Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе.",
+       "Тогда не паникуй и слушай проводника. Без него никуда не уходи.",
+       "Не волнуйся, я поставила три будильника. Что ещё взять с собой?"
+      ],
+      "a": "Не волнуйся, я поставила три будильника. Что ещё взять с собой?",
+      "why": "[[Не волнуйся, я поставила три будильника. Что ещё взять с собой?]]",
+      "say": "Не волнуйся, я поставила три будильника. Что ещё взять с собой?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные.",
+       "Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе.",
+       "Возьми тёплую куртку и воду. Много еды не бери, рюкзак должен быть лёгким.",
+       "Хорошо. А обувь? Не хочу оступиться на камнях, как в прошлый раз."
+      ],
+      "a": "Возьми тёплую куртку и воду. Много еды не бери, рюкзак должен быть лёгким.",
+      "why": "[[Возьми тёплую куртку и воду. Много еды не бери, рюкзак должен быть лёгким.]]",
+      "say": "Возьми тёплую куртку и воду. Много еды не бери, рюкзак должен быть лёгким."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А если начнётся метель? По радио сегодня предупреждали о ветре.",
+       "Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе.",
+       "Наташа, завтра выходим в шесть. Смотри не проспи!",
+       "Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные."
+      ],
+      "a": "А если начнётся метель? По радио сегодня предупреждали о ветре.",
+      "why": "[[А если начнётся метель? По радио сегодня предупреждали о ветре.]]",
+      "say": "А если начнётся метель? По радио сегодня предупреждали о ветре."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тогда не паникуй и слушай проводника. Без него никуда не уходи.",
+       "Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе.",
+       "Возьми тёплую куртку и воду. Много еды не бери, рюкзак должен быть лёгким.",
+       "Не волнуйся, я поставила три будильника. Что ещё взять с собой?"
+      ],
+      "a": "Тогда не паникуй и слушай проводника. Без него никуда не уходи.",
+      "why": "[[Тогда не паникуй и слушай проводника. Без него никуда не уходи.]]",
+      "say": "Тогда не паникуй и слушай проводника. Без него никуда не уходи."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе.",
+       "Не волнуйся, я поставила три будильника. Что ещё взять с собой?",
+       "Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные.",
+       "Хорошо. А обувь? Не хочу оступиться на камнях, как в прошлый раз."
+      ],
+      "a": "Хорошо. А обувь? Не хочу оступиться на камнях, как в прошлый раз.",
+      "why": "[[Хорошо. А обувь? Не хочу оступиться на камнях, как в прошлый раз.]]",
+      "say": "Хорошо. А обувь? Не хочу оступиться на камнях, как в прошлый раз."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наташа, завтра выходим в шесть. Смотри не проспи!",
+       "Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные.",
+       "Возьми тёплую куртку и воду. Много еды не бери, рюкзак должен быть лёгким.",
+       "Хорошо. А обувь? Не хочу оступиться на камнях, как в прошлый раз."
+      ],
+      "a": "Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные.",
+      "why": "[[Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные.]]",
+      "say": "Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тогда не паникуй и слушай проводника. Без него никуда не уходи.",
+       "Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе.",
+       "Наташа, завтра выходим в шесть. Смотри не проспи!",
+       "Не волнуйся, я поставила три будильника. Что ещё взять с собой?"
+      ],
+      "a": "Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе.",
+      "why": "[[Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе.]]",
+      "say": "Договорились. И ты тоже не забудь аптечку, она лежит у меня на столе."
+     },
+     {
+      "t": "mcq",
+      "q": "A nimadan ogohlantiryapti?",
+      "opts": [
+       "yiqilishdan",
+       "adashishdan",
+       "sovuqdan",
+       "uxlab qolishdan"
+      ],
+      "a": "uxlab qolishdan",
+      "why": "[[Смотри не проспи!]]",
+      "say": "Наташа, завтра выходим в шесть. Смотри не проспи!"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega ko‘p ovqat olmaslik kerak?",
+      "opts": [
+       "Ovqat buziladi.",
+       "Sayohat qisqa.",
+       "Ryukzak yengil bo‘lishi kerak.",
+       "Yo‘lda oshxona bor."
+      ],
+      "a": "Ryukzak yengil bo‘lishi kerak.",
+      "why": "[[рюкзак должен быть лёгким]]",
+      "say": "Возьми тёплую куртку и воду. Много еды не бери, рюкзак должен быть лёгким."
+     },
+     {
+      "t": "mcq",
+      "q": "Qanday oyoq kiyim kiyish kerak?",
+      "opts": [
+       "eski, qulay",
+       "baland poshnali",
+       "yangi",
+       "rezina"
+      ],
+      "a": "eski, qulay",
+      "why": "[[Надень старые, удобные.]]",
+      "say": "Не надевай новые ботинки, в них натрёшь ноги. Надень старые, удобные."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Do‘stingizga tog‘ga yoki safarga chiqish oldidan maslahat xati yozing: 3 ta taqiq (не + NSV), 2 ta ogohlantirish (не + SV), 2 ta buyruq (SV).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Привет, Сардор! Я слышал, что в субботу ты впервые идёшь в горы, поэтому хочу дать тебе несколько советов. Собери рюкзак с вечера, утром не будет времени. Не бери тяжёлые вещи, но обязательно положи тёплый свитер: наверху даже летом холодно. Смотри не забудь воду и аптечку! На тропе не убегай вперёд и не подходи близко к обрыву. Идти надо спокойно, хватит одного привала каждый час. На мокрых камнях будь внимателен, не оступись! Если погода испортится, не спорь с проводником, он знает горы лучше нас. Когда вернёшься, позвони мне и расскажи обо всём. Не стоит волноваться: поход запомнится тебе надолго. Твой друг Алишер",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 286,
+  "title": "Jonli hikoya: за-, по-, про- va tarixiy hozirgi zamon",
+  "focus": "Hikoyani jonlantirish uchun old qo‘shimcha va zamon almashinuvidan foydalanasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Jonli hikoya: за-, по-, про- va tarixiy hozirgi zamon",
+    "min": 12,
+    "explain": "**Old qo‘shimchalar ishning bosqichini ko‘rsatadi (hammasi SV):**\n**за-** — boshlandi: [[заплакать]] — yig‘lab yubormoq, [[закричать]], [[задрожать]], [[зашуметь]], [[замолчать]] — jim bo‘lmoq\n**по-** — bir oz davom etdi: [[посидеть]] — bir oz o‘tirmoq, [[поговорить]], [[погулять]], [[поспать]]\n**про-** — ma’lum muddat to‘liq: [[проспать весь день]] — kun bo‘yi uxlamoq, [[прожить год]] — bir yil yashamoq\n**до-** — oxirigacha: [[дочитать]] — o‘qib tugatmoq, [[дописать]]\n**рас-** … **-ся** — kuchli boshlanish: [[рассмеяться]] — kulib yubormoq, [[расплакаться]]\n**-ну-** — bir marta: [[крикнуть]], [[прыгнуть]], [[шепнуть]], [[вздохнуть]]\n\n[[Она заплакала.]] — U yig‘lab yubordi. · [[Мы посидели и пошли.]] — Bir oz o‘tirib, ketdik.\n[[Он прожил здесь десять лет.]] — U bu yerda o‘n yil yashadi. · [[Дверь скрипнула.]] — Eshik bir g‘ijirladi.\n\n**Tarixiy hozirgi zamon:** o‘tgan voqea hozirgi zamonda aytiladi — o‘quvchi «ichida» bo‘ladi:\n[[Иду я вчера по улице и вижу: навстречу бежит кот.]] — Kecha ko‘chada ketyapman, qarasam, qarshimdan mushuk chopyapti.\n\n**бывало** — o‘tmishdagi odat: [[Бывало, дед сядет у окна и молчит.]] — Bobom deraza yoniga o‘tirib, jim qolardi.\n**было** — boshlanib, to‘xtagan ish (SV bilan): [[Он пошёл было к двери, но остановился.]] — Eshikka yurgan edi-yu, to‘xtadi.\n**как вдруг** — keskin burilish: [[Мы пили чай, как вдруг раздался грохот.]] — Choy ichayotgan edik, birdan gumburlash eshitildi.\n\n⚠️ Aldamchi so‘z: [[зашуметь]] — «shovqin boshlamoq»; [[замолчать]] — «jim bo‘lmoq» (boshlandi). Lekin hamma **за-** ham «boshlash» emas: [[закрыть]] — yopmoq, [[записать]] — yozib olmoq.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Услышав новость, она громко ___.]] (kulib yubordi)",
+      "opts": [
+       "смеётся",
+       "посмеивалась",
+       "рассмеялась",
+       "смеялись"
+      ],
+      "a": "рассмеялась",
+      "why": "Kuchli boshlanish: [[рассмеялась]].",
+      "sayA": "Услышав новость, она громко рассмеялась."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы немного ___ у реки и пошли домой.]]",
+      "opts": [
+       "посидели",
+       "сидят",
+       "досидели",
+       "засидели"
+      ],
+      "a": "посидели",
+      "why": "«Bir oz» — по-: [[посидели]].",
+      "sayA": "Мы немного посидели у реки и пошли домой."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он ___ в Бухаре двадцать лет.]] (yigirma yil yashadi, to‘liq muddat)",
+      "opts": [
+       "дожил",
+       "ожил",
+       "зажил",
+       "прожил"
+      ],
+      "a": "прожил",
+      "why": "Aniq to‘liq muddat — про-: [[прожил двадцать лет]].",
+      "sayA": "Он прожил в Бухаре двадцать лет."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Иван пошёл ___ к двери, но остановился.]]",
+      "opts": [
+       "будет",
+       "бывало",
+       "был",
+       "было"
+      ],
+      "a": "было",
+      "why": "Boshlanib, to‘xtagan ish — [[пошёл было]].",
+      "sayA": "Иван пошёл было к двери, но остановился."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda o‘tgan voqea «tarixiy hozirgi zamon»da aytilgan?",
+      "opts": [
+       "Я вчера шёл домой и видел брата.",
+       "Я каждый день иду домой этой дорогой.",
+       "Завтра я иду домой и увижу брата.",
+       "Иду я вчера домой и вижу брата."
+      ],
+      "a": "Иду я вчера домой и вижу брата.",
+      "why": "[[Иду я вчера домой и вижу брата.]] — o‘tgan ish hozirgi zamonda.",
+      "sayA": "Иду я вчера домой и вижу брата."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы пили чай, как вдруг за окном ___ грохот.]]",
+      "opts": [
+       "раздаётся было",
+       "раздастся",
+       "раздался",
+       "раздаваться"
+      ],
+      "a": "раздался",
+      "why": "Birdan bo‘lgan voqea — SV o‘tgan zamon: [[раздался]].",
+      "sayA": "Мы пили чай, как вдруг за окном раздался грохот."
+     },
+     {
+      "t": "gap",
+      "q": "«Bola yig‘lab yubordi» (заплакать, мальчик): Мальчик ___.",
+      "a": "заплакал",
+      "why": "за- — boshlanish: [[Мальчик заплакал.]]",
+      "sayA": "Мальчик заплакал."
+     },
+     {
+      "t": "gap",
+      "q": "«Kitobni oxirigacha o‘qib bo‘ldim» (дочитать, ayol): Я ___ книгу.",
+      "a": "дочитала",
+      "why": "до- — oxirigacha: [[Я дочитала книгу.]]",
+      "sayA": "Я дочитала книгу."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "дрожать",
+      "pos": "",
+      "uz": "titramoq",
+      "ex": "Собака дрожала от холода. — It sovuqdan titrardi",
+      "pic": "🥶"
+     },
+     {
+      "w": "прятаться",
+      "pos": "",
+      "uz": "yashirinmoq",
+      "ex": "Кот прятался под одеялом. — Mushuk ko‘rpa ostiga yashirinardi",
+      "pic": "🙈"
+     },
+     {
+      "w": "мчаться",
+      "pos": "",
+      "uz": "yelday uchmoq, tez chopmoq",
+      "ex": "По степи мчались лошади. — Cho‘lda otlar yelday uchardi",
+      "pic": "🐎"
+     },
+     {
+      "w": "вздыхать",
+      "pos": "",
+      "uz": "xo‘rsinmoq",
+      "ex": "Бабушка вздыхала и смотрела в окно. — Buvi xo‘rsinib, derazaga qarardi",
+      "pic": "😮‍💨"
+     },
+     {
+      "w": "умолкать",
+      "pos": "",
+      "uz": "jim bo‘lmoq, tinmoq",
+      "ex": "К полуночи голоса умолкали. — Yarim tunda ovozlar tinardi",
+      "pic": "🔇"
+     },
+     {
+      "w": "скрипеть",
+      "pos": "",
+      "uz": "g‘ijirlamoq",
+      "ex": "Старый пол громко скрипел. — Eski pol qattiq g‘ijirlardi",
+      "pic": "🪵"
+     },
+     {
+      "w": "грохот",
+      "pos": "",
+      "uz": "gumburlash, taraqlash",
+      "ex": "Ночью раздался страшный грохот. — Tunda dahshatli gumburlash eshitildi",
+      "pic": "💥"
+     },
+     {
+      "w": "шорох",
+      "pos": "",
+      "uz": "shitirlash",
+      "ex": "Из кустов донёсся лёгкий шорох. — Butalar orasidan yengil shitirlash eshitildi",
+      "pic": "🍂"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«titramoq» ruschada qaysi?",
+      "opts": [
+       "тупик",
+       "человек",
+       "дрожать",
+       "доказывать"
+      ],
+      "a": "дрожать",
+      "why": "[[Собака дрожала от холода.]] — It sovuqdan titrardi.",
+      "sayA": "дрожать"
+     },
+     {
+      "t": "mcq",
+      "q": "«yashirinmoq» ruschada qaysi?",
+      "opts": [
+       "прятаться",
+       "шашлык",
+       "заканчивать",
+       "переутомление"
+      ],
+      "a": "прятаться",
+      "why": "[[Кот прятался под одеялом.]] — Mushuk ko‘rpa ostiga yashirinardi.",
+      "sayA": "прятаться"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "haddan ortiq charchash",
+       "nomzod",
+       "epidemiya",
+       "yelday uchmoq, tez chopmoq"
+      ],
+      "a": "yelday uchmoq, tez chopmoq",
+      "why": "[[мчаться]] — yelday uchmoq, tez chopmoq.",
+      "say": "мчаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«yelday uchmoq, tez chopmoq» ruschada qaysi?",
+      "opts": [
+       "дежурный",
+       "удочка",
+       "мчаться",
+       "квартиросъёмщик"
+      ],
+      "a": "мчаться",
+      "why": "[[По степи мчались лошади.]] — Cho‘lda otlar yelday uchardi.",
+      "sayA": "мчаться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[шорох]] — ma’nosi?",
+      "opts": [
+       "hukmdor",
+       "shitirlash",
+       "o‘tgan (vaqt)",
+       "hamroh, yo‘ldosh (ayol)"
+      ],
+      "a": "shitirlash",
+      "why": "[[Из кустов донёсся лёгкий шорох.]] — Butalar orasidan yengil shitirlash eshitildi.",
+      "say": "шорох"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "gumburlash, taraqlash",
+       "sham",
+       "bayonot bermoq, ma’lum qilmoq",
+       "erkatoy, mehribon"
+      ],
+      "a": "gumburlash, taraqlash",
+      "why": "[[грохот]] — gumburlash, taraqlash.",
+      "say": "грохот"
+     },
+     {
+      "t": "mcq",
+      "q": "[[скрипеть]] — ma’nosi?",
+      "opts": [
+       "oshxona (maktab, ishxona)",
+       "iste’dod",
+       "haykaltarosh",
+       "g‘ijirlamoq"
+      ],
+      "a": "g‘ijirlamoq",
+      "why": "[[Старый пол громко скрипел.]] — Eski pol qattiq g‘ijirlardi.",
+      "say": "скрипеть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[грохот]] — ma’nosi?",
+      "opts": [
+       "eksponat",
+       "bog‘",
+       "gumburlash, taraqlash",
+       "burab aylantirmoq"
+      ],
+      "a": "gumburlash, taraqlash",
+      "why": "[[Ночью раздался страшный грохот.]] — Tunda dahshatli gumburlash eshitildi.",
+      "say": "грохот"
+     },
+     {
+      "t": "mcq",
+      "q": "«shitirlash» ruschada qaysi?",
+      "opts": [
+       "хозяин",
+       "срок",
+       "занимать",
+       "шорох"
+      ],
+      "a": "шорох",
+      "why": "[[Из кустов донёсся лёгкий шорох.]] — Butalar orasidan yengil shitirlash eshitildi.",
+      "sayA": "шорох"
+     },
+     {
+      "t": "mcq",
+      "q": "[[умолкать]] — ma’nosi?",
+      "opts": [
+       "ovqat bermoq, boqmoq",
+       "jim bo‘lmoq, tinmoq",
+       "shashka",
+       "nashriyot"
+      ],
+      "a": "jim bo‘lmoq, tinmoq",
+      "why": "[[К полуночи голоса умолкали.]] — Yarim tunda ovozlar tinardi.",
+      "say": "умолкать"
+     },
+     {
+      "t": "mcq",
+      "q": "«xo‘rsinmoq» ruschada qaysi?",
+      "opts": [
+       "вздыхать",
+       "спички",
+       "одноразовый",
+       "клещи"
+      ],
+      "a": "вздыхать",
+      "why": "[[Бабушка вздыхала и смотрела в окно.]] — Buvi xo‘rsinib, derazaga qarardi.",
+      "sayA": "вздыхать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мчаться]] — ma’nosi?",
+      "opts": [
+       "erta, vaqtli",
+       "yuk mashinasi",
+       "yelday uchmoq, tez chopmoq",
+       "shpargalka"
+      ],
+      "a": "yelday uchmoq, tez chopmoq",
+      "why": "[[По степи мчались лошади.]] — Cho‘lda otlar yelday uchardi.",
+      "say": "мчаться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вздыхать]] — ma’nosi?",
+      "opts": [
+       "xo‘rsinmoq",
+       "xarita; karta",
+       "taqdir",
+       "operator (kino)"
+      ],
+      "a": "xo‘rsinmoq",
+      "why": "[[Бабушка вздыхала и смотрела в окно.]] — Buvi xo‘rsinib, derazaga qarardi.",
+      "say": "вздыхать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "juft",
+       "xarajatlar",
+       "g‘ijirlamoq",
+       "dam oluvchi"
+      ],
+      "a": "g‘ijirlamoq",
+      "why": "[[скрипеть]] — g‘ijirlamoq.",
+      "say": "скрипеть"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yo‘l haqi; qatnov",
+       "shitirlash",
+       "badal, to‘lov",
+       "qovun"
+      ],
+      "a": "shitirlash",
+      "why": "[[шорох]] — shitirlash.",
+      "say": "шорох"
+     },
+     {
+      "t": "mcq",
+      "q": "«g‘ijirlamoq» ruschada qaysi?",
+      "opts": [
+       "экзаменатор",
+       "скрипеть",
+       "мешок",
+       "монета"
+      ],
+      "a": "скрипеть",
+      "why": "[[Старый пол громко скрипел.]] — Eski pol qattiq g‘ijirlardi.",
+      "sayA": "скрипеть"
+     },
+     {
+      "t": "mcq",
+      "q": "«jim bo‘lmoq, tinmoq» ruschada qaysi?",
+      "opts": [
+       "умолкать",
+       "мчаться",
+       "список",
+       "заведующий"
+      ],
+      "a": "умолкать",
+      "why": "[[К полуночи голоса умолкали.]] — Yarim tunda ovozlar tinardi.",
+      "sayA": "умолкать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[прятаться]] — ma’nosi?",
+      "opts": [
+       "serial",
+       "ko‘chish",
+       "yashirinmoq",
+       "tozalamoq"
+      ],
+      "a": "yashirinmoq",
+      "why": "[[Кот прятался под одеялом.]] — Mushuk ko‘rpa ostiga yashirinardi.",
+      "say": "прятаться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дрожать]] — ma’nosi?",
+      "opts": [
+       "titramoq",
+       "yotoqxona",
+       "qo‘lyozma",
+       "vakil"
+      ],
+      "a": "titramoq",
+      "why": "[[Собака дрожала от холода.]] — It sovuqdan titrardi.",
+      "say": "дрожать"
+     },
+     {
+      "t": "mcq",
+      "q": "«gumburlash, taraqlash» ruschada qaysi?",
+      "opts": [
+       "плотник",
+       "вдруг",
+       "заболевание",
+       "грохот"
+      ],
+      "a": "грохот",
+      "why": "[[Ночью раздался страшный грохот.]] — Tunda dahshatli gumburlash eshitildi.",
+      "sayA": "грохот"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Дед Иван был лучшим рассказчиком в нашем дворе. Бывало, сядет вечером на скамейку, вздохнёт — и сразу умолкают дети, забывают про мяч. Эту историю я помню до сих пор.\n«Было мне тогда лет девять. Жили мы в деревне, и пошёл я однажды к бабушке через лес. Иду, свищу, ничего не боюсь. Темнеет. Вдруг слышу: за спиной шорох. Остановлюсь — тишина, пойду — опять шуршит. Я задрожал, но не оборачиваюсь. Прибавил шагу — и оно прибавило. Тут я не выдержал, закричал и помчался к деревне!\nБегу, ветки бьют по лицу, а сзади кто-то топает и тяжело дышит. Вот уже виден бабушкин дом. Влетаю во двор, дверь скрипит, я падаю на пол и шепчу: „Там... там волк!“ Бабушка взяла было ведро, чтобы бросить в зверя, вышла на крыльцо — и вдруг рассмеялась.\nВыхожу и я. Стоит посреди двора наш телёнок Буран, на шее верёвка, к верёвке привязан пучок соломы: он-то и шуршал. Оказывается, отвязался телёнок и пошёл за мной, потому что я всегда носил ему хлеб».\nДед посидел, помолчал, а потом добавил: «С тех пор, прежде чем убегать, я сначала оборачиваюсь. И вам советую».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Bobo hikoyasida nega [[Иду, свищу, ничего не боюсь]] deydi?",
+      "opts": [
+       "Voqea hozir bo‘layotgani uchun.",
+       "Har kuni takrorlangani uchun.",
+       "O‘tgan voqeani jonli ko‘rsatish uchun.",
+       "Voqea ertaga bo‘lishi uchun."
+      ],
+      "a": "O‘tgan voqeani jonli ko‘rsatish uchun.",
+      "why": "Bu tarixiy hozirgi zamon.",
+      "say": "Иду, свищу, ничего не боюсь"
+     },
+     {
+      "t": "mcq",
+      "q": "Bola nimadan qo‘rqdi?",
+      "opts": [
+       "qorong‘i uydan",
+       "ortidagi shitirlashdan",
+       "chaqmoqdan",
+       "itdan"
+      ],
+      "a": "ortidagi shitirlashdan",
+      "why": "[[Вдруг слышу: за спиной шорох.]]",
+      "sayA": "Вдруг слышу: за спиной шорох."
+     },
+     {
+      "t": "mcq",
+      "q": "Uning ortidan kim kelayotgan edi?",
+      "opts": [
+       "bo‘ri",
+       "buvisi",
+       "buzoq",
+       "it"
+      ],
+      "a": "buzoq",
+      "why": "[[Стоит посреди двора наш телёнок Буран]]",
+      "sayA": "Стоит посреди двора наш телёнок Буран"
+     },
+     {
+      "t": "mcq",
+      "q": "Bobo qanday maslahat berdi?",
+      "opts": [
+       "Qochishdan oldin orqaga qarash.",
+       "O‘rmonga bormaslik.",
+       "Doim non olib yurish.",
+       "Qorong‘ida baqirmaslik."
+      ],
+      "a": "Qochishdan oldin orqaga qarash.",
+      "why": "[[прежде чем убегать, я сначала оборачиваюсь]]",
+      "sayA": "прежде чем убегать, я сначала оборачиваюсь"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ночной грохот",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Представляешь, Лола, сплю я вчера ночью и вдруг слышу страшный грохот!\nB: Ой! И что же ты сделал: закричал, побежал или спрятался?\nA: Пошёл было к двери, но остановился, потому что что-то зашуршало прямо за стеной.\nB: Я бы расплакалась от страха. А родители разве не проснулись?\nA: Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся».\nB: Ну не молчи, рассказывай скорее, чем всё кончилось!\nA: Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот.\nB: Значит, это он всё уронил, посидел немного и даже не извинился!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я бы расплакалась от страха. А родители разве не проснулись?",
+       "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся».",
+       "Ой! И что же ты сделал: закричал, побежал или спрятался?",
+       "Представляешь, Лола, сплю я вчера ночью и вдруг слышу страшный грохот!"
+      ],
+      "a": "Представляешь, Лола, сплю я вчера ночью и вдруг слышу страшный грохот!",
+      "why": "[[Представляешь, Лола, сплю я вчера ночью и вдруг слышу страшный грохот!]]",
+      "say": "Представляешь, Лола, сплю я вчера ночью и вдруг слышу страшный грохот!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ну не молчи, рассказывай скорее, чем всё кончилось!",
+       "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся».",
+       "Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот.",
+       "Ой! И что же ты сделал: закричал, побежал или спрятался?"
+      ],
+      "a": "Ой! И что же ты сделал: закричал, побежал или спрятался?",
+      "why": "[[Ой! И что же ты сделал: закричал, побежал или спрятался?]]",
+      "say": "Ой! И что же ты сделал: закричал, побежал или спрятался?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот.",
+       "Ой! И что же ты сделал: закричал, побежал или спрятался?",
+       "Я бы расплакалась от страха. А родители разве не проснулись?",
+       "Пошёл было к двери, но остановился, потому что что-то зашуршало прямо за стеной."
+      ],
+      "a": "Пошёл было к двери, но остановился, потому что что-то зашуршало прямо за стеной.",
+      "why": "[[Пошёл было к двери, но остановился, потому что что-то зашуршало прямо за стеной.]]",
+      "say": "Пошёл было к двери, но остановился, потому что что-то зашуршало прямо за стеной."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся».",
+       "Представляешь, Лола, сплю я вчера ночью и вдруг слышу страшный грохот!",
+       "Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот.",
+       "Я бы расплакалась от страха. А родители разве не проснулись?"
+      ],
+      "a": "Я бы расплакалась от страха. А родители разве не проснулись?",
+      "why": "[[Я бы расплакалась от страха. А родители разве не проснулись?]]",
+      "say": "Я бы расплакалась от страха. А родители разве не проснулись?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот.",
+       "Значит, это он всё уронил, посидел немного и даже не извинился!",
+       "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся».",
+       "Ой! И что же ты сделал: закричал, побежал или спрятался?"
+      ],
+      "a": "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся».",
+      "why": "[[Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся».]]",
+      "say": "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся»."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Значит, это он всё уронил, посидел немного и даже не извинился!",
+       "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся».",
+       "Представляешь, Лола, сплю я вчера ночью и вдруг слышу страшный грохот!",
+       "Ну не молчи, рассказывай скорее, чем всё кончилось!"
+      ],
+      "a": "Ну не молчи, рассказывай скорее, чем всё кончилось!",
+      "why": "[[Ну не молчи, рассказывай скорее, чем всё кончилось!]]",
+      "say": "Ну не молчи, рассказывай скорее, чем всё кончилось!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Представляешь, Лола, сплю я вчера ночью и вдруг слышу страшный грохот!",
+       "Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот.",
+       "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся».",
+       "Я бы расплакалась от страха. А родители разве не проснулись?"
+      ],
+      "a": "Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот.",
+      "why": "[[Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот.]]",
+      "say": "Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я бы расплакалась от страха. А родители разве не проснулись?",
+       "Ну не молчи, рассказывай скорее, чем всё кончилось!",
+       "Значит, это он всё уронил, посидел немного и даже не извинился!",
+       "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся»."
+      ],
+      "a": "Значит, это он всё уронил, посидел немного и даже не извинился!",
+      "why": "[[Значит, это он всё уронил, посидел немного и даже не извинился!]]",
+      "say": "Значит, это он всё уронил, посидел немного и даже не извинился!"
+     },
+     {
+      "t": "mcq",
+      "q": "U nega eshik oldida to‘xtadi?",
+      "opts": [
+       "Eshik qulflangan edi.",
+       "Chiroq o‘chdi.",
+       "Otasi chaqirdi.",
+       "Devor ortida nimadir shitirladi."
+      ],
+      "a": "Devor ortida nimadir shitirladi.",
+      "why": "[[что-то зашуршало прямо за стеной]]",
+      "say": "Пошёл было к двери, но остановился, потому что что-то зашуршало прямо за стеной."
+     },
+     {
+      "t": "mcq",
+      "q": "Ota-onasi qayerda edi?",
+      "opts": [
+       "ishda",
+       "dala hovlida",
+       "qo‘shnilarda",
+       "uxlayotgan edi"
+      ],
+      "a": "dala hovlida",
+      "why": "[[Родители уехали на дачу.]]",
+      "say": "Родители уехали на дачу. Стою, дрожу, шепчу сам себе: «Не бойся»."
+     },
+     {
+      "t": "mcq",
+      "q": "Gumburlashga nima sabab bo‘lgan?",
+      "opts": [
+       "kitob javoni qulagan",
+       "stol ag‘darilgan",
+       "eshik yopilgan",
+       "chaqmoq chaqqan"
+      ],
+      "a": "kitob javoni qulagan",
+      "why": "[[на полу лежит полка с книгами]]",
+      "say": "Включаю свет, а на полу лежит полка с книгами, и на ней сидит наш кот."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Qo‘rqinchli, lekin kulgili tugagan voqeani jonli hikoya qiling: tarixiy hozirgi zamon, за-, по-, рас-…-ся fe’llari va «как вдруг» ishlating.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Было это прошлой осенью. Остался я дома один, посидел за компьютером, поужинал и лёг спать. Лежу, слушаю, как скрипит старый шкаф, и уже почти засыпаю, как вдруг на кухне раздаётся шорох. Я задрожал и спрятался под одеяло. Минуту лежу, две лежу, а шорох не умолкает. Наконец беру фонарь и иду на цыпочках по коридору. Открываю дверь, свечу и вижу: по столу ходит маленький ёжик и ест печенье! Он увидел свет и замер. Я рассмеялся так громко, что проснулись соседи. Оказалось, вечером я забыл закрыть дверь на балкон, и ёжик забрался к нам из сада. Мы с ним немного посидели, а утром я отнёс его обратно.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 287,
+  "title": "41-hafta takrori: Hikoya",
+  "focus": "Fe’l turi va zamonlarni to‘g‘ri tanlab, to‘liq hikoya tuzasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 41-hafta takrori: Hikoya",
+    "min": 12,
+    "explain": "**Fon va zanjir:** NSV — manzara ([[Шёл снег, горели фонари.]] — Qor yog‘ar, chiroqlar yonardi), SV — voqealar ([[Он встал и вышел.]] — U turdi va chiqdi).\n\n**Urinish va natija:** [[сдавал]] — topshirdi, [[сдал]] — o‘tdi; [[уговаривал]] — ko‘ndirishga urindi, [[уговорил]] — ko‘ndirdi.\nMuddat: [[писал два часа]], lekin [[написал за два часа]].\n\n**Natija bekor bo‘lgan — NSV:** [[приходил]] — kelib ketdi, [[открывал]] — ochib yopdi, [[брал]] — olib qaytardi, [[ездил]] — borib keldi.\n**Natija saqlangan — SV:** [[пришёл]], [[открыл]], [[взял]], [[уехал]].\n\n**Infinitiv:**\nNSV — [[начать]], [[стать]], [[продолжать]], [[перестать]], [[бросить]], [[привыкнуть]], [[устать]], [[надоело]], [[хватит]], [[не надо]], [[пора]]\nSV — [[успеть]], [[забыть]], [[удалось]], [[суметь]]\n[[Нельзя войти.]] — kirib bo‘lmaydi · [[Нельзя входить.]] — kirish taqiqlangan\n\n**Buyruq:** [[Не открывай!]] — taqiq · [[Не упади!]] — ogohlantirish · [[Проходите!]] — taklif\n\n**Bosqich:** [[запел]] — kuylab yubordi, [[попел]] — bir oz kuyladi, [[допел]] — kuylab tugatdi, [[крикнул]] — bir marta baqirdi.\n**Jonlantirish:** [[Иду я вчера и вижу.]] · [[Бывало, сядет и молчит.]] · [[Хотел было уйти.]] · [[как вдруг]]\n\n⚠️ **Hafta aldamchilari:** [[замок]] — qulf / qasr, [[проводник]] — yo‘lboshchi / poyezd kuzatuvchisi, [[бросить]] — otmoq / tashlab qo‘ymoq, [[стать]] — bo‘lmoq / boshlamoq, [[роман]] — roman / sevgi munosabati.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Пока мы шли через лес, ___ дождь.]] (o‘sha paytda birdan boshlandi)",
+      "opts": [
+       "начаться",
+       "начнётся",
+       "начался",
+       "начинает"
+      ],
+      "a": "начался",
+      "why": "Fon ustida voqea — SV o‘tgan zamon: [[начался]].",
+      "sayA": "Пока мы шли через лес, начался дождь."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он сдавал этот экзамен дважды, но так и не ___.]]",
+      "opts": [
+       "сдавал",
+       "сдал",
+       "сдавать",
+       "сдаёт"
+      ],
+      "a": "сдал",
+      "why": "Natija yo‘q — не + SV: [[не сдал]].",
+      "sayA": "Он сдавал этот экзамен дважды, но так и не сдал."
+     },
+     {
+      "t": "mcq",
+      "q": "Qo‘shningiz kelib ketdi. Onangizga aytasiz:",
+      "opts": [
+       "Мама, к нам приходила соседка.",
+       "Мама, к нам придёт соседка.",
+       "Мама, к нам пришла соседка.",
+       "Мама, к нам идёт соседка."
+      ],
+      "a": "Мама, к нам приходила соседка.",
+      "why": "Natija bekor — NSV: [[приходила]].",
+      "sayA": "приходила"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мне наконец удалось ___ эту тайну.]]",
+      "opts": [
+       "разгадать",
+       "разгадывать",
+       "разгадал",
+       "разгадаю"
+      ],
+      "a": "разгадать",
+      "why": "удаться + SV: [[удалось разгадать]].",
+      "sayA": "Мне наконец удалось разгадать эту тайну."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Не ___ чашку, она горячая и очень дорогая!]] (tushirib yuborma)",
+      "opts": [
+       "роняла",
+       "уронишь",
+       "урони",
+       "роняешь"
+      ],
+      "a": "урони",
+      "why": "Ogohlantirish — не + SV buyruq: [[не урони]].",
+      "sayA": "Не урони чашку, она горячая и очень дорогая!"
+     },
+     {
+      "t": "mcq",
+      "q": "Qulf zanglagan, eshik ochilmaydi.",
+      "opts": [
+       "Дверь нельзя открыть.",
+       "Дверь пора открывать.",
+       "Дверь хватит открывать.",
+       "Дверь нельзя открывать."
+      ],
+      "a": "Дверь нельзя открыть.",
+      "why": "Imkonsizlik — нельзя + SV."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дети ___ всю ночь и не слышали грохота.]] (tun bo‘yi uxlashdi)",
+      "opts": [
+       "поспали",
+       "уснули",
+       "заснули",
+       "проспали"
+      ],
+      "a": "проспали",
+      "why": "Butun muddat — про-: [[проспали всю ночь]].",
+      "sayA": "Дети проспали всю ночь и не слышали грохота."
+     },
+     {
+      "t": "gap",
+      "q": "«U kulib yubordi» (рассмеяться, ayol): Она ___.",
+      "a": "рассмеялась",
+      "why": "[[Она рассмеялась.]]",
+      "sayA": "Она рассмеялась."
+     },
+     {
+      "t": "gap",
+      "q": "«Men tunda yozishga o‘rgandim» (писать): Я привыкла ___ ночью.",
+      "a": "писать",
+      "why": "привыкнуть + NSV: [[Я привыкла писать ночью.]]",
+      "sayA": "Я привыкла писать ночью."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "калитка",
+      "pos": "",
+      "uz": "kichik bog‘ eshigi, darvozacha",
+      "ex": "Старая калитка тихо открылась. — Eski darvozacha sekin ochildi",
+      "pic": "🚪"
+     },
+     {
+      "w": "исчезать",
+      "pos": "",
+      "uz": "g‘oyib bo‘lmoq",
+      "ex": "Печенье исчезало каждую ночь. — Pecheniy har kecha g‘oyib bo‘lardi",
+      "pic": "💨"
+     },
+     {
+      "w": "вдохновение",
+      "pos": "",
+      "uz": "ilhom",
+      "ex": "К поэту пришло вдохновение. — Shoirga ilhom keldi",
+      "pic": "💡"
+     },
+     {
+      "w": "обыскивать",
+      "pos": "",
+      "uz": "tintuv qilmoq, qidirib chiqmoq",
+      "ex": "Мы обыскивали весь дом. — Biz butun uyni qidirib chiqdik",
+      "pic": "🔎"
+     },
+     {
+      "w": "добиваться",
+      "pos": "",
+      "uz": "intilmoq, erishishga urinmoq",
+      "ex": "Она упорно добивается своей цели. — U o‘z maqsadiga qat’iy intilmoqda",
+      "pic": "🎯"
+     },
+     {
+      "w": "подозревать",
+      "pos": "",
+      "uz": "gumon qilmoq",
+      "ex": "Никого из соседей не подозревали. — Qo‘shnilarning hech biridan gumon qilishmadi",
+      "pic": "🤨"
+     },
+     {
+      "w": "спешка",
+      "pos": "",
+      "uz": "shoshilish, shoshqaloqlik",
+      "ex": "Из-за спешки мы забыли карту. — Shoshilganimizdan xaritani unutdik",
+      "pic": "🏃"
+     },
+     {
+      "w": "отвыкать",
+      "pos": "",
+      "uz": "odatdan chiqmoq",
+      "ex": "Мы отвыкаем писать от руки. — Biz qo‘lda yozish odatidan chiqyapmiz",
+      "pic": "✍️"
+     },
+     {
+      "w": "внезапно",
+      "pos": "",
+      "uz": "to‘satdan",
+      "ex": "Дождь внезапно прекратился. — Yomg‘ir to‘satdan tindi",
+      "pic": "⚡"
+     },
+     {
+      "w": "уговаривать",
+      "pos": "",
+      "uz": "ko‘ndirishga urinmoq",
+      "ex": "Мы долго уговаривали её остаться. — Biz uni qolishga uzoq ko‘ndirishga urindik",
+      "pic": "🙏"
+     },
+     {
+      "w": "перевал",
+      "pos": "",
+      "uz": "dovon",
+      "ex": "Мы поднялись на высокий перевал. — Biz baland dovonga chiqdik",
+      "pic": "⛰️"
+     },
+     {
+      "w": "повесть",
+      "pos": "",
+      "uz": "qissa",
+      "ex": "Осенью вышла её первая повесть. — Kuzda uning birinchi qissasi chiqdi",
+      "pic": "📖"
+     },
+     {
+      "w": "воображение",
+      "pos": "",
+      "uz": "tasavvur, xayol",
+      "ex": "У ребёнка богатое воображение. — Bolaning tasavvuri boy",
+      "pic": "🌈"
+     },
+     {
+      "w": "ступенька",
+      "pos": "",
+      "uz": "pillapoya, zina",
+      "ex": "Третья ступенька лестницы сломана. — Zinaning uchinchi pillapoyasi singan",
+      "pic": "🪜"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[воображение]] — ma’nosi?",
+      "opts": [
+       "huquqbuzarlik",
+       "tasavvur, xayol",
+       "sabzi",
+       "qalam (oddiy)"
+      ],
+      "a": "tasavvur, xayol",
+      "why": "[[У ребёнка богатое воображение.]] — Bolaning tasavvuri boy.",
+      "say": "воображение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[спешка]] — ma’nosi?",
+      "opts": [
+       "nol",
+       "zot (hayvon)",
+       "shoshilish, shoshqaloqlik",
+       "kesmoq"
+      ],
+      "a": "shoshilish, shoshqaloqlik",
+      "why": "[[Из-за спешки мы забыли карту.]] — Shoshilganimizdan xaritani unutdik.",
+      "say": "спешка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подозревать]] — ma’nosi?",
+      "opts": [
+       "gumon qilmoq",
+       "oliygoh o‘qituvchisi",
+       "o‘shanda, o‘sha paytda",
+       "qaytarish"
+      ],
+      "a": "gumon qilmoq",
+      "why": "[[Никого из соседей не подозревали.]] — Qo‘shnilarning hech biridan gumon qilishmadi.",
+      "say": "подозревать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "skripka",
+       "pillapoya, zina",
+       "e’lon",
+       "tozalamoq"
+      ],
+      "a": "pillapoya, zina",
+      "why": "[[ступенька]] — pillapoya, zina.",
+      "say": "ступенька"
+     },
+     {
+      "t": "mcq",
+      "q": "[[добиваться]] — ma’nosi?",
+      "opts": [
+       "intilmoq, erishishga urinmoq",
+       "shar (havo to‘ldirilgan)",
+       "tugatmoq",
+       "sotuvchi (ayol)"
+      ],
+      "a": "intilmoq, erishishga urinmoq",
+      "why": "[[Она упорно добивается своей цели.]] — U o‘z maqsadiga qat’iy intilmoqda.",
+      "say": "добиваться"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘ramoq, qadoqlamoq",
+       "quti",
+       "gumon qilmoq",
+       "arg‘imchoq"
+      ],
+      "a": "gumon qilmoq",
+      "why": "[[подозревать]] — gumon qilmoq.",
+      "say": "подозревать"
+     },
+     {
+      "t": "mcq",
+      "q": "«g‘oyib bo‘lmoq» ruschada qaysi?",
+      "opts": [
+       "исчезать",
+       "победитель",
+       "дельфин",
+       "няня"
+      ],
+      "a": "исчезать",
+      "why": "[[Печенье исчезало каждую ночь.]] — Pecheniy har kecha g‘oyib bo‘lardi.",
+      "sayA": "исчезать"
+     },
+     {
+      "t": "mcq",
+      "q": "«gumon qilmoq» ruschada qaysi?",
+      "opts": [
+       "блогер",
+       "афиша",
+       "подозревать",
+       "обедать"
+      ],
+      "a": "подозревать",
+      "why": "[[Никого из соседей не подозревали.]] — Qo‘shnilarning hech biridan gumon qilishmadi.",
+      "sayA": "подозревать"
+     },
+     {
+      "t": "mcq",
+      "q": "«kichik bog‘ eshigi, darvozacha» ruschada qaysi?",
+      "opts": [
+       "до свидания",
+       "фейк",
+       "к сожалению",
+       "калитка"
+      ],
+      "a": "калитка",
+      "why": "[[Старая калитка тихо открылась.]] — Eski darvozacha sekin ochildi.",
+      "sayA": "калитка"
+     },
+     {
+      "t": "mcq",
+      "q": "«dovon» ruschada qaysi?",
+      "opts": [
+       "аллея",
+       "болтать",
+       "велосипед",
+       "перевал"
+      ],
+      "a": "перевал",
+      "why": "[[Мы поднялись на высокий перевал.]] — Biz baland dovonga chiqdik.",
+      "sayA": "перевал"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отвыкать]] — ma’nosi?",
+      "opts": [
+       "talab (bozorda)",
+       "odatdan chiqmoq",
+       "mustaqil ta’lim",
+       "yo‘qlamoq, ko‘rgani bormoq"
+      ],
+      "a": "odatdan chiqmoq",
+      "why": "[[Мы отвыкаем писать от руки.]] — Biz qo‘lda yozish odatidan chiqyapmiz.",
+      "say": "отвыкать"
+     },
+     {
+      "t": "mcq",
+      "q": "«odatdan chiqmoq» ruschada qaysi?",
+      "opts": [
+       "замечать",
+       "экзаменатор",
+       "отвыкать",
+       "упражнение"
+      ],
+      "a": "отвыкать",
+      "why": "[[Мы отвыкаем писать от руки.]] — Biz qo‘lda yozish odatidan chiqyapmiz.",
+      "sayA": "отвыкать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вдохновение]] — ma’nosi?",
+      "opts": [
+       "ilhom",
+       "kinoteatr",
+       "parta",
+       "tomchi dori"
+      ],
+      "a": "ilhom",
+      "why": "[[К поэту пришло вдохновение.]] — Shoirga ilhom keldi.",
+      "say": "вдохновение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ступенька]] — ma’nosi?",
+      "opts": [
+       "pillapoya, zina",
+       "chang",
+       "shikoyat",
+       "odat"
+      ],
+      "a": "pillapoya, zina",
+      "why": "[[Третья ступенька лестницы сломана.]] — Zinaning uchinchi pillapoyasi singan.",
+      "say": "ступенька"
+     },
+     {
+      "t": "mcq",
+      "q": "[[калитка]] — ma’nosi?",
+      "opts": [
+       "narx yozuvi, narx yorlig‘i",
+       "yerto‘la",
+       "kichik bog‘ eshigi, darvozacha",
+       "ko‘rsatkich"
+      ],
+      "a": "kichik bog‘ eshigi, darvozacha",
+      "why": "[[Старая калитка тихо открылась.]] — Eski darvozacha sekin ochildi.",
+      "say": "калитка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[внезапно]] — ma’nosi?",
+      "opts": [
+       "uy boshqaruvchisi",
+       "to‘satdan",
+       "qayta hikoya qilmoq",
+       "da’vo (sudga)"
+      ],
+      "a": "to‘satdan",
+      "why": "[[Дождь внезапно прекратился.]] — Yomg‘ir to‘satdan tindi.",
+      "say": "внезапно"
+     },
+     {
+      "t": "mcq",
+      "q": "«shoshilish, shoshqaloqlik» ruschada qaysi?",
+      "opts": [
+       "объезд",
+       "подвал",
+       "успокаиваться",
+       "спешка"
+      ],
+      "a": "спешка",
+      "why": "[[Из-за спешки мы забыли карту.]] — Shoshilganimizdan xaritani unutdik.",
+      "sayA": "спешка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[перевал]] — ma’nosi?",
+      "opts": [
+       "dovon",
+       "yashil",
+       "buvi",
+       "yomon ob-havo"
+      ],
+      "a": "dovon",
+      "why": "[[Мы поднялись на высокий перевал.]] — Biz baland dovonga chiqdik.",
+      "say": "перевал"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обыскивать]] — ma’nosi?",
+      "opts": [
+       "tintuv qilmoq, qidirib chiqmoq",
+       "piknik",
+       "isrof qilmoq",
+       "hamkasb"
+      ],
+      "a": "tintuv qilmoq, qidirib chiqmoq",
+      "why": "[[Мы обыскивали весь дом.]] — Biz butun uyni qidirib chiqdik.",
+      "say": "обыскивать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[исчезать]] — ma’nosi?",
+      "opts": [
+       "ko‘l",
+       "tashxis",
+       "g‘oyib bo‘lmoq",
+       "mikroskop"
+      ],
+      "a": "g‘oyib bo‘lmoq",
+      "why": "[[Печенье исчезало каждую ночь.]] — Pecheniy har kecha g‘oyib bo‘lardi.",
+      "say": "исчезать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[уговаривать]] — ma’nosi?",
+      "opts": [
+       "yaxshi",
+       "ko‘ndirishga urinmoq",
+       "sovg‘a",
+       "asta-sekin"
+      ],
+      "a": "ko‘ndirishga urinmoq",
+      "why": "[[Мы долго уговаривали её остаться.]] — Biz uni qolishga uzoq ko‘ndirishga urindik.",
+      "say": "уговаривать"
+     },
+     {
+      "t": "mcq",
+      "q": "«intilmoq, erishishga urinmoq» ruschada qaysi?",
+      "opts": [
+       "завязка",
+       "добиваться",
+       "назад",
+       "переходить"
+      ],
+      "a": "добиваться",
+      "why": "[[Она упорно добивается своей цели.]] — U o‘z maqsadiga qat’iy intilmoqda.",
+      "sayA": "добиваться"
+     },
+     {
+      "t": "mcq",
+      "q": "«tintuv qilmoq, qidirib chiqmoq» ruschada qaysi?",
+      "opts": [
+       "обыскивать",
+       "заявлять",
+       "обувь",
+       "гений"
+      ],
+      "a": "обыскивать",
+      "why": "[[Мы обыскивали весь дом.]] — Biz butun uyni qidirib chiqdik.",
+      "sayA": "обыскивать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qissa» ruschada qaysi?",
+      "opts": [
+       "аттракцион",
+       "шутить",
+       "повесть",
+       "клумба"
+      ],
+      "a": "повесть",
+      "why": "[[Осенью вышла её первая повесть.]] — Kuzda uning birinchi qissasi chiqdi.",
+      "sayA": "повесть"
+     },
+     {
+      "t": "mcq",
+      "q": "«pillapoya, zina» ruschada qaysi?",
+      "opts": [
+       "ступенька",
+       "записка",
+       "конспект",
+       "масло"
+      ],
+      "a": "ступенька",
+      "why": "[[Третья ступенька лестницы сломана.]] — Zinaning uchinchi pillapoyasi singan.",
+      "sayA": "ступенька"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kolleksioner",
+       "termos",
+       "iqtibos",
+       "g‘oyib bo‘lmoq"
+      ],
+      "a": "g‘oyib bo‘lmoq",
+      "why": "[[исчезать]] — g‘oyib bo‘lmoq.",
+      "say": "исчезать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[повесть]] — ma’nosi?",
+      "opts": [
+       "bosh",
+       "loydan yasamoq",
+       "qissa",
+       "sog‘lom"
+      ],
+      "a": "qissa",
+      "why": "[[Осенью вышла её первая повесть.]] — Kuzda uning birinchi qissasi chiqdi.",
+      "say": "повесть"
+     },
+     {
+      "t": "mcq",
+      "q": "«to‘satdan» ruschada qaysi?",
+      "opts": [
+       "рассказчик",
+       "квартплата",
+       "внезапно",
+       "голубой"
+      ],
+      "a": "внезапно",
+      "why": "[[Дождь внезапно прекратился.]] — Yomg‘ir to‘satdan tindi.",
+      "sayA": "внезапно"
+     },
+     {
+      "t": "mcq",
+      "q": "«ilhom» ruschada qaysi?",
+      "opts": [
+       "убирать",
+       "двор",
+       "разрешать",
+       "вдохновение"
+      ],
+      "a": "вдохновение",
+      "why": "[[К поэту пришло вдохновение.]] — Shoirga ilhom keldi.",
+      "sayA": "вдохновение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tasavvur, xayol",
+       "maysazor",
+       "emas",
+       "ajdod"
+      ],
+      "a": "tasavvur, xayol",
+      "why": "[[воображение]] — tasavvur, xayol.",
+      "say": "воображение"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘ndirishga urinmoq» ruschada qaysi?",
+      "opts": [
+       "антракт",
+       "звенеть",
+       "уговаривать",
+       "вступительный"
+      ],
+      "a": "уговаривать",
+      "why": "[[Мы долго уговаривали её остаться.]] — Biz uni qolishga uzoq ko‘ndirishga urindik.",
+      "sayA": "уговаривать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tasavvur, xayol» ruschada qaysi?",
+      "opts": [
+       "лечение",
+       "разрушать",
+       "труппа",
+       "воображение"
+      ],
+      "a": "воображение",
+      "why": "[[У ребёнка богатое воображение.]] — Bolaning tasavvuri boy.",
+      "sayA": "воображение"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Поезд Ташкент — Самарканд уже отправлялся, когда в вагон вбежал молодой человек с огромной коробкой. Он тяжело дышал, извинялся и искал своё место. Наконец он нашёл его напротив пожилой женщины, поставил коробку на колени и замер.\nНодира сидела рядом, читала книгу и невольно наблюдала за соседями. Из коробки время от времени доносился шорох. Женщина сначала делала вид, что ничего не слышит, потом не выдержала:\n— Молодой человек, там у вас кто-то живой?\n— Нет, нет, не пугайтесь, — быстро ответил он и покраснел.\nПоезд мчался, за окном мерцали огни, пассажиры постепенно умолкали. Нодира начала было засыпать, как вдруг раздался звон. Коробка задрожала, а потом из неё послышался тонкий женский голос: «Доброе утро! Пора вставать!» Все обернулись. Парень пытался открыть коробку, дёргал верёвку, но узел не поддавался.\n— Не дёргайте, порвёте! — сказала женщина, достала из сумки маленькие ножницы и за секунду разрезала верёвку.\nВ коробке лежали часы. Десятки часов: круглые, квадратные, с птицами, с музыкой. Одни тикали, другие звенели, третьи желали доброго утра.\n— Мой дед был часовщиком, — объяснил парень. — Он всю жизнь собирал их и чинил, а в последние годы они молчали. Я полгода учился этому делу и наконец сумел их запустить. Еду в Самарканд: там в музее ремёсел открывают выставку. Я сдавал часы в багаж, но мне сказали, что их нельзя перевозить без упаковки, а ящик я не успел купить.\nВесь вагон рассмеялся. Через минуту пассажиры уже передавали часы из рук в руки, слушали их мелодии и вспоминали собственных дедов. Когда поезд остановился, выяснилось, что никто не заметил, как прошло время.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Нодира начала было засыпать.]] — bu nimani bildiradi?",
+      "opts": [
+       "Uyg‘onib ketgan edi.",
+       "Uyquga ketayotgan edi, lekin to‘xtab qoldi.",
+       "Chuqur uxlab qoldi.",
+       "Uxlamoqchi emas edi."
+      ],
+      "a": "Uyquga ketayotgan edi, lekin to‘xtab qoldi.",
+      "why": "[[было]] — boshlanib, uzilgan ish.",
+      "say": "Нодира начала было засыпать."
+     },
+     {
+      "t": "mcq",
+      "q": "Qutidan qanday ovoz chiqdi?",
+      "opts": [
+       "bolaning yig‘isi",
+       "mushuk ovozi",
+       "«Xayrli tong! Turish vaqti!» degan ovoz",
+       "radio yangiliklari"
+      ],
+      "a": "«Xayrli tong! Turish vaqti!» degan ovoz",
+      "why": "[[«Доброе утро! Пора вставать!»]]",
+      "sayA": "«Доброе утро! Пора вставать!»"
+     },
+     {
+      "t": "mcq",
+      "q": "Arqonni kim kesdi?",
+      "opts": [
+       "poyezd kuzatuvchisi",
+       "keksa ayol",
+       "Nodira",
+       "yigit"
+      ],
+      "a": "keksa ayol",
+      "why": "[[достала из сумки маленькие ножницы]]",
+      "sayA": "достала из сумки маленькие ножницы"
+     },
+     {
+      "t": "mcq",
+      "q": "Yigit soatlarni nega olib ketayotgan edi?",
+      "opts": [
+       "Ustaga tuzattirish uchun.",
+       "Sotish uchun.",
+       "Do‘stiga sovg‘a qilish uchun.",
+       "Muzeydagi ko‘rgazma uchun."
+      ],
+      "a": "Muzeydagi ko‘rgazma uchun.",
+      "why": "[[там в музее ремёсел открывают выставку]]",
+      "sayA": "там в музее ремёсел открывают выставку"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Как рассказать историю (монолог)",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Добрый вечер! Сегодня мы учимся рассказывать истории так, чтобы никто не засыпал.\nA: Начните с фона: где вы были, какая стояла погода, что происходило вокруг.\nA: Здесь нужен несовершенный вид: шёл снег, горел свет, люди ждали автобус.\nA: Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять.\nA: Дальше ведите действие быстро: он вскочил, побежал, открыл дверь, закричал.\nA: В самом важном месте перейдите на настоящее время: смотрит он и не верит глазам.\nA: Перед развязкой помолчите две секунды, пусть слушатели сами попробуют её угадать.\nA: И не объясняйте в конце мораль: умный слушатель догадается, а скучать не будет никто.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! Сегодня мы учимся рассказывать истории так, чтобы никто не засыпал.",
+       "Начните с фона: где вы были, какая стояла погода, что происходило вокруг.",
+       "Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять.",
+       "Перед развязкой помолчите две секунды, пусть слушатели сами попробуют её угадать."
+      ],
+      "a": "Добрый вечер! Сегодня мы учимся рассказывать истории так, чтобы никто не засыпал.",
+      "why": "[[Добрый вечер! Сегодня мы учимся рассказывать истории так, чтобы никто не засыпал.]]",
+      "say": "Добрый вечер! Сегодня мы учимся рассказывать истории так, чтобы никто не засыпал."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! Сегодня мы учимся рассказывать истории так, чтобы никто не засыпал.",
+       "Дальше ведите действие быстро: он вскочил, побежал, открыл дверь, закричал.",
+       "В самом важном месте перейдите на настоящее время: смотрит он и не верит глазам.",
+       "Начните с фона: где вы были, какая стояла погода, что происходило вокруг."
+      ],
+      "a": "Начните с фона: где вы были, какая стояла погода, что происходило вокруг.",
+      "why": "[[Начните с фона: где вы были, какая стояла погода, что происходило вокруг.]]",
+      "say": "Начните с фона: где вы были, какая стояла погода, что происходило вокруг."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Дальше ведите действие быстро: он вскочил, побежал, открыл дверь, закричал.",
+       "Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять.",
+       "Добрый вечер! Сегодня мы учимся рассказывать истории так, чтобы никто не засыпал.",
+       "Здесь нужен несовершенный вид: шёл снег, горел свет, люди ждали автобус."
+      ],
+      "a": "Здесь нужен несовершенный вид: шёл снег, горел свет, люди ждали автобус.",
+      "why": "[[Здесь нужен несовершенный вид: шёл снег, горел свет, люди ждали автобус.]]",
+      "say": "Здесь нужен несовершенный вид: шёл снег, горел свет, люди ждали автобус."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И не объясняйте в конце мораль: умный слушатель догадается, а скучать не будет никто.",
+       "Начните с фона: где вы были, какая стояла погода, что происходило вокруг.",
+       "Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять.",
+       "Перед развязкой помолчите две секунды, пусть слушатели сами попробуют её угадать."
+      ],
+      "a": "Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять.",
+      "why": "[[Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять.]]",
+      "say": "Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Дальше ведите действие быстро: он вскочил, побежал, открыл дверь, закричал.",
+       "И не объясняйте в конце мораль: умный слушатель догадается, а скучать не будет никто.",
+       "Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять.",
+       "Добрый вечер! Сегодня мы учимся рассказывать истории так, чтобы никто не засыпал."
+      ],
+      "a": "Дальше ведите действие быстро: он вскочил, побежал, открыл дверь, закричал.",
+      "why": "[[Дальше ведите действие быстро: он вскочил, побежал, открыл дверь, закричал.]]",
+      "say": "Дальше ведите действие быстро: он вскочил, побежал, открыл дверь, закричал."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! Сегодня мы учимся рассказывать истории так, чтобы никто не засыпал.",
+       "В самом важном месте перейдите на настоящее время: смотрит он и не верит глазам.",
+       "Начните с фона: где вы были, какая стояла погода, что происходило вокруг.",
+       "Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять."
+      ],
+      "a": "В самом важном месте перейдите на настоящее время: смотрит он и не верит глазам.",
+      "why": "[[В самом важном месте перейдите на настоящее время: смотрит он и не верит глазам.]]",
+      "say": "В самом важном месте перейдите на настоящее время: смотрит он и не верит глазам."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Начните с фона: где вы были, какая стояла погода, что происходило вокруг.",
+       "В самом важном месте перейдите на настоящее время: смотрит он и не верит глазам.",
+       "Перед развязкой помолчите две секунды, пусть слушатели сами попробуют её угадать.",
+       "Затем дайте завязку: внезапно что-то изменилось, и герой не успел ничего понять."
+      ],
+      "a": "Перед развязкой помолчите две секунды, пусть слушатели сами попробуют её угадать.",
+      "why": "[[Перед развязкой помолчите две секунды, пусть слушатели сами попробуют её угадать.]]",
+      "say": "Перед развязкой помолчите две секунды, пусть слушатели сами попробуют её угадать."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И не объясняйте в конце мораль: умный слушатель догадается, а скучать не будет никто.",
+       "Дальше ведите действие быстро: он вскочил, побежал, открыл дверь, закричал.",
+       "Здесь нужен несовершенный вид: шёл снег, горел свет, люди ждали автобус.",
+       "Начните с фона: где вы были, какая стояла погода, что происходило вокруг."
+      ],
+      "a": "И не объясняйте в конце мораль: умный слушатель догадается, а скучать не будет никто.",
+      "why": "[[И не объясняйте в конце мораль: умный слушатель догадается, а скучать не будет никто.]]",
+      "say": "И не объясняйте в конце мораль: умный слушатель догадается, а скучать не будет никто."
+     },
+     {
+      "t": "mcq",
+      "q": "Fon uchun qaysi tur kerak?",
+      "opts": [
+       "sovershenniy",
+       "ikkalasi ham emas",
+       "faqat buyruq",
+       "nesovershenniy"
+      ],
+      "a": "nesovershenniy",
+      "why": "[[Здесь нужен несовершенный вид]]",
+      "say": "Здесь нужен несовершенный вид: шёл снег, горел свет, люди ждали автобус."
+     },
+     {
+      "t": "mcq",
+      "q": "Eng muhim joyda nima qilish kerak?",
+      "opts": [
+       "hozirgi zamonga o‘tish",
+       "savol berish",
+       "sekin gapirish",
+       "kelasi zamonga o‘tish"
+      ],
+      "a": "hozirgi zamonga o‘tish",
+      "why": "[[перейдите на настоящее время]]",
+      "say": "В самом важном месте перейдите на настоящее время: смотрит он и не верит глазам."
+     },
+     {
+      "t": "mcq",
+      "q": "Oxirida nima qilmaslik kerak?",
+      "opts": [
+       "kulmaslik",
+       "savol bermaslik",
+       "hikoya xulosasini tushuntirmaslik",
+       "jim turmaslik"
+      ],
+      "a": "hikoya xulosasini tushuntirmaslik",
+      "why": "[[не объясняйте в конце мораль]]",
+      "say": "И не объясняйте в конце мораль: умный слушатель догадается, а скучать не будет никто."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "O‘zingiz o‘ylab topgan hikoyani yozing: fon, tugun, urinishlar, yechim. Kamida 3 ta fon fe’li (NSV), 5 ta voqea fe’li (SV) va bitta jonli usul (hozirgi zamon, было, как вдруг) bo‘lsin.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 90,
+    "min_words": 90,
+    "model": "В нашем дворе стояла старая голубятня. Каждый вечер туда приходил Алишер, кормил птиц и разговаривал с ними. Однажды осенью он поднялся по лестнице и увидел, что исчез его любимый белый голубь. Алишер искал его весь вечер, обошёл соседние дворы, но не нашёл. На следующее утро шёл дождь. Алишер хотел было остаться дома, но всё-таки вышел на улицу. Стоит он у ворот, смотрит на небо, как вдруг слышит тихий шорох. На заборе сидел его голубь, а к лапке была привязана записка. Алишер развернул её и прочитал: «Спасибо, что ваш голубь посидел со мной, когда я болела». Он улыбнулся, нашёл адрес на обратной стороне и решил познакомиться с автором.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

@@ -971,7 +971,7 @@ html[data-kl="ar"] .kexp{font-size:16.5px;line-height:1.95}html[data-kl="ar"] te
 .arl{display:flex;gap:10px;background:var(--sheet);border:1px solid var(--line);border-radius:16px;padding:10px;margin-bottom:8px}.arlc{width:84px;flex:none;border-radius:14px;background:var(--me-soft);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}.arlc b{font-size:44px;line-height:1.35}.arlc span{font-size:15px}
 .arlb{flex:1;min-width:0}.arls,.arlf{display:grid;gap:6px;margin-top:7px}.arls{grid-template-columns:repeat(3,1fr)}.arlf{grid-template-columns:repeat(4,1fr)}.arls button{border:1.5px solid var(--me);border-radius:12px;padding:2px 4px 5px;background:var(--paper)}.arls b{display:block;font-size:27px;line-height:1.55}.arlf span{text-align:center;border-radius:10px;background:var(--paper);padding:2px 0 4px}.arlf b{display:block;font-size:22px;line-height:1.6}.arl small{font-size:11.5px;color:var(--ink-2)}
 .arl b,bdi{font-family:"Noto Naskh Arabic","Scheherazade New","Geeza Pro","Segoe UI","Traditional Arabic",serif}.arlb>div:first-child b{font-family:inherit}bdi.ars{cursor:pointer;border-bottom:2px dotted var(--me)}.arq{margin-left:auto;flex:none;width:44px;height:44px;border-radius:50%;background:var(--me);font-size:20px}.kqn:has(.arq){align-items:center}
-html[data-kl="ar"] .apvo,html[data-kl="tr"] .apvo{display:none}html[data-kl="tr"] bdi{font-family:inherit;font-weight:700}html[data-kl="tr"] .arl b{font-family:inherit}html[data-kl="tr"] .arlc b{font-size:34px}html[data-kl="tr"] .arls b{font-size:16px;line-height:1.5}html[data-kl="tr"] .kexp{font-size:16px;line-height:1.75}html[data-kl="tr"] .kw b[lang="en"]{font-size:20px}.kcs{flex-wrap:wrap;display:flex;gap:6px;margin:0 0 10px}.kcs button{flex:1;padding:9px 8px;border:1.5px solid var(--line);border-radius:12px;background:var(--sheet);font-size:13.5px}.kcs button[aria-pressed="true"]{border-color:var(--me);box-shadow:0 0 0 1px var(--me);font-weight:700}
+html[data-kl="ar"] .apvo,html[data-kl="tr"] .apvo,html[data-kl="ru"] .apvo{display:none}html[data-kl="tr"] bdi,html[data-kl="ru"] bdi{font-family:inherit;font-weight:700}html[data-kl="tr"] .arl b,html[data-kl="ru"] .arl b{font-family:inherit}html[data-kl="tr"] .arlc b,html[data-kl="ru"] .arlc b{font-size:34px}html[data-kl="tr"] .arls b,html[data-kl="ru"] .arls b{font-size:16px;line-height:1.5}html[data-kl="tr"] .kexp,html[data-kl="ru"] .kexp{font-size:16px;line-height:1.75}html[data-kl="tr"] .kw b[lang="en"],html[data-kl="ru"] .kw b[lang="en"]{font-size:20px}.kcs{flex-wrap:wrap;display:flex;gap:6px;margin:0 0 10px}.kcs button{flex:1;padding:9px 8px;border:1.5px solid var(--line);border-radius:12px;background:var(--sheet);font-size:13.5px}.kcs button[aria-pressed="true"]{border-color:var(--me);box-shadow:0 0 0 1px var(--me);font-weight:700}
 /* ---------- 💻 Kompyuter (html.dk: menyu · ro'yxat · sahifa), 📱 planshet ham shu ko'rinishda ----------
    Telefon ko'rinishi o'zgarmaydi: hamma uslub html.wd ostida. Oynalar o'ngdan chiqadi. Oila ilovasidan ko'chirilgan. */
 #wdL,#wdFs,#wdBig{display:none}
@@ -1487,7 +1487,7 @@ const kq = () => S.kc ? `c=${encodeURIComponent(S.kc)}` : "";
 const uzD = s => { if (!s) return ""; const d = parse(s); return `${d.getDate()}-${MONTHS[d.getMonth() + 1]}`; };
 /* arabcha bo'lak (bo'sh joy bilan birga) o'z yo'nalishida — o'zbekcha gap ichida ham tartib buzilmaydi */
 /* turk kursida turkcha namuna [[…]] ichida — bosilsa o‘qiladi */
-const arBdi = h => kTur() ? h.replace(/\[\[(.+?)\]\]/g, "<bdi>$1</bdi>") : kArab() ? h.replace(/[\u0600-\u06FF_][\u0600-\u06FF_ ،؛؟]*[\u0600-\u06FF_]|[\u0600-\u06FF]/g, m => /[\u0600-\u06FF]/.test(m) ? `<bdi dir="rtl">${m}</bdi>` : m) : h;
+const arBdi = h => kBr() ? h.replace(/\[\[(.+?)\]\]/g, "<bdi>$1</bdi>") : kArab() ? h.replace(/[\u0600-\u06FF_][\u0600-\u06FF_ ،؛؟]*[\u0600-\u06FF_]|[\u0600-\u06FF]/g, m => /[\u0600-\u06FF]/.test(m) ? `<bdi dir="rtl">${m}</bdi>` : m) : h;
 /* SI ba'zan jadval va <br> yozadi — jadval qatorlari «• a — b» ko'rinishida chiqadi */
 const kTbl = t => String(t ?? "").replace(/<br\s*\/?>/gi, " ").replace(/^[ \t]*\|[\s:|-]+\|[ \t]*(?:\n|$)/gm, "").replace(/^[ \t]*\|(.+)\|[ \t]*$/gm, (m, r) => "• " + r.split("|").map(x => x.trim()).filter(Boolean).join(" — ")).replace(/^-{3,}[ \t]*$/gm, "");
 const kmd = t => arBdi(esc(kTbl(t))).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|[\s(«“])\*([^*\n]+?)\*(?=[\s.,!?:;)»”]|$)/gm, "$1<i>$2</i>").replace(/^#{1,3}\s+(.+)$/gm, "<b>$1</b>").replace(/`(.+?)`/g, "<code>$1</code>").replace(/\n/g, "<br>");
@@ -2230,12 +2230,12 @@ async function renderKursUstoz(d){
 /* 📚 Bir nechta kurs: tanlov telefonda eslab qolinadi; kurs almashsa — audio ko'rsatkichlari yangidan */
 /* arabcha ko'rinish faqat kurs sahifalarida: darslik va duellar inglizcha */
 const kSelfV = () => !kEn() && (S.tab === "kurs" || S.tab === "duel") && !["lugat", "lgduel", "hduel"].includes(S.kView);      // o‘z ovozi bor kurs sahifasi (arab, turk)
-const kArab = () => S.klang === "ar" && kSelfV(), kTur = () => S.klang === "tr" && kSelfV();
-const LGU = { ar:{ i:"🕌", n:"Arab", s:"arabcha", S:"Arabcha", sa:"Arabchani", x:"Arabchasi", t:"ma’nosi, arabchasi, o‘qilishi va eshitib topish" }, tr:{ i:"🇹🇷", n:"Turk", s:"turkcha", S:"Turkcha", sa:"Turkchani", x:"Turkchasi", t:"ma’nosi, turkchasi va eshitib topish" },
+const kArab = () => S.klang === "ar" && kSelfV(), kTur = () => S.klang === "tr" && kSelfV(), kRus = () => S.klang === "ru" && kSelfV(), kBr = () => kTur() || kRus();      // kBr — namuna [[…]] ichida (turk, rus)
+const LGU = { ar:{ i:"🕌", n:"Arab", s:"arabcha", S:"Arabcha", sa:"Arabchani", x:"Arabchasi", t:"ma’nosi, arabchasi, o‘qilishi va eshitib topish" }, tr:{ i:"🇹🇷", n:"Turk", s:"turkcha", S:"Turkcha", sa:"Turkchani", x:"Turkchasi", t:"ma’nosi, turkchasi va eshitib topish" }, ru:{ i:"🇷🇺", n:"Rus", s:"ruscha", S:"Ruscha", sa:"Ruschani", x:"Ruschasi", t:"ma’nosi, ruschasi va eshitib topish" },
   en:{ i:"🇬🇧", n:"Ingliz", s:"inglizcha", S:"Inglizcha", sa:"Inglizchani", x:"Inglizchasi", t:"" } };
-const lgU = () => LGU[S.klang] || LGU.en, kcLang = k => /^arab/.test(k || "") ? "ar" : /^turk/.test(k || "") ? "tr" : "en";
+const lgU = () => LGU[S.klang] || LGU.en, kcLang = k => /^arab/.test(k || "") ? "ar" : /^turk/.test(k || "") ? "tr" : /^rus/.test(k || "") ? "ru" : "en";
 const kDk = L => kEn() ? `${L.n}` : `${S.kc}:${L.n}`;      // qoralama javob kalitlari: har kursniki alohida
-function kLangMark(){ document.documentElement.dataset.kl = kArab() ? "ar" : kTur() ? "tr" : "en"; }
+function kLangMark(){ document.documentElement.dataset.kl = kArab() ? "ar" : kTur() ? "tr" : kRus() ? "ru" : "en"; }
 const KURS_EN_ONLY = ['[data-kv="lugat"]', '[data-kv="duel"]', '[data-kv="ustoz"]', '[data-kv="mock"]', "#kTalk", "#kRep", "#kRep2", "#kVids", "#kVidT", ".dban", ".kpart"];
 const kEn = () => !S.klang || S.klang === "en";
 /* so‘z o‘yinlari: arab kursida lotin harfiga tayanadigan usullar (imlo, harf terish, bo‘sh joy, gap tuzish, eshitib yozish) yo‘q */
@@ -2255,10 +2255,10 @@ function renderKursIntro(d){
       <p>${d.days_total} dars · kuniga ≈ ${d.minutes} daqiqa · o‘z sur’atingizda: tezroq ham, sekinroq ham mumkin</p></div></div>
     <div class="card"><b>Yo‘l qanday bo‘laklangan</b>
       ${sm.phases.map(p => `<div class="rowx"><span>${p.n}. ${esc(p.title)} <small class="muted">· ${7 * (p.weeks[0] - 1) + 1}–${Math.min(d.days_total, 7 * p.weeks[1])}-kun</small></span><b>${esc(p.level)}</b></div>`).join("")}
-      <p class="note" style="margin:8px 0 0">Hozir tayyor: <b>1–${sm.ready}-kun</b>. Qolgan darslar bosqichma-bosqich qo‘shiladi.</p></div>
+      <p class="note" style="margin:8px 0 0">Hozir tayyor: <b>1–${sm.ready}-kun</b>.${sm.ready < d.days_total ? " Qolgan darslar bosqichma-bosqich qo‘shiladi." : ""}</p></div>
     <button class="btn" id="kGo0" style="width:100%;margin:6px 0 8px">🌱 0 dan boshlash (alifbo)</button>
     ${d.place ? `<button class="btn ghost" id="kGoP" style="width:100%;margin:0 0 14px">🎯 Bilaman — imtihon bilan boshlash joyini aniqlash</button>` : ""}
-    <p class="note">${lgU().sa} biroz bilsangiz, imtihon topshiring (har bosqich 5 ta savol) — qaysi kundan boshlashni tavsiya qilamiz. Yakuniy qaror o‘zingizniki.</p>${d.lang === "tr" ? `<p class="note">🔊 Ovoz: Piper, DFKI-OT (CC BY-NC-SA 4.0).</p>` : ""}`;
+    <p class="note">${lgU().sa} biroz bilsangiz, imtihon topshiring (har bosqich 5 ta savol) — qaysi kundan boshlashni tavsiya qilamiz. Yakuniy qaror o‘zingizniki.</p>${d.lang === "tr" ? `<p class="note">🔊 Ovoz: Piper, DFKI-OT (CC BY-NC-SA 4.0).</p>` : d.lang === "ru" ? `<p class="note">🔊 Ovoz: Piper, Dmitri (CC0).</p>` : ""}`;
   bindHeader(); kCoursesBind();
   $("#kGo0").onclick = () => kStart(d.key, 1);
   const p = $("#kGoP"); if (p) p.onclick = () => kPlace(d.key);
@@ -2554,7 +2554,7 @@ async function renderLesson(){
 const resTxt = b => b.res.total ? `${b.res.score}/${b.res.total}` : b.res.band != null ? `band ${bandTxt(b.res.band)}` : "bajarildi";
 
 /* 🕌 Harf kartalari: nomi, 4 shakli, bo‘g‘inlari — bosilsa o‘qiladi */
-const arLetters = ls => (ls || []).length ? `<p class="note" style="margin:10px 2px 6px">🔊 Harf yoki ${kTur() ? "so‘zni" : "bo‘g‘inni"} bosing — o‘qib beradi.</p>` + ls.map(x => `<div class="arl"><button class="arlc" data-ars="${esc(x.say)}" aria-label="${esc(x.name)}"><b>${esc(x.c)}</b><span>🔊</span></button>
+const arLetters = ls => (ls || []).length ? `<p class="note" style="margin:10px 2px 6px">🔊 Harf yoki ${kBr() ? "so‘zni" : "bo‘g‘inni"} bosing — o‘qib beradi.</p>` + ls.map(x => `<div class="arl"><button class="arlc" data-ars="${esc(x.say)}" aria-label="${esc(x.name)}"><b>${esc(x.c)}</b><span>🔊</span></button>
     <div class="arlb"><div><b>${esc(x.name)}</b> <small>${esc(x.tr)}</small></div>
       <div class="arls">${x.syl.map(([a, t]) => `<button data-ars="${esc(a)}"><b>${esc(a)}</b><small>${esc(t)}</small></button>`).join("")}</div>
       <div class="arlf">${(x.f || []).map((f, i) => [f, ["alohida", "boshida", "o‘rtada", "oxirida"][i]]).map(([f, n]) => `<span><b>${esc(f)}</b><small>${n}</small></span>`).join("")}</div>
@@ -2730,7 +2730,7 @@ function kFreeBind(L, i, el){
 }
 
 /* 🔊 Ovoz: brauzerning o'z ovozi (internet shart emas); bo'lmasa — oddiy brauzerda ochiladi */
-const kLangRx = () => kArab() ? /^ar/i : kTur() ? /^tr/i : /^en/i;
+const kLangRx = () => kArab() ? /^ar/i : kTur() ? /^tr/i : kRus() ? /^ru/i : /^en/i;
 const ttsOk = () => { try { return "speechSynthesis" in window && speechSynthesis.getVoices().some(v => kLangRx().test(v.lang)); } catch(e){ return false; } };
 try { if ("speechSynthesis" in window) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices(); } } catch(e){}
 function kVoices(){
@@ -2745,7 +2745,7 @@ const AUD = { idx:{}, el:{}, packs:null, tok:0, stop:null, pend:new Set(), mv:+(
 const AUD_MV = [[1, "🇬🇧", "Ryan"], [4, "🇺🇸", "Andrew"], [5, "🇺🇸", "Brian"], [6, "🇺🇸", "Christopher"]];     // pend — server hali kanaldan yuklayotgan paketlar (503)
 const audNorm = t => String(t || "").trim().split(/\s+/).join(" ");
 /* arab kursi paketlari — ar01, ar02 …, turk kursiniki — tr01, tr02 …; qolgan hammasi (darslik, duel, inglizcha kurs) doim inglizcha kursdan */
-const audCourse = n => /^(ar|tr)\d/.test(n) || n === "packs" ? S.kc || S.course0 || "ielts7" : S.klang && S.klang !== "en" ? S.course0 || "ielts7" : S.kc || "ielts7";
+const audCourse = n => /^(ar|tr|ru)\d/.test(n) || n === "packs" ? S.kc || S.course0 || "ielts7" : S.klang && S.klang !== "en" ? S.course0 || "ielts7" : S.kc || "ielts7";
 const audUrl = (n, ext) => `/app/audio/${encodeURIComponent(audCourse(n))}/${n}.${ext}`;
 async function audInit(){
   if (!AUD.packs) AUD.packs = fetch(audUrl("packs", "json")).then(r => r.ok ? r.json() : { packs:[] }).then(j => j.packs || []).catch(() => []);
@@ -2795,7 +2795,7 @@ function audPlay(c, rate){
   });
 }
 function stopSay(){ K.sayId = (K.sayId || 0) + 1; try { speechSynthesis.cancel(); } catch(e){} if (AUD.stop) AUD.stop(); }
-function speakOne(l, rate){ return new Promise(res => { const V = kVoices(), u = new SpeechSynthesisUtterance(l.t); u.lang = kArab() ? "ar-SA" : kTur() ? "tr-TR" : "en-GB"; u.rate = rate; const vv = V[l.v] || V.female; if (vv) u.voice = vv;
+function speakOne(l, rate){ return new Promise(res => { const V = kVoices(), u = new SpeechSynthesisUtterance(l.t); u.lang = kArab() ? "ar-SA" : kTur() ? "tr-TR" : kRus() ? "ru-RU" : "en-GB"; u.rate = rate; const vv = V[l.v] || V.female; if (vv) u.voice = vv;
   u.onstart = () => { AUD.on = Date.now(); }; u.onend = () => res(); u.onerror = () => res(); speechSynthesis.speak(u); }); }
 /* 🎧 Duel audiosini oldindan tayyorlash: paket ro'yxatlari + har so'zning joyiga surib (bufer) qo'yish */
 const audSrc = n => { const j = AUD.idx[n]; return audUrl(n, "m4a") + `?v=${(j && j.duration) || 0}&r=2${AUD.bust[n] ? `&nc=${AUD.bust[n]}` : ""}`; };

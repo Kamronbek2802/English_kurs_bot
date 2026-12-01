@@ -1,0 +1,4950 @@
+[
+ {
+  "day": 204,
+  "title": "U aytdiki…: сказал, что…",
+  "focus": "Birovning gapini «сказал, что…» bilan o‘zlashtirib yetkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: U aytdiki…: сказал, что…",
+    "min": 12,
+    "explain": "**Ko‘chirma gap:** [[Анна сказала: «Я устала».]] — Anna «charchadim» dedi.\n**O‘zlashtirma gap:** [[Анна сказала, что она устала.]] — Anna charchaganini aytdi.\n\n**Darak gap → что.** «что» dan oldin vergul.\n\n**1. Shaxs o‘zgaradi** (ma’noga qarab):\n«Я» → он / она: [[Иван сказал: «Я занят».]] → [[Иван сказал, что он занят.]]\n«мой» → его / её yoki свой: [[Ольга сказала: «Мой брат болеет».]] → [[Ольга сказала, что её брат болеет.]]\n«ты» (menga) → я: [[Максим сказал мне: «Ты прав».]] → [[Максим сказал мне, что я прав.]]\n\n**2. Zamon O‘ZGARMAYDI!** (Ingliz tilidan farqi.)\nhozirgi: «Я работаю» → [[Он сказал, что работает.]] — ishlayotganini aytdi\no‘tgan: «Я работал» → [[Он сказал, что работал.]] — ishlaganini aytdi\nkelasi: «Я буду работать» → [[Он сказал, что будет работать.]] — ishlashini aytdi\n\n**3. Egasi bir xil bo‘lsa**, ikkinchi ega tushib qolishi mumkin: [[Он сказал, что придёт.]]\n\n**Nutq fe’llari:** [[говорить]] / [[сказать]], [[сообщать]] / [[сообщить]], [[писать]] / [[написать]], [[рассказывать]] / [[рассказать]], [[отвечать]] / [[ответить]].\n\nO‘zbekchada «kelishini aytdi» — fe’l otga aylanadi; ruschada alohida gap qoladi: [[сказал, что придёт]].\n\n⚠️ Aldamchi so‘z: [[журнал]] — oynoma (maktabdagi «sinf jurnali» ham), kunlik nashr esa [[газета]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Иван сказал: «Я занят».]] O‘zlashtirma gap:",
+      "opts": [
+       "Иван сказал, что ты занят.",
+       "Иван сказал, что я занят.",
+       "Иван сказал, что он был занята.",
+       "Иван сказал, что он занят."
+      ],
+      "a": "Иван сказал, что он занят.",
+      "why": "«Я» → «он»: [[Иван сказал, что он занят.]]",
+      "say": "Иван сказал: «Я занят»."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Нодира сказала: «Я приду завтра».]] O‘zlashtirma gap:",
+      "opts": [
+       "Нодира сказала, что придти завтра.",
+       "Нодира сказала, что придёт завтра.",
+       "Нодира сказала, что придёшь завтра.",
+       "Нодира сказала, что приду завтра."
+      ],
+      "a": "Нодира сказала, что придёт завтра.",
+      "why": "Zamon o‘zgarmaydi, shaxs o‘zgaradi: [[Нодира сказала, что придёт завтра.]]",
+      "say": "Нодира сказала: «Я приду завтра»."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он сказал, что работает.]] — ma’nosi?",
+      "opts": [
+       "U ishlayotganini aytdi.",
+       "U ishlashini so‘radi.",
+       "U ishla dedi.",
+       "U ishlaganini aytdi."
+      ],
+      "a": "U ishlayotganini aytdi.",
+      "why": "Hozirgi zamon saqlanadi: [[работает]] — ishlayapti.",
+      "say": "Он сказал, что работает."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Максим сказал мне: «Ты прав».]] O‘zlashtirma gap:",
+      "opts": [
+       "Максим сказал мне, что ты прав.",
+       "Максим сказал мне, что он прав.",
+       "Максим сказал мне, что я прав.",
+       "Максим сказал мне, что мы прав."
+      ],
+      "a": "Максим сказал мне, что я прав.",
+      "why": "«Ты» — menga aytilgan, demak «я»: [[Максим сказал мне, что я прав.]]",
+      "say": "Максим сказал мне: «Ты прав»."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Журналист написал, ___ музей скоро откроют.]]",
+      "opts": [
+       "что",
+       "если",
+       "чего",
+       "чтобы"
+      ],
+      "a": "что",
+      "why": "Darak gap — «что»: [[Журналист написал, что музей скоро откроют.]]",
+      "sayA": "Журналист написал, что музей скоро откроют."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ольга сказала: «Мой брат болеет».]] O‘zlashtirma gap:",
+      "opts": [
+       "Ольга сказала, что мой брат болеет.",
+       "Ольга сказала, что его брат болеет.",
+       "Ольга сказала, что твой брат болеет.",
+       "Ольга сказала, что её брат болеет."
+      ],
+      "a": "Ольга сказала, что её брат болеет.",
+      "why": "«мой» (Olganing akasi) → «её»: [[Ольга сказала, что её брат болеет.]]",
+      "say": "Ольга сказала: «Мой брат болеет»."
+     },
+     {
+      "t": "gap",
+      "q": "[[Алишер сказал: «Я живу в Бухаре».]] → Алишер сказал, что он ___ в Бухаре.",
+      "a": "живёт|живет",
+      "why": "Uchinchi shaxs, zamon saqlanadi: [[Алишер сказал, что он живёт в Бухаре.]]",
+      "say": "Алишер сказал: «Я живу в Бухаре»."
+     },
+     {
+      "t": "gap",
+      "q": "[[Мадина сказала: «Я буду ждать».]] → Мадина сказала, что ___ ждать.",
+      "a": "будет|она будет",
+      "why": "«буду» → «будет»: [[Мадина сказала, что будет ждать.]]",
+      "say": "Мадина сказала: «Я буду ждать»."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "репортёр",
+      "pos": "",
+      "uz": "reportyor",
+      "ex": "Репортёр первым приехал на место события. — Reportyor voqea joyiga birinchi bo‘lib keldi",
+      "pic": "🎥"
+     },
+     {
+      "w": "сообщать",
+      "pos": "",
+      "uz": "xabar bermoq",
+      "ex": "Радио сообщает о погоде. — Radio ob-havo haqida xabar beradi",
+      "pic": "📢"
+     },
+     {
+      "w": "журналист",
+      "pos": "",
+      "uz": "jurnalist",
+      "ex": "Журналист пишет статью о школе. — Jurnalist maktab haqida maqola yozyapti",
+      "pic": "🎤"
+     },
+     {
+      "w": "событие",
+      "pos": "",
+      "uz": "voqea",
+      "ex": "Это событие изменило наш город. — Bu voqea shahrimizni o‘zgartirdi",
+      "pic": "📅"
+     },
+     {
+      "w": "заголовок",
+      "pos": "",
+      "uz": "sarlavha",
+      "ex": "Яркий заголовок привлекает читателя. — Yorqin sarlavha o‘quvchini jalb qiladi",
+      "pic": "🔠"
+     },
+     {
+      "w": "статья",
+      "pos": "",
+      "uz": "maqola",
+      "ex": "Статья вышла в субботу. — Maqola shanba kuni chiqdi",
+      "pic": "📄"
+     },
+     {
+      "w": "диктор",
+      "pos": "",
+      "uz": "diktor",
+      "ex": "Диктор читает новости спокойным голосом. — Diktor yangiliklarni sokin ovozda o‘qiydi",
+      "pic": "🎚️"
+     },
+     {
+      "w": "эфир",
+      "pos": "",
+      "uz": "efir",
+      "ex": "Через минуту начнётся прямой эфир. — Bir daqiqadan keyin jonli efir boshlanadi",
+      "pic": "📡"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[журналист]] — ma’nosi?",
+      "opts": [
+       "sochini taramoq",
+       "jurnalist",
+       "zavuch (direktor o‘rinbosari)",
+       "ilmoq (to‘quv ilmog‘i)"
+      ],
+      "a": "jurnalist",
+      "why": "[[Журналист пишет статью о школе.]] — Jurnalist maktab haqida maqola yozyapti.",
+      "say": "журналист"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сообщать]] — ma’nosi?",
+      "opts": [
+       "universitet",
+       "durang",
+       "xabar bermoq",
+       "ish kunlari"
+      ],
+      "a": "xabar bermoq",
+      "why": "[[Радио сообщает о погоде.]] — Radio ob-havo haqida xabar beradi.",
+      "say": "сообщать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sanatoriy",
+       "jurnalist",
+       "sport",
+       "tushuntirmoq"
+      ],
+      "a": "jurnalist",
+      "why": "[[журналист]] — jurnalist.",
+      "say": "журналист"
+     },
+     {
+      "t": "mcq",
+      "q": "[[эфир]] — ma’nosi?",
+      "opts": [
+       "efir",
+       "favvora",
+       "shimol",
+       "oluvchi"
+      ],
+      "a": "efir",
+      "why": "[[Через минуту начнётся прямой эфир.]] — Bir daqiqadan keyin jonli efir boshlanadi.",
+      "say": "эфир"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "diktor",
+       "mahorat",
+       "pochta indeksi",
+       "chiqish joyi"
+      ],
+      "a": "diktor",
+      "why": "[[диктор]] — diktor.",
+      "say": "диктор"
+     },
+     {
+      "t": "mcq",
+      "q": "«sarlavha» ruschada qaysi?",
+      "opts": [
+       "халат",
+       "стадион",
+       "заголовок",
+       "бандероль"
+      ],
+      "a": "заголовок",
+      "why": "[[Яркий заголовок привлекает читателя.]] — Yorqin sarlavha o‘quvchini jalb qiladi.",
+      "sayA": "заголовок"
+     },
+     {
+      "t": "mcq",
+      "q": "«maqola» ruschada qaysi?",
+      "opts": [
+       "компьютер",
+       "семья",
+       "трактор",
+       "статья"
+      ],
+      "a": "статья",
+      "why": "[[Статья вышла в субботу.]] — Maqola shanba kuni chiqdi.",
+      "sayA": "статья"
+     },
+     {
+      "t": "mcq",
+      "q": "[[статья]] — ma’nosi?",
+      "opts": [
+       "maqola",
+       "qo‘ymoq, solmoq (yotqizib)",
+       "qobiliyat",
+       "parol"
+      ],
+      "a": "maqola",
+      "why": "[[Статья вышла в субботу.]] — Maqola shanba kuni chiqdi.",
+      "say": "статья"
+     },
+     {
+      "t": "mcq",
+      "q": "«diktor» ruschada qaysi?",
+      "opts": [
+       "шашки",
+       "подружка",
+       "есть",
+       "диктор"
+      ],
+      "a": "диктор",
+      "why": "[[Диктор читает новости спокойным голосом.]] — Diktor yangiliklarni sokin ovozda o‘qiydi.",
+      "sayA": "диктор"
+     },
+     {
+      "t": "mcq",
+      "q": "«reportyor» ruschada qaysi?",
+      "opts": [
+       "сорок",
+       "кровь",
+       "карандаш",
+       "репортёр"
+      ],
+      "a": "репортёр",
+      "why": "[[Репортёр первым приехал на место события.]] — Reportyor voqea joyiga birinchi bo‘lib keldi.",
+      "sayA": "репортёр"
+     },
+     {
+      "t": "mcq",
+      "q": "[[заголовок]] — ma’nosi?",
+      "opts": [
+       "sarlavha",
+       "nikoh to‘yi",
+       "chiqmoq, uddasidan chiqmoq",
+       "sxema"
+      ],
+      "a": "sarlavha",
+      "why": "[[Яркий заголовок привлекает читателя.]] — Yorqin sarlavha o‘quvchini jalb qiladi.",
+      "say": "заголовок"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "maqola",
+       "(ishdan) ta’til",
+       "byust (ko‘krakkacha haykal)",
+       "krujka"
+      ],
+      "a": "maqola",
+      "why": "[[статья]] — maqola.",
+      "say": "статья"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bloger",
+       "boshqarmoq",
+       "efir",
+       "tirishqoq, qat’iyatli"
+      ],
+      "a": "efir",
+      "why": "[[эфир]] — efir.",
+      "say": "эфир"
+     },
+     {
+      "t": "mcq",
+      "q": "«xabar bermoq» ruschada qaysi?",
+      "opts": [
+       "ночёвка",
+       "мягкий",
+       "сообщать",
+       "колбаса"
+      ],
+      "a": "сообщать",
+      "why": "[[Радио сообщает о погоде.]] — Radio ob-havo haqida xabar beradi.",
+      "sayA": "сообщать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[событие]] — ma’nosi?",
+      "opts": [
+       "daraja (harorat)",
+       "yomon",
+       "qo‘shni (erkak)",
+       "voqea"
+      ],
+      "a": "voqea",
+      "why": "[[Это событие изменило наш город.]] — Bu voqea shahrimizni o‘zgartirdi.",
+      "say": "событие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[диктор]] — ma’nosi?",
+      "opts": [
+       "misol",
+       "konditsioner",
+       "diktor",
+       "kechikmoq"
+      ],
+      "a": "diktor",
+      "why": "[[Диктор читает новости спокойным голосом.]] — Diktor yangiliklarni sokin ovozda o‘qiydi.",
+      "say": "диктор"
+     },
+     {
+      "t": "mcq",
+      "q": "«jurnalist» ruschada qaysi?",
+      "opts": [
+       "книга",
+       "журналист",
+       "колбаса",
+       "потом"
+      ],
+      "a": "журналист",
+      "why": "[[Журналист пишет статью о школе.]] — Jurnalist maktab haqida maqola yozyapti.",
+      "sayA": "журналист"
+     },
+     {
+      "t": "mcq",
+      "q": "«voqea» ruschada qaysi?",
+      "opts": [
+       "никогда",
+       "событие",
+       "сидеть",
+       "нота"
+      ],
+      "a": "событие",
+      "why": "[[Это событие изменило наш город.]] — Bu voqea shahrimizni o‘zgartirdi.",
+      "sayA": "событие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[репортёр]] — ma’nosi?",
+      "opts": [
+       "supurgi",
+       "reportyor",
+       "retsept",
+       "sport to‘garagi, seksiya"
+      ],
+      "a": "reportyor",
+      "why": "[[Репортёр первым приехал на место события.]] — Reportyor voqea joyiga birinchi bo‘lib keldi.",
+      "say": "репортёр"
+     },
+     {
+      "t": "mcq",
+      "q": "«efir» ruschada qaysi?",
+      "opts": [
+       "двор",
+       "лента",
+       "эфир",
+       "родители"
+      ],
+      "a": "эфир",
+      "why": "[[Через минуту начнётся прямой эфир.]] — Bir daqiqadan keyin jonli efir boshlanadi.",
+      "sayA": "эфир"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Лев в городском парке\nВ воскресенье утром жители одного небольшого города прочитали в интернете страшный заголовок: «Лев гуляет в парке!» Новость написала школьница, которая увидела животное из окна автобуса.\nЧерез десять минут об этом говорил весь город. Продавец мороженого сказал, что он слышал рычание. Пожилой мужчина рассказал соседям, что лев съел его обед. Одна женщина написала, что львов было два.\nВ парк приехал журналист, который работал на местном радио. Он позвонил директору зоопарка. Директор ответил, что все его львы на месте и спокойно завтракают. Тогда журналист вошёл в парк и сам увидел «льва». Под деревом лежала огромная рыжая собака, которой хозяин сделал смешную стрижку. Хозяин объяснил, что его собаке было жарко.\nВечером журналист сообщил в эфире, что опасности нет. Он добавил, что «лев» очень любит колбасу. Тут все поняли, кто съел обед пожилого мужчины.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Xabarni birinchi kim yozgan?",
+      "opts": [
+       "jurnalist",
+       "muzqaymoq sotuvchi",
+       "maktab o‘quvchisi (qiz)",
+       "zoopark direktori"
+      ],
+      "a": "maktab o‘quvchisi (qiz)",
+      "why": "[[Новость написала школьница, которая увидела животное из окна автобуса.]]",
+      "sayA": "Новость написала школьница, которая увидела животное из окна автобуса."
+     },
+     {
+      "t": "mcq",
+      "q": "Zoopark direktori nima dedi?",
+      "opts": [
+       "parkka borishini",
+       "bitta sher qochganini",
+       "ikkita sher borligini",
+       "hamma sherlar joyida ekanini"
+      ],
+      "a": "hamma sherlar joyida ekanini",
+      "why": "[[Директор ответил, что все его львы на месте]]",
+      "sayA": "Директор ответил, что все его львы на месте"
+     },
+     {
+      "t": "mcq",
+      "q": "«Sher» aslida nima ekan?",
+      "opts": [
+       "soqoli qirqilgan malla it",
+       "mushuk",
+       "haykal",
+       "o‘yinchoq"
+      ],
+      "a": "soqoli qirqilgan malla it",
+      "why": "[[Под деревом лежала огромная рыжая собака]]",
+      "sayA": "Под деревом лежала огромная рыжая собака"
+     },
+     {
+      "t": "mcq",
+      "q": "Itning egasi nima deb tushuntirdi?",
+      "opts": [
+       "it och qolganini",
+       "it kasalligini",
+       "u hazil qilganini",
+       "itga issiq bo‘lganini"
+      ],
+      "a": "itga issiq bo‘lganini",
+      "why": "[[Хозяин объяснил, что его собаке было жарко.]]",
+      "sayA": "Хозяин объяснил, что его собаке было жарко."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Что нового?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Тимур, ты читал новости?\nB: Нет. А что там пишут?\nA: Пишут, что в нашем районе откроют новую библиотеку.\nB: Отлично! А когда?\nA: Журналист сообщил, что она откроется в сентябре.\nB: Мой сосед сказал, что там будет и кинозал.\nA: Да, в статье тоже написано, что будет кино для детей.\nB: Тогда я скажу сестре, что скоро ей не придётся скучать!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Журналист сообщил, что она откроется в сентябре.",
+       "Тогда я скажу сестре, что скоро ей не придётся скучать!",
+       "Тимур, ты читал новости?",
+       "Пишут, что в нашем районе откроют новую библиотеку."
+      ],
+      "a": "Тимур, ты читал новости?",
+      "why": "[[Тимур, ты читал новости?]]",
+      "say": "Тимур, ты читал новости?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Отлично! А когда?",
+       "Нет. А что там пишут?",
+       "Пишут, что в нашем районе откроют новую библиотеку.",
+       "Мой сосед сказал, что там будет и кинозал."
+      ],
+      "a": "Нет. А что там пишут?",
+      "why": "[[Нет. А что там пишут?]]",
+      "say": "Нет. А что там пишут?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Пишут, что в нашем районе откроют новую библиотеку.",
+       "Журналист сообщил, что она откроется в сентябре.",
+       "Мой сосед сказал, что там будет и кинозал.",
+       "Да, в статье тоже написано, что будет кино для детей."
+      ],
+      "a": "Пишут, что в нашем районе откроют новую библиотеку.",
+      "why": "[[Пишут, что в нашем районе откроют новую библиотеку.]]",
+      "say": "Пишут, что в нашем районе откроют новую библиотеку."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мой сосед сказал, что там будет и кинозал.",
+       "Да, в статье тоже написано, что будет кино для детей.",
+       "Отлично! А когда?",
+       "Журналист сообщил, что она откроется в сентябре."
+      ],
+      "a": "Отлично! А когда?",
+      "why": "[[Отлично! А когда?]]",
+      "say": "Отлично! А когда?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Пишут, что в нашем районе откроют новую библиотеку.",
+       "Да, в статье тоже написано, что будет кино для детей.",
+       "Журналист сообщил, что она откроется в сентябре.",
+       "Тогда я скажу сестре, что скоро ей не придётся скучать!"
+      ],
+      "a": "Журналист сообщил, что она откроется в сентябре.",
+      "why": "[[Журналист сообщил, что она откроется в сентябре.]]",
+      "say": "Журналист сообщил, что она откроется в сентябре."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мой сосед сказал, что там будет и кинозал.",
+       "Отлично! А когда?",
+       "Тимур, ты читал новости?",
+       "Нет. А что там пишут?"
+      ],
+      "a": "Мой сосед сказал, что там будет и кинозал.",
+      "why": "[[Мой сосед сказал, что там будет и кинозал.]]",
+      "say": "Мой сосед сказал, что там будет и кинозал."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мой сосед сказал, что там будет и кинозал.",
+       "Отлично! А когда?",
+       "Тогда я скажу сестре, что скоро ей не придётся скучать!",
+       "Да, в статье тоже написано, что будет кино для детей."
+      ],
+      "a": "Да, в статье тоже написано, что будет кино для детей.",
+      "why": "[[Да, в статье тоже написано, что будет кино для детей.]]",
+      "say": "Да, в статье тоже написано, что будет кино для детей."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тогда я скажу сестре, что скоро ей не придётся скучать!",
+       "Журналист сообщил, что она откроется в сентябре.",
+       "Мой сосед сказал, что там будет и кинозал.",
+       "Тимур, ты читал новости?"
+      ],
+      "a": "Тогда я скажу сестре, что скоро ей не придётся скучать!",
+      "why": "[[Тогда я скажу сестре, что скоро ей не придётся скучать!]]",
+      "say": "Тогда я скажу сестре, что скоро ей не придётся скучать!"
+     },
+     {
+      "t": "mcq",
+      "q": "Yangi nima ochiladi?",
+      "opts": [
+       "park",
+       "maktab",
+       "kutubxona",
+       "kinoteatr"
+      ],
+      "a": "kutubxona",
+      "why": "[[в нашем районе откроют новую библиотеку]]",
+      "say": "Пишут, что в нашем районе откроют новую библиотеку."
+     },
+     {
+      "t": "mcq",
+      "q": "U qachon ochiladi?",
+      "opts": [
+       "sentabrda",
+       "mayda",
+       "shanba kuni",
+       "ertaga"
+      ],
+      "a": "sentabrda",
+      "why": "[[она откроется в сентябре]]",
+      "say": "Журналист сообщил, что она откроется в сентябре."
+     },
+     {
+      "t": "mcq",
+      "q": "Qo‘shni nima dedi?",
+      "opts": [
+       "kinozal ham bo‘lishini",
+       "u yerda ishlashini",
+       "kutubxona kichikligini",
+       "hech narsa bo‘lmasligini"
+      ],
+      "a": "kinozal ham bo‘lishini",
+      "why": "[[Мой сосед сказал, что там будет и кинозал.]]",
+      "say": "Мой сосед сказал, что там будет и кинозал."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bugun eshitgan yoki o‘qigan 4–5 ta yangilikni «сказал, что / сообщил, что / написал, что» bilan yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Сегодня утром я узнал много новостей. Мама сказала, что к нам приедет бабушка. Брат рассказал, что его команда выиграла матч. По радио сообщили, что вечером будет сильный дождь. Мой друг Дмитрий написал, что он купил новый велосипед и ждёт меня в парке. Я ответил, что приду после обеда. Соседка сказала, что её кошка нашла нового хозяина. Вот такой интересный день!",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 205,
+  "title": "U so‘radiki…: спросил, …ли",
+  "focus": "Birovning savolini «ли» yoki so‘roq so‘zi bilan yetkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: U so‘radiki…: спросил, …ли",
+    "min": 12,
+    "explain": "**1. Ha/yo‘q savoli → ли.** «ли» har doim so‘ralayotgan so‘zdan KEYIN, so‘z esa gap boshida turadi:\n[[Он спросил: «Ты придёшь?»]] → [[Он спросил, приду ли я.]] — kelish-kelmasligimni so‘radi\n[[Она спросила: «Это интересная статья?»]] → [[Она спросила, интересная ли это статья.]]\n[[Он спросил: «У тебя есть время?»]] → [[Он спросил, есть ли у меня время.]]\n\n**2. So‘roq so‘zli savol** (кто, что, где, куда, когда, почему, сколько, как, какой) — o‘sha so‘zning o‘zi bog‘laydi, «ли» kerak emas:\n[[Он спросил: «Где ты живёшь?»]] → [[Он спросил, где я живу.]]\n[[Мама спросила: «Когда ты вернёшься?»]] → [[Мама спросила, когда я вернусь.]]\n[[Врач спросил: «Что у вас болит?»]] → [[Врач спросил, что у меня болит.]]\n\n**3. Zamon o‘zgarmaydi, shaxs o‘zgaradi:** «ты» (menga) → «я», fe’l ham: придёшь → приду.\n\n**4. Savol belgisi yo‘qoladi:** oxirida nuqta. Bog‘lovchi oldidan vergul.\n\n**«если» EMAS!** O‘zbekchadagi «-mi, -masligi» ruschada **ли**: [[Я не знаю, придёт ли он.]] — Kelish-kelmasligini bilmayman. «Не знаю, если он придёт» — xato.\n\n**Boshqa fe’llar bilan ham:** не знаю, узнай, скажи, помнишь: [[Узнай, открыт ли музей.]] [[Скажи, сколько это стоит.]]\n«или нет» qo‘shish ham mumkin: [[Не помню, закрыл ли я дверь или нет.]]\n\n⚠️ Aldamchi: [[спросить]] — so‘ramoq (savol), [[попросить]] — so‘ramoq (iltimos, narsa). O‘zbekchada ikkalasi bitta fe’l!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Он спросил: «Ты придёшь?»]] O‘zlashtirma gap:",
+      "opts": [
+       "Он спросил, придёшь ли я.",
+       "Он спросил, если я приду.",
+       "Он спросил, что я приду.",
+       "Он спросил, приду ли я."
+      ],
+      "a": "Он спросил, приду ли я.",
+      "why": "Ha/yo‘q savoli — ли: [[Он спросил, приду ли я.]]",
+      "say": "Он спросил: «Ты придёшь?»"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Врач спросил: «Где вы работаете?»]] O‘zlashtirma gap:",
+      "opts": [
+       "Врач спросил, что я работаю.",
+       "Врач спросил, где я работаю.",
+       "Врач спросил, где вы работает.",
+       "Врач спросил, где ли я работаю."
+      ],
+      "a": "Врач спросил, где я работаю.",
+      "why": "So‘roq so‘zi bor — ли yo‘q: [[Врач спросил, где я работаю.]]",
+      "say": "Врач спросил: «Где вы работаете?»"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я не знаю, открыт ___ музей.]]",
+      "opts": [
+       "что",
+       "если",
+       "ли",
+       "чтобы"
+      ],
+      "a": "ли",
+      "why": "«ochiqmi-yo‘qmi»: [[Я не знаю, открыт ли музей.]]",
+      "sayA": "Я не знаю, открыт ли музей."
+     },
+     {
+      "t": "mcq",
+      "q": "«Vaqtim bormi-yo‘qligini so‘radi»:",
+      "opts": [
+       "Он спросил, есть ли у меня время.",
+       "Он спросил, если у меня время.",
+       "Он спросил, что у меня есть время.",
+       "Он попросил, есть ли у меня время."
+      ],
+      "a": "Он спросил, есть ли у меня время.",
+      "why": "[[Он спросил, есть ли у меня время.]]",
+      "sayA": "Он спросил, есть ли у меня время."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Анна ___ меня, когда начнётся эфир.]]",
+      "opts": [
+       "попросила",
+       "ответила",
+       "сказала",
+       "спросила"
+      ],
+      "a": "спросила",
+      "why": "Savol — спросить (кого?): [[Анна спросила меня, когда начнётся эфир.]]",
+      "sayA": "Анна спросила меня, когда начнётся эфир."
+     },
+     {
+      "t": "mcq",
+      "q": "«ли» qaysi gapda to‘g‘ri turibdi?",
+      "opts": [
+       "Узнай, приехал корреспондент ли.",
+       "Узнай, ли приехал корреспондент.",
+       "Узнай ли, приехал корреспондент.",
+       "Узнай, приехал ли корреспондент."
+      ],
+      "a": "Узнай, приехал ли корреспондент.",
+      "why": "«ли» so‘ralayotgan so‘zdan keyin: [[Узнай, приехал ли корреспондент.]]",
+      "sayA": "Узнай, приехал ли корреспондент."
+     },
+     {
+      "t": "gap",
+      "q": "[[Ольга спросила: «Ты читал новости?»]] → Ольга спросила, читал ___ я новости.",
+      "a": "ли",
+      "why": "Ha/yo‘q savoli: [[Ольга спросила, читал ли я новости.]]",
+      "say": "Ольга спросила: «Ты читал новости?»"
+     },
+     {
+      "t": "gap",
+      "q": "[[Иван спросил меня: «Куда ты едешь?»]] → Иван спросил меня, куда я ___.",
+      "a": "еду",
+      "why": "«ты едешь» → «я еду»: [[Иван спросил меня, куда я еду.]]",
+      "say": "Иван спросил меня: «Куда ты едешь?»"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "интервью",
+      "pos": "",
+      "uz": "intervyu",
+      "ex": "Актёр дал нам короткое интервью. — Aktyor bizga qisqa intervyu berdi",
+      "pic": "🎙️"
+     },
+     {
+      "w": "корреспондент",
+      "pos": "",
+      "uz": "muxbir",
+      "ex": "Корреспондент звонит из Самарканда. — Muxbir Samarqanddan qo‘ng‘iroq qilyapti",
+      "pic": "📞"
+     },
+     {
+      "w": "ведущий",
+      "pos": "",
+      "uz": "boshlovchi",
+      "ex": "Ведущий поздоровался со зрителями. — Boshlovchi tomoshabinlar bilan salomlashdi",
+      "pic": "🎬"
+     },
+     {
+      "w": "выпуск новостей",
+      "pos": "",
+      "uz": "yangiliklar soni (dasturi)",
+      "ex": "Вечерний выпуск новостей начинается в восемь. — Kechki yangiliklar soat sakkizda boshlanadi",
+      "pic": "📺"
+     },
+     {
+      "w": "телеканал",
+      "pos": "",
+      "uz": "telekanal",
+      "ex": "Этот телеканал показывает фильмы о природе. — Bu telekanal tabiat haqida filmlar ko‘rsatadi",
+      "pic": "📡"
+     },
+     {
+      "w": "слушатель",
+      "pos": "",
+      "uz": "tinglovchi",
+      "ex": "Слушатель задал хороший вопрос. — Tinglovchi yaxshi savol berdi",
+      "pic": "🎧"
+     },
+     {
+      "w": "уточнять",
+      "pos": "",
+      "uz": "aniqlashtirmoq",
+      "ex": "Журналист уточняет время и место. — Jurnalist vaqt va joyni aniqlashtiryapti",
+      "pic": "✅"
+     },
+     {
+      "w": "любопытный",
+      "pos": "",
+      "uz": "qiziquvchan",
+      "ex": "Любопытный ребёнок спрашивает обо всём. — Qiziquvchan bola hamma narsani so‘raydi",
+      "pic": "🧐"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[уточнять]] — ma’nosi?",
+      "opts": [
+       "uy bekasi, ega (ayol)",
+       "jadval",
+       "sakkizoyoq",
+       "aniqlashtirmoq"
+      ],
+      "a": "aniqlashtirmoq",
+      "why": "[[Журналист уточняет время и место.]] — Jurnalist vaqt va joyni aniqlashtiryapti.",
+      "say": "уточнять"
+     },
+     {
+      "t": "mcq",
+      "q": "«telekanal» ruschada qaysi?",
+      "opts": [
+       "телеканал",
+       "гол",
+       "гид",
+       "антракт"
+      ],
+      "a": "телеканал",
+      "why": "[[Этот телеканал показывает фильмы о природе.]] — Bu telekanal tabiat haqida filmlar ko‘rsatadi.",
+      "sayA": "телеканал"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "albatta",
+       "yakshanba",
+       "kim",
+       "muxbir"
+      ],
+      "a": "muxbir",
+      "why": "[[корреспондент]] — muxbir.",
+      "say": "корреспондент"
+     },
+     {
+      "t": "mcq",
+      "q": "[[слушатель]] — ma’nosi?",
+      "opts": [
+       "sport zali",
+       "quti, yashik",
+       "tinglovchi",
+       "zerikarli"
+      ],
+      "a": "tinglovchi",
+      "why": "[[Слушатель задал хороший вопрос.]] — Tinglovchi yaxshi savol berdi.",
+      "say": "слушатель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "fikr, sharh (tovar haqida)",
+       "aniqlashtirmoq",
+       "xazina (ko‘milgan)",
+       "hunar"
+      ],
+      "a": "aniqlashtirmoq",
+      "why": "[[уточнять]] — aniqlashtirmoq.",
+      "say": "уточнять"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tanlov",
+       "turmoq (o‘rnidan)",
+       "telekanal",
+       "intilmoq"
+      ],
+      "a": "telekanal",
+      "why": "[[телеканал]] — telekanal.",
+      "say": "телеканал"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "balet",
+       "qiziquvchan",
+       "zinapoya",
+       "finjon"
+      ],
+      "a": "qiziquvchan",
+      "why": "[[любопытный]] — qiziquvchan.",
+      "say": "любопытный"
+     },
+     {
+      "t": "mcq",
+      "q": "«muxbir» ruschada qaysi?",
+      "opts": [
+       "навигатор",
+       "корреспондент",
+       "рубль",
+       "отзыв"
+      ],
+      "a": "корреспондент",
+      "why": "[[Корреспондент звонит из Самарканда.]] — Muxbir Samarqanddan qo‘ng‘iroq qilyapti.",
+      "sayA": "корреспондент"
+     },
+     {
+      "t": "mcq",
+      "q": "«intervyu» ruschada qaysi?",
+      "opts": [
+       "попутчик",
+       "портфель",
+       "интервью",
+       "рассказывать"
+      ],
+      "a": "интервью",
+      "why": "[[Актёр дал нам короткое интервью.]] — Aktyor bizga qisqa intervyu berdi.",
+      "sayA": "интервью"
+     },
+     {
+      "t": "mcq",
+      "q": "[[корреспондент]] — ma’nosi?",
+      "opts": [
+       "muxbir",
+       "shart",
+       "o‘z vaqtida",
+       "chorak"
+      ],
+      "a": "muxbir",
+      "why": "[[Корреспондент звонит из Самарканда.]] — Muxbir Samarqanddan qo‘ng‘iroq qilyapti.",
+      "say": "корреспондент"
+     },
+     {
+      "t": "mcq",
+      "q": "«boshlovchi» ruschada qaysi?",
+      "opts": [
+       "шестьдесят",
+       "ведущий",
+       "свистеть",
+       "вопрос"
+      ],
+      "a": "ведущий",
+      "why": "[[Ведущий поздоровался со зрителями.]] — Boshlovchi tomoshabinlar bilan salomlashdi.",
+      "sayA": "ведущий"
+     },
+     {
+      "t": "mcq",
+      "q": "«tinglovchi» ruschada qaysi?",
+      "opts": [
+       "скоро",
+       "упаковывать",
+       "рыбалка",
+       "слушатель"
+      ],
+      "a": "слушатель",
+      "why": "[[Слушатель задал хороший вопрос.]] — Tinglovchi yaxshi savol berdi.",
+      "sayA": "слушатель"
+     },
+     {
+      "t": "mcq",
+      "q": "«aniqlashtirmoq» ruschada qaysi?",
+      "opts": [
+       "уточнять",
+       "гора",
+       "меню",
+       "пакет"
+      ],
+      "a": "уточнять",
+      "why": "[[Журналист уточняет время и место.]] — Jurnalist vaqt va joyni aniqlashtiryapti.",
+      "sayA": "уточнять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[любопытный]] — ma’nosi?",
+      "opts": [
+       "vokzal",
+       "nevara (o‘g‘il)",
+       "formula",
+       "qiziquvchan"
+      ],
+      "a": "qiziquvchan",
+      "why": "[[Любопытный ребёнок спрашивает обо всём.]] — Qiziquvchan bola hamma narsani so‘raydi.",
+      "say": "любопытный"
+     },
+     {
+      "t": "mcq",
+      "q": "«yangiliklar soni (dasturi)» ruschada qaysi?",
+      "opts": [
+       "умный",
+       "тренажёр",
+       "судьба",
+       "выпуск новостей"
+      ],
+      "a": "выпуск новостей",
+      "why": "[[Вечерний выпуск новостей начинается в восемь.]] — Kechki yangiliklar soat sakkizda boshlanadi.",
+      "sayA": "выпуск новостей"
+     },
+     {
+      "t": "mcq",
+      "q": "[[выпуск новостей]] — ma’nosi?",
+      "opts": [
+       "shivirlab",
+       "tug‘ilgan kun egasi",
+       "yangiliklar soni (dasturi)",
+       "hayvonot bog‘i"
+      ],
+      "a": "yangiliklar soni (dasturi)",
+      "why": "[[Вечерний выпуск новостей начинается в восемь.]] — Kechki yangiliklar soat sakkizda boshlanadi.",
+      "say": "выпуск новостей"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ведущий]] — ma’nosi?",
+      "opts": [
+       "boshlovchi",
+       "ro‘yxat",
+       "sherik (ishda)",
+       "esdalik sovg‘a"
+      ],
+      "a": "boshlovchi",
+      "why": "[[Ведущий поздоровался со зрителями.]] — Boshlovchi tomoshabinlar bilan salomlashdi.",
+      "say": "ведущий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[интервью]] — ma’nosi?",
+      "opts": [
+       "zerikarli",
+       "intervyu",
+       "kubok",
+       "kurtka"
+      ],
+      "a": "intervyu",
+      "why": "[[Актёр дал нам короткое интервью.]] — Aktyor bizga qisqa intervyu berdi.",
+      "say": "интервью"
+     },
+     {
+      "t": "mcq",
+      "q": "[[телеканал]] — ma’nosi?",
+      "opts": [
+       "qarg‘a",
+       "shartnoma",
+       "telekanal",
+       "bojxona"
+      ],
+      "a": "telekanal",
+      "why": "[[Этот телеканал показывает фильмы о природе.]] — Bu telekanal tabiat haqida filmlar ko‘rsatadi.",
+      "say": "телеканал"
+     },
+     {
+      "t": "mcq",
+      "q": "«qiziquvchan» ruschada qaysi?",
+      "opts": [
+       "любопытный",
+       "праздновать",
+       "поздно",
+       "внук"
+      ],
+      "a": "любопытный",
+      "why": "[[Любопытный ребёнок спрашивает обо всём.]] — Qiziquvchan bola hamma narsani so‘raydi.",
+      "sayA": "любопытный"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Первое интервью\nМадине семнадцать лет, и она мечтает стать журналисткой. Месяц назад школьная газета поручила ей взять интервью у известного шахматиста. Мадина очень волновалась. Она написала на листе двадцать вопросов, но по дороге потеряла его.\nШахматист встретил её с улыбкой и спросил, не хочет ли она чаю. Потом он поинтересовался, сколько ей лет и умеет ли она играть в шахматы. Мадина ответила, что знает только, как ходит конь. Он засмеялся и спросил, почему она выбрала эту профессию. Она рассказала ему о бабушке, которая каждый вечер читала ей газеты.\nТак прошёл час. Вдруг девушка поняла, что за всё это время не задала ни одного вопроса! Она честно сказала, что потеряла свой лист. Тогда шахматист спросил, знает ли она, чем хороший журналист похож на шахматиста. Мадина не знала.\n«Оба умеют ждать и слушать, — ответил он. — А теперь спрашивайте». Интервью получилось прекрасным.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Madina savollarini nima qildi?",
+      "opts": [
+       "yo‘lda yo‘qotib qo‘ydi",
+       "shaxmatchiga berdi",
+       "uyda unutdi",
+       "yodlab oldi"
+      ],
+      "a": "yo‘lda yo‘qotib qo‘ydi",
+      "why": "[[по дороге потеряла его]]",
+      "sayA": "по дороге потеряла его"
+     },
+     {
+      "t": "mcq",
+      "q": "Shaxmatchi avval nimani so‘radi?",
+      "opts": [
+       "shaxmatni bilishini",
+       "kasbini",
+       "choy ichish-ichmasligini",
+       "yoshini"
+      ],
+      "a": "choy ichish-ichmasligini",
+      "why": "[[спросил, не хочет ли она чаю]]",
+      "sayA": "спросил, не хочет ли она чаю"
+     },
+     {
+      "t": "mcq",
+      "q": "Madina shaxmatda nimani biladi?",
+      "opts": [
+       "faqat shohni",
+       "hamma yurishlarni",
+       "faqat ot qanday yurishini",
+       "hech narsani"
+      ],
+      "a": "faqat ot qanday yurishini",
+      "why": "[[знает только, как ходит конь]]",
+      "sayA": "знает только, как ходит конь"
+     },
+     {
+      "t": "mcq",
+      "q": "Jurnalist va shaxmatchining o‘xshashligi nimada?",
+      "opts": [
+       "g‘olib bo‘lishida",
+       "tez gapirishida",
+       "kutish va tinglashni bilishida",
+       "ko‘p o‘qishida"
+      ],
+      "a": "kutish va tinglashni bilishida",
+      "why": "[[Оба умеют ждать и слушать]]",
+      "sayA": "Оба умеют ждать и слушать"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Звонок в студию",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Добрый вечер! Вы в эфире. Представьтесь, пожалуйста.\nB: Меня зовут Дмитрий. Скажите, будет ли завтра концерт в парке?\nA: Мы тоже спросили об этом организаторов. Они ответили, что будет.\nB: А вы не знаете, сколько стоят билеты?\nA: Наш корреспондент узнал, что вход бесплатный.\nB: Прекрасно! Ещё один вопрос: можно ли прийти с собакой?\nA: Вы очень любопытный слушатель! Сейчас уточню.\nB: Моя собака тоже спрашивает, можно ли ей петь.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! Вы в эфире. Представьтесь, пожалуйста.",
+       "Меня зовут Дмитрий. Скажите, будет ли завтра концерт в парке?",
+       "Наш корреспондент узнал, что вход бесплатный.",
+       "Моя собака тоже спрашивает, можно ли ей петь."
+      ],
+      "a": "Добрый вечер! Вы в эфире. Представьтесь, пожалуйста.",
+      "why": "[[Добрый вечер! Вы в эфире. Представьтесь, пожалуйста.]]",
+      "say": "Добрый вечер! Вы в эфире. Представьтесь, пожалуйста."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наш корреспондент узнал, что вход бесплатный.",
+       "А вы не знаете, сколько стоят билеты?",
+       "Меня зовут Дмитрий. Скажите, будет ли завтра концерт в парке?",
+       "Добрый вечер! Вы в эфире. Представьтесь, пожалуйста."
+      ],
+      "a": "Меня зовут Дмитрий. Скажите, будет ли завтра концерт в парке?",
+      "why": "[[Меня зовут Дмитрий. Скажите, будет ли завтра концерт в парке?]]",
+      "say": "Меня зовут Дмитрий. Скажите, будет ли завтра концерт в парке?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вы очень любопытный слушатель! Сейчас уточню.",
+       "Наш корреспондент узнал, что вход бесплатный.",
+       "Мы тоже спросили об этом организаторов. Они ответили, что будет.",
+       "Моя собака тоже спрашивает, можно ли ей петь."
+      ],
+      "a": "Мы тоже спросили об этом организаторов. Они ответили, что будет.",
+      "why": "[[Мы тоже спросили об этом организаторов. Они ответили, что будет.]]",
+      "say": "Мы тоже спросили об этом организаторов. Они ответили, что будет."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Прекрасно! Ещё один вопрос: можно ли прийти с собакой?",
+       "Моя собака тоже спрашивает, можно ли ей петь.",
+       "Вы очень любопытный слушатель! Сейчас уточню.",
+       "А вы не знаете, сколько стоят билеты?"
+      ],
+      "a": "А вы не знаете, сколько стоят билеты?",
+      "why": "[[А вы не знаете, сколько стоят билеты?]]",
+      "say": "А вы не знаете, сколько стоят билеты?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы тоже спросили об этом организаторов. Они ответили, что будет.",
+       "Наш корреспондент узнал, что вход бесплатный.",
+       "Вы очень любопытный слушатель! Сейчас уточню.",
+       "Меня зовут Дмитрий. Скажите, будет ли завтра концерт в парке?"
+      ],
+      "a": "Наш корреспондент узнал, что вход бесплатный.",
+      "why": "[[Наш корреспондент узнал, что вход бесплатный.]]",
+      "say": "Наш корреспондент узнал, что вход бесплатный."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Прекрасно! Ещё один вопрос: можно ли прийти с собакой?",
+       "А вы не знаете, сколько стоят билеты?",
+       "Моя собака тоже спрашивает, можно ли ей петь.",
+       "Вы очень любопытный слушатель! Сейчас уточню."
+      ],
+      "a": "Прекрасно! Ещё один вопрос: можно ли прийти с собакой?",
+      "why": "[[Прекрасно! Ещё один вопрос: можно ли прийти с собакой?]]",
+      "say": "Прекрасно! Ещё один вопрос: можно ли прийти с собакой?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наш корреспондент узнал, что вход бесплатный.",
+       "Вы очень любопытный слушатель! Сейчас уточню.",
+       "Моя собака тоже спрашивает, можно ли ей петь.",
+       "Меня зовут Дмитрий. Скажите, будет ли завтра концерт в парке?"
+      ],
+      "a": "Вы очень любопытный слушатель! Сейчас уточню.",
+      "why": "[[Вы очень любопытный слушатель! Сейчас уточню.]]",
+      "say": "Вы очень любопытный слушатель! Сейчас уточню."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! Вы в эфире. Представьтесь, пожалуйста.",
+       "А вы не знаете, сколько стоят билеты?",
+       "Наш корреспондент узнал, что вход бесплатный.",
+       "Моя собака тоже спрашивает, можно ли ей петь."
+      ],
+      "a": "Моя собака тоже спрашивает, можно ли ей петь.",
+      "why": "[[Моя собака тоже спрашивает, можно ли ей петь.]]",
+      "say": "Моя собака тоже спрашивает, можно ли ей петь."
+     },
+     {
+      "t": "mcq",
+      "q": "Ertaga konsert bo‘ladimi?",
+      "opts": [
+       "ha, bo‘ladi",
+       "hali noma’lum",
+       "yo‘q",
+       "u bugun bo‘ldi"
+      ],
+      "a": "ha, bo‘ladi",
+      "why": "[[Они ответили, что будет.]]",
+      "say": "Меня зовут Дмитрий. Скажите, будет ли завтра концерт в парке? Мы тоже спросили об этом организаторов. Они ответили, что будет."
+     },
+     {
+      "t": "mcq",
+      "q": "Kirish qancha?",
+      "opts": [
+       "noma’lum",
+       "bepul",
+       "qimmat",
+       "yuz so‘m"
+      ],
+      "a": "bepul",
+      "why": "[[вход бесплатный]]",
+      "say": "Наш корреспондент узнал, что вход бесплатный."
+     },
+     {
+      "t": "mcq",
+      "q": "Dmitriy yana nimani so‘radi?",
+      "opts": [
+       "kim kuylashini",
+       "park qayerdaligini",
+       "it bilan kelish mumkinligini",
+       "konsert qachon tugashini"
+      ],
+      "a": "it bilan kelish mumkinligini",
+      "why": "[[можно ли прийти с собакой?]]",
+      "say": "Прекрасно! Ещё один вопрос: можно ли прийти с собакой?"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Suhbat yoki intervyuni aytib bering: sizdan nima so‘rashdi (kamida 3 ta «ли» va 3 ta so‘roq so‘zi bilan).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Вчера на улице ко мне подошёл корреспондент. Он спросил, есть ли у меня пять минут. Я ответил, что есть. Сначала он спросил, как меня зовут и где я учусь. Потом он спросил, читаю ли я газеты. Я сказал, что читаю новости в интернете. Он поинтересовался, какие новости мне нравятся и почему. В конце он спросил, смотрю ли я их телеканал. Я честно ответил, что у нас дома нет телевизора.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 206,
+  "title": "U iltimos qildiki…: попросил, чтобы",
+  "focus": "Birovning iltimosi va buyrug‘ini «чтобы» bilan yetkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: U iltimos qildiki…: попросил, чтобы",
+    "min": 12,
+    "explain": "**Buyruq yoki iltimos → чтобы + fe’lning -л shakli:**\n[[Мама сказала: «Купи хлеб».]] → [[Мама сказала, чтобы я купил хлеб.]] — Onam non sotib olishimni aytdi\n[[Анна попросила: «Подождите меня».]] → [[Анна попросила, чтобы мы её подождали.]] — Anna kutib turishimizni so‘radi\n\n**«чтобы» dan keyin** — har doim **-л, -ла, -ло, -ли**, garchi ish kelajakda bo‘lsa ham. Bu o‘tgan zamon emas!\nEga ayol bo‘lsa -ла: [[чтобы Лола позвонила]]; ko‘plik -ли: [[чтобы дети пришли]].\n\n**Ikkinchi usul: попросить + infinitiv:**\n[[Он попросил меня подождать.]] (кого?) — Kutib turishimni so‘radi\n[[Он сказал мне подождать.]] (кому?)\n[[Он посоветовал мне прочитать статью.]] (кому?)\nInfinitiv faqat buyruqni bajaruvchi aytilganda qulay: попросить **кого**, посоветовать / велеть / разрешить **кому**.\n\n**Inkor:** [[Врач сказал: «Не волнуйтесь».]] → [[Врач сказал, чтобы мы не волновались.]]\nInkor buyruqda odatda nesovershenniy: не опаздывай → [[чтобы я не опаздывал]].\n\n**Vid saqlanadi:** позвони → чтобы я позвонил; звони каждый день → чтобы я звонил каждый день.\n\nO‘zbekchada «kelishimni so‘radi» — ham buyruq, ham fakt shakli bir xil. Ruschada: [[сказал, что я пришёл]] (fakt) — [[сказал, чтобы я пришёл]] (buyruq).\n\n⚠️ Aldamchi: [[просьба]] — iltimos; [[редактор]] — muharrir.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мама сказала: «Купи хлеб, Сардор».]] O‘zlashtirma gap:",
+      "opts": [
+       "Мама сказала, чтобы Сардор купил хлеб.",
+       "Мама сказала, чтобы Сардор купит хлеб.",
+       "Мама сказала, что Сардор купил хлеб.",
+       "Мама сказала, чтобы Сардор купи хлеб."
+      ],
+      "a": "Мама сказала, чтобы Сардор купил хлеб.",
+      "why": "Buyruq — чтобы + -л: [[Мама сказала, чтобы Сардор купил хлеб.]]",
+      "say": "Мама сказала: «Купи хлеб, Сардор»."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Редактор попросил, чтобы Анна ___ статью.]] (tuzatishini)",
+      "opts": [
+       "исправить",
+       "исправила",
+       "исправляет",
+       "исправит"
+      ],
+      "a": "исправила",
+      "why": "чтобы + -ла: [[Редактор попросил, чтобы Анна исправила статью.]]",
+      "sayA": "Редактор попросил, чтобы Анна исправила статью."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он попросил ___ подождать.]] (mendan)",
+      "opts": [
+       "мной",
+       "мне",
+       "меня",
+       "я"
+      ],
+      "a": "меня",
+      "why": "попросить (кого?): [[Он попросил меня подождать.]]",
+      "sayA": "Он попросил меня подождать."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Врач посоветовал ___ больше гулять.]] (menga)",
+      "opts": [
+       "мной",
+       "мне",
+       "я",
+       "меня"
+      ],
+      "a": "мне",
+      "why": "посоветовать (кому?): [[Врач посоветовал мне больше гулять.]]",
+      "sayA": "Врач посоветовал мне больше гулять."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он сказал, чтобы я пришёл.]] — ma’nosi?",
+      "opts": [
+       "U kelishimni aytdi (kel, dedi).",
+       "U kelish-kelmasligimni so‘radi.",
+       "U kelganini aytdi.",
+       "U kelganimni aytdi."
+      ],
+      "a": "U kelishimni aytdi (kel, dedi).",
+      "why": "«чтобы» — buyruq, iltimos.",
+      "say": "Он сказал, чтобы я пришёл."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Учитель сказал: «Дети, не опаздывайте».]] O‘zlashtirma gap:",
+      "opts": [
+       "Учитель сказал, что дети не опаздывали.",
+       "Учитель сказал, чтобы дети не опаздывали.",
+       "Учитель сказал, не опаздывали ли дети.",
+       "Учитель сказал, чтобы дети не опаздывают."
+      ],
+      "a": "Учитель сказал, чтобы дети не опаздывали.",
+      "why": "[[Учитель сказал, чтобы дети не опаздывали.]]",
+      "say": "Учитель сказал: «Дети, не опаздывайте»."
+     },
+     {
+      "t": "gap",
+      "q": "[[Ольга попросила: «Максим, позвони мне».]] → Ольга попросила, чтобы Максим ___ ей.",
+      "a": "позвонил",
+      "why": "чтобы + -л: [[Ольга попросила, чтобы Максим позвонил ей.]]",
+      "say": "Ольга попросила: «Максим, позвони мне»."
+     },
+     {
+      "t": "gap",
+      "q": "[[Директор сказал: «Лола, останься».]] → Директор сказал, чтобы Лола ___.",
+      "a": "осталась",
+      "why": "Ayol — -лась: [[Директор сказал, чтобы Лола осталась.]]",
+      "say": "Директор сказал: «Лола, останься»."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "опечатка",
+      "pos": "",
+      "uz": "imlo xatosi (bosma xato)",
+      "ex": "В заголовке нашли смешную опечатку. — Sarlavhada kulgili bosma xato topishdi",
+      "pic": "🔍"
+     },
+     {
+      "w": "редакция",
+      "pos": "",
+      "uz": "tahririyat",
+      "ex": "Редакция находится на третьем этаже. — Tahririyat uchinchi qavatda joylashgan",
+      "pic": "🏢"
+     },
+     {
+      "w": "редактор",
+      "pos": "",
+      "uz": "muharrir",
+      "ex": "Редактор читает каждую статью. — Muharrir har bir maqolani o‘qiydi",
+      "pic": "🖊️"
+     },
+     {
+      "w": "публиковать",
+      "pos": "",
+      "uz": "nashr etmoq, e’lon qilmoq",
+      "ex": "Газета публикует письма детей. — Gazeta bolalarning xatlarini e’lon qiladi",
+      "pic": "🗞️"
+     },
+     {
+      "w": "правка",
+      "pos": "",
+      "uz": "tuzatish (matnda)",
+      "ex": "Автор согласился с каждой правкой. — Muallif har bir tuzatishga rozi bo‘ldi",
+      "pic": "📝"
+     },
+     {
+      "w": "ошибаться",
+      "pos": "",
+      "uz": "adashmoq, xato qilmoq",
+      "ex": "Даже опытный редактор иногда ошибается. — Hatto tajribali muharrir ham ba’zan adashadi",
+      "pic": "🤦"
+     },
+     {
+      "w": "удалять",
+      "pos": "",
+      "uz": "o‘chirib tashlamoq",
+      "ex": "Он удаляет грубые сообщения. — U qo‘pol xabarlarni o‘chiradi",
+      "pic": "🗑️"
+     },
+     {
+      "w": "исправлять",
+      "pos": "",
+      "uz": "tuzatmoq",
+      "ex": "Редактор исправляет ошибки красной ручкой. — Muharrir xatolarni qizil ruchkada tuzatadi",
+      "pic": "✏️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xonanda (ayol)",
+       "termos",
+       "imlo xatosi (bosma xato)",
+       "parta"
+      ],
+      "a": "imlo xatosi (bosma xato)",
+      "why": "[[опечатка]] — imlo xatosi (bosma xato).",
+      "say": "опечатка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[публиковать]] — ma’nosi?",
+      "opts": [
+       "xonanda (ayol)",
+       "rekord",
+       "nashr etmoq, e’lon qilmoq",
+       "band qilmoq (bron)"
+      ],
+      "a": "nashr etmoq, e’lon qilmoq",
+      "why": "[[Газета публикует письма детей.]] — Gazeta bolalarning xatlarini e’lon qiladi.",
+      "say": "публиковать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "palto",
+       "tortinmoq, uyalmoq",
+       "o‘chirib tashlamoq",
+       "finjon"
+      ],
+      "a": "o‘chirib tashlamoq",
+      "why": "[[удалять]] — o‘chirib tashlamoq.",
+      "say": "удалять"
+     },
+     {
+      "t": "mcq",
+      "q": "«muharrir» ruschada qaysi?",
+      "opts": [
+       "редко",
+       "редактор",
+       "объяснять",
+       "мешать"
+      ],
+      "a": "редактор",
+      "why": "[[Редактор читает каждую статью.]] — Muharrir har bir maqolani o‘qiydi.",
+      "sayA": "редактор"
+     },
+     {
+      "t": "mcq",
+      "q": "«nashr etmoq, e’lon qilmoq» ruschada qaysi?",
+      "opts": [
+       "публиковать",
+       "газета",
+       "ресторан",
+       "старт"
+      ],
+      "a": "публиковать",
+      "why": "[[Газета публикует письма детей.]] — Gazeta bolalarning xatlarini e’lon qiladi.",
+      "sayA": "публиковать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[редакция]] — ma’nosi?",
+      "opts": [
+       "yig‘ishtirish, tozalash",
+       "tahririyat",
+       "odamlar",
+       "maslahat bermoq"
+      ],
+      "a": "tahririyat",
+      "why": "[[Редакция находится на третьем этаже.]] — Tahririyat uchinchi qavatda joylashgan.",
+      "say": "редакция"
+     },
+     {
+      "t": "mcq",
+      "q": "«adashmoq, xato qilmoq» ruschada qaysi?",
+      "opts": [
+       "журнал",
+       "афиша",
+       "разрешать",
+       "ошибаться"
+      ],
+      "a": "ошибаться",
+      "why": "[[Даже опытный редактор иногда ошибается.]] — Hatto tajribali muharrir ham ba’zan adashadi.",
+      "sayA": "ошибаться"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yomg‘ir",
+       "nashr etmoq, e’lon qilmoq",
+       "drel, parma",
+       "sabr"
+      ],
+      "a": "nashr etmoq, e’lon qilmoq",
+      "why": "[[публиковать]] — nashr etmoq, e’lon qilmoq.",
+      "say": "публиковать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[исправлять]] — ma’nosi?",
+      "opts": [
+       "uzun",
+       "avtograf, dastxat",
+       "tuzatmoq",
+       "sinov muddati"
+      ],
+      "a": "tuzatmoq",
+      "why": "[[Редактор исправляет ошибки красной ручкой.]] — Muharrir xatolarni qizil ruchkada tuzatadi.",
+      "say": "исправлять"
+     },
+     {
+      "t": "mcq",
+      "q": "«tahririyat» ruschada qaysi?",
+      "opts": [
+       "идти",
+       "редакция",
+       "встреча",
+       "оплата"
+      ],
+      "a": "редакция",
+      "why": "[[Редакция находится на третьем этаже.]] — Tahririyat uchinchi qavatda joylashgan.",
+      "sayA": "редакция"
+     },
+     {
+      "t": "mcq",
+      "q": "«tuzatmoq» ruschada qaysi?",
+      "opts": [
+       "вы",
+       "исправлять",
+       "трактор",
+       "шапочка"
+      ],
+      "a": "исправлять",
+      "why": "[[Редактор исправляет ошибки красной ручкой.]] — Muharrir xatolarni qizil ruchkada tuzatadi.",
+      "sayA": "исправлять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[редактор]] — ma’nosi?",
+      "opts": [
+       "repetitsiya",
+       "kvartira, xonadon",
+       "muharrir",
+       "banknot, qog‘oz pul"
+      ],
+      "a": "muharrir",
+      "why": "[[Редактор читает каждую статью.]] — Muharrir har bir maqolani o‘qiydi.",
+      "say": "редактор"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "budilnik",
+       "adashmoq, xato qilmoq",
+       "komediya",
+       "afsuski"
+      ],
+      "a": "adashmoq, xato qilmoq",
+      "why": "[[ошибаться]] — adashmoq, xato qilmoq.",
+      "say": "ошибаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«imlo xatosi (bosma xato)» ruschada qaysi?",
+      "opts": [
+       "опечатка",
+       "рекомендация",
+       "рассказ",
+       "постепенно"
+      ],
+      "a": "опечатка",
+      "why": "[[В заголовке нашли смешную опечатку.]] — Sarlavhada kulgili bosma xato topishdi.",
+      "sayA": "опечатка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ошибаться]] — ma’nosi?",
+      "opts": [
+       "adashmoq, xato qilmoq",
+       "ustun, simyog‘och",
+       "nihoyat",
+       "kutib olmoq, uchratmoq"
+      ],
+      "a": "adashmoq, xato qilmoq",
+      "why": "[[Даже опытный редактор иногда ошибается.]] — Hatto tajribali muharrir ham ba’zan adashadi.",
+      "say": "ошибаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘chirib tashlamoq» ruschada qaysi?",
+      "opts": [
+       "гордиться",
+       "мыть",
+       "удалять",
+       "скала"
+      ],
+      "a": "удалять",
+      "why": "[[Он удаляет грубые сообщения.]] — U qo‘pol xabarlarni o‘chiradi.",
+      "sayA": "удалять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[правка]] — ma’nosi?",
+      "opts": [
+       "tuzatish (matnda)",
+       "oxir, yakun",
+       "finjon",
+       "uyqu, tush"
+      ],
+      "a": "tuzatish (matnda)",
+      "why": "[[Автор согласился с каждой правкой.]] — Muallif har bir tuzatishga rozi bo‘ldi.",
+      "say": "правка"
+     },
+     {
+      "t": "mcq",
+      "q": "«tuzatish (matnda)» ruschada qaysi?",
+      "opts": [
+       "правка",
+       "университет",
+       "долг",
+       "куртка"
+      ],
+      "a": "правка",
+      "why": "[[Автор согласился с каждой правкой.]] — Muallif har bir tuzatishga rozi bo‘ldi.",
+      "sayA": "правка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[удалять]] — ma’nosi?",
+      "opts": [
+       "o‘chirib tashlamoq",
+       "obunachi",
+       "tutun",
+       "katok (konki maydoni)"
+      ],
+      "a": "o‘chirib tashlamoq",
+      "why": "[[Он удаляет грубые сообщения.]] — U qo‘pol xabarlarni o‘chiradi.",
+      "say": "удалять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[опечатка]] — ma’nosi?",
+      "opts": [
+       "iltimos; arzimaydi",
+       "yo‘nalish, marshrut",
+       "orzu qilmoq",
+       "imlo xatosi (bosma xato)"
+      ],
+      "a": "imlo xatosi (bosma xato)",
+      "why": "[[В заголовке нашли смешную опечатку.]] — Sarlavhada kulgili bosma xato topishdi.",
+      "say": "опечатка"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Одна буква\nНаташа недавно начала работать в редакции городской газеты. В первый день редактор попросил её, чтобы она написала короткую статью о новом кафе. Он сказал, чтобы она обязательно проверила все цифры, и посоветовал ей не спешить.\nНо Наташа спешила. Она написала, что в кафе работает «лучший повар города», у которого много наград. Только в слове «повар» она ошиблась и вместо «п» поставила «т». Получилось: «В кафе работает лучший товар города».\nУтром позвонил хозяин кафе. Наташа думала, что он попросит, чтобы статью удалили. Но он смеялся! Он рассказал, что с утра у дверей стоит очередь: люди хотят увидеть «лучший товар». Хозяин попросил, чтобы газета ничего не исправляла, и пригласил всю редакцию на обед.\nРедактор тоже улыбнулся. Но потом он попросил Наташу остаться и сказал, чтобы в следующий раз она читала свой текст три раза: глазами, вслух и утром.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Muharrir Natashaga nima deb maslahat berdi?",
+      "opts": [
+       "uyga ketishni",
+       "kafeda ishlashni",
+       "shoshilmaslikni",
+       "tez yozishni"
+      ],
+      "a": "shoshilmaslikni",
+      "why": "[[посоветовал ей не спешить]]",
+      "sayA": "посоветовал ей не спешить"
+     },
+     {
+      "t": "mcq",
+      "q": "Natasha qaysi so‘zda xato qildi?",
+      "opts": [
+       "награда",
+       "повар",
+       "город",
+       "кафе"
+      ],
+      "a": "повар",
+      "why": "[[Только в слове «повар» она ошиблась]]",
+      "sayA": "Только в слове «повар» она ошиблась"
+     },
+     {
+      "t": "mcq",
+      "q": "Kafe egasi nima iltimos qildi?",
+      "opts": [
+       "hech narsani tuzatmaslikni",
+       "yangi maqola yozishni",
+       "maqolani o‘chirishni",
+       "pul to‘lashni"
+      ],
+      "a": "hech narsani tuzatmaslikni",
+      "why": "[[попросил, чтобы газета ничего не исправляла]]",
+      "sayA": "попросил, чтобы газета ничего не исправляла"
+     },
+     {
+      "t": "mcq",
+      "q": "Keyingi safar Natasha matnni necha marta o‘qishi kerak?",
+      "opts": [
+       "ikki marta",
+       "uch marta",
+       "besh marta",
+       "bir marta"
+      ],
+      "a": "uch marta",
+      "why": "[[чтобы в следующий раз она читала свой текст три раза]]",
+      "sayA": "чтобы в следующий раз она читала свой текст три раза"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "В редакции",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Максим, звонил главный редактор.\nB: Что он сказал?\nA: Он попросил, чтобы ты закончил статью до обеда.\nB: До обеда? Но я ещё не взял интервью!\nA: Ещё он сказал, чтобы фотографий было не меньше трёх.\nB: Хорошо. Попроси Тимура, чтобы он поехал со мной.\nA: Тимур просил, чтобы сегодня его не беспокоили.\nB: Тогда скажи ему, что я куплю ему обед. Он сразу согласится!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он попросил, чтобы ты закончил статью до обеда.",
+       "Ещё он сказал, чтобы фотографий было не меньше трёх.",
+       "Максим, звонил главный редактор.",
+       "Тимур просил, чтобы сегодня его не беспокоили."
+      ],
+      "a": "Максим, звонил главный редактор.",
+      "why": "[[Максим, звонил главный редактор.]]",
+      "say": "Максим, звонил главный редактор."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо. Попроси Тимура, чтобы он поехал со мной.",
+       "Тогда скажи ему, что я куплю ему обед. Он сразу согласится!",
+       "Максим, звонил главный редактор.",
+       "Что он сказал?"
+      ],
+      "a": "Что он сказал?",
+      "why": "[[Что он сказал?]]",
+      "say": "Что он сказал?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ещё он сказал, чтобы фотографий было не меньше трёх.",
+       "До обеда? Но я ещё не взял интервью!",
+       "Он попросил, чтобы ты закончил статью до обеда.",
+       "Тогда скажи ему, что я куплю ему обед. Он сразу согласится!"
+      ],
+      "a": "Он попросил, чтобы ты закончил статью до обеда.",
+      "why": "[[Он попросил, чтобы ты закончил статью до обеда.]]",
+      "say": "Он попросил, чтобы ты закончил статью до обеда."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо. Попроси Тимура, чтобы он поехал со мной.",
+       "До обеда? Но я ещё не взял интервью!",
+       "Тимур просил, чтобы сегодня его не беспокоили.",
+       "Он попросил, чтобы ты закончил статью до обеда."
+      ],
+      "a": "До обеда? Но я ещё не взял интервью!",
+      "why": "[[До обеда? Но я ещё не взял интервью!]]",
+      "say": "До обеда? Но я ещё не взял интервью!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Что он сказал?",
+       "Он попросил, чтобы ты закончил статью до обеда.",
+       "Ещё он сказал, чтобы фотографий было не меньше трёх.",
+       "Тогда скажи ему, что я куплю ему обед. Он сразу согласится!"
+      ],
+      "a": "Ещё он сказал, чтобы фотографий было не меньше трёх.",
+      "why": "[[Ещё он сказал, чтобы фотографий было не меньше трёх.]]",
+      "say": "Ещё он сказал, чтобы фотографий было не меньше трёх."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "До обеда? Но я ещё не взял интервью!",
+       "Хорошо. Попроси Тимура, чтобы он поехал со мной.",
+       "Тогда скажи ему, что я куплю ему обед. Он сразу согласится!",
+       "Он попросил, чтобы ты закончил статью до обеда."
+      ],
+      "a": "Хорошо. Попроси Тимура, чтобы он поехал со мной.",
+      "why": "[[Хорошо. Попроси Тимура, чтобы он поехал со мной.]]",
+      "say": "Хорошо. Попроси Тимура, чтобы он поехал со мной."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тимур просил, чтобы сегодня его не беспокоили.",
+       "Ещё он сказал, чтобы фотографий было не меньше трёх.",
+       "Что он сказал?",
+       "Он попросил, чтобы ты закончил статью до обеда."
+      ],
+      "a": "Тимур просил, чтобы сегодня его не беспокоили.",
+      "why": "[[Тимур просил, чтобы сегодня его не беспокоили.]]",
+      "say": "Тимур просил, чтобы сегодня его не беспокоили."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим, звонил главный редактор.",
+       "Он попросил, чтобы ты закончил статью до обеда.",
+       "Тогда скажи ему, что я куплю ему обед. Он сразу согласится!",
+       "Что он сказал?"
+      ],
+      "a": "Тогда скажи ему, что я куплю ему обед. Он сразу согласится!",
+      "why": "[[Тогда скажи ему, что я куплю ему обед. Он сразу согласится!]]",
+      "say": "Тогда скажи ему, что я куплю ему обед. Он сразу согласится!"
+     },
+     {
+      "t": "mcq",
+      "q": "Maqola qachongacha tayyor bo‘lishi kerak?",
+      "opts": [
+       "tushlikkacha",
+       "juma kungacha",
+       "kechgacha",
+       "ertagacha"
+      ],
+      "a": "tushlikkacha",
+      "why": "[[чтобы ты закончил статью до обеда]]",
+      "say": "Он попросил, чтобы ты закончил статью до обеда."
+     },
+     {
+      "t": "mcq",
+      "q": "Nechta surat kerak?",
+      "opts": [
+       "bitta",
+       "ikkita",
+       "kamida uchta",
+       "ko‘pi bilan uchta"
+      ],
+      "a": "kamida uchta",
+      "why": "[[чтобы фотографий было не меньше трёх]]",
+      "say": "Ещё он сказал, чтобы фотографий было не меньше трёх."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim Temurga nima va’da qiladi?",
+      "opts": [
+       "dam olish",
+       "yangi telefon",
+       "pul",
+       "tushlik"
+      ],
+      "a": "tushlik",
+      "why": "[[скажи ему, что я куплю ему обед]]",
+      "say": "Тогда скажи ему, что я куплю ему обед. Он сразу согласится!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bugun sizdan nima iltimos qilishganini yozing (kamida 4 ta «чтобы» va 2 ta infinitivli iltimos).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Сегодня все меня о чём-то просили. Утром мама сказала, чтобы я купил молоко. Сестра попросила, чтобы я помог ей с домашним заданием. В школе учитель посоветовал мне больше читать. Мой друг Иван попросил меня написать комментарий под его видео. Сосед попросил, чтобы я погулял с его собакой. А вечером бабушка сказала, чтобы я наконец отдохнул. Вот это была моя самая любимая просьба!",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 207,
+  "title": "Xabarda vaqt va joy: вчера → накануне",
+  "focus": "O‘zlashtirma gapda olmosh, vaqt va joy so‘zlarini to‘g‘ri almashtirasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Xabarda vaqt va joy: вчера → накануне",
+    "min": 12,
+    "explain": "Gapni **boshqa kuni yoki boshqa joyda** yetkazsangiz, vaqt va joy so‘zlari ham o‘zgaradi (fe’l zamoni esa o‘zgarmaydi!):\n\n[[сегодня]] → [[в тот день]]\n[[вчера]] → [[накануне]] — bir kun oldin\n[[завтра]] → [[на следующий день]] — ertasi kuni\n[[сейчас]] → [[тогда]], [[в тот момент]]\n[[через час]] → [[через час после этого]]\n[[здесь]] → [[там]] · [[сюда]] → [[туда]]\n[[этот]] → [[тот]]\n\nMisol: [[Свидетель сказал: «Я был здесь вчера».]] → [[Свидетель сказал, что он был там накануне.]]\n[[Директор сказал: «Завтра мы откроем музей».]] → [[Директор сказал, что на следующий день они откроют музей.]]\nAgar gapni **o‘sha kuniyoq** aytsangiz, almashtirmaysiz: [[Он сказал, что придёт завтра.]]\n\n**Olmoshlar:** я → он / она · мы → они · мой → его / её · наш → их\nQarashlilik ega bilan bir bo‘lsa — **свой**: [[Он сказал, что продал свою машину.]] (o‘zinikini) · [[Он сказал, что продал его машину.]] (boshqa odamnikini)\n\n**Xabar fe’llari** (hammasi «что» bilan):\n[[заявить]] — bayonot bermoq · [[подтвердить]] — tasdiqlamoq · [[добавить]] — qo‘shimcha qilmoq\n[[объявить]] — e’lon qilmoq · [[утверждать]] — da’vo qilmoq · [[отрицать]] — inkor etmoq\n[[Он отрицает, что был там.]] — U u yerda bo‘lganini inkor etyapti.\n\n⚠️ Aldamchi: [[газетная утка]] — gazetadagi yolg‘on xabar (so‘zma-so‘z «gazeta o‘rdagi»).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Bir yil oldingi gap: [[Он сказал: «Я приехал вчера».]] Bugun yetkazamiz:",
+      "opts": [
+       "Он сказал, что приехал завтра.",
+       "Он сказал, что приехал накануне.",
+       "Он сказал, что приехал на следующий день.",
+       "Он сказал, что приедет накануне."
+      ],
+      "a": "Он сказал, что приехал накануне.",
+      "why": "вчера → накануне: [[Он сказал, что приехал накануне.]]",
+      "say": "Он сказал: «Я приехал вчера»."
+     },
+     {
+      "t": "mcq",
+      "q": "«завтра» o‘zlashtirma gapda (boshqa kuni) nimaga aylanadi?",
+      "opts": [
+       "накануне",
+       "в тот день",
+       "на следующий день",
+       "позавчера"
+      ],
+      "a": "на следующий день",
+      "why": "завтра → [[на следующий день]].",
+      "sayA": "на следующий день"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он сказал, что продал ___ машину.]] (o‘zining mashinasini)",
+      "opts": [
+       "мою",
+       "его",
+       "её",
+       "свою"
+      ],
+      "a": "свою",
+      "why": "Egasining o‘ziniki — свой: [[Он сказал, что продал свою машину.]]",
+      "sayA": "Он сказал, что продал свою машину."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Туристы сказали: «Мы потеряли наш билет».]] O‘zlashtirma gapda «мы» nima bo‘ladi?",
+      "opts": [
+       "он",
+       "мы",
+       "вы",
+       "они"
+      ],
+      "a": "они",
+      "why": "мы → они: [[Туристы сказали, что они потеряли свой билет.]]",
+      "say": "Туристы сказали: «Мы потеряли наш билет»."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он отрицает, что был там.]] — ma’nosi?",
+      "opts": [
+       "U u yerda bo‘lganini tasdiqlaydi.",
+       "U u yerga borishni xohlaydi.",
+       "U u yerda bo‘lganini eslaydi.",
+       "U u yerda bo‘lganini inkor etadi."
+      ],
+      "a": "U u yerda bo‘lganini inkor etadi.",
+      "why": "[[отрицать]] — inkor etmoq.",
+      "say": "Он отрицает, что был там."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Министерство ___, что школа откроется в сентябре.]] (tasdiqladi)",
+      "opts": [
+       "подтвердила",
+       "подтвердили",
+       "подтвердило",
+       "подтвердил"
+      ],
+      "a": "подтвердило",
+      "why": "«министерство» — средний род: [[Министерство подтвердило, что школа откроется в сентябре.]]",
+      "sayA": "Министерство подтвердило, что школа откроется в сентябре."
+     },
+     {
+      "t": "gap",
+      "q": "Bir oy oldin: [[Анна сказала: «Я уеду завтра».]] → Анна сказала, что уедет на ___ день.",
+      "a": "следующий|другой",
+      "why": "[[Анна сказала, что уедет на следующий день.]]",
+      "say": "Анна сказала: «Я уеду завтра»."
+     },
+     {
+      "t": "gap",
+      "q": "Bir oy oldin: [[Иван сказал: «Я был здесь вчера».]] → Иван сказал, что был ___ накануне. (joy so‘zi)",
+      "a": "там",
+      "why": "здесь → там: [[Иван сказал, что был там накануне.]]",
+      "say": "Иван сказал: «Я был здесь вчера»."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "заявлять",
+      "pos": "",
+      "uz": "bayonot bermoq, ma’lum qilmoq",
+      "ex": "Директор заявляет, что завод работает. — Direktor zavod ishlayotganini ma’lum qilmoqda",
+      "pic": "📣"
+     },
+     {
+      "w": "подтверждать",
+      "pos": "",
+      "uz": "tasdiqlamoq",
+      "ex": "Врачи подтверждают эту информацию. — Shifokorlar bu ma’lumotni tasdiqlashyapti",
+      "pic": "☑️"
+     },
+     {
+      "w": "отрицать",
+      "pos": "",
+      "uz": "inkor etmoq",
+      "ex": "Он отрицает свою вину. — U o‘z aybini inkor etyapti",
+      "pic": "🙅"
+     },
+     {
+      "w": "добавлять",
+      "pos": "",
+      "uz": "qo‘shmoq, qo‘shimcha qilmoq",
+      "ex": "Ведущий добавляет, что вход свободный. — Boshlovchi kirish bepulligini qo‘shimcha qilyapti",
+      "pic": "➕"
+     },
+     {
+      "w": "объявлять",
+      "pos": "",
+      "uz": "e’lon qilmoq",
+      "ex": "Сегодня объявляют имя победителя. — Bugun g‘olib nomini e’lon qilishadi",
+      "pic": "📜"
+     },
+     {
+      "w": "утверждать",
+      "pos": "",
+      "uz": "da’vo qilmoq",
+      "ex": "Сосед утверждает, что видел волка. — Qo‘shni bo‘ri ko‘rganini da’vo qilyapti",
+      "pic": "☝️"
+     },
+     {
+      "w": "накануне",
+      "pos": "",
+      "uz": "bir kun oldin, arafada",
+      "ex": "Накануне экзамена он рано лёг спать. — Imtihondan bir kun oldin u erta yotdi",
+      "pic": "🌙"
+     },
+     {
+      "w": "источник",
+      "pos": "",
+      "uz": "manba",
+      "ex": "Журналист не назвал свой источник. — Jurnalist o‘z manbasini aytmadi",
+      "pic": "🔗"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«qo‘shmoq, qo‘shimcha qilmoq» ruschada qaysi?",
+      "opts": [
+       "добавлять",
+       "капуста",
+       "сосед",
+       "атом"
+      ],
+      "a": "добавлять",
+      "why": "[[Ведущий добавляет, что вход свободный.]] — Boshlovchi kirish bepulligini qo‘shimcha qilyapti.",
+      "sayA": "добавлять"
+     },
+     {
+      "t": "mcq",
+      "q": "«inkor etmoq» ruschada qaysi?",
+      "opts": [
+       "филармония",
+       "знать",
+       "пульс",
+       "отрицать"
+      ],
+      "a": "отрицать",
+      "why": "[[Он отрицает свою вину.]] — U o‘z aybini inkor etyapti.",
+      "sayA": "отрицать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[добавлять]] — ma’nosi?",
+      "opts": [
+       "qo‘shmoq, qo‘shimcha qilmoq",
+       "o‘rkach",
+       "tarjimai hol",
+       "ishora, aytib berish"
+      ],
+      "a": "qo‘shmoq, qo‘shimcha qilmoq",
+      "why": "[[Ведущий добавляет, что вход свободный.]] — Boshlovchi kirish bepulligini qo‘shimcha qilyapti.",
+      "say": "добавлять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[утверждать]] — ma’nosi?",
+      "opts": [
+       "posyolka, kichik aholi joyi",
+       "ko‘rik",
+       "da’vo qilmoq",
+       "rasm chizish"
+      ],
+      "a": "da’vo qilmoq",
+      "why": "[[Сосед утверждает, что видел волка.]] — Qo‘shni bo‘ri ko‘rganini da’vo qilyapti.",
+      "say": "утверждать"
+     },
+     {
+      "t": "mcq",
+      "q": "«da’vo qilmoq» ruschada qaysi?",
+      "opts": [
+       "вежливо",
+       "загадка",
+       "рано",
+       "утверждать"
+      ],
+      "a": "утверждать",
+      "why": "[[Сосед утверждает, что видел волка.]] — Qo‘shni bo‘ri ko‘rganini da’vo qilyapti.",
+      "sayA": "утверждать"
+     },
+     {
+      "t": "mcq",
+      "q": "«bayonot bermoq, ma’lum qilmoq» ruschada qaysi?",
+      "opts": [
+       "мальчик",
+       "заявлять",
+       "прохладный",
+       "рекомендация"
+      ],
+      "a": "заявлять",
+      "why": "[[Директор заявляет, что завод работает.]] — Direktor zavod ishlayotganini ma’lum qilmoqda.",
+      "sayA": "заявлять"
+     },
+     {
+      "t": "mcq",
+      "q": "«bir kun oldin, arafada» ruschada qaysi?",
+      "opts": [
+       "остров",
+       "район",
+       "расписание",
+       "накануне"
+      ],
+      "a": "накануне",
+      "why": "[[Накануне экзамена он рано лёг спать.]] — Imtihondan bir kun oldin u erta yotdi.",
+      "sayA": "накануне"
+     },
+     {
+      "t": "mcq",
+      "q": "«e’lon qilmoq» ruschada qaysi?",
+      "opts": [
+       "замечание",
+       "подготовка",
+       "падать",
+       "объявлять"
+      ],
+      "a": "объявлять",
+      "why": "[[Сегодня объявляют имя победителя.]] — Bugun g‘olib nomini e’lon qilishadi.",
+      "sayA": "объявлять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[заявлять]] — ma’nosi?",
+      "opts": [
+       "bayonot bermoq, ma’lum qilmoq",
+       "mehmon qilmoq",
+       "payvandchi",
+       "nonushta qilmoq"
+      ],
+      "a": "bayonot bermoq, ma’lum qilmoq",
+      "why": "[[Директор заявляет, что завод работает.]] — Direktor zavod ishlayotganini ma’lum qilmoqda.",
+      "say": "заявлять"
+     },
+     {
+      "t": "mcq",
+      "q": "«manba» ruschada qaysi?",
+      "opts": [
+       "встречать",
+       "источник",
+       "компьютер",
+       "племянник"
+      ],
+      "a": "источник",
+      "why": "[[Журналист не назвал свой источник.]] — Jurnalist o‘z manbasini aytmadi.",
+      "sayA": "источник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отрицать]] — ma’nosi?",
+      "opts": [
+       "inkor etmoq",
+       "navbatchi",
+       "ko‘tarib bormoq",
+       "burchak"
+      ],
+      "a": "inkor etmoq",
+      "why": "[[Он отрицает свою вину.]] — U o‘z aybini inkor etyapti.",
+      "say": "отрицать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[источник]] — ma’nosi?",
+      "opts": [
+       "bu yerda",
+       "manba",
+       "g‘avvos",
+       "qo‘l"
+      ],
+      "a": "manba",
+      "why": "[[Журналист не назвал свой источник.]] — Jurnalist o‘z manbasini aytmadi.",
+      "say": "источник"
+     },
+     {
+      "t": "mcq",
+      "q": "«tasdiqlamoq» ruschada qaysi?",
+      "opts": [
+       "выставка",
+       "подтверждать",
+       "аллея",
+       "завтрак"
+      ],
+      "a": "подтверждать",
+      "why": "[[Врачи подтверждают эту информацию.]] — Shifokorlar bu ma’lumotni tasdiqlashyapti.",
+      "sayA": "подтверждать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "do‘stlar",
+       "manba",
+       "shift",
+       "nomzod"
+      ],
+      "a": "manba",
+      "why": "[[источник]] — manba.",
+      "say": "источник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "belgi",
+       "bir kun oldin, arafada",
+       "oq",
+       "o‘n ikki"
+      ],
+      "a": "bir kun oldin, arafada",
+      "why": "[[накануне]] — bir kun oldin, arafada.",
+      "say": "накануне"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "olmoq",
+       "aeroport",
+       "qo‘shmoq, qo‘shimcha qilmoq",
+       "tabletka"
+      ],
+      "a": "qo‘shmoq, qo‘shimcha qilmoq",
+      "why": "[[добавлять]] — qo‘shmoq, qo‘shimcha qilmoq.",
+      "say": "добавлять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[объявлять]] — ma’nosi?",
+      "opts": [
+       "yoqmoq",
+       "besh yuz",
+       "e’lon qilmoq",
+       "qo‘shni (ayol)"
+      ],
+      "a": "e’lon qilmoq",
+      "why": "[[Сегодня объявляют имя победителя.]] — Bugun g‘olib nomini e’lon qilishadi.",
+      "say": "объявлять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[накануне]] — ma’nosi?",
+      "opts": [
+       "qishloq",
+       "bir kun oldin, arafada",
+       "qidirmoq, izlamoq",
+       "kanal"
+      ],
+      "a": "bir kun oldin, arafada",
+      "why": "[[Накануне экзамена он рано лёг спать.]] — Imtihondan bir kun oldin u erta yotdi.",
+      "say": "накануне"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "termometr",
+       "kir yuvmoq",
+       "qaramoq, tomosha qilmoq",
+       "bayonot bermoq, ma’lum qilmoq"
+      ],
+      "a": "bayonot bermoq, ma’lum qilmoq",
+      "why": "[[заявлять]] — bayonot bermoq, ma’lum qilmoq.",
+      "say": "заявлять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подтверждать]] — ma’nosi?",
+      "opts": [
+       "o‘ng tomonda",
+       "obunachi",
+       "qit’a, materik",
+       "tasdiqlamoq"
+      ],
+      "a": "tasdiqlamoq",
+      "why": "[[Врачи подтверждают эту информацию.]] — Shifokorlar bu ma’lumotni tasdiqlashyapti.",
+      "say": "подтверждать"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Чья это утка?\nПрошлой весной местная газета сообщила, что в городском пруду живёт огромная неизвестная птица. Рыбак Иван Петрович утверждал, что видел её накануне вечером. Он заявил, что птица была больше человека и смотрела на него красными глазами.\nНа следующий день у пруда собрались сотни людей. Учёный, которого пригласили из университета, сказал, что таких птиц не бывает. Рыбак ответил, что не собирается спорить и что каждый может прийти туда вечером и увидеть всё своими глазами.\nВечером туман закрыл воду. И вдруг все увидели её: большую, белую, с красными глазами! Люди закричали. Но тут на берег вышел студент Дмитрий. Он объяснил, что это его лодка. Он сделал её в форме утки для конкурса, а красные глаза — это лампочки. Дмитрий добавил, что каждый вечер проверял там мотор.\nЧерез неделю газета вышла с честным заголовком: «Это действительно была утка».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Baliqchi nimani da’vo qildi?",
+      "opts": [
+       "ulkan qushni ko‘rganini",
+       "qayiq ko‘rganini",
+       "o‘rdak yeganini",
+       "baliq tutganini"
+      ],
+      "a": "ulkan qushni ko‘rganini",
+      "why": "[[Рыбак Иван Петрович утверждал, что видел её накануне вечером.]]",
+      "sayA": "Рыбак Иван Петрович утверждал, что видел её накануне вечером."
+     },
+     {
+      "t": "mcq",
+      "q": "Olim nima dedi?",
+      "opts": [
+       "kechqurun kelishini",
+       "qushni ko‘rganini",
+       "qush kasalligini",
+       "bunday qushlar bo‘lmasligini"
+      ],
+      "a": "bunday qushlar bo‘lmasligini",
+      "why": "[[сказал, что таких птиц не бывает]]",
+      "sayA": "сказал, что таких птиц не бывает"
+     },
+     {
+      "t": "mcq",
+      "q": "Qush aslida nima ekan?",
+      "opts": [
+       "o‘rdak shaklidagi qayiq",
+       "oq it",
+       "tuman",
+       "haqiqiy o‘rdak"
+      ],
+      "a": "o‘rdak shaklidagi qayiq",
+      "why": "[[Он объяснил, что это его лодка.]]",
+      "sayA": "Он объяснил, что это его лодка."
+     },
+     {
+      "t": "mcq",
+      "q": "Qizil ko‘zlar nima edi?",
+      "opts": [
+       "toshlar",
+       "bo‘yoq",
+       "chiroqchalar",
+       "olovlar"
+      ],
+      "a": "chiroqchalar",
+      "why": "[[красные глаза — это лампочки]]",
+      "sayA": "красные глаза — это лампочки"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Что сказал тренер?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Иван, ты был на пресс-конференции месяц назад?\nB: Да. Тренер объявил, что уходит из команды.\nA: А причину он назвал?\nB: Он сказал, что накануне говорил с врачом и что ему нужен отдых.\nA: А вратарь подтвердил эту новость?\nB: Вратарь сказал, что узнал об этом только в тот день.\nA: И что было на следующий день?\nB: На следующий день тренер заявил, что передумал!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Иван, ты был на пресс-конференции месяц назад?",
+       "А причину он назвал?",
+       "А вратарь подтвердил эту новость?",
+       "На следующий день тренер заявил, что передумал!"
+      ],
+      "a": "Иван, ты был на пресс-конференции месяц назад?",
+      "why": "[[Иван, ты был на пресс-конференции месяц назад?]]",
+      "say": "Иван, ты был на пресс-конференции месяц назад?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А причину он назвал?",
+       "А вратарь подтвердил эту новость?",
+       "Иван, ты был на пресс-конференции месяц назад?",
+       "Да. Тренер объявил, что уходит из команды."
+      ],
+      "a": "Да. Тренер объявил, что уходит из команды.",
+      "why": "[[Да. Тренер объявил, что уходит из команды.]]",
+      "say": "Да. Тренер объявил, что уходит из команды."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да. Тренер объявил, что уходит из команды.",
+       "Иван, ты был на пресс-конференции месяц назад?",
+       "А причину он назвал?",
+       "А вратарь подтвердил эту новость?"
+      ],
+      "a": "А причину он назвал?",
+      "why": "[[А причину он назвал?]]",
+      "say": "А причину он назвал?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он сказал, что накануне говорил с врачом и что ему нужен отдых.",
+       "Вратарь сказал, что узнал об этом только в тот день.",
+       "И что было на следующий день?",
+       "Да. Тренер объявил, что уходит из команды."
+      ],
+      "a": "Он сказал, что накануне говорил с врачом и что ему нужен отдых.",
+      "why": "[[Он сказал, что накануне говорил с врачом и что ему нужен отдых.]]",
+      "say": "Он сказал, что накануне говорил с врачом и что ему нужен отдых."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он сказал, что накануне говорил с врачом и что ему нужен отдых.",
+       "Вратарь сказал, что узнал об этом только в тот день.",
+       "Иван, ты был на пресс-конференции месяц назад?",
+       "А вратарь подтвердил эту новость?"
+      ],
+      "a": "А вратарь подтвердил эту новость?",
+      "why": "[[А вратарь подтвердил эту новость?]]",
+      "say": "А вратарь подтвердил эту новость?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "На следующий день тренер заявил, что передумал!",
+       "Вратарь сказал, что узнал об этом только в тот день.",
+       "И что было на следующий день?",
+       "Иван, ты был на пресс-конференции месяц назад?"
+      ],
+      "a": "Вратарь сказал, что узнал об этом только в тот день.",
+      "why": "[[Вратарь сказал, что узнал об этом только в тот день.]]",
+      "say": "Вратарь сказал, что узнал об этом только в тот день."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да. Тренер объявил, что уходит из команды.",
+       "Иван, ты был на пресс-конференции месяц назад?",
+       "И что было на следующий день?",
+       "Он сказал, что накануне говорил с врачом и что ему нужен отдых."
+      ],
+      "a": "И что было на следующий день?",
+      "why": "[[И что было на следующий день?]]",
+      "say": "И что было на следующий день?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И что было на следующий день?",
+       "На следующий день тренер заявил, что передумал!",
+       "Он сказал, что накануне говорил с врачом и что ему нужен отдых.",
+       "А причину он назвал?"
+      ],
+      "a": "На следующий день тренер заявил, что передумал!",
+      "why": "[[На следующий день тренер заявил, что передумал!]]",
+      "say": "На следующий день тренер заявил, что передумал!"
+     },
+     {
+      "t": "mcq",
+      "q": "Murabbiy nimani e’lon qildi?",
+      "opts": [
+       "jamoadan ketishini",
+       "yangi o‘yinchini",
+       "kasalligini",
+       "g‘alabani"
+      ],
+      "a": "jamoadan ketishini",
+      "why": "[[Тренер объявил, что уходит из команды.]]",
+      "say": "Да. Тренер объявил, что уходит из команды."
+     },
+     {
+      "t": "mcq",
+      "q": "U bir kun oldin kim bilan gaplashgan?",
+      "opts": [
+       "jurnalist bilan",
+       "darvozabon bilan",
+       "direktor bilan",
+       "shifokor bilan"
+      ],
+      "a": "shifokor bilan",
+      "why": "[[накануне говорил с врачом]]",
+      "say": "Он сказал, что накануне говорил с врачом и что ему нужен отдых."
+     },
+     {
+      "t": "mcq",
+      "q": "Ertasi kuni nima bo‘ldi?",
+      "opts": [
+       "jamoa yutdi",
+       "darvozabon ketdi",
+       "murabbiy fikridan qaytdi",
+       "murabbiy ketdi"
+      ],
+      "a": "murabbiy fikridan qaytdi",
+      "why": "[[тренер заявил, что передумал]]",
+      "say": "И что было на следующий день? На следующий день тренер заявил, что передумал!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bir oy oldin bo‘lgan suhbatni yetkazing: накануне, на следующий день, там, в тот день, подтвердил, добавил so‘zlaridan kamida 4 tasini ishlating.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Месяц назад директор нашей школы собрал учеников. Он объявил, что в тот день начинается конкурс рисунков. Он сказал, что накануне говорил с художником, который будет выбирать победителя. Учительница подтвердила, что краски и бумага уже есть. Она добавила, что рисовать можно в парке и что там есть большие столы. Лола сразу заявила, что нарисует море. На следующий день мы все пришли туда с красками.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 208,
+  "title": "Что mi, чтобы mi, ли mi?",
+  "focus": "Darak, iltimos va savolni yetkazishda to‘g‘ri bog‘lovchini tanlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Что mi, чтобы mi, ли mi?",
+    "min": 12,
+    "explain": "**Jadval:**\nDarak gap (fakt) → **что**: [[Он сказал, что пожар потушили.]] — yong‘in o‘chirilganini aytdi\nBuyruq, iltimos, istak → **чтобы** + -л: [[Он сказал, чтобы все вышли.]] — hamma chiqishini aytdi\nHa/yo‘q savoli → **ли**: [[Он спросил, все ли вышли.]] — hamma chiqqan-chiqmaganini so‘radi\nSo‘roq so‘zli savol → **o‘sha so‘z**: [[Он спросил, где люди.]] — odamlar qayerdaligini so‘radi\n\n**Bir xil fe’l, ikki ma’no** (сказать, написать, передать, напомнить, предупредить):\n[[Мама написала, что брат приехал.]] — akam kelganini yozdi\n[[Мама написала, чтобы брат приехал.]] — akam kelsin, deb yozdi\n\n**Faqat «чтобы» bilan:** просить, требовать, хотеть, приказать: [[Я хочу, чтобы ты пришёл.]] «Хочу, что» — xato!\n**Faqat «что» bilan:** знать, думать, понимать, видеть, уверен: [[Я знаю, что ты придёшь.]]\n**«ли» bilan:** спросить, не знать, узнать, интересно: [[Интересно, приедет ли он.]]\n\n**«что» bog‘lovchi va «что» so‘roq so‘zi:**\n[[Он сказал, что купил хлеб.]] — non olganini aytdi (bog‘lovchi)\n[[Он спросил, что я купил.]] — nima olganimni so‘radi (so‘roq so‘zi)\n\n**чтобы (birga) va что бы (alohida):** bugun faqat «чтобы» — bitta so‘z.\n\n⚠️ Aldamchi: [[авария]] — avtohalokat yoki texnik buzilish (elektr, suv ham): [[авария на дороге]], [[авария в доме]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я хочу, ___ ты позвонил в редакцию.]]",
+      "opts": [
+       "что",
+       "если",
+       "где",
+       "чтобы"
+      ],
+      "a": "чтобы",
+      "why": "хотеть — чтобы + -л: [[Я хочу, чтобы ты позвонил в редакцию.]]",
+      "sayA": "Я хочу, чтобы ты позвонил в редакцию."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Спасатель сообщил, ___ все люди в безопасности.]]",
+      "opts": [
+       "ли",
+       "что",
+       "если",
+       "чтобы"
+      ],
+      "a": "что",
+      "why": "Fakt — что: [[Спасатель сообщил, что все люди в безопасности.]]",
+      "sayA": "Спасатель сообщил, что все люди в безопасности."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Свидетеля спросили, видел ___ он пожар.]]",
+      "opts": [
+       "если",
+       "ли",
+       "чтобы",
+       "что"
+      ],
+      "a": "ли",
+      "why": "Ha/yo‘q savoli: [[Свидетеля спросили, видел ли он пожар.]]",
+      "sayA": "Свидетеля спросили, видел ли он пожар."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Пожарный требовал, ___ все вышли на улицу.]]",
+      "opts": [
+       "что",
+       "когда",
+       "если",
+       "чтобы"
+      ],
+      "a": "чтобы",
+      "why": "требовать — чтобы: [[Пожарный требовал, чтобы все вышли на улицу.]]",
+      "sayA": "Пожарный требовал, чтобы все вышли на улицу."
+     },
+     {
+      "t": "mcq",
+      "q": "«Akam kelsin, deb yozdi (onam)»:",
+      "opts": [
+       "Мама написала, чтобы брат приехал.",
+       "Мама написала, приехал ли брат.",
+       "Мама написала, что брат приехал.",
+       "Мама написала, когда приехал брат."
+      ],
+      "a": "Мама написала, чтобы брат приехал.",
+      "why": "Istak — чтобы: [[Мама написала, чтобы брат приехал.]]",
+      "sayA": "Мама написала, чтобы брат приехал."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Интересно, приедет ли он.]] — ma’nosi?",
+      "opts": [
+       "Qiziq, u kelsin.",
+       "Qiziq, u keladimi?",
+       "U kelishi qiziq bo‘ladi.",
+       "Qiziq, u qachon keladi?"
+      ],
+      "a": "Qiziq, u keladimi?",
+      "why": "«ли» — «-mi».",
+      "say": "Интересно, приедет ли он."
+     },
+     {
+      "t": "gap",
+      "q": "[[Он спросил, ___ случилось.]] (nima)",
+      "a": "что",
+      "why": "So‘roq so‘zi: [[Он спросил, что случилось.]]",
+      "sayA": "Он спросил, что случилось."
+     },
+     {
+      "t": "gap",
+      "q": "[[Врач попросил, ___ ему не мешали.]] (bog‘lovchi)",
+      "a": "чтобы",
+      "why": "Iltimos: [[Врач попросил, чтобы ему не мешали.]]",
+      "sayA": "Врач попросил, чтобы ему не мешали."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "происшествие",
+      "pos": "",
+      "uz": "hodisa (kutilmagan)",
+      "ex": "Ночью произошло странное происшествие. — Tunda g‘alati hodisa ro‘y berdi",
+      "pic": "🚨"
+     },
+     {
+      "w": "пожар",
+      "pos": "",
+      "uz": "yong‘in",
+      "ex": "Пожар начался на кухне. — Yong‘in oshxonada boshlandi",
+      "pic": "🔥"
+     },
+     {
+      "w": "тушить",
+      "pos": "",
+      "uz": "o‘chirmoq (olovni)",
+      "ex": "Пожар тушили два часа. — Yong‘inni ikki soat o‘chirishdi",
+      "pic": "🧯"
+     },
+     {
+      "w": "сирена",
+      "pos": "",
+      "uz": "sirena",
+      "ex": "Ночью громко завыла сирена. — Tunda sirena qattiq chalindi",
+      "pic": "📢"
+     },
+     {
+      "w": "свидетель",
+      "pos": "",
+      "uz": "guvoh",
+      "ex": "Свидетель рассказал всё полиции. — Guvoh politsiyaga hammasini aytdi",
+      "pic": "👁️"
+     },
+     {
+      "w": "наводнение",
+      "pos": "",
+      "uz": "suv toshqini",
+      "ex": "После дождей началось наводнение. — Yomg‘irlardan keyin toshqin boshlandi",
+      "pic": "🌊"
+     },
+     {
+      "w": "землетрясение",
+      "pos": "",
+      "uz": "zilzila",
+      "ex": "Ночью было слабое землетрясение. — Tunda kuchsiz zilzila bo‘ldi",
+      "pic": "🏚️"
+     },
+     {
+      "w": "предупреждать",
+      "pos": "",
+      "uz": "ogohlantirmoq",
+      "ex": "Синоптики предупреждают о сильном ветре. — Sinoptiklar kuchli shamoldan ogohlantirishyapti",
+      "pic": "⚠️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«ogohlantirmoq» ruschada qaysi?",
+      "opts": [
+       "общение",
+       "жетон",
+       "предупреждать",
+       "граница"
+      ],
+      "a": "предупреждать",
+      "why": "[[Синоптики предупреждают о сильном ветре.]] — Sinoptiklar kuchli shamoldan ogohlantirishyapti.",
+      "sayA": "предупреждать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kurs",
+       "ism",
+       "suv toshqini",
+       "qila olmoq"
+      ],
+      "a": "suv toshqini",
+      "why": "[[наводнение]] — suv toshqini.",
+      "say": "наводнение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[предупреждать]] — ma’nosi?",
+      "opts": [
+       "ogohlantirmoq",
+       "yozuvchi",
+       "ism",
+       "filarmoniya"
+      ],
+      "a": "ogohlantirmoq",
+      "why": "[[Синоптики предупреждают о сильном ветре.]] — Sinoptiklar kuchli shamoldan ogohlantirishyapti.",
+      "say": "предупреждать"
+     },
+     {
+      "t": "mcq",
+      "q": "«suv toshqini» ruschada qaysi?",
+      "opts": [
+       "водитель",
+       "бюст",
+       "условие",
+       "наводнение"
+      ],
+      "a": "наводнение",
+      "why": "[[После дождей началось наводнение.]] — Yomg‘irlardan keyin toshqin boshlandi.",
+      "sayA": "наводнение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свидетель]] — ma’nosi?",
+      "opts": [
+       "karavot, krovat",
+       "afsuski",
+       "bufet",
+       "guvoh"
+      ],
+      "a": "guvoh",
+      "why": "[[Свидетель рассказал всё полиции.]] — Guvoh politsiyaga hammasini aytdi.",
+      "say": "свидетель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[наводнение]] — ma’nosi?",
+      "opts": [
+       "dacha, dala hovli",
+       "banka (idish)",
+       "soyabon, zont",
+       "suv toshqini"
+      ],
+      "a": "suv toshqini",
+      "why": "[[После дождей началось наводнение.]] — Yomg‘irlardan keyin toshqin boshlandi.",
+      "say": "наводнение"
+     },
+     {
+      "t": "mcq",
+      "q": "«guvoh» ruschada qaysi?",
+      "opts": [
+       "певица",
+       "свидетель",
+       "шутить",
+       "багаж"
+      ],
+      "a": "свидетель",
+      "why": "[[Свидетель рассказал всё полиции.]] — Guvoh politsiyaga hammasini aytdi.",
+      "sayA": "свидетель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "pol",
+       "chamadon",
+       "basseyn cheti",
+       "zilzila"
+      ],
+      "a": "zilzila",
+      "why": "[[землетрясение]] — zilzila.",
+      "say": "землетрясение"
+     },
+     {
+      "t": "mcq",
+      "q": "«zilzila» ruschada qaysi?",
+      "opts": [
+       "землетрясение",
+       "табло",
+       "переходить",
+       "наконец"
+      ],
+      "a": "землетрясение",
+      "why": "[[Ночью было слабое землетрясение.]] — Tunda kuchsiz zilzila bo‘ldi.",
+      "sayA": "землетрясение"
+     },
+     {
+      "t": "mcq",
+      "q": "«yong‘in» ruschada qaysi?",
+      "opts": [
+       "пожар",
+       "друг",
+       "спокойный",
+       "попутчик"
+      ],
+      "a": "пожар",
+      "why": "[[Пожар начался на кухне.]] — Yong‘in oshxonada boshlandi.",
+      "sayA": "пожар"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тушить]] — ma’nosi?",
+      "opts": [
+       "mazali",
+       "kiyib ko‘rish",
+       "o‘chirmoq (olovni)",
+       "bilmoq"
+      ],
+      "a": "o‘chirmoq (olovni)",
+      "why": "[[Пожар тушили два часа.]] — Yong‘inni ikki soat o‘chirishdi.",
+      "say": "тушить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[происшествие]] — ma’nosi?",
+      "opts": [
+       "hodisa (kutilmagan)",
+       "gapirmoq",
+       "bekat",
+       "begemot"
+      ],
+      "a": "hodisa (kutilmagan)",
+      "why": "[[Ночью произошло странное происшествие.]] — Tunda g‘alati hodisa ro‘y berdi.",
+      "say": "происшествие"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘chirmoq (olovni)» ruschada qaysi?",
+      "opts": [
+       "кубок",
+       "тушить",
+       "градусник",
+       "изобретатель"
+      ],
+      "a": "тушить",
+      "why": "[[Пожар тушили два часа.]] — Yong‘inni ikki soat o‘chirishdi.",
+      "sayA": "тушить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пожар]] — ma’nosi?",
+      "opts": [
+       "o‘n",
+       "yong‘in",
+       "chilangar, santexnik",
+       "laqab"
+      ],
+      "a": "yong‘in",
+      "why": "[[Пожар начался на кухне.]] — Yong‘in oshxonada boshlandi.",
+      "say": "пожар"
+     },
+     {
+      "t": "mcq",
+      "q": "«hodisa (kutilmagan)» ruschada qaysi?",
+      "opts": [
+       "происшествие",
+       "решение",
+       "город",
+       "коридор"
+      ],
+      "a": "происшествие",
+      "why": "[[Ночью произошло странное происшествие.]] — Tunda g‘alati hodisa ro‘y berdi.",
+      "sayA": "происшествие"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sezmoq, payqamoq",
+       "oy (osmonda)",
+       "ellik",
+       "ogohlantirmoq"
+      ],
+      "a": "ogohlantirmoq",
+      "why": "[[предупреждать]] — ogohlantirmoq.",
+      "say": "предупреждать"
+     },
+     {
+      "t": "mcq",
+      "q": "«sirena» ruschada qaysi?",
+      "opts": [
+       "сирена",
+       "поздравление",
+       "упорный",
+       "капуста"
+      ],
+      "a": "сирена",
+      "why": "[[Ночью громко завыла сирена.]] — Tunda sirena qattiq chalindi.",
+      "sayA": "сирена"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сирена]] — ma’nosi?",
+      "opts": [
+       "yetkazib berish",
+       "navbatchi",
+       "yakshanba",
+       "sirena"
+      ],
+      "a": "sirena",
+      "why": "[[Ночью громко завыла сирена.]] — Tunda sirena qattiq chalindi.",
+      "say": "сирена"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kalendar, taqvim",
+       "yong‘in",
+       "ko‘kargan joy",
+       "dugona, o‘rtoq qiz"
+      ],
+      "a": "yong‘in",
+      "why": "[[пожар]] — yong‘in.",
+      "say": "пожар"
+     },
+     {
+      "t": "mcq",
+      "q": "[[землетрясение]] — ma’nosi?",
+      "opts": [
+       "shahar cheti",
+       "zilzila",
+       "jonim bilan, mamnuniyat bilan",
+       "raqam belgisi"
+      ],
+      "a": "zilzila",
+      "why": "[[Ночью было слабое землетрясение.]] — Tunda kuchsiz zilzila bo‘ldi.",
+      "say": "землетрясение"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Кто позвонил пожарным?\nВ среду ночью в доме на улице Садовой начался пожар. Все жители спали. В два часа ночи в пожарную службу позвонили. Дежурный спросил, что случилось и какой адрес, но в трубке никто не отвечал. Он слышал только странный крик: «Дым! Дым!» К счастью, компьютер показал адрес.\nЧерез шесть минут пожарные были на месте. Командир потребовал, чтобы все вышли на улицу, и спросил, не остался ли кто-нибудь внутри. Старушка с третьего этажа сказала, что живёт одна. Потом она заплакала и попросила, чтобы спасли Гошу.\nГошей звали её попугая. Молодой пожарный вынес клетку и спросил, кто научил птицу говорить слово «дым». Старушка объяснила, что её муж был пожарным и каждый вечер рассказывал попугаю о работе. А кнопки на телефоне Гоша нажимал и раньше: он часто звонил соседям.\nЖурналисты хотели, чтобы попугай дал интервью. Но он сказал только одно: «Гоша хочет спать!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Yong‘in qachon boshlandi?",
+      "opts": [
+       "yakshanba kechqurun",
+       "seshanba ertalab",
+       "chorshanba tunida",
+       "juma kuni"
+      ],
+      "a": "chorshanba tunida",
+      "why": "[[В среду ночью в доме на улице Садовой начался пожар.]]",
+      "sayA": "В среду ночью в доме на улице Садовой начался пожар."
+     },
+     {
+      "t": "mcq",
+      "q": "Navbatchi manzilni qanday bildi?",
+      "opts": [
+       "qo‘shni aytdi",
+       "kampir aytdi",
+       "to‘tiqush aytdi",
+       "kompyuter ko‘rsatdi"
+      ],
+      "a": "kompyuter ko‘rsatdi",
+      "why": "[[К счастью, компьютер показал адрес.]]",
+      "sayA": "К счастью, компьютер показал адрес."
+     },
+     {
+      "t": "mcq",
+      "q": "Kampir nimani iltimos qildi?",
+      "opts": [
+       "shifokor chaqirishlarini",
+       "suv berishlarini",
+       "Goshani qutqarishlarini",
+       "eriga qo‘ng‘iroq qilishlarini"
+      ],
+      "a": "Goshani qutqarishlarini",
+      "why": "[[попросила, чтобы спасли Гошу]]",
+      "sayA": "попросила, чтобы спасли Гошу"
+     },
+     {
+      "t": "mcq",
+      "q": "To‘tiqush «дым» so‘zini kimdan o‘rgangan?",
+      "opts": [
+       "navbatchidan",
+       "kampirning eridan",
+       "qo‘shnilardan",
+       "televizordan"
+      ],
+      "a": "kampirning eridan",
+      "why": "[[её муж был пожарным и каждый вечер рассказывал попугаю о работе]]",
+      "sayA": "её муж был пожарным и каждый вечер рассказывал попугаю о работе"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "После землетрясения",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Алишер, как ты? В новостях сообщили, что у вас было землетрясение.\nB: Всё хорошо. Оно было слабое, но мама попросила, чтобы мы вышли на улицу.\nA: А ты спросил, все ли соседи в порядке?\nB: Да. Спасатель, который приехал, сказал, что никто не пострадал.\nA: А что ещё он сказал?\nB: Он предупредил, что может быть ещё один толчок.\nA: Хочешь, чтобы я приехал?\nB: Спасибо, не надо. Лучше передай бабушке, чтобы она не волновалась.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Всё хорошо. Оно было слабое, но мама попросила, чтобы мы вышли на улицу.",
+       "Алишер, как ты? В новостях сообщили, что у вас было землетрясение.",
+       "Спасибо, не надо. Лучше передай бабушке, чтобы она не волновалась.",
+       "Да. Спасатель, который приехал, сказал, что никто не пострадал."
+      ],
+      "a": "Алишер, как ты? В новостях сообщили, что у вас было землетрясение.",
+      "why": "[[Алишер, как ты? В новостях сообщили, что у вас было землетрясение.]]",
+      "say": "Алишер, как ты? В новостях сообщили, что у вас было землетрясение."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хочешь, чтобы я приехал?",
+       "Всё хорошо. Оно было слабое, но мама попросила, чтобы мы вышли на улицу.",
+       "Алишер, как ты? В новостях сообщили, что у вас было землетрясение.",
+       "Да. Спасатель, который приехал, сказал, что никто не пострадал."
+      ],
+      "a": "Всё хорошо. Оно было слабое, но мама попросила, чтобы мы вышли на улицу.",
+      "why": "[[Всё хорошо. Оно было слабое, но мама попросила, чтобы мы вышли на улицу.]]",
+      "say": "Всё хорошо. Оно было слабое, но мама попросила, чтобы мы вышли на улицу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А ты спросил, все ли соседи в порядке?",
+       "Спасибо, не надо. Лучше передай бабушке, чтобы она не волновалась.",
+       "А что ещё он сказал?",
+       "Он предупредил, что может быть ещё один толчок."
+      ],
+      "a": "А ты спросил, все ли соседи в порядке?",
+      "why": "[[А ты спросил, все ли соседи в порядке?]]",
+      "say": "А ты спросил, все ли соседи в порядке?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хочешь, чтобы я приехал?",
+       "Да. Спасатель, который приехал, сказал, что никто не пострадал.",
+       "Он предупредил, что может быть ещё один толчок.",
+       "Всё хорошо. Оно было слабое, но мама попросила, чтобы мы вышли на улицу."
+      ],
+      "a": "Да. Спасатель, который приехал, сказал, что никто не пострадал.",
+      "why": "[[Да. Спасатель, который приехал, сказал, что никто не пострадал.]]",
+      "say": "Да. Спасатель, который приехал, сказал, что никто не пострадал."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хочешь, чтобы я приехал?",
+       "Алишер, как ты? В новостях сообщили, что у вас было землетрясение.",
+       "А что ещё он сказал?",
+       "Спасибо, не надо. Лучше передай бабушке, чтобы она не волновалась."
+      ],
+      "a": "А что ещё он сказал?",
+      "why": "[[А что ещё он сказал?]]",
+      "say": "А что ещё он сказал?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Алишер, как ты? В новостях сообщили, что у вас было землетрясение.",
+       "Хочешь, чтобы я приехал?",
+       "Он предупредил, что может быть ещё один толчок.",
+       "А ты спросил, все ли соседи в порядке?"
+      ],
+      "a": "Он предупредил, что может быть ещё один толчок.",
+      "why": "[[Он предупредил, что может быть ещё один толчок.]]",
+      "say": "Он предупредил, что может быть ещё один толчок."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Алишер, как ты? В новостях сообщили, что у вас было землетрясение.",
+       "Всё хорошо. Оно было слабое, но мама попросила, чтобы мы вышли на улицу.",
+       "Хочешь, чтобы я приехал?",
+       "А что ещё он сказал?"
+      ],
+      "a": "Хочешь, чтобы я приехал?",
+      "why": "[[Хочешь, чтобы я приехал?]]",
+      "say": "Хочешь, чтобы я приехал?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А ты спросил, все ли соседи в порядке?",
+       "Он предупредил, что может быть ещё один толчок.",
+       "Спасибо, не надо. Лучше передай бабушке, чтобы она не волновалась.",
+       "Да. Спасатель, который приехал, сказал, что никто не пострадал."
+      ],
+      "a": "Спасибо, не надо. Лучше передай бабушке, чтобы она не волновалась.",
+      "why": "[[Спасибо, не надо. Лучше передай бабушке, чтобы она не волновалась.]]",
+      "say": "Спасибо, не надо. Лучше передай бабушке, чтобы она не волновалась."
+     },
+     {
+      "t": "mcq",
+      "q": "Ona nima iltimos qildi?",
+      "opts": [
+       "uyda qolishlarini",
+       "shifokor chaqirishlarini",
+       "ko‘chaga chiqishlarini",
+       "qo‘ng‘iroq qilishlarini"
+      ],
+      "a": "ko‘chaga chiqishlarini",
+      "why": "[[мама попросила, чтобы мы вышли на улицу]]",
+      "say": "Всё хорошо. Оно было слабое, но мама попросила, чтобы мы вышли на улицу."
+     },
+     {
+      "t": "mcq",
+      "q": "Qutqaruvchi nimadan ogohlantirdi?",
+      "opts": [
+       "yana bir silkinish bo‘lishi mumkinligidan",
+       "toshqindan",
+       "yomg‘irdan",
+       "yong‘indan"
+      ],
+      "a": "yana bir silkinish bo‘lishi mumkinligidan",
+      "why": "[[может быть ещё один толчок]]",
+      "say": "Он предупредил, что может быть ещё один толчок."
+     },
+     {
+      "t": "mcq",
+      "q": "Buvisiga nima deb yetkazish kerak?",
+      "opts": [
+       "kelsin",
+       "uxlamasin",
+       "xavotir olmasin",
+       "qo‘ng‘iroq qilsin"
+      ],
+      "a": "xavotir olmasin",
+      "why": "[[передай бабушке, чтобы она не волновалась]]",
+      "say": "Спасибо, не надо. Лучше передай бабушке, чтобы она не волновалась."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Biror hodisa haqida xabar yozing: guvoh nima dedi, nima so‘rashdi, nima iltimos qilishdi (что, чтобы, ли — har biri kamida 2 marta).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Вчера на нашей улице произошло небольшое происшествие. Из дома пошёл дым, и сосед сказал, что это пожар. Он потребовал, чтобы все вышли. Пожарный спросил, есть ли в доме дети и работает ли лифт. Мы ответили, что дома никого нет. Потом приехала хозяйка и объяснила, что забыла на плите кашу. Командир попросил, чтобы она больше так не делала. Мы спросили, осталась ли каша.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 209,
+  "title": "Aytishlaricha…: говорят, что…",
+  "focus": "Mish-mish va manbani aytasiz, ko‘chirma gapning tinish belgilarini to‘g‘ri qo‘yasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Aytishlaricha…: говорят, что…",
+    "min": 12,
+    "explain": "**1. Kim aytgani noma’lum** — ega yo‘q, fe’l **ko‘plik 3-shaxsda:**\n[[Говорят, что завтра будет снег.]] — Aytishlaricha, ertaga qor yog‘adi\n[[Пишут, что цены упали.]] — Narxlar tushgan deb yozishyapti\n[[Мне сказали, что вы ищете работу.]] — Menga ish qidirayotganingizni aytishdi\n[[Меня попросили, чтобы я пришёл раньше.]] — Mendan ertaroq kelishimni so‘rashdi\n\n**2. Manba:** [[по словам свидетеля]] — guvohning so‘zlariga ko‘ra · [[по данным сайта]] — sayt ma’lumotiga ko‘ra · [[по мнению врача]] — shifokor fikricha (по + datelniy; bu iboralardan keyin «что» YO‘Q): [[По словам соседа, пожара не было.]]\n\n**3. Ko‘chirma gap tinish belgilari:**\nMuallif oldin: [[Он сказал: «Я приду».]] — ikki nuqta, qo‘shtirnoq, nuqta qo‘shtirnoqdan **keyin**\nGap oldin: [[«Я приду», — сказал он.]] — qo‘shtirnoqdan keyin vergul va tire\n[[«Ты придёшь?» — спросил он.]] — so‘roq belgisi **ichida**, vergul yo‘q\n[[«Помогите!» — закричал мальчик.]] — undov ham ichida\nMuallif so‘zi keyin kelsa, fe’l ega oldida va kichik harf bilan: [[сказал он]].\n\n**4. Yetkazish iltimosi:** [[Передай маме, что я опоздаю.]] (fakt) · [[Передай маме, чтобы она не ждала.]] (iltimos)\n\nO‘zbekchada «aytishlaricha» kirish so‘z, ruschada esa to‘liq gap: [[Говорят, что…]] — vergul bilan.\n\n⚠️ Aldamchi: [[лента]] — tasma; [[лента новостей]] — yangiliklar tasmasi (telefondagi «lenta»).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Aytishlaricha, ertaga qor yog‘adi»:",
+      "opts": [
+       "Говорят, будет ли завтра снег.",
+       "Говорит, что завтра будет снег.",
+       "Говорят, чтобы завтра был снег.",
+       "Говорят, что завтра будет снег."
+      ],
+      "a": "Говорят, что завтра будет снег.",
+      "why": "Noma’lum ega — ko‘plik: [[Говорят, что завтра будет снег.]]",
+      "sayA": "Говорят, что завтра будет снег."
+     },
+     {
+      "t": "mcq",
+      "q": "[[По ___ свидетеля, машина была белая.]]",
+      "opts": [
+       "словах",
+       "слова",
+       "словам",
+       "словами"
+      ],
+      "a": "словам",
+      "why": "по + datelniy: [[По словам свидетеля, машина была белая.]]",
+      "sayA": "По словам свидетеля, машина была белая."
+     },
+     {
+      "t": "mcq",
+      "q": "Tinish belgilari qaysi gapda to‘g‘ri?",
+      "opts": [
+       "«Я скоро приду», Сказал Иван.",
+       "«Я скоро приду.» — Сказал Иван.",
+       "«Я скоро приду» сказал: Иван.",
+       "«Я скоро приду», — сказал Иван."
+      ],
+      "a": "«Я скоро приду», — сказал Иван.",
+      "why": "Vergul va tire, keyin kichik harf: [[«Я скоро приду», — сказал Иван.]]",
+      "sayA": "«Я скоро приду», — сказал Иван."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri yozilgan?",
+      "opts": [
+       "«Где редакция?» — спросил он.",
+       "«Где редакция?», — Спросил он.",
+       "«Где редакция», — спросил он?",
+       "«Где редакция» — спросил он?"
+      ],
+      "a": "«Где редакция?» — спросил он.",
+      "why": "So‘roq belgisi qo‘shtirnoq ichida: [[«Где редакция?» — спросил он.]]",
+      "sayA": "«Где редакция?» — спросил он."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ сказали, что вы ищете работу.]] (menga)",
+      "opts": [
+       "Меня",
+       "Мне",
+       "Я",
+       "Мной"
+      ],
+      "a": "Мне",
+      "why": "сказать (кому?): [[Мне сказали, что вы ищете работу.]]",
+      "sayA": "Мне сказали, что вы ищете работу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Передай Лоле, ___ она не ждала меня.]]",
+      "opts": [
+       "если",
+       "чтобы",
+       "ли",
+       "что"
+      ],
+      "a": "чтобы",
+      "why": "Iltimos: [[Передай Лоле, чтобы она не ждала меня.]]",
+      "sayA": "Передай Лоле, чтобы она не ждала меня."
+     },
+     {
+      "t": "gap",
+      "q": "[[___, что этот слух ложный.]] (говорить: aytishlaricha)",
+      "a": "Говорят|говорят",
+      "why": "Ko‘plik 3-shaxs: [[Говорят, что этот слух ложный.]]",
+      "sayA": "Говорят, что этот слух ложный."
+     },
+     {
+      "t": "gap",
+      "q": "[[По ___ врача, ребёнок здоров.]] (мнение)",
+      "a": "мнению",
+      "why": "по + datelniy: [[По мнению врача, ребёнок здоров.]]",
+      "sayA": "По мнению врача, ребёнок здоров."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "слух",
+      "pos": "",
+      "uz": "mish-mish",
+      "ex": "По городу ходит странный слух. — Shaharda g‘alati mish-mish yuribdi",
+      "pic": "👂"
+     },
+     {
+      "w": "ложный",
+      "pos": "",
+      "uz": "yolg‘on, soxta",
+      "ex": "Это была ложная новость. — Bu yolg‘on xabar edi",
+      "pic": "❌"
+     },
+     {
+      "w": "достоверный",
+      "pos": "",
+      "uz": "ishonchli, aniq",
+      "ex": "Нам нужна достоверная информация. — Bizga ishonchli ma’lumot kerak",
+      "pic": "🛡️"
+     },
+     {
+      "w": "распространять",
+      "pos": "",
+      "uz": "tarqatmoq",
+      "ex": "Не распространяйте непроверенные слухи. — Tekshirilmagan mish-mishlarni tarqatmang",
+      "pic": "📤"
+     },
+     {
+      "w": "соцсеть",
+      "pos": "",
+      "uz": "ijtimoiy tarmoq",
+      "ex": "В этой соцсети миллион пользователей. — Bu ijtimoiy tarmoqda million foydalanuvchi bor",
+      "pic": "📱"
+     },
+     {
+      "w": "фейк",
+      "pos": "",
+      "uz": "soxta xabar",
+      "ex": "Эта фотография — обычный фейк. — Bu surat — oddiy soxtalik",
+      "pic": "🎭"
+     },
+     {
+      "w": "выдумка",
+      "pos": "",
+      "uz": "uydirma, to‘qima",
+      "ex": "Вся эта история — чистая выдумка. — Bu hikoyaning hammasi — g‘irt uydirma",
+      "pic": "🤥"
+     },
+     {
+      "w": "лента новостей",
+      "pos": "",
+      "uz": "yangiliklar tasmasi",
+      "ex": "Моя лента новостей полна рекламы. — Yangiliklar tasmam reklamaga to‘la",
+      "pic": "🗞️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«yolg‘on, soxta» ruschada qaysi?",
+      "opts": [
+       "ложный",
+       "проблема",
+       "таблетка",
+       "коврик"
+      ],
+      "a": "ложный",
+      "why": "[[Это была ложная новость.]] — Bu yolg‘on xabar edi.",
+      "sayA": "ложный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[выдумка]] — ma’nosi?",
+      "opts": [
+       "hunar",
+       "uydirma, to‘qima",
+       "gapirmoq",
+       "zajigalka (o‘t oldirgich)"
+      ],
+      "a": "uydirma, to‘qima",
+      "why": "[[Вся эта история — чистая выдумка.]] — Bu hikoyaning hammasi — g‘irt uydirma.",
+      "say": "выдумка"
+     },
+     {
+      "t": "mcq",
+      "q": "«tarqatmoq» ruschada qaysi?",
+      "opts": [
+       "судья",
+       "кладовка",
+       "торопиться",
+       "распространять"
+      ],
+      "a": "распространять",
+      "why": "[[Не распространяйте непроверенные слухи.]] — Tekshirilmagan mish-mishlarni tarqatmang.",
+      "sayA": "распространять"
+     },
+     {
+      "t": "mcq",
+      "q": "«soxta xabar» ruschada qaysi?",
+      "opts": [
+       "очередь",
+       "подвиг",
+       "фейк",
+       "поливать"
+      ],
+      "a": "фейк",
+      "why": "[[Эта фотография — обычный фейк.]] — Bu surat — oddiy soxtalik.",
+      "sayA": "фейк"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "buzmoq (qoidani)",
+       "kecha",
+       "ishonchli, aniq",
+       "sotuvchi (erkak)"
+      ],
+      "a": "ishonchli, aniq",
+      "why": "[[достоверный]] — ishonchli, aniq.",
+      "say": "достоверный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ложный]] — ma’nosi?",
+      "opts": [
+       "gapirmoq",
+       "yolg‘on, soxta",
+       "va’da bermoq",
+       "gripp"
+      ],
+      "a": "yolg‘on, soxta",
+      "why": "[[Это была ложная новость.]] — Bu yolg‘on xabar edi.",
+      "say": "ложный"
+     },
+     {
+      "t": "mcq",
+      "q": "«ijtimoiy tarmoq» ruschada qaysi?",
+      "opts": [
+       "щётка",
+       "кашель",
+       "близнецы",
+       "соцсеть"
+      ],
+      "a": "соцсеть",
+      "why": "[[В этой соцсети миллион пользователей.]] — Bu ijtimoiy tarmoqda million foydalanuvchi bor.",
+      "sayA": "соцсеть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[соцсеть]] — ma’nosi?",
+      "opts": [
+       "chiqmoq, uddasidan chiqmoq",
+       "tarelka",
+       "asbob",
+       "ijtimoiy tarmoq"
+      ],
+      "a": "ijtimoiy tarmoq",
+      "why": "[[В этой соцсети миллион пользователей.]] — Bu ijtimoiy tarmoqda million foydalanuvchi bor.",
+      "say": "соцсеть"
+     },
+     {
+      "t": "mcq",
+      "q": "«ishonchli, aniq» ruschada qaysi?",
+      "opts": [
+       "друг",
+       "шар",
+       "комната",
+       "достоверный"
+      ],
+      "a": "достоверный",
+      "why": "[[Нам нужна достоверная информация.]] — Bizga ishonchli ma’lumot kerak.",
+      "sayA": "достоверный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[распространять]] — ma’nosi?",
+      "opts": [
+       "klub, to‘garak",
+       "mo‘ljal",
+       "telefon",
+       "tarqatmoq"
+      ],
+      "a": "tarqatmoq",
+      "why": "[[Не распространяйте непроверенные слухи.]] — Tekshirilmagan mish-mishlarni tarqatmang.",
+      "say": "распространять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[достоверный]] — ma’nosi?",
+      "opts": [
+       "mehmon",
+       "qorin",
+       "ishonchli, aniq",
+       "tabrik"
+      ],
+      "a": "ishonchli, aniq",
+      "why": "[[Нам нужна достоверная информация.]] — Bizga ishonchli ma’lumot kerak.",
+      "say": "достоверный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лента новостей]] — ma’nosi?",
+      "opts": [
+       "tirnalgan joy",
+       "kuzatib qo‘ymoq",
+       "yangiliklar tasmasi",
+       "niqob"
+      ],
+      "a": "yangiliklar tasmasi",
+      "why": "[[Моя лента новостей полна рекламы.]] — Yangiliklar tasmam reklamaga to‘la.",
+      "say": "лента новостей"
+     },
+     {
+      "t": "mcq",
+      "q": "[[слух]] — ma’nosi?",
+      "opts": [
+       "mish-mish",
+       "ofitsiant",
+       "xalat",
+       "nafaqa, pensiya"
+      ],
+      "a": "mish-mish",
+      "why": "[[По городу ходит странный слух.]] — Shaharda g‘alati mish-mish yuribdi.",
+      "say": "слух"
+     },
+     {
+      "t": "mcq",
+      "q": "[[фейк]] — ma’nosi?",
+      "opts": [
+       "kitob",
+       "zot (hayvon)",
+       "zerikarli",
+       "soxta xabar"
+      ],
+      "a": "soxta xabar",
+      "why": "[[Эта фотография — обычный фейк.]] — Bu surat — oddiy soxtalik.",
+      "say": "фейк"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "oldin; orqaga",
+       "yubiley",
+       "mish-mish",
+       "soyabon, zont"
+      ],
+      "a": "mish-mish",
+      "why": "[[слух]] — mish-mish.",
+      "say": "слух"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "universitet",
+       "lampa, chiroq",
+       "elektr poyezdi",
+       "yangiliklar tasmasi"
+      ],
+      "a": "yangiliklar tasmasi",
+      "why": "[[лента новостей]] — yangiliklar tasmasi.",
+      "say": "лента новостей"
+     },
+     {
+      "t": "mcq",
+      "q": "«uydirma, to‘qima» ruschada qaysi?",
+      "opts": [
+       "жюри",
+       "должность",
+       "племянник",
+       "выдумка"
+      ],
+      "a": "выдумка",
+      "why": "[[Вся эта история — чистая выдумка.]] — Bu hikoyaning hammasi — g‘irt uydirma.",
+      "sayA": "выдумка"
+     },
+     {
+      "t": "mcq",
+      "q": "«mish-mish» ruschada qaysi?",
+      "opts": [
+       "дельфин",
+       "духи",
+       "слух",
+       "ты"
+      ],
+      "a": "слух",
+      "why": "[[По городу ходит странный слух.]] — Shaharda g‘alati mish-mish yuribdi.",
+      "sayA": "слух"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "baraban, nog‘ora",
+       "uydirma, to‘qima",
+       "marra, finish",
+       "loto (o‘yin)"
+      ],
+      "a": "uydirma, to‘qima",
+      "why": "[[выдумка]] — uydirma, to‘qima.",
+      "say": "выдумка"
+     },
+     {
+      "t": "mcq",
+      "q": "«yangiliklar tasmasi» ruschada qaysi?",
+      "opts": [
+       "подчинённый",
+       "паспорт",
+       "терпение",
+       "лента новостей"
+      ],
+      "a": "лента новостей",
+      "why": "[[Моя лента новостей полна рекламы.]] — Yangiliklar tasmam reklamaga to‘la.",
+      "sayA": "лента новостей"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Слух о сахаре\nВсё началось в понедельник. Одна женщина написала в соцсети: «Говорят, что скоро в магазинах не будет сахара». По её словам, об этом рассказал продавец. Ни ссылки, ни имени продавца в сообщении не было.\nЧерез час слух распространили две тысячи человек. «Срочно купите сахар!» — писали они друзьям. Известный блогер, у которого много подписчиков, снял пустую полку и спросил, знают ли люди, что происходит. К вечеру сахар в городе действительно закончился: его просто купили.\nВо вторник корреспондент Ольга решила найти источник. Она спросила продавца, правда ли это. «Я сказал только, что в моём магазине сахар привезут в среду, — удивился он. — А меня поняли по-своему».\nПо данным завода, сахара хватит на два года. Ольга опубликовала достоверную информацию и попросила читателей, чтобы они проверяли новости.\nА бабушка Анна, которая купила сорок килограммов, теперь варит варенье для всего дома.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Mish-mish qayerda boshlandi?",
+      "opts": [
+       "gazetada",
+       "radioda",
+       "zavodda",
+       "ijtimoiy tarmoqda"
+      ],
+      "a": "ijtimoiy tarmoqda",
+      "why": "[[Одна женщина написала в соцсети]]",
+      "sayA": "Одна женщина написала в соцсети"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega shakar tugadi?",
+      "opts": [
+       "zavod yopildi",
+       "keltirishmadi",
+       "hamma sotib oldi",
+       "narxi oshdi"
+      ],
+      "a": "hamma sotib oldi",
+      "why": "[[сахар в городе действительно закончился: его просто купили]]",
+      "sayA": "сахар в городе действительно закончился: его просто купили"
+     },
+     {
+      "t": "mcq",
+      "q": "Sotuvchi aslida nima degan?",
+      "opts": [
+       "do‘kon yopilishini",
+       "shakar umuman bo‘lmasligini",
+       "shakar chorshanba kuni keltirilishini",
+       "shakar qimmatlashini"
+      ],
+      "a": "shakar chorshanba kuni keltirilishini",
+      "why": "[[в моём магазине сахар привезут в среду]]",
+      "sayA": "в моём магазине сахар привезут в среду"
+     },
+     {
+      "t": "mcq",
+      "q": "Buvi Anna shakarni nima qilyapti?",
+      "opts": [
+       "sotyapti",
+       "murabbo pishiryapti",
+       "qaytaryapti",
+       "qo‘shniga beryapti"
+      ],
+      "a": "murabbo pishiryapti",
+      "why": "[[теперь варит варенье для всего дома]]",
+      "sayA": "теперь варит варенье для всего дома"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Проверь новость!",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Сардор, говорят, что наш стадион закроют!\nB: Кто говорит?\nA: Не знаю. Мне прислали ссылку.\nB: А какой источник? Официальный сайт?\nA: Нет, какой-то блогер. По его словам, там построят рынок.\nB: Я вчера видел директора стадиона. Он сказал, что это ложный слух.\nA: Значит, я зря отправил новость всему классу?\nB: Теперь напиши им, чтобы они никому её не пересылали.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Значит, я зря отправил новость всему классу?",
+       "Нет, какой-то блогер. По его словам, там построят рынок.",
+       "Кто говорит?",
+       "Сардор, говорят, что наш стадион закроют!"
+      ],
+      "a": "Сардор, говорят, что наш стадион закроют!",
+      "why": "[[Сардор, говорят, что наш стадион закроют!]]",
+      "say": "Сардор, говорят, что наш стадион закроют!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не знаю. Мне прислали ссылку.",
+       "Кто говорит?",
+       "А какой источник? Официальный сайт?",
+       "Значит, я зря отправил новость всему классу?"
+      ],
+      "a": "Кто говорит?",
+      "why": "[[Кто говорит?]]",
+      "say": "Кто говорит?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не знаю. Мне прислали ссылку.",
+       "Я вчера видел директора стадиона. Он сказал, что это ложный слух.",
+       "Теперь напиши им, чтобы они никому её не пересылали.",
+       "Сардор, говорят, что наш стадион закроют!"
+      ],
+      "a": "Не знаю. Мне прислали ссылку.",
+      "why": "[[Не знаю. Мне прислали ссылку.]]",
+      "say": "Не знаю. Мне прислали ссылку."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А какой источник? Официальный сайт?",
+       "Не знаю. Мне прислали ссылку.",
+       "Сардор, говорят, что наш стадион закроют!",
+       "Теперь напиши им, чтобы они никому её не пересылали."
+      ],
+      "a": "А какой источник? Официальный сайт?",
+      "why": "[[А какой источник? Официальный сайт?]]",
+      "say": "А какой источник? Официальный сайт?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Значит, я зря отправил новость всему классу?",
+       "Нет, какой-то блогер. По его словам, там построят рынок.",
+       "Не знаю. Мне прислали ссылку.",
+       "Теперь напиши им, чтобы они никому её не пересылали."
+      ],
+      "a": "Нет, какой-то блогер. По его словам, там построят рынок.",
+      "why": "[[Нет, какой-то блогер. По его словам, там построят рынок.]]",
+      "say": "Нет, какой-то блогер. По его словам, там построят рынок."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не знаю. Мне прислали ссылку.",
+       "Теперь напиши им, чтобы они никому её не пересылали.",
+       "Кто говорит?",
+       "Я вчера видел директора стадиона. Он сказал, что это ложный слух."
+      ],
+      "a": "Я вчера видел директора стадиона. Он сказал, что это ложный слух.",
+      "why": "[[Я вчера видел директора стадиона. Он сказал, что это ложный слух.]]",
+      "say": "Я вчера видел директора стадиона. Он сказал, что это ложный слух."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Теперь напиши им, чтобы они никому её не пересылали.",
+       "Нет, какой-то блогер. По его словам, там построят рынок.",
+       "Значит, я зря отправил новость всему классу?",
+       "Не знаю. Мне прислали ссылку."
+      ],
+      "a": "Значит, я зря отправил новость всему классу?",
+      "why": "[[Значит, я зря отправил новость всему классу?]]",
+      "say": "Значит, я зря отправил новость всему классу?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Теперь напиши им, чтобы они никому её не пересылали.",
+       "Я вчера видел директора стадиона. Он сказал, что это ложный слух.",
+       "Кто говорит?",
+       "Не знаю. Мне прислали ссылку."
+      ],
+      "a": "Теперь напиши им, чтобы они никому её не пересылали.",
+      "why": "[[Теперь напиши им, чтобы они никому её не пересылали.]]",
+      "say": "Теперь напиши им, чтобы они никому её не пересылали."
+     },
+     {
+      "t": "mcq",
+      "q": "Qanday mish-mish tarqalgan?",
+      "opts": [
+       "bozor ochilishi haqida",
+       "stadion yopilishi haqida",
+       "o‘yin bekor bo‘lishi haqida",
+       "maktab yopilishi haqida"
+      ],
+      "a": "stadion yopilishi haqida",
+      "why": "[[говорят, что наш стадион закроют]]",
+      "say": "Сардор, говорят, что наш стадион закроют!"
+     },
+     {
+      "t": "mcq",
+      "q": "Stadion direktori nima dedi?",
+      "opts": [
+       "stadion yopilishini",
+       "bu yolg‘on mish-mish ekanini",
+       "hech narsa bilmasligini",
+       "bozor qurilishini"
+      ],
+      "a": "bu yolg‘on mish-mish ekanini",
+      "why": "[[Он сказал, что это ложный слух.]]",
+      "say": "Я вчера видел директора стадиона. Он сказал, что это ложный слух."
+     },
+     {
+      "t": "mcq",
+      "q": "Sinfdoshlarga nima deb yozish kerak?",
+      "opts": [
+       "havolani ochsinlar",
+       "xabarni hech kimga yubormasinlar",
+       "blogerga yozsinlar",
+       "stadionga kelsinlar"
+      ],
+      "a": "xabarni hech kimga yubormasinlar",
+      "why": "[[напиши им, чтобы они никому её не пересылали]]",
+      "say": "Теперь напиши им, чтобы они никому её не пересылали."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bir yolg‘on mish-mish haqida hikoya yozing (говорят, что; по словам; мне сказали; bitta ko‘chirma gap).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "В прошлом году в нашей школе ходил смешной слух. Говорили, что в подвале живёт медведь. По словам одного мальчика, он слышал рычание. Мне сказали, чтобы я не ходил туда один. Но я взял фонарь и спустился. Там сидел старый охранник, который громко храпел. «Ты кого ищешь?» — спросил он. Я ответил, что ищу медведя. Охранник засмеялся и сказал, что это он.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 210,
+  "title": "30-hafta takrori: ko‘chirma va o‘zlashtirma gap",
+  "focus": "Yangiliklarni o‘qib-tinglab, boshqalarning gapini xatosiz yetkazasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 30-hafta takrori: ko‘chirma va o‘zlashtirma gap",
+    "min": 12,
+    "explain": "**Haftaning jamlanmasi:**\n\n**Darak → что:** [[Он сказал, что придёт.]]\n**Ha/yo‘q savoli → ли:** [[Он спросил, приду ли я.]]\n**So‘roq so‘zli savol → o‘sha so‘z:** [[Он спросил, когда я приду.]]\n**Buyruq, iltimos → чтобы + -л:** [[Он попросил, чтобы я пришёл.]] yoki infinitiv: [[Он попросил меня прийти.]]\n**Noma’lum manba:** [[Говорят, что он уехал.]] · **Manba:** [[По словам врача, всё хорошо.]]\n\n**Besh eslatma:**\n• Zamon o‘zgarmaydi: «Я устал» → [[сказал, что устал]]\n• Shaxs o‘zgaradi: я → он / она; ты (menga) → я\n• Boshqa kuni yetkazilsa: вчера → [[накануне]], завтра → [[на следующий день]], здесь → [[там]]\n• «-mi-yo‘qmi» — «если» emas, **ли**\n• хотеть, просить, требовать — **чтобы**; знать, думать, уверен — **что**\n\n**Kelishik:** спросить **кого**, попросить **кого**, сказать **кому**, посоветовать **кому**, ответить **кому**.\n\n**Tinish belgilari:** [[Он сказал: «Я готов».]] · [[«Я готов», — сказал он.]] · [[«Ты готов?» — спросил он.]]\n\n**Aldamchi so‘zlar:** [[спросить]] — savol bermoq · [[попросить]] — iltimos qilmoq · [[газетная утка]] — yolg‘on xabar · [[авария]] — halokat yoki buzilish.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Тимур сказал: «Я позвоню».]] O‘zlashtirma gap:",
+      "opts": [
+       "Тимур сказал, позвонит ли.",
+       "Тимур сказал, чтобы позвонит.",
+       "Тимур сказал, что позвоню.",
+       "Тимур сказал, что позвонит."
+      ],
+      "a": "Тимур сказал, что позвонит.",
+      "why": "Darak — что, shaxs o‘zgaradi: [[Тимур сказал, что позвонит.]]",
+      "say": "Тимур сказал: «Я позвоню»."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Анна спросила: «Максим, ты занят?»]] O‘zlashtirma gap:",
+      "opts": [
+       "Анна спросила Максима, что он занят.",
+       "Анна спросила Максима, занят ли он.",
+       "Анна спросила Максима, если он занят.",
+       "Анна спросила Максиму, занят ли он."
+      ],
+      "a": "Анна спросила Максима, занят ли он.",
+      "why": "спросить (кого?) + ли: [[Анна спросила Максима, занят ли он.]]",
+      "say": "Анна спросила: «Максим, ты занят?»"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Бабушка попросила: «Лола, открой окно».]] O‘zlashtirma gap:",
+      "opts": [
+       "Бабушка попросила, чтобы Лола откроет окно.",
+       "Бабушка попросила, что Лола открыла окно.",
+       "Бабушка попросила, чтобы Лола открыла окно.",
+       "Бабушка спросила, чтобы Лола открыла окно."
+      ],
+      "a": "Бабушка попросила, чтобы Лола открыла окно.",
+      "why": "[[Бабушка попросила, чтобы Лола открыла окно.]]",
+      "say": "Бабушка попросила: «Лола, открой окно»."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ведущий посоветовал ___ не верить слухам.]] (tinglovchilarga)",
+      "opts": [
+       "слушателями",
+       "слушателям",
+       "слушателях",
+       "слушателей"
+      ],
+      "a": "слушателям",
+      "why": "посоветовать (кому?): [[Ведущий посоветовал слушателям не верить слухам.]]",
+      "sayA": "Ведущий посоветовал слушателям не верить слухам."
+     },
+     {
+      "t": "mcq",
+      "q": "Bir yil oldin: [[Он сказал: «Завтра я уеду».]] Bugun yetkazamiz:",
+      "opts": [
+       "Он сказал, чтобы уехал завтра.",
+       "Он сказал, что уедет на следующий день.",
+       "Он сказал, что уедет накануне.",
+       "Он сказал, что уехал на следующий день."
+      ],
+      "a": "Он сказал, что уедет на следующий день.",
+      "why": "завтра → на следующий день: [[Он сказал, что уедет на следующий день.]]",
+      "say": "Он сказал: «Завтра я уеду»."
+     },
+     {
+      "t": "mcq",
+      "q": "Tinish belgilari qaysi gapda to‘g‘ri?",
+      "opts": [
+       "«Кто там?» — спросила мама.",
+       "«Кто там» — спросила мама?",
+       "«Кто там», — спросила мама?",
+       "«Кто там?», спросила мама."
+      ],
+      "a": "«Кто там?» — спросила мама.",
+      "why": "[[«Кто там?» — спросила мама.]]",
+      "sayA": "«Кто там?» — спросила мама."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сосед отрицает, что кричал ночью.]] — ma’nosi?",
+      "opts": [
+       "Qo‘shni baqirmaslikni iltimos qiladi.",
+       "Qo‘shni tunda baqirganini inkor etadi.",
+       "Qo‘shni tunda kim baqirganini so‘raydi.",
+       "Qo‘shni tunda baqirganini tasdiqlaydi."
+      ],
+      "a": "Qo‘shni tunda baqirganini inkor etadi.",
+      "why": "[[отрицать]] — inkor etmoq.",
+      "say": "Сосед отрицает, что кричал ночью."
+     },
+     {
+      "t": "gap",
+      "q": "[[Журналист спросил, ___ случилось на площади.]] (nima)",
+      "a": "что",
+      "why": "So‘roq so‘zi: [[Журналист спросил, что случилось на площади.]]",
+      "sayA": "Журналист спросил, что случилось на площади."
+     },
+     {
+      "t": "gap",
+      "q": "[[Редактор хочет, чтобы статья ___ завтра.]] (выйти)",
+      "a": "вышла",
+      "why": "чтобы + -ла: [[Редактор хочет, чтобы статья вышла завтра.]]",
+      "sayA": "Редактор хочет, чтобы статья вышла завтра."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "источник",
+      "pos": "",
+      "uz": "manba",
+      "ex": "Журналист не назвал свой источник. — Jurnalist o‘z manbasini aytmadi",
+      "pic": "🔗"
+     },
+     {
+      "w": "заявлять",
+      "pos": "",
+      "uz": "bayonot bermoq, ma’lum qilmoq",
+      "ex": "Директор заявляет, что завод работает. — Direktor zavod ishlayotganini ma’lum qilmoqda",
+      "pic": "📣"
+     },
+     {
+      "w": "событие",
+      "pos": "",
+      "uz": "voqea",
+      "ex": "Это событие изменило наш город. — Bu voqea shahrimizni o‘zgartirdi",
+      "pic": "📅"
+     },
+     {
+      "w": "выпуск новостей",
+      "pos": "",
+      "uz": "yangiliklar soni (dasturi)",
+      "ex": "Вечерний выпуск новостей начинается в восемь. — Kechki yangiliklar soat sakkizda boshlanadi",
+      "pic": "📺"
+     },
+     {
+      "w": "добавлять",
+      "pos": "",
+      "uz": "qo‘shmoq, qo‘shimcha qilmoq",
+      "ex": "Ведущий добавляет, что вход свободный. — Boshlovchi kirish bepulligini qo‘shimcha qilyapti",
+      "pic": "➕"
+     },
+     {
+      "w": "сообщать",
+      "pos": "",
+      "uz": "xabar bermoq",
+      "ex": "Радио сообщает о погоде. — Radio ob-havo haqida xabar beradi",
+      "pic": "📢"
+     },
+     {
+      "w": "журналист",
+      "pos": "",
+      "uz": "jurnalist",
+      "ex": "Журналист пишет статью о школе. — Jurnalist maktab haqida maqola yozyapti",
+      "pic": "🎤"
+     },
+     {
+      "w": "землетрясение",
+      "pos": "",
+      "uz": "zilzila",
+      "ex": "Ночью было слабое землетрясение. — Tunda kuchsiz zilzila bo‘ldi",
+      "pic": "🏚️"
+     },
+     {
+      "w": "утверждать",
+      "pos": "",
+      "uz": "da’vo qilmoq",
+      "ex": "Сосед утверждает, что видел волка. — Qo‘shni bo‘ri ko‘rganini da’vo qilyapti",
+      "pic": "☝️"
+     },
+     {
+      "w": "интервью",
+      "pos": "",
+      "uz": "intervyu",
+      "ex": "Актёр дал нам короткое интервью. — Aktyor bizga qisqa intervyu berdi",
+      "pic": "🎙️"
+     },
+     {
+      "w": "статья",
+      "pos": "",
+      "uz": "maqola",
+      "ex": "Статья вышла в субботу. — Maqola shanba kuni chiqdi",
+      "pic": "📄"
+     },
+     {
+      "w": "отрицать",
+      "pos": "",
+      "uz": "inkor etmoq",
+      "ex": "Он отрицает свою вину. — U o‘z aybini inkor etyapti",
+      "pic": "🙅"
+     },
+     {
+      "w": "репортёр",
+      "pos": "",
+      "uz": "reportyor",
+      "ex": "Репортёр первым приехал на место события. — Reportyor voqea joyiga birinchi bo‘lib keldi",
+      "pic": "🎥"
+     },
+     {
+      "w": "уточнять",
+      "pos": "",
+      "uz": "aniqlashtirmoq",
+      "ex": "Журналист уточняет время и место. — Jurnalist vaqt va joyni aniqlashtiryapti",
+      "pic": "✅"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«jurnalist» ruschada qaysi?",
+      "opts": [
+       "звенеть",
+       "молоток",
+       "журналист",
+       "тур"
+      ],
+      "a": "журналист",
+      "why": "[[Журналист пишет статью о школе.]] — Jurnalist maktab haqida maqola yozyapti.",
+      "sayA": "журналист"
+     },
+     {
+      "t": "mcq",
+      "q": "«reportyor» ruschada qaysi?",
+      "opts": [
+       "пикник",
+       "расписание",
+       "репортёр",
+       "спрашивать"
+      ],
+      "a": "репортёр",
+      "why": "[[Репортёр первым приехал на место события.]] — Reportyor voqea joyiga birinchi bo‘lib keldi.",
+      "sayA": "репортёр"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bufet",
+       "roman",
+       "xabar bermoq",
+       "lastlar (suzish uchun)"
+      ],
+      "a": "xabar bermoq",
+      "why": "[[сообщать]] — xabar bermoq.",
+      "say": "сообщать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[журналист]] — ma’nosi?",
+      "opts": [
+       "pochta indeksi",
+       "(transportda) olib bormoq",
+       "jurnalist",
+       "traktor"
+      ],
+      "a": "jurnalist",
+      "why": "[[Журналист пишет статью о школе.]] — Jurnalist maktab haqida maqola yozyapti.",
+      "say": "журналист"
+     },
+     {
+      "t": "mcq",
+      "q": "[[репортёр]] — ma’nosi?",
+      "opts": [
+       "reportyor",
+       "markaz",
+       "ishonmoq",
+       "rasm, kartina"
+      ],
+      "a": "reportyor",
+      "why": "[[Репортёр первым приехал на место события.]] — Reportyor voqea joyiga birinchi bo‘lib keldi.",
+      "say": "репортёр"
+     },
+     {
+      "t": "mcq",
+      "q": "«manba» ruschada qaysi?",
+      "opts": [
+       "источник",
+       "полотенце",
+       "бассейн",
+       "спорить"
+      ],
+      "a": "источник",
+      "why": "[[Журналист не назвал свой источник.]] — Jurnalist o‘z manbasini aytmadi.",
+      "sayA": "источник"
+     },
+     {
+      "t": "mcq",
+      "q": "«yangiliklar soni (dasturi)» ruschada qaysi?",
+      "opts": [
+       "послезавтра",
+       "тысяча",
+       "выпуск новостей",
+       "лестница"
+      ],
+      "a": "выпуск новостей",
+      "why": "[[Вечерний выпуск новостей начинается в восемь.]] — Kechki yangiliklar soat sakkizda boshlanadi.",
+      "sayA": "выпуск новостей"
+     },
+     {
+      "t": "mcq",
+      "q": "«voqea» ruschada qaysi?",
+      "opts": [
+       "обещание",
+       "мелодия",
+       "перрон",
+       "событие"
+      ],
+      "a": "событие",
+      "why": "[[Это событие изменило наш город.]] — Bu voqea shahrimizni o‘zgartirdi.",
+      "sayA": "событие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[утверждать]] — ma’nosi?",
+      "opts": [
+       "ta’til",
+       "da’vo qilmoq",
+       "o‘ttiz",
+       "og‘irlikda bo‘lmoq, tosh bosmoq"
+      ],
+      "a": "da’vo qilmoq",
+      "why": "[[Сосед утверждает, что видел волка.]] — Qo‘shni bo‘ri ko‘rganini da’vo qilyapti.",
+      "say": "утверждать"
+     },
+     {
+      "t": "mcq",
+      "q": "«inkor etmoq» ruschada qaysi?",
+      "opts": [
+       "вход",
+       "репортёр",
+       "мост",
+       "отрицать"
+      ],
+      "a": "отрицать",
+      "why": "[[Он отрицает свою вину.]] — U o‘z aybini inkor etyapti.",
+      "sayA": "отрицать"
+     },
+     {
+      "t": "mcq",
+      "q": "«maqola» ruschada qaysi?",
+      "opts": [
+       "водопад",
+       "серьёзный",
+       "статья",
+       "аптечка"
+      ],
+      "a": "статья",
+      "why": "[[Статья вышла в субботу.]] — Maqola shanba kuni chiqdi.",
+      "sayA": "статья"
+     },
+     {
+      "t": "mcq",
+      "q": "[[уточнять]] — ma’nosi?",
+      "opts": [
+       "to‘g‘nog‘ich",
+       "aniqlashtirmoq",
+       "ishonmoq",
+       "baliq ovi"
+      ],
+      "a": "aniqlashtirmoq",
+      "why": "[[Журналист уточняет время и место.]] — Jurnalist vaqt va joyni aniqlashtiryapti.",
+      "say": "уточнять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[статья]] — ma’nosi?",
+      "opts": [
+       "orzu",
+       "maqola",
+       "operatsiya",
+       "roppa-rosa"
+      ],
+      "a": "maqola",
+      "why": "[[Статья вышла в субботу.]] — Maqola shanba kuni chiqdi.",
+      "say": "статья"
+     },
+     {
+      "t": "mcq",
+      "q": "«zilzila» ruschada qaysi?",
+      "opts": [
+       "буква",
+       "землетрясение",
+       "решаться",
+       "маска"
+      ],
+      "a": "землетрясение",
+      "why": "[[Ночью было слабое землетрясение.]] — Tunda kuchsiz zilzila bo‘ldi.",
+      "sayA": "землетрясение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сообщать]] — ma’nosi?",
+      "opts": [
+       "muddat",
+       "taqdir",
+       "xabar bermoq",
+       "qaynatib pishirmoq"
+      ],
+      "a": "xabar bermoq",
+      "why": "[[Радио сообщает о погоде.]] — Radio ob-havo haqida xabar beradi.",
+      "say": "сообщать"
+     },
+     {
+      "t": "mcq",
+      "q": "«da’vo qilmoq» ruschada qaysi?",
+      "opts": [
+       "утверждать",
+       "погода",
+       "тяжесть",
+       "меню"
+      ],
+      "a": "утверждать",
+      "why": "[[Сосед утверждает, что видел волка.]] — Qo‘shni bo‘ri ko‘rganini da’vo qilyapti.",
+      "sayA": "утверждать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[заявлять]] — ma’nosi?",
+      "opts": [
+       "bayonot bermoq, ma’lum qilmoq",
+       "keyin",
+       "yoqmoq",
+       "ish, yumush"
+      ],
+      "a": "bayonot bermoq, ma’lum qilmoq",
+      "why": "[[Директор заявляет, что завод работает.]] — Direktor zavod ishlayotganini ma’lum qilmoqda.",
+      "say": "заявлять"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qoida",
+       "tez yordam",
+       "manba",
+       "hech qachon"
+      ],
+      "a": "manba",
+      "why": "[[источник]] — manba.",
+      "say": "источник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отрицать]] — ma’nosi?",
+      "opts": [
+       "mix",
+       "kuyov, qizining eri",
+       "inkor etmoq",
+       "tumov"
+      ],
+      "a": "inkor etmoq",
+      "why": "[[Он отрицает свою вину.]] — U o‘z aybini inkor etyapti.",
+      "say": "отрицать"
+     },
+     {
+      "t": "mcq",
+      "q": "«xabar bermoq» ruschada qaysi?",
+      "opts": [
+       "рубашка",
+       "сообщать",
+       "староста",
+       "талант"
+      ],
+      "a": "сообщать",
+      "why": "[[Радио сообщает о погоде.]] — Radio ob-havo haqida xabar beradi.",
+      "sayA": "сообщать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[выпуск новостей]] — ma’nosi?",
+      "opts": [
+       "xatcho‘p",
+       "bezak",
+       "gapirib bermoq, hikoya qilmoq",
+       "yangiliklar soni (dasturi)"
+      ],
+      "a": "yangiliklar soni (dasturi)",
+      "why": "[[Вечерний выпуск новостей начинается в восемь.]] — Kechki yangiliklar soat sakkizda boshlanadi.",
+      "say": "выпуск новостей"
+     },
+     {
+      "t": "mcq",
+      "q": "[[событие]] — ma’nosi?",
+      "opts": [
+       "posyolka, kichik aholi joyi",
+       "shashlik, kabob",
+       "ming",
+       "voqea"
+      ],
+      "a": "voqea",
+      "why": "[[Это событие изменило наш город.]] — Bu voqea shahrimizni o‘zgartirdi.",
+      "say": "событие"
+     },
+     {
+      "t": "mcq",
+      "q": "«intervyu» ruschada qaysi?",
+      "opts": [
+       "слушатель",
+       "пещера",
+       "поездка",
+       "интервью"
+      ],
+      "a": "интервью",
+      "why": "[[Актёр дал нам короткое интервью.]] — Aktyor bizga qisqa intervyu berdi.",
+      "sayA": "интервью"
+     },
+     {
+      "t": "mcq",
+      "q": "[[землетрясение]] — ma’nosi?",
+      "opts": [
+       "uch yuz",
+       "kurs",
+       "bir vaqtda",
+       "zilzila"
+      ],
+      "a": "zilzila",
+      "why": "[[Ночью было слабое землетрясение.]] — Tunda kuchsiz zilzila bo‘ldi.",
+      "say": "землетрясение"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘shmoq, qo‘shimcha qilmoq» ruschada qaysi?",
+      "opts": [
+       "столовая",
+       "кладовка",
+       "ждать",
+       "добавлять"
+      ],
+      "a": "добавлять",
+      "why": "[[Ведущий добавляет, что вход свободный.]] — Boshlovchi kirish bepulligini qo‘shimcha qilyapti.",
+      "sayA": "добавлять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[интервью]] — ma’nosi?",
+      "opts": [
+       "jimjit, tinch",
+       "intervyu",
+       "aktyor",
+       "(piyoda) borib turmoq, yurmoq"
+      ],
+      "a": "intervyu",
+      "why": "[[Актёр дал нам короткое интервью.]] — Aktyor bizga qisqa intervyu berdi.",
+      "say": "интервью"
+     },
+     {
+      "t": "mcq",
+      "q": "[[источник]] — ma’nosi?",
+      "opts": [
+       "keyin",
+       "manba",
+       "yashamoq",
+       "o‘rkach"
+      ],
+      "a": "manba",
+      "why": "[[Журналист не назвал свой источник.]] — Jurnalist o‘z manbasini aytmadi.",
+      "say": "источник"
+     },
+     {
+      "t": "mcq",
+      "q": "«bayonot bermoq, ma’lum qilmoq» ruschada qaysi?",
+      "opts": [
+       "масло",
+       "с удовольствием",
+       "постепенно",
+       "заявлять"
+      ],
+      "a": "заявлять",
+      "why": "[[Директор заявляет, что завод работает.]] — Direktor zavod ishlayotganini ma’lum qilmoqda.",
+      "sayA": "заявлять"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "intervyu",
+       "jinsi shim",
+       "arqon",
+       "bo‘yoq"
+      ],
+      "a": "intervyu",
+      "why": "[[интервью]] — intervyu.",
+      "say": "интервью"
+     },
+     {
+      "t": "mcq",
+      "q": "[[добавлять]] — ma’nosi?",
+      "opts": [
+       "sayohatchi",
+       "xona",
+       "qo‘shmoq, qo‘shimcha qilmoq",
+       "qumdon (bolalar o‘ynaydigan)"
+      ],
+      "a": "qo‘shmoq, qo‘shimcha qilmoq",
+      "why": "[[Ведущий добавляет, что вход свободный.]] — Boshlovchi kirish bepulligini qo‘shimcha qilyapti.",
+      "say": "добавлять"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "buyurtma",
+       "(transportda) borib turmoq",
+       "qarindosh",
+       "zilzila"
+      ],
+      "a": "zilzila",
+      "why": "[[землетрясение]] — zilzila.",
+      "say": "землетрясение"
+     },
+     {
+      "t": "mcq",
+      "q": "«aniqlashtirmoq» ruschada qaysi?",
+      "opts": [
+       "уточнять",
+       "турникет",
+       "ваза",
+       "простуда"
+      ],
+      "a": "уточнять",
+      "why": "[[Журналист уточняет время и место.]] — Jurnalist vaqt va joyni aniqlashtiryapti.",
+      "sayA": "уточнять"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Новости недели\nХорошая новость. В Бухаре студенты сделали приложение, которое помогает туристам не потеряться в старом городе. По словам автора идеи, Нодиры, она придумала его после случая на улице. Пожилой турист спросил её, где находится его гостиница, но не помнил ни названия, ни адреса. Они искали её два часа. Теперь программа сама спрашивает, нужна ли человеку помощь, и показывает дорогу на восьми языках.\nСтранная новость. Житель маленького посёлка попросил полицию, чтобы она нашла его велосипед. Полицейские спросили, когда он видел его в последний раз. Мужчина ответил, что накануне ездил на нём в магазин. Через час велосипед нашли: он стоял у магазина. Оказалось, что хозяин забыл о нём и вернулся домой пешком. Он сказал, что это была полезная прогулка.\nГрустная новость. Директор старого кинотеатра объявил, что зал закрывается на ремонт. «Не волнуйтесь, мы вернёмся через год», — добавил он. Зрители попросили, чтобы старые красные кресла не выбрасывали. Директор пообещал, что каждый сможет взять одно кресло домой. Говорят, что очередь за креслами уже длиннее, чем когда-то была за билетами.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ilova kimga yordam beradi?",
+      "opts": [
+       "tomoshabinlarga",
+       "talabalarga",
+       "politsiyachilarga",
+       "sayyohlarga"
+      ],
+      "a": "sayyohlarga",
+      "why": "[[приложение, которое помогает туристам не потеряться]]",
+      "sayA": "приложение, которое помогает туристам не потеряться"
+     },
+     {
+      "t": "mcq",
+      "q": "Ilova necha tilda ishlaydi?",
+      "opts": [
+       "uch",
+       "ikki",
+       "o‘n",
+       "sakkiz"
+      ],
+      "a": "sakkiz",
+      "why": "[[показывает дорогу на восьми языках]]",
+      "sayA": "показывает дорогу на восьми языках"
+     },
+     {
+      "t": "mcq",
+      "q": "Velosiped qayerda ekan?",
+      "opts": [
+       "uyda",
+       "parkda",
+       "politsiyada",
+       "do‘kon yonida"
+      ],
+      "a": "do‘kon yonida",
+      "why": "[[он стоял у магазина]]",
+      "sayA": "он стоял у магазина"
+     },
+     {
+      "t": "mcq",
+      "q": "Tomoshabinlar nima iltimos qilishdi?",
+      "opts": [
+       "yangi film ko‘rsatishni",
+       "chiptani arzonlatishni",
+       "eski kreslolarni tashlamaslikni",
+       "zalni yopmaslikni"
+      ],
+      "a": "eski kreslolarni tashlamaslikni",
+      "why": "[[чтобы старые красные кресла не выбрасывали]]",
+      "sayA": "чтобы старые красные кресла не выбрасывали"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Утренний эфир",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Доброе утро! Сегодня у нас в гостях корреспондент Дмитрий. Говорят, что вы были в ста городах.\nB: Это слух! Я был только в восьмидесяти.\nA: Слушатели спрашивают, какое интервью было самым трудным.\nB: Интервью с мальчиком, которому было пять лет. Он на всё отвечал, что это секрет.\nA: А о чём вы его спросили?\nB: Я спросил, как он нашёл дорогу домой из леса.\nA: И что он сказал в конце?\nB: Он попросил, чтобы я наклонился, и сказал, что его привела собака.\nA: Прекрасно! А что вы посоветуете молодым журналистам?\nB: Я советую им спрашивать, слушать и проверять каждое слово.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он попросил, чтобы я наклонился, и сказал, что его привела собака.",
+       "Доброе утро! Сегодня у нас в гостях корреспондент Дмитрий. Говорят, что вы были в ста городах.",
+       "Интервью с мальчиком, которому было пять лет. Он на всё отвечал, что это секрет.",
+       "И что он сказал в конце?"
+      ],
+      "a": "Доброе утро! Сегодня у нас в гостях корреспондент Дмитрий. Говорят, что вы были в ста городах.",
+      "why": "[[Доброе утро! Сегодня у нас в гостях корреспондент Дмитрий. Говорят, что вы были в ста городах.]]",
+      "say": "Доброе утро! Сегодня у нас в гостях корреспондент Дмитрий. Говорят, что вы были в ста городах."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Прекрасно! А что вы посоветуете молодым журналистам?",
+       "А о чём вы его спросили?",
+       "Доброе утро! Сегодня у нас в гостях корреспондент Дмитрий. Говорят, что вы были в ста городах.",
+       "Это слух! Я был только в восьмидесяти."
+      ],
+      "a": "Это слух! Я был только в восьмидесяти.",
+      "why": "[[Это слух! Я был только в восьмидесяти.]]",
+      "say": "Это слух! Я был только в восьмидесяти."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Слушатели спрашивают, какое интервью было самым трудным.",
+       "Это слух! Я был только в восьмидесяти.",
+       "И что он сказал в конце?",
+       "А о чём вы его спросили?"
+      ],
+      "a": "Слушатели спрашивают, какое интервью было самым трудным.",
+      "why": "[[Слушатели спрашивают, какое интервью было самым трудным.]]",
+      "say": "Слушатели спрашивают, какое интервью было самым трудным."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я советую им спрашивать, слушать и проверять каждое слово.",
+       "Интервью с мальчиком, которому было пять лет. Он на всё отвечал, что это секрет.",
+       "И что он сказал в конце?",
+       "А о чём вы его спросили?"
+      ],
+      "a": "Интервью с мальчиком, которому было пять лет. Он на всё отвечал, что это секрет.",
+      "why": "[[Интервью с мальчиком, которому было пять лет. Он на всё отвечал, что это секрет.]]",
+      "say": "Интервью с мальчиком, которому было пять лет. Он на всё отвечал, что это секрет."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он попросил, чтобы я наклонился, и сказал, что его привела собака.",
+       "Это слух! Я был только в восьмидесяти.",
+       "А о чём вы его спросили?",
+       "Я спросил, как он нашёл дорогу домой из леса."
+      ],
+      "a": "А о чём вы его спросили?",
+      "why": "[[А о чём вы его спросили?]]",
+      "say": "А о чём вы его спросили?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Слушатели спрашивают, какое интервью было самым трудным.",
+       "И что он сказал в конце?",
+       "Я спросил, как он нашёл дорогу домой из леса.",
+       "Прекрасно! А что вы посоветуете молодым журналистам?"
+      ],
+      "a": "Я спросил, как он нашёл дорогу домой из леса.",
+      "why": "[[Я спросил, как он нашёл дорогу домой из леса.]]",
+      "say": "Я спросил, как он нашёл дорогу домой из леса."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И что он сказал в конце?",
+       "Я советую им спрашивать, слушать и проверять каждое слово.",
+       "Он попросил, чтобы я наклонился, и сказал, что его привела собака.",
+       "Интервью с мальчиком, которому было пять лет. Он на всё отвечал, что это секрет."
+      ],
+      "a": "И что он сказал в конце?",
+      "why": "[[И что он сказал в конце?]]",
+      "say": "И что он сказал в конце?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это слух! Я был только в восьмидесяти.",
+       "Доброе утро! Сегодня у нас в гостях корреспондент Дмитрий. Говорят, что вы были в ста городах.",
+       "Он попросил, чтобы я наклонился, и сказал, что его привела собака.",
+       "Интервью с мальчиком, которому было пять лет. Он на всё отвечал, что это секрет."
+      ],
+      "a": "Он попросил, чтобы я наклонился, и сказал, что его привела собака.",
+      "why": "[[Он попросил, чтобы я наклонился, и сказал, что его привела собака.]]",
+      "say": "Он попросил, чтобы я наклонился, и сказал, что его привела собака."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Доброе утро! Сегодня у нас в гостях корреспондент Дмитрий. Говорят, что вы были в ста городах.",
+       "Он попросил, чтобы я наклонился, и сказал, что его привела собака.",
+       "Прекрасно! А что вы посоветуете молодым журналистам?",
+       "Я советую им спрашивать, слушать и проверять каждое слово."
+      ],
+      "a": "Прекрасно! А что вы посоветуете молодым журналистам?",
+      "why": "[[Прекрасно! А что вы посоветуете молодым журналистам?]]",
+      "say": "Прекрасно! А что вы посоветуете молодым журналистам?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Слушатели спрашивают, какое интервью было самым трудным.",
+       "А о чём вы его спросили?",
+       "Доброе утро! Сегодня у нас в гостях корреспондент Дмитрий. Говорят, что вы были в ста городах.",
+       "Я советую им спрашивать, слушать и проверять каждое слово."
+      ],
+      "a": "Я советую им спрашивать, слушать и проверять каждое слово.",
+      "why": "[[Я советую им спрашивать, слушать и проверять каждое слово.]]",
+      "say": "Я советую им спрашивать, слушать и проверять каждое слово."
+     },
+     {
+      "t": "mcq",
+      "q": "Dmitriy nechta shaharda bo‘lgan?",
+      "opts": [
+       "8 ta",
+       "100 ta",
+       "18 ta",
+       "80 ta"
+      ],
+      "a": "80 ta",
+      "why": "[[Я был только в восьмидесяти.]]",
+      "say": "Это слух! Я был только в восьмидесяти."
+     },
+     {
+      "t": "mcq",
+      "q": "Bola hamma savolga nima deb javob bergan?",
+      "opts": [
+       "bu sir, deb",
+       "esimda yo‘q, deb",
+       "ha, deb",
+       "bilmayman, deb"
+      ],
+      "a": "bu sir, deb",
+      "why": "[[Он на всё отвечал, что это секрет.]]",
+      "say": "Интервью с мальчиком, которому было пять лет. Он на всё отвечал, что это секрет."
+     },
+     {
+      "t": "mcq",
+      "q": "Bolani uyga kim olib kelgan?",
+      "opts": [
+       "muxbir",
+       "it",
+       "qutqaruvchi",
+       "onasi"
+      ],
+      "a": "it",
+      "why": "[[его привела собака]]",
+      "say": "Он попросил, чтобы я наклонился, и сказал, что его привела собака."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "«Hafta yangiligi»ni yozing: nima bo‘ldi, kim nima dedi, nima so‘rashdi, nima iltimos qilishdi (что, ли, чтобы, so‘roq so‘zi, bitta ko‘chirma gap).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 55,
+    "min_words": 55,
+    "model": "Главная новость недели: в нашем дворе открыли маленькую библиотеку. Сосед Иван Петрович сообщил, что сам сделал полки. Дети спросили, можно ли брать книги домой. Он ответил, что можно, и попросил, чтобы все их возвращали. Одна женщина спросила, когда библиотека работает. «Днём и ночью!» — ответил он. Корреспондент, который приехал вечером, спросил, сколько там книг. Говорят, что скоро такие библиотеки появятся в каждом дворе.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

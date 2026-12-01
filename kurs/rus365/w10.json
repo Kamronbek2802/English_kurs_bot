@@ -1,0 +1,4781 @@
+[
+ {
+  "day": 64,
+  "title": "Новая рубашка — Sifat va rod",
+  "focus": "Kiyim-kechakni sifat bilan to‘g‘ri moslab tasvirlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Новая рубашка — Sifat va rod",
+    "min": 12,
+    "explain": "O‘zbekchada sifat o‘zgarmaydi: yangi ko‘ylak, yangi kiyimlar. **Ruschada sifat otga moslashadi** — rod va songa qarab:\n\n**он → -ый**: [[новый костюм]] — yangi kostyum\n**она → -ая**: [[новая рубашка]] — yangi ko‘ylak\n**оно → -ое**: [[новое платье]] — yangi ko‘ylak (ayollarniki)\n**они → -ые**: [[новые брюки]] — yangi shim\n\nSavol ham moslashadi:\n[[Какой это костюм?]] — Bu qanday kostyum?\n[[Какая это рубашка?]] — Bu qanday ko‘ylak?\n[[Какое это платье?]] — Bu qanday ko‘ylak?\n[[Какие это брюки?]] — Bu qanday shim?\n\nYana misollar:\n[[Это старый дом.]] — Bu eski uy.\n[[Это красивая юбка.]] — Bu chiroyli yubka.\n[[У меня есть новое платье.]] — Menda yangi ko‘ylak bor.\n[[У Максима старые брюки.]] — Maksimning shimi eski.\n\nSifat ikki xil joyda kelishi mumkin, shakl o‘zgarmaydi: [[Это новая куртка.]] — Bu yangi kurtka. [[Куртка новая.]] — Kurtka yangi.\n\n**Kimda?** — tayyor shakllar: [[у папы]] — dadamda, [[у Лолы]] — Lolada, [[у сестры]] — opamda, [[у Максима]] — Maksimda.\n\n**Talaffuz:** urg‘usiz **-ая** va **-ое** deyarli bir xil eshitiladi, lekin yozilishi farq qiladi: otning rodiga qarang.\n\n⚠️ [[брюки]] (shim) — ruschada faqat ko‘plik: [[Где мои брюки?]] — Shimim qani?\n⚠️ [[рубашка]] — erkaklar ko‘ylagi (tugmali), [[платье]] — ayollar ko‘ylagi. O‘zbekchada ikkalasi ham «ko‘ylak».\n⚠️ [[обувь]] (oyoq kiyim) — ayol rodi va faqat birlikda: [[новая обувь]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Это нов___ рубашка.]]",
+      "opts": [
+       "ый",
+       "ая",
+       "ые",
+       "ое"
+      ],
+      "a": "ая",
+      "why": "Рубашка — она → **-ая**: [[новая рубашка]].",
+      "sayA": "Это новая рубашка."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это красив___ платье.]]",
+      "opts": [
+       "ое",
+       "ый",
+       "ая",
+       "ые"
+      ],
+      "a": "ое",
+      "why": "Платье — оно → **-ое**: [[красивое платье]].",
+      "sayA": "Это красивое платье."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Где мои стар___ брюки?]]",
+      "opts": [
+       "ая",
+       "ые",
+       "ый",
+       "ое"
+      ],
+      "a": "ые",
+      "why": "Брюки — ko‘plik → **-ые**: [[старые брюки]].",
+      "sayA": "Где мои старые брюки?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ это куртка?]]",
+      "opts": [
+       "Какая",
+       "Какое",
+       "Какие",
+       "Какой"
+      ],
+      "a": "Какая",
+      "why": "Куртка — она → [[какая]].",
+      "sayA": "Какая это куртка?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ это платье?]]",
+      "opts": [
+       "Какое",
+       "Какой",
+       "Какие",
+       "Какая"
+      ],
+      "a": "Какое",
+      "why": "Платье — оно → [[какое]].",
+      "sayA": "Какое это платье?"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi birikma to‘g‘ri?",
+      "opts": [
+       "новый обувь",
+       "новое обувь",
+       "новые обувь",
+       "новая обувь"
+      ],
+      "a": "новая обувь",
+      "why": "Обувь — ayol rodi: [[новая обувь]].",
+      "sayA": "новая обувь"
+     },
+     {
+      "t": "gap",
+      "q": "«Chiroyli yubka»: ___ юбка",
+      "a": "красивая",
+      "why": "Юбка — она: [[красивая юбка]].",
+      "sayA": "красивая юбка"
+     },
+     {
+      "t": "gap",
+      "q": "«Yangi shapka»: ___ шапка",
+      "a": "новая",
+      "why": "Шапка — она: [[новая шапка]].",
+      "sayA": "новая шапка"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "одежда",
+      "pos": "",
+      "uz": "kiyim, kiyim-kechak",
+      "ex": "Это моя новая одежда. — Bu mening yangi kiyimim",
+      "pic": "👚"
+     },
+     {
+      "w": "рубашка",
+      "pos": "",
+      "uz": "ko‘ylak (erkaklarniki)",
+      "ex": "У папы новая рубашка. — Dadamning ko‘ylagi yangi",
+      "pic": "👔"
+     },
+     {
+      "w": "платье",
+      "pos": "",
+      "uz": "ko‘ylak (ayollarniki)",
+      "ex": "Какое красивое платье! — Qanday chiroyli ko‘ylak!",
+      "pic": "👗"
+     },
+     {
+      "w": "куртка",
+      "pos": "",
+      "uz": "kurtka",
+      "ex": "Где моя старая куртка? — Eski kurtkam qani?",
+      "pic": "🧥"
+     },
+     {
+      "w": "брюки",
+      "pos": "",
+      "uz": "shim",
+      "ex": "Эти брюки очень дорогие. — Bu shim juda qimmat",
+      "pic": "👖"
+     },
+     {
+      "w": "юбка",
+      "pos": "",
+      "uz": "yubka",
+      "ex": "У Лолы новая юбка. — Lolaning yubkasi yangi",
+      "pic": "💃"
+     },
+     {
+      "w": "обувь",
+      "pos": "",
+      "uz": "oyoq kiyim",
+      "ex": "Обувь стоит у двери. — Oyoq kiyim eshik oldida turibdi",
+      "pic": "👞"
+     },
+     {
+      "w": "шапка",
+      "pos": "",
+      "uz": "shapka, qalpoq",
+      "ex": "Зимой нужна шапка. — Qishda shapka kerak",
+      "pic": "🧢"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«oyoq kiyim» ruschada qaysi?",
+      "opts": [
+       "среда",
+       "сон",
+       "обувь",
+       "ждать"
+      ],
+      "a": "обувь",
+      "why": "[[Обувь стоит у двери.]] — Oyoq kiyim eshik oldida turibdi.",
+      "sayA": "обувь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[платье]] — ma’nosi?",
+      "opts": [
+       "qit’a",
+       "ko‘ylak (ayollarniki)",
+       "nol",
+       "raqs tushmoq"
+      ],
+      "a": "ko‘ylak (ayollarniki)",
+      "why": "[[Какое красивое платье!]] — Qanday chiroyli ko‘ylak!.",
+      "say": "платье"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обувь]] — ma’nosi?",
+      "opts": [
+       "gramm",
+       "oyoq kiyim",
+       "burchak",
+       "sovun"
+      ],
+      "a": "oyoq kiyim",
+      "why": "[[Обувь стоит у двери.]] — Oyoq kiyim eshik oldida turibdi.",
+      "say": "обувь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kiyim, kiyim-kechak",
+       "mushuk (erkak)",
+       "qiz (yosh, katta)",
+       "shapka, qalpoq"
+      ],
+      "a": "shapka, qalpoq",
+      "why": "[[шапка]] — shapka, qalpoq.",
+      "say": "шапка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рубашка]] — ma’nosi?",
+      "opts": [
+       "ko‘ylak (erkaklarniki)",
+       "oy (osmonda)",
+       "arzon (arzonga)",
+       "qassob"
+      ],
+      "a": "ko‘ylak (erkaklarniki)",
+      "why": "[[У папы новая рубашка.]] — Dadamning ko‘ylagi yangi.",
+      "say": "рубашка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ko‘ylak (ayollarniki)",
+       "kassa",
+       "mushuk (erkak)",
+       "bobo, buva"
+      ],
+      "a": "ko‘ylak (ayollarniki)",
+      "why": "[[платье]] — ko‘ylak (ayollarniki).",
+      "say": "платье"
+     },
+     {
+      "t": "mcq",
+      "q": "[[шапка]] — ma’nosi?",
+      "opts": [
+       "yil",
+       "shapka, qalpoq",
+       "o‘n",
+       "uzuk"
+      ],
+      "a": "shapka, qalpoq",
+      "why": "[[Зимой нужна шапка.]] — Qishda shapka kerak.",
+      "say": "шапка"
+     },
+     {
+      "t": "mcq",
+      "q": "«kurtka» ruschada qaysi?",
+      "opts": [
+       "север",
+       "деревня",
+       "куртка",
+       "аэропорт"
+      ],
+      "a": "куртка",
+      "why": "[[Где моя старая куртка?]] — Eski kurtkam qani?.",
+      "sayA": "куртка"
+     },
+     {
+      "t": "mcq",
+      "q": "«kiyim, kiyim-kechak» ruschada qaysi?",
+      "opts": [
+       "сдача",
+       "жизнь",
+       "помогать",
+       "одежда"
+      ],
+      "a": "одежда",
+      "why": "[[Это моя новая одежда.]] — Bu mening yangi kiyimim.",
+      "sayA": "одежда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[одежда]] — ma’nosi?",
+      "opts": [
+       "darvoza",
+       "tushlik qilmoq",
+       "kiyim, kiyim-kechak",
+       "sumka"
+      ],
+      "a": "kiyim, kiyim-kechak",
+      "why": "[[Это моя новая одежда.]] — Bu mening yangi kiyimim.",
+      "say": "одежда"
+     },
+     {
+      "t": "mcq",
+      "q": "«shim» ruschada qaysi?",
+      "opts": [
+       "шапка",
+       "имя",
+       "брюки",
+       "продавщица"
+      ],
+      "a": "брюки",
+      "why": "[[Эти брюки очень дорогие.]] — Bu shim juda qimmat.",
+      "sayA": "брюки"
+     },
+     {
+      "t": "mcq",
+      "q": "«shapka, qalpoq» ruschada qaysi?",
+      "opts": [
+       "звать",
+       "парк",
+       "шапка",
+       "опаздывать"
+      ],
+      "a": "шапка",
+      "why": "[[Зимой нужна шапка.]] — Qishda shapka kerak.",
+      "sayA": "шапка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ko‘ylak (erkaklarniki)",
+       "ko‘zoynak",
+       "vaqt",
+       "qo‘shni (ayol)"
+      ],
+      "a": "ko‘ylak (erkaklarniki)",
+      "why": "[[рубашка]] — ko‘ylak (erkaklarniki).",
+      "say": "рубашка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[брюки]] — ma’nosi?",
+      "opts": [
+       "teatr",
+       "shim",
+       "tarelka",
+       "joy, o‘rin"
+      ],
+      "a": "shim",
+      "why": "[[Эти брюки очень дорогие.]] — Bu shim juda qimmat.",
+      "say": "брюки"
+     },
+     {
+      "t": "mcq",
+      "q": "[[куртка]] — ma’nosi?",
+      "opts": [
+       "tugatmoq",
+       "xohlamoq",
+       "kurtka",
+       "tushlik"
+      ],
+      "a": "kurtka",
+      "why": "[[Где моя старая куртка?]] — Eski kurtkam qani?.",
+      "say": "куртка"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘ylak (ayollarniki)» ruschada qaysi?",
+      "opts": [
+       "килограмм",
+       "виноград",
+       "пить",
+       "платье"
+      ],
+      "a": "платье",
+      "why": "[[Какое красивое платье!]] — Qanday chiroyli ko‘ylak!.",
+      "sayA": "платье"
+     },
+     {
+      "t": "mcq",
+      "q": "«yubka» ruschada qaysi?",
+      "opts": [
+       "паспорт",
+       "или",
+       "юбка",
+       "санаторий"
+      ],
+      "a": "юбка",
+      "why": "[[У Лолы новая юбка.]] — Lolaning yubkasi yangi.",
+      "sayA": "юбка"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘ylak (erkaklarniki)» ruschada qaysi?",
+      "opts": [
+       "рубашка",
+       "завод",
+       "нет",
+       "лаборатория"
+      ],
+      "a": "рубашка",
+      "why": "[[У папы новая рубашка.]] — Dadamning ko‘ylagi yangi.",
+      "sayA": "рубашка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[юбка]] — ma’nosi?",
+      "opts": [
+       "tuxum",
+       "yubka",
+       "er-xotin",
+       "atom"
+      ],
+      "a": "yubka",
+      "why": "[[У Лолы новая юбка.]] — Lolaning yubkasi yangi.",
+      "say": "юбка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sumka",
+       "oyoq kiyim",
+       "xola, amma",
+       "o‘ng tomonda"
+      ],
+      "a": "oyoq kiyim",
+      "why": "[[обувь]] — oyoq kiyim.",
+      "say": "обувь"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Завтра праздник, и Мадина ищет одежду.\nНа кровати лежит красивое платье. Рядом лежит новая юбка.\n— Платье красивое, но старое, — говорит Мадина. — А юбка новая.\nВ шкафу висит новая куртка и старые брюки.\nМадина смотрит на часы. Уже девять часов!\nОна берёт новую юбку и куртку.\nПотом Мадина смотрит на ноги: «А где моя обувь?»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ko‘ylak qanday?",
+      "opts": [
+       "yangi va chiroyli",
+       "yangi, lekin qimmat",
+       "chiroyli, lekin eski",
+       "eski va xunuk"
+      ],
+      "a": "chiroyli, lekin eski",
+      "why": "[[Платье красивое, но старое.]]",
+      "sayA": "Платье красивое, но старое."
+     },
+     {
+      "t": "mcq",
+      "q": "Shkafda nima bor?",
+      "opts": [
+       "yangi kurtka va eski shim",
+       "ko‘ylak va yubka",
+       "shapka va kurtka",
+       "eski kurtka va yangi shim"
+      ],
+      "a": "yangi kurtka va eski shim",
+      "why": "[[В шкафу висит новая куртка и старые брюки.]]",
+      "sayA": "В шкафу висит новая куртка и старые брюки."
+     },
+     {
+      "t": "mcq",
+      "q": "Oxirida Madina nimani qidiradi?",
+      "opts": [
+       "yubkasini",
+       "oyoq kiyimini",
+       "ko‘ylagini",
+       "shapkasini"
+      ],
+      "a": "oyoq kiyimini",
+      "why": "[[А где моя обувь?]]",
+      "sayA": "А где моя обувь?"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yangi kiyim",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Наташа, какая красивая юбка!\nB: Спасибо! Это новая юбка. А рубашка старая.\nA: А какое у тебя платье?\nB: Платье тоже новое. Вот оно.\nA: Очень красивое! Сколько оно стоит?\nB: Три тысячи рублей.\nA: Это недорого!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Платье тоже новое. Вот оно.",
+       "А какое у тебя платье?",
+       "Три тысячи рублей.",
+       "Наташа, какая красивая юбка!"
+      ],
+      "a": "Наташа, какая красивая юбка!",
+      "why": "[[Наташа, какая красивая юбка!]]",
+      "say": "Наташа, какая красивая юбка!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Три тысячи рублей.",
+       "Платье тоже новое. Вот оно.",
+       "Это недорого!",
+       "Спасибо! Это новая юбка. А рубашка старая."
+      ],
+      "a": "Спасибо! Это новая юбка. А рубашка старая.",
+      "why": "[[Спасибо! Это новая юбка. А рубашка старая.]]",
+      "say": "Спасибо! Это новая юбка. А рубашка старая."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Три тысячи рублей.",
+       "Очень красивое! Сколько оно стоит?",
+       "А какое у тебя платье?",
+       "Наташа, какая красивая юбка!"
+      ],
+      "a": "А какое у тебя платье?",
+      "why": "[[А какое у тебя платье?]]",
+      "say": "А какое у тебя платье?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо! Это новая юбка. А рубашка старая.",
+       "А какое у тебя платье?",
+       "Очень красивое! Сколько оно стоит?",
+       "Платье тоже новое. Вот оно."
+      ],
+      "a": "Платье тоже новое. Вот оно.",
+      "why": "[[Платье тоже новое. Вот оно.]]",
+      "say": "Платье тоже новое. Вот оно."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А какое у тебя платье?",
+       "Наташа, какая красивая юбка!",
+       "Спасибо! Это новая юбка. А рубашка старая.",
+       "Очень красивое! Сколько оно стоит?"
+      ],
+      "a": "Очень красивое! Сколько оно стоит?",
+      "why": "[[Очень красивое! Сколько оно стоит?]]",
+      "say": "Очень красивое! Сколько оно стоит?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Платье тоже новое. Вот оно.",
+       "Три тысячи рублей.",
+       "Это недорого!",
+       "Наташа, какая красивая юбка!"
+      ],
+      "a": "Три тысячи рублей.",
+      "why": "[[Три тысячи рублей.]]",
+      "say": "Три тысячи рублей."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Наташа, какая красивая юбка!",
+       "Очень красивое! Сколько оно стоит?",
+       "А какое у тебя платье?",
+       "Это недорого!"
+      ],
+      "a": "Это недорого!",
+      "why": "[[Это недорого!]]",
+      "say": "Это недорого!"
+     },
+     {
+      "t": "mcq",
+      "q": "Natashaning qaysi kiyimi eski?",
+      "opts": [
+       "kurtkasi",
+       "ko‘ylagi (рубашка)",
+       "ko‘ylagi (платье)",
+       "yubkasi"
+      ],
+      "a": "ko‘ylagi (рубашка)",
+      "why": "[[А рубашка старая.]]",
+      "say": "Спасибо! Это новая юбка. А рубашка старая."
+     },
+     {
+      "t": "mcq",
+      "q": "Platye qanday?",
+      "opts": [
+       "eski",
+       "uzun",
+       "qimmat",
+       "yangi"
+      ],
+      "a": "yangi",
+      "why": "[[Платье тоже новое.]]",
+      "say": "Платье тоже новое. Вот оно."
+     },
+     {
+      "t": "mcq",
+      "q": "Platye qancha turadi?",
+      "opts": [
+       "3000 rubl",
+       "13000 rubl",
+       "2000 rubl",
+       "300 rubl"
+      ],
+      "a": "3000 rubl",
+      "why": "[[Три тысячи рублей.]]",
+      "say": "Три тысячи рублей."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu mening kiyimim. Menda yangi ko‘ylak (рубашка) va yangi shim bor. Kurtkam eski. Opamning ko‘ylagi chiroyli.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Это моя одежда. У меня есть новая рубашка и новые брюки. Моя куртка старая. У сестры красивое платье.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 65,
+  "title": "Какого цвета? — Ranglar",
+  "focus": "Narsalarning rangini aytasiz va so‘raysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Какого цвета? — Ranglar",
+    "min": 12,
+    "explain": "**Rangni so‘rash:** [[Какого цвета куртка?]] — Kurtka qanaqa rangda? (tayyor ibora). Javob: [[Куртка красная.]] — Kurtka qizil.\n\n**1. Oddiy sifat (-ый):** [[красный]], [[красная]], [[красное]], [[красные]]\nXuddi shunday: [[белый]], [[чёрный]], [[зелёный]], [[жёлтый]], [[серый]].\n\n**2. Urg‘u oxirida bo‘lsa (-ой):** erkak rodi **-ой**: [[голубой]], [[голубая]], [[голубое]], [[голубые]] (urg‘u: **голубОй**). [[большой]] va [[молодой]] ham shunday.\n\n**3. Yumshoq sifat (-ий):** [[синий]], [[синяя]], [[синее]], [[синие]]. Bu yerda -ый o‘rniga **-ий**, -ая o‘rniga **-яя**, -ое o‘rniga **-ее**, -ые o‘rniga **-ие**.\n\nMisollar:\n[[Это красная шапка.]] — Bu qizil shapka.\n[[Где моя синяя рубашка?]] — Ko‘k ko‘ylagim qani?\n[[Небо голубое.]] — Osmon havorang.\n[[Это синее платье.]] — Bu to‘q ko‘k ko‘ylak.\n[[У Тимура чёрные брюки.]] — Timurning shimi qora.\n[[Зелёный чай стоит дёшево.]] — Ko‘k choy arzon turadi.\n\n⚠️ O‘zbekcha «ko‘k» ruschada uchta rang bo‘ladi: [[синий]] — to‘q ko‘k, [[голубой]] — och ko‘k, havorang, [[зелёный]] — yashil. «Ko‘k choy» — [[зелёный чай]].\n⚠️ [[жёлтый]] va [[чёрный]] da **ё** doim urg‘uli: **жЁлтый, чЁрный**. Imlo: ж, ч dan keyin bu so‘zlarda **ё** yoziladi.\n⚠️ [[красный]] — qizil, [[красивый]] — chiroyli. Adashtirmang!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[У меня красн___ шапка.]]",
+      "opts": [
+       "ый",
+       "ые",
+       "ая",
+       "ое"
+      ],
+      "a": "ая",
+      "why": "Шапка — она: [[красная шапка]].",
+      "sayA": "У меня красная шапка."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ рубашка.]] (to‘q ko‘k)",
+      "opts": [
+       "синее",
+       "синий",
+       "синяя",
+       "синая"
+      ],
+      "a": "синяя",
+      "why": "Yumshoq sifat: [[синяя рубашка]].",
+      "sayA": "Это синяя рубашка."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ платье.]] (to‘q ko‘k)",
+      "opts": [
+       "синий",
+       "синое",
+       "синяя",
+       "синее"
+      ],
+      "a": "синее",
+      "why": "Оно + yumshoq: [[синее платье]].",
+      "sayA": "Это синее платье."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это ___ костюм.]] (havorang)",
+      "opts": [
+       "голубой",
+       "голубый",
+       "голубое",
+       "голубая"
+      ],
+      "a": "голубой",
+      "why": "Urg‘u oxirida: **-ой**. [[голубой костюм]]",
+      "sayA": "Это голубой костюм."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ko‘k choy» ruscha qanday?",
+      "opts": [
+       "голубой чай",
+       "зелёный чай",
+       "серый чай",
+       "синий чай"
+      ],
+      "a": "зелёный чай",
+      "why": "[[зелёный чай]].",
+      "sayA": "зелёный чай"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Где мои чёрн___ брюки?]]",
+      "opts": [
+       "ая",
+       "ые",
+       "ое",
+       "ый"
+      ],
+      "a": "ые",
+      "why": "Брюки — ko‘plik: [[чёрные брюки]].",
+      "sayA": "Где мои чёрные брюки?"
+     },
+     {
+      "t": "gap",
+      "q": "«Sariq ko‘ylak (платье)»: ___ платье",
+      "a": "жёлтое|желтое",
+      "why": "Оно: [[жёлтое платье]].",
+      "sayA": "жёлтое платье"
+     },
+     {
+      "t": "gap",
+      "q": "«Oq ko‘ylak (рубашка)»: ___ рубашка",
+      "a": "белая",
+      "why": "Она: [[белая рубашка]].",
+      "sayA": "белая рубашка"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "красный",
+      "pos": "",
+      "uz": "qizil",
+      "ex": "Это моя красная куртка. — Bu mening qizil kurtkam",
+      "pic": "🔴"
+     },
+     {
+      "w": "белый",
+      "pos": "",
+      "uz": "oq",
+      "ex": "Белый кот спит. — Oq mushuk uxlayapti",
+      "pic": "⚪"
+     },
+     {
+      "w": "чёрный",
+      "pos": "",
+      "uz": "qora",
+      "ex": "Где твоя чёрная шапка? — Qora shapkang qani?",
+      "pic": "⚫"
+     },
+     {
+      "w": "зелёный",
+      "pos": "",
+      "uz": "yashil",
+      "ex": "На рынке зелёные яблоки. — Bozorda yashil olmalar bor",
+      "pic": "🟢"
+     },
+     {
+      "w": "жёлтый",
+      "pos": "",
+      "uz": "sariq",
+      "ex": "Вот жёлтая дыня. — Mana sariq qovun",
+      "pic": "🟡"
+     },
+     {
+      "w": "синий",
+      "pos": "",
+      "uz": "to‘q ko‘k",
+      "ex": "Моя рубашка синяя. — Ko‘ylagim to‘q ko‘k",
+      "pic": "🔵"
+     },
+     {
+      "w": "голубой",
+      "pos": "",
+      "uz": "havorang, och ko‘k",
+      "ex": "Небо сегодня голубое. — Osmon bugun havorang",
+      "pic": "🩵"
+     },
+     {
+      "w": "серый",
+      "pos": "",
+      "uz": "kulrang",
+      "ex": "Серый кот сидит дома. — Kulrang mushuk uyda o‘tiribdi",
+      "pic": "🩶"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "daraxt, yog‘och",
+       "tortmoq (vaznini)",
+       "nevara (qiz)",
+       "kulrang"
+      ],
+      "a": "kulrang",
+      "why": "[[серый]] — kulrang.",
+      "say": "серый"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qora",
+       "limonad",
+       "erta, vaqtli",
+       "sochiq"
+      ],
+      "a": "qora",
+      "why": "[[чёрный]] — qora.",
+      "say": "чёрный"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dam olmoq",
+       "to‘q ko‘k",
+       "havorang, och ko‘k",
+       "do‘kon"
+      ],
+      "a": "havorang, och ko‘k",
+      "why": "[[голубой]] — havorang, och ko‘k.",
+      "say": "голубой"
+     },
+     {
+      "t": "mcq",
+      "q": "[[синий]] — ma’nosi?",
+      "opts": [
+       "chegirma",
+       "to‘q ko‘k",
+       "taklif qilmoq, chaqirmoq",
+       "tushunmoq"
+      ],
+      "a": "to‘q ko‘k",
+      "why": "[[Моя рубашка синяя.]] — Ko‘ylagim to‘q ko‘k.",
+      "say": "синий"
+     },
+     {
+      "t": "mcq",
+      "q": "«qora» ruschada qaysi?",
+      "opts": [
+       "чёрный",
+       "рядом",
+       "кухня",
+       "думать"
+      ],
+      "a": "чёрный",
+      "why": "[[Где твоя чёрная шапка?]] — Qora shapkang qani?.",
+      "sayA": "чёрный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[чёрный]] — ma’nosi?",
+      "opts": [
+       "o‘ng tomonda",
+       "nota",
+       "qora",
+       "tush payti"
+      ],
+      "a": "qora",
+      "why": "[[Где твоя чёрная шапка?]] — Qora shapkang qani?.",
+      "say": "чёрный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[голубой]] — ma’nosi?",
+      "opts": [
+       "qassob",
+       "kuylamoq",
+       "havorang, och ko‘k",
+       "chaqirmoq"
+      ],
+      "a": "havorang, och ko‘k",
+      "why": "[[Небо сегодня голубое.]] — Osmon bugun havorang.",
+      "say": "голубой"
+     },
+     {
+      "t": "mcq",
+      "q": "[[белый]] — ma’nosi?",
+      "opts": [
+       "tushlik qilmoq",
+       "eslab turmoq, yodda saqlamoq",
+       "yuz",
+       "oq"
+      ],
+      "a": "oq",
+      "why": "[[Белый кот спит.]] — Oq mushuk uxlayapti.",
+      "say": "белый"
+     },
+     {
+      "t": "mcq",
+      "q": "«kulrang» ruschada qaysi?",
+      "opts": [
+       "здание",
+       "ночь",
+       "континент",
+       "серый"
+      ],
+      "a": "серый",
+      "why": "[[Серый кот сидит дома.]] — Kulrang mushuk uyda o‘tiribdi.",
+      "sayA": "серый"
+     },
+     {
+      "t": "mcq",
+      "q": "«to‘q ko‘k» ruschada qaysi?",
+      "opts": [
+       "синий",
+       "видеть",
+       "курс",
+       "дерево"
+      ],
+      "a": "синий",
+      "why": "[[Моя рубашка синяя.]] — Ko‘ylagim to‘q ko‘k.",
+      "sayA": "синий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jurnal",
+       "kurtka",
+       "yashil",
+       "karavot, krovat"
+      ],
+      "a": "yashil",
+      "why": "[[зелёный]] — yashil.",
+      "say": "зелёный"
+     },
+     {
+      "t": "mcq",
+      "q": "«havorang, och ko‘k» ruschada qaysi?",
+      "opts": [
+       "брат",
+       "мак",
+       "голубой",
+       "салат"
+      ],
+      "a": "голубой",
+      "why": "[[Небо сегодня голубое.]] — Osmon bugun havorang.",
+      "sayA": "голубой"
+     },
+     {
+      "t": "mcq",
+      "q": "«yashil» ruschada qaysi?",
+      "opts": [
+       "аэропорт",
+       "карандаш",
+       "зелёный",
+       "как"
+      ],
+      "a": "зелёный",
+      "why": "[[На рынке зелёные яблоки.]] — Bozorda yashil olmalar bor.",
+      "sayA": "зелёный"
+     },
+     {
+      "t": "mcq",
+      "q": "«qizil» ruschada qaysi?",
+      "opts": [
+       "красный",
+       "спорт",
+       "обед",
+       "минута"
+      ],
+      "a": "красный",
+      "why": "[[Это моя красная куртка.]] — Bu mening qizil kurtkam.",
+      "sayA": "красный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жёлтый]] — ma’nosi?",
+      "opts": [
+       "yostiq",
+       "shisha (idish)",
+       "divan",
+       "sariq"
+      ],
+      "a": "sariq",
+      "why": "[[Вот жёлтая дыня.]] — Mana sariq qovun.",
+      "say": "жёлтый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[серый]] — ma’nosi?",
+      "opts": [
+       "raqam belgisi",
+       "kulrang",
+       "kutmoq",
+       "tushunarli, ravshan"
+      ],
+      "a": "kulrang",
+      "why": "[[Серый кот сидит дома.]] — Kulrang mushuk uyda o‘tiribdi.",
+      "say": "серый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[красный]] — ma’nosi?",
+      "opts": [
+       "avtobus",
+       "kech",
+       "qizil",
+       "arzon (arzonga)"
+      ],
+      "a": "qizil",
+      "why": "[[Это моя красная куртка.]] — Bu mening qizil kurtkam.",
+      "say": "красный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[зелёный]] — ma’nosi?",
+      "opts": [
+       "sabzavotlar",
+       "yashil",
+       "pishloq",
+       "shimol"
+      ],
+      "a": "yashil",
+      "why": "[[На рынке зелёные яблоки.]] — Bozorda yashil olmalar bor.",
+      "say": "зелёный"
+     },
+     {
+      "t": "mcq",
+      "q": "«oq» ruschada qaysi?",
+      "opts": [
+       "белый",
+       "дерево",
+       "петь",
+       "буква"
+      ],
+      "a": "белый",
+      "why": "[[Белый кот спит.]] — Oq mushuk uxlayapti.",
+      "sayA": "белый"
+     },
+     {
+      "t": "mcq",
+      "q": "«sariq» ruschada qaysi?",
+      "opts": [
+       "голубой",
+       "секунда",
+       "тётя",
+       "жёлтый"
+      ],
+      "a": "жёлтый",
+      "why": "[[Вот жёлтая дыня.]] — Mana sariq qovun.",
+      "sayA": "жёлтый"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Анна работает в магазине. У неё есть красная юбка и белая рубашка.\nПокупатель говорит: «Где у вас синяя куртка? Нет, чёрная. Нет, зелёная!»\nАнна говорит: «Вот зелёная куртка».\n— Нет, она тёмная. Какие ещё цвета есть?\n— Есть голубая, жёлтая, серая…\n— Жёлтая куртка есть? Покажите!\nПокупатель смотрит в зеркало: «О, какая красивая! Я беру! А чёрная где?»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Annaning yubkasi qanaqa rangda?",
+      "opts": [
+       "yashil",
+       "oq",
+       "qizil",
+       "sariq"
+      ],
+      "a": "qizil",
+      "why": "[[У неё есть красная юбка.]]",
+      "sayA": "У неё есть красная юбка."
+     },
+     {
+      "t": "mcq",
+      "q": "Xaridor birinchi qanday kurtka so‘radi?",
+      "opts": [
+       "yashil",
+       "to‘q ko‘k",
+       "kulrang",
+       "qora"
+      ],
+      "a": "to‘q ko‘k",
+      "why": "[[Где у вас синяя куртка?]]",
+      "sayA": "Где у вас синяя куртка?"
+     },
+     {
+      "t": "mcq",
+      "q": "Xaridorga qaysi kurtka chiroyli ko‘rindi?",
+      "opts": [
+       "qora",
+       "havorang",
+       "yashil",
+       "sariq"
+      ],
+      "a": "sariq",
+      "why": "[[Жёлтая куртка есть? Покажите!]]",
+      "sayA": "Жёлтая куртка есть? Покажите!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ranglar",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Ольга, какого цвета твоя новая куртка?\nB: Она голубая. А твоя?\nA: Моя чёрная. А брюки серые.\nB: А шапка тоже чёрная?\nA: Нет, шапка красная. Вот она.\nB: Красная шапка и чёрная куртка — очень красиво!\nA: Спасибо! А платье у меня жёлтое.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А шапка тоже чёрная?",
+       "Ольга, какого цвета твоя новая куртка?",
+       "Она голубая. А твоя?",
+       "Спасибо! А платье у меня жёлтое."
+      ],
+      "a": "Ольга, какого цвета твоя новая куртка?",
+      "why": "[[Ольга, какого цвета твоя новая куртка?]]",
+      "say": "Ольга, какого цвета твоя новая куртка?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ольга, какого цвета твоя новая куртка?",
+       "Красная шапка и чёрная куртка — очень красиво!",
+       "А шапка тоже чёрная?",
+       "Она голубая. А твоя?"
+      ],
+      "a": "Она голубая. А твоя?",
+      "why": "[[Она голубая. А твоя?]]",
+      "say": "Она голубая. А твоя?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Моя чёрная. А брюки серые.",
+       "Спасибо! А платье у меня жёлтое.",
+       "Красная шапка и чёрная куртка — очень красиво!",
+       "Нет, шапка красная. Вот она."
+      ],
+      "a": "Моя чёрная. А брюки серые.",
+      "why": "[[Моя чёрная. А брюки серые.]]",
+      "say": "Моя чёрная. А брюки серые."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Красная шапка и чёрная куртка — очень красиво!",
+       "Спасибо! А платье у меня жёлтое.",
+       "Она голубая. А твоя?",
+       "А шапка тоже чёрная?"
+      ],
+      "a": "А шапка тоже чёрная?",
+      "why": "[[А шапка тоже чёрная?]]",
+      "say": "А шапка тоже чёрная?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Красная шапка и чёрная куртка — очень красиво!",
+       "Моя чёрная. А брюки серые.",
+       "Нет, шапка красная. Вот она.",
+       "Спасибо! А платье у меня жёлтое."
+      ],
+      "a": "Нет, шапка красная. Вот она.",
+      "why": "[[Нет, шапка красная. Вот она.]]",
+      "say": "Нет, шапка красная. Вот она."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, шапка красная. Вот она.",
+       "Красная шапка и чёрная куртка — очень красиво!",
+       "Моя чёрная. А брюки серые.",
+       "Ольга, какого цвета твоя новая куртка?"
+      ],
+      "a": "Красная шапка и чёрная куртка — очень красиво!",
+      "why": "[[Красная шапка и чёрная куртка — очень красиво!]]",
+      "say": "Красная шапка и чёрная куртка — очень красиво!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ольга, какого цвета твоя новая куртка?",
+       "Спасибо! А платье у меня жёлтое.",
+       "Нет, шапка красная. Вот она.",
+       "Красная шапка и чёрная куртка — очень красиво!"
+      ],
+      "a": "Спасибо! А платье у меня жёлтое.",
+      "why": "[[Спасибо! А платье у меня жёлтое.]]",
+      "say": "Спасибо! А платье у меня жёлтое."
+     },
+     {
+      "t": "mcq",
+      "q": "Olganing kurtkasi qanaqa?",
+      "opts": [
+       "kulrang",
+       "havorang",
+       "qizil",
+       "qora"
+      ],
+      "a": "havorang",
+      "why": "[[Она голубая.]]",
+      "say": "Она голубая. А твоя?"
+     },
+     {
+      "t": "mcq",
+      "q": "A ning shimi qanaqa rangda?",
+      "opts": [
+       "to‘q ko‘k",
+       "oq",
+       "qora",
+       "kulrang"
+      ],
+      "a": "kulrang",
+      "why": "[[А брюки серые.]]",
+      "say": "Моя чёрная. А брюки серые."
+     },
+     {
+      "t": "mcq",
+      "q": "Shapka qanaqa rangda?",
+      "opts": [
+       "sariq",
+       "yashil",
+       "qora",
+       "qizil"
+      ],
+      "a": "qizil",
+      "why": "[[Нет, шапка красная.]]",
+      "say": "Нет, шапка красная. Вот она."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Menda qora kurtka, oq ko‘ylak (рубашка) va kulrang shim bor. Opamning ko‘ylagi (платье) to‘q ko‘k. Shapkam qizil.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 14,
+    "min_words": 14,
+    "model": "У меня чёрная куртка, белая рубашка и серые брюки. У сестры синее платье. Моя шапка красная.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 66,
+  "title": "Маленький, хороший — Imlo qoidasi: -ий",
+  "focus": "Kiyim va buyumning qandayligini to‘g‘ri qo‘shimcha bilan yozasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Маленький, хороший — Imlo qoidasi: -ий",
+    "min": 12,
+    "explain": "**г, к, х, ж, ч, ш, щ dan keyin «ы» yozilmaydi — «и» yoziladi.** Shuning uchun erkak rodida **-ий**, ko‘plikda **-ие**:\n[[маленький дом]], [[маленькие дома]]\n[[русский язык]], [[русские книги]]\n[[хороший костюм]], [[хорошие брюки]]\n\n**г, к, х dan keyin** qolgan shakllar odatdagidek: -ая, -ое:\n[[маленькая шапка]], [[маленькое платье]]\n\n**ж, ч, ш, щ dan keyin** urg‘usiz «о» o‘rniga **е** yoziladi: o‘rta rod **-ее**:\n[[хорошее платье]], [[свежее яблоко]]; lekin ayol rodi -ая: [[хорошая куртка]], [[свежая груша]]\nUrg‘u oxirida bo‘lsa, «о» qoladi: [[большое окно]], [[большой]], [[большая]], [[большие]].\n\n**Jadval:**\n[[мягкий]], [[мягкая]], [[мягкое]], [[мягкие]] — yumshoq (o‘qilishi: **мЯхкий**, г harfi «х» bo‘ladi)\n[[лёгкий]], [[лёгкая]], [[лёгкое]], [[лёгкие]] — yengil (г bu yerda ham «х»)\n[[свежий]], [[свежая]], [[свежее]], [[свежие]] — yangi, toza\n\n**этот, эта, это, эти** ham moslashadi: [[этот шарф]], [[эта куртка]], [[это платье]], [[эти брюки]].\n**Farqi:** [[Это мягкий шарф.]] — Bu — yumshoq sharf. [[Этот шарф мягкий.]] — Bu sharf yumshoq. Birinchisida «это» o‘zgarmaydi.\n\n**Kuchaytirish:** [[очень]] — juda, [[слишком]] — haddan tashqari: [[Эти брюки слишком длинные.]] — Bu shim haddan tashqari uzun.\n\n⚠️ O‘zbekcha «yangi» ikki xil: [[новый]] — yangi (eski emas), [[свежий]] — yangi uzilgan, toza (non, meva, havo): [[свежий хлеб]].\n⚠️ [[дорогой]] — «qimmat» ham, «aziz» ham: [[дорогая куртка]] — qimmat kurtka, [[дорогой друг]] — aziz do‘st.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Это маленьк___ костюм.]]",
+      "opts": [
+       "ой",
+       "ие",
+       "ый",
+       "ий"
+      ],
+      "a": "ий",
+      "why": "к dan keyin «ы» yozilmaydi: [[маленький]].",
+      "sayA": "Это маленький костюм."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это хорош___ платье.]]",
+      "opts": [
+       "ая",
+       "ое",
+       "ее",
+       "ий"
+      ],
+      "a": "ее",
+      "why": "ш dan keyin urg‘usiz: **-ее**. [[хорошее платье]]",
+      "sayA": "Это хорошее платье."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Эти брюки коротк___.]]",
+      "opts": [
+       "ий",
+       "ие",
+       "ые",
+       "ая"
+      ],
+      "a": "ие",
+      "why": "к dan keyin **-ие**: [[короткие]].",
+      "sayA": "Эти брюки короткие."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это больш___ окно.]]",
+      "opts": [
+       "ой",
+       "ее",
+       "ое",
+       "ая"
+      ],
+      "a": "ое",
+      "why": "Urg‘u oxirida, «о» qoladi: [[большое окно]].",
+      "sayA": "Это большое окно."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ шарф мягкий.]]",
+      "opts": [
+       "Эта",
+       "Это",
+       "Этот",
+       "Эти"
+      ],
+      "a": "Этот",
+      "why": "Шарф — он: [[этот шарф]].",
+      "sayA": "Этот шарф мягкий."
+     },
+     {
+      "t": "mcq",
+      "q": "«Yangi (toza) non»:",
+      "opts": [
+       "свежая хлеб",
+       "свежий хлеб",
+       "новый хлеб",
+       "свежий хлеба"
+      ],
+      "a": "свежий хлеб",
+      "why": "Yegulik uchun: [[свежий хлеб]].",
+      "sayA": "свежий хлеб"
+     },
+     {
+      "t": "gap",
+      "q": "«Bu kurtka yengil»: ___ куртка лёгкая.",
+      "a": "эта",
+      "why": "Куртка — она: [[Эта куртка лёгкая.]]",
+      "sayA": "Эта куртка лёгкая."
+     },
+     {
+      "t": "gap",
+      "q": "«Uzun yubka»: ___ юбка",
+      "a": "длинная",
+      "why": "[[длинная юбка]].",
+      "sayA": "длинная юбка"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "мягкий",
+      "pos": "",
+      "uz": "yumshoq",
+      "ex": "Какой мягкий хлеб! — Qanday yumshoq non!",
+      "pic": "🧸"
+     },
+     {
+      "w": "лёгкий",
+      "pos": "",
+      "uz": "yengil; oson",
+      "ex": "Эта обувь очень лёгкая. — Bu oyoq kiyim juda yengil",
+      "pic": "🪶"
+     },
+     {
+      "w": "широкий",
+      "pos": "",
+      "uz": "keng",
+      "ex": "Это широкие брюки. — Bu keng shim",
+      "pic": "↔️"
+     },
+     {
+      "w": "узкий",
+      "pos": "",
+      "uz": "tor",
+      "ex": "Юбка слишком узкая. — Yubka haddan tashqari tor",
+      "pic": "🤏"
+     },
+     {
+      "w": "короткий",
+      "pos": "",
+      "uz": "kalta, qisqa",
+      "ex": "У Наташи короткое платье. — Natashaning ko‘ylagi kalta",
+      "pic": "✂️"
+     },
+     {
+      "w": "длинный",
+      "pos": "",
+      "uz": "uzun",
+      "ex": "Это очень длинная куртка. — Bu juda uzun kurtka",
+      "pic": "📏"
+     },
+     {
+      "w": "дорогой",
+      "pos": "",
+      "uz": "qimmat; aziz",
+      "ex": "Этот костюм слишком дорогой. — Bu kostyum haddan tashqari qimmat",
+      "pic": "💎"
+     },
+     {
+      "w": "свежий",
+      "pos": "",
+      "uz": "yangi, toza (yegulik, havo)",
+      "ex": "Утром здесь свежий хлеб. — Ertalab bu yerda yangi non bor",
+      "pic": "🥖"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[дорогой]] — ma’nosi?",
+      "opts": [
+       "sanatoriy",
+       "qimmat; aziz",
+       "lolaqizg‘aldoq",
+       "atom"
+      ],
+      "a": "qimmat; aziz",
+      "why": "[[Этот костюм слишком дорогой.]] — Bu kostyum haddan tashqari qimmat.",
+      "say": "дорогой"
+     },
+     {
+      "t": "mcq",
+      "q": "[[узкий]] — ma’nosi?",
+      "opts": [
+       "tor",
+       "laboratoriya",
+       "ko‘cha",
+       "buvi"
+      ],
+      "a": "tor",
+      "why": "[[Юбка слишком узкая.]] — Yubka haddan tashqari tor.",
+      "say": "узкий"
+     },
+     {
+      "t": "mcq",
+      "q": "«yangi, toza (yegulik, havo)» ruschada qaysi?",
+      "opts": [
+       "свежий",
+       "виноград",
+       "жить",
+       "дедушка"
+      ],
+      "a": "свежий",
+      "why": "[[Утром здесь свежий хлеб.]] — Ertalab bu yerda yangi non bor.",
+      "sayA": "свежий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[широкий]] — ma’nosi?",
+      "opts": [
+       "mashina, avtomobil",
+       "salom (do‘stona)",
+       "keng",
+       "shahar"
+      ],
+      "a": "keng",
+      "why": "[[Это широкие брюки.]] — Bu keng shim.",
+      "say": "широкий"
+     },
+     {
+      "t": "mcq",
+      "q": "«kalta, qisqa» ruschada qaysi?",
+      "opts": [
+       "общежитие",
+       "короткий",
+       "ложка",
+       "рубль"
+      ],
+      "a": "короткий",
+      "why": "[[У Наташи короткое платье.]] — Natashaning ko‘ylagi kalta.",
+      "sayA": "короткий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kassir",
+       "familiya",
+       "kalta, qisqa",
+       "mening ismim …"
+      ],
+      "a": "kalta, qisqa",
+      "why": "[[короткий]] — kalta, qisqa.",
+      "say": "короткий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "koinot",
+       "rasm, kartina",
+       "uzun",
+       "to‘rt"
+      ],
+      "a": "uzun",
+      "why": "[[длинный]] — uzun.",
+      "say": "длинный"
+     },
+     {
+      "t": "mcq",
+      "q": "«tor» ruschada qaysi?",
+      "opts": [
+       "берег",
+       "узкий",
+       "яйцо",
+       "ты"
+      ],
+      "a": "узкий",
+      "why": "[[Юбка слишком узкая.]] — Yubka haddan tashqari tor.",
+      "sayA": "узкий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "keng",
+       "stol",
+       "tuxum",
+       "tuz solmoq"
+      ],
+      "a": "keng",
+      "why": "[[широкий]] — keng.",
+      "say": "широкий"
+     },
+     {
+      "t": "mcq",
+      "q": "«yumshoq» ruschada qaysi?",
+      "opts": [
+       "жизнь",
+       "работать",
+       "тоже",
+       "мягкий"
+      ],
+      "a": "мягкий",
+      "why": "[[Какой мягкий хлеб!]] — Qanday yumshoq non!.",
+      "sayA": "мягкий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лёгкий]] — ma’nosi?",
+      "opts": [
+       "keyin",
+       "qirq",
+       "yengil; oson",
+       "o‘g‘il bola"
+      ],
+      "a": "yengil; oson",
+      "why": "[[Эта обувь очень лёгкая.]] — Bu oyoq kiyim juda yengil.",
+      "say": "лёгкий"
+     },
+     {
+      "t": "mcq",
+      "q": "«qimmat; aziz» ruschada qaysi?",
+      "opts": [
+       "суббота",
+       "цена",
+       "дорогой",
+       "нота"
+      ],
+      "a": "дорогой",
+      "why": "[[Этот костюм слишком дорогой.]] — Bu kostyum haddan tashqari qimmat.",
+      "sayA": "дорогой"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tor",
+       "va",
+       "yordam bermoq",
+       "buvi"
+      ],
+      "a": "tor",
+      "why": "[[узкий]] — tor.",
+      "say": "узкий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мягкий]] — ma’nosi?",
+      "opts": [
+       "hisob (chek)",
+       "qovurmoq",
+       "yumshoq",
+       "surat, foto"
+      ],
+      "a": "yumshoq",
+      "why": "[[Какой мягкий хлеб!]] — Qanday yumshoq non!.",
+      "say": "мягкий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свежий]] — ma’nosi?",
+      "opts": [
+       "karavot, krovat",
+       "qarindosh",
+       "yuvmoq",
+       "yangi, toza (yegulik, havo)"
+      ],
+      "a": "yangi, toza (yegulik, havo)",
+      "why": "[[Утром здесь свежий хлеб.]] — Ertalab bu yerda yangi non bor.",
+      "say": "свежий"
+     },
+     {
+      "t": "mcq",
+      "q": "«uzun» ruschada qaysi?",
+      "opts": [
+       "длинный",
+       "нос",
+       "космос",
+       "зеркало"
+      ],
+      "a": "длинный",
+      "why": "[[Это очень длинная куртка.]] — Bu juda uzun kurtka.",
+      "sayA": "длинный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[длинный]] — ma’nosi?",
+      "opts": [
+       "yaqin",
+       "mehmonxona, otel",
+       "planetariy",
+       "uzun"
+      ],
+      "a": "uzun",
+      "why": "[[Это очень длинная куртка.]] — Bu juda uzun kurtka.",
+      "say": "длинный"
+     },
+     {
+      "t": "mcq",
+      "q": "«keng» ruschada qaysi?",
+      "opts": [
+       "широкий",
+       "гость",
+       "медленно",
+       "далеко"
+      ],
+      "a": "широкий",
+      "why": "[[Это широкие брюки.]] — Bu keng shim.",
+      "sayA": "широкий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[короткий]] — ma’nosi?",
+      "opts": [
+       "xotin",
+       "narx",
+       "sirk",
+       "kalta, qisqa"
+      ],
+      "a": "kalta, qisqa",
+      "why": "[[У Наташи короткое платье.]] — Natashaning ko‘ylagi kalta.",
+      "say": "короткий"
+     },
+     {
+      "t": "mcq",
+      "q": "«yengil; oson» ruschada qaysi?",
+      "opts": [
+       "жёлтый",
+       "газета",
+       "красный",
+       "лёгкий"
+      ],
+      "a": "лёгкий",
+      "why": "[[Эта обувь очень лёгкая.]] — Bu oyoq kiyim juda yengil.",
+      "sayA": "лёгкий"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Иван в магазине. Он ищет брюки.\n— Вот хорошие брюки, — говорит продавец.\n— Они слишком короткие.\n— А эти?\n— Эти слишком узкие.\n— Вот широкие и длинные брюки. Очень лёгкие и мягкие!\n— Да, они хорошие. Какая цена? Ого! Они слишком дорогие.\n— Молодой человек, у нас есть ещё шорты. Короткие, широкие и дешёвые!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Birinchi shim qanday edi?",
+      "opts": [
+       "juda qimmat",
+       "juda kalta",
+       "juda uzun",
+       "juda tor"
+      ],
+      "a": "juda kalta",
+      "why": "[[Они слишком короткие.]]",
+      "sayA": "Они слишком короткие."
+     },
+     {
+      "t": "mcq",
+      "q": "Uchinchi shim nega to‘g‘ri kelmadi?",
+      "opts": [
+       "juda keng",
+       "juda kalta",
+       "juda tor",
+       "juda qimmat"
+      ],
+      "a": "juda qimmat",
+      "why": "[[Они слишком дорогие.]]",
+      "sayA": "Они слишком дорогие."
+     },
+     {
+      "t": "mcq",
+      "q": "Sotuvchi oxirida nimani taklif qiladi?",
+      "opts": [
+       "kostyumni",
+       "yubkani",
+       "kurtkani",
+       "shortini"
+      ],
+      "a": "shortini",
+      "why": "[[У нас есть ещё шорты.]]",
+      "sayA": "У нас есть ещё шорты."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Qaysi biri yaxshi?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мадина, эта куртка хорошая?\nB: Она красивая, но слишком короткая.\nA: А эта длинная?\nB: Эта хорошая: мягкая и лёгкая!\nA: Но она очень дорогая.\nB: Вот ещё одна куртка. Она недорогая.\nA: Ой, она маленькая и узкая!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ой, она маленькая и узкая!",
+       "Вот ещё одна куртка. Она недорогая.",
+       "Но она очень дорогая.",
+       "Мадина, эта куртка хорошая?"
+      ],
+      "a": "Мадина, эта куртка хорошая?",
+      "why": "[[Мадина, эта куртка хорошая?]]",
+      "say": "Мадина, эта куртка хорошая?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Она красивая, но слишком короткая.",
+       "Вот ещё одна куртка. Она недорогая.",
+       "Ой, она маленькая и узкая!",
+       "Но она очень дорогая."
+      ],
+      "a": "Она красивая, но слишком короткая.",
+      "why": "[[Она красивая, но слишком короткая.]]",
+      "say": "Она красивая, но слишком короткая."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А эта длинная?",
+       "Эта хорошая: мягкая и лёгкая!",
+       "Вот ещё одна куртка. Она недорогая.",
+       "Ой, она маленькая и узкая!"
+      ],
+      "a": "А эта длинная?",
+      "why": "[[А эта длинная?]]",
+      "say": "А эта длинная?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Но она очень дорогая.",
+       "Эта хорошая: мягкая и лёгкая!",
+       "Она красивая, но слишком короткая.",
+       "Мадина, эта куртка хорошая?"
+      ],
+      "a": "Эта хорошая: мягкая и лёгкая!",
+      "why": "[[Эта хорошая: мягкая и лёгкая!]]",
+      "say": "Эта хорошая: мягкая и лёгкая!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А эта длинная?",
+       "Но она очень дорогая.",
+       "Эта хорошая: мягкая и лёгкая!",
+       "Вот ещё одна куртка. Она недорогая."
+      ],
+      "a": "Но она очень дорогая.",
+      "why": "[[Но она очень дорогая.]]",
+      "say": "Но она очень дорогая."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот ещё одна куртка. Она недорогая.",
+       "Мадина, эта куртка хорошая?",
+       "Ой, она маленькая и узкая!",
+       "Она красивая, но слишком короткая."
+      ],
+      "a": "Вот ещё одна куртка. Она недорогая.",
+      "why": "[[Вот ещё одна куртка. Она недорогая.]]",
+      "say": "Вот ещё одна куртка. Она недорогая."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Но она очень дорогая.",
+       "Вот ещё одна куртка. Она недорогая.",
+       "Ой, она маленькая и узкая!",
+       "Она красивая, но слишком короткая."
+      ],
+      "a": "Ой, она маленькая и узкая!",
+      "why": "[[Ой, она маленькая и узкая!]]",
+      "say": "Ой, она маленькая и узкая!"
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi kurtka qanday?",
+      "opts": [
+       "yumshoq va yengil",
+       "chiroyli, lekin kalta",
+       "chiroyli, lekin tor",
+       "uzun va qimmat"
+      ],
+      "a": "chiroyli, lekin kalta",
+      "why": "[[Она красивая, но слишком короткая.]]",
+      "say": "Она красивая, но слишком короткая."
+     },
+     {
+      "t": "mcq",
+      "q": "Ikkinchi kurtkaning kamchiligi nima?",
+      "opts": [
+       "og‘irligi",
+       "torligi",
+       "qimmatligi",
+       "kaltaligi"
+      ],
+      "a": "qimmatligi",
+      "why": "[[Но она очень дорогая.]]",
+      "say": "Эта хорошая: мягкая и лёгкая! Но она очень дорогая."
+     },
+     {
+      "t": "mcq",
+      "q": "Uchinchi kurtka qanday?",
+      "opts": [
+       "kichkina va qimmat",
+       "kichkina va tor",
+       "katta va keng",
+       "uzun va tor"
+      ],
+      "a": "kichkina va tor",
+      "why": "[[Она маленькая и узкая!]]",
+      "say": "Ой, она маленькая и узкая!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bu kurtka yumshoq va yengil. Bu shim juda kalta. Bu ko‘ylak (платье) yaxshi, lekin qimmat. Yubka tor.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 14,
+    "min_words": 14,
+    "model": "Эта куртка мягкая и лёгкая. Эти брюки очень короткие. Это платье хорошее, но дорогое. Юбка узкая.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 67,
+  "title": "Я ношу новую куртку — Sifat tushum kelishigida",
+  "focus": "Nima kiyib yurishingiz va nima sotib olayotganingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Я ношу новую куртку — Sifat tushum kelishigida",
+    "min": 12,
+    "explain": "Ot vinitelniy kelishikda bo‘lsa, sifat ham o‘zgaradi. **Faqat ayol rodi (va jonli erkak rodi) o‘zgaradi:**\n\n**Ayol rodi: -ая → -ую, -яя → -юю**\n[[новая куртка]] — [[Я покупаю новую куртку.]] (Yangi kurtka olyapman.)\n[[синяя рубашка]] — [[Я ищу синюю рубашку.]] (To‘q ko‘k ko‘ylak qidiryapman.)\n[[хорошая обувь]] — [[Я беру хорошую обувь.]] (Yaxshi oyoq kiyim olaman.)\n\n**Erkak rodi (jonsiz), o‘rta rod, ko‘plik (jonsiz) — o‘zgarmaydi:**\n[[новый костюм]] — [[Я покупаю новый костюм.]]\n[[тёплое пальто]] — [[Я ношу тёплое пальто.]]\n[[чёрные перчатки]] — [[Я ищу чёрные перчатки.]]\n\n**Erkak rodi (jonli): -ый / -ой → -ого, -ий → -ого / -его**\n[[новый сосед]] — [[Я вижу нового соседа.]] (Yangi qo‘shnini ko‘ryapman.)\n[[хороший друг]] — [[Я жду хорошего друга.]] (Yaxshi do‘stni kutyapman.)\nO‘qilishi: **-ово, -ево** (г → в).\n\n**Savol:** [[Какую куртку ты берёшь?]] — Qaysi kurtkani olyapsan? [[Какой шарф вы ищете?]] — Qanday sharf qidiryapsiz?\n\n**носить** (kiyib yurmoq, II tuslanish): с → ш faqat «men»da: [[я ношу]], [[ты носишь]], [[он носит]], [[мы носим]], [[вы носите]], [[они носят]]. Urg‘u: **ношУ, нОсишь**.\nQish kiyimi: [[Зимой я ношу пальто.]]\n\n⚠️ [[пальто]] — o‘rta rod va **hech qachon o‘zgarmaydi**: [[новое пальто]], [[в пальто]].\n⚠️ [[пара]] — juft, pul emas: [[пара перчаток]] — bir juft qo‘lqop.\n⚠️ [[костюм]] — kostyum-shim (to‘plam): o‘zbekchadagi «kostyum» ko‘pincha faqat ustki qismi ([[пиджак]]).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я покупаю нов___ куртку.]]",
+      "opts": [
+       "ая",
+       "ое",
+       "ый",
+       "ую"
+      ],
+      "a": "ую",
+      "why": "Ayol rodi, nimani: **-ую**. [[новую куртку]]",
+      "sayA": "Я покупаю новую куртку."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Она ищет син___ юбку.]]",
+      "opts": [
+       "ее",
+       "яя",
+       "ую",
+       "юю"
+      ],
+      "a": "юю",
+      "why": "Yumshoq sifat: -яя → **-юю**. [[синюю юбку]]",
+      "sayA": "Она ищет синюю юбку."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Папа носит ___ костюм.]] (qora)",
+      "opts": [
+       "чёрный",
+       "чёрное",
+       "чёрного",
+       "чёрную"
+      ],
+      "a": "чёрный",
+      "why": "Jonsiz erkak rodi o‘zgarmaydi: [[чёрный костюм]].",
+      "sayA": "Папа носит чёрный костюм."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы видим ___ соседа.]] (yangi)",
+      "opts": [
+       "новое",
+       "нового",
+       "новую",
+       "новый"
+      ],
+      "a": "нового",
+      "why": "Jonli erkak rodi: **-ого**. [[нового соседа]]",
+      "sayA": "Мы видим нового соседа."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ шапку ты берёшь?]]",
+      "opts": [
+       "Какое",
+       "Какая",
+       "Какой",
+       "Какую"
+      ],
+      "a": "Какую",
+      "why": "Шапка — она, nimani: [[какую]].",
+      "sayA": "Какую шапку ты берёшь?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Зимой я ___ тёплое пальто.]]",
+      "opts": [
+       "носит",
+       "ношу",
+       "носишь",
+       "носю"
+      ],
+      "a": "ношу",
+      "why": "с → ш: [[я ношу]].",
+      "sayA": "Зимой я ношу тёплое пальто."
+     },
+     {
+      "t": "gap",
+      "q": "«Men qizil sharf qidiryapman»: Я ищу ___ шарф.",
+      "a": "красный",
+      "why": "Jonsiz erkak rodi: [[красный шарф]].",
+      "sayA": "красный шарф"
+     },
+     {
+      "t": "gap",
+      "q": "«Opam oq shapka kiyadi»: Сестра носит ___ шапку.",
+      "a": "белую",
+      "why": "[[белую шапку]].",
+      "sayA": "белую шапку"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "носить",
+      "pos": "",
+      "uz": "kiyib yurmoq",
+      "ex": "Я не люблю носить шапку. — Men shapka kiyishni yoqtirmayman",
+      "pic": "🙋"
+     },
+     {
+      "w": "пальто",
+      "pos": "",
+      "uz": "palto",
+      "ex": "Мама носит серое пальто. — Onam kulrang palto kiyadi",
+      "pic": "🧥"
+     },
+     {
+      "w": "костюм",
+      "pos": "",
+      "uz": "kostyum",
+      "ex": "Папа покупает новый костюм. — Dadam yangi kostyum olyapti",
+      "pic": "🤵"
+     },
+     {
+      "w": "свитер",
+      "pos": "",
+      "uz": "sviter",
+      "ex": "Бабушка вяжет тёплый свитер. — Buvim issiq sviter to‘qiyapti",
+      "pic": "🧶"
+     },
+     {
+      "w": "шарф",
+      "pos": "",
+      "uz": "sharf",
+      "ex": "Зимой я ношу красный шарф. — Qishda qizil sharf taqaman",
+      "pic": "🧣"
+     },
+     {
+      "w": "перчатки",
+      "pos": "",
+      "uz": "qo‘lqop (besh barmoqli)",
+      "ex": "Где мои новые перчатки? — Yangi qo‘lqopim qani?",
+      "pic": "🧤"
+     },
+     {
+      "w": "размер",
+      "pos": "",
+      "uz": "o‘lcham, razmer",
+      "ex": "Какой размер вы носите? — Qaysi razmer kiyasiz?",
+      "pic": "📐"
+     },
+     {
+      "w": "пара",
+      "pos": "",
+      "uz": "juft",
+      "ex": "Дайте, пожалуйста, эту пару. — Iltimos, mana bu juftni bering",
+      "pic": "👟"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘n",
+       "palto",
+       "yaqin",
+       "nonushta"
+      ],
+      "a": "palto",
+      "why": "[[пальто]] — palto.",
+      "say": "пальто"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пара]] — ma’nosi?",
+      "opts": [
+       "karavot, krovat",
+       "kuyov (to‘ydagi)",
+       "payshanba",
+       "juft"
+      ],
+      "a": "juft",
+      "why": "[[Дайте, пожалуйста, эту пару.]] — Iltimos, mana bu juftni bering.",
+      "say": "пара"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "pasport",
+       "qo‘lqop (besh barmoqli)",
+       "qovun",
+       "rasm (chizilgan)"
+      ],
+      "a": "qo‘lqop (besh barmoqli)",
+      "why": "[[перчатки]] — qo‘lqop (besh barmoqli).",
+      "say": "перчатки"
+     },
+     {
+      "t": "mcq",
+      "q": "«juft» ruschada qaysi?",
+      "opts": [
+       "пара",
+       "нота",
+       "мыть",
+       "бутылка"
+      ],
+      "a": "пара",
+      "why": "[[Дайте, пожалуйста, эту пару.]] — Iltimos, mana bu juftni bering.",
+      "sayA": "пара"
+     },
+     {
+      "t": "mcq",
+      "q": "[[перчатки]] — ma’nosi?",
+      "opts": [
+       "tarozi",
+       "so‘ramoq (iltimos qilib)",
+       "qo‘lqop (besh barmoqli)",
+       "ishlamoq"
+      ],
+      "a": "qo‘lqop (besh barmoqli)",
+      "why": "[[Где мои новые перчатки?]] — Yangi qo‘lqopim qani?.",
+      "say": "перчатки"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘lqop (besh barmoqli)» ruschada qaysi?",
+      "opts": [
+       "сон",
+       "кресло",
+       "цирк",
+       "перчатки"
+      ],
+      "a": "перчатки",
+      "why": "[[Где мои новые перчатки?]] — Yangi qo‘lqopim qani?.",
+      "sayA": "перчатки"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘lcham, razmer» ruschada qaysi?",
+      "opts": [
+       "вечер",
+       "это",
+       "размер",
+       "мак"
+      ],
+      "a": "размер",
+      "why": "[[Какой размер вы носите?]] — Qaysi razmer kiyasiz?.",
+      "sayA": "размер"
+     },
+     {
+      "t": "mcq",
+      "q": "[[размер]] — ma’nosi?",
+      "opts": [
+       "o‘rdak",
+       "o‘lcham, razmer",
+       "salom (do‘stona)",
+       "kit"
+      ],
+      "a": "o‘lcham, razmer",
+      "why": "[[Какой размер вы носите?]] — Qaysi razmer kiyasiz?.",
+      "say": "размер"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свитер]] — ma’nosi?",
+      "opts": [
+       "sviter",
+       "daraxt, yog‘och",
+       "banka (idish)",
+       "ko‘ylak (ayollarniki)"
+      ],
+      "a": "sviter",
+      "why": "[[Бабушка вяжет тёплый свитер.]] — Buvim issiq sviter to‘qiyapti.",
+      "say": "свитер"
+     },
+     {
+      "t": "mcq",
+      "q": "[[шарф]] — ma’nosi?",
+      "opts": [
+       "o‘rdak",
+       "sharf",
+       "qarag‘ay",
+       "do‘st"
+      ],
+      "a": "sharf",
+      "why": "[[Зимой я ношу красный шарф.]] — Qishda qizil sharf taqaman.",
+      "say": "шарф"
+     },
+     {
+      "t": "mcq",
+      "q": "«sviter» ruschada qaysi?",
+      "opts": [
+       "кухня",
+       "ужинать",
+       "свитер",
+       "фрукты"
+      ],
+      "a": "свитер",
+      "why": "[[Бабушка вяжет тёплый свитер.]] — Buvim issiq sviter to‘qiyapti.",
+      "sayA": "свитер"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kiyim, kiyim-kechak",
+       "o‘lcham, razmer",
+       "xohlamoq",
+       "kvartira, xonadon"
+      ],
+      "a": "o‘lcham, razmer",
+      "why": "[[размер]] — o‘lcham, razmer.",
+      "say": "размер"
+     },
+     {
+      "t": "mcq",
+      "q": "[[носить]] — ma’nosi?",
+      "opts": [
+       "stakan",
+       "kiyib yurmoq",
+       "choynak",
+       "birga"
+      ],
+      "a": "kiyib yurmoq",
+      "why": "[[Я не люблю носить шапку.]] — Men shapka kiyishni yoqtirmayman.",
+      "say": "носить"
+     },
+     {
+      "t": "mcq",
+      "q": "«sharf» ruschada qaysi?",
+      "opts": [
+       "отец",
+       "семья",
+       "шарф",
+       "триста"
+      ],
+      "a": "шарф",
+      "why": "[[Зимой я ношу красный шарф.]] — Qishda qizil sharf taqaman.",
+      "sayA": "шарф"
+     },
+     {
+      "t": "mcq",
+      "q": "«palto» ruschada qaysi?",
+      "opts": [
+       "сидеть",
+       "трактор",
+       "пальто",
+       "юг"
+      ],
+      "a": "пальто",
+      "why": "[[Мама носит серое пальто.]] — Onam kulrang palto kiyadi.",
+      "sayA": "пальто"
+     },
+     {
+      "t": "mcq",
+      "q": "«kostyum» ruschada qaysi?",
+      "opts": [
+       "нос",
+       "часто",
+       "юбка",
+       "костюм"
+      ],
+      "a": "костюм",
+      "why": "[[Папа покупает новый костюм.]] — Dadam yangi kostyum olyapti.",
+      "sayA": "костюм"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пальто]] — ma’nosi?",
+      "opts": [
+       "qabul qilmoq",
+       "muzey",
+       "palto",
+       "kim"
+      ],
+      "a": "palto",
+      "why": "[[Мама носит серое пальто.]] — Onam kulrang palto kiyadi.",
+      "say": "пальто"
+     },
+     {
+      "t": "mcq",
+      "q": "«kiyib yurmoq» ruschada qaysi?",
+      "opts": [
+       "квартира",
+       "пол",
+       "космос",
+       "носить"
+      ],
+      "a": "носить",
+      "why": "[[Я не люблю носить шапку.]] — Men shapka kiyishni yoqtirmayman.",
+      "sayA": "носить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[костюм]] — ma’nosi?",
+      "opts": [
+       "pastda",
+       "qit’a",
+       "keyin",
+       "kostyum"
+      ],
+      "a": "kostyum",
+      "why": "[[Папа покупает новый костюм.]] — Dadam yangi kostyum olyapti.",
+      "say": "костюм"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "savol",
+       "er",
+       "uy bekasi, ega (ayol)",
+       "sharf"
+      ],
+      "a": "sharf",
+      "why": "[[шарф]] — sharf.",
+      "say": "шарф"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Завтра у Ольги праздник. Она ищет новую одежду.\nПодруга Анна говорит: «Ты носишь красивую синюю юбку!»\n— Да, но она старая. Я хочу новое платье.\nВ магазине Ольга видит красное платье и белое пальто.\n— Какой размер вы носите? — спрашивает продавщица.\n— Сорок четвёртый. Вот эту юбку не надо, я беру платье!\n— А туфли?\n— Туфли у меня есть. Но есть проблема: я ищу одну красивую пару, а дома у меня двадцать!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Olga nima istaydi?",
+      "opts": [
+       "yangi shapka",
+       "yangi platye",
+       "yangi palto",
+       "yangi yubka"
+      ],
+      "a": "yangi platye",
+      "why": "[[Я хочу новое платье.]]",
+      "sayA": "Я хочу новое платье."
+     },
+     {
+      "t": "mcq",
+      "q": "Do‘konda Olga nimani ko‘rdi?",
+      "opts": [
+       "qizil ko‘ylak va oq palto",
+       "qora kostyum",
+       "ko‘k yubka va palto",
+       "oq ko‘ylak va qizil palto"
+      ],
+      "a": "qizil ko‘ylak va oq palto",
+      "why": "[[Ольга видит красное платье и белое пальто.]]",
+      "sayA": "Ольга видит красное платье и белое пальто."
+     },
+     {
+      "t": "mcq",
+      "q": "Olganing uyida nechta juft tufli bor?",
+      "opts": [
+       "o‘n ikkita",
+       "yigirmata",
+       "qirq to‘rtta",
+       "bitta"
+      ],
+      "a": "yigirmata",
+      "why": "[[Дома у меня двадцать!]]",
+      "sayA": "Дома у меня двадцать!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Kiyim do‘konida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Что вы ищете?\nB: Я ищу тёплую куртку.\nA: Какую? Чёрную или синюю?\nB: Синюю. И ещё красный шарф.\nA: Какой размер вы носите?\nB: Пятидесятый.\nA: Вот хорошая синяя куртка. Берёте?\nB: Да, беру куртку и шарф!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Что вы ищете?",
+       "Я ищу тёплую куртку.",
+       "Пятидесятый.",
+       "Какую? Чёрную или синюю?"
+      ],
+      "a": "Здравствуйте! Что вы ищете?",
+      "why": "[[Здравствуйте! Что вы ищете?]]",
+      "say": "Здравствуйте! Что вы ищете?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я ищу тёплую куртку.",
+       "Какую? Чёрную или синюю?",
+       "Какой размер вы носите?",
+       "Здравствуйте! Что вы ищете?"
+      ],
+      "a": "Я ищу тёплую куртку.",
+      "why": "[[Я ищу тёплую куртку.]]",
+      "say": "Я ищу тёплую куртку."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Какую? Чёрную или синюю?",
+       "Здравствуйте! Что вы ищете?",
+       "Я ищу тёплую куртку.",
+       "Вот хорошая синяя куртка. Берёте?"
+      ],
+      "a": "Какую? Чёрную или синюю?",
+      "why": "[[Какую? Чёрную или синюю?]]",
+      "say": "Какую? Чёрную или синюю?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, беру куртку и шарф!",
+       "Какой размер вы носите?",
+       "Я ищу тёплую куртку.",
+       "Синюю. И ещё красный шарф."
+      ],
+      "a": "Синюю. И ещё красный шарф.",
+      "why": "[[Синюю. И ещё красный шарф.]]",
+      "say": "Синюю. И ещё красный шарф."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, беру куртку и шарф!",
+       "Здравствуйте! Что вы ищете?",
+       "Какую? Чёрную или синюю?",
+       "Какой размер вы носите?"
+      ],
+      "a": "Какой размер вы носите?",
+      "why": "[[Какой размер вы носите?]]",
+      "say": "Какой размер вы носите?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Пятидесятый.",
+       "Здравствуйте! Что вы ищете?",
+       "Я ищу тёплую куртку.",
+       "Да, беру куртку и шарф!"
+      ],
+      "a": "Пятидесятый.",
+      "why": "[[Пятидесятый.]]",
+      "say": "Пятидесятый."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот хорошая синяя куртка. Берёте?",
+       "Синюю. И ещё красный шарф.",
+       "Здравствуйте! Что вы ищете?",
+       "Пятидесятый."
+      ],
+      "a": "Вот хорошая синяя куртка. Берёте?",
+      "why": "[[Вот хорошая синяя куртка. Берёте?]]",
+      "say": "Вот хорошая синяя куртка. Берёте?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Пятидесятый.",
+       "Какой размер вы носите?",
+       "Вот хорошая синяя куртка. Берёте?",
+       "Да, беру куртку и шарф!"
+      ],
+      "a": "Да, беру куртку и шарф!",
+      "why": "[[Да, беру куртку и шарф!]]",
+      "say": "Да, беру куртку и шарф!"
+     },
+     {
+      "t": "mcq",
+      "q": "Xaridor nima qidiryapti?",
+      "opts": [
+       "kostyum",
+       "yengil kurtka",
+       "issiq kurtka",
+       "yangi palto"
+      ],
+      "a": "issiq kurtka",
+      "why": "[[Я ищу тёплую куртку.]]",
+      "say": "Я ищу тёплую куртку."
+     },
+     {
+      "t": "mcq",
+      "q": "Qanaqa rang tanladi?",
+      "opts": [
+       "qora kurtka",
+       "qizil kurtka",
+       "oq kurtka",
+       "to‘q ko‘k kurtka"
+      ],
+      "a": "to‘q ko‘k kurtka",
+      "why": "[[Синюю.]]",
+      "say": "Синюю. И ещё красный шарф."
+     },
+     {
+      "t": "mcq",
+      "q": "Xaridor nimalarni oldi?",
+      "opts": [
+       "kurtka va sharf",
+       "kurtka va qo‘lqop",
+       "palto va sharf",
+       "faqat kurtka"
+      ],
+      "a": "kurtka va sharf",
+      "why": "[[Беру куртку и шарф!]]",
+      "say": "Да, беру куртку и шарф!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Men yangi kurtka qidiryapman. Qishda qizil sharf va oq shapka kiyaman. Dadam qora palto kiyadi.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 13,
+    "min_words": 13,
+    "model": "Я ищу новую куртку. Зимой я ношу красный шарф и белую шапку. Папа носит чёрное пальто.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 68,
+  "title": "Какая сегодня погода? — Ob-havo",
+  "focus": "Bugungi ob-havoni sifatlar bilan aytib berasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Какая сегодня погода? — Ob-havo",
+    "min": 12,
+    "explain": "**Savol:** [[Какая сегодня погода?]] — Bugun ob-havo qanday?\nJavob: [[Сегодня хорошая погода.]] — Bugun ob-havo yaxshi. [[Погода плохая.]] — Ob-havo yomon.\n\n**Yomg‘ir va qor «yuradi»:** ruschada **идёт** fe’li ishlatiladi:\n[[Идёт дождь.]] — Yomg‘ir yog‘yapti.\n[[Идёт снег.]] — Qor yog‘yapti.\n[[Дует ветер.]] — Shamol esyapti.\n[[Светит солнце.]] — Quyosh charaqlayapti.\n\n**Sifat + ob-havo:**\nон: [[сильный дождь]] — kuchli yomg‘ir, [[холодный ветер]] — sovuq shamol, [[белый снег]] — oq qor\nона: [[тёплая погода]] — iliq havo, [[сильная жара]] — kuchli jazirama\nоно: [[яркое солнце]] — yorqin quyosh, [[белое облако]] — oq bulut\nони: [[серые облака]] — kulrang bulutlar\n\n**Rodni eslang:** [[дождь]] — erkak rodi (-ь bilan tugasa ham!): [[сильный дождь]]. [[погода]], [[жара]] — ayol rodi. [[солнце]], [[облако]] — o‘rta rod.\n\n**Talaffuz:** [[солнце]] da **л o‘qilmaydi**: «сОнце». Ko‘plik: [[облако]] — [[облака]] (**облакА**).\n\n**Nimani ko‘ryapman?** [[Я вижу яркое солнце.]] [[Я люблю тёплую погоду.]] — Men iliq havoni yaxshi ko‘raman.\n\n⚠️ [[жара]] — jazirama issiq (ot), [[мороз]] — ayoz. [[мороженое]] — muzqaymoq, u ham «мороз» dan.\n⚠️ [[идёт]] odam uchun «ketyapti», yomg‘ir uchun «yog‘yapti»: [[Идёт сильный снег.]] «Yog‘yapti» deyish uchun odatda «идёт» ishlatiladi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[___ сегодня погода?]]",
+      "opts": [
+       "Какие",
+       "Какое",
+       "Какой",
+       "Какая"
+      ],
+      "a": "Какая",
+      "why": "Погода — она: [[какая погода]].",
+      "sayA": "Какая сегодня погода?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сегодня ___ дождь.]] (kuchli)",
+      "opts": [
+       "сильные",
+       "сильная",
+       "сильное",
+       "сильный"
+      ],
+      "a": "сильный",
+      "why": "Дождь — erkak rodi: [[сильный дождь]].",
+      "sayA": "Сегодня сильный дождь."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Светит ярк___ солнце.]]",
+      "opts": [
+       "ее",
+       "ая",
+       "ое",
+       "ий"
+      ],
+      "a": "ое",
+      "why": "Солнце — оно: [[яркое солнце]].",
+      "sayA": "Светит яркое солнце."
+     },
+     {
+      "t": "mcq",
+      "q": "«Qor yog‘yapti» tabiiy ruschada:",
+      "opts": [
+       "Гуляет снег.",
+       "Идёт снег.",
+       "Стоит снег.",
+       "Едет снег."
+      ],
+      "a": "Идёт снег.",
+      "why": "[[Идёт снег.]]",
+      "sayA": "Идёт снег."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я люблю тёпл___ погоду.]]",
+      "opts": [
+       "ое",
+       "ый",
+       "ую",
+       "ая"
+      ],
+      "a": "ую",
+      "why": "Nimani (ayol rodi): **-ую**. [[тёплую погоду]]",
+      "sayA": "Я люблю тёплую погоду."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дует холодн___ ветер.]]",
+      "opts": [
+       "ая",
+       "ое",
+       "ый",
+       "ые"
+      ],
+      "a": "ый",
+      "why": "Ветер — он: [[холодный ветер]].",
+      "sayA": "Дует холодный ветер."
+     },
+     {
+      "t": "gap",
+      "q": "«Yomg‘ir yog‘yapti»: ___ дождь.",
+      "a": "идёт|идет",
+      "why": "[[Идёт дождь.]]",
+      "sayA": "Идёт дождь."
+     },
+     {
+      "t": "gap",
+      "q": "«Bugun yaxshi ob-havo»: Сегодня хорошая ___.",
+      "a": "погода",
+      "why": "[[хорошая погода]].",
+      "sayA": "хорошая погода"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "погода",
+      "pos": "",
+      "uz": "ob-havo",
+      "ex": "Какая сегодня хорошая погода! — Bugun qanday yaxshi ob-havo!",
+      "pic": "🌤️"
+     },
+     {
+      "w": "солнце",
+      "pos": "",
+      "uz": "quyosh",
+      "ex": "Утром светит яркое солнце. — Ertalab yorqin quyosh charaqlaydi",
+      "pic": "☀️"
+     },
+     {
+      "w": "дождь",
+      "pos": "",
+      "uz": "yomg‘ir",
+      "ex": "Идёт сильный дождь. — Kuchli yomg‘ir yog‘yapti",
+      "pic": "🌧️"
+     },
+     {
+      "w": "снег",
+      "pos": "",
+      "uz": "qor",
+      "ex": "На улице лежит белый снег. — Ko‘chada oq qor yotibdi",
+      "pic": "❄️"
+     },
+     {
+      "w": "ветер",
+      "pos": "",
+      "uz": "shamol",
+      "ex": "Сегодня дует холодный ветер. — Bugun sovuq shamol esyapti",
+      "pic": "🌬️"
+     },
+     {
+      "w": "облако",
+      "pos": "",
+      "uz": "bulut",
+      "ex": "Я вижу большое белое облако. — Men katta oq bulutni ko‘ryapman",
+      "pic": "☁️"
+     },
+     {
+      "w": "мороз",
+      "pos": "",
+      "uz": "ayoz",
+      "ex": "Зимой в Москве сильный мороз. — Qishda Moskvada kuchli ayoz bo‘ladi",
+      "pic": "🥶"
+     },
+     {
+      "w": "жара",
+      "pos": "",
+      "uz": "jazirama, issiq",
+      "ex": "Летом в Ташкенте сильная жара. — Yozda Toshkentda jazirama issiq bo‘ladi",
+      "pic": "🔥"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[дождь]] — ma’nosi?",
+      "opts": [
+       "sanchqi",
+       "eshik",
+       "yomg‘ir",
+       "havorang, och ko‘k"
+      ],
+      "a": "yomg‘ir",
+      "why": "[[Идёт сильный дождь.]] — Kuchli yomg‘ir yog‘yapti.",
+      "say": "дождь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qor",
+       "o‘g‘il",
+       "yengil; oson",
+       "kun"
+      ],
+      "a": "qor",
+      "why": "[[снег]] — qor.",
+      "say": "снег"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ветер]] — ma’nosi?",
+      "opts": [
+       "hisob (chek)",
+       "stakan",
+       "qaynona (erining onasi)",
+       "shamol"
+      ],
+      "a": "shamol",
+      "why": "[[Сегодня дует холодный ветер.]] — Bugun sovuq shamol esyapti.",
+      "say": "ветер"
+     },
+     {
+      "t": "mcq",
+      "q": "«quyosh» ruschada qaysi?",
+      "opts": [
+       "подушка",
+       "брат",
+       "зять",
+       "солнце"
+      ],
+      "a": "солнце",
+      "why": "[[Утром светит яркое солнце.]] — Ertalab yorqin quyosh charaqlaydi.",
+      "sayA": "солнце"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мороз]] — ma’nosi?",
+      "opts": [
+       "ayoz",
+       "kulrang",
+       "hamyon",
+       "planetariy"
+      ],
+      "a": "ayoz",
+      "why": "[[Зимой в Москве сильный мороз.]] — Qishda Moskvada kuchli ayoz bo‘ladi.",
+      "say": "мороз"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жара]] — ma’nosi?",
+      "opts": [
+       "yuz",
+       "qarindosh",
+       "vaqt",
+       "jazirama, issiq"
+      ],
+      "a": "jazirama, issiq",
+      "why": "[[Летом в Ташкенте сильная жара.]] — Yozda Toshkentda jazirama issiq bo‘ladi.",
+      "say": "жара"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ko‘cha",
+       "qaychi",
+       "iltimos; arzimaydi",
+       "bulut"
+      ],
+      "a": "bulut",
+      "why": "[[облако]] — bulut.",
+      "say": "облако"
+     },
+     {
+      "t": "mcq",
+      "q": "[[солнце]] — ma’nosi?",
+      "opts": [
+       "sut",
+       "o‘g‘il",
+       "olmoq",
+       "quyosh"
+      ],
+      "a": "quyosh",
+      "why": "[[Утром светит яркое солнце.]] — Ertalab yorqin quyosh charaqlaydi.",
+      "say": "солнце"
+     },
+     {
+      "t": "mcq",
+      "q": "«bulut» ruschada qaysi?",
+      "opts": [
+       "облако",
+       "работать",
+       "стоить",
+       "завтрак"
+      ],
+      "a": "облако",
+      "why": "[[Я вижу большое белое облако.]] — Men katta oq bulutni ko‘ryapman.",
+      "sayA": "облако"
+     },
+     {
+      "t": "mcq",
+      "q": "[[погода]] — ma’nosi?",
+      "opts": [
+       "ob-havo",
+       "aravacha",
+       "muammo",
+       "mol, mahsulot"
+      ],
+      "a": "ob-havo",
+      "why": "[[Какая сегодня хорошая погода!]] — Bugun qanday yaxshi ob-havo!.",
+      "say": "погода"
+     },
+     {
+      "t": "mcq",
+      "q": "«shamol» ruschada qaysi?",
+      "opts": [
+       "ветер",
+       "сидеть",
+       "племянник",
+       "ребёнок"
+      ],
+      "a": "ветер",
+      "why": "[[Сегодня дует холодный ветер.]] — Bugun sovuq shamol esyapti.",
+      "sayA": "ветер"
+     },
+     {
+      "t": "mcq",
+      "q": "«ob-havo» ruschada qaysi?",
+      "opts": [
+       "попугай",
+       "учить",
+       "комната",
+       "погода"
+      ],
+      "a": "погода",
+      "why": "[[Какая сегодня хорошая погода!]] — Bugun qanday yaxshi ob-havo!.",
+      "sayA": "погода"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ayoz",
+       "yashil",
+       "kuylamoq",
+       "vaqt"
+      ],
+      "a": "ayoz",
+      "why": "[[мороз]] — ayoz.",
+      "say": "мороз"
+     },
+     {
+      "t": "mcq",
+      "q": "«jazirama, issiq» ruschada qaysi?",
+      "opts": [
+       "лиса",
+       "размер",
+       "сосед",
+       "жара"
+      ],
+      "a": "жара",
+      "why": "[[Летом в Ташкенте сильная жара.]] — Yozda Toshkentda jazirama issiq bo‘ladi.",
+      "sayA": "жара"
+     },
+     {
+      "t": "mcq",
+      "q": "«ayoz» ruschada qaysi?",
+      "opts": [
+       "маска",
+       "шарф",
+       "мороз",
+       "просить"
+      ],
+      "a": "мороз",
+      "why": "[[Зимой в Москве сильный мороз.]] — Qishda Moskvada kuchli ayoz bo‘ladi.",
+      "sayA": "мороз"
+     },
+     {
+      "t": "mcq",
+      "q": "«yomg‘ir» ruschada qaysi?",
+      "opts": [
+       "дождь",
+       "тетрадь",
+       "девушка",
+       "тарелка"
+      ],
+      "a": "дождь",
+      "why": "[[Идёт сильный дождь.]] — Kuchli yomg‘ir yog‘yapti.",
+      "sayA": "дождь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ham",
+       "yomg‘ir",
+       "qarag‘ay",
+       "kulrang"
+      ],
+      "a": "yomg‘ir",
+      "why": "[[дождь]] — yomg‘ir.",
+      "say": "дождь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[облако]] — ma’nosi?",
+      "opts": [
+       "bulut",
+       "tulki",
+       "konditsioner",
+       "kun"
+      ],
+      "a": "bulut",
+      "why": "[[Я вижу большое белое облако.]] — Men katta oq bulutni ko‘ryapman.",
+      "say": "облако"
+     },
+     {
+      "t": "mcq",
+      "q": "«qor» ruschada qaysi?",
+      "opts": [
+       "кто",
+       "фотографировать",
+       "здание",
+       "снег"
+      ],
+      "a": "снег",
+      "why": "[[На улице лежит белый снег.]] — Ko‘chada oq qor yotibdi.",
+      "sayA": "снег"
+     },
+     {
+      "t": "mcq",
+      "q": "[[снег]] — ma’nosi?",
+      "opts": [
+       "yumshoq",
+       "o‘qituvchi",
+       "xayr (rasmiy)",
+       "qor"
+      ],
+      "a": "qor",
+      "why": "[[На улице лежит белый снег.]] — Ko‘chada oq qor yotibdi.",
+      "say": "снег"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Лола живёт в Ташкенте, а Наташа живёт в Москве.\nОни часто говорят по телефону.\n— Наташа, какая у вас погода?\n— Плохая. Идёт сильный снег и дует холодный ветер. Я ношу тёплую шапку и длинный шарф.\n— А у нас светит яркое солнце. Я сижу в саду и ем дыню!\n— Дыню? В ноябре? Лола, дай половину!\n— Вот, смотри на экран. Красивая дыня?\n— Красивая… Но очень холодная: она в телефоне!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Moskvada ob-havo qanday?",
+      "opts": [
+       "yomg‘ir yog‘yapti",
+       "quyosh charaqlayapti",
+       "jazirama issiq",
+       "qor yog‘yapti va shamol esyapti"
+      ],
+      "a": "qor yog‘yapti va shamol esyapti",
+      "why": "[[Идёт сильный снег и дует холодный ветер.]]",
+      "sayA": "Идёт сильный снег и дует холодный ветер."
+     },
+     {
+      "t": "mcq",
+      "q": "Lola nima qilyapti?",
+      "opts": [
+       "bog‘da qovun yeyapti",
+       "uyda uxlayapti",
+       "bozorda qovun sotyapti",
+       "sharf to‘qiyapti"
+      ],
+      "a": "bog‘da qovun yeyapti",
+      "why": "[[Я сижу в саду и ем дыню!]]",
+      "sayA": "Я сижу в саду и ем дыню!"
+     },
+     {
+      "t": "mcq",
+      "q": "Voqea qaysi oyda?",
+      "opts": [
+       "sentabrda",
+       "noyabrda",
+       "iyulda",
+       "martda"
+      ],
+      "a": "noyabrda",
+      "why": "[[Дыню? В ноябре?]]",
+      "sayA": "Дыню? В ноябре?"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ob-havo",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Доброе утро! Какая сегодня погода?\nB: Плохая. Идёт сильный дождь.\nA: А ветер есть?\nB: Да, дует холодный ветер.\nA: Я не люблю такую погоду.\nB: Я тоже. Я люблю яркое солнце.\nA: А мой брат любит снег и мороз!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А ветер есть?",
+       "Да, дует холодный ветер.",
+       "Плохая. Идёт сильный дождь.",
+       "Доброе утро! Какая сегодня погода?"
+      ],
+      "a": "Доброе утро! Какая сегодня погода?",
+      "why": "[[Доброе утро! Какая сегодня погода?]]",
+      "say": "Доброе утро! Какая сегодня погода?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я не люблю такую погоду.",
+       "Плохая. Идёт сильный дождь.",
+       "А ветер есть?",
+       "Я тоже. Я люблю яркое солнце."
+      ],
+      "a": "Плохая. Идёт сильный дождь.",
+      "why": "[[Плохая. Идёт сильный дождь.]]",
+      "say": "Плохая. Идёт сильный дождь."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Плохая. Идёт сильный дождь.",
+       "Доброе утро! Какая сегодня погода?",
+       "Я не люблю такую погоду.",
+       "А ветер есть?"
+      ],
+      "a": "А ветер есть?",
+      "why": "[[А ветер есть?]]",
+      "say": "А ветер есть?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А ветер есть?",
+       "Я не люблю такую погоду.",
+       "Плохая. Идёт сильный дождь.",
+       "Да, дует холодный ветер."
+      ],
+      "a": "Да, дует холодный ветер.",
+      "why": "[[Да, дует холодный ветер.]]",
+      "say": "Да, дует холодный ветер."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я не люблю такую погоду.",
+       "А ветер есть?",
+       "Да, дует холодный ветер.",
+       "А мой брат любит снег и мороз!"
+      ],
+      "a": "Я не люблю такую погоду.",
+      "why": "[[Я не люблю такую погоду.]]",
+      "say": "Я не люблю такую погоду."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я тоже. Я люблю яркое солнце.",
+       "А ветер есть?",
+       "Да, дует холодный ветер.",
+       "А мой брат любит снег и мороз!"
+      ],
+      "a": "Я тоже. Я люблю яркое солнце.",
+      "why": "[[Я тоже. Я люблю яркое солнце.]]",
+      "say": "Я тоже. Я люблю яркое солнце."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А ветер есть?",
+       "А мой брат любит снег и мороз!",
+       "Да, дует холодный ветер.",
+       "Плохая. Идёт сильный дождь."
+      ],
+      "a": "А мой брат любит снег и мороз!",
+      "why": "[[А мой брат любит снег и мороз!]]",
+      "say": "А мой брат любит снег и мороз!"
+     },
+     {
+      "t": "mcq",
+      "q": "Bugun ob-havo qanday?",
+      "opts": [
+       "yorqin quyosh",
+       "jazirama",
+       "kuchli yomg‘ir",
+       "kuchli qor"
+      ],
+      "a": "kuchli yomg‘ir",
+      "why": "[[Идёт сильный дождь.]]",
+      "say": "Плохая. Идёт сильный дождь."
+     },
+     {
+      "t": "mcq",
+      "q": "B nimani yaxshi ko‘radi?",
+      "opts": [
+       "qorni",
+       "yomg‘irni",
+       "yorqin quyoshni",
+       "shamolni"
+      ],
+      "a": "yorqin quyoshni",
+      "why": "[[Я люблю яркое солнце.]]",
+      "say": "Я тоже. Я люблю яркое солнце."
+     },
+     {
+      "t": "mcq",
+      "q": "A ning akasi nimani yoqtiradi?",
+      "opts": [
+       "qor va ayozni",
+       "yomg‘irni",
+       "quyoshni",
+       "jaziramani"
+      ],
+      "a": "qor va ayozni",
+      "why": "[[Мой брат любит снег и мороз!]]",
+      "say": "А мой брат любит снег и мороз!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bugun ob-havo yomon. Kuchli yomg‘ir yog‘yapti va sovuq shamol esyapti. Men yorqin quyosh va iliq havoni yaxshi ko‘raman.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 14,
+    "min_words": 14,
+    "model": "Сегодня плохая погода. Идёт сильный дождь и дует холодный ветер. Я люблю яркое солнце и тёплую погоду.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 69,
+  "title": "Холодно или холодный? — Havo va harorat",
+  "focus": "«Sovuq», «issiq» deb ob-havo va buyum haqida to‘g‘ri gapirasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Холодно или холодный? — Havo va harorat",
+    "min": 12,
+    "explain": "**Sifat (qanday?)** otga moslashadi: [[холодный чай]], [[холодная вода]], [[холодное утро]].\n**Ravish (holat)** o‘zgarmaydi, **-о** ga tugaydi: [[Сегодня холодно.]] — Bugun sovuq.\n\n[[холодный]] — [[холодно]] (sovuq)\n[[тёплый]] — [[тепло]] (iliq; urg‘u: **теплО**)\n[[жаркий]] — [[жарко]] (issiq, jazirama)\n[[прохладный]] — [[прохладно]] (salqin)\n[[солнечный]] — [[солнечно]] (quyoshli)\n\n**Solishtiring:**\n[[На улице холодно.]] — Ko‘cha sovuq (umuman, ot yo‘q).\n[[Сегодня холодный день.]] — Bugun sovuq kun (день — он).\n[[Какой жаркий день!]] — Qanday issiq kun!\n[[Здесь очень жарко!]] — Bu yer juda issiq!\n\n**Fasllar:** [[зимой]] — qishda, [[весной]] — bahorda, [[летом]] — yozda, [[осенью]] — kuzda (tayyor shakllar):\n[[Летом у нас жарко.]] — Yozda bizda issiq. [[Осенью прохладно.]] — Kuzda salqin.\n\n**Harorat:** [[Сколько градусов?]] — Necha daraja?\n[[один градус]], [[два градуса]], [[двадцать градусов]]; issiq — **плюс**, sovuq — **минус**:\n[[На улице плюс тридцать.]] — Ko‘chada o‘ttiz daraja issiq.\n[[Минус пять градусов.]] — Besh daraja sovuq.\n\n**Talaffuz:** [[солнечный]] da л o‘qilmaydi: «сОнечный».\n\n⚠️ O‘zbekcha «issiq» uchga bo‘linadi: [[тёплый]] — iliq, [[жаркий]] — issiq (havo, kun, yoz), [[горячий]] — qaynoq, issiq (choy, sho‘rva): [[горячий чай]], lekin [[жаркое лето]].\n⚠️ [[градус]] — daraja (harorat); bilim darajasi — [[уровень]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Сегодня на улице ___.]] (sovuq)",
+      "opts": [
+       "холодно",
+       "холодный",
+       "холодные",
+       "холодная"
+      ],
+      "a": "холодно",
+      "why": "Ot yo‘q — ravish: [[холодно]].",
+      "sayA": "Сегодня на улице холодно."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Какой ___ день!]] (issiq)",
+      "opts": [
+       "жаркое",
+       "жаркий",
+       "жарко",
+       "жаркая"
+      ],
+      "a": "жаркий",
+      "why": "День — он: [[жаркий день]].",
+      "sayA": "Какой жаркий день!"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я пью ___ чай.]] (qaynoq)",
+      "opts": [
+       "горячая",
+       "горячий",
+       "жарко",
+       "горячо"
+      ],
+      "a": "горячий",
+      "why": "Choy — [[горячий]].",
+      "sayA": "Я пью горячий чай."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Минус два ___.]]",
+      "opts": [
+       "градусов",
+       "градуса",
+       "градусы",
+       "градус"
+      ],
+      "a": "градуса",
+      "why": "2 dan keyin: [[два градуса]].",
+      "sayA": "Минус два градуса."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Осенью у нас ___.]] (salqin)",
+      "opts": [
+       "прохладное",
+       "прохладный",
+       "прохладная",
+       "прохладно"
+      ],
+      "a": "прохладно",
+      "why": "Ot yo‘q — ravish: [[прохладно]].",
+      "sayA": "Осенью у нас прохладно."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вечером дует ___ ветер.]] (salqin)",
+      "opts": [
+       "прохладное",
+       "прохладный",
+       "прохладно",
+       "прохладная"
+      ],
+      "a": "прохладный",
+      "why": "Ветер — он: [[прохладный ветер]].",
+      "sayA": "Вечером дует прохладный ветер."
+     },
+     {
+      "t": "gap",
+      "q": "«Bugun iliq»: Сегодня ___.",
+      "a": "тепло",
+      "why": "[[Сегодня тепло.]]",
+      "sayA": "Сегодня тепло."
+     },
+     {
+      "t": "gap",
+      "q": "«Quyoshli kun»: ___ день",
+      "a": "солнечный",
+      "why": "День — он: [[солнечный день]].",
+      "sayA": "солнечный день"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "прохладный",
+      "pos": "",
+      "uz": "salqin",
+      "ex": "Вечером дует прохладный ветер. — Kechqurun salqin shamol esadi",
+      "pic": "🍃"
+     },
+     {
+      "w": "солнечный",
+      "pos": "",
+      "uz": "quyoshli",
+      "ex": "Сегодня солнечный день. — Bugun quyoshli kun",
+      "pic": "🌞"
+     },
+     {
+      "w": "жаркий",
+      "pos": "",
+      "uz": "issiq (havo, kun)",
+      "ex": "Июль — жаркий месяц. — Iyul — issiq oy",
+      "pic": "🥵"
+     },
+     {
+      "w": "туман",
+      "pos": "",
+      "uz": "tuman",
+      "ex": "Утром на улице густой туман. — Ertalab ko‘chada quyuq tuman",
+      "pic": "🌫️"
+     },
+     {
+      "w": "гроза",
+      "pos": "",
+      "uz": "momaqaldiroq",
+      "ex": "Летом бывает сильная гроза. — Yozda kuchli momaqaldiroq bo‘ladi",
+      "pic": "⛈️"
+     },
+     {
+      "w": "небо",
+      "pos": "",
+      "uz": "osmon",
+      "ex": "Сегодня небо голубое. — Bugun osmon havorang",
+      "pic": "🌌"
+     },
+     {
+      "w": "градус",
+      "pos": "",
+      "uz": "daraja (harorat)",
+      "ex": "Сегодня только пять градусов. — Bugun atigi besh daraja",
+      "pic": "🌡️"
+     },
+     {
+      "w": "зонт",
+      "pos": "",
+      "uz": "soyabon, zont",
+      "ex": "Идёт дождь, бери зонт! — Yomg‘ir yog‘yapti, zont ol!",
+      "pic": "☂️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "darvoza",
+       "takt (musiqada)",
+       "salqin",
+       "tayyorlamoq, pishirmoq"
+      ],
+      "a": "salqin",
+      "why": "[[прохладный]] — salqin.",
+      "say": "прохладный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[гроза]] — ma’nosi?",
+      "opts": [
+       "shim",
+       "yaxshi, joyida",
+       "momaqaldiroq",
+       "opa, singil"
+      ],
+      "a": "momaqaldiroq",
+      "why": "[[Летом бывает сильная гроза.]] — Yozda kuchli momaqaldiroq bo‘ladi.",
+      "say": "гроза"
+     },
+     {
+      "t": "mcq",
+      "q": "[[небо]] — ma’nosi?",
+      "opts": [
+       "sotib olmoq",
+       "o‘rmon",
+       "osmon",
+       "sovun"
+      ],
+      "a": "osmon",
+      "why": "[[Сегодня небо голубое.]] — Bugun osmon havorang.",
+      "say": "небо"
+     },
+     {
+      "t": "mcq",
+      "q": "[[солнечный]] — ma’nosi?",
+      "opts": [
+       "rasm chizmoq",
+       "quyoshli",
+       "mushuk",
+       "palto"
+      ],
+      "a": "quyoshli",
+      "why": "[[Сегодня солнечный день.]] — Bugun quyoshli kun.",
+      "say": "солнечный"
+     },
+     {
+      "t": "mcq",
+      "q": "«momaqaldiroq» ruschada qaysi?",
+      "opts": [
+       "друг",
+       "гроза",
+       "ящик",
+       "паспорт"
+      ],
+      "a": "гроза",
+      "why": "[[Летом бывает сильная гроза.]] — Yozda kuchli momaqaldiroq bo‘ladi.",
+      "sayA": "гроза"
+     },
+     {
+      "t": "mcq",
+      "q": "[[туман]] — ma’nosi?",
+      "opts": [
+       "o‘g‘il bola",
+       "tuman",
+       "ichmoq",
+       "qaynona (erining onasi)"
+      ],
+      "a": "tuman",
+      "why": "[[Утром на улице густой туман.]] — Ertalab ko‘chada quyuq tuman.",
+      "say": "туман"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kiyib yurmoq",
+       "momaqaldiroq",
+       "iltimos; arzimaydi",
+       "o‘ynamoq"
+      ],
+      "a": "momaqaldiroq",
+      "why": "[[гроза]] — momaqaldiroq.",
+      "say": "гроза"
+     },
+     {
+      "t": "mcq",
+      "q": "[[градус]] — ma’nosi?",
+      "opts": [
+       "daraja (harorat)",
+       "o‘ng tomonda",
+       "qora",
+       "xohlamoq"
+      ],
+      "a": "daraja (harorat)",
+      "why": "[[Сегодня только пять градусов.]] — Bugun atigi besh daraja.",
+      "say": "градус"
+     },
+     {
+      "t": "mcq",
+      "q": "«salqin» ruschada qaysi?",
+      "opts": [
+       "кондиционер",
+       "прохладный",
+       "север",
+       "да"
+      ],
+      "a": "прохладный",
+      "why": "[[Вечером дует прохладный ветер.]] — Kechqurun salqin shamol esadi.",
+      "sayA": "прохладный"
+     },
+     {
+      "t": "mcq",
+      "q": "«soyabon, zont» ruschada qaysi?",
+      "opts": [
+       "мать",
+       "улица",
+       "трамвай",
+       "зонт"
+      ],
+      "a": "зонт",
+      "why": "[[Идёт дождь, бери зонт!]] — Yomg‘ir yog‘yapti, zont ol!.",
+      "sayA": "зонт"
+     },
+     {
+      "t": "mcq",
+      "q": "[[зонт]] — ma’nosi?",
+      "opts": [
+       "barg; varaq",
+       "karavot, krovat",
+       "soyabon, zont",
+       "dorixona"
+      ],
+      "a": "soyabon, zont",
+      "why": "[[Идёт дождь, бери зонт!]] — Yomg‘ir yog‘yapti, zont ol!.",
+      "say": "зонт"
+     },
+     {
+      "t": "mcq",
+      "q": "«daraja (harorat)» ruschada qaysi?",
+      "opts": [
+       "градус",
+       "обувь",
+       "солнечный",
+       "здравствуйте"
+      ],
+      "a": "градус",
+      "why": "[[Сегодня только пять градусов.]] — Bugun atigi besh daraja.",
+      "sayA": "градус"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ikki yuz",
+       "nevara (o‘g‘il)",
+       "daraja (harorat)",
+       "surat, foto"
+      ],
+      "a": "daraja (harorat)",
+      "why": "[[градус]] — daraja (harorat).",
+      "say": "градус"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жаркий]] — ma’nosi?",
+      "opts": [
+       "niqob",
+       "issiq (havo, kun)",
+       "yaxshi, joyida",
+       "sabzavotlar"
+      ],
+      "a": "issiq (havo, kun)",
+      "why": "[[Июль — жаркий месяц.]] — Iyul — issiq oy.",
+      "say": "жаркий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[прохладный]] — ma’nosi?",
+      "opts": [
+       "qidirmoq, izlamoq",
+       "salqin",
+       "qilmoq",
+       "tarozi"
+      ],
+      "a": "salqin",
+      "why": "[[Вечером дует прохладный ветер.]] — Kechqurun salqin shamol esadi.",
+      "say": "прохладный"
+     },
+     {
+      "t": "mcq",
+      "q": "«quyoshli» ruschada qaysi?",
+      "opts": [
+       "солнце",
+       "солнечный",
+       "собака",
+       "цирк"
+      ],
+      "a": "солнечный",
+      "why": "[[Сегодня солнечный день.]] — Bugun quyoshli kun.",
+      "sayA": "солнечный"
+     },
+     {
+      "t": "mcq",
+      "q": "«tuman» ruschada qaysi?",
+      "opts": [
+       "туман",
+       "имя",
+       "охранник",
+       "сдача"
+      ],
+      "a": "туман",
+      "why": "[[Утром на улице густой туман.]] — Ertalab ko‘chada quyuq tuman.",
+      "sayA": "туман"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "quyoshli",
+       "emas",
+       "ham",
+       "stakan"
+      ],
+      "a": "quyoshli",
+      "why": "[[солнечный]] — quyoshli.",
+      "say": "солнечный"
+     },
+     {
+      "t": "mcq",
+      "q": "«osmon» ruschada qaysi?",
+      "opts": [
+       "дерево",
+       "супруги",
+       "небо",
+       "мы"
+      ],
+      "a": "небо",
+      "why": "[[Сегодня небо голубое.]] — Bugun osmon havorang.",
+      "sayA": "небо"
+     },
+     {
+      "t": "mcq",
+      "q": "«issiq (havo, kun)» ruschada qaysi?",
+      "opts": [
+       "внук",
+       "жаркий",
+       "диван",
+       "я"
+      ],
+      "a": "жаркий",
+      "why": "[[Июль — жаркий месяц.]] — Iyul — issiq oy.",
+      "sayA": "жаркий"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Утро. Тимур смотрит в окно: небо серое, на улице густой туман.\n— Сегодня прохладно, — говорит он. — Только пять градусов.\nОн берёт тёплую куртку, шапку, шарф, перчатки и большой зонт.\nДнём туман уходит. Небо голубое, светит яркое солнце.\nНа улице тепло, уже двадцать градусов!\nТимур идёт и думает: «Как жарко! Зачем я ношу зимнюю одежду?»\nДрузья смотрят и смеются: «Тимур, где твой снег?»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ertalab necha daraja edi?",
+      "opts": [
+       "o‘n besh",
+       "besh",
+       "yigirma",
+       "ikki"
+      ],
+      "a": "besh",
+      "why": "[[Только пять градусов.]]",
+      "sayA": "Только пять градусов."
+     },
+     {
+      "t": "mcq",
+      "q": "Kunduzi ob-havo qanday bo‘ladi?",
+      "opts": [
+       "iliq va quyoshli",
+       "yomg‘irli",
+       "qorli",
+       "sovuq va tumanli"
+      ],
+      "a": "iliq va quyoshli",
+      "why": "[[На улице тепло, уже двадцать градусов!]]",
+      "sayA": "На улице тепло, уже двадцать градусов!"
+     },
+     {
+      "t": "mcq",
+      "q": "Timur ertalab nimani olmadi?",
+      "opts": [
+       "sharfni",
+       "zontni",
+       "ko‘zoynakni",
+       "shapkani"
+      ],
+      "a": "ko‘zoynakni",
+      "why": "[[Он берёт тёплую куртку, шапку, шарф, перчатки и большой зонт.]]",
+      "sayA": "Он берёт тёплую куртку, шапку, шарф, перчатки и большой зонт."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Zont olamizmi?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мама, на улице холодно?\nB: Нет, тепло. Пятнадцать градусов.\nA: А какое сегодня небо?\nB: Серое. Скоро гроза. Бери зонт!\nA: Какой? Чёрный или голубой?\nB: Чёрный большой, а голубой — мой!\nA: Хорошо. А вечером тоже тепло?\nB: Нет, вечером прохладно. Бери куртку.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мама, на улице холодно?",
+       "Какой? Чёрный или голубой?",
+       "Нет, тепло. Пятнадцать градусов.",
+       "Серое. Скоро гроза. Бери зонт!"
+      ],
+      "a": "Мама, на улице холодно?",
+      "why": "[[Мама, на улице холодно?]]",
+      "say": "Мама, на улице холодно?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, тепло. Пятнадцать градусов.",
+       "Чёрный большой, а голубой — мой!",
+       "Какой? Чёрный или голубой?",
+       "Хорошо. А вечером тоже тепло?"
+      ],
+      "a": "Нет, тепло. Пятнадцать градусов.",
+      "why": "[[Нет, тепло. Пятнадцать градусов.]]",
+      "say": "Нет, тепло. Пятнадцать градусов."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, тепло. Пятнадцать градусов.",
+       "А какое сегодня небо?",
+       "Чёрный большой, а голубой — мой!",
+       "Нет, вечером прохладно. Бери куртку."
+      ],
+      "a": "А какое сегодня небо?",
+      "why": "[[А какое сегодня небо?]]",
+      "say": "А какое сегодня небо?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, тепло. Пятнадцать градусов.",
+       "Нет, вечером прохладно. Бери куртку.",
+       "Серое. Скоро гроза. Бери зонт!",
+       "Мама, на улице холодно?"
+      ],
+      "a": "Серое. Скоро гроза. Бери зонт!",
+      "why": "[[Серое. Скоро гроза. Бери зонт!]]",
+      "say": "Серое. Скоро гроза. Бери зонт!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Чёрный большой, а голубой — мой!",
+       "Какой? Чёрный или голубой?",
+       "Нет, вечером прохладно. Бери куртку.",
+       "Нет, тепло. Пятнадцать градусов."
+      ],
+      "a": "Какой? Чёрный или голубой?",
+      "why": "[[Какой? Чёрный или голубой?]]",
+      "say": "Какой? Чёрный или голубой?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Чёрный большой, а голубой — мой!",
+       "Хорошо. А вечером тоже тепло?",
+       "Нет, тепло. Пятнадцать градусов.",
+       "Нет, вечером прохладно. Бери куртку."
+      ],
+      "a": "Чёрный большой, а голубой — мой!",
+      "why": "[[Чёрный большой, а голубой — мой!]]",
+      "say": "Чёрный большой, а голубой — мой!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, вечером прохладно. Бери куртку.",
+       "Хорошо. А вечером тоже тепло?",
+       "Серое. Скоро гроза. Бери зонт!",
+       "Мама, на улице холодно?"
+      ],
+      "a": "Хорошо. А вечером тоже тепло?",
+      "why": "[[Хорошо. А вечером тоже тепло?]]",
+      "say": "Хорошо. А вечером тоже тепло?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мама, на улице холодно?",
+       "Какой? Чёрный или голубой?",
+       "Хорошо. А вечером тоже тепло?",
+       "Нет, вечером прохладно. Бери куртку."
+      ],
+      "a": "Нет, вечером прохладно. Бери куртку.",
+      "why": "[[Нет, вечером прохладно. Бери куртку.]]",
+      "say": "Нет, вечером прохладно. Бери куртку."
+     },
+     {
+      "t": "mcq",
+      "q": "Ko‘chada necha daraja?",
+      "opts": [
+       "yigirma besh",
+       "o‘n",
+       "besh",
+       "o‘n besh"
+      ],
+      "a": "o‘n besh",
+      "why": "[[Пятнадцать градусов.]]",
+      "say": "Нет, тепло. Пятнадцать градусов."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega zont kerak?",
+      "opts": [
+       "momaqaldiroq bo‘ladi",
+       "tuman tushadi",
+       "jazirama",
+       "qor yog‘adi"
+      ],
+      "a": "momaqaldiroq bo‘ladi",
+      "why": "[[Скоро гроза.]]",
+      "say": "Серое. Скоро гроза. Бери зонт!"
+     },
+     {
+      "t": "mcq",
+      "q": "Onasining zonti qanaqa rangda?",
+      "opts": [
+       "kulrang",
+       "havorang",
+       "qora",
+       "qizil"
+      ],
+      "a": "havorang",
+      "why": "[[Чёрный большой, а голубой — мой!]]",
+      "say": "Чёрный большой, а голубой — мой!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Yozing: Bugun salqin, o‘n daraja. Osmon kulrang. Yomg‘ir yog‘yapti, men zont olyapman. Yozda bizda issiq.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 13,
+    "min_words": 13,
+    "model": "Сегодня прохладно, десять градусов. Небо серое. Идёт дождь, я беру зонт. Летом у нас жарко.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 70,
+  "title": "10-hafta takrori",
+  "focus": "Sifatning moslashuvi, kiyim, rang va ob-havo mavzusini mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 10-hafta takrori",
+    "min": 12,
+    "explain": "**Sifat turlari (он, она, оно, они)**\nQattiq: [[новый]], [[новая]], [[новое]], [[новые]]\nUrg‘u oxirida: [[голубой]], [[голубая]], [[голубое]], [[голубые]]\nYumshoq: [[синий]], [[синяя]], [[синее]], [[синие]]\nг, к, х dan keyin: [[мягкий]], [[мягкая]], [[мягкое]], [[мягкие]]\nж, ч, ш, щ dan keyin (urg‘usiz): [[хороший]], [[хорошая]], [[хорошее]], [[хорошие]]\n\n**Savol:** [[какой]], [[какая]], [[какое]], [[какие]]; rang: [[Какого цвета?]]\n\n**Vinitelniy kelishik**\nAyol rodi: **-ую / -юю**: [[новую куртку]], [[синюю юбку]]; savol — [[какую]]\nJonli erkak rodi: **-ого / -его**: [[нового соседа]], [[хорошего друга]]\nQolganlari o‘zgarmaydi: [[новый костюм]], [[новое пальто]], [[новые брюки]]\n\n**этот шарф, эта шапка, это платье, эти брюки**; lekin [[Это новая шапка.]] — «это» o‘zgarmaydi.\n\n**Sifat va ravish:** [[холодный день]] — [[Сегодня холодно.]]; [[тёплый]] — [[тепло]]; [[жаркий]] — [[жарко]]\n\n**Ob-havo:** [[Идёт дождь.]] [[Идёт снег.]] [[Дует ветер.]] [[Светит солнце.]] [[Какая сегодня погода?]]\n\n**Faqat ko‘plik:** [[брюки]]. **Faqat birlik:** [[обувь]], [[одежда]]. **O‘zgarmaydi:** [[пальто]].\n\n**Aldamchi so‘zlar:** [[красный]] — qizil / [[красивый]] — chiroyli; [[синий]] / [[голубой]] / [[зелёный]] — «ko‘k»; [[жаркий]] / [[горячий]] — issiq; [[новый]] / [[свежий]] — yangi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я ношу син___ рубашку.]]",
+      "opts": [
+       "яя",
+       "ую",
+       "юю",
+       "ий"
+      ],
+      "a": "юю",
+      "why": "-яя → **-юю**: [[синюю рубашку]].",
+      "sayA": "Я ношу синюю рубашку."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Это хорош___ пальто.]]",
+      "opts": [
+       "ий",
+       "ая",
+       "ое",
+       "ее"
+      ],
+      "a": "ее",
+      "why": "Пальто — оно, ш dan keyin urg‘usiz: [[хорошее пальто]].",
+      "sayA": "Это хорошее пальто."
+     },
+     {
+      "t": "mcq",
+      "q": "[[На улице сегодня ___.]] (issiq)",
+      "opts": [
+       "жаркий",
+       "жаркая",
+       "жаркое",
+       "жарко"
+      ],
+      "a": "жарко",
+      "why": "Ot yo‘q — ravish: [[жарко]].",
+      "sayA": "На улице сегодня жарко."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он ждёт хорош___ друга.]]",
+      "opts": [
+       "ого",
+       "ий",
+       "ую",
+       "его"
+      ],
+      "a": "его",
+      "why": "Jonli erkak rodi, ш dan keyin urg‘usiz: [[хорошего друга]].",
+      "sayA": "Он ждёт хорошего друга."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ брюки слишком узкие.]]",
+      "opts": [
+       "Эта",
+       "Это",
+       "Этот",
+       "Эти"
+      ],
+      "a": "Эти",
+      "why": "Брюки — ko‘plik: [[эти брюки]].",
+      "sayA": "Эти брюки слишком узкие."
+     },
+     {
+      "t": "mcq",
+      "q": "«Qizil sharf»:",
+      "opts": [
+       "красное шарф",
+       "красивый шарф",
+       "красная шарф",
+       "красный шарф"
+      ],
+      "a": "красный шарф",
+      "why": "Шарф — он, [[красный]] — qizil.",
+      "sayA": "красный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Идёт сильн___ дождь.]]",
+      "opts": [
+       "ые",
+       "ая",
+       "ый",
+       "ое"
+      ],
+      "a": "ый",
+      "why": "Дождь — erkak rodi: [[сильный дождь]].",
+      "sayA": "Идёт сильный дождь."
+     },
+     {
+      "t": "gap",
+      "q": "«Qaysi kurtkani olyapsan?»: ___ куртку ты берёшь?",
+      "a": "какую",
+      "why": "[[Какую куртку ты берёшь?]]",
+      "sayA": "Какую куртку ты берёшь?"
+     },
+     {
+      "t": "gap",
+      "q": "«Havorang osmon»: ___ небо",
+      "a": "голубое",
+      "why": "Небо — оно: [[голубое небо]].",
+      "sayA": "голубое небо"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "ветер",
+      "pos": "",
+      "uz": "shamol",
+      "ex": "Сегодня дует холодный ветер. — Bugun sovuq shamol esyapti",
+      "pic": "🌬️"
+     },
+     {
+      "w": "свежий",
+      "pos": "",
+      "uz": "yangi, toza (yegulik, havo)",
+      "ex": "Утром здесь свежий хлеб. — Ertalab bu yerda yangi non bor",
+      "pic": "🥖"
+     },
+     {
+      "w": "платье",
+      "pos": "",
+      "uz": "ko‘ylak (ayollarniki)",
+      "ex": "Какое красивое платье! — Qanday chiroyli ko‘ylak!",
+      "pic": "👗"
+     },
+     {
+      "w": "узкий",
+      "pos": "",
+      "uz": "tor",
+      "ex": "Юбка слишком узкая. — Yubka haddan tashqari tor",
+      "pic": "🤏"
+     },
+     {
+      "w": "пара",
+      "pos": "",
+      "uz": "juft",
+      "ex": "Дайте, пожалуйста, эту пару. — Iltimos, mana bu juftni bering",
+      "pic": "👟"
+     },
+     {
+      "w": "серый",
+      "pos": "",
+      "uz": "kulrang",
+      "ex": "Серый кот сидит дома. — Kulrang mushuk uyda o‘tiribdi",
+      "pic": "🩶"
+     },
+     {
+      "w": "носить",
+      "pos": "",
+      "uz": "kiyib yurmoq",
+      "ex": "Я не люблю носить шапку. — Men shapka kiyishni yoqtirmayman",
+      "pic": "🙋"
+     },
+     {
+      "w": "пальто",
+      "pos": "",
+      "uz": "palto",
+      "ex": "Мама носит серое пальто. — Onam kulrang palto kiyadi",
+      "pic": "🧥"
+     },
+     {
+      "w": "широкий",
+      "pos": "",
+      "uz": "keng",
+      "ex": "Это широкие брюки. — Bu keng shim",
+      "pic": "↔️"
+     },
+     {
+      "w": "обувь",
+      "pos": "",
+      "uz": "oyoq kiyim",
+      "ex": "Обувь стоит у двери. — Oyoq kiyim eshik oldida turibdi",
+      "pic": "👞"
+     },
+     {
+      "w": "дорогой",
+      "pos": "",
+      "uz": "qimmat; aziz",
+      "ex": "Этот костюм слишком дорогой. — Bu kostyum haddan tashqari qimmat",
+      "pic": "💎"
+     },
+     {
+      "w": "свитер",
+      "pos": "",
+      "uz": "sviter",
+      "ex": "Бабушка вяжет тёплый свитер. — Buvim issiq sviter to‘qiyapti",
+      "pic": "🧶"
+     },
+     {
+      "w": "брюки",
+      "pos": "",
+      "uz": "shim",
+      "ex": "Эти брюки очень дорогие. — Bu shim juda qimmat",
+      "pic": "👖"
+     },
+     {
+      "w": "жёлтый",
+      "pos": "",
+      "uz": "sariq",
+      "ex": "Вот жёлтая дыня. — Mana sariq qovun",
+      "pic": "🟡"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«kulrang» ruschada qaysi?",
+      "opts": [
+       "меню",
+       "больница",
+       "джинсы",
+       "серый"
+      ],
+      "a": "серый",
+      "why": "[[Серый кот сидит дома.]] — Kulrang mushuk uyda o‘tiribdi.",
+      "sayA": "серый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ветер]] — ma’nosi?",
+      "opts": [
+       "arzon (arzonga)",
+       "jinsi shim",
+       "tayyorlamoq, pishirmoq",
+       "shamol"
+      ],
+      "a": "shamol",
+      "why": "[[Сегодня дует холодный ветер.]] — Bugun sovuq shamol esyapti.",
+      "say": "ветер"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пара]] — ma’nosi?",
+      "opts": [
+       "taklif qilmoq, chaqirmoq",
+       "turmoq (o‘rnidan)",
+       "juft",
+       "jazirama, issiq"
+      ],
+      "a": "juft",
+      "why": "[[Дайте, пожалуйста, эту пару.]] — Iltimos, mana bu juftni bering.",
+      "say": "пара"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qozoncha, kastryulka",
+       "to‘lamoq",
+       "sariq",
+       "shunday, shunaqa"
+      ],
+      "a": "sariq",
+      "why": "[[жёлтый]] — sariq.",
+      "say": "жёлтый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обувь]] — ma’nosi?",
+      "opts": [
+       "to‘lamoq",
+       "oyoq kiyim",
+       "kech",
+       "soat (asbob)"
+      ],
+      "a": "oyoq kiyim",
+      "why": "[[Обувь стоит у двери.]] — Oyoq kiyim eshik oldida turibdi.",
+      "say": "обувь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[узкий]] — ma’nosi?",
+      "opts": [
+       "tor",
+       "ertalab (vaqt qismi)",
+       "kompyuter",
+       "oltmish"
+      ],
+      "a": "tor",
+      "why": "[[Юбка слишком узкая.]] — Yubka haddan tashqari tor.",
+      "say": "узкий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свитер]] — ma’nosi?",
+      "opts": [
+       "sviter",
+       "siz (hurmat; ko‘pchilik)",
+       "daraja (harorat)",
+       "samolyot"
+      ],
+      "a": "sviter",
+      "why": "[[Бабушка вяжет тёплый свитер.]] — Buvim issiq sviter to‘qiyapti.",
+      "say": "свитер"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘ylak (ayollarniki)» ruschada qaysi?",
+      "opts": [
+       "рубль",
+       "платье",
+       "шапка",
+       "ноль"
+      ],
+      "a": "платье",
+      "why": "[[Какое красивое платье!]] — Qanday chiroyli ko‘ylak!.",
+      "sayA": "платье"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пальто]] — ma’nosi?",
+      "opts": [
+       "rezavor meva",
+       "dam olmoq",
+       "planetariy",
+       "palto"
+      ],
+      "a": "palto",
+      "why": "[[Мама носит серое пальто.]] — Onam kulrang palto kiyadi.",
+      "say": "пальто"
+     },
+     {
+      "t": "mcq",
+      "q": "«shamol» ruschada qaysi?",
+      "opts": [
+       "ноль",
+       "завод",
+       "ветер",
+       "рубль"
+      ],
+      "a": "ветер",
+      "why": "[[Сегодня дует холодный ветер.]] — Bugun sovuq shamol esyapti.",
+      "sayA": "ветер"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жёлтый]] — ma’nosi?",
+      "opts": [
+       "hisob (chek)",
+       "ob-havo",
+       "sariq",
+       "oila"
+      ],
+      "a": "sariq",
+      "why": "[[Вот жёлтая дыня.]] — Mana sariq qovun.",
+      "say": "жёлтый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свежий]] — ma’nosi?",
+      "opts": [
+       "uzun",
+       "laboratoriya",
+       "yangi, toza (yegulik, havo)",
+       "olmoq"
+      ],
+      "a": "yangi, toza (yegulik, havo)",
+      "why": "[[Утром здесь свежий хлеб.]] — Ertalab bu yerda yangi non bor.",
+      "say": "свежий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[серый]] — ma’nosi?",
+      "opts": [
+       "reja",
+       "garaj",
+       "kulrang",
+       "parda"
+      ],
+      "a": "kulrang",
+      "why": "[[Серый кот сидит дома.]] — Kulrang mushuk uyda o‘tiribdi.",
+      "say": "серый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[носить]] — ma’nosi?",
+      "opts": [
+       "tor",
+       "kiyib yurmoq",
+       "to‘qson",
+       "ko‘rpa"
+      ],
+      "a": "kiyib yurmoq",
+      "why": "[[Я не люблю носить шапку.]] — Men shapka kiyishni yoqtirmayman.",
+      "say": "носить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дорогой]] — ma’nosi?",
+      "opts": [
+       "muzqaymoq",
+       "qimmat; aziz",
+       "bolalar",
+       "mol, mahsulot"
+      ],
+      "a": "qimmat; aziz",
+      "why": "[[Этот костюм слишком дорогой.]] — Bu kostyum haddan tashqari qimmat.",
+      "say": "дорогой"
+     },
+     {
+      "t": "mcq",
+      "q": "«oyoq kiyim» ruschada qaysi?",
+      "opts": [
+       "девяносто",
+       "гроза",
+       "обувь",
+       "искать"
+      ],
+      "a": "обувь",
+      "why": "[[Обувь стоит у двери.]] — Oyoq kiyim eshik oldida turibdi.",
+      "sayA": "обувь"
+     },
+     {
+      "t": "mcq",
+      "q": "«shim» ruschada qaysi?",
+      "opts": [
+       "брюки",
+       "ветер",
+       "зелёный",
+       "часы"
+      ],
+      "a": "брюки",
+      "why": "[[Эти брюки очень дорогие.]] — Bu shim juda qimmat.",
+      "sayA": "брюки"
+     },
+     {
+      "t": "mcq",
+      "q": "«sviter» ruschada qaysi?",
+      "opts": [
+       "очки",
+       "свитер",
+       "килограмм",
+       "рубль"
+      ],
+      "a": "свитер",
+      "why": "[[Бабушка вяжет тёплый свитер.]] — Buvim issiq sviter to‘qiyapti.",
+      "sayA": "свитер"
+     },
+     {
+      "t": "mcq",
+      "q": "«juft» ruschada qaysi?",
+      "opts": [
+       "ковёр",
+       "пара",
+       "цирк",
+       "мир"
+      ],
+      "a": "пара",
+      "why": "[[Дайте, пожалуйста, эту пару.]] — Iltimos, mana bu juftni bering.",
+      "sayA": "пара"
+     },
+     {
+      "t": "mcq",
+      "q": "[[платье]] — ma’nosi?",
+      "opts": [
+       "rahmat",
+       "qanday, qalay",
+       "ko‘ylak (ayollarniki)",
+       "qop"
+      ],
+      "a": "ko‘ylak (ayollarniki)",
+      "why": "[[Какое красивое платье!]] — Qanday chiroyli ko‘ylak!.",
+      "say": "платье"
+     },
+     {
+      "t": "mcq",
+      "q": "«kiyib yurmoq» ruschada qaysi?",
+      "opts": [
+       "носить",
+       "это",
+       "сон",
+       "ужин"
+      ],
+      "a": "носить",
+      "why": "[[Я не люблю носить шапку.]] — Men shapka kiyishni yoqtirmayman.",
+      "sayA": "носить"
+     },
+     {
+      "t": "mcq",
+      "q": "«sariq» ruschada qaysi?",
+      "opts": [
+       "коллега",
+       "друг",
+       "жёлтый",
+       "бутылка"
+      ],
+      "a": "жёлтый",
+      "why": "[[Вот жёлтая дыня.]] — Mana sariq qovun.",
+      "sayA": "жёлтый"
+     },
+     {
+      "t": "mcq",
+      "q": "«tor» ruschada qaysi?",
+      "opts": [
+       "белый",
+       "узкий",
+       "двор",
+       "отдыхать"
+      ],
+      "a": "узкий",
+      "why": "[[Юбка слишком узкая.]] — Yubka haddan tashqari tor.",
+      "sayA": "узкий"
+     },
+     {
+      "t": "mcq",
+      "q": "«yangi, toza (yegulik, havo)» ruschada qaysi?",
+      "opts": [
+       "ноль",
+       "свежий",
+       "градус",
+       "думать"
+      ],
+      "a": "свежий",
+      "why": "[[Утром здесь свежий хлеб.]] — Ertalab bu yerda yangi non bor.",
+      "sayA": "свежий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[широкий]] — ma’nosi?",
+      "opts": [
+       "keng",
+       "to‘qson",
+       "sotuvchi (ayol)",
+       "burchak"
+      ],
+      "a": "keng",
+      "why": "[[Это широкие брюки.]] — Bu keng shim.",
+      "say": "широкий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "pol",
+       "qabul qilmoq",
+       "yangi, toza (yegulik, havo)",
+       "divan"
+      ],
+      "a": "yangi, toza (yegulik, havo)",
+      "why": "[[свежий]] — yangi, toza (yegulik, havo).",
+      "say": "свежий"
+     },
+     {
+      "t": "mcq",
+      "q": "«keng» ruschada qaysi?",
+      "opts": [
+       "широкий",
+       "супруги",
+       "продавец",
+       "лиса"
+      ],
+      "a": "широкий",
+      "why": "[[Это широкие брюки.]] — Bu keng shim.",
+      "sayA": "широкий"
+     },
+     {
+      "t": "mcq",
+      "q": "«qimmat; aziz» ruschada qaysi?",
+      "opts": [
+       "слева",
+       "отель",
+       "год",
+       "дорогой"
+      ],
+      "a": "дорогой",
+      "why": "[[Этот костюм слишком дорогой.]] — Bu kostyum haddan tashqari qimmat.",
+      "sayA": "дорогой"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "oyoq kiyim",
+       "qovurmoq",
+       "litr",
+       "ko‘ylak (ayollarniki)"
+      ],
+      "a": "ko‘ylak (ayollarniki)",
+      "why": "[[платье]] — ko‘ylak (ayollarniki).",
+      "say": "платье"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "surat, foto",
+       "rubl",
+       "narx",
+       "kiyib yurmoq"
+      ],
+      "a": "kiyib yurmoq",
+      "why": "[[носить]] — kiyib yurmoq.",
+      "say": "носить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[брюки]] — ma’nosi?",
+      "opts": [
+       "tarozi",
+       "ha",
+       "jiyan (o‘g‘il)",
+       "shim"
+      ],
+      "a": "shim",
+      "why": "[[Эти брюки очень дорогие.]] — Bu shim juda qimmat.",
+      "say": "брюки"
+     },
+     {
+      "t": "mcq",
+      "q": "«palto» ruschada qaysi?",
+      "opts": [
+       "короткий",
+       "пальто",
+       "мясо",
+       "ресторан"
+      ],
+      "a": "пальто",
+      "why": "[[Мама носит серое пальто.]] — Onam kulrang palto kiyadi.",
+      "sayA": "пальто"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Алишер едет в Москву в январе. Он смотрит погоду: минус двадцать градусов, идёт снег, дует холодный ветер.\n— У меня только лёгкая куртка и летние брюки! — говорит он.\nМама берёт кошелёк, и они вместе идут в магазин.\nОни выбирают длинное тёплое пальто, серый свитер, чёрную шапку и мягкие перчатки.\n— Какой размер вы носите? — спрашивает продавец.\n— Сорок восьмой.\nМама ещё покупает широкий красный шарф.\nВот Алишер в Москве. Он смотрит на улицу: светит солнце, небо голубое, снега нет. Только плюс два!\nМаксим встречает друга и смеётся: «Алишер, это ты или шкаф? Где твоё лицо?»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Alisherda avval qanday kiyim bor edi?",
+      "opts": [
+       "qalin kurtka",
+       "yengil kurtka va yozgi shim",
+       "issiq palto",
+       "sviter va sharf"
+      ],
+      "a": "yengil kurtka va yozgi shim",
+      "why": "[[У меня только лёгкая куртка и летние брюки!]]",
+      "sayA": "У меня только лёгкая куртка и летние брюки!"
+     },
+     {
+      "t": "mcq",
+      "q": "Onasi alohida nima oldi?",
+      "opts": [
+       "yumshoq qo‘lqop",
+       "kulrang sviter",
+       "keng qizil sharf",
+       "qora shapka"
+      ],
+      "a": "keng qizil sharf",
+      "why": "[[Мама ещё покупает широкий красный шарф.]]",
+      "sayA": "Мама ещё покупает широкий красный шарф."
+     },
+     {
+      "t": "mcq",
+      "q": "Moskvada aslida necha daraja ekan?",
+      "opts": [
+       "minus yigirma",
+       "plyus yigirma",
+       "plyus ikki",
+       "minus ikki"
+      ],
+      "a": "plyus ikki",
+      "why": "[[Только плюс два!]]",
+      "sayA": "Только плюс два!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Sayohatga kiyim",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Анна, какая погода в Бухаре?\nB: Жарко! Тридцать пять градусов, светит яркое солнце.\nA: Значит, я беру лёгкое платье и белую шляпу.\nB: Да. А вечером прохладно, бери ещё синюю куртку.\nA: Синюю? У меня только красная.\nB: Хорошо, красная тоже красивая. А зонт не надо.\nA: А какую обувь ты носишь?\nB: Мягкую и лёгкую. Там длинные улицы!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Жарко! Тридцать пять градусов, светит яркое солнце.",
+       "Анна, какая погода в Бухаре?",
+       "Синюю? У меня только красная.",
+       "Мягкую и лёгкую. Там длинные улицы!"
+      ],
+      "a": "Анна, какая погода в Бухаре?",
+      "why": "[[Анна, какая погода в Бухаре?]]",
+      "say": "Анна, какая погода в Бухаре?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да. А вечером прохладно, бери ещё синюю куртку.",
+       "Жарко! Тридцать пять градусов, светит яркое солнце.",
+       "Хорошо, красная тоже красивая. А зонт не надо.",
+       "А какую обувь ты носишь?"
+      ],
+      "a": "Жарко! Тридцать пять градусов, светит яркое солнце.",
+      "why": "[[Жарко! Тридцать пять градусов, светит яркое солнце.]]",
+      "say": "Жарко! Тридцать пять градусов, светит яркое солнце."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо, красная тоже красивая. А зонт не надо.",
+       "Значит, я беру лёгкое платье и белую шляпу.",
+       "Мягкую и лёгкую. Там длинные улицы!",
+       "А какую обувь ты носишь?"
+      ],
+      "a": "Значит, я беру лёгкое платье и белую шляпу.",
+      "why": "[[Значит, я беру лёгкое платье и белую шляпу.]]",
+      "say": "Значит, я беру лёгкое платье и белую шляпу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да. А вечером прохладно, бери ещё синюю куртку.",
+       "Хорошо, красная тоже красивая. А зонт не надо.",
+       "Анна, какая погода в Бухаре?",
+       "Жарко! Тридцать пять градусов, светит яркое солнце."
+      ],
+      "a": "Да. А вечером прохладно, бери ещё синюю куртку.",
+      "why": "[[Да. А вечером прохладно, бери ещё синюю куртку.]]",
+      "say": "Да. А вечером прохладно, бери ещё синюю куртку."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Жарко! Тридцать пять градусов, светит яркое солнце.",
+       "Мягкую и лёгкую. Там длинные улицы!",
+       "Синюю? У меня только красная.",
+       "А какую обувь ты носишь?"
+      ],
+      "a": "Синюю? У меня только красная.",
+      "why": "[[Синюю? У меня только красная.]]",
+      "say": "Синюю? У меня только красная."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Жарко! Тридцать пять градусов, светит яркое солнце.",
+       "Да. А вечером прохладно, бери ещё синюю куртку.",
+       "Синюю? У меня только красная.",
+       "Хорошо, красная тоже красивая. А зонт не надо."
+      ],
+      "a": "Хорошо, красная тоже красивая. А зонт не надо.",
+      "why": "[[Хорошо, красная тоже красивая. А зонт не надо.]]",
+      "say": "Хорошо, красная тоже красивая. А зонт не надо."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Синюю? У меня только красная.",
+       "Мягкую и лёгкую. Там длинные улицы!",
+       "Анна, какая погода в Бухаре?",
+       "А какую обувь ты носишь?"
+      ],
+      "a": "А какую обувь ты носишь?",
+      "why": "[[А какую обувь ты носишь?]]",
+      "say": "А какую обувь ты носишь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мягкую и лёгкую. Там длинные улицы!",
+       "Хорошо, красная тоже красивая. А зонт не надо.",
+       "Синюю? У меня только красная.",
+       "Да. А вечером прохладно, бери ещё синюю куртку."
+      ],
+      "a": "Мягкую и лёгкую. Там длинные улицы!",
+      "why": "[[Мягкую и лёгкую. Там длинные улицы!]]",
+      "say": "Мягкую и лёгкую. Там длинные улицы!"
+     },
+     {
+      "t": "mcq",
+      "q": "Buxoroda necha daraja?",
+      "opts": [
+       "30",
+       "45",
+       "25",
+       "35"
+      ],
+      "a": "35",
+      "why": "[[Тридцать пять градусов.]]",
+      "say": "Жарко! Тридцать пять градусов, светит яркое солнце."
+     },
+     {
+      "t": "mcq",
+      "q": "A ning kurtkasi qanaqa rangda?",
+      "opts": [
+       "qizil",
+       "oq",
+       "yashil",
+       "to‘q ko‘k"
+      ],
+      "a": "qizil",
+      "why": "[[У меня только красная.]]",
+      "say": "Синюю? У меня только красная."
+     },
+     {
+      "t": "mcq",
+      "q": "B qanday oyoq kiyim kiyadi?",
+      "opts": [
+       "keng va issiq",
+       "yangi va qora",
+       "qimmat va chiroyli",
+       "yumshoq va yengil"
+      ],
+      "a": "yumshoq va yengil",
+      "why": "[[Мягкую и лёгкую.]]",
+      "say": "Мягкую и лёгкую. Там длинные улицы!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bugungi ob-havo, kiyimingiz (rangi bilan) va nima sotib olmoqchi ekaningiz haqida 5–6 gap yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Сегодня холодно, только три градуса. Дует сильный ветер. Я ношу тёплую куртку и красную шапку. Моя обувь старая. Я ищу новую чёрную обувь и мягкий шарф.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

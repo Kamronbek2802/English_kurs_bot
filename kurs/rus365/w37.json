@@ -1,0 +1,4924 @@
+[
+ {
+  "day": 253,
+  "title": "Matbuot tili: fe’ldan yasalgan otlar",
+  "focus": "Gazeta sarlavhasini fe’ldan yasalgan otlar bilan tuzasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Matbuot tili: fe’ldan yasalgan otlar",
+    "min": 12,
+    "explain": "Gazeta va rasmiy tilda fe’l o‘rnida ko‘pincha **harakat nomi** (ot) turadi: «maktab ochildi» emas, «maktabning ochilishi».\n\n**Yasalishi:**\n**-ние, -ение:** [[решить]] → [[решение]]; [[обсудить]] → [[обсуждение]]; [[увеличить]] → [[увеличение]]\n**-тие:** [[открыть]] → [[открытие]]; [[развить]] → [[развитие]]\n**-ция:** [[публиковать]] → [[публикация]]; [[организовать]] → [[организация]]\n**-ка:** [[подготовить]] → [[подготовка]]; [[проверить]] → [[проверка]]\n**-ство:** [[строить]] → [[строительство]]\n**qo‘shimchasiz:** [[выпустить]] → [[выпуск]]; [[расти]] → [[рост]]; [[приехать]] → [[приезд]]\n\n**Kelishik:**\n1. Fe’lning to‘ldiruvchisi (vinitelniy) → **roditelniy**: [[открыть школу]] → [[открытие школы]]\n2. O‘timsiz fe’lda ega → **roditelniy**: [[гости приехали]] → [[приезд гостей]]\n3. Boshqa kelishik o‘zgarmaydi: [[помогать детям]] → [[помощь детям]]; [[управлять заводом]] → [[управление заводом]]\n4. Bajaruvchi → **tvoritelniy**: [[проверка школы комиссией]] — maktabning komissiya tomonidan tekshirilishi\n\n[[Началось строительство новой дороги.]] — Yangi yo‘l qurilishi boshlandi.\n[[Обсуждение проекта заняло два часа.]] — Loyiha muhokamasi ikki soat oldi.\n[[Рост цен беспокоит покупателей.]] — Narxlarning oshishi xaridorlarni tashvishga solyapti.\n**O‘zbekcha bilan:** qaratqichli birikma — «loyihaning muhokamasi»; ruschada qaratuvchi KEYIN keladi: [[обсуждение проекта]].\n⚠️ Aldamchi: [[журнал]] — jurnal ham, sinf jurnali ham; [[издание]] — nashr qilish ham, nashrning o‘zi ham.\nUrg‘u: издАние, тирАж, рУбрика, обозревАтель, строИтельство.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[открыть школу]] — ot birikmasi:",
+      "opts": [
+       "открытие школы",
+       "открытие школой",
+       "открытие школу",
+       "открытие школе"
+      ],
+      "a": "открытие школы",
+      "why": "Vinitelniy o‘rnida roditelniy: [[открытие школы]].",
+      "say": "открыть школу"
+     },
+     {
+      "t": "mcq",
+      "q": "[[увеличить тираж]] — ot birikmasi:",
+      "opts": [
+       "увеличение тиражу",
+       "увеличить тиража",
+       "увеличение тиражом",
+       "увеличение тиража"
+      ],
+      "a": "увеличение тиража",
+      "why": "Harakat nomidan keyin roditelniy: [[увеличение тиража]].",
+      "say": "увеличить тираж"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Началось ___ нового моста.]] (qurilish)",
+      "opts": [
+       "строительством",
+       "строитель",
+       "строительства",
+       "строительство"
+      ],
+      "a": "строительство",
+      "why": "Ega, bosh kelishik: [[Началось строительство нового моста.]]",
+      "sayA": "Началось строительство нового моста."
+     },
+     {
+      "t": "mcq",
+      "q": "[[управлять заводом]] — ot birikmasi:",
+      "opts": [
+       "управление о заводе",
+       "управление заводом",
+       "управление заводу",
+       "управление завод"
+      ],
+      "a": "управление заводом",
+      "why": "Tvoritelniy o‘zgarmaydi: [[управление заводом]].",
+      "say": "управлять заводом"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приехать]] fe’lidan yasalgan harakat nomi:",
+      "opts": [
+       "приезжий",
+       "приехав",
+       "приехавший",
+       "приезд"
+      ],
+      "a": "приезд",
+      "why": "Qo‘shimchasiz yasaladi: [[приезд гостей]].",
+      "say": "приехать"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi biri gazeta sarlavhasiga mos?",
+      "opts": [
+       "Ну вот, и театр наконец открыли",
+       "Открытие детского театра в Самарканде",
+       "Слышали, театр-то открыли!",
+       "А у нас теперь театр есть, ура!"
+      ],
+      "a": "Открытие детского театра в Самарканде",
+      "why": "Harakat nomi va aniq joy: [[Открытие детского театра в Самарканде]].",
+      "sayA": "Открытие детского театра в Самарканде"
+     },
+     {
+      "t": "gap",
+      "q": "«решить проблему» → ot birikmasi: [[Решение ___ заняло два года.]]",
+      "a": "проблемы",
+      "why": "Roditelniy: [[Решение проблемы заняло два года.]]",
+      "sayA": "Решение проблемы заняло два года."
+     },
+     {
+      "t": "gap",
+      "q": "«Maqolaning chop etilishi» (публиковать dan ot): [[___ статьи вызвала много споров.]]",
+      "a": "Публикация",
+      "why": "[[Публикация статьи вызвала много споров.]]",
+      "sayA": "Публикация статьи вызвала много споров."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "издание",
+      "pos": "",
+      "uz": "nashr",
+      "ex": "Это старейшее издание в стране. — Bu mamlakatdagi eng qadimgi nashr",
+      "pic": "📰"
+     },
+     {
+      "w": "пресса",
+      "pos": "",
+      "uz": "matbuot",
+      "ex": "Пресса подробно писала о выставке. — Matbuot ko‘rgazma haqida batafsil yozdi",
+      "pic": "🗞️"
+     },
+     {
+      "w": "тираж",
+      "pos": "",
+      "uz": "adad, tiraj",
+      "ex": "Тираж журнала вырос вдвое. — Jurnal adadi ikki baravar oshdi",
+      "pic": "🖨️"
+     },
+     {
+      "w": "рубрика",
+      "pos": "",
+      "uz": "rukn",
+      "ex": "Моя любимая рубрика — «Наука». — Sevimli ruknim — «Fan»",
+      "pic": "📑"
+     },
+     {
+      "w": "публикация",
+      "pos": "",
+      "uz": "e’lon qilingan maqola, chop etish",
+      "ex": "Его первая публикация удивила всех. — Uning birinchi maqolasi hammani hayratlantirdi",
+      "pic": "📝"
+     },
+     {
+      "w": "строительство",
+      "pos": "",
+      "uz": "qurilish",
+      "ex": "Строительство стадиона идёт быстро. — Stadion qurilishi tez ketyapti",
+      "pic": "🏗️"
+     },
+     {
+      "w": "распространение",
+      "pos": "",
+      "uz": "tarqatish, tarqalish",
+      "ex": "Он отвечает за распространение газеты. — U gazetani tarqatishga javob beradi",
+      "pic": "📬"
+     },
+     {
+      "w": "обозреватель",
+      "pos": "",
+      "uz": "sharhlovchi",
+      "ex": "Спортивный обозреватель смотрит каждый матч. — Sport sharhlovchisi har bir o‘yinni ko‘radi",
+      "pic": "🔎"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[рубрика]] — ma’nosi?",
+      "opts": [
+       "konsert",
+       "tuzalmoq, sog‘aymoq",
+       "rukn",
+       "do‘kon yozuvi, lavha"
+      ],
+      "a": "rukn",
+      "why": "[[Моя любимая рубрика — «Наука».]] — Sevimli ruknim — «Fan».",
+      "say": "рубрика"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пресса]] — ma’nosi?",
+      "opts": [
+       "yostiq",
+       "jamiyat",
+       "sotib olmoq",
+       "matbuot"
+      ],
+      "a": "matbuot",
+      "why": "[[Пресса подробно писала о выставке.]] — Matbuot ko‘rgazma haqida batafsil yozdi.",
+      "say": "пресса"
+     },
+     {
+      "t": "mcq",
+      "q": "«adad, tiraj» ruschada qaysi?",
+      "opts": [
+       "пешком",
+       "потомок",
+       "тираж",
+       "почтовая марка"
+      ],
+      "a": "тираж",
+      "why": "[[Тираж журнала вырос вдвое.]] — Jurnal adadi ikki baravar oshdi.",
+      "sayA": "тираж"
+     },
+     {
+      "t": "mcq",
+      "q": "[[публикация]] — ma’nosi?",
+      "opts": [
+       "matbuot",
+       "rekvizit, sahna buyumlari",
+       "e’lon qilingan maqola, chop etish",
+       "qimmat (qimmatga)"
+      ],
+      "a": "e’lon qilingan maqola, chop etish",
+      "why": "[[Его первая публикация удивила всех.]] — Uning birinchi maqolasi hammani hayratlantirdi.",
+      "say": "публикация"
+     },
+     {
+      "t": "mcq",
+      "q": "«sharhlovchi» ruschada qaysi?",
+      "opts": [
+       "залог",
+       "сначала",
+       "сварщик",
+       "обозреватель"
+      ],
+      "a": "обозреватель",
+      "why": "[[Спортивный обозреватель смотрит каждый матч.]] — Sport sharhlovchisi har bir o‘yinni ko‘radi.",
+      "sayA": "обозреватель"
+     },
+     {
+      "t": "mcq",
+      "q": "«qurilish» ruschada qaysi?",
+      "opts": [
+       "бабушка",
+       "акула",
+       "строительство",
+       "увольняться"
+      ],
+      "a": "строительство",
+      "why": "[[Строительство стадиона идёт быстро.]] — Stadion qurilishi tez ketyapti.",
+      "sayA": "строительство"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sharhlovchi",
+       "donolik",
+       "qo‘shmoq, qo‘shimcha qilmoq",
+       "tarqatish, tarqalish"
+      ],
+      "a": "tarqatish, tarqalish",
+      "why": "[[распространение]] — tarqatish, tarqalish.",
+      "say": "распространение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[распространение]] — ma’nosi?",
+      "opts": [
+       "qaynona (erining onasi)",
+       "tarqatish, tarqalish",
+       "guldon, vaza",
+       "karton"
+      ],
+      "a": "tarqatish, tarqalish",
+      "why": "[[Он отвечает за распространение газеты.]] — U gazetani tarqatishga javob beradi.",
+      "say": "распространение"
+     },
+     {
+      "t": "mcq",
+      "q": "«e’lon qilingan maqola, chop etish» ruschada qaysi?",
+      "opts": [
+       "ухо",
+       "публикация",
+       "компьютер",
+       "шапка"
+      ],
+      "a": "публикация",
+      "why": "[[Его первая публикация удивила всех.]] — Uning birinchi maqolasi hammani hayratlantirdi.",
+      "sayA": "публикация"
+     },
+     {
+      "t": "mcq",
+      "q": "«nashr» ruschada qaysi?",
+      "opts": [
+       "фломастер",
+       "операция",
+       "издание",
+       "доброта"
+      ],
+      "a": "издание",
+      "why": "[[Это старейшее издание в стране.]] — Bu mamlakatdagi eng qadimgi nashr.",
+      "sayA": "издание"
+     },
+     {
+      "t": "mcq",
+      "q": "«rukn» ruschada qaysi?",
+      "opts": [
+       "рубрика",
+       "сумка",
+       "лес",
+       "хорошо"
+      ],
+      "a": "рубрика",
+      "why": "[[Моя любимая рубрика — «Наука».]] — Sevimli ruknim — «Fan».",
+      "sayA": "рубрика"
+     },
+     {
+      "t": "mcq",
+      "q": "«tarqatish, tarqalish» ruschada qaysi?",
+      "opts": [
+       "понимать",
+       "распространение",
+       "почта",
+       "общительный"
+      ],
+      "a": "распространение",
+      "why": "[[Он отвечает за распространение газеты.]] — U gazetani tarqatishga javob beradi.",
+      "sayA": "распространение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sharhlovchi",
+       "tarix; voqea",
+       "darvozabon",
+       "eslab turmoq, yodda saqlamoq"
+      ],
+      "a": "sharhlovchi",
+      "why": "[[обозреватель]] — sharhlovchi.",
+      "say": "обозреватель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[строительство]] — ma’nosi?",
+      "opts": [
+       "qurilish",
+       "kursdosh",
+       "arqon",
+       "dugona"
+      ],
+      "a": "qurilish",
+      "why": "[[Строительство стадиона идёт быстро.]] — Stadion qurilishi tez ketyapti.",
+      "say": "строительство"
+     },
+     {
+      "t": "mcq",
+      "q": "«matbuot» ruschada qaysi?",
+      "opts": [
+       "пресса",
+       "тысяча",
+       "история",
+       "черта"
+      ],
+      "a": "пресса",
+      "why": "[[Пресса подробно писала о выставке.]] — Matbuot ko‘rgazma haqida batafsil yozdi.",
+      "sayA": "пресса"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qorin",
+       "badantarbiya",
+       "ta’sir",
+       "adad, tiraj"
+      ],
+      "a": "adad, tiraj",
+      "why": "[[тираж]] — adad, tiraj.",
+      "say": "тираж"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "omborxona (uyda)",
+       "oyoq",
+       "matbuot",
+       "dirijyor"
+      ],
+      "a": "matbuot",
+      "why": "[[пресса]] — matbuot.",
+      "say": "пресса"
+     },
+     {
+      "t": "mcq",
+      "q": "[[издание]] — ma’nosi?",
+      "opts": [
+       "qarz, ssuda",
+       "xayriya",
+       "nashr",
+       "davom ettirmoq"
+      ],
+      "a": "nashr",
+      "why": "[[Это старейшее издание в стране.]] — Bu mamlakatdagi eng qadimgi nashr.",
+      "say": "издание"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тираж]] — ma’nosi?",
+      "opts": [
+       "adad, tiraj",
+       "o‘rgimchak",
+       "spektakl",
+       "xotin"
+      ],
+      "a": "adad, tiraj",
+      "why": "[[Тираж журнала вырос вдвое.]] — Jurnal adadi ikki baravar oshdi.",
+      "say": "тираж"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обозреватель]] — ma’nosi?",
+      "opts": [
+       "daho",
+       "sharhlovchi",
+       "mo‘yqalam",
+       "konservatoriya"
+      ],
+      "a": "sharhlovchi",
+      "why": "[[Спортивный обозреватель смотрит каждый матч.]] — Sport sharhlovchisi har bir o‘yinni ko‘radi.",
+      "say": "обозреватель"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Одна газета на весь двор\nВ нашем районе выходит издание, которого нет ни в одном киоске. Его тираж — один экземпляр, а редакция помещается за кухонным столом. Газета висит у входа в дом номер семь, и читают её внимательнее, чем столичную прессу.\nВсё началось с объявления. Ольга Дмитриевна, раньше работавшая корректором, устала от записок с ошибками и решила взять дело в свои руки. Сначала появилась рубрика «Что сломалось», потом — «Кто помог». Ремонт лифта, посадка деревьев, возвращение пропавшего кота — обо всём она писала строгим языком настоящей газеты. «Завершено строительство скамейки. Открытие состоится в субботу», — сообщал заголовок, и в субботу собрался весь двор.\nСо временем нашлись и авторы. Школьник Тимур стал спортивным обозревателем: он описывал дворовый футбол так, будто речь шла о чемпионате мира. А публикация о тёмном подъезде дала неожиданный результат: через два дня там поменяли все лампы.\nНедавно Ольге Дмитриевне предложили заняться распространением газеты в интернете. Она подумала и отказалась. «Сейчас, чтобы прочитать новости, человек выходит во двор, — объяснила она. — А во дворе он встречает соседа. Ради этого мы и работаем».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Bu gazetaning adadi qancha?",
+      "opts": [
+       "bir nusxa",
+       "yuz nusxa",
+       "yetti nusxa",
+       "ikki ming nusxa"
+      ],
+      "a": "bir nusxa",
+      "why": "[[Его тираж — один экземпляр]]",
+      "sayA": "Его тираж — один экземпляр"
+     },
+     {
+      "t": "mcq",
+      "q": "Olga Dmitriyevna ilgari kim bo‘lib ishlagan?",
+      "opts": [
+       "o‘qituvchi",
+       "quruvchi",
+       "korrektor",
+       "muxbir"
+      ],
+      "a": "korrektor",
+      "why": "[[раньше работавшая корректором]]",
+      "sayA": "раньше работавшая корректором"
+     },
+     {
+      "t": "mcq",
+      "q": "Qorong‘i yo‘lak haqidagi maqoladan keyin nima bo‘ldi?",
+      "opts": [
+       "lift tuzatildi",
+       "skameyka qurildi",
+       "ikki kunda hamma chiroqlar almashtirildi",
+       "gazeta yopildi"
+      ],
+      "a": "ikki kunda hamma chiroqlar almashtirildi",
+      "why": "[[через два дня там поменяли все лампы]]",
+      "sayA": "через два дня там поменяли все лампы"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega u gazetani internetga chiqarishni istamadi?",
+      "opts": [
+       "odamlar hovliga chiqib, qo‘shnisini ko‘rsin deb",
+       "mualliflar rozi bo‘lmagani uchun",
+       "internetni yoqtirmagani uchun",
+       "puli yetmagani uchun"
+      ],
+      "a": "odamlar hovliga chiqib, qo‘shnisini ko‘rsin deb",
+      "why": "[[А во дворе он встречает соседа.]]",
+      "sayA": "А во дворе он встречает соседа."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yangi jurnal haqida suhbat",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Максим, вы создали новое издание о науке. Почему вы выбрали бумагу, а не сайт?\nB: Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания.\nA: Какой у журнала тираж и кто занимается его распространением?\nB: Пока тираж небольшой, три тысячи экземпляров, а развозят журнал студенты на велосипедах.\nA: Какая рубрика пользуется у читателей самым большим успехом?\nB: Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач.\nA: А какие планы на будущее? Пресса пишет о подготовке детского выпуска.\nB: Да, выпуск для детей готов, и его обсуждение со школьниками начнётся в понедельник.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А какие планы на будущее? Пресса пишет о подготовке детского выпуска.",
+       "Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания.",
+       "Максим, вы создали новое издание о науке. Почему вы выбрали бумагу, а не сайт?",
+       "Пока тираж небольшой, три тысячи экземпляров, а развозят журнал студенты на велосипедах."
+      ],
+      "a": "Максим, вы создали новое издание о науке. Почему вы выбрали бумагу, а не сайт?",
+      "why": "[[Максим, вы создали новое издание о науке. Почему вы выбрали бумагу, а не сайт?]]",
+      "say": "Максим, вы создали новое издание о науке. Почему вы выбрали бумагу, а не сайт?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, выпуск для детей готов, и его обсуждение со школьниками начнётся в понедельник.",
+       "Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания.",
+       "А какие планы на будущее? Пресса пишет о подготовке детского выпуска.",
+       "Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач."
+      ],
+      "a": "Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания.",
+      "why": "[[Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания.]]",
+      "say": "Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Какой у журнала тираж и кто занимается его распространением?",
+       "Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания.",
+       "Какая рубрика пользуется у читателей самым большим успехом?",
+       "Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач."
+      ],
+      "a": "Какой у журнала тираж и кто занимается его распространением?",
+      "why": "[[Какой у журнала тираж и кто занимается его распространением?]]",
+      "say": "Какой у журнала тираж и кто занимается его распространением?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А какие планы на будущее? Пресса пишет о подготовке детского выпуска.",
+       "Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания.",
+       "Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач.",
+       "Пока тираж небольшой, три тысячи экземпляров, а развозят журнал студенты на велосипедах."
+      ],
+      "a": "Пока тираж небольшой, три тысячи экземпляров, а развозят журнал студенты на велосипедах.",
+      "why": "[[Пока тираж небольшой, три тысячи экземпляров, а развозят журнал студенты на велосипедах.]]",
+      "say": "Пока тираж небольшой, три тысячи экземпляров, а развозят журнал студенты на велосипедах."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Пока тираж небольшой, три тысячи экземпляров, а развозят журнал студенты на велосипедах.",
+       "Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания.",
+       "Какая рубрика пользуется у читателей самым большим успехом?",
+       "Да, выпуск для детей готов, и его обсуждение со школьниками начнётся в понедельник."
+      ],
+      "a": "Какая рубрика пользуется у читателей самым большим успехом?",
+      "why": "[[Какая рубрика пользуется у читателей самым большим успехом?]]",
+      "say": "Какая рубрика пользуется у читателей самым большим успехом?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Какой у журнала тираж и кто занимается его распространением?",
+       "Да, выпуск для детей готов, и его обсуждение со школьниками начнётся в понедельник.",
+       "Какая рубрика пользуется у читателей самым большим успехом?",
+       "Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач."
+      ],
+      "a": "Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач.",
+      "why": "[[Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач.]]",
+      "say": "Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Пока тираж небольшой, три тысячи экземпляров, а развозят журнал студенты на велосипедах.",
+       "Максим, вы создали новое издание о науке. Почему вы выбрали бумагу, а не сайт?",
+       "Какой у журнала тираж и кто занимается его распространением?",
+       "А какие планы на будущее? Пресса пишет о подготовке детского выпуска."
+      ],
+      "a": "А какие планы на будущее? Пресса пишет о подготовке детского выпуска.",
+      "why": "[[А какие планы на будущее? Пресса пишет о подготовке детского выпуска.]]",
+      "say": "А какие планы на будущее? Пресса пишет о подготовке детского выпуска."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, выпуск для детей готов, и его обсуждение со школьниками начнётся в понедельник.",
+       "Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач.",
+       "Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания.",
+       "Какой у журнала тираж и кто занимается его распространением?"
+      ],
+      "a": "Да, выпуск для детей готов, и его обсуждение со школьниками начнётся в понедельник.",
+      "why": "[[Да, выпуск для детей готов, и его обсуждение со школьниками начнётся в понедельник.]]",
+      "say": "Да, выпуск для детей готов, и его обсуждение со школьниками начнётся в понедельник."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega qog‘oz jurnal tanlangan?",
+      "opts": [
+       "o‘quvchilar so‘ragan",
+       "sayt buzilgan",
+       "qog‘oz arzon",
+       "ekrandan o‘qish charchatadi"
+      ],
+      "a": "ekrandan o‘qish charchatadi",
+      "why": "[[чтение с экрана утомляет]]",
+      "say": "Потому что чтение с экрана утомляет, а наши статьи требуют спокойного внимания."
+     },
+     {
+      "t": "mcq",
+      "q": "Jurnalni kim tarqatadi?",
+      "opts": [
+       "do‘konlar",
+       "pochta",
+       "muallifning o‘zi",
+       "velosipedda talabalar"
+      ],
+      "a": "velosipedda talabalar",
+      "why": "[[развозят журнал студенты на велосипедах]]",
+      "say": "Пока тираж небольшой, три тысячи экземпляров, а развозят журнал студенты на велосипедах."
+     },
+     {
+      "t": "mcq",
+      "q": "Eng mashhur rukn qaysi?",
+      "opts": [
+       "«Kosmos»",
+       "«Olimlarning xatolari»",
+       "«Bolalar uchun»",
+       "«Sport»"
+      ],
+      "a": "«Olimlarning xatolari»",
+      "why": "[[Как ни странно, «Ошибки учёных».]]",
+      "say": "Как ни странно, «Ошибки учёных». Люди любят читать о честном признании неудач."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Tumaningizdagi bir yangilik haqida qisqa gazeta xabari yozing. Kamida 5 ta harakat nomi ishlating: открытие, строительство, обсуждение… (kamida 80 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Открытие новой библиотеки в нашем районе состоялось в прошлую субботу. Строительство здания продолжалось почти два года. За это время жители не раз участвовали в обсуждении проекта, и многие их предложения были приняты. Например, на втором этаже появился тихий зал для подготовки к экзаменам, а во дворе — место для чтения под деревьями. Директор библиотеки рассказала, что выбор книг проходил вместе с учителями местных школ. Особенно она благодарна студентам за помощь в перевозке старых изданий. В первый же день библиотеку посетили триста человек. Следующее событие — встреча с молодыми писателями — запланировано на конец месяца.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 254,
+  "title": "Rasmiy kesim: оказать помощь, принять участие",
+  "focus": "Oddiy fe’l o‘rnida rasmiy «fe’l va ot» birikmasini qo‘llaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Rasmiy kesim: оказать помощь, принять участие",
+    "min": 12,
+    "explain": "Rasmiy tilda bitta fe’l o‘rniga **fe’l + harakat nomi** ishlatiladi. Ma’no otda, fe’l esa deyarli «yordamchi»:\n[[помочь]] → [[оказать помощь]] (кому?) — yordam ko‘rsatmoq\n[[поддержать]] → [[оказать поддержку]] (кому?) — qo‘llab-quvvatlamoq\n[[повлиять]] → [[оказать влияние]] (на что?) — ta’sir ko‘rsatmoq\n[[участвовать]] → [[принимать участие]] (в чём?) — ishtirok etmoq\n[[решить]] → [[принять решение]] — qaror qabul qilmoq\n[[проверить]] → [[провести проверку]] (чего?) — tekshiruv o‘tkazmoq\n[[договариваться]] → [[вести переговоры]] (с кем?) — muzokara olib bormoq\n[[заметить]] → [[обратить внимание]] (на что?) — e’tibor qaratmoq\nYana: [[принять меры]] — chora ko‘rmoq; [[сделать вывод]] — xulosa chiqarmoq; [[осуществлять контроль]] — nazoratni amalga oshirmoq\n\n**Juftlari:** [[оказывать]] / [[оказать]]; [[принимать]] / [[принять]]; [[проводить]] / [[провести]]; [[осуществлять]] / [[осуществить]]\n\n[[Город оказал помощь пострадавшим.]] — Shahar jabrlanganlarga yordam ko‘rsatdi.\n[[В конкурсе приняли участие сто школьников.]] — Tanlovda yuz nafar o‘quvchi ishtirok etdi.\n[[Были приняты срочные меры.]] — Shoshilinch choralar ko‘rildi.\n**O‘zbekcha bilan:** «yordam ko‘rsatmoq», «chora ko‘rmoq» kabi. Lekin fe’lini so‘zma-so‘z tarjima qilib bo‘lmaydi — birikma yaxlit yodlanadi.\n⚠️ Aralashtirmang: [[играть роль]] — rol o‘ynamoq, [[иметь значение]] — ahamiyatga ega bo‘lmoq. «Играть значение» — xato.\n⚠️ Do‘stingizga «Окажи мне содействие» demang: kulgili chiqadi. Suhbatda — [[Помоги мне!]]\n⚠️ Aldamchi: [[мера]] — o‘lchov ham, chora ham; «chora» ma’nosida odatda ko‘plikda: [[меры]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Город ___ помощь пострадавшим семьям.]]",
+      "opts": [
+       "сыграл",
+       "оказал",
+       "провёл",
+       "сделал"
+      ],
+      "a": "оказал",
+      "why": "[[оказать помощь]] — barqaror birikma.",
+      "sayA": "Город оказал помощь пострадавшим семьям."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Волонтёры приняли участие ___ уборке парка.]]",
+      "opts": [
+       "на",
+       "к",
+       "с",
+       "в"
+      ],
+      "a": "в",
+      "why": "Участие **в чём**: [[приняли участие в уборке]].",
+      "sayA": "Волонтёры приняли участие в уборке парка."
+     },
+     {
+      "t": "mcq",
+      "q": "[[участвовать]] — rasmiy birikmasi:",
+      "opts": [
+       "принимать участие",
+       "вести участие",
+       "оказывать участие",
+       "делать участие"
+      ],
+      "a": "принимать участие",
+      "why": "[[принимать участие]] — ishtirok etmoq.",
+      "say": "участвовать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Завтра комиссия ___ проверку в школе.]]",
+      "opts": [
+       "окажет",
+       "сыграет",
+       "примет",
+       "проведёт"
+      ],
+      "a": "проведёт",
+      "why": "[[провести проверку]] — tekshiruv o‘tkazmoq.",
+      "sayA": "Завтра комиссия проведёт проверку в школе."
+     },
+     {
+      "t": "mcq",
+      "q": "«Qaror qabul qilindi»:",
+      "opts": [
+       "Было принято решение.",
+       "Было оказано решение.",
+       "Было сыграно решение.",
+       "Было сделано решение."
+      ],
+      "a": "Было принято решение.",
+      "why": "[[принять решение]] → majhul: [[Было принято решение.]]",
+      "sayA": "принять решение"
+     },
+     {
+      "t": "mcq",
+      "q": "Do‘stga oddiy iltimosda qaysi gap tabiiy?",
+      "opts": [
+       "Осуществи переноску сумки!",
+       "Окажи мне содействие в переноске сумки!",
+       "Прими меры по переноске сумки!",
+       "Помоги мне донести сумку!"
+      ],
+      "a": "Помоги мне донести сумку!",
+      "why": "Suhbatda oddiy fe’l: [[Помоги мне донести сумку!]]",
+      "sayA": "Помоги мне донести сумку!"
+     },
+     {
+      "t": "gap",
+      "q": "«E’tibor qaratdi»: [[Тренер обратил ___ на молодого игрока.]]",
+      "a": "внимание",
+      "why": "[[Тренер обратил внимание на молодого игрока.]]",
+      "sayA": "Тренер обратил внимание на молодого игрока."
+     },
+     {
+      "t": "gap",
+      "q": "«Muzokara olib boryapti» (вести, hozirgi zamon): [[Стороны ___ переговоры уже месяц.]]",
+      "a": "ведут",
+      "why": "[[Стороны ведут переговоры уже месяц.]]",
+      "sayA": "Стороны ведут переговоры уже месяц."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "оказывать",
+      "pos": "",
+      "uz": "ko‘rsatmoq (yordam, ta’sir)",
+      "ex": "Врачи оказывают помощь бесплатно. — Shifokorlar bepul yordam ko‘rsatadi",
+      "pic": "🤝"
+     },
+     {
+      "w": "поддержка",
+      "pos": "",
+      "uz": "qo‘llab-quvvatlash",
+      "ex": "Молодым авторам нужна поддержка. — Yosh mualliflarga qo‘llab-quvvatlash kerak",
+      "pic": "🙌"
+     },
+     {
+      "w": "содействие",
+      "pos": "",
+      "uz": "ko‘mak (rasmiy)",
+      "ex": "Мы благодарим вас за содействие. — Ko‘magingiz uchun tashakkur bildiramiz",
+      "pic": "🪢"
+     },
+     {
+      "w": "переговоры",
+      "pos": "",
+      "uz": "muzokaralar",
+      "ex": "Переговоры длились до самой ночи. — Muzokaralar tungacha davom etdi",
+      "pic": "💼"
+     },
+     {
+      "w": "участие",
+      "pos": "",
+      "uz": "ishtirok",
+      "ex": "Участие в конкурсе бесплатное. — Tanlovda ishtirok bepul",
+      "pic": "🙋"
+     },
+     {
+      "w": "проверка",
+      "pos": "",
+      "uz": "tekshiruv",
+      "ex": "Проверка показала хорошие результаты. — Tekshiruv yaxshi natijalarni ko‘rsatdi",
+      "pic": "✅"
+     },
+     {
+      "w": "мера",
+      "pos": "",
+      "uz": "chora; o‘lchov",
+      "ex": "Город принял срочные меры. — Shahar shoshilinch choralar ko‘rdi",
+      "pic": "📐"
+     },
+     {
+      "w": "осуществлять",
+      "pos": "",
+      "uz": "amalga oshirmoq",
+      "ex": "Комиссия осуществляет контроль за качеством. — Komissiya sifat nazoratini amalga oshiradi",
+      "pic": "⚙️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«amalga oshirmoq» ruschada qaysi?",
+      "opts": [
+       "осуществлять",
+       "такт",
+       "гений",
+       "скатерть"
+      ],
+      "a": "осуществлять",
+      "why": "[[Комиссия осуществляет контроль за качеством.]] — Komissiya sifat nazoratini amalga oshiradi.",
+      "sayA": "осуществлять"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yo‘q",
+       "pochta markasi",
+       "chora; o‘lchov",
+       "quti"
+      ],
+      "a": "chora; o‘lchov",
+      "why": "[[мера]] — chora; o‘lchov.",
+      "say": "мера"
+     },
+     {
+      "t": "mcq",
+      "q": "[[переговоры]] — ma’nosi?",
+      "opts": [
+       "muzokaralar",
+       "sviter",
+       "mo‘yqalam (kichik)",
+       "yostiq"
+      ],
+      "a": "muzokaralar",
+      "why": "[[Переговоры длились до самой ночи.]] — Muzokaralar tungacha davom etdi.",
+      "say": "переговоры"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘rsatmoq (yordam, ta’sir)» ruschada qaysi?",
+      "opts": [
+       "короткий",
+       "распродажа",
+       "веник",
+       "оказывать"
+      ],
+      "a": "оказывать",
+      "why": "[[Врачи оказывают помощь бесплатно.]] — Shifokorlar bepul yordam ko‘rsatadi.",
+      "sayA": "оказывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tekshiruv» ruschada qaysi?",
+      "opts": [
+       "проверка",
+       "племянница",
+       "адрес",
+       "трактор"
+      ],
+      "a": "проверка",
+      "why": "[[Проверка показала хорошие результаты.]] — Tekshiruv yaxshi natijalarni ko‘rsatdi.",
+      "sayA": "проверка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tekshiruv",
+       "olim",
+       "tahlil (analiz)",
+       "yarim tun"
+      ],
+      "a": "tekshiruv",
+      "why": "[[проверка]] — tekshiruv.",
+      "say": "проверка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[участие]] — ma’nosi?",
+      "opts": [
+       "balet",
+       "yo‘qlamoq, ko‘rgani bormoq",
+       "ishtirok",
+       "o‘zlashtirmoq"
+      ],
+      "a": "ishtirok",
+      "why": "[[Участие в конкурсе бесплатное.]] — Tanlovda ishtirok bepul.",
+      "say": "участие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[содействие]] — ma’nosi?",
+      "opts": [
+       "ta’sir",
+       "ko‘mak (rasmiy)",
+       "kechki ovqat yemoq",
+       "soliq"
+      ],
+      "a": "ko‘mak (rasmiy)",
+      "why": "[[Мы благодарим вас за содействие.]] — Ko‘magingiz uchun tashakkur bildiramiz.",
+      "say": "содействие"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘llab-quvvatlash» ruschada qaysi?",
+      "opts": [
+       "турникет",
+       "рисование",
+       "поддержка",
+       "партер"
+      ],
+      "a": "поддержка",
+      "why": "[[Молодым авторам нужна поддержка.]] — Yosh mualliflarga qo‘llab-quvvatlash kerak.",
+      "sayA": "поддержка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[оказывать]] — ma’nosi?",
+      "opts": [
+       "ko‘rsatmoq (yordam, ta’sir)",
+       "erkak",
+       "minnatdorchilik bildirmoq",
+       "yakshanba"
+      ],
+      "a": "ko‘rsatmoq (yordam, ta’sir)",
+      "why": "[[Врачи оказывают помощь бесплатно.]] — Shifokorlar bepul yordam ko‘rsatadi.",
+      "say": "оказывать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мера]] — ma’nosi?",
+      "opts": [
+       "mehnatkash",
+       "tantana",
+       "chora; o‘lchov",
+       "mehmon"
+      ],
+      "a": "chora; o‘lchov",
+      "why": "[[Город принял срочные меры.]] — Shahar shoshilinch choralar ko‘rdi.",
+      "say": "мера"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поддержка]] — ma’nosi?",
+      "opts": [
+       "lug‘at (kitob)",
+       "turniket",
+       "qo‘llab-quvvatlash",
+       "kelishmoq"
+      ],
+      "a": "qo‘llab-quvvatlash",
+      "why": "[[Молодым авторам нужна поддержка.]] — Yosh mualliflarga qo‘llab-quvvatlash kerak.",
+      "say": "поддержка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[осуществлять]] — ma’nosi?",
+      "opts": [
+       "mehnatkash",
+       "odatda",
+       "takrorlash",
+       "amalga oshirmoq"
+      ],
+      "a": "amalga oshirmoq",
+      "why": "[[Комиссия осуществляет контроль за качеством.]] — Komissiya sifat nazoratini amalga oshiradi.",
+      "say": "осуществлять"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "muzokaralar",
+       "ko‘zbo‘yama o‘yin",
+       "ombor, saqlash joyi",
+       "majlis, yig‘ilish"
+      ],
+      "a": "muzokaralar",
+      "why": "[[переговоры]] — muzokaralar.",
+      "say": "переговоры"
+     },
+     {
+      "t": "mcq",
+      "q": "«chora; o‘lchov» ruschada qaysi?",
+      "opts": [
+       "мера",
+       "выручка",
+       "единомышленник",
+       "рисунок"
+      ],
+      "a": "мера",
+      "why": "[[Город принял срочные меры.]] — Shahar shoshilinch choralar ko‘rdi.",
+      "sayA": "мера"
+     },
+     {
+      "t": "mcq",
+      "q": "[[проверка]] — ma’nosi?",
+      "opts": [
+       "vebinar",
+       "yakshanba",
+       "davra; kompaniya",
+       "tekshiruv"
+      ],
+      "a": "tekshiruv",
+      "why": "[[Проверка показала хорошие результаты.]] — Tekshiruv yaxshi natijalarni ko‘rsatdi.",
+      "say": "проверка"
+     },
+     {
+      "t": "mcq",
+      "q": "«muzokaralar» ruschada qaysi?",
+      "opts": [
+       "карта",
+       "переговоры",
+       "эфир",
+       "заголовок"
+      ],
+      "a": "переговоры",
+      "why": "[[Переговоры длились до самой ночи.]] — Muzokaralar tungacha davom etdi.",
+      "sayA": "переговоры"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "g‘olib",
+       "ko‘rsatmoq (yordam, ta’sir)",
+       "kalta, qisqa",
+       "o‘pka"
+      ],
+      "a": "ko‘rsatmoq (yordam, ta’sir)",
+      "why": "[[оказывать]] — ko‘rsatmoq (yordam, ta’sir).",
+      "say": "оказывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«ishtirok» ruschada qaysi?",
+      "opts": [
+       "староста",
+       "участие",
+       "книга",
+       "двадцать"
+      ],
+      "a": "участие",
+      "why": "[[Участие в конкурсе бесплатное.]] — Tanlovda ishtirok bepul.",
+      "sayA": "участие"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘mak (rasmiy)» ruschada qaysi?",
+      "opts": [
+       "содействие",
+       "помнить",
+       "тут",
+       "опровержение"
+      ],
+      "a": "содействие",
+      "why": "[[Мы благодарим вас за содействие.]] — Ko‘magingiz uchun tashakkur bildiramiz.",
+      "sayA": "содействие"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Статья, которую никто не понял\nАлишер работал в городской газете первую неделю, когда редактор дал ему простое задание: написать о ремонте школьного спортзала. Молодому журналисту хотелось, чтобы текст звучал солидно. Поэтому вместо «рабочие починили крышу» он написал: «специалистами были осуществлены мероприятия по устранению повреждений крыши». Вместо «родители помогли» — «родительской общественностью было оказано содействие».\nРедактор прочитал статью, вздохнул и позвал в кабинет вахтёра, дядю Ивана. «Прочитайте, пожалуйста, и скажите, что случилось», — попросил он. Дядя Иван читал долго. «Кажется, крыша упала, — сказал он наконец с тревогой. — И против родителей принимают меры».\nВсе засмеялись, громче всех — сам автор. Редактор объяснил: официальные сочетания нужны, когда важна точность. Комиссия действительно «проводит проверку», а стороны «ведут переговоры»: короче не скажешь. Но если человек просто помог, так и надо писать.\nАлишер переписал статью за полчаса. В ней осталось одно официальное предложение: «В ремонте приняли участие сорок семь родителей». Вечером школа попросила ещё тридцать экземпляров газеты. А первый вариант текста до сих пор висит над столом Алишера — как напоминание.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Alisher nima haqida yozishi kerak edi?",
+      "opts": [
+       "maktab sport zali ta’miri",
+       "yangi maktab ochilishi",
+       "ota-onalar majlisi",
+       "shahar gazetasi tarixi"
+      ],
+      "a": "maktab sport zali ta’miri",
+      "why": "[[написать о ремонте школьного спортзала]]",
+      "sayA": "написать о ремонте школьного спортзала"
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan amaki matnni qanday tushundi?",
+      "opts": [
+       "muzokara ketyapti",
+       "tom qulagan, ota-onalarga chora ko‘rilyapti",
+       "sport zali yopilgan",
+       "maktabda musobaqa bor"
+      ],
+      "a": "tom qulagan, ota-onalarga chora ko‘rilyapti",
+      "why": "[[Кажется, крыша упала]]",
+      "sayA": "Кажется, крыша упала"
+     },
+     {
+      "t": "mcq",
+      "q": "Muharrirning fikricha, rasmiy birikma qachon kerak?",
+      "opts": [
+       "aniqlik muhim bo‘lganda",
+       "hech qachon",
+       "matnni uzaytirish uchun",
+       "har doim"
+      ],
+      "a": "aniqlik muhim bo‘lganda",
+      "why": "[[официальные сочетания нужны, когда важна точность]]",
+      "sayA": "официальные сочетания нужны, когда важна точность"
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi variant hozir qayerda?",
+      "opts": [
+       "yirtib tashlangan",
+       "maktabda",
+       "Alisherning stoli tepasida osilgan",
+       "gazetada chop etilgan"
+      ],
+      "a": "Alisherning stoli tepasida osilgan",
+      "why": "[[до сих пор висит над столом Алишера]]",
+      "sayA": "до сих пор висит над столом Алишера"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yangi bolalar maydonchasi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Нодира Алишеровна, почему город принял решение построить площадку именно в этом дворе?\nB: Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему.\nA: Принимали ли участие в обсуждении сами дети, ведь играть будут они?\nB: Конечно, школьники нарисовали свои проекты, и лучший рисунок оказал влияние на наш выбор.\nA: Кто будет осуществлять контроль за безопасностью качелей и горок?\nB: Специальная комиссия будет проводить проверку два раза в год, весной и осенью.\nA: Местные фирмы оказали вам финансовую поддержку или всё оплатил город?\nB: Мы вели переговоры с тремя фирмами, и одна из них подарила нам освещение.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Местные фирмы оказали вам финансовую поддержку или всё оплатил город?",
+       "Нодира Алишеровна, почему город принял решение построить площадку именно в этом дворе?",
+       "Принимали ли участие в обсуждении сами дети, ведь играть будут они?",
+       "Специальная комиссия будет проводить проверку два раза в год, весной и осенью."
+      ],
+      "a": "Нодира Алишеровна, почему город принял решение построить площадку именно в этом дворе?",
+      "why": "[[Нодира Алишеровна, почему город принял решение построить площадку именно в этом дворе?]]",
+      "say": "Нодира Алишеровна, почему город принял решение построить площадку именно в этом дворе?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему.",
+       "Нодира Алишеровна, почему город принял решение построить площадку именно в этом дворе?",
+       "Мы вели переговоры с тремя фирмами, и одна из них подарила нам освещение.",
+       "Кто будет осуществлять контроль за безопасностью качелей и горок?"
+      ],
+      "a": "Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему.",
+      "why": "[[Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему.]]",
+      "say": "Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы вели переговоры с тремя фирмами, и одна из них подарила нам освещение.",
+       "Специальная комиссия будет проводить проверку два раза в год, весной и осенью.",
+       "Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему.",
+       "Принимали ли участие в обсуждении сами дети, ведь играть будут они?"
+      ],
+      "a": "Принимали ли участие в обсуждении сами дети, ведь играть будут они?",
+      "why": "[[Принимали ли участие в обсуждении сами дети, ведь играть будут они?]]",
+      "say": "Принимали ли участие в обсуждении сами дети, ведь играть будут они?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Специальная комиссия будет проводить проверку два раза в год, весной и осенью.",
+       "Конечно, школьники нарисовали свои проекты, и лучший рисунок оказал влияние на наш выбор.",
+       "Нодира Алишеровна, почему город принял решение построить площадку именно в этом дворе?",
+       "Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему."
+      ],
+      "a": "Конечно, школьники нарисовали свои проекты, и лучший рисунок оказал влияние на наш выбор.",
+      "why": "[[Конечно, школьники нарисовали свои проекты, и лучший рисунок оказал влияние на наш выбор.]]",
+      "say": "Конечно, школьники нарисовали свои проекты, и лучший рисунок оказал влияние на наш выбор."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Местные фирмы оказали вам финансовую поддержку или всё оплатил город?",
+       "Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему.",
+       "Кто будет осуществлять контроль за безопасностью качелей и горок?",
+       "Конечно, школьники нарисовали свои проекты, и лучший рисунок оказал влияние на наш выбор."
+      ],
+      "a": "Кто будет осуществлять контроль за безопасностью качелей и горок?",
+      "why": "[[Кто будет осуществлять контроль за безопасностью качелей и горок?]]",
+      "say": "Кто будет осуществлять контроль за безопасностью качелей и горок?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему.",
+       "Мы вели переговоры с тремя фирмами, и одна из них подарила нам освещение.",
+       "Конечно, школьники нарисовали свои проекты, и лучший рисунок оказал влияние на наш выбор.",
+       "Специальная комиссия будет проводить проверку два раза в год, весной и осенью."
+      ],
+      "a": "Специальная комиссия будет проводить проверку два раза в год, весной и осенью.",
+      "why": "[[Специальная комиссия будет проводить проверку два раза в год, весной и осенью.]]",
+      "say": "Специальная комиссия будет проводить проверку два раза в год, весной и осенью."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Принимали ли участие в обсуждении сами дети, ведь играть будут они?",
+       "Местные фирмы оказали вам финансовую поддержку или всё оплатил город?",
+       "Нодира Алишеровна, почему город принял решение построить площадку именно в этом дворе?",
+       "Специальная комиссия будет проводить проверку два раза в год, весной и осенью."
+      ],
+      "a": "Местные фирмы оказали вам финансовую поддержку или всё оплатил город?",
+      "why": "[[Местные фирмы оказали вам финансовую поддержку или всё оплатил город?]]",
+      "say": "Местные фирмы оказали вам финансовую поддержку или всё оплатил город?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы провели опрос, и две тысячи жителей обратили внимание на эту проблему.",
+       "Местные фирмы оказали вам финансовую поддержку или всё оплатил город?",
+       "Принимали ли участие в обсуждении сами дети, ведь играть будут они?",
+       "Мы вели переговоры с тремя фирмами, и одна из них подарила нам освещение."
+      ],
+      "a": "Мы вели переговоры с тремя фирмами, и одна из них подарила нам освещение.",
+      "why": "[[Мы вели переговоры с тремя фирмами, и одна из них подарила нам освещение.]]",
+      "say": "Мы вели переговоры с тремя фирмами, и одна из них подарила нам освещение."
+     },
+     {
+      "t": "mcq",
+      "q": "Tanlovga nima ta’sir ko‘rsatdi?",
+      "opts": [
+       "ob-havo",
+       "shifokor fikri",
+       "firma narxi",
+       "bolalar chizgan eng yaxshi rasm"
+      ],
+      "a": "bolalar chizgan eng yaxshi rasm",
+      "why": "[[лучший рисунок оказал влияние на наш выбор]]",
+      "say": "Конечно, школьники нарисовали свои проекты, и лучший рисунок оказал влияние на наш выбор."
+     },
+     {
+      "t": "mcq",
+      "q": "Tekshiruv qanchada bir marta bo‘ladi?",
+      "opts": [
+       "yiliga bir marta",
+       "har oy",
+       "yiliga ikki marta",
+       "har hafta"
+      ],
+      "a": "yiliga ikki marta",
+      "why": "[[будет проводить проверку два раза в год]]",
+      "say": "Специальная комиссия будет проводить проверку два раза в год, весной и осенью."
+     },
+     {
+      "t": "mcq",
+      "q": "Firmalardan biri nima sovg‘a qildi?",
+      "opts": [
+       "arg‘imchoqlar",
+       "daraxtlar",
+       "yoritish chiroqlari",
+       "skameykalar"
+      ],
+      "a": "yoritish chiroqlari",
+      "why": "[[одна из них подарила нам освещение]]",
+      "say": "Мы вели переговоры с тремя фирмами, и одна из них подарила нам освещение."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Mahallangizdagi hashar yoki tadbir haqida rasmiy xabar yozing. Kamida 5 ta birikma ishlating: принять участие, оказать помощь, принять решение, обратить внимание… (kamida 80 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "В прошлое воскресенье жители нашей улицы приняли участие в большой уборке. Решение о ней было принято на общем собрании: все давно обратили внимание на мусор вдоль канала. Утром у моста собралось около ста человек. Городские службы оказали нам помощь и дали две машины, а соседний магазин оказал поддержку и бесплатно привёз воду. Школьники посадили двадцать деревьев. После уборки мы провели проверку всей улицы и сделали вывод, что нужны новые урны. Сейчас наш совет ведёт переговоры с городом об их установке. Думаю, самое главное в другом: соседи наконец познакомились друг с другом.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 255,
+  "title": "В связи с: rasmiy sabab",
+  "focus": "E’lon va xabarda sababni в связи с bilan rasmiy aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: В связи с: rasmiy sabab",
+    "min": 12,
+    "explain": "**в связи с + tvoritelniy** — «… munosabati bilan, … sababli» (rasmiy). [[с]] dan keyin doim tvoritelniy:\nм. va ср. rod: **-ом / -ем**: [[в связи с ремонтом]]; [[в связи с праздником]]; [[в связи с повышением цен]]\nж. rod: **-ой / -ей / -ью**: [[в связи с непогодой]]; [[в связи с аварией]]; [[в связи с болезнью]]\nko‘plik: **-ами / -ями**: [[в связи с работами]]; [[в связи с каникулами]]\n**Sifat bilan:** [[в связи с сильным ветром]]; [[в связи с плохой погодой]]; [[в связи с ремонтными работами]]\n\n**Ot birikmasi bilan:** fe’ldan yasalgan ot + roditelniy:\n[[в связи с перекрытием дороги]] — yo‘l yopilgani sababli\n[[в связи с отменой рейса]] — reys bekor qilingani sababli\n\n**Butun gap bilan:** [[в связи с тем, что]] — … sababli (vergul [[что]] dan oldin)\n[[В связи с тем, что лифт сломан, работает только лестница.]] — Lift buzilgani sababli faqat zina ishlaydi.\n**Oldingi gapga ishora:** [[В связи с этим занятия отменены.]] — Shu munosabat bilan darslar bekor qilindi.\n\n[[В связи с непогодой матч перенесён.]] — Yomon ob-havo sababli o‘yin ko‘chirildi.\n[[В связи с юбилеем музея вход свободный.]] — Muzey yubileyi munosabati bilan kirish bepul.\n**Solishtiring:** suhbatda [[из-за]] + roditelniy: [[Из-за дождя мы остались дома.]]; e’londa: [[В связи с дождём концерт отменён.]]\n⚠️ «В связи ремонта» — xato: [[с]] tushib qolmasin, kelishik ham tvoritelniy.\n⚠️ Aldamchi: [[связь]] — aloqa; [[авария]] — halokat ham, buzilish ham. Urg‘u: свЯзи, отмЕна, объЕзд, непогОда.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[В связи с ___ матч перенесли.]] (yomon ob-havo)",
+      "opts": [
+       "непогоде",
+       "непогоды",
+       "непогоду",
+       "непогодой"
+      ],
+      "a": "непогодой",
+      "why": "[[с]] + tvoritelniy: [[непогодой]].",
+      "sayA": "В связи с непогодой матч перенесли."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В связи ___ ремонтом магазин закрыт.]]",
+      "opts": [
+       "от",
+       "с",
+       "по",
+       "из"
+      ],
+      "a": "с",
+      "why": "Predlog yaxlit: [[в связи с]].",
+      "sayA": "В связи с ремонтом магазин закрыт."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В связи с ___ дороги автобус идёт в объезд.]]",
+      "opts": [
+       "перекрытием",
+       "перекрытия",
+       "перекрытие",
+       "перекрытию"
+      ],
+      "a": "перекрытием",
+      "why": "Tvoritelniy, ср. rod: [[перекрытием]].",
+      "sayA": "В связи с перекрытием дороги автобус идёт в объезд."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В связи с тем, ___ лифт сломан, работает только лестница.]]",
+      "opts": [
+       "который",
+       "чтобы",
+       "как",
+       "что"
+      ],
+      "a": "что",
+      "why": "[[в связи с тем, что]] — … sababli.",
+      "sayA": "В связи с тем, что лифт сломан, работает только лестница."
+     },
+     {
+      "t": "mcq",
+      "q": "«Kuchli shamol sababli» — qaysi biri to‘g‘ri?",
+      "opts": [
+       "в связи с сильном ветре",
+       "в связи с сильным ветром",
+       "в связи с сильному ветру",
+       "в связи с сильного ветра"
+      ],
+      "a": "в связи с сильным ветром",
+      "why": "Sifat ham, ot ham tvoritelniyda: [[в связи с сильным ветром]].",
+      "sayA": "в связи с сильным ветром"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi biri eshikdagi rasmiy e’longa mos?",
+      "opts": [
+       "Ну вот, опять у них ремонт.",
+       "Не ходи туда, там же ремонт!",
+       "Закрыто, ремонт у нас, понимаете?",
+       "В связи с ремонтом библиотека закрыта."
+      ],
+      "a": "В связи с ремонтом библиотека закрыта.",
+      "why": "Rasmiy sabab: [[В связи с ремонтом библиотека закрыта.]]",
+      "sayA": "В связи с ремонтом библиотека закрыта."
+     },
+     {
+      "t": "gap",
+      "q": "«праздник» so‘zini qo‘ying: [[В связи с ___ банк не работает.]]",
+      "a": "праздником",
+      "why": "[[В связи с праздником банк не работает.]]",
+      "sayA": "В связи с праздником банк не работает."
+     },
+     {
+      "t": "gap",
+      "q": "«каникулы» so‘zini qo‘ying: [[В связи с ___ школа пуста.]]",
+      "a": "каникулами",
+      "why": "Ko‘plik tvoritelniy: [[В связи с каникулами школа пуста.]]",
+      "sayA": "В связи с каникулами школа пуста."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "отмена",
+      "pos": "",
+      "uz": "bekor qilish",
+      "ex": "Отмена концерта огорчила зрителей. — Konsertning bekor qilinishi tomoshabinlarni xafa qildi",
+      "pic": "🚫"
+     },
+     {
+      "w": "непогода",
+      "pos": "",
+      "uz": "yomon ob-havo",
+      "ex": "Из-за непогоды самолёты не летают. — Yomon ob-havo tufayli samolyotlar uchmayapti",
+      "pic": "🌧️"
+     },
+     {
+      "w": "перебой",
+      "pos": "",
+      "uz": "uzilish",
+      "ex": "В городе начались перебои с водой. — Shaharda suv uzilishlari boshlandi",
+      "pic": "🔌"
+     },
+     {
+      "w": "перекрывать",
+      "pos": "",
+      "uz": "to‘smoq, yopmoq (yo‘lni)",
+      "ex": "Ночью перекрывают главную улицу. — Kechasi bosh ko‘chani yopishadi",
+      "pic": "🚧"
+     },
+     {
+      "w": "объезд",
+      "pos": "",
+      "uz": "aylanma yo‘l",
+      "ex": "Объезд занял у нас час. — Aylanma yo‘l bir soatimizni oldi",
+      "pic": "↪️"
+     },
+     {
+      "w": "неудобство",
+      "pos": "",
+      "uz": "noqulaylik",
+      "ex": "Просим прощения за временные неудобства. — Vaqtinchalik noqulayliklar uchun uzr so‘raymiz",
+      "pic": "🙇"
+     },
+     {
+      "w": "временно",
+      "pos": "",
+      "uz": "vaqtincha",
+      "ex": "Бассейн временно закрыт. — Hovuz vaqtincha yopiq",
+      "pic": "⏳"
+     },
+     {
+      "w": "устранение",
+      "pos": "",
+      "uz": "bartaraf etish",
+      "ex": "Устранение аварии займёт два дня. — Buzilishni bartaraf etish ikki kun oladi",
+      "pic": "🛠️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "noqulaylik",
+       "niyat",
+       "qayta topshirmoq",
+       "ob-havo"
+      ],
+      "a": "noqulaylik",
+      "why": "[[неудобство]] — noqulaylik.",
+      "say": "неудобство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[устранение]] — ma’nosi?",
+      "opts": [
+       "jigar",
+       "bartaraf etish",
+       "emas",
+       "bezak"
+      ],
+      "a": "bartaraf etish",
+      "why": "[[Устранение аварии займёт два дня.]] — Buzilishni bartaraf etish ikki kun oladi.",
+      "say": "устранение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "muzokaralar",
+       "yomon ob-havo",
+       "ko‘rmoq",
+       "inkor etmoq"
+      ],
+      "a": "yomon ob-havo",
+      "why": "[[непогода]] — yomon ob-havo.",
+      "say": "непогода"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sohil ko‘chasi, sayilgoh",
+       "yomg‘irpo‘sh",
+       "amalga oshirmoq",
+       "aylanma yo‘l"
+      ],
+      "a": "aylanma yo‘l",
+      "why": "[[объезд]] — aylanma yo‘l.",
+      "say": "объезд"
+     },
+     {
+      "t": "mcq",
+      "q": "«to‘smoq, yopmoq (yo‘lni)» ruschada qaysi?",
+      "opts": [
+       "перекрывать",
+       "жарить",
+       "партер",
+       "срок"
+      ],
+      "a": "перекрывать",
+      "why": "[[Ночью перекрывают главную улицу.]] — Kechasi bosh ko‘chani yopishadi.",
+      "sayA": "перекрывать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[временно]] — ma’nosi?",
+      "opts": [
+       "vaqtincha",
+       "sayyoh, turist",
+       "viloyat, chekka hudud",
+       "o‘zini oqlamoq (xarajat)"
+      ],
+      "a": "vaqtincha",
+      "why": "[[Бассейн временно закрыт.]] — Hovuz vaqtincha yopiq.",
+      "say": "временно"
+     },
+     {
+      "t": "mcq",
+      "q": "[[неудобство]] — ma’nosi?",
+      "opts": [
+       "bulut",
+       "noqulaylik",
+       "indinga",
+       "inkor etmoq"
+      ],
+      "a": "noqulaylik",
+      "why": "[[Просим прощения за временные неудобства.]] — Vaqtinchalik noqulayliklar uchun uzr so‘raymiz.",
+      "say": "неудобство"
+     },
+     {
+      "t": "mcq",
+      "q": "«vaqtincha» ruschada qaysi?",
+      "opts": [
+       "спортзал",
+       "временно",
+       "шашки",
+       "знакомая"
+      ],
+      "a": "временно",
+      "why": "[[Бассейн временно закрыт.]] — Hovuz vaqtincha yopiq.",
+      "sayA": "временно"
+     },
+     {
+      "t": "mcq",
+      "q": "[[перекрывать]] — ma’nosi?",
+      "opts": [
+       "yelim",
+       "karam",
+       "to‘smoq, yopmoq (yo‘lni)",
+       "sezmoq, payqamoq"
+      ],
+      "a": "to‘smoq, yopmoq (yo‘lni)",
+      "why": "[[Ночью перекрывают главную улицу.]] — Kechasi bosh ko‘chani yopishadi.",
+      "say": "перекрывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«uzilish» ruschada qaysi?",
+      "opts": [
+       "картина",
+       "рулетка",
+       "перебой",
+       "операция"
+      ],
+      "a": "перебой",
+      "why": "[[В городе начались перебои с водой.]] — Shaharda suv uzilishlari boshlandi.",
+      "sayA": "перебой"
+     },
+     {
+      "t": "mcq",
+      "q": "«noqulaylik» ruschada qaysi?",
+      "opts": [
+       "машина",
+       "ожирение",
+       "неудобство",
+       "небо"
+      ],
+      "a": "неудобство",
+      "why": "[[Просим прощения за временные неудобства.]] — Vaqtinchalik noqulayliklar uchun uzr so‘raymiz.",
+      "sayA": "неудобство"
+     },
+     {
+      "t": "mcq",
+      "q": "«bekor qilish» ruschada qaysi?",
+      "opts": [
+       "способность",
+       "родители",
+       "отмена",
+       "запрещать"
+      ],
+      "a": "отмена",
+      "why": "[[Отмена концерта огорчила зрителей.]] — Konsertning bekor qilinishi tomoshabinlarni xafa qildi.",
+      "sayA": "отмена"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отмена]] — ma’nosi?",
+      "opts": [
+       "navigator",
+       "bekor qilish",
+       "chodir",
+       "oyoq"
+      ],
+      "a": "bekor qilish",
+      "why": "[[Отмена концерта огорчила зрителей.]] — Konsertning bekor qilinishi tomoshabinlarni xafa qildi.",
+      "say": "отмена"
+     },
+     {
+      "t": "mcq",
+      "q": "[[непогода]] — ma’nosi?",
+      "opts": [
+       "yomon ob-havo",
+       "tanaffus (spektaklda)",
+       "uzilish",
+       "mo‘yqalam"
+      ],
+      "a": "yomon ob-havo",
+      "why": "[[Из-за непогоды самолёты не летают.]] — Yomon ob-havo tufayli samolyotlar uchmayapti.",
+      "say": "непогода"
+     },
+     {
+      "t": "mcq",
+      "q": "«yomon ob-havo» ruschada qaysi?",
+      "opts": [
+       "обещать",
+       "непогода",
+       "вежливый",
+       "ноль"
+      ],
+      "a": "непогода",
+      "why": "[[Из-за непогоды самолёты не летают.]] — Yomon ob-havo tufayli samolyotlar uchmayapti.",
+      "sayA": "непогода"
+     },
+     {
+      "t": "mcq",
+      "q": "[[объезд]] — ma’nosi?",
+      "opts": [
+       "yo‘l",
+       "o‘tloq, maysali maydoncha",
+       "tartibsizlik",
+       "aylanma yo‘l"
+      ],
+      "a": "aylanma yo‘l",
+      "why": "[[Объезд занял у нас час.]] — Aylanma yo‘l bir soatimizni oldi.",
+      "say": "объезд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[перебой]] — ma’nosi?",
+      "opts": [
+       "yuk, bagaj",
+       "uchrashuv",
+       "uzilish",
+       "yolg‘on, soxta"
+      ],
+      "a": "uzilish",
+      "why": "[[В городе начались перебои с водой.]] — Shaharda suv uzilishlari boshlandi.",
+      "say": "перебой"
+     },
+     {
+      "t": "mcq",
+      "q": "«bartaraf etish» ruschada qaysi?",
+      "opts": [
+       "затем",
+       "устранение",
+       "доход",
+       "глава"
+      ],
+      "a": "устранение",
+      "why": "[[Устранение аварии займёт два дня.]] — Buzilishni bartaraf etish ikki kun oladi.",
+      "sayA": "устранение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "uzilish",
+       "qaychi",
+       "kalta, qisqa",
+       "tushuntirmoq"
+      ],
+      "a": "uzilish",
+      "why": "[[перебой]] — uzilish.",
+      "say": "перебой"
+     },
+     {
+      "t": "mcq",
+      "q": "«aylanma yo‘l» ruschada qaysi?",
+      "opts": [
+       "заверять",
+       "объезд",
+       "наставник",
+       "ягода"
+      ],
+      "a": "объезд",
+      "why": "[[Объезд занял у нас час.]] — Aylanma yo‘l bir soatimizni oldi.",
+      "sayA": "объезд"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "День без электричества\nВ среду утром на двери дома появилось объявление: «В связи с устранением аварии электричество будет временно отключено с девяти до двадцати одного часа. Приносим извинения за неудобства». Жители прочитали и растерялись: двенадцать часов без интернета казались вечностью.\nПервые перебои заметили дети. В связи с отменой мультфильмов они вышли во двор и обнаружили там друг друга. К обеду уже шёл футбольный матч, а судьёй был дедушка с третьего этажа. Взрослые, работавшие дома, сначала сердито смотрели в тёмные экраны, а потом тоже спустились вниз.\nВ связи с тем, что холодильники не работали, еду нужно было срочно съесть. Кто-то вынес стол, кто-то — мангал, и скоро запах шашлыка привлёк даже электриков, перекрывших соседнюю улицу. Максим впервые узнал, что соседка Лола играет на скрипке, а Лола — что Максим умеет чинить велосипеды.\nСвет включили на два часа раньше. Окна загорелись, но никто не двинулся с места. «Может, у вас ещё какая-нибудь авария есть?» — спросил дедушка у электрика.\nЧерез неделю во дворе появилось новое объявление, написанное детской рукой: «В связи с хорошей погодой в субботу свет отключаем сами. Приходите!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Elektr nima sababli o‘chirildi?",
+      "opts": [
+       "bayram munosabati bilan",
+       "qarz sababli",
+       "yomon ob-havo sababli",
+       "avariyani bartaraf etish uchun"
+      ],
+      "a": "avariyani bartaraf etish uchun",
+      "why": "[[В связи с устранением аварии электричество будет временно отключено]]",
+      "sayA": "В связи с устранением аварии электричество будет временно отключено"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega ovqatni tez yeyish kerak edi?",
+      "opts": [
+       "gaz yo‘q edi",
+       "muzlatkichlar ishlamayotgan edi",
+       "bolalar och edi",
+       "mehmonlar kelgan edi"
+      ],
+      "a": "muzlatkichlar ishlamayotgan edi",
+      "why": "[[В связи с тем, что холодильники не работали]]",
+      "sayA": "В связи с тем, что холодильники не работали"
+     },
+     {
+      "t": "mcq",
+      "q": "Chiroq qachon yondi?",
+      "opts": [
+       "rejadagidan ikki soat kech",
+       "rejadagidan ikki soat oldin",
+       "aynan vaqtida",
+       "ertasiga"
+      ],
+      "a": "rejadagidan ikki soat oldin",
+      "why": "[[Свет включили на два часа раньше.]]",
+      "sayA": "Свет включили на два часа раньше."
+     },
+     {
+      "t": "mcq",
+      "q": "Yangi e’lonni kim yozgan?",
+      "opts": [
+       "elektrik",
+       "uy boshqaruvchisi",
+       "bolalar",
+       "bobo"
+      ],
+      "a": "bolalar",
+      "why": "[[написанное детской рукой]]",
+      "sayA": "написанное детской рукой"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Vokzaldagi e’lon va suhbat",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Внимание! В связи с сильным снегопадом поезд в Бухару отправится на два часа позже.\nB: Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?\nA: Нет, но в связи с перекрытием главной дороги он пойдёт в объезд.\nB: То есть мы приедем позже? Меня там ждут на работе к трём часам.\nA: К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства.\nB: А можно вернуть билет в связи с изменением маршрута?\nA: Да, касса номер пять вернёт вам полную стоимость билета.\nB: Спасибо, но я лучше поеду: в такую непогоду другого автобуса можно и не дождаться.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, касса номер пять вернёт вам полную стоимость билета.",
+       "Внимание! В связи с сильным снегопадом поезд в Бухару отправится на два часа позже.",
+       "Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?",
+       "К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства."
+      ],
+      "a": "Внимание! В связи с сильным снегопадом поезд в Бухару отправится на два часа позже.",
+      "why": "[[Внимание! В связи с сильным снегопадом поезд в Бухару отправится на два часа позже.]]",
+      "say": "Внимание! В связи с сильным снегопадом поезд в Бухару отправится на два часа позже."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А можно вернуть билет в связи с изменением маршрута?",
+       "К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства.",
+       "Внимание! В связи с сильным снегопадом поезд в Бухару отправится на два часа позже.",
+       "Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?"
+      ],
+      "a": "Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?",
+      "why": "[[Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?]]",
+      "say": "Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо, но я лучше поеду: в такую непогоду другого автобуса можно и не дождаться.",
+       "Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?",
+       "Да, касса номер пять вернёт вам полную стоимость билета.",
+       "Нет, но в связи с перекрытием главной дороги он пойдёт в объезд."
+      ],
+      "a": "Нет, но в связи с перекрытием главной дороги он пойдёт в объезд.",
+      "why": "[[Нет, но в связи с перекрытием главной дороги он пойдёт в объезд.]]",
+      "say": "Нет, но в связи с перекрытием главной дороги он пойдёт в объезд."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, касса номер пять вернёт вам полную стоимость билета.",
+       "То есть мы приедем позже? Меня там ждут на работе к трём часам.",
+       "А можно вернуть билет в связи с изменением маршрута?",
+       "Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?"
+      ],
+      "a": "То есть мы приедем позже? Меня там ждут на работе к трём часам.",
+      "why": "[[То есть мы приедем позже? Меня там ждут на работе к трём часам.]]",
+      "say": "То есть мы приедем позже? Меня там ждут на работе к трём часам."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства.",
+       "Да, касса номер пять вернёт вам полную стоимость билета.",
+       "А можно вернуть билет в связи с изменением маршрута?",
+       "Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?"
+      ],
+      "a": "К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства.",
+      "why": "[[К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства.]]",
+      "say": "К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А можно вернуть билет в связи с изменением маршрута?",
+       "К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства.",
+       "Нет, но в связи с перекрытием главной дороги он пойдёт в объезд.",
+       "Девушка, скажите, пожалуйста, а наш автобус в Самарканд тоже задерживается?"
+      ],
+      "a": "А можно вернуть билет в связи с изменением маршрута?",
+      "why": "[[А можно вернуть билет в связи с изменением маршрута?]]",
+      "say": "А можно вернуть билет в связи с изменением маршрута?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, касса номер пять вернёт вам полную стоимость билета.",
+       "Спасибо, но я лучше поеду: в такую непогоду другого автобуса можно и не дождаться.",
+       "А можно вернуть билет в связи с изменением маршрута?",
+       "То есть мы приедем позже? Меня там ждут на работе к трём часам."
+      ],
+      "a": "Да, касса номер пять вернёт вам полную стоимость билета.",
+      "why": "[[Да, касса номер пять вернёт вам полную стоимость билета.]]",
+      "say": "Да, касса номер пять вернёт вам полную стоимость билета."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо, но я лучше поеду: в такую непогоду другого автобуса можно и не дождаться.",
+       "То есть мы приедем позже? Меня там ждут на работе к трём часам.",
+       "К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства.",
+       "Внимание! В связи с сильным снегопадом поезд в Бухару отправится на два часа позже."
+      ],
+      "a": "Спасибо, но я лучше поеду: в такую непогоду другого автобуса можно и не дождаться.",
+      "why": "[[Спасибо, но я лучше поеду: в такую непогоду другого автобуса можно и не дождаться.]]",
+      "say": "Спасибо, но я лучше поеду: в такую непогоду другого автобуса можно и не дождаться."
+     },
+     {
+      "t": "mcq",
+      "q": "Poyezd nima sababli kechikadi?",
+      "opts": [
+       "ta’mir sababli",
+       "kuchli qor sababli",
+       "bayram sababli",
+       "avariya sababli"
+      ],
+      "a": "kuchli qor sababli",
+      "why": "[[В связи с сильным снегопадом]]",
+      "say": "Внимание! В связи с сильным снегопадом поезд в Бухару отправится на два часа позже."
+     },
+     {
+      "t": "mcq",
+      "q": "Avtobus yo‘li qanchaga uzayadi?",
+      "opts": [
+       "40 daqiqaga",
+       "3 soatga",
+       "2 soatga",
+       "5 daqiqaga"
+      ],
+      "a": "40 daqiqaga",
+      "why": "[[дорога займёт на сорок минут больше]]",
+      "say": "К сожалению, дорога займёт на сорок минут больше, просим прощения за неудобства."
+     },
+     {
+      "t": "mcq",
+      "q": "Yo‘lovchi nima qildi?",
+      "opts": [
+       "chiptani qaytardi",
+       "baribir ketishga qaror qildi",
+       "uyiga qaytdi",
+       "poyezdga o‘tdi"
+      ],
+      "a": "baribir ketishga qaror qildi",
+      "why": "[[Спасибо, но я лучше поеду]]",
+      "say": "Спасибо, но я лучше поеду: в такую непогоду другого автобуса можно и не дождаться."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyingiz, maktabingiz yoki ishxonangiz uchun rasmiy e’lon yozing. Kamida 4 marta в связи с ishlating (kamida 80 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Уважаемые жители! В связи с ремонтом водопровода с десятого по двенадцатое мая в нашем доме временно не будет горячей воды. В связи с этим просим вас заранее подготовиться к возможным неудобствам. В связи с работой большой техники въезд во двор будет закрыт, поэтому оставляйте машины на соседней улице. Объезд указан на схеме у входа. В связи с тем, что работы начнутся рано утром, возможен сильный шум. Просим родителей внимательно следить за детьми и не подпускать их к машинам. Если у вас есть вопросы, звоните дежурному инженеру. Приносим извинения и благодарим за терпение.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 256,
+  "title": "В течение: muddat rasmiy tilda",
+  "focus": "Muddatni в течение, на протяжении va по истечении bilan aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: В течение: muddat rasmiy tilda",
+    "min": 12,
+    "explain": "**в течение + roditelniy** — «… davomida, … ichida». Oxirida doim **-е**:\n[[в течение часа]] — bir soat davomida; [[в течение недели]] — bir hafta davomida\n[[в течение трёх дней]] — uch kun ichida; [[в течение всего года]] — butun yil davomida\n**Son bilan:** son ham roditelniyda: [[двух]], [[трёх]], [[четырёх]], [[пяти]], [[десяти]], [[двадцати]]\n[[Ответ придёт в течение пяти дней.]] — Javob besh kun ichida keladi.\n\n**Shu ma’nodagi boshqalari:**\n[[на протяжении]] + roditelniy — (uzoq vaqt) davomida: [[на протяжении многих лет]]\n[[по истечении]] + roditelniy — o‘tgach, tugagach: [[по истечении срока]] (oxirida **-и**)\n[[по окончании]], [[по завершении]] — tugagandan so‘ng: [[по окончании университета]] (**-и**)\n\n**Imlo:** [[течение]] daryo oqimi bo‘lsa, predlojniyda **-и**: [[в течении реки]] — daryo oqimida.\n[[В течение дня лодка плыла спокойно, но в верхнем течении реки начались камни.]] — Kun davomida qayiq tinch suzdi, lekin daryoning yuqori oqimida toshlar boshlandi.\n\n**Solishtiring:** [[за неделю]] — hafta ichida (ish TUGAGAN): [[Дом построили за год.]]; [[через неделю]] — bir haftadan keyin; [[в течение недели]] — shu muddat mobaynida.\n\n**сутки** (24 soat) faqat ko‘plikda: [[двое суток]], [[трое суток]], [[четверо суток]], lekin [[пять суток]]. Roditelniyda: [[в течение двух суток]].\n[[Аптека работает круглосуточно.]] — Dorixona kecha-yu kunduz ishlaydi.\n⚠️ Aldamchi: [[период]] — davr; [[задержка]] — kechikish, ushlanib qolish. Urg‘u: течЕние, сУтки, истекАть, промежУток.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[В течение ___ шёл снег.]] (butun kun)",
+      "opts": [
+       "всём дне",
+       "весь день",
+       "всему дню",
+       "всего дня"
+      ],
+      "a": "всего дня",
+      "why": "Roditelniy: [[в течение всего дня]].",
+      "sayA": "В течение всего дня шёл снег."
+     },
+     {
+      "t": "mcq",
+      "q": "«Bir hafta davomida» — qaysi imlo to‘g‘ri?",
+      "opts": [
+       "в течению недели",
+       "в течение неделю",
+       "в течение недели",
+       "в течении недели"
+      ],
+      "a": "в течение недели",
+      "why": "Muddat ma’nosida **-е** va roditelniy: [[в течение недели]].",
+      "sayA": "в течение недели"
+     },
+     {
+      "t": "mcq",
+      "q": "[[В верхнем ___ реки вода прозрачная.]]",
+      "opts": [
+       "течение",
+       "течения",
+       "течении",
+       "течению"
+      ],
+      "a": "течении",
+      "why": "Daryo oqimi, predlojniy: [[в верхнем течении реки]].",
+      "sayA": "В верхнем течении реки вода прозрачная."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы ответим вам ___ трёх дней.]]",
+      "opts": [
+       "в течение",
+       "спустя",
+       "за",
+       "через"
+      ],
+      "a": "в течение",
+      "why": "Faqat [[в течение]] roditelniy talab qiladi: [[в течение трёх дней]].",
+      "sayA": "Мы ответим вам в течение трёх дней."
+     },
+     {
+      "t": "mcq",
+      "q": "[[По ___ срока договор теряет силу.]] (muddat o‘tgach)",
+      "opts": [
+       "истечении",
+       "истечением",
+       "истечения",
+       "истечение"
+      ],
+      "a": "истечении",
+      "why": "[[по истечении]] — oxirida **-и**.",
+      "sayA": "По истечении срока договор теряет силу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дежурный не спал ___ суток.]] (2)",
+      "opts": [
+       "две",
+       "оба",
+       "двое",
+       "два"
+      ],
+      "a": "двое",
+      "why": "[[сутки]] faqat ko‘plikda: [[двое суток]].",
+      "sayA": "Дежурный не спал двое суток."
+     },
+     {
+      "t": "gap",
+      "q": "«Davomida»: [[Музей открыт в ___ всего лета.]]",
+      "a": "течение",
+      "why": "Muddat — oxirida **-е**: [[Музей открыт в течение всего лета.]]",
+      "sayA": "Музей открыт в течение всего лета."
+     },
+     {
+      "t": "gap",
+      "q": "«(Uzoq vaqt) davomida»: [[На ___ десяти лет он вёл эту рубрику.]]",
+      "a": "протяжении",
+      "why": "[[На протяжении десяти лет он вёл эту рубрику.]]",
+      "sayA": "На протяжении десяти лет он вёл эту рубрику."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "сутки",
+      "pos": "",
+      "uz": "sutka, 24 soat",
+      "ex": "Поезд идёт до Москвы трое суток. — Poyezd Moskvagacha uch sutka yuradi",
+      "pic": "🕛"
+     },
+     {
+      "w": "период",
+      "pos": "",
+      "uz": "davr",
+      "ex": "В этот период туристов мало. — Bu davrda sayyohlar kam",
+      "pic": "📆"
+     },
+     {
+      "w": "промежуток",
+      "pos": "",
+      "uz": "oraliq",
+      "ex": "Промежуток между рейсами — два часа. — Reyslar oralig‘i — ikki soat",
+      "pic": "↔️"
+     },
+     {
+      "w": "круглосуточный",
+      "pos": "",
+      "uz": "kecha-yu kunduz ishlaydigan",
+      "ex": "Рядом есть круглосуточная аптека. — Yaqinda kecha-yu kunduz ishlaydigan dorixona bor",
+      "pic": "🏪"
+     },
+     {
+      "w": "ежедневно",
+      "pos": "",
+      "uz": "har kuni",
+      "ex": "Газета выходит ежедневно. — Gazeta har kuni chiqadi",
+      "pic": "🔁"
+     },
+     {
+      "w": "продлевать",
+      "pos": "",
+      "uz": "uzaytirmoq (muddatni)",
+      "ex": "Библиотека продлевает срок по телефону. — Kutubxona muddatni telefon orqali uzaytiradi",
+      "pic": "➕"
+     },
+     {
+      "w": "истекать",
+      "pos": "",
+      "uz": "tugamoq (muddat)",
+      "ex": "Завтра истекает срок подписки. — Ertaga obuna muddati tugaydi",
+      "pic": "⌛"
+     },
+     {
+      "w": "задержка",
+      "pos": "",
+      "uz": "kechikish",
+      "ex": "Задержка рейса составила три часа. — Reysning kechikishi uch soatni tashkil etdi",
+      "pic": "⏰"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«kecha-yu kunduz ishlaydigan» ruschada qaysi?",
+      "opts": [
+       "клубок",
+       "табличка",
+       "цитата",
+       "круглосуточный"
+      ],
+      "a": "круглосуточный",
+      "why": "[[Рядом есть круглосуточная аптека.]] — Yaqinda kecha-yu kunduz ishlaydigan dorixona bor.",
+      "sayA": "круглосуточный"
+     },
+     {
+      "t": "mcq",
+      "q": "«tugamoq (muddat)» ruschada qaysi?",
+      "opts": [
+       "истекать",
+       "заказчик",
+       "качели",
+       "свекровь"
+      ],
+      "a": "истекать",
+      "why": "[[Завтра истекает срок подписки.]] — Ertaga obuna muddati tugaydi.",
+      "sayA": "истекать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ежедневно]] — ma’nosi?",
+      "opts": [
+       "boshqa joydan kelgan odam",
+       "shkaf, javon",
+       "har kuni",
+       "jim turmoq"
+      ],
+      "a": "har kuni",
+      "why": "[[Газета выходит ежедневно.]] — Gazeta har kuni chiqadi.",
+      "say": "ежедневно"
+     },
+     {
+      "t": "mcq",
+      "q": "«kechikish» ruschada qaysi?",
+      "opts": [
+       "детство",
+       "вкладчик",
+       "задержка",
+       "договор"
+      ],
+      "a": "задержка",
+      "why": "[[Задержка рейса составила три часа.]] — Reysning kechikishi uch soatni tashkil etdi.",
+      "sayA": "задержка"
+     },
+     {
+      "t": "mcq",
+      "q": "«uzaytirmoq (muddatni)» ruschada qaysi?",
+      "opts": [
+       "ясно",
+       "хранилище",
+       "продлевать",
+       "коробка"
+      ],
+      "a": "продлевать",
+      "why": "[[Библиотека продлевает срок по телефону.]] — Kutubxona muddatni telefon orqali uzaytiradi.",
+      "sayA": "продлевать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[задержка]] — ma’nosi?",
+      "opts": [
+       "kechikish",
+       "oq",
+       "burilish",
+       "ha"
+      ],
+      "a": "kechikish",
+      "why": "[[Задержка рейса составила три часа.]] — Reysning kechikishi uch soatni tashkil etdi.",
+      "say": "задержка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[период]] — ma’nosi?",
+      "opts": [
+       "o‘ymakorlik",
+       "u yerga",
+       "davr",
+       "so‘ng, undan keyin"
+      ],
+      "a": "davr",
+      "why": "[[В этот период туристов мало.]] — Bu davrda sayyohlar kam.",
+      "say": "период"
+     },
+     {
+      "t": "mcq",
+      "q": "[[истекать]] — ma’nosi?",
+      "opts": [
+       "fikr, sharh (tovar haqida)",
+       "tugamoq (muddat)",
+       "uzum",
+       "kinolenta, film"
+      ],
+      "a": "tugamoq (muddat)",
+      "why": "[[Завтра истекает срок подписки.]] — Ertaga obuna muddati tugaydi.",
+      "say": "истекать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[круглосуточный]] — ma’nosi?",
+      "opts": [
+       "tanimoq, tanib qolmoq",
+       "kecha-yu kunduz ishlaydigan",
+       "gulzor",
+       "taassurot"
+      ],
+      "a": "kecha-yu kunduz ishlaydigan",
+      "why": "[[Рядом есть круглосуточная аптека.]] — Yaqinda kecha-yu kunduz ishlaydigan dorixona bor.",
+      "say": "круглосуточный"
+     },
+     {
+      "t": "mcq",
+      "q": "«sutka, 24 soat» ruschada qaysi?",
+      "opts": [
+       "сутки",
+       "санаторий",
+       "перекрывать",
+       "подписчик"
+      ],
+      "a": "сутки",
+      "why": "[[Поезд идёт до Москвы трое суток.]] — Poyezd Moskvagacha uch sutka yuradi.",
+      "sayA": "сутки"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сутки]] — ma’nosi?",
+      "opts": [
+       "tom",
+       "sutka, 24 soat",
+       "maosh, oylik",
+       "o‘pka"
+      ],
+      "a": "sutka, 24 soat",
+      "why": "[[Поезд идёт до Москвы трое суток.]] — Poyezd Moskvagacha uch sutka yuradi.",
+      "say": "сутки"
+     },
+     {
+      "t": "mcq",
+      "q": "[[продлевать]] — ma’nosi?",
+      "opts": [
+       "uzaytirmoq (muddatni)",
+       "muhim",
+       "jadval, ish tartibi",
+       "boshlanish, boshi"
+      ],
+      "a": "uzaytirmoq (muddatni)",
+      "why": "[[Библиотека продлевает срок по телефону.]] — Kutubxona muddatni telefon orqali uzaytiradi.",
+      "say": "продлевать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sog‘lom",
+       "ruxsat bermoq",
+       "oraliq",
+       "boshlovchi"
+      ],
+      "a": "oraliq",
+      "why": "[[промежуток]] — oraliq.",
+      "say": "промежуток"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ming",
+       "so‘qmoq, yo‘lakcha",
+       "uxlash xaltasi",
+       "kecha-yu kunduz ishlaydigan"
+      ],
+      "a": "kecha-yu kunduz ishlaydigan",
+      "why": "[[круглосуточный]] — kecha-yu kunduz ishlaydigan.",
+      "say": "круглосуточный"
+     },
+     {
+      "t": "mcq",
+      "q": "«har kuni» ruschada qaysi?",
+      "opts": [
+       "лодка",
+       "жанр",
+       "гнездо",
+       "ежедневно"
+      ],
+      "a": "ежедневно",
+      "why": "[[Газета выходит ежедневно.]] — Gazeta har kuni chiqadi.",
+      "sayA": "ежедневно"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yiqilmoq, tushmoq",
+       "suflyor",
+       "uzaytirmoq (muddatni)",
+       "bemor, patsiyent"
+      ],
+      "a": "uzaytirmoq (muddatni)",
+      "why": "[[продлевать]] — uzaytirmoq (muddatni).",
+      "say": "продлевать"
+     },
+     {
+      "t": "mcq",
+      "q": "«davr» ruschada qaysi?",
+      "opts": [
+       "путеводитель",
+       "родители",
+       "период",
+       "лента новостей"
+      ],
+      "a": "период",
+      "why": "[[В этот период туристов мало.]] — Bu davrda sayyohlar kam.",
+      "sayA": "период"
+     },
+     {
+      "t": "mcq",
+      "q": "«oraliq» ruschada qaysi?",
+      "opts": [
+       "промежуток",
+       "ожог",
+       "резьба",
+       "диплом"
+      ],
+      "a": "промежуток",
+      "why": "[[Промежуток между рейсами — два часа.]] — Reyslar oralig‘i — ikki soat.",
+      "sayA": "промежуток"
+     },
+     {
+      "t": "mcq",
+      "q": "[[промежуток]] — ma’nosi?",
+      "opts": [
+       "suzgich qanot (baliqniki)",
+       "yupqa adyol, pled",
+       "poydevor",
+       "oraliq"
+      ],
+      "a": "oraliq",
+      "why": "[[Промежуток между рейсами — два часа.]] — Reyslar oralig‘i — ikki soat.",
+      "say": "промежуток"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "boshlovchi",
+       "sutka, 24 soat",
+       "ko‘prik",
+       "sakkizoyoq"
+      ],
+      "a": "sutka, 24 soat",
+      "why": "[[сутки]] — sutka, 24 soat.",
+      "say": "сутки"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Тысяча писем\nНа протяжении двадцати лет Наташа Иванова вела в ежедневной газете самую маленькую рубрику — «Потеряно и найдено». В течение дня в редакцию звонили люди, потерявшие ключи, зонты, собак и даже контрабас. Наташа записывала всё, и утром короткие строчки появлялись на последней странице.\nОднажды пришло необычное письмо. Пожилой мужчина искал девушку, с которой он познакомился в поезде пятьдесят лет назад. Они ехали вместе двое суток, а потом он потерял листок с её адресом. Правила редакции не разрешали печатать такое, но Наташа всё-таки опубликовала письмо.\nВ течение недели ничего не происходило. Затем пришёл первый ответ, за ним — десятый, сотый. Люди присылали адреса, старые фотографии, советы. В течение двух месяцев газета получила больше тысячи писем, и ни одно не помогло.\nПо истечении третьего месяца в редакцию вошла седая женщина с чемоданом. «Простите за задержку, — сказала она. — Я живу далеко, и газета шла до нас очень долго». Из кармана она достала листок с адресом. Оказалось, что на протяжении полувека она хранила точно такой же — с его именем.\nВ тот вечер рубрика вышла под новым названием: «Найдено».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Natasha qaysi ruknni yuritardi?",
+      "opts": [
+       "«Ob-havo»",
+       "«O‘quvchi xatlari»",
+       "«Yo‘qolgan va topilgan»",
+       "«Sport»"
+      ],
+      "a": "«Yo‘qolgan va topilgan»",
+      "why": "[[самую маленькую рубрику — «Потеряно и найдено»]]",
+      "sayA": "самую маленькую рубрику — «Потеряно и найдено»"
+     },
+     {
+      "t": "mcq",
+      "q": "Erkak va qiz poyezdda qancha birga ketgan?",
+      "opts": [
+       "bir hafta",
+       "bir kecha",
+       "uch oy",
+       "ikki sutka"
+      ],
+      "a": "ikki sutka",
+      "why": "[[Они ехали вместе двое суток]]",
+      "sayA": "Они ехали вместе двое суток"
+     },
+     {
+      "t": "mcq",
+      "q": "Ikki oy ichida nima bo‘ldi?",
+      "opts": [
+       "ayol topildi",
+       "mingdan ortiq xat keldi",
+       "gazeta nomini o‘zgartirdi",
+       "rukn yopildi"
+      ],
+      "a": "mingdan ortiq xat keldi",
+      "why": "[[В течение двух месяцев газета получила больше тысячи писем]]",
+      "sayA": "В течение двух месяцев газета получила больше тысячи писем"
+     },
+     {
+      "t": "mcq",
+      "q": "Ayol nega kech keldi?",
+      "opts": [
+       "gazeta unga juda uzoq yetib bordi",
+       "manzilni yo‘qotgan edi",
+       "u kasal edi",
+       "poyezd kechikdi"
+      ],
+      "a": "gazeta unga juda uzoq yetib bordi",
+      "why": "[[газета шла до нас очень долго]]",
+      "sayA": "газета шла до нас очень долго"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Vizani uzaytirish",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Срок моей визы истекает через десять дней. Можно ли его продлить?\nB: Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф.\nA: А сколько времени занимает рассмотрение? Мне скоро нужно лететь домой.\nB: Обычно мы отвечаем в течение пяти дней, но в летний период бывают задержки.\nA: Я могу следить за ответом в интернете или нужно приходить ежедневно?\nB: Приходить не нужно, на сайте есть круглосуточная служба поддержки.\nA: И последний вопрос: на какой период вы можете продлить визу?\nB: Не больше чем на полгода, а по истечении этого срока нужно новое приглашение.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф.",
+       "И последний вопрос: на какой период вы можете продлить визу?",
+       "Здравствуйте! Срок моей визы истекает через десять дней. Можно ли его продлить?",
+       "Не больше чем на полгода, а по истечении этого срока нужно новое приглашение."
+      ],
+      "a": "Здравствуйте! Срок моей визы истекает через десять дней. Можно ли его продлить?",
+      "why": "[[Здравствуйте! Срок моей визы истекает через десять дней. Можно ли его продлить?]]",
+      "say": "Здравствуйте! Срок моей визы истекает через десять дней. Можно ли его продлить?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Приходить не нужно, на сайте есть круглосуточная служба поддержки.",
+       "И последний вопрос: на какой период вы можете продлить визу?",
+       "Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф.",
+       "Здравствуйте! Срок моей визы истекает через десять дней. Можно ли его продлить?"
+      ],
+      "a": "Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф.",
+      "why": "[[Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф.]]",
+      "say": "Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я могу следить за ответом в интернете или нужно приходить ежедневно?",
+       "А сколько времени занимает рассмотрение? Мне скоро нужно лететь домой.",
+       "Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф.",
+       "И последний вопрос: на какой период вы можете продлить визу?"
+      ],
+      "a": "А сколько времени занимает рассмотрение? Мне скоро нужно лететь домой.",
+      "why": "[[А сколько времени занимает рассмотрение? Мне скоро нужно лететь домой.]]",
+      "say": "А сколько времени занимает рассмотрение? Мне скоро нужно лететь домой."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не больше чем на полгода, а по истечении этого срока нужно новое приглашение.",
+       "А сколько времени занимает рассмотрение? Мне скоро нужно лететь домой.",
+       "Обычно мы отвечаем в течение пяти дней, но в летний период бывают задержки.",
+       "Я могу следить за ответом в интернете или нужно приходить ежедневно?"
+      ],
+      "a": "Обычно мы отвечаем в течение пяти дней, но в летний период бывают задержки.",
+      "why": "[[Обычно мы отвечаем в течение пяти дней, но в летний период бывают задержки.]]",
+      "say": "Обычно мы отвечаем в течение пяти дней, но в летний период бывают задержки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф.",
+       "Я могу следить за ответом в интернете или нужно приходить ежедневно?",
+       "Обычно мы отвечаем в течение пяти дней, но в летний период бывают задержки.",
+       "А сколько времени занимает рассмотрение? Мне скоро нужно лететь домой."
+      ],
+      "a": "Я могу следить за ответом в интернете или нужно приходить ежедневно?",
+      "why": "[[Я могу следить за ответом в интернете или нужно приходить ежедневно?]]",
+      "say": "Я могу следить за ответом в интернете или нужно приходить ежедневно?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И последний вопрос: на какой период вы можете продлить визу?",
+       "Не больше чем на полгода, а по истечении этого срока нужно новое приглашение.",
+       "Я могу следить за ответом в интернете или нужно приходить ежедневно?",
+       "Приходить не нужно, на сайте есть круглосуточная служба поддержки."
+      ],
+      "a": "Приходить не нужно, на сайте есть круглосуточная служба поддержки.",
+      "why": "[[Приходить не нужно, на сайте есть круглосуточная служба поддержки.]]",
+      "say": "Приходить не нужно, на сайте есть круглосуточная служба поддержки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И последний вопрос: на какой период вы можете продлить визу?",
+       "Здравствуйте! Срок моей визы истекает через десять дней. Можно ли его продлить?",
+       "Приходить не нужно, на сайте есть круглосуточная служба поддержки.",
+       "Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф."
+      ],
+      "a": "И последний вопрос: на какой период вы можете продлить визу?",
+      "why": "[[И последний вопрос: на какой период вы можете продлить визу?]]",
+      "say": "И последний вопрос: на какой период вы можете продлить визу?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не больше чем на полгода, а по истечении этого срока нужно новое приглашение.",
+       "Приходить не нужно, на сайте есть круглосуточная служба поддержки.",
+       "Обычно мы отвечаем в течение пяти дней, но в летний период бывают задержки.",
+       "Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф."
+      ],
+      "a": "Не больше чем на полгода, а по истечении этого срока нужно новое приглашение.",
+      "why": "[[Не больше чем на полгода, а по истечении этого срока нужно новое приглашение.]]",
+      "say": "Не больше чем на полгода, а по истечении этого срока нужно новое приглашение."
+     },
+     {
+      "t": "mcq",
+      "q": "Hujjatlarni qancha muddatda topshirish kerak?",
+      "opts": [
+       "besh kun ichida",
+       "o‘n kun ichida",
+       "uch ish kuni ichida",
+       "yarim yil ichida"
+      ],
+      "a": "uch ish kuni ichida",
+      "why": "[[документы надо подать в течение трёх рабочих дней]]",
+      "say": "Да, но документы надо подать в течение трёх рабочих дней, иначе придётся платить штраф."
+     },
+     {
+      "t": "mcq",
+      "q": "Yozda nima bo‘lishi mumkin?",
+      "opts": [
+       "idora yopiladi",
+       "to‘lov oshadi",
+       "kechikishlar",
+       "viza bepul"
+      ],
+      "a": "kechikishlar",
+      "why": "[[в летний период бывают задержки]]",
+      "say": "Обычно мы отвечаем в течение пяти дней, но в летний период бывают задержки."
+     },
+     {
+      "t": "mcq",
+      "q": "Viza ko‘pi bilan qanchaga uzaytiriladi?",
+      "opts": [
+       "bir yilga",
+       "bir oyga",
+       "o‘n kunga",
+       "yarim yilga"
+      ],
+      "a": "yarim yilga",
+      "why": "[[Не больше чем на полгода]]",
+      "say": "Не больше чем на полгода, а по истечении этого срока нужно новое приглашение."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Biror uzoq davom etgan ish (o‘qish, qurilish, loyiha) haqida yozing. в течение, на протяжении, по истечении, за va через dan kamida 5 tasini ishlating (kamida 80 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "На протяжении двух лет я мечтал выучить русский язык, но всё время откладывал начало. Наконец я записался на курс, который длился шесть месяцев. В течение первого месяца мне казалось, что я ничего не запоминаю. Однако через несколько недель я впервые понял новости без словаря. Я занимался ежедневно: в течение часа читал статьи, а в промежутках между делами слушал радио. По истечении полугода мы сдавали экзамен. Я подготовился к нему за две недели и получил высокий балл. Сейчас срок курса истёк, но я продлил его ещё на год. Теперь я хочу читать книги в оригинале.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 257,
+  "title": "В ходе, в рамках, в сфере",
+  "focus": "Tadbir va uchrashuvlar haqida в ходе, в рамках, в сфере bilan yozasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: В ходе, в рамках, в сфере",
+    "min": 12,
+    "explain": "Hammasi **roditelniy** talab qiladi va rasmiy xabarlarda ko‘p uchraydi:\n[[в ходе]] — … jarayonida, chog‘ida: [[в ходе встречи]], [[в ходе переговоров]], [[в ходе опроса]]\n[[в рамках]] — … doirasida: [[в рамках проекта]], [[в рамках форума]], [[в рамках программы]]\n[[в сфере]], [[в области]] — … sohasida: [[в сфере образования]], [[в области медицины]]\n[[в качестве]] — … sifatida: [[в качестве гостя]], [[в качестве примера]]\n[[в целях]] — … maqsadida: [[в целях безопасности]], [[в целях экономии]]\n[[в честь]] — … sharafiga: [[в честь гостей]], [[в честь юбилея]]\n\n**в ходе yoki в течение?**\n[[в ходе]] + **hodisa, jarayon** (muzokara, tekshiruv, o‘yin): [[В ходе осмотра врач ничего не нашёл.]]\n[[в течение]] + **vaqt** (soat, kun, yil): [[Осмотр шёл в течение часа.]]\nSuhbatda [[в ходе]] o‘rnida [[во время]] ishlatiladi: [[во время встречи]].\n\n[[В ходе беседы стороны обсудили план работы.]] — Suhbat chog‘ida tomonlar ish rejasini muhokama qildi.\n[[Концерт пройдёт в рамках недели музыки.]] — Konsert musiqa haftaligi doirasida o‘tadi.\n[[Она выступила в качестве эксперта.]] — U ekspert sifatida so‘zga chiqdi.\n[[В целях безопасности вход закрыт.]] — Xavfsizlik maqsadida kirish yopiq.\n**O‘zbekcha bilan:** «jarayonida, doirasida, sohasida» — otdan KEYIN, ruschada otdan OLDIN.\n⚠️ Faqat ko‘plikda: [[в рамках]]. [[рамка]] birlikda — rasm romi: [[фото в рамке]].\n⚠️ [[ход]] — yurish, borish; [[ходом]] va [[в ходе]] boshqa-boshqa: [[полным ходом]] — avjida. Urg‘u: заседАние, соглашЕние, опрОс, обсуждЕние.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[___ переговоров стороны подписали соглашение.]] (jarayonida)",
+      "opts": [
+       "В сфере",
+       "В качестве",
+       "В честь",
+       "В ходе"
+      ],
+      "a": "В ходе",
+      "why": "Jarayon ichida: [[В ходе переговоров]].",
+      "sayA": "В ходе переговоров стороны подписали соглашение."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Форум пройдёт ___ международного проекта.]] (doirasida)",
+      "opts": [
+       "в рамку",
+       "в рамках",
+       "в рамок",
+       "в рамке"
+      ],
+      "a": "в рамках",
+      "why": "Doim ko‘plikda: [[в рамках проекта]].",
+      "sayA": "Форум пройдёт в рамках международного проекта."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В ходе ___ мнения разделились.]] (so‘rovnoma)",
+      "opts": [
+       "опросу",
+       "опроса",
+       "опросом",
+       "опросе"
+      ],
+      "a": "опроса",
+      "why": "[[в ходе]] + roditelniy: [[опроса]].",
+      "sayA": "В ходе опроса мнения разделились."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Страны сотрудничают ___ образования.]] (sohasida)",
+      "opts": [
+       "в сферой",
+       "в качестве",
+       "в честь",
+       "в сфере"
+      ],
+      "a": "в сфере",
+      "why": "[[в сфере образования]] — ta’lim sohasida.",
+      "sayA": "Страны сотрудничают в сфере образования."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ekspert sifatida»:",
+      "opts": [
+       "в качестве эксперту",
+       "в качестве экспертом",
+       "в качестве эксперта",
+       "в рамках эксперта"
+      ],
+      "a": "в качестве эксперта",
+      "why": "[[в качестве]] + roditelniy: [[эксперта]].",
+      "sayA": "в качестве"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дождь шёл ___ двух часов.]]",
+      "opts": [
+       "в течение",
+       "в ходе",
+       "в рамках",
+       "в целях"
+      ],
+      "a": "в течение",
+      "why": "[[двух часов]] — vaqt: [[в течение]].",
+      "sayA": "Дождь шёл в течение двух часов."
+     },
+     {
+      "t": "gap",
+      "q": "«Suhbat jarayonida» (4 harfli so‘z): [[В ___ беседы обсудили новый план.]]",
+      "a": "ходе",
+      "why": "[[В ходе беседы обсудили новый план.]]",
+      "sayA": "В ходе беседы обсудили новый план."
+     },
+     {
+      "t": "gap",
+      "q": "«безопасность» so‘zini qo‘ying: [[В целях ___ дорогу закрыли.]]",
+      "a": "безопасности",
+      "why": "Roditelniy: [[В целях безопасности дорогу закрыли.]]",
+      "sayA": "В целях безопасности дорогу закрыли."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "опрос",
+      "pos": "",
+      "uz": "so‘rovnoma",
+      "ex": "Опрос показал интересные результаты. — So‘rovnoma qiziq natijalarni ko‘rsatdi",
+      "pic": "📋"
+     },
+     {
+      "w": "заседание",
+      "pos": "",
+      "uz": "majlis, yig‘ilish (rasmiy)",
+      "ex": "Заседание начнётся ровно в десять. — Majlis roppa-rosa o‘nda boshlanadi",
+      "pic": "🪑"
+     },
+     {
+      "w": "форум",
+      "pos": "",
+      "uz": "forum, anjuman",
+      "ex": "Молодёжный форум собрал тысячу гостей. — Yoshlar forumi ming mehmonni yig‘di",
+      "pic": "🎤"
+     },
+     {
+      "w": "мероприятие",
+      "pos": "",
+      "uz": "tadbir",
+      "ex": "Мероприятие пройдёт в парке. — Tadbir bog‘da o‘tadi",
+      "pic": "🎪"
+     },
+     {
+      "w": "делегация",
+      "pos": "",
+      "uz": "delegatsiya, vakillar guruhi",
+      "ex": "Делегация учителей прибыла в Ташкент. — O‘qituvchilar delegatsiyasi Toshkentga keldi",
+      "pic": "👥"
+     },
+     {
+      "w": "соглашение",
+      "pos": "",
+      "uz": "bitim, kelishuv",
+      "ex": "Университеты подписали соглашение. — Universitetlar bitim imzoladi",
+      "pic": "📜"
+     },
+     {
+      "w": "сотрудничество",
+      "pos": "",
+      "uz": "hamkorlik",
+      "ex": "Сотрудничество двух театров продолжается. — Ikki teatrning hamkorligi davom etyapti",
+      "pic": "🤝"
+     },
+     {
+      "w": "обсуждение",
+      "pos": "",
+      "uz": "muhokama",
+      "ex": "Обсуждение проекта было горячим. — Loyiha muhokamasi qizg‘in bo‘ldi",
+      "pic": "💬"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«so‘rovnoma» ruschada qaysi?",
+      "opts": [
+       "подвиг",
+       "опрос",
+       "разрешение",
+       "окно"
+      ],
+      "a": "опрос",
+      "why": "[[Опрос показал интересные результаты.]] — So‘rovnoma qiziq natijalarni ko‘rsatdi.",
+      "sayA": "опрос"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мероприятие]] — ma’nosi?",
+      "opts": [
+       "nol",
+       "marmar",
+       "tadbir",
+       "juda"
+      ],
+      "a": "tadbir",
+      "why": "[[Мероприятие пройдёт в парке.]] — Tadbir bog‘da o‘tadi.",
+      "say": "мероприятие"
+     },
+     {
+      "t": "mcq",
+      "q": "«hamkorlik» ruschada qaysi?",
+      "opts": [
+       "ремень",
+       "строитель",
+       "ветеринар",
+       "сотрудничество"
+      ],
+      "a": "сотрудничество",
+      "why": "[[Сотрудничество двух театров продолжается.]] — Ikki teatrning hamkorligi davom etyapti.",
+      "sayA": "сотрудничество"
+     },
+     {
+      "t": "mcq",
+      "q": "«delegatsiya, vakillar guruhi» ruschada qaysi?",
+      "opts": [
+       "делегация",
+       "площадка",
+       "телевизор",
+       "ипотека"
+      ],
+      "a": "делегация",
+      "why": "[[Делегация учителей прибыла в Ташкент.]] — O‘qituvchilar delegatsiyasi Toshkentga keldi.",
+      "sayA": "делегация"
+     },
+     {
+      "t": "mcq",
+      "q": "«muhokama» ruschada qaysi?",
+      "opts": [
+       "солнечный",
+       "дорожка",
+       "обсуждение",
+       "милосердие"
+      ],
+      "a": "обсуждение",
+      "why": "[[Обсуждение проекта было горячим.]] — Loyiha muhokamasi qizg‘in bo‘ldi.",
+      "sayA": "обсуждение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘sish, taraqqiyot",
+       "konferensiya, anjuman",
+       "(turistik) to‘shama",
+       "forum, anjuman"
+      ],
+      "a": "forum, anjuman",
+      "why": "[[форум]] — forum, anjuman.",
+      "say": "форум"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обсуждение]] — ma’nosi?",
+      "opts": [
+       "muhokama",
+       "medal",
+       "talab qilmoq",
+       "tarelka"
+      ],
+      "a": "muhokama",
+      "why": "[[Обсуждение проекта было горячим.]] — Loyiha muhokamasi qizg‘in bo‘ldi.",
+      "say": "обсуждение"
+     },
+     {
+      "t": "mcq",
+      "q": "«majlis, yig‘ilish (rasmiy)» ruschada qaysi?",
+      "opts": [
+       "космонавт",
+       "возврат",
+       "заседание",
+       "мореплаватель"
+      ],
+      "a": "заседание",
+      "why": "[[Заседание начнётся ровно в десять.]] — Majlis roppa-rosa o‘nda boshlanadi.",
+      "sayA": "заседание"
+     },
+     {
+      "t": "mcq",
+      "q": "«tadbir» ruschada qaysi?",
+      "opts": [
+       "мероприятие",
+       "лёгкий",
+       "друг",
+       "замечание"
+      ],
+      "a": "мероприятие",
+      "why": "[[Мероприятие пройдёт в парке.]] — Tadbir bog‘da o‘tadi.",
+      "sayA": "мероприятие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[соглашение]] — ma’nosi?",
+      "opts": [
+       "turar joyda yashovchi",
+       "hech qachon",
+       "bitim, kelishuv",
+       "bolalar"
+      ],
+      "a": "bitim, kelishuv",
+      "why": "[[Университеты подписали соглашение.]] — Universitetlar bitim imzoladi.",
+      "say": "соглашение"
+     },
+     {
+      "t": "mcq",
+      "q": "«forum, anjuman» ruschada qaysi?",
+      "opts": [
+       "непогода",
+       "форум",
+       "к сожалению",
+       "велосипед"
+      ],
+      "a": "форум",
+      "why": "[[Молодёжный форум собрал тысячу гостей.]] — Yoshlar forumi ming mehmonni yig‘di.",
+      "sayA": "форум"
+     },
+     {
+      "t": "mcq",
+      "q": "[[опрос]] — ma’nosi?",
+      "opts": [
+       "tarqatmoq, ulashmoq",
+       "so‘rovnoma",
+       "viza",
+       "supurgi"
+      ],
+      "a": "so‘rovnoma",
+      "why": "[[Опрос показал интересные результаты.]] — So‘rovnoma qiziq natijalarni ko‘rsatdi.",
+      "say": "опрос"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сотрудничество]] — ma’nosi?",
+      "opts": [
+       "konduktor",
+       "hamkorlik",
+       "bu yerda",
+       "ishonchlilik"
+      ],
+      "a": "hamkorlik",
+      "why": "[[Сотрудничество двух театров продолжается.]] — Ikki teatrning hamkorligi davom etyapti.",
+      "say": "сотрудничество"
+     },
+     {
+      "t": "mcq",
+      "q": "[[заседание]] — ma’nosi?",
+      "opts": [
+       "majlis, yig‘ilish (rasmiy)",
+       "ssenariy",
+       "sport zali",
+       "tikmoq"
+      ],
+      "a": "majlis, yig‘ilish (rasmiy)",
+      "why": "[[Заседание начнётся ровно в десять.]] — Majlis roppa-rosa o‘nda boshlanadi.",
+      "say": "заседание"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "delegatsiya, vakillar guruhi",
+       "takt (musiqada)",
+       "bo‘r",
+       "qarag‘ay"
+      ],
+      "a": "delegatsiya, vakillar guruhi",
+      "why": "[[делегация]] — delegatsiya, vakillar guruhi.",
+      "say": "делегация"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "majlis, yig‘ilish (rasmiy)",
+       "chiqish joyi",
+       "tortinmoq, uyalmoq",
+       "vagon"
+      ],
+      "a": "majlis, yig‘ilish (rasmiy)",
+      "why": "[[заседание]] — majlis, yig‘ilish (rasmiy).",
+      "say": "заседание"
+     },
+     {
+      "t": "mcq",
+      "q": "[[форум]] — ma’nosi?",
+      "opts": [
+       "forum, anjuman",
+       "korxona",
+       "loydan yasamoq",
+       "tuz solmoq"
+      ],
+      "a": "forum, anjuman",
+      "why": "[[Молодёжный форум собрал тысячу гостей.]] — Yoshlar forumi ming mehmonni yig‘di.",
+      "say": "форум"
+     },
+     {
+      "t": "mcq",
+      "q": "[[делегация]] — ma’nosi?",
+      "opts": [
+       "yo‘l haqi; qatnov",
+       "mahorat",
+       "delegatsiya, vakillar guruhi",
+       "qabul (shifokorda)"
+      ],
+      "a": "delegatsiya, vakillar guruhi",
+      "why": "[[Делегация учителей прибыла в Ташкент.]] — O‘qituvchilar delegatsiyasi Toshkentga keldi.",
+      "say": "делегация"
+     },
+     {
+      "t": "mcq",
+      "q": "«bitim, kelishuv» ruschada qaysi?",
+      "opts": [
+       "ключ",
+       "соглашение",
+       "дым",
+       "шашки"
+      ],
+      "a": "соглашение",
+      "why": "[[Университеты подписали соглашение.]] — Universitetlar bitim imzoladi.",
+      "sayA": "соглашение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ishlamoq",
+       "mozaika, koshin naqsh",
+       "bitim, kelishuv",
+       "qo‘ymoq, solmoq (yotqizib)"
+      ],
+      "a": "bitim, kelishuv",
+      "why": "[[соглашение]] — bitim, kelishuv.",
+      "say": "соглашение"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Переводчик на пять минут\nВ рамках молодёжного форума в Самарканд приехала делегация архитекторов. Мероприятие готовили целый год: программа была расписана по минутам, зал украшен в честь гостей. Не учли только одного: за час до первого заседания переводчик потерял голос.\nОрганизаторы были в панике. И тут студентка Мадина, работавшая на форуме в качестве помощницы, тихо сказала: «Я могу попробовать. Хотя бы пять минут». Ей дали микрофон, потому что другого выхода не было.\nПервые фразы дались тяжело. В ходе приветствия она перепутала «мост» и «хвост», и зал засмеялся. Мадина засмеялась тоже — и вдруг перестала бояться. Когда началось обсуждение проектов, она уже переводила легко, а сложные термины объясняла руками. Седой архитектор, говоривший о старых улицах, заметил это и стал показывать свои мысли жестами. К концу заседания весь зал рисовал в воздухе арки и купола.\nПять минут превратились в четыре часа. По завершении форума стороны подписали соглашение о сотрудничестве в области сохранения старых городов. А Мадина получила приглашение на практику. В письме была странная строчка: «В качестве переводчика с языка рук». Она до сих пор хранит его в рамке — в самой настоящей, на стене.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Nega tarjimon kerak bo‘lib qoldi?",
+      "opts": [
+       "delegatsiya ko‘p edi",
+       "u kasalxonaga tushdi",
+       "u kechikdi",
+       "asosiy tarjimon ovozini yo‘qotdi"
+      ],
+      "a": "asosiy tarjimon ovozini yo‘qotdi",
+      "why": "[[переводчик потерял голос]]",
+      "sayA": "переводчик потерял голос"
+     },
+     {
+      "t": "mcq",
+      "q": "Madina forumda dastlab kim bo‘lib ishlardi?",
+      "opts": [
+       "qo‘riqchi",
+       "yordamchi",
+       "tarjimon",
+       "arxitektor"
+      ],
+      "a": "yordamchi",
+      "why": "[[работавшая на форуме в качестве помощницы]]",
+      "sayA": "работавшая на форуме в качестве помощницы"
+     },
+     {
+      "t": "mcq",
+      "q": "Salomlashuv chog‘ida u nima qildi?",
+      "opts": [
+       "ikki so‘zni adashtirdi",
+       "zaldan chiqib ketdi",
+       "jim qoldi",
+       "qo‘shiq aytdi"
+      ],
+      "a": "ikki so‘zni adashtirdi",
+      "why": "[[В ходе приветствия она перепутала «мост» и «хвост»]]",
+      "sayA": "В ходе приветствия она перепутала «мост» и «хвост»"
+     },
+     {
+      "t": "mcq",
+      "q": "Bitim qaysi sohada imzolandi?",
+      "opts": [
+       "yangi ko‘priklar qurish",
+       "til o‘rganish",
+       "eski shaharlarni saqlash",
+       "turizm"
+      ],
+      "a": "eski shaharlarni saqlash",
+      "why": "[[в области сохранения старых городов]]",
+      "sayA": "в области сохранения старых городов"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Forum yakunlari",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Дорогие слушатели, у нас в гостях Дмитрий, организатор форума молодых учёных.\nB: Добрый вечер! В ходе форума мы провели двадцать заседаний и один большой опрос.\nA: Что же показал этот опрос? Чего сегодня не хватает молодым учёным?\nB: Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку.\nA: И что вы предложили в рамках вашего проекта, чтобы решить эту проблему?\nB: Мы подписали соглашение с пятью университетами об обмене студентами в сфере экологии.\nA: Когда же поедут первые участники и кто будет выбирать их?\nB: Первая группа поедет осенью, а выбирать будут сами студенты в ходе открытого обсуждения.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И что вы предложили в рамках вашего проекта, чтобы решить эту проблему?",
+       "Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку.",
+       "Что же показал этот опрос? Чего сегодня не хватает молодым учёным?",
+       "Дорогие слушатели, у нас в гостях Дмитрий, организатор форума молодых учёных."
+      ],
+      "a": "Дорогие слушатели, у нас в гостях Дмитрий, организатор форума молодых учёных.",
+      "why": "[[Дорогие слушатели, у нас в гостях Дмитрий, организатор форума молодых учёных.]]",
+      "say": "Дорогие слушатели, у нас в гостях Дмитрий, организатор форума молодых учёных."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Когда же поедут первые участники и кто будет выбирать их?",
+       "Добрый вечер! В ходе форума мы провели двадцать заседаний и один большой опрос.",
+       "Первая группа поедет осенью, а выбирать будут сами студенты в ходе открытого обсуждения.",
+       "Дорогие слушатели, у нас в гостях Дмитрий, организатор форума молодых учёных."
+      ],
+      "a": "Добрый вечер! В ходе форума мы провели двадцать заседаний и один большой опрос.",
+      "why": "[[Добрый вечер! В ходе форума мы провели двадцать заседаний и один большой опрос.]]",
+      "say": "Добрый вечер! В ходе форума мы провели двадцать заседаний и один большой опрос."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку.",
+       "Что же показал этот опрос? Чего сегодня не хватает молодым учёным?",
+       "И что вы предложили в рамках вашего проекта, чтобы решить эту проблему?",
+       "Когда же поедут первые участники и кто будет выбирать их?"
+      ],
+      "a": "Что же показал этот опрос? Чего сегодня не хватает молодым учёным?",
+      "why": "[[Что же показал этот опрос? Чего сегодня не хватает молодым учёным?]]",
+      "say": "Что же показал этот опрос? Чего сегодня не хватает молодым учёным?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Что же показал этот опрос? Чего сегодня не хватает молодым учёным?",
+       "Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку.",
+       "Дорогие слушатели, у нас в гостях Дмитрий, организатор форума молодых учёных.",
+       "Когда же поедут первые участники и кто будет выбирать их?"
+      ],
+      "a": "Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку.",
+      "why": "[[Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку.]]",
+      "say": "Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Первая группа поедет осенью, а выбирать будут сами студенты в ходе открытого обсуждения.",
+       "Дорогие слушатели, у нас в гостях Дмитрий, организатор форума молодых учёных.",
+       "И что вы предложили в рамках вашего проекта, чтобы решить эту проблему?",
+       "Когда же поедут первые участники и кто будет выбирать их?"
+      ],
+      "a": "И что вы предложили в рамках вашего проекта, чтобы решить эту проблему?",
+      "why": "[[И что вы предложили в рамках вашего проекта, чтобы решить эту проблему?]]",
+      "say": "И что вы предложили в рамках вашего проекта, чтобы решить эту проблему?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы подписали соглашение с пятью университетами об обмене студентами в сфере экологии.",
+       "Добрый вечер! В ходе форума мы провели двадцать заседаний и один большой опрос.",
+       "Дорогие слушатели, у нас в гостях Дмитрий, организатор форума молодых учёных.",
+       "Когда же поедут первые участники и кто будет выбирать их?"
+      ],
+      "a": "Мы подписали соглашение с пятью университетами об обмене студентами в сфере экологии.",
+      "why": "[[Мы подписали соглашение с пятью университетами об обмене студентами в сфере экологии.]]",
+      "say": "Мы подписали соглашение с пятью университетами об обмене студентами в сфере экологии."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Первая группа поедет осенью, а выбирать будут сами студенты в ходе открытого обсуждения.",
+       "И что вы предложили в рамках вашего проекта, чтобы решить эту проблему?",
+       "Когда же поедут первые участники и кто будет выбирать их?",
+       "Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку."
+      ],
+      "a": "Когда же поедут первые участники и кто будет выбирать их?",
+      "why": "[[Когда же поедут первые участники и кто будет выбирать их?]]",
+      "say": "Когда же поедут первые участники и кто будет выбирать их?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы подписали соглашение с пятью университетами об обмене студентами в сфере экологии.",
+       "Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку.",
+       "Добрый вечер! В ходе форума мы провели двадцать заседаний и один большой опрос.",
+       "Первая группа поедет осенью, а выбирать будут сами студенты в ходе открытого обсуждения."
+      ],
+      "a": "Первая группа поедет осенью, а выбирать будут сами студенты в ходе открытого обсуждения.",
+      "why": "[[Первая группа поедет осенью, а выбирать будут сами студенты в ходе открытого обсуждения.]]",
+      "say": "Первая группа поедет осенью, а выбирать будут сами студенты в ходе открытого обсуждения."
+     },
+     {
+      "t": "mcq",
+      "q": "Forum davomida nechta majlis o‘tdi?",
+      "opts": [
+       "beshta",
+       "o‘ttizta",
+       "yigirmata",
+       "bitta"
+      ],
+      "a": "yigirmata",
+      "why": "[[мы провели двадцать заседаний]]",
+      "say": "Добрый вечер! В ходе форума мы провели двадцать заседаний и один большой опрос."
+     },
+     {
+      "t": "mcq",
+      "q": "Yosh olimlarga nima yetishmaydi?",
+      "opts": [
+       "kitob",
+       "pul",
+       "hamkorlik",
+       "vaqt"
+      ],
+      "a": "hamkorlik",
+      "why": "[[не денег, а сотрудничества]]",
+      "say": "Как ни удивительно, не денег, а сотрудничества: многие работают в одиночку."
+     },
+     {
+      "t": "mcq",
+      "q": "Ishtirokchilarni kim tanlaydi?",
+      "opts": [
+       "talabalarning o‘zi",
+       "universitet rektori",
+       "jurnalistlar",
+       "tashkilotchi"
+      ],
+      "a": "talabalarning o‘zi",
+      "why": "[[выбирать будут сами студенты]]",
+      "say": "Первая группа поедет осенью, а выбирать будут сами студенты в ходе открытого обсуждения."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Biror tadbir, forum yoki uchrashuv haqida rasmiy xabar yozing. в ходе, в рамках, в сфере, в качестве, в целях, в честь dan kamida 5 tasini ishlating (kamida 80 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "В рамках недели книги в нашей школе прошло необычное мероприятие. В качестве гостей были приглашены три молодых писателя из Ташкента. В ходе встречи они рассказали, как рождаются сюжеты, и ответили на вопросы учеников. В честь гостей старшеклассники поставили короткий спектакль. Затем началось обсуждение книг, прочитанных за год. В ходе опроса выяснилось, что больше всего ребята любят рассказы о путешествиях. В целях развития чтения школа и издательство подписали соглашение о сотрудничестве. Теперь новые книги будут приходить к нам каждый месяц. По завершении встречи каждый ученик получил книгу с подписью автора.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 258,
+  "title": "Manbani ko‘rsatish: по данным, со ссылкой на",
+  "focus": "Xabarning manbasini gazeta uslubida ko‘rsatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Manbani ko‘rsatish: по данным, со ссылкой на",
+    "min": 12,
+    "explain": "Gazeta «kim aytdi?» degan savolga doim javob beradi. Manba gapning boshida yoki o‘rtasida keladi va **vergul bilan ajratiladi**:\n[[по данным]] + roditelniy — … ma’lumotlariga ko‘ra: [[по данным агентства]]\n[[по сообщению]] + roditelniy — … xabariga ko‘ra: [[по сообщению газеты]]\n[[по информации]] + roditelniy — [[по информации редакции]]\n[[по словам]] + roditelniy (odam) — … so‘ziga ko‘ra: [[по словам очевидца]]\n[[по мнению]] + roditelniy — … fikricha: [[по мнению врачей]]\n[[как сообщает]] + bosh kelishik: [[как сообщает пресс-служба]]\n[[как сообщили в]] + predlojniy: [[как сообщили в музее]]\n**Vergulsiz:** [[со ссылкой на]] + vinitelniy — …ga tayanib, havola qilib: [[со ссылкой на агентство]]\n[[согласно]] + **datelniy** — …ga ko‘ra (vergul qo‘yish ham, qo‘ymaslik ham mumkin): [[согласно плану]], [[согласно прогнозу]]\n\n[[По данным опроса, половина жителей читает новости утром.]] — So‘rovnomaga ko‘ra, aholining yarmi yangiliklarni ertalab o‘qiydi.\n[[Как сообщили в театре, премьера состоится в мае.]] — Teatrda xabar qilishlaricha, premyera mayda bo‘ladi.\n[[Об этом пишет газета со ссылкой на пресс-службу.]] — Bu haqda gazeta matbuot xizmatiga tayanib yozmoqda.\n\n**Xabar tuzilishi:** Кто? Что? Где? Когда? Почему? — eng muhimi birinchi gapda. **Sarlavha** qisqa: [[В Бухаре открыт новый музей]]; hodisani jonlantirish uchun hozirgi zamon ham mumkin: [[Тигр возвращается в лес]].\n⚠️ «Согласно плана» — xato: [[согласно плану]]. «По словам, врача» — vergul noto‘g‘ri joyda.\n⚠️ Aldamchi: [[ссылка]] — havola (link) ham, surgun ham; [[сводка]] — qisqa ma’lumotnoma. Urg‘u: агЕнтство, очевИдец, свОдка.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[По ___ агентства, число туристов выросло.]] (ma’lumotlarga ko‘ra)",
+      "opts": [
+       "данными",
+       "данные",
+       "данных",
+       "данным"
+      ],
+      "a": "данным",
+      "why": "[[по]] + datelniy ko‘plik: [[по данным]].",
+      "sayA": "По данным агентства, число туристов выросло."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Газета пишет об этом со ссылкой на ___.]]",
+      "opts": [
+       "пресс-службу",
+       "пресс-службе",
+       "пресс-службой",
+       "пресс-службы"
+      ],
+      "a": "пресс-службу",
+      "why": "[[со ссылкой на]] + vinitelniy: [[пресс-службу]].",
+      "sayA": "Газета пишет об этом со ссылкой на пресс-службу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[По словам ___, шум начался ночью.]] (guvoh)",
+      "opts": [
+       "очевидцем",
+       "очевидцу",
+       "очевидец",
+       "очевидца"
+      ],
+      "a": "очевидца",
+      "why": "[[по словам]] + roditelniy: [[очевидца]].",
+      "sayA": "По словам очевидца, шум начался ночью."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Как ___ в музее, выставка откроется в мае.]]",
+      "opts": [
+       "сообщили",
+       "сообщение",
+       "сообщить",
+       "сообщив"
+      ],
+      "a": "сообщили",
+      "why": "Tayyor qolip: [[как сообщили в музее]].",
+      "sayA": "Как сообщили в музее, выставка откроется в мае."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda vergul to‘g‘ri qo‘yilgan?",
+      "opts": [
+       "По словам врача больной, поправляется.",
+       "По словам, врача больной поправляется.",
+       "По, словам врача больной поправляется.",
+       "По словам врача, больной поправляется."
+      ],
+      "a": "По словам врача, больной поправляется.",
+      "why": "Butun ibora ajratiladi: [[По словам врача, больной поправляется.]]",
+      "sayA": "По словам врача, больной поправляется."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Согласно ___ завтра похолодает.]] (prognoz)",
+      "opts": [
+       "прогнозе",
+       "прогнозу",
+       "прогноза",
+       "прогнозом"
+      ],
+      "a": "прогнозу",
+      "why": "[[согласно]] + datelniy: [[прогнозу]].",
+      "sayA": "Согласно прогнозу завтра похолодает."
+     },
+     {
+      "t": "gap",
+      "q": "«информация» so‘zini qo‘ying: [[По ___ редакции, конкурс начнётся в мае.]]",
+      "a": "информации",
+      "why": "[[По информации редакции, конкурс начнётся в мае.]]",
+      "sayA": "По информации редакции, конкурс начнётся в мае."
+     },
+     {
+      "t": "gap",
+      "q": "«Havola qilib» (ссылка): [[Сайт пишет об этом со ___ на агентство.]]",
+      "a": "ссылкой",
+      "why": "[[Сайт пишет об этом со ссылкой на агентство.]]",
+      "sayA": "Сайт пишет об этом со ссылкой на агентство."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "агентство",
+      "pos": "",
+      "uz": "agentlik",
+      "ex": "Новость передало крупное агентство. — Yangilikni yirik agentlik tarqatdi",
+      "pic": "🏢"
+     },
+     {
+      "w": "пресс-служба",
+      "pos": "",
+      "uz": "matbuot xizmati",
+      "ex": "Пресс-служба театра ответила быстро. — Teatr matbuot xizmati tez javob berdi",
+      "pic": "📣"
+     },
+     {
+      "w": "представитель",
+      "pos": "",
+      "uz": "vakil",
+      "ex": "Представитель завода ответил на вопросы. — Zavod vakili savollarga javob berdi",
+      "pic": "🧑‍💼"
+     },
+     {
+      "w": "очевидец",
+      "pos": "",
+      "uz": "guvoh, o‘z ko‘zi bilan ko‘rgan",
+      "ex": "Очевидец снял всё на телефон. — Guvoh hammasini telefonga oldi",
+      "pic": "👁️"
+     },
+     {
+      "w": "пресс-конференция",
+      "pos": "",
+      "uz": "matbuot anjumani",
+      "ex": "Пресс-конференция длилась целый час. — Matbuot anjumani bir soat davom etdi",
+      "pic": "🎙️"
+     },
+     {
+      "w": "сводка",
+      "pos": "",
+      "uz": "qisqa ma’lumotnoma, xabarnoma",
+      "ex": "Сводку погоды передают в семь. — Ob-havo ma’lumoti yettida beriladi",
+      "pic": "📄"
+     },
+     {
+      "w": "сенсация",
+      "pos": "",
+      "uz": "shov-shuvli xabar",
+      "ex": "Его открытие стало настоящей сенсацией. — Uning kashfiyoti chinakam shov-shuv bo‘ldi",
+      "pic": "💥"
+     },
+     {
+      "w": "официальный",
+      "pos": "",
+      "uz": "rasmiy",
+      "ex": "Официальный ответ пришёл через неделю. — Rasmiy javob bir haftadan keyin keldi",
+      "pic": "🏛️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[сенсация]] — ma’nosi?",
+      "opts": [
+       "shov-shuvli xabar",
+       "repetitor",
+       "shimol",
+       "koinot, olam"
+      ],
+      "a": "shov-shuvli xabar",
+      "why": "[[Его открытие стало настоящей сенсацией.]] — Uning kashfiyoti chinakam shov-shuv bo‘ldi.",
+      "say": "сенсация"
+     },
+     {
+      "t": "mcq",
+      "q": "«guvoh, o‘z ko‘zi bilan ko‘rgan» ruschada qaysi?",
+      "opts": [
+       "очевидец",
+       "кондиционер",
+       "предлагать",
+       "товар"
+      ],
+      "a": "очевидец",
+      "why": "[[Очевидец снял всё на телефон.]] — Guvoh hammasini telefonga oldi.",
+      "sayA": "очевидец"
+     },
+     {
+      "t": "mcq",
+      "q": "«matbuot anjumani» ruschada qaysi?",
+      "opts": [
+       "декорация",
+       "упорный",
+       "пресс-конференция",
+       "искать"
+      ],
+      "a": "пресс-конференция",
+      "why": "[[Пресс-конференция длилась целый час.]] — Matbuot anjumani bir soat davom etdi.",
+      "sayA": "пресс-конференция"
+     },
+     {
+      "t": "mcq",
+      "q": "«qisqa ma’lumotnoma, xabarnoma» ruschada qaysi?",
+      "opts": [
+       "бабушка",
+       "банка",
+       "сводка",
+       "ушиб"
+      ],
+      "a": "сводка",
+      "why": "[[Сводку погоды передают в семь.]] — Ob-havo ma’lumoti yettida beriladi.",
+      "sayA": "сводка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пресс-служба]] — ma’nosi?",
+      "opts": [
+       "matbuot anjumani",
+       "olmaxon",
+       "matbuot xizmati",
+       "asab tolasi, nerv"
+      ],
+      "a": "matbuot xizmati",
+      "why": "[[Пресс-служба театра ответила быстро.]] — Teatr matbuot xizmati tez javob berdi.",
+      "say": "пресс-служба"
+     },
+     {
+      "t": "mcq",
+      "q": "«matbuot xizmati» ruschada qaysi?",
+      "opts": [
+       "овощи",
+       "пресс-служба",
+       "халат",
+       "мотоцикл"
+      ],
+      "a": "пресс-служба",
+      "why": "[[Пресс-служба театра ответила быстро.]] — Teatr matbuot xizmati tez javob berdi.",
+      "sayA": "пресс-служба"
+     },
+     {
+      "t": "mcq",
+      "q": "«agentlik» ruschada qaysi?",
+      "opts": [
+       "скучно",
+       "жить",
+       "агентство",
+       "конкурент"
+      ],
+      "a": "агентство",
+      "why": "[[Новость передало крупное агентство.]] — Yangilikni yirik agentlik tarqatdi.",
+      "sayA": "агентство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[агентство]] — ma’nosi?",
+      "opts": [
+       "agentlik",
+       "nok",
+       "qadah so‘zi",
+       "skripka"
+      ],
+      "a": "agentlik",
+      "why": "[[Новость передало крупное агентство.]] — Yangilikni yirik agentlik tarqatdi.",
+      "say": "агентство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[официальный]] — ma’nosi?",
+      "opts": [
+       "o‘tgan kuni",
+       "poyezd kuzatuvchisi",
+       "rasmiy",
+       "qarz oluvchi"
+      ],
+      "a": "rasmiy",
+      "why": "[[Официальный ответ пришёл через неделю.]] — Rasmiy javob bir haftadan keyin keldi.",
+      "say": "официальный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сводка]] — ma’nosi?",
+      "opts": [
+       "sotuvchi (erkak)",
+       "bob (kitobda)",
+       "qisqa ma’lumotnoma, xabarnoma",
+       "qila olmoq"
+      ],
+      "a": "qisqa ma’lumotnoma, xabarnoma",
+      "why": "[[Сводку погоды передают в семь.]] — Ob-havo ma’lumoti yettida beriladi.",
+      "say": "сводка"
+     },
+     {
+      "t": "mcq",
+      "q": "«rasmiy» ruschada qaysi?",
+      "opts": [
+       "число",
+       "учительская",
+       "официальный",
+       "кто"
+      ],
+      "a": "официальный",
+      "why": "[[Официальный ответ пришёл через неделю.]] — Rasmiy javob bir haftadan keyin keldi.",
+      "sayA": "официальный"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tortmoq",
+       "pishloq",
+       "taklifnoma, taklif",
+       "shov-shuvli xabar"
+      ],
+      "a": "shov-shuvli xabar",
+      "why": "[[сенсация]] — shov-shuvli xabar.",
+      "say": "сенсация"
+     },
+     {
+      "t": "mcq",
+      "q": "«vakil» ruschada qaysi?",
+      "opts": [
+       "берег",
+       "вата",
+       "размер",
+       "представитель"
+      ],
+      "a": "представитель",
+      "why": "[[Представитель завода ответил на вопросы.]] — Zavod vakili savollarga javob berdi.",
+      "sayA": "представитель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qisqa ma’lumotnoma, xabarnoma",
+       "kredit",
+       "joy, o‘rin",
+       "sovun"
+      ],
+      "a": "qisqa ma’lumotnoma, xabarnoma",
+      "why": "[[сводка]] — qisqa ma’lumotnoma, xabarnoma.",
+      "say": "сводка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пресс-конференция]] — ma’nosi?",
+      "opts": [
+       "matbuot anjumani",
+       "va",
+       "zerikarli",
+       "xulq, o‘zini tutish"
+      ],
+      "a": "matbuot anjumani",
+      "why": "[[Пресс-конференция длилась целый час.]] — Matbuot anjumani bir soat davom etdi.",
+      "say": "пресс-конференция"
+     },
+     {
+      "t": "mcq",
+      "q": "«shov-shuvli xabar» ruschada qaysi?",
+      "opts": [
+       "сенсация",
+       "носить",
+       "лодка",
+       "сериал"
+      ],
+      "a": "сенсация",
+      "why": "[[Его открытие стало настоящей сенсацией.]] — Uning kashfiyoti chinakam shov-shuv bo‘ldi.",
+      "sayA": "сенсация"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "matbuot anjumani",
+       "qirq",
+       "chilangar, santexnik",
+       "rasmiy"
+      ],
+      "a": "matbuot anjumani",
+      "why": "[[пресс-конференция]] — matbuot anjumani.",
+      "say": "пресс-конференция"
+     },
+     {
+      "t": "mcq",
+      "q": "[[представитель]] — ma’nosi?",
+      "opts": [
+       "avval, boshida",
+       "vakil",
+       "yubiley",
+       "o‘tkinchi, yo‘lovchi"
+      ],
+      "a": "vakil",
+      "why": "[[Представитель завода ответил на вопросы.]] — Zavod vakili savollarga javob berdi.",
+      "say": "представитель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[очевидец]] — ma’nosi?",
+      "opts": [
+       "muharrir",
+       "gugurt",
+       "guvoh, o‘z ko‘zi bilan ko‘rgan",
+       "avlod"
+      ],
+      "a": "guvoh, o‘z ko‘zi bilan ko‘rgan",
+      "why": "[[Очевидец снял всё на телефон.]] — Guvoh hammasini telefonga oldi.",
+      "say": "очевидец"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "guvoh, o‘z ko‘zi bilan ko‘rgan",
+       "oyoq",
+       "kelajak",
+       "ko‘za"
+      ],
+      "a": "guvoh, o‘z ko‘zi bilan ko‘rgan",
+      "why": "[[очевидец]] — guvoh, o‘z ko‘zi bilan ko‘rgan.",
+      "say": "очевидец"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сенсация из зоопарка\nВ понедельник утром город проснулся от сенсации. «По словам очевидцев, из зоопарка сбежал лев», — написал один сайт. Через час другой сайт сообщил о том же «со ссылкой на источник», а к обеду львов было уже трое. Родители забирали детей из школ, в магазинах закончилась вода.\nМолодой корреспондент Иван решил найти этих очевидцев. Первый оказался дворником: он видел что-то рыжее и лохматое возле парка. Вторая, продавщица, ничего не видела, но слышала о льве от дворника. Третий «свидетель» узнал обо всём с сайта. «Получается, — сказал Иван редактору, — что один человек видел что-то рыжее, а весь город ссылается сам на себя».\nНа пресс-конференции представитель зоопарка показал журналистам сонного льва за решёткой. Согласно официальной сводке, все животные были на месте. А рыжий «хищник» нашёлся вечером: это был Персик, огромный пёс из соседнего двора, которого хозяйка постригла под льва.\nИван написал короткую заметку: «По данным редакции, лев спит. По данным хозяйки, Персик ест суп». Статью прочитали больше людей, чем все новости о побеге. А под заголовком редактор добавил одну строку: «Прежде чем бежать, спросите: кто это сказал?»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Saytlar nimani xabar qildi?",
+      "opts": [
+       "maktablar yopilganini",
+       "parkda yong‘in chiqqanini",
+       "it yo‘qolganini",
+       "hayvonot bog‘idan sher qochganini"
+      ],
+      "a": "hayvonot bog‘idan sher qochganini",
+      "why": "[[из зоопарка сбежал лев]]",
+      "sayA": "из зоопарка сбежал лев"
+     },
+     {
+      "t": "mcq",
+      "q": "Birinchi guvoh kim edi?",
+      "opts": [
+       "bog‘ vakili",
+       "muxbir",
+       "farrosh",
+       "sotuvchi"
+      ],
+      "a": "farrosh",
+      "why": "[[Первый оказался дворником]]",
+      "sayA": "Первый оказался дворником"
+     },
+     {
+      "t": "mcq",
+      "q": "«Yirtqich» aslida kim edi?",
+      "opts": [
+       "tulki",
+       "sherga o‘xshatib qirqilgan it",
+       "uchta sher",
+       "katta mushuk"
+      ],
+      "a": "sherga o‘xshatib qirqilgan it",
+      "why": "[[это был Персик, огромный пёс из соседнего двора]]",
+      "sayA": "это был Персик, огромный пёс из соседнего двора"
+     },
+     {
+      "t": "mcq",
+      "q": "Muharrir sarlavha ostiga nima yozdi?",
+      "opts": [
+       "qochishdan oldin kim aytganini so‘rash kerakligini",
+       "itning ismini",
+       "zooparkka taklifni",
+       "sher uxlayotganini"
+      ],
+      "a": "qochishdan oldin kim aytganini so‘rash kerakligini",
+      "why": "[[Прежде чем бежать, спросите: кто это сказал?]]",
+      "sayA": "Прежде чем бежать, спросите: кто это сказал?"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Matbuot anjumanida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Добрый день! По данным нашей газеты, новый мост откроют раньше срока. Это правда?\nB: Да, согласно плану мост должен был открыться в июле, но откроется уже в мае.\nA: По словам жителей, по ночам там слышен сильный шум. Что вы ответите?\nB: Как сообщили в строительной компании, ночные работы закончатся на этой неделе.\nA: Один сайт со ссылкой на очевидцев пишет, что на мосту появилась трещина.\nB: Это ложная сенсация: на фотографии была тень от провода, и сайт уже извинился.\nA: Где горожане могут найти официальную информацию о строительстве?\nB: Пресс-служба публикует сводку каждую пятницу, а на вопросы мы отвечаем ежедневно.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "По словам жителей, по ночам там слышен сильный шум. Что вы ответите?",
+       "Добрый день! По данным нашей газеты, новый мост откроют раньше срока. Это правда?",
+       "Где горожане могут найти официальную информацию о строительстве?",
+       "Пресс-служба публикует сводку каждую пятницу, а на вопросы мы отвечаем ежедневно."
+      ],
+      "a": "Добрый день! По данным нашей газеты, новый мост откроют раньше срока. Это правда?",
+      "why": "[[Добрый день! По данным нашей газеты, новый мост откроют раньше срока. Это правда?]]",
+      "say": "Добрый день! По данным нашей газеты, новый мост откроют раньше срока. Это правда?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Где горожане могут найти официальную информацию о строительстве?",
+       "Да, согласно плану мост должен был открыться в июле, но откроется уже в мае.",
+       "Один сайт со ссылкой на очевидцев пишет, что на мосту появилась трещина.",
+       "Добрый день! По данным нашей газеты, новый мост откроют раньше срока. Это правда?"
+      ],
+      "a": "Да, согласно плану мост должен был открыться в июле, но откроется уже в мае.",
+      "why": "[[Да, согласно плану мост должен был открыться в июле, но откроется уже в мае.]]",
+      "say": "Да, согласно плану мост должен был открыться в июле, но откроется уже в мае."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Один сайт со ссылкой на очевидцев пишет, что на мосту появилась трещина.",
+       "По словам жителей, по ночам там слышен сильный шум. Что вы ответите?",
+       "Это ложная сенсация: на фотографии была тень от провода, и сайт уже извинился.",
+       "Пресс-служба публикует сводку каждую пятницу, а на вопросы мы отвечаем ежедневно."
+      ],
+      "a": "По словам жителей, по ночам там слышен сильный шум. Что вы ответите?",
+      "why": "[[По словам жителей, по ночам там слышен сильный шум. Что вы ответите?]]",
+      "say": "По словам жителей, по ночам там слышен сильный шум. Что вы ответите?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Где горожане могут найти официальную информацию о строительстве?",
+       "Добрый день! По данным нашей газеты, новый мост откроют раньше срока. Это правда?",
+       "По словам жителей, по ночам там слышен сильный шум. Что вы ответите?",
+       "Как сообщили в строительной компании, ночные работы закончатся на этой неделе."
+      ],
+      "a": "Как сообщили в строительной компании, ночные работы закончатся на этой неделе.",
+      "why": "[[Как сообщили в строительной компании, ночные работы закончатся на этой неделе.]]",
+      "say": "Как сообщили в строительной компании, ночные работы закончатся на этой неделе."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Один сайт со ссылкой на очевидцев пишет, что на мосту появилась трещина.",
+       "Это ложная сенсация: на фотографии была тень от провода, и сайт уже извинился.",
+       "Да, согласно плану мост должен был открыться в июле, но откроется уже в мае.",
+       "Добрый день! По данным нашей газеты, новый мост откроют раньше срока. Это правда?"
+      ],
+      "a": "Один сайт со ссылкой на очевидцев пишет, что на мосту появилась трещина.",
+      "why": "[[Один сайт со ссылкой на очевидцев пишет, что на мосту появилась трещина.]]",
+      "say": "Один сайт со ссылкой на очевидцев пишет, что на мосту появилась трещина."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, согласно плану мост должен был открыться в июле, но откроется уже в мае.",
+       "Это ложная сенсация: на фотографии была тень от провода, и сайт уже извинился.",
+       "Где горожане могут найти официальную информацию о строительстве?",
+       "По словам жителей, по ночам там слышен сильный шум. Что вы ответите?"
+      ],
+      "a": "Это ложная сенсация: на фотографии была тень от провода, и сайт уже извинился.",
+      "why": "[[Это ложная сенсация: на фотографии была тень от провода, и сайт уже извинился.]]",
+      "say": "Это ложная сенсация: на фотографии была тень от провода, и сайт уже извинился."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Где горожане могут найти официальную информацию о строительстве?",
+       "Добрый день! По данным нашей газеты, новый мост откроют раньше срока. Это правда?",
+       "Это ложная сенсация: на фотографии была тень от провода, и сайт уже извинился.",
+       "Как сообщили в строительной компании, ночные работы закончатся на этой неделе."
+      ],
+      "a": "Где горожане могут найти официальную информацию о строительстве?",
+      "why": "[[Где горожане могут найти официальную информацию о строительстве?]]",
+      "say": "Где горожане могут найти официальную информацию о строительстве?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "По словам жителей, по ночам там слышен сильный шум. Что вы ответите?",
+       "Как сообщили в строительной компании, ночные работы закончатся на этой неделе.",
+       "Один сайт со ссылкой на очевидцев пишет, что на мосту появилась трещина.",
+       "Пресс-служба публикует сводку каждую пятницу, а на вопросы мы отвечаем ежедневно."
+      ],
+      "a": "Пресс-служба публикует сводку каждую пятницу, а на вопросы мы отвечаем ежедневно.",
+      "why": "[[Пресс-служба публикует сводку каждую пятницу, а на вопросы мы отвечаем ежедневно.]]",
+      "say": "Пресс-служба публикует сводку каждую пятницу, а на вопросы мы отвечаем ежедневно."
+     },
+     {
+      "t": "mcq",
+      "q": "Ko‘prik qachon ochiladi?",
+      "opts": [
+       "mayda",
+       "iyulda",
+       "juma kuni",
+       "shu hafta"
+      ],
+      "a": "mayda",
+      "why": "[[но откроется уже в мае]]",
+      "say": "Да, согласно плану мост должен был открыться в июле, но откроется уже в мае."
+     },
+     {
+      "t": "mcq",
+      "q": "Suratdagi «yoriq» aslida nima edi?",
+      "opts": [
+       "bo‘yoq",
+       "qush",
+       "suv izi",
+       "sim soyasi"
+      ],
+      "a": "sim soyasi",
+      "why": "[[на фотографии была тень от провода]]",
+      "say": "Это ложная сенсация: на фотографии была тень от провода, и сайт уже извинился."
+     },
+     {
+      "t": "mcq",
+      "q": "Ma’lumotnoma qachon e’lon qilinadi?",
+      "opts": [
+       "har juma",
+       "mayda bir marta",
+       "har oy",
+       "har kuni"
+      ],
+      "a": "har juma",
+      "why": "[[Пресс-служба публикует сводку каждую пятницу]]",
+      "say": "Пресс-служба публикует сводку каждую пятницу, а на вопросы мы отвечаем ежедневно."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Shahar yangiligi haqida sarlavhali xabar yozing. Kamida 4 xil manba ko‘rsating: по данным, по словам, как сообщили в, со ссылкой на, согласно (kamida 80 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "В городском парке появились белки. По словам очевидцев, первых белок заметили в начале марта возле старого фонтана. Как сообщили в управлении парков, животных привезли из горного заповедника. Согласно плану специалистов, весной в парке поселятся ещё двадцать белок. По данным опроса, проведённого нашей редакцией, девять из десяти жителей рады новым соседям. Местное агентство со ссылкой на биологов просит не кормить зверьков конфетами и печеньем: лучше приносить орехи. На пресс-конференции представитель парка рассказал, что для белок уже построены домики. Официальная страница парка будет ежедневно публиковать их фотографии. Имя самой смелой белке выберут дети.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 259,
+  "title": "37-hafta takrori: matbuot tili",
+  "focus": "Rasmiy uslubdagi xabarni o‘qiysiz, tushunasiz va o‘zingiz tuzasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 37-hafta takrori: matbuot tili",
+    "min": 12,
+    "explain": "**1. Harakat nomi + roditelniy:** [[открыть музей]] → [[открытие музея]]; [[гости приехали]] → [[приезд гостей]]; boshqa kelishik o‘zgarmaydi: [[помощь детям]], [[управление заводом]]\n\n**2. Rasmiy kesim:** [[оказать помощь]] (кому), [[принять участие]] (в чём), [[принять решение]], [[принять меры]], [[провести проверку]] (чего), [[вести переговоры]] (с кем), [[обратить внимание]] (на что)\n\n**3. Predloglar va kelishik:**\n[[в связи с]] + **tvoritelniy**: [[в связи с ремонтом дороги]]; gap bilan: [[в связи с тем, что]]\n[[в течение]], [[на протяжении]], [[по истечении]] + **roditelniy** (vaqt): [[в течение двух часов]]\n[[в ходе]], [[в рамках]], [[в сфере]], [[в качестве]], [[в целях]], [[в честь]] + **roditelniy**: [[в ходе встречи]]\n[[согласно]] + **datelniy**: [[согласно плану]]\n\n**4. Manba:** [[по данным агентства]], [[по словам очевидца]], [[как сообщили в театре]] (vergul bilan); [[со ссылкой на пресс-службу]] (vinitelniy)\n\n**5. Imlo:** muddat — [[в течение дня]] (**-е**); daryo — [[в течении реки]] (**-и**); [[по истечении]], [[по окончании]] (**-и**)\n\n**Suhbat uslubidan rasmiyga:**\n[[Из-за дождя матч отменили.]] → [[В связи с дождём матч был отменён.]] — Yomg‘ir sababli o‘yin bekor qilindi.\n[[Во время встречи решили помочь школе.]] → [[В ходе встречи было принято решение оказать помощь школе.]] — Uchrashuvda maktabga yordam ko‘rsatishga qaror qilindi.\n[[Очевидец говорит, что дым появился утром.]] → [[По словам очевидца, дым появился утром.]] — Guvohning so‘ziga ko‘ra, tutun ertalab paydo bo‘lgan.\n⚠️ Rasmiy qoliplarni haddan oshirmang: bir gapda 4–5 ta harakat nomi bo‘lsa, gap og‘irlashadi. Bunday «idora tili» ruschada [[канцелярит]] deyiladi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[В связи с ___ рейса пассажиры ждут в зале.]] (bekor qilish)",
+      "opts": [
+       "отмене",
+       "отмену",
+       "отмены",
+       "отменой"
+      ],
+      "a": "отменой",
+      "why": "[[в связи с]] + tvoritelniy: [[отменой]].",
+      "sayA": "В связи с отменой рейса пассажиры ждут в зале."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Результаты объявят ___ пяти дней.]]",
+      "opts": [
+       "в течение",
+       "в ходе",
+       "в течении",
+       "в рамках"
+      ],
+      "a": "в течение",
+      "why": "Vaqt, oxirida **-е**: [[в течение пяти дней]].",
+      "sayA": "Результаты объявят в течение пяти дней."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ проверки нашли старые документы.]] (jarayonida)",
+      "opts": [
+       "В течении",
+       "В честь",
+       "В ходе",
+       "В связи с"
+      ],
+      "a": "В ходе",
+      "why": "[[В ходе проверки]] — jarayon, roditelniy.",
+      "sayA": "В ходе проверки нашли старые документы."
+     },
+     {
+      "t": "mcq",
+      "q": "[[обсудить проект]] — ot birikmasi:",
+      "opts": [
+       "обсуждение проекта",
+       "обсуждение проектом",
+       "обсуждение проекту",
+       "обсуждение о проекту"
+      ],
+      "a": "обсуждение проекта",
+      "why": "Roditelniy: [[обсуждение проекта]].",
+      "say": "обсудить проект"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сто студентов приняли ___ в форуме.]]",
+      "opts": [
+       "помощь",
+       "внимание",
+       "переговоры",
+       "участие"
+      ],
+      "a": "участие",
+      "why": "[[принять участие в форуме]] — forumda ishtirok etmoq.",
+      "sayA": "Сто студентов приняли участие в форуме."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Согласно ___ занятия начнутся в восемь.]] (jadval)",
+      "opts": [
+       "расписанием",
+       "расписание",
+       "расписанию",
+       "расписания"
+      ],
+      "a": "расписанию",
+      "why": "[[согласно]] + datelniy: [[расписанию]].",
+      "sayA": "Согласно расписанию занятия начнутся в восемь."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri?",
+      "opts": [
+       "По данным агентству, цены снизились.",
+       "По данным агентства, цены снизились.",
+       "По данным, агентства цены снизились.",
+       "По данные агентства, цены снизились."
+      ],
+      "a": "По данным агентства, цены снизились.",
+      "why": "[[по данным]] + roditelniy, ibora oxirida vergul: [[По данным агентства, цены снизились.]]",
+      "sayA": "по данным"
+     },
+     {
+      "t": "gap",
+      "q": "«Ko‘rsatdi» (оказать, o‘tgan zamon): [[Соседи ___ помощь старой женщине.]]",
+      "a": "оказали",
+      "why": "[[Соседи оказали помощь старой женщине.]]",
+      "sayA": "Соседи оказали помощь старой женщине."
+     },
+     {
+      "t": "gap",
+      "q": "«Doirasida» (predlogdan keyingi so‘z): [[Концерт прошёл в ___ недели музыки.]]",
+      "a": "рамках",
+      "why": "[[Концерт прошёл в рамках недели музыки.]]",
+      "sayA": "Концерт прошёл в рамках недели музыки."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "очевидец",
+      "pos": "",
+      "uz": "guvoh, o‘z ko‘zi bilan ko‘rgan",
+      "ex": "Очевидец снял всё на телефон. — Guvoh hammasini telefonga oldi",
+      "pic": "👁️"
+     },
+     {
+      "w": "проверка",
+      "pos": "",
+      "uz": "tekshiruv",
+      "ex": "Проверка показала хорошие результаты. — Tekshiruv yaxshi natijalarni ko‘rsatdi",
+      "pic": "✅"
+     },
+     {
+      "w": "пресса",
+      "pos": "",
+      "uz": "matbuot",
+      "ex": "Пресса подробно писала о выставке. — Matbuot ko‘rgazma haqida batafsil yozdi",
+      "pic": "🗞️"
+     },
+     {
+      "w": "неудобство",
+      "pos": "",
+      "uz": "noqulaylik",
+      "ex": "Просим прощения за временные неудобства. — Vaqtinchalik noqulayliklar uchun uzr so‘raymiz",
+      "pic": "🙇"
+     },
+     {
+      "w": "официальный",
+      "pos": "",
+      "uz": "rasmiy",
+      "ex": "Официальный ответ пришёл через неделю. — Rasmiy javob bir haftadan keyin keldi",
+      "pic": "🏛️"
+     },
+     {
+      "w": "перебой",
+      "pos": "",
+      "uz": "uzilish",
+      "ex": "В городе начались перебои с водой. — Shaharda suv uzilishlari boshlandi",
+      "pic": "🔌"
+     },
+     {
+      "w": "временно",
+      "pos": "",
+      "uz": "vaqtincha",
+      "ex": "Бассейн временно закрыт. — Hovuz vaqtincha yopiq",
+      "pic": "⏳"
+     },
+     {
+      "w": "участие",
+      "pos": "",
+      "uz": "ishtirok",
+      "ex": "Участие в конкурсе бесплатное. — Tanlovda ishtirok bepul",
+      "pic": "🙋"
+     },
+     {
+      "w": "устранение",
+      "pos": "",
+      "uz": "bartaraf etish",
+      "ex": "Устранение аварии займёт два дня. — Buzilishni bartaraf etish ikki kun oladi",
+      "pic": "🛠️"
+     },
+     {
+      "w": "промежуток",
+      "pos": "",
+      "uz": "oraliq",
+      "ex": "Промежуток между рейсами — два часа. — Reyslar oralig‘i — ikki soat",
+      "pic": "↔️"
+     },
+     {
+      "w": "опрос",
+      "pos": "",
+      "uz": "so‘rovnoma",
+      "ex": "Опрос показал интересные результаты. — So‘rovnoma qiziq natijalarni ko‘rsatdi",
+      "pic": "📋"
+     },
+     {
+      "w": "мера",
+      "pos": "",
+      "uz": "chora; o‘lchov",
+      "ex": "Город принял срочные меры. — Shahar shoshilinch choralar ko‘rdi",
+      "pic": "📐"
+     },
+     {
+      "w": "объезд",
+      "pos": "",
+      "uz": "aylanma yo‘l",
+      "ex": "Объезд занял у нас час. — Aylanma yo‘l bir soatimizni oldi",
+      "pic": "↪️"
+     },
+     {
+      "w": "тираж",
+      "pos": "",
+      "uz": "adad, tiraj",
+      "ex": "Тираж журнала вырос вдвое. — Jurnal adadi ikki baravar oshdi",
+      "pic": "🖨️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[опрос]] — ma’nosi?",
+      "opts": [
+       "so‘rovnoma",
+       "patent",
+       "qo‘riqchi",
+       "muxbir"
+      ],
+      "a": "so‘rovnoma",
+      "why": "[[Опрос показал интересные результаты.]] — So‘rovnoma qiziq natijalarni ko‘rsatdi.",
+      "say": "опрос"
+     },
+     {
+      "t": "mcq",
+      "q": "«aylanma yo‘l» ruschada qaysi?",
+      "opts": [
+       "дым",
+       "клетка",
+       "объяснять",
+       "объезд"
+      ],
+      "a": "объезд",
+      "why": "[[Объезд занял у нас час.]] — Aylanma yo‘l bir soatimizni oldi.",
+      "sayA": "объезд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[неудобство]] — ma’nosi?",
+      "opts": [
+       "noqulaylik",
+       "o‘sish, taraqqiyot",
+       "otkritka",
+       "qovun"
+      ],
+      "a": "noqulaylik",
+      "why": "[[Просим прощения за временные неудобства.]] — Vaqtinchalik noqulayliklar uchun uzr so‘raymiz.",
+      "say": "неудобство"
+     },
+     {
+      "t": "mcq",
+      "q": "«oraliq» ruschada qaysi?",
+      "opts": [
+       "промежуток",
+       "напарник",
+       "компас",
+       "хотеть"
+      ],
+      "a": "промежуток",
+      "why": "[[Промежуток между рейсами — два часа.]] — Reyslar oralig‘i — ikki soat.",
+      "sayA": "промежуток"
+     },
+     {
+      "t": "mcq",
+      "q": "[[участие]] — ma’nosi?",
+      "opts": [
+       "o‘rganmoq (fanni)",
+       "ishtirok",
+       "patent",
+       "koptok o‘ynatmoq, jonglyorlik qilmoq"
+      ],
+      "a": "ishtirok",
+      "why": "[[Участие в конкурсе бесплатное.]] — Tanlovda ishtirok bepul.",
+      "say": "участие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[очевидец]] — ma’nosi?",
+      "opts": [
+       "chegirma",
+       "avtoturargoh",
+       "ustun, kolonna",
+       "guvoh, o‘z ko‘zi bilan ko‘rgan"
+      ],
+      "a": "guvoh, o‘z ko‘zi bilan ko‘rgan",
+      "why": "[[Очевидец снял всё на телефон.]] — Guvoh hammasini telefonga oldi.",
+      "say": "очевидец"
+     },
+     {
+      "t": "mcq",
+      "q": "[[проверка]] — ma’nosi?",
+      "opts": [
+       "zinapoya",
+       "tekshiruv",
+       "tashkilotchi",
+       "qo‘riqchi"
+      ],
+      "a": "tekshiruv",
+      "why": "[[Проверка показала хорошие результаты.]] — Tekshiruv yaxshi natijalarni ko‘rsatdi.",
+      "say": "проверка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yotoqxona",
+       "tashrif buyuruvchi",
+       "(transportda) bormoq",
+       "adad, tiraj"
+      ],
+      "a": "adad, tiraj",
+      "why": "[[тираж]] — adad, tiraj.",
+      "say": "тираж"
+     },
+     {
+      "t": "mcq",
+      "q": "«so‘rovnoma» ruschada qaysi?",
+      "opts": [
+       "опрос",
+       "рассказывать",
+       "город",
+       "уставать"
+      ],
+      "a": "опрос",
+      "why": "[[Опрос показал интересные результаты.]] — So‘rovnoma qiziq natijalarni ko‘rsatdi.",
+      "sayA": "опрос"
+     },
+     {
+      "t": "mcq",
+      "q": "«rasmiy» ruschada qaysi?",
+      "opts": [
+       "деревня",
+       "пожилой",
+       "сообщество",
+       "официальный"
+      ],
+      "a": "официальный",
+      "why": "[[Официальный ответ пришёл через неделю.]] — Rasmiy javob bir haftadan keyin keldi.",
+      "sayA": "официальный"
+     },
+     {
+      "t": "mcq",
+      "q": "«uzilish» ruschada qaysi?",
+      "opts": [
+       "кружок",
+       "перебой",
+       "благотворитель",
+       "заниматься"
+      ],
+      "a": "перебой",
+      "why": "[[В городе начались перебои с водой.]] — Shaharda suv uzilishlari boshlandi.",
+      "sayA": "перебой"
+     },
+     {
+      "t": "mcq",
+      "q": "«guvoh, o‘z ko‘zi bilan ko‘rgan» ruschada qaysi?",
+      "opts": [
+       "закладка",
+       "провинция",
+       "очевидец",
+       "рассказывать"
+      ],
+      "a": "очевидец",
+      "why": "[[Очевидец снял всё на телефон.]] — Guvoh hammasini telefonga oldi.",
+      "sayA": "очевидец"
+     },
+     {
+      "t": "mcq",
+      "q": "[[промежуток]] — ma’nosi?",
+      "opts": [
+       "oshna, o‘rtoq",
+       "haydovchi",
+       "efir",
+       "oraliq"
+      ],
+      "a": "oraliq",
+      "why": "[[Промежуток между рейсами — два часа.]] — Reyslar oralig‘i — ikki soat.",
+      "say": "промежуток"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тираж]] — ma’nosi?",
+      "opts": [
+       "chuqur",
+       "karyera, mansabda o‘sish",
+       "adad, tiraj",
+       "qo‘zg‘atuvchi (kasallik)"
+      ],
+      "a": "adad, tiraj",
+      "why": "[[Тираж журнала вырос вдвое.]] — Jurnal adadi ikki baravar oshdi.",
+      "say": "тираж"
+     },
+     {
+      "t": "mcq",
+      "q": "[[объезд]] — ma’nosi?",
+      "opts": [
+       "shu yerda",
+       "so‘rovnoma varaqasi",
+       "soqol olmoq",
+       "aylanma yo‘l"
+      ],
+      "a": "aylanma yo‘l",
+      "why": "[[Объезд занял у нас час.]] — Aylanma yo‘l bir soatimizni oldi.",
+      "say": "объезд"
+     },
+     {
+      "t": "mcq",
+      "q": "«matbuot» ruschada qaysi?",
+      "opts": [
+       "половина",
+       "очевидец",
+       "пресса",
+       "оклад"
+      ],
+      "a": "пресса",
+      "why": "[[Пресса подробно писала о выставке.]] — Matbuot ko‘rgazma haqida batafsil yozdi.",
+      "sayA": "пресса"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пресса]] — ma’nosi?",
+      "opts": [
+       "xodim",
+       "narx",
+       "bo‘lim",
+       "matbuot"
+      ],
+      "a": "matbuot",
+      "why": "[[Пресса подробно писала о выставке.]] — Matbuot ko‘rgazma haqida batafsil yozdi.",
+      "say": "пресса"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘rmon",
+       "zudlik bilan, shoshilinch",
+       "shashlik, kabob",
+       "uzilish"
+      ],
+      "a": "uzilish",
+      "why": "[[перебой]] — uzilish.",
+      "say": "перебой"
+     },
+     {
+      "t": "mcq",
+      "q": "«ishtirok» ruschada qaysi?",
+      "opts": [
+       "столяр",
+       "участие",
+       "перебой",
+       "разминка"
+      ],
+      "a": "участие",
+      "why": "[[Участие в конкурсе бесплатное.]] — Tanlovda ishtirok bepul.",
+      "sayA": "участие"
+     },
+     {
+      "t": "mcq",
+      "q": "«vaqtincha» ruschada qaysi?",
+      "opts": [
+       "собака",
+       "стремиться",
+       "временно",
+       "аттестат"
+      ],
+      "a": "временно",
+      "why": "[[Бассейн временно закрыт.]] — Hovuz vaqtincha yopiq.",
+      "sayA": "временно"
+     },
+     {
+      "t": "mcq",
+      "q": "[[временно]] — ma’nosi?",
+      "opts": [
+       "hushtak",
+       "orzu",
+       "yomon ob-havo",
+       "vaqtincha"
+      ],
+      "a": "vaqtincha",
+      "why": "[[Бассейн временно закрыт.]] — Hovuz vaqtincha yopiq.",
+      "say": "временно"
+     },
+     {
+      "t": "mcq",
+      "q": "«chora; o‘lchov» ruschada qaysi?",
+      "opts": [
+       "лампа",
+       "постепенно",
+       "круглосуточный",
+       "мера"
+      ],
+      "a": "мера",
+      "why": "[[Город принял срочные меры.]] — Shahar shoshilinch choralar ko‘rdi.",
+      "sayA": "мера"
+     },
+     {
+      "t": "mcq",
+      "q": "«adad, tiraj» ruschada qaysi?",
+      "opts": [
+       "завтрак",
+       "мечта",
+       "смена",
+       "тираж"
+      ],
+      "a": "тираж",
+      "why": "[[Тираж журнала вырос вдвое.]] — Jurnal adadi ikki baravar oshdi.",
+      "sayA": "тираж"
+     },
+     {
+      "t": "mcq",
+      "q": "«noqulaylik» ruschada qaysi?",
+      "opts": [
+       "неудобство",
+       "ластик",
+       "карта мира",
+       "градус"
+      ],
+      "a": "неудобство",
+      "why": "[[Просим прощения за временные неудобства.]] — Vaqtinchalik noqulayliklar uchun uzr so‘raymiz.",
+      "sayA": "неудобство"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "avlod",
+       "qovun",
+       "noqulaylik",
+       "yangiliklar tasmasi"
+      ],
+      "a": "noqulaylik",
+      "why": "[[неудобство]] — noqulaylik.",
+      "say": "неудобство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[устранение]] — ma’nosi?",
+      "opts": [
+       "yo‘q",
+       "bartaraf etish",
+       "roppa-rosa",
+       "qo‘l"
+      ],
+      "a": "bartaraf etish",
+      "why": "[[Устранение аварии займёт два дня.]] — Buzilishni bartaraf etish ikki kun oladi.",
+      "say": "устранение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "so‘ramoq (iltimos qilib)",
+       "ishtirok",
+       "g‘arb",
+       "berk ko‘cha"
+      ],
+      "a": "ishtirok",
+      "why": "[[участие]] — ishtirok.",
+      "say": "участие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[перебой]] — ma’nosi?",
+      "opts": [
+       "uzilish",
+       "bo‘yamoq",
+       "yashirmoq, aytmay qolmoq",
+       "maslahat"
+      ],
+      "a": "uzilish",
+      "why": "[[В городе начались перебои с водой.]] — Shaharda suv uzilishlari boshlandi.",
+      "say": "перебой"
+     },
+     {
+      "t": "mcq",
+      "q": "«tekshiruv» ruschada qaysi?",
+      "opts": [
+       "рубль",
+       "плакать",
+       "верёвка",
+       "проверка"
+      ],
+      "a": "проверка",
+      "why": "[[Проверка показала хорошие результаты.]] — Tekshiruv yaxshi natijalarni ko‘rsatdi.",
+      "sayA": "проверка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[официальный]] — ma’nosi?",
+      "opts": [
+       "hamdardlik",
+       "hakam",
+       "maosh, oylik",
+       "rasmiy"
+      ],
+      "a": "rasmiy",
+      "why": "[[Официальный ответ пришёл через неделю.]] — Rasmiy javob bir haftadan keyin keldi.",
+      "say": "официальный"
+     },
+     {
+      "t": "mcq",
+      "q": "«bartaraf etish» ruschada qaysi?",
+      "opts": [
+       "устранение",
+       "открывать",
+       "черепаха",
+       "справа"
+      ],
+      "a": "устранение",
+      "why": "[[Устранение аварии займёт два дня.]] — Buzilishni bartaraf etish ikki kun oladi.",
+      "sayA": "устранение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мера]] — ma’nosi?",
+      "opts": [
+       "uzoq emas",
+       "qizil",
+       "chora; o‘lchov",
+       "navigator"
+      ],
+      "a": "chora; o‘lchov",
+      "why": "[[Город принял срочные меры.]] — Shahar shoshilinch choralar ko‘rdi.",
+      "say": "мера"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Последний номер\nГазета «Вечерний город» выходила ежедневно на протяжении шестидесяти лет. Но читателей становилось всё меньше, тираж падал, и однажды в редакцию пришло официальное письмо. «В связи с уменьшением числа подписчиков принято решение о закрытии издания», — говорилось в нём. Коллективу дали месяц.\nВ течение первой недели все молчали. Потом редактор Ольга собрала сотрудников. «По данным прошлогоднего опроса, — сказала она, — нас читают в основном пенсионеры. А что, если последний номер сделают их внуки?» Предложение показалось странным, но терять было нечего.\nВ рамках этого необычного проекта в редакцию пришли двадцать школьников. Им дали столы, диктофоны и полную свободу. Опытный обозреватель Дмитрий выступал в качестве помощника: носил чай и отвечал на вопросы. В ходе подготовки номера дети провели целое расследование. Они обратили внимание на заброшенный кинотеатр, нашли его бывшего директора, поговорили с очевидцами первых показов и взяли интервью у архитектора. Вывод был простой: здание можно спасти.\nПоследний номер вышел в субботу. К обеду в киосках не осталось ни одного экземпляра. В понедельник, как сообщили в пресс-службе города, были начаты переговоры о ремонте кинотеатра. А во вторник в редакцию позвонили: тысяча триста человек хотели оформить подписку.\nГазету не закрыли. Теперь по субботам её делают школьники, а на первой странице каждый раз печатают одну и ту же строчку: «Этот номер — не последний».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Gazetani nega yopmoqchi bo‘lishdi?",
+      "opts": [
+       "bino eskirgani sababli",
+       "obunachilar kamaygani sababli",
+       "muharrir ketgani sababli",
+       "qog‘oz tugagani sababli"
+      ],
+      "a": "obunachilar kamaygani sababli",
+      "why": "[[В связи с уменьшением числа подписчиков]]",
+      "sayA": "В связи с уменьшением числа подписчиков"
+     },
+     {
+      "t": "mcq",
+      "q": "Olga nimani taklif qildi?",
+      "opts": [
+       "narxni tushirish",
+       "oxirgi sonni nabiralar tayyorlasin",
+       "gazetani internetga o‘tkazish",
+       "kinoteatrni ta’mirlash"
+      ],
+      "a": "oxirgi sonni nabiralar tayyorlasin",
+      "why": "[[А что, если последний номер сделают их внуки?]]",
+      "sayA": "А что, если последний номер сделают их внуки?"
+     },
+     {
+      "t": "mcq",
+      "q": "Dmitriy loyihada kim edi?",
+      "opts": [
+       "kinoteatr direktori",
+       "muharrir",
+       "arxitektor",
+       "yordamchi"
+      ],
+      "a": "yordamchi",
+      "why": "[[выступал в качестве помощника]]",
+      "sayA": "выступал в качестве помощника"
+     },
+     {
+      "t": "mcq",
+      "q": "Seshanba kuni nima bo‘ldi?",
+      "opts": [
+       "kinoteatr ochildi",
+       "gazeta yopildi",
+       "1300 kishi obuna bo‘lmoqchi ekani aytildi",
+       "shahar xat yubordi"
+      ],
+      "a": "1300 kishi obuna bo‘lmoqchi ekani aytildi",
+      "why": "[[тысяча триста человек хотели оформить подписку]]",
+      "sayA": "тысяча триста человек хотели оформить подписку"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Kechki yangiliklar",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Добрый вечер! В эфире новости. Начнём с главного события этого дня.\nA: В связи с сильной непогодой в Ташкенте временно закрыт городской парк.\nB: По словам представителя парка, ветер повалил около тридцати старых деревьев.\nA: Для уборки территории принимаются срочные меры, работы завершатся в течение двух суток.\nB: В Самарканде в рамках недели театра прошло обсуждение новой пьесы для детей.\nA: В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки.\nB: Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле.\nA: И о погоде: согласно прогнозу, завтра ветер стихнет, днём будет до восемнадцати градусов.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! В эфире новости. Начнём с главного события этого дня.",
+       "В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки.",
+       "В Самарканде в рамках недели театра прошло обсуждение новой пьесы для детей.",
+       "Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле."
+      ],
+      "a": "Добрый вечер! В эфире новости. Начнём с главного события этого дня.",
+      "why": "[[Добрый вечер! В эфире новости. Начнём с главного события этого дня.]]",
+      "say": "Добрый вечер! В эфире новости. Начнём с главного события этого дня."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В связи с сильной непогодой в Ташкенте временно закрыт городской парк.",
+       "Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле.",
+       "В Самарканде в рамках недели театра прошло обсуждение новой пьесы для детей.",
+       "В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки."
+      ],
+      "a": "В связи с сильной непогодой в Ташкенте временно закрыт городской парк.",
+      "why": "[[В связи с сильной непогодой в Ташкенте временно закрыт городской парк.]]",
+      "say": "В связи с сильной непогодой в Ташкенте временно закрыт городской парк."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки.",
+       "По словам представителя парка, ветер повалил около тридцати старых деревьев.",
+       "В связи с сильной непогодой в Ташкенте временно закрыт городской парк.",
+       "В Самарканде в рамках недели театра прошло обсуждение новой пьесы для детей."
+      ],
+      "a": "По словам представителя парка, ветер повалил около тридцати старых деревьев.",
+      "why": "[[По словам представителя парка, ветер повалил около тридцати старых деревьев.]]",
+      "say": "По словам представителя парка, ветер повалил около тридцати старых деревьев."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Для уборки территории принимаются срочные меры, работы завершатся в течение двух суток.",
+       "Добрый вечер! В эфире новости. Начнём с главного события этого дня.",
+       "Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле.",
+       "В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки."
+      ],
+      "a": "Для уборки территории принимаются срочные меры, работы завершатся в течение двух суток.",
+      "why": "[[Для уборки территории принимаются срочные меры, работы завершатся в течение двух суток.]]",
+      "say": "Для уборки территории принимаются срочные меры, работы завершатся в течение двух суток."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! В эфире новости. Начнём с главного события этого дня.",
+       "Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле.",
+       "В Самарканде в рамках недели театра прошло обсуждение новой пьесы для детей.",
+       "В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки."
+      ],
+      "a": "В Самарканде в рамках недели театра прошло обсуждение новой пьесы для детей.",
+      "why": "[[В Самарканде в рамках недели театра прошло обсуждение новой пьесы для детей.]]",
+      "say": "В Самарканде в рамках недели театра прошло обсуждение новой пьесы для детей."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки.",
+       "И о погоде: согласно прогнозу, завтра ветер стихнет, днём будет до восемнадцати градусов.",
+       "В Самарканде в рамках недели театра прошло обсуждение новой пьесы для детей.",
+       "Добрый вечер! В эфире новости. Начнём с главного события этого дня."
+      ],
+      "a": "В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки.",
+      "why": "[[В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки.]]",
+      "say": "В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! В эфире новости. Начнём с главного события этого дня.",
+       "Для уборки территории принимаются срочные меры, работы завершатся в течение двух суток.",
+       "В связи с сильной непогодой в Ташкенте временно закрыт городской парк.",
+       "Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле."
+      ],
+      "a": "Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле.",
+      "why": "[[Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле.]]",
+      "say": "Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Как сообщили в пресс-службе театра, первая поездка состоится уже в апреле.",
+       "По словам представителя парка, ветер повалил около тридцати старых деревьев.",
+       "И о погоде: согласно прогнозу, завтра ветер стихнет, днём будет до восемнадцати градусов.",
+       "Добрый вечер! В эфире новости. Начнём с главного события этого дня."
+      ],
+      "a": "И о погоде: согласно прогнозу, завтра ветер стихнет, днём будет до восемнадцати градусов.",
+      "why": "[[И о погоде: согласно прогнозу, завтра ветер стихнет, днём будет до восемнадцати градусов.]]",
+      "say": "И о погоде: согласно прогнозу, завтра ветер стихнет, днём будет до восемнадцати градусов."
+     },
+     {
+      "t": "mcq",
+      "q": "Parkda nima bo‘ldi?",
+      "opts": [
+       "konsert bekor qilindi",
+       "shamol o‘ttizga yaqin daraxtni qulatdi",
+       "yong‘in chiqdi",
+       "yangi daraxt ekildi"
+      ],
+      "a": "shamol o‘ttizga yaqin daraxtni qulatdi",
+      "why": "[[ветер повалил около тридцати старых деревьев]]",
+      "say": "В связи с сильной непогодой в Ташкенте временно закрыт городской парк. По словам представителя парка, ветер повалил около тридцати старых деревьев."
+     },
+     {
+      "t": "mcq",
+      "q": "Ishlar qancha vaqtda tugaydi?",
+      "opts": [
+       "aprelgacha",
+       "bir hafta ichida",
+       "ikki sutka ichida",
+       "ikki soatda"
+      ],
+      "a": "ikki sutka ichida",
+      "why": "[[работы завершатся в течение двух суток]]",
+      "say": "Для уборки территории принимаются срочные меры, работы завершатся в течение двух суток."
+     },
+     {
+      "t": "mcq",
+      "q": "Tomoshabinlar nimani so‘radi?",
+      "opts": [
+       "pyesani o‘zgartirishni",
+       "chiptani arzon qilishni",
+       "kichik qishloqlarga tez-tez kelishni",
+       "yangi bino qurishni"
+      ],
+      "a": "kichik qishloqlarga tez-tez kelishni",
+      "why": "[[чаще приезжать в маленькие посёлки]]",
+      "say": "В ходе встречи зрители попросили артистов чаще приезжать в маленькие посёлки."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Haftaning uchta yangiligidan iborat qisqa xabarnoma yozing. в связи с, в течение, в ходе, в рамках, manba (по данным, по словам) va rasmiy kesim ishlating (kamida 90 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 90,
+    "min_words": 90,
+    "model": "Главные новости недели. В связи с ремонтом моста движение по улице Садовой временно закрыто. По данным городской службы, работы завершатся в течение десяти дней. Автобусы идут в объезд, водителей просят обратить внимание на новые знаки. В четверг в рамках программы «Чистый город» школьники приняли участие в посадке деревьев. В ходе мероприятия было посажено сто двадцать молодых клёнов. По словам учителей, дети сами будут ухаживать за ними на протяжении всего года. И наконец, хорошая новость для любителей чтения: открытие новой библиотеки состоится в субботу. Как сообщили в пресс-службе, местные издательства оказали ей большую поддержку и подарили пять тысяч книг.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

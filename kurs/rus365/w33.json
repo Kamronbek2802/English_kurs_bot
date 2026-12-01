@@ -1,0 +1,4936 @@
+[
+ {
+  "day": 225,
+  "title": "Люди, живущие рядом",
+  "focus": "Hozirgi zamon faol sifatdoshi (-ущий / -ющий) bilan odamlarni tasvirlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Люди, живущие рядом",
+    "min": 12,
+    "explain": "**Sifatdosh (причастие)** — fe’ldan yasalgan sifat. U «qanday?» degan savolga javob beradi va «который» o‘rnini bosadi. O‘zbekcha «-yotgan, -adigan»:\n[[студент, который читает книгу]] — kitob o‘qiyotgan talaba\n[[студент, читающий книгу]] — xuddi shu ma’no, faqat qisqaroq\n\n**Yasalishi (I tuslanish):** «они» shaklidan **-т** ni olib, **-щий** qo‘shing:\n[[они читают]] → [[читающий]]\n[[они работают]] → [[работающий]]\n[[они живут]] → [[живущий]]\n[[они пишут]] → [[пишущий]]\n[[они идут]] → [[идущий]]\n\n**Rod va son** — sifat kabi:\n**-ий** (он): [[читающий мальчик]] — o‘qiyotgan bola\n**-ая** (она): [[читающая девочка]] — o‘qiyotgan qiz\n**-ее** (оно): [[растущее дерево]] — o‘sayotgan daraxt\n**-ие** (они): [[читающие дети]] — o‘qiyotgan bolalar\n\n**Muhim:** bu shakl faqat nesovershenniy fe’ldan yasaladi («прочитать» dan bo‘lmaydi). Otdan keyin kelsa, atrofiga vergul qo‘yiladi:\n[[Люди, живущие в нашем доме, знают друг друга.]] — Uyimizda yashaydigan odamlar bir-birini taniydi.\n[[Девушка, работающая в музее, хорошо говорит по-английски.]] — Muzeyda ishlaydigan qiz inglizcha yaxshi gapiradi.\n\n⚠️ Diqqat: [[гражданин]] — fuqaro; ko‘pligi qoidasiz: [[граждане]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мальчик, чита___ газету, — мой брат.]] (o‘qiyotgan)",
+      "opts": [
+       "ющие",
+       "ющий",
+       "ющее",
+       "ющая"
+      ],
+      "a": "ющий",
+      "why": "[[мальчик]] — он, shuning uchun -ющий: [[читающий]].",
+      "sayA": "Мальчик, читающий газету, — мой брат."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Женщина, жив___ на третьем этаже, — врач.]]",
+      "opts": [
+       "ющая",
+       "ущая",
+       "ущий",
+       "ущие"
+      ],
+      "a": "ущая",
+      "why": "[[они живут]] → [[живущая]], rod — она.",
+      "sayA": "Женщина, живущая на третьем этаже, — врач."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ishlayotgan odamlar»:",
+      "opts": [
+       "работавшие человек",
+       "работают люди",
+       "работающий люди",
+       "работающие люди"
+      ],
+      "a": "работающие люди",
+      "why": "Ko‘plik — -ие: [[работающие люди]].",
+      "sayA": "работающие люди"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дети, игра___ во дворе, громко смеются.]]",
+      "opts": [
+       "ющие",
+       "ющий",
+       "ющее",
+       "ущие"
+      ],
+      "a": "ющие",
+      "why": "[[они играют]] → [[играющие]].",
+      "sayA": "Дети, играющие во дворе, громко смеются."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я не знаю, как зовут этого пишущего человека.]] — «пишущего» (пишущий) nima?",
+      "opts": [
+       "yozilgan",
+       "yozgan",
+       "yozayotgan",
+       "yozmoqchi"
+      ],
+      "a": "yozayotgan",
+      "why": "[[они пишут]] → [[пишущий]].",
+      "say": "Я не знаю, как зовут этого пишущего человека."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi fe’ldan hozirgi zamon faol sifatdoshi yasalmaydi?",
+      "opts": [
+       "работать",
+       "прочитать",
+       "читать",
+       "писать"
+      ],
+      "a": "прочитать",
+      "why": "[[прочитать]] — sovershenniy, uning hozirgi zamoni yo‘q.",
+      "sayA": "прочитать"
+     },
+     {
+      "t": "gap",
+      "q": "«Bog‘da o‘sayotgan daraxt» (расти): дерево, ___ в саду",
+      "a": "растущее",
+      "why": "[[они растут]] → [[растущее]], rod — оно.",
+      "sayA": "они растут"
+     },
+     {
+      "t": "gap",
+      "q": "«Universitetga ketayotgan qiz» (идти): девушка, ___ в университет",
+      "a": "идущая",
+      "why": "[[они идут]] → [[идущая]].",
+      "sayA": "они идут"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "общество",
+      "pos": "",
+      "uz": "jamiyat",
+      "ex": "Каждый человек нужен обществу. — Har bir inson jamiyatga kerak",
+      "pic": "👥"
+     },
+     {
+      "w": "гражданин",
+      "pos": "",
+      "uz": "fuqaro",
+      "ex": "Гражданин должен знать законы. — Fuqaro qonunlarni bilishi kerak",
+      "pic": "🪪"
+     },
+     {
+      "w": "население",
+      "pos": "",
+      "uz": "aholi",
+      "ex": "Население города быстро растёт. — Shahar aholisi tez o‘smoqda",
+      "pic": "🏙️"
+     },
+     {
+      "w": "сообщество",
+      "pos": "",
+      "uz": "jamoa, hamjamiyat",
+      "ex": "Наш двор — маленькое сообщество. — Hovlimiz — kichik bir jamoa",
+      "pic": "🏘️"
+     },
+     {
+      "w": "равенство",
+      "pos": "",
+      "uz": "tenglik",
+      "ex": "Равенство важно для общества. — Tenglik jamiyat uchun muhim",
+      "pic": "⚖️"
+     },
+     {
+      "w": "свобода",
+      "pos": "",
+      "uz": "erkinlik",
+      "ex": "Свобода требует ответственности. — Erkinlik mas’uliyat talab qiladi",
+      "pic": "🕊️"
+     },
+     {
+      "w": "обычай",
+      "pos": "",
+      "uz": "odat, udum",
+      "ex": "В каждой стране свои обычаи. — Har mamlakatning o‘z udumlari bor",
+      "pic": "🎎"
+     },
+     {
+      "w": "поведение",
+      "pos": "",
+      "uz": "xulq, o‘zini tutish",
+      "ex": "Его поведение всем понравилось. — Uning xulqi hammaga yoqdi",
+      "pic": "🙂"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[равенство]] — ma’nosi?",
+      "opts": [
+       "kiyib yurmoq",
+       "tenglik",
+       "reys",
+       "qarag‘ay"
+      ],
+      "a": "tenglik",
+      "why": "[[Равенство важно для общества.]] — Tenglik jamiyat uchun muhim.",
+      "say": "равенство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сообщество]] — ma’nosi?",
+      "opts": [
+       "atom",
+       "sinfdosh qiz",
+       "ta’lim, ma’lumot",
+       "jamoa, hamjamiyat"
+      ],
+      "a": "jamoa, hamjamiyat",
+      "why": "[[Наш двор — маленькое сообщество.]] — Hovlimiz — kichik bir jamoa.",
+      "say": "сообщество"
+     },
+     {
+      "t": "mcq",
+      "q": "«xulq, o‘zini tutish» ruschada qaysi?",
+      "opts": [
+       "потом",
+       "слева",
+       "поведение",
+       "веник"
+      ],
+      "a": "поведение",
+      "why": "[[Его поведение всем понравилось.]] — Uning xulqi hammaga yoqdi.",
+      "sayA": "поведение"
+     },
+     {
+      "t": "mcq",
+      "q": "«tenglik» ruschada qaysi?",
+      "opts": [
+       "равенство",
+       "четыреста",
+       "букет",
+       "грамм"
+      ],
+      "a": "равенство",
+      "why": "[[Равенство важно для общества.]] — Tenglik jamiyat uchun muhim.",
+      "sayA": "равенство"
+     },
+     {
+      "t": "mcq",
+      "q": "«fuqaro» ruschada qaysi?",
+      "opts": [
+       "гражданин",
+       "юг",
+       "падать",
+       "плотник"
+      ],
+      "a": "гражданин",
+      "why": "[[Гражданин должен знать законы.]] — Fuqaro qonunlarni bilishi kerak.",
+      "sayA": "гражданин"
+     },
+     {
+      "t": "mcq",
+      "q": "«odat, udum» ruschada qaysi?",
+      "opts": [
+       "обычай",
+       "заказ",
+       "внучка",
+       "сделка"
+      ],
+      "a": "обычай",
+      "why": "[[В каждой стране свои обычаи.]] — Har mamlakatning o‘z udumlari bor.",
+      "sayA": "обычай"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обычай]] — ma’nosi?",
+      "opts": [
+       "odat, udum",
+       "nishonlamoq",
+       "yuk, bagaj",
+       "do‘stlik"
+      ],
+      "a": "odat, udum",
+      "why": "[[В каждой стране свои обычаи.]] — Har mamlakatning o‘z udumlari bor.",
+      "say": "обычай"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свобода]] — ma’nosi?",
+      "opts": [
+       "erkinlik",
+       "yozuvli lavha",
+       "hujumchi",
+       "sinov (zachyot)"
+      ],
+      "a": "erkinlik",
+      "why": "[[Свобода требует ответственности.]] — Erkinlik mas’uliyat talab qiladi.",
+      "say": "свобода"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "koptok o‘ynatmoq, jonglyorlik qilmoq",
+       "bojxona",
+       "tutun",
+       "jamiyat"
+      ],
+      "a": "jamiyat",
+      "why": "[[общество]] — jamiyat.",
+      "say": "общество"
+     },
+     {
+      "t": "mcq",
+      "q": "[[население]] — ma’nosi?",
+      "opts": [
+       "saroy",
+       "aholi",
+       "daraxt, yog‘och",
+       "o‘chirmoq"
+      ],
+      "a": "aholi",
+      "why": "[[Население города быстро растёт.]] — Shahar aholisi tez o‘smoqda.",
+      "say": "население"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mato",
+       "jamoa, hamjamiyat",
+       "laboratoriya",
+       "ishdan bo‘shash"
+      ],
+      "a": "jamoa, hamjamiyat",
+      "why": "[[сообщество]] — jamoa, hamjamiyat.",
+      "say": "сообщество"
+     },
+     {
+      "t": "mcq",
+      "q": "[[гражданин]] — ma’nosi?",
+      "opts": [
+       "fuqaro",
+       "akvarel (bo‘yoq)",
+       "changyutgich",
+       "jadval, ish tartibi"
+      ],
+      "a": "fuqaro",
+      "why": "[[Гражданин должен знать законы.]] — Fuqaro qonunlarni bilishi kerak.",
+      "say": "гражданин"
+     },
+     {
+      "t": "mcq",
+      "q": "«jamoa, hamjamiyat» ruschada qaysi?",
+      "opts": [
+       "заголовок",
+       "получатель",
+       "поездка",
+       "сообщество"
+      ],
+      "a": "сообщество",
+      "why": "[[Наш двор — маленькое сообщество.]] — Hovlimiz — kichik bir jamoa.",
+      "sayA": "сообщество"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dugona, o‘rtoq qiz",
+       "berk ko‘cha",
+       "erkinlik",
+       "xola, amma"
+      ],
+      "a": "erkinlik",
+      "why": "[[свобода]] — erkinlik.",
+      "say": "свобода"
+     },
+     {
+      "t": "mcq",
+      "q": "«jamiyat» ruschada qaysi?",
+      "opts": [
+       "предупреждать",
+       "грузовик",
+       "мастерская",
+       "общество"
+      ],
+      "a": "общество",
+      "why": "[[Каждый человек нужен обществу.]] — Har bir inson jamiyatga kerak.",
+      "sayA": "общество"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поведение]] — ma’nosi?",
+      "opts": [
+       "shashlik, kabob",
+       "kuzatib qo‘ymoq",
+       "sanchqi",
+       "xulq, o‘zini tutish"
+      ],
+      "a": "xulq, o‘zini tutish",
+      "why": "[[Его поведение всем понравилось.]] — Uning xulqi hammaga yoqdi.",
+      "say": "поведение"
+     },
+     {
+      "t": "mcq",
+      "q": "«aholi» ruschada qaysi?",
+      "opts": [
+       "простуда",
+       "компьютер",
+       "суббота",
+       "население"
+      ],
+      "a": "население",
+      "why": "[[Население города быстро растёт.]] — Shahar aholisi tez o‘smoqda.",
+      "sayA": "население"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qo‘riqchi",
+       "tablo",
+       "sinov (zachyot)",
+       "tenglik"
+      ],
+      "a": "tenglik",
+      "why": "[[равенство]] — tenglik.",
+      "say": "равенство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[общество]] — ma’nosi?",
+      "opts": [
+       "jamiyat",
+       "qon bosimi",
+       "tagini chizmoq, ta’kidlamoq",
+       "taroq"
+      ],
+      "a": "jamiyat",
+      "why": "[[Каждый человек нужен обществу.]] — Har bir inson jamiyatga kerak.",
+      "say": "общество"
+     },
+     {
+      "t": "mcq",
+      "q": "«erkinlik» ruschada qaysi?",
+      "opts": [
+       "палата",
+       "зритель",
+       "свобода",
+       "хитрый"
+      ],
+      "a": "свобода",
+      "why": "[[Свобода требует ответственности.]] — Erkinlik mas’uliyat talab qiladi.",
+      "sayA": "свобода"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Мадина переехала в Ташкент два года назад и живёт в большом доме на тихой улице.\nСначала она никого не знала, но люди, живущие рядом, быстро стали её друзьями.\nНа первом этаже живёт Дмитрий, работающий в городской библиотеке. Он помогает соседям найти нужную книгу.\nНа втором этаже живёт семья Алишера. Его дети, играющие каждый вечер во дворе, знают всех жителей по имени.\nЭтажом выше живёт Ольга Петровна, женщина, пишущая рассказы для детей. Своих первых читателей она находит прямо во дворе.\nНедавно Мадина прочитала в газете статью об обществе больших городов.\nАвтор считал, что в городе люди не замечают друг друга.\nМадина не согласилась с автором и написала ему письмо.\n«Если бы вы пришли в наш двор, вы бы увидели другую картину, — написала она. — Соседи, знающие друг друга, — это маленькое общество. У нас есть свои обычаи: по субботам мы вместе пьём чай и обсуждаем новости».\nЧерез неделю пришёл ответ: автор попросил пригласить его на чай.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Dmitriy qayerda ishlaydi?",
+      "opts": [
+       "maktabda",
+       "gazetada",
+       "muzeyda",
+       "kutubxonada"
+      ],
+      "a": "kutubxonada",
+      "why": "[[Дмитрий, работающий в городской библиотеке]]",
+      "sayA": "Дмитрий, работающий в городской библиотеке"
+     },
+     {
+      "t": "mcq",
+      "q": "Olga Petrovna nima qiladi?",
+      "opts": [
+       "bolalarga dars beradi",
+       "bolalar uchun hikoya yozadi",
+       "gazetaga maqola yozadi",
+       "kitob sotadi"
+      ],
+      "a": "bolalar uchun hikoya yozadi",
+      "why": "[[женщина, пишущая рассказы для детей]]",
+      "sayA": "женщина, пишущая рассказы для детей"
+     },
+     {
+      "t": "mcq",
+      "q": "Maqola muallifi nima deb o‘ylardi?",
+      "opts": [
+       "shaharda odamlar bir-birini payqamaydi",
+       "shaharda qo‘shnilar do‘st bo‘ladi",
+       "shahar juda shovqinli",
+       "shaharda yashash qimmat"
+      ],
+      "a": "shaharda odamlar bir-birini payqamaydi",
+      "why": "[[Автор считал, что в городе люди не замечают друг друга.]]",
+      "sayA": "Автор считал, что в городе люди не замечают друг друга."
+     },
+     {
+      "t": "mcq",
+      "q": "Muallif xatga qanday javob berdi?",
+      "opts": [
+       "yangi maqola yubordi",
+       "javob bermadi",
+       "Madinani gazetaga ishga chaqirdi",
+       "choyga taklif qilishlarini so‘radi"
+      ],
+      "a": "choyga taklif qilishlarini so‘radi",
+      "why": "[[автор попросил пригласить его на чай]]",
+      "sayA": "автор попросил пригласить его на чай"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Новая соседка",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Анна, кто эта девушка, идущая к нашему подъезду?\nB: Это Лола, наша новая соседка. Она живёт на пятом этаже.\nA: А чем она занимается?\nB: Она работает в центре, помогающем пожилым людям.\nA: Какая хорошая работа! А мужчина, несущий чемоданы?\nB: Это её брат Тимур. Он приехал только на неделю.\nA: Давай пригласим их сегодня на чай.\nB: Отлично, у нас ведь такой обычай!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Какая хорошая работа! А мужчина, несущий чемоданы?",
+       "Это Лола, наша новая соседка. Она живёт на пятом этаже.",
+       "Анна, кто эта девушка, идущая к нашему подъезду?",
+       "Она работает в центре, помогающем пожилым людям."
+      ],
+      "a": "Анна, кто эта девушка, идущая к нашему подъезду?",
+      "why": "[[Анна, кто эта девушка, идущая к нашему подъезду?]]",
+      "say": "Анна, кто эта девушка, идущая к нашему подъезду?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Отлично, у нас ведь такой обычай!",
+       "Она работает в центре, помогающем пожилым людям.",
+       "А чем она занимается?",
+       "Это Лола, наша новая соседка. Она живёт на пятом этаже."
+      ],
+      "a": "Это Лола, наша новая соседка. Она живёт на пятом этаже.",
+      "why": "[[Это Лола, наша новая соседка. Она живёт на пятом этаже.]]",
+      "say": "Это Лола, наша новая соседка. Она живёт на пятом этаже."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А чем она занимается?",
+       "Это Лола, наша новая соседка. Она живёт на пятом этаже.",
+       "Она работает в центре, помогающем пожилым людям.",
+       "Отлично, у нас ведь такой обычай!"
+      ],
+      "a": "А чем она занимается?",
+      "why": "[[А чем она занимается?]]",
+      "say": "А чем она занимается?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это её брат Тимур. Он приехал только на неделю.",
+       "Это Лола, наша новая соседка. Она живёт на пятом этаже.",
+       "Отлично, у нас ведь такой обычай!",
+       "Она работает в центре, помогающем пожилым людям."
+      ],
+      "a": "Она работает в центре, помогающем пожилым людям.",
+      "why": "[[Она работает в центре, помогающем пожилым людям.]]",
+      "say": "Она работает в центре, помогающем пожилым людям."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Она работает в центре, помогающем пожилым людям.",
+       "Давай пригласим их сегодня на чай.",
+       "Какая хорошая работа! А мужчина, несущий чемоданы?",
+       "Это Лола, наша новая соседка. Она живёт на пятом этаже."
+      ],
+      "a": "Какая хорошая работа! А мужчина, несущий чемоданы?",
+      "why": "[[Какая хорошая работа! А мужчина, несущий чемоданы?]]",
+      "say": "Какая хорошая работа! А мужчина, несущий чемоданы?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Отлично, у нас ведь такой обычай!",
+       "Анна, кто эта девушка, идущая к нашему подъезду?",
+       "А чем она занимается?",
+       "Это её брат Тимур. Он приехал только на неделю."
+      ],
+      "a": "Это её брат Тимур. Он приехал только на неделю.",
+      "why": "[[Это её брат Тимур. Он приехал только на неделю.]]",
+      "say": "Это её брат Тимур. Он приехал только на неделю."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Она работает в центре, помогающем пожилым людям.",
+       "Давай пригласим их сегодня на чай.",
+       "Это её брат Тимур. Он приехал только на неделю.",
+       "Это Лола, наша новая соседка. Она живёт на пятом этаже."
+      ],
+      "a": "Давай пригласим их сегодня на чай.",
+      "why": "[[Давай пригласим их сегодня на чай.]]",
+      "say": "Давай пригласим их сегодня на чай."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Какая хорошая работа! А мужчина, несущий чемоданы?",
+       "Отлично, у нас ведь такой обычай!",
+       "Это Лола, наша новая соседка. Она живёт на пятом этаже.",
+       "Давай пригласим их сегодня на чай."
+      ],
+      "a": "Отлично, у нас ведь такой обычай!",
+      "why": "[[Отлично, у нас ведь такой обычай!]]",
+      "say": "Отлично, у нас ведь такой обычай!"
+     },
+     {
+      "t": "mcq",
+      "q": "Lola qayerda ishlaydi?",
+      "opts": [
+       "maktabda",
+       "bolalar bog‘chasida",
+       "keksalarga yordam beradigan markazda",
+       "kasalxonada"
+      ],
+      "a": "keksalarga yordam beradigan markazda",
+      "why": "[[Она работает в центре, помогающем пожилым людям.]]",
+      "say": "Она работает в центре, помогающем пожилым людям."
+     },
+     {
+      "t": "mcq",
+      "q": "Chamadon ko‘tarib kelayotgan odam kim?",
+      "opts": [
+       "yangi qo‘shni",
+       "Lolaning akasi",
+       "Lolaning eri",
+       "taksi haydovchisi"
+      ],
+      "a": "Lolaning akasi",
+      "why": "[[Это её брат Тимур.]]",
+      "say": "Какая хорошая работа! А мужчина, несущий чемоданы? Это её брат Тимур. Он приехал только на неделю."
+     },
+     {
+      "t": "mcq",
+      "q": "Timur qancha muddatga keldi?",
+      "opts": [
+       "bir kunga",
+       "bir haftaga",
+       "bir oyga",
+       "butunlay"
+      ],
+      "a": "bir haftaga",
+      "why": "[[Он приехал только на неделю.]]",
+      "say": "Это её брат Тимур. Он приехал только на неделю."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Siz bilan bir uyda yoki mahallada yashaydigan odamlar haqida yozing. -ущий / -ющий sifatdoshlaridan foydalaning (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Наша улица небольшая, но интересная. Мужчина, живущий напротив, работает в школе и любит цветы. Его жена, пишущая стихи, часто читает их соседям. Дети, играющие во дворе, помогают пожилым людям носить сумки. Моя бабушка, хорошо знающая старые обычаи, учит девочек готовить плов. По воскресеньям соседи вместе убирают улицу, а потом пьют чай. Я думаю, что люди, помогающие друг другу, живут лучше.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 226,
+  "title": "Люди, любящие помогать",
+  "focus": "II tuslanish sifatdoshlarini (-ащий / -ящий) va -ся li shakllarni ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Люди, любящие помогать",
+    "min": 12,
+    "explain": "**II tuslanish** fe’llaridan sifatdosh **-ащий / -ящий** bilan yasaladi. Usul o‘sha: «они» shakli − т + щий:\n[[они говорят]] → [[говорящий]] — gapirayotgan\n[[они любят]] → [[любящий]] — sevadigan\n[[они стоят]] → [[стоящий]] — turgan\n[[они учат]] → [[учащий]] — o‘rgatayotgan\n[[они лежат]] → [[лежащий]] — yotgan\n[[они держат]] → [[держащий]] — ushlab turgan\n\n**Solishtiring:**\nI tuslanish — **у / ю**: [[пишущий]], [[знающий]]\nII tuslanish — **а / я**: [[слышащий]], [[видящий]]\n\n**-ся li fe’llar:** sifatdoshda har doim **-ся** (unlidan keyin ham **-сь** bo‘lmaydi!):\n[[занимающийся]], [[занимающаяся]], [[занимающееся]], [[занимающиеся]]\n[[Девочка, занимающаяся музыкой, живёт рядом.]] — Musiqa bilan shug‘ullanadigan qiz yonimizda yashaydi.\n[[Люди, нуждающиеся в помощи, часто молчат.]] — Yordamga muhtoj odamlar ko‘pincha jim turadi.\n\n**Boshqa misollar:**\n[[Мужчина, стоящий у двери, — наш доброволец.]] — Eshik oldida turgan kishi — bizning ko‘ngillimiz.\n[[Книга, лежащая на столе, очень старая.]] — Stolda yotgan kitob juda eski.\n[[Мы ищем человека, говорящего по-китайски.]] — Xitoycha gapiradigan odam izlayapmiz.\n\nEsda tuting: [[нуждаться в чём?]] — **в** + predlojniy; [[помогать кому?]] — datelniy; [[поддерживать кого?]] — vinitelniy.\n\n⚠️ Aldamchi: [[стоящий]] — turgan; lekin [[стоящая вещь]] so‘zlashuvda «arziydigan narsa» ma’nosini ham beradi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Женщина, сто___ у окна, — моя учительница.]]",
+      "opts": [
+       "ющая",
+       "ящий",
+       "ащая",
+       "ящая"
+      ],
+      "a": "ящая",
+      "why": "[[они стоят]] → [[стоящая]].",
+      "sayA": "Женщина, стоящая у окна, — моя учительница."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дети, люб___ животных, пришли в приют.]]",
+      "opts": [
+       "ящие",
+       "ащие",
+       "ющие",
+       "ящий"
+      ],
+      "a": "ящие",
+      "why": "[[они любят]] → [[любящие]].",
+      "sayA": "Дети, любящие животных, пришли в приют."
+     },
+     {
+      "t": "mcq",
+      "q": "«Sport bilan shug‘ullanadigan qiz»:",
+      "opts": [
+       "девушка, занимающийся спортом",
+       "девушка, занимающаясь спортом",
+       "девушка, занимающаяся спортом",
+       "девушка, занимающая спортом"
+      ],
+      "a": "девушка, занимающаяся спортом",
+      "why": "Sifatdoshda doim -ся: [[занимающаяся]].",
+      "sayA": "занимающаяся"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Книга, леж___ на столе, не моя.]]",
+      "opts": [
+       "ящая",
+       "ущая",
+       "ащая",
+       "ющая"
+      ],
+      "a": "ащая",
+      "why": "[[они лежат]] → [[лежащая]].",
+      "sayA": "Книга, лежащая на столе, не моя."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы помогаем людям, нуждающимся в поддержке.]] — kimlarga?",
+      "opts": [
+       "yordam so‘ramaydiganlarga",
+       "qo‘llab-quvvatlayotganlarga",
+       "qo‘llab-quvvatlashga muhtojlarga",
+       "yordam berganlarga"
+      ],
+      "a": "qo‘llab-quvvatlashga muhtojlarga",
+      "why": "[[нуждаться]] — muhtoj bo‘lmoq.",
+      "say": "Мы помогаем людям, нуждающимся в поддержке."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi sifatdosh I tuslanishdan yasalgan?",
+      "opts": [
+       "думающий",
+       "смотрящий",
+       "держащий",
+       "слышащий"
+      ],
+      "a": "думающий",
+      "why": "[[они думают]] → [[думающий]]; qolganlari II tuslanish.",
+      "sayA": "они думают"
+     },
+     {
+      "t": "gap",
+      "q": "«Ruscha gapiradigan talaba» (говорить): студент, ___ по-русски",
+      "a": "говорящий",
+      "why": "[[они говорят]] → [[говорящий]].",
+      "sayA": "они говорят"
+     },
+     {
+      "t": "gap",
+      "q": "«Universitetda o‘qiydigan yigitlar» (учиться): парни, ___ в университете",
+      "a": "учащиеся",
+      "why": "[[они учатся]] → [[учащиеся]].",
+      "sayA": "они учатся"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "доброволец",
+      "pos": "",
+      "uz": "ko‘ngilli",
+      "ex": "Добровольцы приехали рано утром. — Ko‘ngillilar erta tongda keldi",
+      "pic": "🙋"
+     },
+     {
+      "w": "благотворительность",
+      "pos": "",
+      "uz": "xayriya",
+      "ex": "Он занимается благотворительностью. — U xayriya bilan shug‘ullanadi",
+      "pic": "🤲"
+     },
+     {
+      "w": "пожертвование",
+      "pos": "",
+      "uz": "ehson, xayriya puli",
+      "ex": "Школа получила большое пожертвование. — Maktab katta xayriya puli oldi",
+      "pic": "💝"
+     },
+     {
+      "w": "взаимопомощь",
+      "pos": "",
+      "uz": "o‘zaro yordam",
+      "ex": "Взаимопомощь делает нас сильнее. — O‘zaro yordam bizni kuchliroq qiladi",
+      "pic": "🤝"
+     },
+     {
+      "w": "нуждаться",
+      "pos": "",
+      "uz": "muhtoj bo‘lmoq",
+      "ex": "Старый дом нуждается в ремонте. — Eski uy ta’mirga muhtoj",
+      "pic": "🆘"
+     },
+     {
+      "w": "поддерживать",
+      "pos": "",
+      "uz": "qo‘llab-quvvatlamoq",
+      "ex": "Друзья всегда поддерживают меня. — Do‘stlarim meni doim qo‘llab-quvvatlaydi",
+      "pic": "💪"
+     },
+     {
+      "w": "сирота",
+      "pos": "",
+      "uz": "yetim",
+      "ex": "Сироты живут в новой семье. — Yetimlar yangi oilada yashayapti",
+      "pic": "🧒"
+     },
+     {
+      "w": "забота",
+      "pos": "",
+      "uz": "g‘amxo‘rlik",
+      "ex": "Детям нужна забота взрослых. — Bolalarga kattalar g‘amxo‘rligi kerak",
+      "pic": "🫶"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[забота]] — ma’nosi?",
+      "opts": [
+       "sabzavotlar",
+       "g‘amxo‘rlik",
+       "tilamoq",
+       "qahva"
+      ],
+      "a": "g‘amxo‘rlik",
+      "why": "[[Детям нужна забота взрослых.]] — Bolalarga kattalar g‘amxo‘rligi kerak.",
+      "say": "забота"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘llab-quvvatlamoq» ruschada qaysi?",
+      "opts": [
+       "выходной",
+       "крыша",
+       "поддерживать",
+       "инвестор"
+      ],
+      "a": "поддерживать",
+      "why": "[[Друзья всегда поддерживают меня.]] — Do‘stlarim meni doim qo‘llab-quvvatlaydi.",
+      "sayA": "поддерживать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bank",
+       "odamlar",
+       "yetim",
+       "qaramoq, tomosha qilmoq"
+      ],
+      "a": "yetim",
+      "why": "[[сирота]] — yetim.",
+      "say": "сирота"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘zaro yordam» ruschada qaysi?",
+      "opts": [
+       "взаимопомощь",
+       "отправитель",
+       "рынок",
+       "колонна"
+      ],
+      "a": "взаимопомощь",
+      "why": "[[Взаимопомощь делает нас сильнее.]] — O‘zaro yordam bizni kuchliroq qiladi.",
+      "sayA": "взаимопомощь"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘ngilli» ruschada qaysi?",
+      "opts": [
+       "слон",
+       "сидеть",
+       "толкать",
+       "доброволец"
+      ],
+      "a": "доброволец",
+      "why": "[[Добровольцы приехали рано утром.]] — Ko‘ngillilar erta tongda keldi.",
+      "sayA": "доброволец"
+     },
+     {
+      "t": "mcq",
+      "q": "«xayriya» ruschada qaysi?",
+      "opts": [
+       "благотворительность",
+       "проблема",
+       "громко",
+       "редакция"
+      ],
+      "a": "благотворительность",
+      "why": "[[Он занимается благотворительностью.]] — U xayriya bilan shug‘ullanadi.",
+      "sayA": "благотворительность"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "universitet",
+       "efir",
+       "o‘zaro yordam",
+       "xushmuomala, odobli"
+      ],
+      "a": "o‘zaro yordam",
+      "why": "[[взаимопомощь]] — o‘zaro yordam.",
+      "say": "взаимопомощь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[благотворительность]] — ma’nosi?",
+      "opts": [
+       "xayriya",
+       "kuygan joy, kuyish",
+       "yarim tun",
+       "xotira"
+      ],
+      "a": "xayriya",
+      "why": "[[Он занимается благотворительностью.]] — U xayriya bilan shug‘ullanadi.",
+      "say": "благотворительность"
+     },
+     {
+      "t": "mcq",
+      "q": "«muhtoj bo‘lmoq» ruschada qaysi?",
+      "opts": [
+       "шутить",
+       "нуждаться",
+       "вечер",
+       "время"
+      ],
+      "a": "нуждаться",
+      "why": "[[Старый дом нуждается в ремонте.]] — Eski uy ta’mirga muhtoj.",
+      "sayA": "нуждаться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[доброволец]] — ma’nosi?",
+      "opts": [
+       "ko‘ngilli",
+       "fakultet",
+       "omborxona (uyda)",
+       "sevmoq, yaxshi ko‘rmoq"
+      ],
+      "a": "ko‘ngilli",
+      "why": "[[Добровольцы приехали рано утром.]] — Ko‘ngillilar erta tongda keldi.",
+      "say": "доброволец"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сирота]] — ma’nosi?",
+      "opts": [
+       "davr",
+       "ko‘prik",
+       "yetim",
+       "sharf"
+      ],
+      "a": "yetim",
+      "why": "[[Сироты живут в новой семье.]] — Yetimlar yangi oilada yashayapti.",
+      "say": "сирота"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qiziqish, xobbi",
+       "muhtoj bo‘lmoq",
+       "mashina, avtomobil",
+       "stol"
+      ],
+      "a": "muhtoj bo‘lmoq",
+      "why": "[[нуждаться]] — muhtoj bo‘lmoq.",
+      "say": "нуждаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«g‘amxo‘rlik» ruschada qaysi?",
+      "opts": [
+       "подчёркивать",
+       "товарищ",
+       "отвлекаться",
+       "забота"
+      ],
+      "a": "забота",
+      "why": "[[Детям нужна забота взрослых.]] — Bolalarga kattalar g‘amxo‘rligi kerak.",
+      "sayA": "забота"
+     },
+     {
+      "t": "mcq",
+      "q": "[[нуждаться]] — ma’nosi?",
+      "opts": [
+       "bu",
+       "oluvchi",
+       "muhtoj bo‘lmoq",
+       "nok"
+      ],
+      "a": "muhtoj bo‘lmoq",
+      "why": "[[Старый дом нуждается в ремонте.]] — Eski uy ta’mirga muhtoj.",
+      "say": "нуждаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«yetim» ruschada qaysi?",
+      "opts": [
+       "сирота",
+       "стол",
+       "цель",
+       "мастерство"
+      ],
+      "a": "сирота",
+      "why": "[[Сироты живут в новой семье.]] — Yetimlar yangi oilada yashayapti.",
+      "sayA": "сирота"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пожертвование]] — ma’nosi?",
+      "opts": [
+       "komediya",
+       "ehson, xayriya puli",
+       "latta",
+       "sinov muddati"
+      ],
+      "a": "ehson, xayriya puli",
+      "why": "[[Школа получила большое пожертвование.]] — Maktab katta xayriya puli oldi.",
+      "say": "пожертвование"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поддерживать]] — ma’nosi?",
+      "opts": [
+       "qo‘llab-quvvatlamoq",
+       "shashka",
+       "minnatdorchilik bildirmoq",
+       "sumka"
+      ],
+      "a": "qo‘llab-quvvatlamoq",
+      "why": "[[Друзья всегда поддерживают меня.]] — Do‘stlarim meni doim qo‘llab-quvvatlaydi.",
+      "say": "поддерживать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[взаимопомощь]] — ma’nosi?",
+      "opts": [
+       "o‘zaro yordam",
+       "kompas",
+       "u yerga",
+       "ko‘ngilli, volontyor"
+      ],
+      "a": "o‘zaro yordam",
+      "why": "[[Взаимопомощь делает нас сильнее.]] — O‘zaro yordam bizni kuchliroq qiladi.",
+      "say": "взаимопомощь"
+     },
+     {
+      "t": "mcq",
+      "q": "«ehson, xayriya puli» ruschada qaysi?",
+      "opts": [
+       "медаль",
+       "дефицит",
+       "близнецы",
+       "пожертвование"
+      ],
+      "a": "пожертвование",
+      "why": "[[Школа получила большое пожертвование.]] — Maktab katta xayriya puli oldi.",
+      "sayA": "пожертвование"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "arxeolog",
+       "yoki",
+       "g‘amxo‘rlik",
+       "drel, parma"
+      ],
+      "a": "g‘amxo‘rlik",
+      "why": "[[забота]] — g‘amxo‘rlik.",
+      "say": "забота"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Наташа учится на третьем курсе и по выходным работает в центре «Тёплый дом».\nЭто место, объединяющее людей, любящих помогать другим.\nОдни добровольцы готовят обеды, другие ездят к пожилым людям, нуждающимся в заботе.\nНаташа помогает Вере Ивановне, бывшей учительнице. Вере Ивановне восемьдесят лет, она живёт одна и плохо видит.\nРаньше Наташа просто покупала ей продукты. Но однажды она заметила пианино, стоящее в углу.\n— Вы играете? — спросила Наташа.\n— Раньше играла каждый день, а теперь не вижу ноты.\nНаташа, занимающаяся музыкой с детства, села за пианино и сыграла старый вальс.\nВера Ивановна слушала молча, а потом попросила Наташу подвинуться, села рядом и начала играть по памяти.\nС тех пор каждую субботу они играют вместе.\nСоседи, слышащие музыку, иногда приходят с пирогом и остаются до вечера.\n«Я думала, что благотворительность — это деньги и продукты, — говорит Наташа. — Но иногда человек больше всего нуждается во внимании».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Тёплый дом» qanday joy?",
+      "opts": [
+       "bolalar oshxonasi",
+       "yordam berishni sevadigan odamlarni birlashtiradigan markaz",
+       "keksalar kasalxonasi",
+       "musiqa maktabi"
+      ],
+      "a": "yordam berishni sevadigan odamlarni birlashtiradigan markaz",
+      "why": "[[место, объединяющее людей, любящих помогать другим]]",
+      "sayA": "место, объединяющее людей, любящих помогать другим"
+     },
+     {
+      "t": "mcq",
+      "q": "Vera Ivanovna nega pianino chalmay qo‘ygan?",
+      "opts": [
+       "notalarni ko‘ra olmagani uchun",
+       "qo‘shnilar norozi bo‘lgani uchun",
+       "pianino buzilgani uchun",
+       "vaqti yo‘qligi uchun"
+      ],
+      "a": "notalarni ko‘ra olmagani uchun",
+      "why": "[[а теперь не вижу ноты]]",
+      "sayA": "а теперь не вижу ноты"
+     },
+     {
+      "t": "mcq",
+      "q": "Natasha musiqa bilan qachondan beri shug‘ullanadi?",
+      "opts": [
+       "universitetdan",
+       "o‘tgan oydan",
+       "uch yildan",
+       "bolalikdan"
+      ],
+      "a": "bolalikdan",
+      "why": "[[Наташа, занимающаяся музыкой с детства]]",
+      "sayA": "Наташа, занимающаяся музыкой с детства"
+     },
+     {
+      "t": "mcq",
+      "q": "Natasha nimani tushundi?",
+      "opts": [
+       "odam ko‘pincha e’tiborga muhtoj",
+       "keksalarga musiqa yoqmaydi",
+       "yordam berish qimmat turadi",
+       "xayriya faqat pul"
+      ],
+      "a": "odam ko‘pincha e’tiborga muhtoj",
+      "why": "[[иногда человек больше всего нуждается во внимании]]",
+      "sayA": "иногда человек больше всего нуждается во внимании"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Хочу стать добровольцем",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Я прочитал, что вам нужны добровольцы.\nB: Да, мы ищем людей, любящих детей и имеющих свободное время.\nA: Я свободен по субботам. Что надо делать?\nB: Можно читать книги малышам, лежащим в больнице.\nA: С удовольствием. А ещё я немного играю на гитаре.\nB: Прекрасно! Детям нужен человек, умеющий играть и петь.\nA: Можно привести друга, говорящего на языке жестов?\nB: Конечно, приходите вдвоём в субботу к десяти.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, мы ищем людей, любящих детей и имеющих свободное время.",
+       "Конечно, приходите вдвоём в субботу к десяти.",
+       "Здравствуйте! Я прочитал, что вам нужны добровольцы.",
+       "Прекрасно! Детям нужен человек, умеющий играть и петь."
+      ],
+      "a": "Здравствуйте! Я прочитал, что вам нужны добровольцы.",
+      "why": "[[Здравствуйте! Я прочитал, что вам нужны добровольцы.]]",
+      "say": "Здравствуйте! Я прочитал, что вам нужны добровольцы."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "С удовольствием. А ещё я немного играю на гитаре.",
+       "Можно читать книги малышам, лежащим в больнице.",
+       "Да, мы ищем людей, любящих детей и имеющих свободное время.",
+       "Я свободен по субботам. Что надо делать?"
+      ],
+      "a": "Да, мы ищем людей, любящих детей и имеющих свободное время.",
+      "why": "[[Да, мы ищем людей, любящих детей и имеющих свободное время.]]",
+      "say": "Да, мы ищем людей, любящих детей и имеющих свободное время."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Конечно, приходите вдвоём в субботу к десяти.",
+       "С удовольствием. А ещё я немного играю на гитаре.",
+       "Можно привести друга, говорящего на языке жестов?",
+       "Я свободен по субботам. Что надо делать?"
+      ],
+      "a": "Я свободен по субботам. Что надо делать?",
+      "why": "[[Я свободен по субботам. Что надо делать?]]",
+      "say": "Я свободен по субботам. Что надо делать?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Можно читать книги малышам, лежащим в больнице.",
+       "Здравствуйте! Я прочитал, что вам нужны добровольцы.",
+       "Конечно, приходите вдвоём в субботу к десяти.",
+       "Можно привести друга, говорящего на языке жестов?"
+      ],
+      "a": "Можно читать книги малышам, лежащим в больнице.",
+      "why": "[[Можно читать книги малышам, лежащим в больнице.]]",
+      "say": "Можно читать книги малышам, лежащим в больнице."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Можно читать книги малышам, лежащим в больнице.",
+       "Я свободен по субботам. Что надо делать?",
+       "Да, мы ищем людей, любящих детей и имеющих свободное время.",
+       "С удовольствием. А ещё я немного играю на гитаре."
+      ],
+      "a": "С удовольствием. А ещё я немного играю на гитаре.",
+      "why": "[[С удовольствием. А ещё я немного играю на гитаре.]]",
+      "say": "С удовольствием. А ещё я немного играю на гитаре."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Конечно, приходите вдвоём в субботу к десяти.",
+       "Прекрасно! Детям нужен человек, умеющий играть и петь.",
+       "Можно читать книги малышам, лежащим в больнице.",
+       "С удовольствием. А ещё я немного играю на гитаре."
+      ],
+      "a": "Прекрасно! Детям нужен человек, умеющий играть и петь.",
+      "why": "[[Прекрасно! Детям нужен человек, умеющий играть и петь.]]",
+      "say": "Прекрасно! Детям нужен человек, умеющий играть и петь."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Можно привести друга, говорящего на языке жестов?",
+       "Я свободен по субботам. Что надо делать?",
+       "Конечно, приходите вдвоём в субботу к десяти.",
+       "Да, мы ищем людей, любящих детей и имеющих свободное время."
+      ],
+      "a": "Можно привести друга, говорящего на языке жестов?",
+      "why": "[[Можно привести друга, говорящего на языке жестов?]]",
+      "say": "Можно привести друга, говорящего на языке жестов?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Прекрасно! Детям нужен человек, умеющий играть и петь.",
+       "Конечно, приходите вдвоём в субботу к десяти.",
+       "С удовольствием. А ещё я немного играю на гитаре.",
+       "Да, мы ищем людей, любящих детей и имеющих свободное время."
+      ],
+      "a": "Конечно, приходите вдвоём в субботу к десяти.",
+      "why": "[[Конечно, приходите вдвоём в субботу к десяти.]]",
+      "say": "Конечно, приходите вдвоём в субботу к десяти."
+     },
+     {
+      "t": "mcq",
+      "q": "Qanday odamlar kerak?",
+      "opts": [
+       "shifokor bo‘lgan",
+       "mashinasi bor",
+       "musiqa bilan shug‘ullanadigan",
+       "bolalarni sevadigan va bo‘sh vaqti bor"
+      ],
+      "a": "bolalarni sevadigan va bo‘sh vaqti bor",
+      "why": "[[людей, любящих детей и имеющих свободное время]]",
+      "say": "Да, мы ищем людей, любящих детей и имеющих свободное время."
+     },
+     {
+      "t": "mcq",
+      "q": "Kimlarga kitob o‘qish kerak?",
+      "opts": [
+       "kasalxonada yotgan bolalarga",
+       "keksalarga",
+       "maktab o‘quvchilariga",
+       "talabalarga"
+      ],
+      "a": "kasalxonada yotgan bolalarga",
+      "why": "[[малышам, лежащим в больнице]]",
+      "say": "Можно читать книги малышам, лежащим в больнице."
+     },
+     {
+      "t": "mcq",
+      "q": "Do‘sti nimani biladi?",
+      "opts": [
+       "rasm chizishni",
+       "ingliz tilini",
+       "imo-ishora tilini",
+       "gitara chalishni"
+      ],
+      "a": "imo-ishora tilini",
+      "why": "[[друга, говорящего на языке жестов]]",
+      "say": "Можно привести друга, говорящего на языке жестов?"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Ko‘ngilli odam yoki xayriya ishi haqida yozing. -ащий / -ящий va -ся li sifatdoshlardan foydalaning (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Мой друг Сардор — доброволец. Он помогает детям, нуждающимся в поддержке. В центре, находящемся рядом с нашим домом, работают и студенты, и пенсионеры. Девушка, хорошо говорящая по-английски, ведёт там бесплатные уроки. Мужчина, занимающийся шахматами, учит мальчиков играть. В прошлую субботу я тоже пошёл туда и читал детям сказки. Дети, сидящие вокруг меня, слушали очень внимательно. Теперь я хочу приходить туда каждую неделю.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 227,
+  "title": "Собрание жильцов",
+  "focus": "Sifatdoshni kelishiklarda turlaysiz va vergulni to‘g‘ri qo‘yasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Собрание жильцов",
+    "min": 12,
+    "explain": "Sifatdosh o‘zi aniqlayotgan **otning rodi, soni va kelishigini** oladi. «Который» esa faqat rod va sonni olar edi. Solishtiring:\n[[Я говорил с соседом, который живёт внизу.]]\n[[Я говорил с соседом, живущим внизу.]] — Pastda yashaydigan qo‘shni bilan gaplashdim.\n\n**Turlanishi** (хороший sifati kabi):\nImenitelniy: [[живущий]], [[живущая]], [[живущее]], [[живущие]]\nRoditelniy: [[живущего]], [[живущей]], [[живущих]]\nDatelniy: [[живущему]], [[живущей]], [[живущим]]\nVinitelniy (jonli): [[живущего]], [[живущую]], [[живущих]]\nTvoritelniy: [[живущим]], [[живущей]], [[живущими]]\nPredlojniy: [[о живущем]], [[о живущей]], [[о живущих]]\n**-ся** oxirida qoladi: [[занимающегося]], [[занимающуюся]], [[занимающихся]]\n\n**Vergul:** sifatdosh va unga qarashli so‘zlar — причастный оборот.\nOtdan **keyin** — vergul bilan ajratiladi: [[Соседи, живущие на первом этаже, жалуются на шум.]] — Birinchi qavatda yashaydigan qo‘shnilar shovqindan noliyapti.\nOtdan **oldin** — vergul yo‘q: [[Живущие на первом этаже соседи жалуются на шум.]]\n\n**Yana misollar:**\n[[У соседа, живущего сверху, собака.]] — Tepada yashaydigan qo‘shnining iti bor.\n[[Помогите женщине, несущей сумки.]] — Sumka ko‘tarib ketayotgan ayolga yordam bering.\n[[Я вижу девочку, играющую во дворе.]] — Hovlida o‘ynayotgan qizni ko‘ryapman.\n\nSinov: savol bering — [[С соседом каким?]] — [[живущим]].\n\n⚠️ Aldamchi: [[подъезд]] — ko‘p qavatli uyning kirish yo‘lagi (podyezd).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я разговаривал с мужчиной, жив___ рядом.]]",
+      "opts": [
+       "ущим",
+       "ущему",
+       "ущий",
+       "ущего"
+      ],
+      "a": "ущим",
+      "why": "[[с мужчиной каким?]] Tvoritelniy, erkak rodi: [[живущим]].",
+      "sayA": "Я разговаривал с мужчиной, живущим рядом."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Помогите женщине, несущ___ тяжёлую сумку.]]",
+      "opts": [
+       "ая",
+       "ему",
+       "ую",
+       "ей"
+      ],
+      "a": "ей",
+      "why": "[[женщине]] — datelniy: [[несущей]].",
+      "sayA": "Помогите женщине, несущей тяжёлую сумку."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я вижу девочку, играющ___ во дворе.]]",
+      "opts": [
+       "его",
+       "ая",
+       "ую",
+       "ей"
+      ],
+      "a": "ую",
+      "why": "[[девочку]] — vinitelniy: [[играющую]].",
+      "sayA": "Я вижу девочку, играющую во дворе."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы получили письмо от соседей, живущ___ на пятом этаже.]]",
+      "opts": [
+       "им",
+       "их",
+       "ими",
+       "ие"
+      ],
+      "a": "их",
+      "why": "[[от соседей]] — roditelniy, ko‘plik: [[живущих]].",
+      "sayA": "Мы получили письмо от соседей, живущих на пятом этаже."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda tinish belgilari to‘g‘ri?",
+      "opts": [
+       "Дети, играющие во дворе шумят.",
+       "Дети играющие во дворе, шумят.",
+       "Дети, играющие во дворе, шумят.",
+       "Дети играющие, во дворе шумят."
+      ],
+      "a": "Дети, играющие во дворе, шумят.",
+      "why": "Otdan keyingi oborot ikki tomondan vergul bilan ajratiladi: [[Дети, играющие во дворе, шумят.]]",
+      "sayA": "Дети, играющие во дворе, шумят."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Староста говорит о проблеме, волнующ___ всех.]]",
+      "opts": [
+       "ая",
+       "ей",
+       "ем",
+       "ую"
+      ],
+      "a": "ей",
+      "why": "[[о проблеме]] — predlojniy: [[волнующей]].",
+      "sayA": "Староста говорит о проблеме, волнующей всех."
+     },
+     {
+      "t": "gap",
+      "q": "«Sport bilan shug‘ullanadigan bolaga» (заниматься): мальчику, ___ спортом",
+      "a": "занимающемуся",
+      "why": "[[мальчику]] — datelniy: [[занимающемуся]].",
+      "sayA": "мальчику"
+     },
+     {
+      "t": "gap",
+      "q": "«Maktabda ishlaydigan odamlar bilan» (работать): с людьми, ___ в школе",
+      "a": "работающими",
+      "why": "[[с людьми]] — tvoritelniy ko‘plik: [[работающими]].",
+      "sayA": "с людьми"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "жилец",
+      "pos": "",
+      "uz": "turar joyda yashovchi",
+      "ex": "Жильцы дома купили новый лифт. — Uyda yashovchilar yangi lift sotib oldi",
+      "pic": "🏢"
+     },
+     {
+      "w": "собрание",
+      "pos": "",
+      "uz": "majlis, yig‘ilish",
+      "ex": "Собрание начнётся в семь часов. — Majlis soat yettida boshlanadi",
+      "pic": "🪑"
+     },
+     {
+      "w": "жалоба",
+      "pos": "",
+      "uz": "shikoyat",
+      "ex": "Соседка написала длинную жалобу. — Qo‘shni ayol uzun shikoyat yozdi",
+      "pic": "📝"
+     },
+     {
+      "w": "домофон",
+      "pos": "",
+      "uz": "domofon",
+      "ex": "Домофон в нашем подъезде сломался. — Podyezdimizdagi domofon buzildi",
+      "pic": "🔔"
+     },
+     {
+      "w": "ответственность",
+      "pos": "",
+      "uz": "mas’uliyat",
+      "ex": "Вся ответственность лежит на мне. — Butun mas’uliyat mening zimmamda",
+      "pic": "🎯"
+     },
+     {
+      "w": "квартплата",
+      "pos": "",
+      "uz": "kvartira haqi",
+      "ex": "Квартплата выросла с января. — Kvartira haqi yanvardan oshdi",
+      "pic": "💳"
+     },
+     {
+      "w": "квартиросъёмщик",
+      "pos": "",
+      "uz": "ijarachi",
+      "ex": "Квартиросъёмщик платит хозяину каждый месяц. — Ijarachi egasiga har oy to‘laydi",
+      "pic": "🔑"
+     },
+     {
+      "w": "управдом",
+      "pos": "",
+      "uz": "uy boshqaruvchisi",
+      "ex": "Управдом обещал починить крышу. — Uy boshqaruvchisi tomni tuzatishga va’da berdi",
+      "pic": "🧑‍💼"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shikoyat",
+       "kalta, qisqa",
+       "ixtirochi",
+       "topishmoq"
+      ],
+      "a": "shikoyat",
+      "why": "[[жалоба]] — shikoyat.",
+      "say": "жалоба"
+     },
+     {
+      "t": "mcq",
+      "q": "«mas’uliyat» ruschada qaysi?",
+      "opts": [
+       "ответственность",
+       "открывать",
+       "женщина",
+       "зебра"
+      ],
+      "a": "ответственность",
+      "why": "[[Вся ответственность лежит на мне.]] — Butun mas’uliyat mening zimmamda.",
+      "sayA": "ответственность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ответственность]] — ma’nosi?",
+      "opts": [
+       "erta, vaqtli",
+       "tomoq",
+       "mas’uliyat",
+       "yechmoq, hal qilmoq"
+      ],
+      "a": "mas’uliyat",
+      "why": "[[Вся ответственность лежит на мне.]] — Butun mas’uliyat mening zimmamda.",
+      "say": "ответственность"
+     },
+     {
+      "t": "mcq",
+      "q": "«ijarachi» ruschada qaysi?",
+      "opts": [
+       "предупреждать",
+       "играть",
+       "клоун",
+       "квартиросъёмщик"
+      ],
+      "a": "квартиросъёмщик",
+      "why": "[[Квартиросъёмщик платит хозяину каждый месяц.]] — Ijarachi egasiga har oy to‘laydi.",
+      "sayA": "квартиросъёмщик"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "quyon (yovvoyi)",
+       "uy boshqaruvchisi",
+       "mevalar",
+       "baydarka (yengil qayiq)"
+      ],
+      "a": "uy boshqaruvchisi",
+      "why": "[[управдом]] — uy boshqaruvchisi.",
+      "say": "управдом"
+     },
+     {
+      "t": "mcq",
+      "q": "«majlis, yig‘ilish» ruschada qaysi?",
+      "opts": [
+       "открывать",
+       "лото",
+       "заявлять",
+       "собрание"
+      ],
+      "a": "собрание",
+      "why": "[[Собрание начнётся в семь часов.]] — Majlis soat yettida boshlanadi.",
+      "sayA": "собрание"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sxema",
+       "penal, qalamdon",
+       "domofon",
+       "foyda (pul)"
+      ],
+      "a": "domofon",
+      "why": "[[домофон]] — domofon.",
+      "say": "домофон"
+     },
+     {
+      "t": "mcq",
+      "q": "[[квартиросъёмщик]] — ma’nosi?",
+      "opts": [
+       "sabr",
+       "kasb",
+       "ijarachi",
+       "yoqmoq"
+      ],
+      "a": "ijarachi",
+      "why": "[[Квартиросъёмщик платит хозяину каждый месяц.]] — Ijarachi egasiga har oy to‘laydi.",
+      "say": "квартиросъёмщик"
+     },
+     {
+      "t": "mcq",
+      "q": "[[квартплата]] — ma’nosi?",
+      "opts": [
+       "bolalik",
+       "kvartira haqi",
+       "ishdan bo‘shash",
+       "yutuq, erishilgan natija"
+      ],
+      "a": "kvartira haqi",
+      "why": "[[Квартплата выросла с января.]] — Kvartira haqi yanvardan oshdi.",
+      "say": "квартплата"
+     },
+     {
+      "t": "mcq",
+      "q": "[[собрание]] — ma’nosi?",
+      "opts": [
+       "ko‘zoynak",
+       "suratga olmoq",
+       "majlis, yig‘ilish",
+       "mo‘yqalam"
+      ],
+      "a": "majlis, yig‘ilish",
+      "why": "[[Собрание начнётся в семь часов.]] — Majlis soat yettida boshlanadi.",
+      "say": "собрание"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жилец]] — ma’nosi?",
+      "opts": [
+       "turar joyda yashovchi",
+       "kim",
+       "muzey",
+       "ko‘chirib olmoq"
+      ],
+      "a": "turar joyda yashovchi",
+      "why": "[[Жильцы дома купили новый лифт.]] — Uyda yashovchilar yangi lift sotib oldi.",
+      "say": "жилец"
+     },
+     {
+      "t": "mcq",
+      "q": "«shikoyat» ruschada qaysi?",
+      "opts": [
+       "жалоба",
+       "журналист",
+       "страна",
+       "ласковый"
+      ],
+      "a": "жалоба",
+      "why": "[[Соседка написала длинную жалобу.]] — Qo‘shni ayol uzun shikoyat yozdi.",
+      "sayA": "жалоба"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sirop",
+       "kvartira haqi",
+       "diktor",
+       "qabul (shifokorda)"
+      ],
+      "a": "kvartira haqi",
+      "why": "[[квартплата]] — kvartira haqi.",
+      "say": "квартплата"
+     },
+     {
+      "t": "mcq",
+      "q": "«kvartira haqi» ruschada qaysi?",
+      "opts": [
+       "суббота",
+       "квартплата",
+       "сердце",
+       "бегемот"
+      ],
+      "a": "квартплата",
+      "why": "[[Квартплата выросла с января.]] — Kvartira haqi yanvardan oshdi.",
+      "sayA": "квартплата"
+     },
+     {
+      "t": "mcq",
+      "q": "[[домофон]] — ma’nosi?",
+      "opts": [
+       "qarindosh",
+       "qiz (yosh, katta)",
+       "domofon",
+       "dasturchi"
+      ],
+      "a": "domofon",
+      "why": "[[Домофон в нашем подъезде сломался.]] — Podyezdimizdagi domofon buzildi.",
+      "say": "домофон"
+     },
+     {
+      "t": "mcq",
+      "q": "[[управдом]] — ma’nosi?",
+      "opts": [
+       "uy boshqaruvchisi",
+       "urishib qolmoq, janjallashmoq",
+       "shamollash",
+       "piyodalar o‘tish joyi"
+      ],
+      "a": "uy boshqaruvchisi",
+      "why": "[[Управдом обещал починить крышу.]] — Uy boshqaruvchisi tomni tuzatishga va’da berdi.",
+      "say": "управдом"
+     },
+     {
+      "t": "mcq",
+      "q": "«turar joyda yashovchi» ruschada qaysi?",
+      "opts": [
+       "дерево",
+       "жилец",
+       "путеводитель",
+       "доктор"
+      ],
+      "a": "жилец",
+      "why": "[[Жильцы дома купили новый лифт.]] — Uyda yashovchilar yangi lift sotib oldi.",
+      "sayA": "жилец"
+     },
+     {
+      "t": "mcq",
+      "q": "«uy boshqaruvchisi» ruschada qaysi?",
+      "opts": [
+       "отец",
+       "праздник",
+       "управдом",
+       "брюки"
+      ],
+      "a": "управдом",
+      "why": "[[Управдом обещал починить крышу.]] — Uy boshqaruvchisi tomni tuzatishga va’da berdi.",
+      "sayA": "управдом"
+     },
+     {
+      "t": "mcq",
+      "q": "«domofon» ruschada qaysi?",
+      "opts": [
+       "облако",
+       "дрова",
+       "домофон",
+       "брать"
+      ],
+      "a": "домофон",
+      "why": "[[Домофон в нашем подъезде сломался.]] — Podyezdimizdagi domofon buzildi.",
+      "sayA": "домофон"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жалоба]] — ma’nosi?",
+      "opts": [
+       "pul yig‘adigan quticha",
+       "shikoyat",
+       "sanchqi",
+       "tur (sayohat)"
+      ],
+      "a": "shikoyat",
+      "why": "[[Соседка написала длинную жалобу.]] — Qo‘shni ayol uzun shikoyat yozdi.",
+      "say": "жалоба"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В пятницу вечером жильцы нашего дома собрались во дворе. Собрание вёл староста Иван Сергеевич.\nПервой говорила Ольга, работающая медсестрой. Она пожаловалась на соседа, слушающего громкую музыку по ночам.\n— После ночной смены я не могу уснуть, — сказала она. — И дети, живущие рядом, тоже не спят.\nВсе посмотрели на Тимура, сидящего в углу. Он покраснел.\n— Извините, — сказал он. — Я музыкант и готовлюсь к конкурсу. Днём я работаю, поэтому играю только вечером.\nЛюди замолчали. Никто не знал, что ответить молодому человеку, говорящему так честно.\nТогда Иван Сергеевич предложил выход.\n— В нашем подвале есть пустая комната с толстыми стенами, — сказал он. — Если её убрать, Тимур сможет играть там, никому не мешая.\nЖильцы согласились и за два дня навели в подвале порядок.\nЧерез месяц Тимур занял на конкурсе первое место.\nА потом он дал во дворе концерт для всех соседей. В первом ряду сидела Ольга с огромным букетом.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Olga nimadan shikoyat qildi?",
+      "opts": [
+       "shovqin qiladigan bolalardan",
+       "tunda baland musiqa eshitadigan qo‘shnidan",
+       "liftning buzilganidan",
+       "hovlidagi axlatdan"
+      ],
+      "a": "tunda baland musiqa eshitadigan qo‘shnidan",
+      "why": "[[Она пожаловалась на соседа, слушающего громкую музыку по ночам.]]",
+      "sayA": "Она пожаловалась на соседа, слушающего громкую музыку по ночам."
+     },
+     {
+      "t": "mcq",
+      "q": "Timur nega faqat kechqurun chaladi?",
+      "opts": [
+       "kunduzi uxlagani uchun",
+       "kunduzi ishlagani uchun",
+       "kechqurun ilhom kelgani uchun",
+       "o‘qituvchisi shunday aytgani uchun"
+      ],
+      "a": "kunduzi ishlagani uchun",
+      "why": "[[Днём я работаю, поэтому играю только вечером.]]",
+      "sayA": "Днём я работаю, поэтому играю только вечером."
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan Sergeyevich nimani taklif qildi?",
+      "opts": [
+       "hovlida chalishni",
+       "musiqani tashlashni",
+       "yerto‘ladagi xonada chalishni",
+       "boshqa uyga ko‘chishni"
+      ],
+      "a": "yerto‘ladagi xonada chalishni",
+      "why": "[[В нашем подвале есть пустая комната с толстыми стенами]]",
+      "sayA": "В нашем подвале есть пустая комната с толстыми стенами"
+     },
+     {
+      "t": "mcq",
+      "q": "Tanlovdan keyin Timur nima qildi?",
+      "opts": [
+       "yangi uyga ko‘chdi",
+       "musiqa maktabini ochdi",
+       "qo‘shnilarga konsert berdi",
+       "yerto‘lani sotdi"
+      ],
+      "a": "qo‘shnilarga konsert berdi",
+      "why": "[[А потом он дал во дворе концерт для всех соседей]]",
+      "sayA": "А потом он дал во дворе концерт для всех соседей"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "После собрания",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Максим, почему ты не был на собрании?\nB: Я задержался на работе. О чём говорили?\nA: О машинах, стоящих прямо на дороге.\nB: Да, это проблема. И что решили?\nA: Мы напишем письмо жильцам, имеющим по две машины.\nB: А кто будет следить за порядком?\nA: Староста попросил об этом Дмитрия, живущего на первом этаже.\nB: Хороший выбор, он человек с большой ответственностью.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы напишем письмо жильцам, имеющим по две машины.",
+       "Хороший выбор, он человек с большой ответственностью.",
+       "Максим, почему ты не был на собрании?",
+       "А кто будет следить за порядком?"
+      ],
+      "a": "Максим, почему ты не был на собрании?",
+      "why": "[[Максим, почему ты не был на собрании?]]",
+      "say": "Максим, почему ты не был на собрании?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим, почему ты не был на собрании?",
+       "А кто будет следить за порядком?",
+       "Я задержался на работе. О чём говорили?",
+       "Да, это проблема. И что решили?"
+      ],
+      "a": "Я задержался на работе. О чём говорили?",
+      "why": "[[Я задержался на работе. О чём говорили?]]",
+      "say": "Я задержался на работе. О чём говорили?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хороший выбор, он человек с большой ответственностью.",
+       "О машинах, стоящих прямо на дороге.",
+       "Мы напишем письмо жильцам, имеющим по две машины.",
+       "Я задержался на работе. О чём говорили?"
+      ],
+      "a": "О машинах, стоящих прямо на дороге.",
+      "why": "[[О машинах, стоящих прямо на дороге.]]",
+      "say": "О машинах, стоящих прямо на дороге."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "О машинах, стоящих прямо на дороге.",
+       "Я задержался на работе. О чём говорили?",
+       "Да, это проблема. И что решили?",
+       "Мы напишем письмо жильцам, имеющим по две машины."
+      ],
+      "a": "Да, это проблема. И что решили?",
+      "why": "[[Да, это проблема. И что решили?]]",
+      "say": "Да, это проблема. И что решили?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А кто будет следить за порядком?",
+       "Мы напишем письмо жильцам, имеющим по две машины.",
+       "Да, это проблема. И что решили?",
+       "Я задержался на работе. О чём говорили?"
+      ],
+      "a": "Мы напишем письмо жильцам, имеющим по две машины.",
+      "why": "[[Мы напишем письмо жильцам, имеющим по две машины.]]",
+      "say": "Мы напишем письмо жильцам, имеющим по две машины."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А кто будет следить за порядком?",
+       "Я задержался на работе. О чём говорили?",
+       "О машинах, стоящих прямо на дороге.",
+       "Максим, почему ты не был на собрании?"
+      ],
+      "a": "А кто будет следить за порядком?",
+      "why": "[[А кто будет следить за порядком?]]",
+      "say": "А кто будет следить за порядком?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, это проблема. И что решили?",
+       "Староста попросил об этом Дмитрия, живущего на первом этаже.",
+       "Мы напишем письмо жильцам, имеющим по две машины.",
+       "Хороший выбор, он человек с большой ответственностью."
+      ],
+      "a": "Староста попросил об этом Дмитрия, живущего на первом этаже.",
+      "why": "[[Староста попросил об этом Дмитрия, живущего на первом этаже.]]",
+      "say": "Староста попросил об этом Дмитрия, живущего на первом этаже."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "О машинах, стоящих прямо на дороге.",
+       "Я задержался на работе. О чём говорили?",
+       "Староста попросил об этом Дмитрия, живущего на первом этаже.",
+       "Хороший выбор, он человек с большой ответственностью."
+      ],
+      "a": "Хороший выбор, он человек с большой ответственностью.",
+      "why": "[[Хороший выбор, он человек с большой ответственностью.]]",
+      "say": "Хороший выбор, он человек с большой ответственностью."
+     },
+     {
+      "t": "mcq",
+      "q": "Majlisda nima haqida gapirishdi?",
+      "opts": [
+       "yo‘lda turgan mashinalar haqida",
+       "lift haqida",
+       "shovqin haqida",
+       "daraxtlar haqida"
+      ],
+      "a": "yo‘lda turgan mashinalar haqida",
+      "why": "[[О машинах, стоящих прямо на дороге.]]",
+      "say": "О машинах, стоящих прямо на дороге."
+     },
+     {
+      "t": "mcq",
+      "q": "Xat kimlarga yoziladi?",
+      "opts": [
+       "yangi ko‘chib kelganlarga",
+       "ikkitadan mashinasi borlarga",
+       "birinchi qavatdagilarga",
+       "majlisga kelmaganlarga"
+      ],
+      "a": "ikkitadan mashinasi borlarga",
+      "why": "[[жильцам, имеющим по две машины]]",
+      "say": "Мы напишем письмо жильцам, имеющим по две машины."
+     },
+     {
+      "t": "mcq",
+      "q": "Tartibni kim kuzatadi?",
+      "opts": [
+       "Maksim",
+       "oqsoqolning o‘zi",
+       "birinchi qavatda yashaydigan Dmitriy",
+       "hamma navbat bilan"
+      ],
+      "a": "birinchi qavatda yashaydigan Dmitriy",
+      "why": "[[Староста попросил об этом Дмитрия, живущего на первом этаже.]]",
+      "say": "Староста попросил об этом Дмитрия, живущего на первом этаже. Хороший выбор, он человек с большой ответственностью."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyingiz yoki mahallangizdagi bir muammo va uning yechimi haqida yozing. Sifatdoshlarni turli kelishiklarda ishlating (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "В нашем доме была проблема. Подростки, гуляющие до ночи, шумели под окнами. Люди, встающие рано, не могли спать. Моя мама поговорила с мальчиком, живущим в соседнем подъезде. Он сказал, что им просто негде играть. Тогда староста обратился к жильцам, имеющим свободное время. Вместе они убрали старую площадку, находящуюся за домом. Теперь у ребят, занимающихся футболом, есть своё место. Вечером во дворе тихо, и все довольны.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 228,
+  "title": "Поколение, видевшее перемены",
+  "focus": "O‘tgan zamon faol sifatdoshini (-вший) yasaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Поколение, видевшее перемены",
+    "min": 12,
+    "explain": "**O‘tgan zamon faol sifatdoshi** — «-gan»: ishni qilgan odam yoki narsa.\n\n**Yasalishi:** o‘tgan zamondagi **-л** ni olib, **-вший** qo‘shing (o‘zak unlidan keyin):\n[[читал]] → [[читавший]] — o‘qigan (o‘qib yurgan)\n[[прочитал]] → [[прочитавший]] — o‘qib chiqqan\n[[жил]] → [[живший]] — yashagan\n[[видел]] → [[видевший]] — ko‘rgan\n[[построил]] → [[построивший]] — qurgan\n[[был]] → [[бывший]] — bo‘lgan; «sobiq»\n\n**Farqi:** nesovershenniy ham, sovershenniy ham bo‘ladi:\n[[человек, писавший письмо]] — xat yozayotgan (yozib o‘tirgan) odam\n[[человек, написавший письмо]] — xatni yozib tugatgan odam\n\n**Turlanishi** hozirgi zamon sifatdoshi kabi:\n[[Я знаю женщину, построившую эту школу.]] — Bu maktabni qurgan ayolni taniyman.\n[[Мы говорили с дедушкой, жившим в Бухаре.]] — Buxoroda yashagan bobo bilan gaplashdik.\n[[Я благодарен людям, воспитавшим меня.]] — Meni tarbiyalagan odamlarga minnatdorman.\n[[Студенты, прочитавшие книгу, могут идти.]] — Kitobni o‘qib bo‘lgan talabalar ketishi mumkin.\n\n**O‘zbekcha bilan solishtiring:** o‘zbekcha «-gan» ham bajaruvchiga («kitob o‘qigan bola»), ham narsaga («bola o‘qigan kitob») tegishli bo‘ladi. Ruscha **-вший** esa faqat **ishni bajargan**ga tegishli: [[мальчик, прочитавший книгу]].\n\n⚠️ Aldamchi: [[бывший]] faqat «bo‘lgan» emas, «sobiq» ham: [[бывший директор]] — sobiq direktor. [[Пожилой]] — keksa (yoshi katta, hurmat bilan), «yashagan» emas.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мальчик, прочита___ эту книгу, рассказал её нам.]] (o‘qib chiqqan)",
+      "opts": [
+       "вший",
+       "вшие",
+       "ющий",
+       "вшая"
+      ],
+      "a": "вший",
+      "why": "[[прочитал]] → [[прочитавший]].",
+      "sayA": "Мальчик, прочитавший эту книгу, рассказал её нам."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Женщина, постро___ школу, живёт в Самарканде.]]",
+      "opts": [
+       "ившее",
+       "ящая",
+       "ивший",
+       "ившая"
+      ],
+      "a": "ившая",
+      "why": "[[построил]] → [[построившая]].",
+      "sayA": "Женщина, построившая школу, живёт в Самарканде."
+     },
+     {
+      "t": "mcq",
+      "q": "«Sobiq direktor»:",
+      "opts": [
+       "живший директор",
+       "старший директор",
+       "бывший директор",
+       "будущий директор"
+      ],
+      "a": "бывший директор",
+      "why": "[[был]] → [[бывший]] — sobiq.",
+      "sayA": "был"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я знаю людей, вид___ старый город.]] (ko‘rgan)",
+      "opts": [
+       "евшие",
+       "ящие",
+       "евших",
+       "евшим"
+      ],
+      "a": "евших",
+      "why": "[[людей]] — vinitelniy, ko‘plik: [[видевших]].",
+      "sayA": "Я знаю людей, видевших старый город."
+     },
+     {
+      "t": "mcq",
+      "q": "«Xatni yozib bo‘lgan qiz»:",
+      "opts": [
+       "девушка, пишущая письмо",
+       "девушка, написавшую письмо",
+       "девушка, написавший письмо",
+       "девушка, написавшая письмо"
+      ],
+      "a": "девушка, написавшая письмо",
+      "why": "Tugagan ish — [[написать]]: [[написавшая]].",
+      "sayA": "написать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы говорили с дедушкой, жи___ в Бухаре.]]",
+      "opts": [
+       "вшего",
+       "вшему",
+       "вшим",
+       "вший"
+      ],
+      "a": "вшим",
+      "why": "[[с дедушкой каким?]] Tvoritelniy: [[жившим]].",
+      "sayA": "Мы говорили с дедушкой, жившим в Бухаре."
+     },
+     {
+      "t": "gap",
+      "q": "«Bu shaharni yaxshi bilgan odam» (знать, o‘tgan zamon): человек, хорошо ___ этот город",
+      "a": "знавший",
+      "why": "[[знал]] → [[знавший]].",
+      "sayA": "знал"
+     },
+     {
+      "t": "gap",
+      "q": "«Telefon sotib olgan ayol» (купить): женщина, ___ телефон",
+      "a": "купившая",
+      "why": "[[купил]] → [[купившая]].",
+      "sayA": "купил"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "поколение",
+      "pos": "",
+      "uz": "avlod",
+      "ex": "Наше поколение любит технологии. — Bizning avlod texnologiyalarni sevadi",
+      "pic": "👨‍👩‍👧‍👦"
+     },
+     {
+      "w": "уважение",
+      "pos": "",
+      "uz": "hurmat",
+      "ex": "Уважение к старшим важно всем. — Kattalarga hurmat hamma uchun muhim",
+      "pic": "🙇"
+     },
+     {
+      "w": "пожилой",
+      "pos": "",
+      "uz": "keksa",
+      "ex": "Пожилой мужчина рассказал историю. — Keksa kishi voqea aytib berdi",
+      "pic": "👴"
+     },
+     {
+      "w": "молодёжь",
+      "pos": "",
+      "uz": "yoshlar",
+      "ex": "Молодёжь часто спорит с родителями. — Yoshlar ko‘pincha ota-onasi bilan bahslashadi",
+      "pic": "🧑‍🤝‍🧑"
+     },
+     {
+      "w": "мудрость",
+      "pos": "",
+      "uz": "donolik",
+      "ex": "Мудрость приходит с годами. — Donolik yillar o‘tib keladi",
+      "pic": "🦉"
+     },
+     {
+      "w": "воспитывать",
+      "pos": "",
+      "uz": "tarbiyalamoq",
+      "ex": "Бабушка воспитывала пятерых детей. — Buvim besh bolani tarbiyalagan",
+      "pic": "👵"
+     },
+     {
+      "w": "ценность",
+      "pos": "",
+      "uz": "qadriyat",
+      "ex": "Семья для нас — главная ценность. — Oila biz uchun asosiy qadriyat",
+      "pic": "💎"
+     },
+     {
+      "w": "предок",
+      "pos": "",
+      "uz": "ajdod",
+      "ex": "Мой предок был известным мастером. — Ajdodim mashhur usta bo‘lgan",
+      "pic": "🌳"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«keksa» ruschada qaysi?",
+      "opts": [
+       "вкусно",
+       "пожилой",
+       "опаздывать",
+       "голубой"
+      ],
+      "a": "пожилой",
+      "why": "[[Пожилой мужчина рассказал историю.]] — Keksa kishi voqea aytib berdi.",
+      "sayA": "пожилой"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ценность]] — ma’nosi?",
+      "opts": [
+       "telegramma",
+       "ishlab chiqarish",
+       "surat, fotosurat",
+       "qadriyat"
+      ],
+      "a": "qadriyat",
+      "why": "[[Семья для нас — главная ценность.]] — Oila biz uchun asosiy qadriyat.",
+      "say": "ценность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[уважение]] — ma’nosi?",
+      "opts": [
+       "hurmat",
+       "shimol",
+       "malham, maz",
+       "platforma"
+      ],
+      "a": "hurmat",
+      "why": "[[Уважение к старшим важно всем.]] — Kattalarga hurmat hamma uchun muhim.",
+      "say": "уважение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kecha",
+       "ajdod",
+       "to‘g‘nog‘ich",
+       "tirnalgan joy"
+      ],
+      "a": "ajdod",
+      "why": "[[предок]] — ajdod.",
+      "say": "предок"
+     },
+     {
+      "t": "mcq",
+      "q": "«ajdod» ruschada qaysi?",
+      "opts": [
+       "предок",
+       "рис",
+       "губка",
+       "одноклассник"
+      ],
+      "a": "предок",
+      "why": "[[Мой предок был известным мастером.]] — Ajdodim mashhur usta bo‘lgan.",
+      "sayA": "предок"
+     },
+     {
+      "t": "mcq",
+      "q": "«donolik» ruschada qaysi?",
+      "opts": [
+       "шить",
+       "забор",
+       "мудрость",
+       "редко"
+      ],
+      "a": "мудрость",
+      "why": "[[Мудрость приходит с годами.]] — Donolik yillar o‘tib keladi.",
+      "sayA": "мудрость"
+     },
+     {
+      "t": "mcq",
+      "q": "«tarbiyalamoq» ruschada qaysi?",
+      "opts": [
+       "щётка",
+       "экскурсия",
+       "воспитывать",
+       "семинар"
+      ],
+      "a": "воспитывать",
+      "why": "[[Бабушка воспитывала пятерых детей.]] — Buvim besh bolani tarbiyalagan.",
+      "sayA": "воспитывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«yoshlar» ruschada qaysi?",
+      "opts": [
+       "красить",
+       "пожалуйста",
+       "любопытный",
+       "молодёжь"
+      ],
+      "a": "молодёжь",
+      "why": "[[Молодёжь часто спорит с родителями.]] — Yoshlar ko‘pincha ota-onasi bilan bahslashadi.",
+      "sayA": "молодёжь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[воспитывать]] — ma’nosi?",
+      "opts": [
+       "tarbiyalamoq",
+       "shahodatnoma (maktabniki)",
+       "tushunmoq",
+       "ishonchli"
+      ],
+      "a": "tarbiyalamoq",
+      "why": "[[Бабушка воспитывала пятерых детей.]] — Buvim besh bolani tarbiyalagan.",
+      "say": "воспитывать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qiziqish, xobbi",
+       "hurmat",
+       "yarashmoq",
+       "xulosa"
+      ],
+      "a": "hurmat",
+      "why": "[[уважение]] — hurmat.",
+      "say": "уважение"
+     },
+     {
+      "t": "mcq",
+      "q": "«avlod» ruschada qaysi?",
+      "opts": [
+       "столовая",
+       "смеяться",
+       "поколение",
+       "бюджет"
+      ],
+      "a": "поколение",
+      "why": "[[Наше поколение любит технологии.]] — Bizning avlod texnologiyalarni sevadi.",
+      "sayA": "поколение"
+     },
+     {
+      "t": "mcq",
+      "q": "«hurmat» ruschada qaysi?",
+      "opts": [
+       "современник",
+       "должность",
+       "уважение",
+       "мультфильм"
+      ],
+      "a": "уважение",
+      "why": "[[Уважение к старшим важно всем.]] — Kattalarga hurmat hamma uchun muhim.",
+      "sayA": "уважение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "umid",
+       "yarim",
+       "tarbiyalamoq",
+       "tortinmoq, uyalmoq"
+      ],
+      "a": "tarbiyalamoq",
+      "why": "[[воспитывать]] — tarbiyalamoq.",
+      "say": "воспитывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«qadriyat» ruschada qaysi?",
+      "opts": [
+       "будущее",
+       "парус",
+       "ценность",
+       "вчера"
+      ],
+      "a": "ценность",
+      "why": "[[Семья для нас — главная ценность.]] — Oila biz uchun asosiy qadriyat.",
+      "sayA": "ценность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мудрость]] — ma’nosi?",
+      "opts": [
+       "mahorat",
+       "taym (o‘yin yarmi)",
+       "donolik",
+       "aravacha"
+      ],
+      "a": "donolik",
+      "why": "[[Мудрость приходит с годами.]] — Donolik yillar o‘tib keladi.",
+      "say": "мудрость"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поколение]] — ma’nosi?",
+      "opts": [
+       "dushanba",
+       "avlod",
+       "shivirlab",
+       "muzlatkich"
+      ],
+      "a": "avlod",
+      "why": "[[Наше поколение любит технологии.]] — Bizning avlod texnologiyalarni sevadi.",
+      "say": "поколение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[предок]] — ma’nosi?",
+      "opts": [
+       "ajdod",
+       "ayiq",
+       "traktor",
+       "gilam"
+      ],
+      "a": "ajdod",
+      "why": "[[Мой предок был известным мастером.]] — Ajdodim mashhur usta bo‘lgan.",
+      "say": "предок"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xarobalar",
+       "salqin",
+       "avlod",
+       "yangilik, xabar"
+      ],
+      "a": "avlod",
+      "why": "[[поколение]] — avlod.",
+      "say": "поколение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[молодёжь]] — ma’nosi?",
+      "opts": [
+       "ishlamoq",
+       "o‘g‘il",
+       "yoshlar",
+       "o‘chirg‘ich"
+      ],
+      "a": "yoshlar",
+      "why": "[[Молодёжь часто спорит с родителями.]] — Yoshlar ko‘pincha ota-onasi bilan bahslashadi.",
+      "say": "молодёжь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пожилой]] — ma’nosi?",
+      "opts": [
+       "hayajonlanmoq, xavotirlanmoq",
+       "oqim",
+       "krossovka",
+       "keksa"
+      ],
+      "a": "keksa",
+      "why": "[[Пожилой мужчина рассказал историю.]] — Keksa kishi voqea aytib berdi.",
+      "say": "пожилой"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В школьном музее Бухары работает необычная выставка. Её сделали ученики, собравшие рассказы пожилых людей.\nГлавный герой выставки — дедушка Нодиры, проработавший на железной дороге сорок лет.\nОн помнит времена, когда письмо шло две недели, а телефон был один на всю улицу.\n«Молодёжь не верит, — говорит он, — но мы, жившие без интернета, не скучали. По вечерам вся улица собиралась под деревом: кто-то играл, кто-то рассказывал истории».\nНа выставке есть фотография женщины, научившей читать половину улицы. Это его мать.\nДнём она работала в поле, а ночью учила соседей буквам.\nУченики, слушавшие этот рассказ, долго молчали.\nА потом один мальчик, ни разу не расстававшийся с телефоном, попросил дедушку прийти ещё раз и рассказать всё с самого начала.\nТеперь старик приходит в музей каждую среду.\n«Я думал, что между поколениями стена, — улыбается он. — А оказалось, что это дверь. Надо только постучать».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ko‘rgazmani kimlar tayyorlagan?",
+      "opts": [
+       "Nodiraning ota-onasi",
+       "temiryo‘lchilar",
+       "keksalar hikoyalarini yig‘gan o‘quvchilar",
+       "muzey xodimlari"
+      ],
+      "a": "keksalar hikoyalarini yig‘gan o‘quvchilar",
+      "why": "[[Её сделали ученики, собравшие рассказы пожилых людей.]]",
+      "sayA": "Её сделали ученики, собравшие рассказы пожилых людей."
+     },
+     {
+      "t": "mcq",
+      "q": "Bobo qayerda qirq yil ishlagan?",
+      "opts": [
+       "dalada",
+       "maktabda",
+       "temir yo‘lda",
+       "muzeyda"
+      ],
+      "a": "temir yo‘lda",
+      "why": "[[проработавший на железной дороге сорок лет]]",
+      "sayA": "проработавший на железной дороге сорок лет"
+     },
+     {
+      "t": "mcq",
+      "q": "Boboning onasi nima qilgan?",
+      "opts": [
+       "qo‘shnilarga o‘qishni o‘rgatgan",
+       "muzeyda ishlagan",
+       "xat tashigan",
+       "rasmlar yig‘gan"
+      ],
+      "a": "qo‘shnilarga o‘qishni o‘rgatgan",
+      "why": "[[фотография женщины, научившей читать половину улицы]]",
+      "sayA": "фотография женщины, научившей читать половину улицы"
+     },
+     {
+      "t": "mcq",
+      "q": "Bobo avlodlar orasidagi masofani oxirida nimaga o‘xshatdi?",
+      "opts": [
+       "devorga",
+       "daryoga",
+       "eshikka",
+       "ko‘prikka"
+      ],
+      "a": "eshikka",
+      "why": "[[А оказалось, что это дверь.]]",
+      "sayA": "А оказалось, что это дверь."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Старая фотография",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Бабушка, кто этот мужчина, стоящий рядом с тобой?\nB: Это мой учитель, воспитавший целое поколение врачей.\nA: А почему он держит скрипку?\nB: Он был человеком, любившим и науку, и музыку.\nA: А где женщина, сделавшая эту фотографию?\nB: Моя подруга уехала в Москву, но мы до сих пор пишем друг другу.\nA: Настоящие письма? На бумаге?\nB: Конечно! Для нашего поколения письмо — большая ценность.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Конечно! Для нашего поколения письмо — большая ценность.",
+       "Бабушка, кто этот мужчина, стоящий рядом с тобой?",
+       "Это мой учитель, воспитавший целое поколение врачей.",
+       "А почему он держит скрипку?"
+      ],
+      "a": "Бабушка, кто этот мужчина, стоящий рядом с тобой?",
+      "why": "[[Бабушка, кто этот мужчина, стоящий рядом с тобой?]]",
+      "say": "Бабушка, кто этот мужчина, стоящий рядом с тобой?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он был человеком, любившим и науку, и музыку.",
+       "Моя подруга уехала в Москву, но мы до сих пор пишем друг другу.",
+       "Конечно! Для нашего поколения письмо — большая ценность.",
+       "Это мой учитель, воспитавший целое поколение врачей."
+      ],
+      "a": "Это мой учитель, воспитавший целое поколение врачей.",
+      "why": "[[Это мой учитель, воспитавший целое поколение врачей.]]",
+      "say": "Это мой учитель, воспитавший целое поколение врачей."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А где женщина, сделавшая эту фотографию?",
+       "Он был человеком, любившим и науку, и музыку.",
+       "Настоящие письма? На бумаге?",
+       "А почему он держит скрипку?"
+      ],
+      "a": "А почему он держит скрипку?",
+      "why": "[[А почему он держит скрипку?]]",
+      "say": "А почему он держит скрипку?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Он был человеком, любившим и науку, и музыку.",
+       "Конечно! Для нашего поколения письмо — большая ценность.",
+       "Моя подруга уехала в Москву, но мы до сих пор пишем друг другу.",
+       "Настоящие письма? На бумаге?"
+      ],
+      "a": "Он был человеком, любившим и науку, и музыку.",
+      "why": "[[Он был человеком, любившим и науку, и музыку.]]",
+      "say": "Он был человеком, любившим и науку, и музыку."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это мой учитель, воспитавший целое поколение врачей.",
+       "Он был человеком, любившим и науку, и музыку.",
+       "А где женщина, сделавшая эту фотографию?",
+       "Конечно! Для нашего поколения письмо — большая ценность."
+      ],
+      "a": "А где женщина, сделавшая эту фотографию?",
+      "why": "[[А где женщина, сделавшая эту фотографию?]]",
+      "say": "А где женщина, сделавшая эту фотографию?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Конечно! Для нашего поколения письмо — большая ценность.",
+       "Он был человеком, любившим и науку, и музыку.",
+       "Моя подруга уехала в Москву, но мы до сих пор пишем друг другу.",
+       "А почему он держит скрипку?"
+      ],
+      "a": "Моя подруга уехала в Москву, но мы до сих пор пишем друг другу.",
+      "why": "[[Моя подруга уехала в Москву, но мы до сих пор пишем друг другу.]]",
+      "say": "Моя подруга уехала в Москву, но мы до сих пор пишем друг другу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Настоящие письма? На бумаге?",
+       "А где женщина, сделавшая эту фотографию?",
+       "Моя подруга уехала в Москву, но мы до сих пор пишем друг другу.",
+       "Бабушка, кто этот мужчина, стоящий рядом с тобой?"
+      ],
+      "a": "Настоящие письма? На бумаге?",
+      "why": "[[Настоящие письма? На бумаге?]]",
+      "say": "Настоящие письма? На бумаге?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Настоящие письма? На бумаге?",
+       "Это мой учитель, воспитавший целое поколение врачей.",
+       "А где женщина, сделавшая эту фотографию?",
+       "Конечно! Для нашего поколения письмо — большая ценность."
+      ],
+      "a": "Конечно! Для нашего поколения письмо — большая ценность.",
+      "why": "[[Конечно! Для нашего поколения письмо — большая ценность.]]",
+      "say": "Конечно! Для нашего поколения письмо — большая ценность."
+     },
+     {
+      "t": "mcq",
+      "q": "Buvining ustozi kim bo‘lgan?",
+      "opts": [
+       "shoir",
+       "shifokorlar avlodini tarbiyalagan ustoz",
+       "fotograf",
+       "mashhur skripkachi"
+      ],
+      "a": "shifokorlar avlodini tarbiyalagan ustoz",
+      "why": "[[Это мой учитель, воспитавший целое поколение врачей.]]",
+      "say": "Это мой учитель, воспитавший целое поколение врачей."
+     },
+     {
+      "t": "mcq",
+      "q": "Suratni olgan ayol hozir qayerda?",
+      "opts": [
+       "Buxoroda",
+       "shu uyda",
+       "Toshkentda",
+       "Moskvada"
+      ],
+      "a": "Moskvada",
+      "why": "[[Моя подруга уехала в Москву]]",
+      "say": "А где женщина, сделавшая эту фотографию? Моя подруга уехала в Москву, но мы до сих пор пишем друг другу."
+     },
+     {
+      "t": "mcq",
+      "q": "Buvining avlodi uchun nima qadrli?",
+      "opts": [
+       "xat",
+       "surat",
+       "skripka",
+       "telefon"
+      ],
+      "a": "xat",
+      "why": "[[Для нашего поколения письмо — большая ценность.]]",
+      "say": "Конечно! Для нашего поколения письмо — большая ценность."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Oilangizdagi keksa odam haqida yozing: u nimalarni ko‘rgan, nima qilgan. -вший sifatdoshlaridan foydalaning (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Мой дедушка — человек, много видевший в жизни. Он родился в маленьком селе и стал первым врачом, приехавшим работать в наш район. Люди, знавшие его тогда, до сих пор говорят о нём с уважением. Бабушка, работавшая рядом с ним, была медсестрой. Они воспитали четверых детей. Я люблю слушать рассказы дедушки, прожившего такую интересную жизнь. Его мудрость помогает мне в трудные дни.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 229,
+  "title": "Переехавшие в столицу",
+  "focus": "-ший, -шедший va -вшийся shakllarini ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Переехавшие в столицу",
+    "min": 12,
+    "explain": "**1. -ший (в siz):** o‘tgan zamon erkak rodi **undosh** bilan tugasa, undoshdan keyin **-ший** keladi:\n[[нёс]] → [[нёсший]] — ko‘targan\n[[вёз]] → [[вёзший]] — tashigan\n[[помог]] → [[помогший]] — yordam bergan\n[[вырос]] → [[выросший]] — ulg‘aygan\n[[привык]] → [[привыкший]] — o‘rgangan (ko‘nikkan)\n[[умер]] → [[умерший]] — vafot etgan\n\n**2. идти va uning oilasi — -шедший:**\n[[шёл]] → [[шедший]]; [[пришёл]] → [[пришедший]]; [[ушёл]] → [[ушедший]]; [[нашёл]] → [[нашедший]]\n[[Девушка, пришедшая к нам, говорит по-корейски.]] — Bizga kelgan qiz koreyscha gapiradi.\nLekin **ехать** — odatdagidek: [[ехавший]], [[приехавший]], [[переехавший]].\n\n**3. вести:** [[привёл]] → [[приведший]]; [[перевёл]] → [[переведший]] (o‘zak **-вед-**, urg‘u: привЕдший).\n\n**4. -ся li fe’llar** — doim **-ся**: [[родившийся]], [[вернувшаяся]], [[научившиеся]]\n[[Дети, родившиеся в столице, редко видят горы.]] — Poytaxtda tug‘ilgan bolalar tog‘ni kam ko‘radi.\n[[Мой земляк, вернувшийся домой, открыл кафе.]] — Uyga qaytgan yurtdoshim kafe ochdi.\n\n**Yana misollar:**\n[[Человек, выросший в деревне, любит тишину.]] — Qishloqda o‘sgan odam jimlikni sevadi.\n[[Мы благодарны другу, помогшему нам с квартирой.]] — Kvartira masalasida yordam bergan do‘stimizdan minnatdormiz.\n\n⚠️ Aldamchi: [[провинция]] — poytaxtdan uzoq joy, viloyat tarafi; ba’zan «chekka, qoloq joy» ohangi bor. [[Приезжий]] — boshqa joydan kelgan odam.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Человек, вырос___ в горах, не боится холода.]]",
+      "opts": [
+       "вший",
+       "ший",
+       "щий",
+       "шедший"
+      ],
+      "a": "ший",
+      "why": "[[вырос]] undosh bilan tugaydi → [[выросший]].",
+      "sayA": "Человек, выросший в горах, не боится холода."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Женщина, при___ к нам вчера, — моя землячка.]] (kelgan)",
+      "opts": [
+       "ходящая",
+       "шедший",
+       "шёвшая",
+       "шедшая"
+      ],
+      "a": "шедшая",
+      "why": "[[пришла]] → [[пришедшая]].",
+      "sayA": "Женщина, пришедшая к нам вчера, — моя землячка."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дети, роди___ в Ташкенте, знают два языка.]]",
+      "opts": [
+       "вшийся",
+       "вшиеся",
+       "вшаяся",
+       "вшиесь"
+      ],
+      "a": "вшиеся",
+      "why": "-ся doim -ся bo‘lib qoladi: [[родившиеся]].",
+      "sayA": "Дети, родившиеся в Ташкенте, знают два языка."
+     },
+     {
+      "t": "mcq",
+      "q": "«Menga yordam bergan do‘st»:",
+      "opts": [
+       "друг, помогавшийся мне",
+       "друг, помогшая мне",
+       "друг, помогший мне",
+       "друг, помогвший мне"
+      ],
+      "a": "друг, помогший мне",
+      "why": "[[помог]] → [[помогший]].",
+      "sayA": "помог"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы встретили студента, приех___ из Самарканда.]]",
+      "opts": [
+       "авший",
+       "шедшего",
+       "авшему",
+       "авшего"
+      ],
+      "a": "авшего",
+      "why": "[[студента]] — vinitelniy (jonli): [[приехавшего]].",
+      "sayA": "Мы встретили студента, приехавшего из Самарканда."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я человек, не привыкший к шуму.]] — ma’nosi?",
+      "opts": [
+       "Men shovqin qiladigan odamman.",
+       "Men shovqinni yaxshi ko‘raman.",
+       "Men shovqinga o‘rganmagan odamman.",
+       "Men shovqinga o‘rganib qoldim."
+      ],
+      "a": "Men shovqinga o‘rganmagan odamman.",
+      "why": "[[привык]] → [[привыкший]]; «не» — inkor.",
+      "say": "Я человек, не привыкший к шуму."
+     },
+     {
+      "t": "gap",
+      "q": "«Kalitni topgan bola» (найти): мальчик, ___ ключи",
+      "a": "нашедший",
+      "why": "[[нашёл]] → [[нашедший]].",
+      "sayA": "нашёл"
+     },
+     {
+      "t": "gap",
+      "q": "«Vatanga qaytgan ayol» (вернуться): женщина, ___ на родину",
+      "a": "вернувшаяся",
+      "why": "[[вернулась]] → [[вернувшаяся]].",
+      "sayA": "вернулась"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "мегаполис",
+      "pos": "",
+      "uz": "megapolis, ulkan shahar",
+      "ex": "Жизнь в мегаполисе очень быстрая. — Megapolisda hayot juda tez",
+      "pic": "🌆"
+     },
+     {
+      "w": "провинция",
+      "pos": "",
+      "uz": "viloyat, chekka hudud",
+      "ex": "Жизнь в провинции спокойнее. — Viloyatda hayot tinchroq",
+      "pic": "🌾"
+     },
+     {
+      "w": "приезжий",
+      "pos": "",
+      "uz": "boshqa joydan kelgan odam",
+      "ex": "Приезжему трудно найти жильё. — Kelgindiga uy topish qiyin",
+      "pic": "🧳"
+     },
+     {
+      "w": "переселенец",
+      "pos": "",
+      "uz": "ko‘chib kelgan odam",
+      "ex": "Переселенцы быстро нашли работу. — Ko‘chib kelganlar tez ish topdi",
+      "pic": "🧳"
+     },
+     {
+      "w": "коренной",
+      "pos": "",
+      "uz": "tub (joylik)",
+      "ex": "Анна — коренная москвичка. — Anna — tub moskvalik",
+      "pic": "🌳"
+     },
+     {
+      "w": "привыкать",
+      "pos": "",
+      "uz": "o‘rganmoq, ko‘nikmoq",
+      "ex": "Дети быстро привыкают к школе. — Bolalar maktabga tez ko‘nikadi",
+      "pic": "🔄"
+     },
+     {
+      "w": "тоска",
+      "pos": "",
+      "uz": "sog‘inch, g‘ussa",
+      "ex": "Тоска по дому прошла не сразу. — Uy sog‘inchi darrov o‘tmadi",
+      "pic": "😔"
+     },
+     {
+      "w": "родина",
+      "pos": "",
+      "uz": "vatan",
+      "ex": "Каждый любит свою родину. — Har kim o‘z vatanini sevadi",
+      "pic": "🏞️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«tub (joylik)» ruschada qaysi?",
+      "opts": [
+       "умный",
+       "бассейн",
+       "коренной",
+       "обсуждать"
+      ],
+      "a": "коренной",
+      "why": "[[Анна — коренная москвичка.]] — Anna — tub moskvalik.",
+      "sayA": "коренной"
+     },
+     {
+      "t": "mcq",
+      "q": "[[коренной]] — ma’nosi?",
+      "opts": [
+       "yillik (sana)",
+       "rad etmoq, bosh tortmoq",
+       "tub (joylik)",
+       "kiosk, do‘koncha"
+      ],
+      "a": "tub (joylik)",
+      "why": "[[Анна — коренная москвичка.]] — Anna — tub moskvalik.",
+      "say": "коренной"
+     },
+     {
+      "t": "mcq",
+      "q": "«viloyat, chekka hudud» ruschada qaysi?",
+      "opts": [
+       "провинция",
+       "раскопки",
+       "сериал",
+       "переходить"
+      ],
+      "a": "провинция",
+      "why": "[[Жизнь в провинции спокойнее.]] — Viloyatda hayot tinchroq.",
+      "sayA": "провинция"
+     },
+     {
+      "t": "mcq",
+      "q": "[[переселенец]] — ma’nosi?",
+      "opts": [
+       "ko‘chib kelgan odam",
+       "ruxsat bermoq",
+       "bu yerda",
+       "avlod, zurriyot"
+      ],
+      "a": "ko‘chib kelgan odam",
+      "why": "[[Переселенцы быстро нашли работу.]] — Ko‘chib kelganlar tez ish topdi.",
+      "say": "переселенец"
+     },
+     {
+      "t": "mcq",
+      "q": "«boshqa joydan kelgan odam» ruschada qaysi?",
+      "opts": [
+       "капли",
+       "приезжий",
+       "соседка",
+       "слон"
+      ],
+      "a": "приезжий",
+      "why": "[[Приезжему трудно найти жильё.]] — Kelgindiga uy topish qiyin.",
+      "sayA": "приезжий"
+     },
+     {
+      "t": "mcq",
+      "q": "«sog‘inch, g‘ussa» ruschada qaysi?",
+      "opts": [
+       "заканчивать",
+       "тоска",
+       "риск",
+       "отпуск"
+      ],
+      "a": "тоска",
+      "why": "[[Тоска по дому прошла не сразу.]] — Uy sog‘inchi darrov o‘tmadi.",
+      "sayA": "тоска"
+     },
+     {
+      "t": "mcq",
+      "q": "[[провинция]] — ma’nosi?",
+      "opts": [
+       "rekord",
+       "gapirmoq",
+       "viloyat, chekka hudud",
+       "vitamin"
+      ],
+      "a": "viloyat, chekka hudud",
+      "why": "[[Жизнь в провинции спокойнее.]] — Viloyatda hayot tinchroq.",
+      "say": "провинция"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tub (joylik)",
+       "kiyib yurmoq",
+       "yashil",
+       "tirnalgan joy"
+      ],
+      "a": "tub (joylik)",
+      "why": "[[коренной]] — tub (joylik).",
+      "say": "коренной"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приезжий]] — ma’nosi?",
+      "opts": [
+       "almashtirmoq (pul)",
+       "boshqa joydan kelgan odam",
+       "xlopushka (konfetti otadigan)",
+       "tablo"
+      ],
+      "a": "boshqa joydan kelgan odam",
+      "why": "[[Приезжему трудно найти жильё.]] — Kelgindiga uy topish qiyin.",
+      "say": "приезжий"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘chib kelgan odam» ruschada qaysi?",
+      "opts": [
+       "переселенец",
+       "взвешивать",
+       "очки",
+       "общежитие"
+      ],
+      "a": "переселенец",
+      "why": "[[Переселенцы быстро нашли работу.]] — Ko‘chib kelganlar tez ish topdi.",
+      "sayA": "переселенец"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qo‘shni (erkak)",
+       "koptok o‘ynatmoq, jonglyorlik qilmoq",
+       "bolta",
+       "boshqa joydan kelgan odam"
+      ],
+      "a": "boshqa joydan kelgan odam",
+      "why": "[[приезжий]] — boshqa joydan kelgan odam.",
+      "say": "приезжий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[привыкать]] — ma’nosi?",
+      "opts": [
+       "o‘n",
+       "xayr (rasmiy)",
+       "rahbar",
+       "o‘rganmoq, ko‘nikmoq"
+      ],
+      "a": "o‘rganmoq, ko‘nikmoq",
+      "why": "[[Дети быстро привыкают к школе.]] — Bolalar maktabga tez ko‘nikadi.",
+      "say": "привыкать"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘rganmoq, ko‘nikmoq» ruschada qaysi?",
+      "opts": [
+       "привыкать",
+       "каникулы",
+       "пить",
+       "гантель"
+      ],
+      "a": "привыкать",
+      "why": "[[Дети быстро привыкают к школе.]] — Bolalar maktabga tez ko‘nikadi.",
+      "sayA": "привыкать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "vatan",
+       "ustun, kolonna",
+       "viza",
+       "tarqatmoq"
+      ],
+      "a": "vatan",
+      "why": "[[родина]] — vatan.",
+      "say": "родина"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мегаполис]] — ma’nosi?",
+      "opts": [
+       "flyaga, suv idishi",
+       "eslamoq",
+       "qizcha, qiz bola",
+       "megapolis, ulkan shahar"
+      ],
+      "a": "megapolis, ulkan shahar",
+      "why": "[[Жизнь в мегаполисе очень быстрая.]] — Megapolisda hayot juda tez.",
+      "say": "мегаполис"
+     },
+     {
+      "t": "mcq",
+      "q": "[[родина]] — ma’nosi?",
+      "opts": [
+       "attraksion",
+       "vatan",
+       "yillik (sana)",
+       "yomon"
+      ],
+      "a": "vatan",
+      "why": "[[Каждый любит свою родину.]] — Har kim o‘z vatanini sevadi.",
+      "say": "родина"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘rganmoq, ko‘nikmoq",
+       "nihoyat",
+       "osmon",
+       "nashriyot"
+      ],
+      "a": "o‘rganmoq, ko‘nikmoq",
+      "why": "[[привыкать]] — o‘rganmoq, ko‘nikmoq.",
+      "say": "привыкать"
+     },
+     {
+      "t": "mcq",
+      "q": "«megapolis, ulkan shahar» ruschada qaysi?",
+      "opts": [
+       "благотворительность",
+       "мегаполис",
+       "поход",
+       "стул"
+      ],
+      "a": "мегаполис",
+      "why": "[[Жизнь в мегаполисе очень быстрая.]] — Megapolisda hayot juda tez.",
+      "sayA": "мегаполис"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тоска]] — ma’nosi?",
+      "opts": [
+       "sovg‘a",
+       "ip",
+       "sog‘inch, g‘ussa",
+       "ro‘parada"
+      ],
+      "a": "sog‘inch, g‘ussa",
+      "why": "[[Тоска по дому прошла не сразу.]] — Uy sog‘inchi darrov o‘tmadi.",
+      "say": "тоска"
+     },
+     {
+      "t": "mcq",
+      "q": "«vatan» ruschada qaysi?",
+      "opts": [
+       "хлопушка",
+       "понимать",
+       "насморк",
+       "родина"
+      ],
+      "a": "родина",
+      "why": "[[Каждый любит свою родину.]] — Har kim o‘z vatanini sevadi.",
+      "sayA": "родина"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Алишер вырос в небольшом городе, а после школы переехал в столицу.\nПервые месяцы были трудными. Юноше, привыкшему к тишине, мешал шум машин. Он никого не знал и каждый вечер звонил домой.\nОднажды в автобусе он увидел старушку, забывшую на сиденье сумку. Алишер выбежал за ней и догнал её у рынка.\n— Спасибо, сынок! Откуда ты? — спросила она.\nАлишер ответил, и женщина всплеснула руками: она родилась на соседней улице!\nБабушка Зухра, уехавшая из родного города пятьдесят лет назад, пригласила его в гости.\nЗа столом сидели люди, приехавшие в столицу из разных мест: врач, выросшая в горах, строитель, вернувшийся из-за границы, и студентка, недавно поступившая в университет.\nКаждое воскресенье они собирались у бабушки Зухры, готовили домашнюю еду и помогали друг другу.\nТоска прошла. Через год Алишер сам встретил на вокзале парня, растерянно стоявшего с чемоданом.\n— Первый раз в столице? — улыбнулся он. — Пойдём, я познакомлю тебя с земляками.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Alisherga dastlab nima xalaqit berardi?",
+      "opts": [
+       "pul yo‘qligi",
+       "mashinalar shovqini",
+       "qattiq sovuq",
+       "til bilmasligi"
+      ],
+      "a": "mashinalar shovqini",
+      "why": "[[Юноше, привыкшему к тишине, мешал шум машин.]]",
+      "sayA": "Юноше, привыкшему к тишине, мешал шум машин."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisher kampir bilan qanday tanishdi?",
+      "opts": [
+       "bir uyda yashar edi",
+       "yo‘l so‘radi",
+       "unutgan sumkasini yetkazib berdi",
+       "bozorda yordam berdi"
+      ],
+      "a": "unutgan sumkasini yetkazib berdi",
+      "why": "[[он увидел старушку, забывшую на сиденье сумку]]",
+      "sayA": "он увидел старушку, забывшую на сиденье сумку"
+     },
+     {
+      "t": "mcq",
+      "q": "Mehmonlar orasida kim chet eldan qaytgan?",
+      "opts": [
+       "bobo",
+       "quruvchi",
+       "talaba qiz",
+       "shifokor"
+      ],
+      "a": "quruvchi",
+      "why": "[[строитель, вернувшийся из-за границы]]",
+      "sayA": "строитель, вернувшийся из-за границы"
+     },
+     {
+      "t": "mcq",
+      "q": "Bir yildan keyin Alisher nima qildi?",
+      "opts": [
+       "uyiga qaytib ketdi",
+       "chet elga ketdi",
+       "yangi kelgan yigitga yordam berdi",
+       "kampirning uyini oldi"
+      ],
+      "a": "yangi kelgan yigitga yordam berdi",
+      "why": "[[Пойдём, я познакомлю тебя с земляками.]]",
+      "sayA": "Пойдём, я познакомлю тебя с земляками."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Как ты привык к столице?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Сардор, ты коренной житель или приезжий?\nB: Я приезжий, родился и вырос в Термезе.\nA: Трудно было привыкать к столице?\nB: Сначала очень. Но мне повезло: помог сосед, тоже приехавший с юга.\nA: А работу ты нашёл сам?\nB: Нет, мне помогла девушка, учившаяся со мной в школе.\nA: Скучаешь по родине?\nB: Конечно, человек, выросший у реки, всегда скучает по воде.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А работу ты нашёл сам?",
+       "Нет, мне помогла девушка, учившаяся со мной в школе.",
+       "Я приезжий, родился и вырос в Термезе.",
+       "Сардор, ты коренной житель или приезжий?"
+      ],
+      "a": "Сардор, ты коренной житель или приезжий?",
+      "why": "[[Сардор, ты коренной житель или приезжий?]]",
+      "say": "Сардор, ты коренной житель или приезжий?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сардор, ты коренной житель или приезжий?",
+       "Я приезжий, родился и вырос в Термезе.",
+       "Нет, мне помогла девушка, учившаяся со мной в школе.",
+       "Трудно было привыкать к столице?"
+      ],
+      "a": "Я приезжий, родился и вырос в Термезе.",
+      "why": "[[Я приезжий, родился и вырос в Термезе.]]",
+      "say": "Я приезжий, родился и вырос в Термезе."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Конечно, человек, выросший у реки, всегда скучает по воде.",
+       "Трудно было привыкать к столице?",
+       "Сардор, ты коренной житель или приезжий?",
+       "Нет, мне помогла девушка, учившаяся со мной в школе."
+      ],
+      "a": "Трудно было привыкать к столице?",
+      "why": "[[Трудно было привыкать к столице?]]",
+      "say": "Трудно было привыкать к столице?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сардор, ты коренной житель или приезжий?",
+       "Сначала очень. Но мне повезло: помог сосед, тоже приехавший с юга.",
+       "Трудно было привыкать к столице?",
+       "Скучаешь по родине?"
+      ],
+      "a": "Сначала очень. Но мне повезло: помог сосед, тоже приехавший с юга.",
+      "why": "[[Сначала очень. Но мне повезло: помог сосед, тоже приехавший с юга.]]",
+      "say": "Сначала очень. Но мне повезло: помог сосед, тоже приехавший с юга."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А работу ты нашёл сам?",
+       "Трудно было привыкать к столице?",
+       "Нет, мне помогла девушка, учившаяся со мной в школе.",
+       "Сардор, ты коренной житель или приезжий?"
+      ],
+      "a": "А работу ты нашёл сам?",
+      "why": "[[А работу ты нашёл сам?]]",
+      "say": "А работу ты нашёл сам?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сардор, ты коренной житель или приезжий?",
+       "Трудно было привыкать к столице?",
+       "А работу ты нашёл сам?",
+       "Нет, мне помогла девушка, учившаяся со мной в школе."
+      ],
+      "a": "Нет, мне помогла девушка, учившаяся со мной в школе.",
+      "why": "[[Нет, мне помогла девушка, учившаяся со мной в школе.]]",
+      "say": "Нет, мне помогла девушка, учившаяся со мной в школе."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сначала очень. Но мне повезло: помог сосед, тоже приехавший с юга.",
+       "А работу ты нашёл сам?",
+       "Скучаешь по родине?",
+       "Нет, мне помогла девушка, учившаяся со мной в школе."
+      ],
+      "a": "Скучаешь по родине?",
+      "why": "[[Скучаешь по родине?]]",
+      "say": "Скучаешь по родине?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я приезжий, родился и вырос в Термезе.",
+       "Нет, мне помогла девушка, учившаяся со мной в школе.",
+       "А работу ты нашёл сам?",
+       "Конечно, человек, выросший у реки, всегда скучает по воде."
+      ],
+      "a": "Конечно, человек, выросший у реки, всегда скучает по воде.",
+      "why": "[[Конечно, человек, выросший у реки, всегда скучает по воде.]]",
+      "say": "Конечно, человек, выросший у реки, всегда скучает по воде."
+     },
+     {
+      "t": "mcq",
+      "q": "Sardor qayerda tug‘ilgan?",
+      "opts": [
+       "Termizda",
+       "Buxoroda",
+       "Moskvada",
+       "Toshkentda"
+      ],
+      "a": "Termizda",
+      "why": "[[Я приезжий, родился и вырос в Термезе.]]",
+      "say": "Я приезжий, родился и вырос в Термезе."
+     },
+     {
+      "t": "mcq",
+      "q": "Ish topishda kim yordam berdi?",
+      "opts": [
+       "o‘qituvchisi",
+       "qo‘shnisi",
+       "maktabdoshi bo‘lgan qiz",
+       "akasi"
+      ],
+      "a": "maktabdoshi bo‘lgan qiz",
+      "why": "[[мне помогла девушка, учившаяся со мной в школе]]",
+      "say": "Нет, мне помогла девушка, учившаяся со мной в школе."
+     },
+     {
+      "t": "mcq",
+      "q": "Sardor nimani sog‘inadi?",
+      "opts": [
+       "tog‘ni",
+       "bozorni",
+       "suvni, daryoni",
+       "maktabni"
+      ],
+      "a": "suvni, daryoni",
+      "why": "[[человек, выросший у реки, всегда скучает по воде]]",
+      "say": "Конечно, человек, выросший у реки, всегда скучает по воде."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Boshqa shaharga ko‘chgan odam haqida yozing. -ший, -шедший, -вшийся sifatdoshlaridan foydalaning (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Моя подруга Лола родилась в Хиве, а сейчас живёт в столице. Девушке, выросшей в маленьком городе, сначала было трудно. Она не знала никого и скучала по дому. Помогла ей женщина, приехавшая из того же города двадцать лет назад. Лола жила у неё первый месяц. Потом она нашла работу и встретила друзей, переехавших в столицу раньше. Теперь Лола помогает студентам, пришедшим в её компанию на практику.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 230,
+  "title": "Служащие, учащиеся, прохожие",
+  "focus": "«Который» ni sifatdoshga almashtirasiz va otga aylangan sifatdoshlarni bilib olasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Служащие, учащиеся, прохожие",
+    "min": 12,
+    "explain": "**1. «который» → sifatdosh.** Faqat **который / которая / которое / которые ega (imenitelniy)** bo‘lsa, faol sifatdosh qo‘yiladi:\nHozirgi zamon: [[человек, который ведёт урок]] → [[человек, ведущий урок]] — dars olib borayotgan odam\nO‘tgan zamon: [[человек, который вёл урок]] → [[человек, ведший урок]] — dars olib borgan odam\n[[врач, который спас ребёнка]] → [[врач, спасший ребёнка]] — bolani qutqargan shifokor\n\n**Almashtirib bo‘lmaydi:**\n«который» boshqa kelishikda: [[книга, которую я читаю]] — men o‘qiyotgan kitob (ega — я)\nkelasi zamon: [[друг, который приедет завтра]] — ertaga keladigan do‘st\n«бы» bilan: [[человек, который помог бы нам]] — bizga yordam beradigan odam bo‘lsa edi\n\n**2. Otga aylangan sifatdoshlar** — sifat kabi turlanadi:\n[[учащийся]] — o‘quvchi, [[служащий]] — xizmatchi, [[трудящийся]] — mehnatkash\n[[ведущий]] — boshlovchi, [[управляющий]] — boshqaruvchi, [[начинающий]] — endi boshlagan\n[[будущее]] — kelajak, [[настоящее]] — hozirgi zamon, [[прошедшее]] — o‘tmish\n[[У ведущей красивый голос.]] — Boshlovchi qizning ovozi chiroyli.\n[[Мы думаем о будущем.]] — Biz kelajak haqida o‘ylaymiz.\n[[Банк ищет новых служащих.]] — Bank yangi xizmatchilar izlayapti.\n\n**3. Sifatga aylanganlari:** [[настоящий друг]] — haqiqiy do‘st, [[следующий день]] — keyingi kun, [[блестящий ответ]] — ajoyib javob, [[подходящая работа]] — mos ish.\n\n⚠️ Aldamchi: [[прохожий]] — o‘tkinchi (ko‘chadan o‘tib ketayotgan odam); bu tayyor ot, shuning uchun **-щий** yo‘q («прохожащий» deb bo‘lmaydi). [[Проходящий]] esa sifatdosh — o‘tib ketayotgan.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«Книга, которую я читаю» ni faol sifatdosh bilan aytib bo‘ladimi?",
+      "opts": [
+       "Ha: книга, читавшая я.",
+       "Yo‘q, chunki «которую» ega emas.",
+       "Yo‘q, chunki «читать» II tuslanish.",
+       "Ha: книга, читающая меня."
+      ],
+      "a": "Yo‘q, chunki «которую» ega emas.",
+      "why": "Ega — я, «которую» — vinitelniy, shuning uchun faol sifatdosh bo‘lmaydi."
+     },
+     {
+      "t": "mcq",
+      "q": "«Врач, который спас ребёнка»:",
+      "opts": [
+       "врач, спасающий ребёнка",
+       "врач, спасший ребёнок",
+       "врач, спасший ребёнка",
+       "врач, спасшая ребёнка"
+      ],
+      "a": "врач, спасший ребёнка",
+      "why": "[[спас]] → [[спасший]].",
+      "sayA": "спас"
+     },
+     {
+      "t": "mcq",
+      "q": "«Haqiqiy do‘st»:",
+      "opts": [
+       "настоящий друг",
+       "стоящийся друг",
+       "следующий друг",
+       "бывший друг"
+      ],
+      "a": "настоящий друг",
+      "why": "[[настоящий]] — haqiqiy.",
+      "sayA": "настоящий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы думаем о будущ___.]] (kelajak)",
+      "opts": [
+       "ем",
+       "ему",
+       "ее",
+       "его"
+      ],
+      "a": "ем",
+      "why": "[[о чём?]] Predlojniy: [[о будущем]].",
+      "sayA": "Мы думаем о будущем."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Друг, ___ завтра, привезёт книги.]]",
+      "opts": [
+       "приезжавший",
+       "приедущий",
+       "приехавший",
+       "который приедет"
+      ],
+      "a": "который приедет",
+      "why": "Kelasi zamonda faol sifatdosh yo‘q: [[который приедет]].",
+      "sayA": "Друг, который приедет завтра, привезёт книги."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Человек, ___ вчера этот вечер, работает на радио.]] (olib borgan)",
+      "opts": [
+       "ведущая",
+       "ведший",
+       "ведущие",
+       "ведшая"
+      ],
+      "a": "ведший",
+      "why": "O‘tgan zamon, erkak rodi: [[ведший]].",
+      "sayA": "Человек, ведший вчера этот вечер, работает на радио."
+     },
+     {
+      "t": "gap",
+      "q": "«Студентка, которая учится в Москве» → студентка, ___ в Москве",
+      "a": "учащаяся",
+      "why": "[[они учатся]] → [[учащаяся]].",
+      "sayA": "они учатся"
+     },
+     {
+      "t": "gap",
+      "q": "«Keyingi kuni» (следовать): на ___ день",
+      "a": "следующий",
+      "why": "[[на следующий день]] — vinitelniy, erkak rodi.",
+      "sayA": "на следующий день"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "учащийся",
+      "pos": "",
+      "uz": "o‘quvchi, o‘quvchi-talaba",
+      "ex": "Учащиеся колледжа посадили сад. — Kollej o‘quvchilari bog‘ qildi",
+      "pic": "🎒"
+     },
+     {
+      "w": "служащий",
+      "pos": "",
+      "uz": "xizmatchi",
+      "ex": "Отец работал служащим в банке. — Otam bankda xizmatchi bo‘lib ishlagan",
+      "pic": "👔"
+     },
+     {
+      "w": "трудящийся",
+      "pos": "",
+      "uz": "mehnatkash",
+      "ex": "Трудящимся нужен хороший отдых. — Mehnatkashlarga yaxshi dam olish kerak",
+      "pic": "👷"
+     },
+     {
+      "w": "безработный",
+      "pos": "",
+      "uz": "ishsiz",
+      "ex": "Безработный ищет новое место. — Ishsiz odam yangi joy izlayapti",
+      "pic": "🔍"
+     },
+     {
+      "w": "заведующий",
+      "pos": "",
+      "uz": "mudir",
+      "ex": "Заведующий библиотекой встретил гостей. — Kutubxona mudiri mehmonlarni kutib oldi",
+      "pic": "🗂️"
+     },
+     {
+      "w": "отдыхающий",
+      "pos": "",
+      "uz": "dam oluvchi",
+      "ex": "Отдыхающие гуляли по берегу моря. — Dam oluvchilar dengiz bo‘yida sayr qilishdi",
+      "pic": "🏖️"
+     },
+     {
+      "w": "управляющий",
+      "pos": "",
+      "uz": "boshqaruvchi",
+      "ex": "Управляющий гостиницей ответил вежливо. — Mehmonxona boshqaruvchisi odob bilan javob berdi",
+      "pic": "🗝️"
+     },
+     {
+      "w": "начинающий",
+      "pos": "",
+      "uz": "endi boshlagan",
+      "ex": "Это курс для начинающих водителей. — Bu yangi haydovchilar uchun kurs",
+      "pic": "🔰"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«boshqaruvchi» ruschada qaysi?",
+      "opts": [
+       "управляющий",
+       "образование",
+       "вовремя",
+       "перекрёсток"
+      ],
+      "a": "управляющий",
+      "why": "[[Управляющий гостиницей ответил вежливо.]] — Mehmonxona boshqaruvchisi odob bilan javob berdi.",
+      "sayA": "управляющий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[трудящийся]] — ma’nosi?",
+      "opts": [
+       "erkatoy, mehribon",
+       "mehnatkash",
+       "uya (qush uyasi)",
+       "pochta qutisi"
+      ],
+      "a": "mehnatkash",
+      "why": "[[Трудящимся нужен хороший отдых.]] — Mehnatkashlarga yaxshi dam olish kerak.",
+      "say": "трудящийся"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shoshilinch",
+       "manzil",
+       "boshqaruvchi",
+       "qizcha, qiz bola"
+      ],
+      "a": "boshqaruvchi",
+      "why": "[[управляющий]] — boshqaruvchi.",
+      "say": "управляющий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[начинающий]] — ma’nosi?",
+      "opts": [
+       "o‘ram, qadoq",
+       "xayriya",
+       "veterinar, mol doktori",
+       "endi boshlagan"
+      ],
+      "a": "endi boshlagan",
+      "why": "[[Это курс для начинающих водителей.]] — Bu yangi haydovchilar uchun kurs.",
+      "say": "начинающий"
+     },
+     {
+      "t": "mcq",
+      "q": "«mehnatkash» ruschada qaysi?",
+      "opts": [
+       "трудящийся",
+       "корабль",
+       "выпуск новостей",
+       "загадка"
+      ],
+      "a": "трудящийся",
+      "why": "[[Трудящимся нужен хороший отдых.]] — Mehnatkashlarga yaxshi dam olish kerak.",
+      "sayA": "трудящийся"
+     },
+     {
+      "t": "mcq",
+      "q": "«ishsiz» ruschada qaysi?",
+      "opts": [
+       "эфир",
+       "масло",
+       "ухо",
+       "безработный"
+      ],
+      "a": "безработный",
+      "why": "[[Безработный ищет новое место.]] — Ishsiz odam yangi joy izlayapti.",
+      "sayA": "безработный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[безработный]] — ma’nosi?",
+      "opts": [
+       "oliygoh o‘qituvchisi",
+       "ishsiz",
+       "shoshilmoq",
+       "sayyoh, turist"
+      ],
+      "a": "ishsiz",
+      "why": "[[Безработный ищет новое место.]] — Ishsiz odam yangi joy izlayapti.",
+      "say": "безработный"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sahna pardasi",
+       "mudir",
+       "minora",
+       "imtihonlar davri"
+      ],
+      "a": "mudir",
+      "why": "[[заведующий]] — mudir.",
+      "say": "заведующий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[учащийся]] — ma’nosi?",
+      "opts": [
+       "tanaffus",
+       "o‘quvchi, o‘quvchi-talaba",
+       "shivirlab",
+       "dastur"
+      ],
+      "a": "o‘quvchi, o‘quvchi-talaba",
+      "why": "[[Учащиеся колледжа посадили сад.]] — Kollej o‘quvchilari bog‘ qildi.",
+      "say": "учащийся"
+     },
+     {
+      "t": "mcq",
+      "q": "«mudir» ruschada qaysi?",
+      "opts": [
+       "класть",
+       "заведующий",
+       "организатор",
+       "статья"
+      ],
+      "a": "заведующий",
+      "why": "[[Заведующий библиотекой встретил гостей.]] — Kutubxona mudiri mehmonlarni kutib oldi.",
+      "sayA": "заведующий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[служащий]] — ma’nosi?",
+      "opts": [
+       "yerto‘la",
+       "tanishuv",
+       "to‘lov",
+       "xizmatchi"
+      ],
+      "a": "xizmatchi",
+      "why": "[[Отец работал служащим в банке.]] — Otam bankda xizmatchi bo‘lib ishlagan.",
+      "say": "служащий"
+     },
+     {
+      "t": "mcq",
+      "q": "«endi boshlagan» ruschada qaysi?",
+      "opts": [
+       "лампа",
+       "портфель",
+       "встреча",
+       "начинающий"
+      ],
+      "a": "начинающий",
+      "why": "[[Это курс для начинающих водителей.]] — Bu yangi haydovchilar uchun kurs.",
+      "sayA": "начинающий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[заведующий]] — ma’nosi?",
+      "opts": [
+       "oluvchi",
+       "keksa",
+       "mudir",
+       "xato"
+      ],
+      "a": "mudir",
+      "why": "[[Заведующий библиотекой встретил гостей.]] — Kutubxona mudiri mehmonlarni kutib oldi.",
+      "say": "заведующий"
+     },
+     {
+      "t": "mcq",
+      "q": "«xizmatchi» ruschada qaysi?",
+      "opts": [
+       "дерево",
+       "редакция",
+       "служащий",
+       "родина"
+      ],
+      "a": "служащий",
+      "why": "[[Отец работал служащим в банке.]] — Otam bankda xizmatchi bo‘lib ishlagan.",
+      "sayA": "служащий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отдыхающий]] — ma’nosi?",
+      "opts": [
+       "qutqaruvchi",
+       "bir vaqtda",
+       "yomg‘ir",
+       "dam oluvchi"
+      ],
+      "a": "dam oluvchi",
+      "why": "[[Отдыхающие гуляли по берегу моря.]] — Dam oluvchilar dengiz bo‘yida sayr qilishdi.",
+      "say": "отдыхающий"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘quvchi, o‘quvchi-talaba» ruschada qaysi?",
+      "opts": [
+       "учащийся",
+       "недалеко",
+       "экспорт",
+       "первоклассник"
+      ],
+      "a": "учащийся",
+      "why": "[[Учащиеся колледжа посадили сад.]] — Kollej o‘quvchilari bog‘ qildi.",
+      "sayA": "учащийся"
+     },
+     {
+      "t": "mcq",
+      "q": "[[управляющий]] — ma’nosi?",
+      "opts": [
+       "tagini chizmoq, ta’kidlamoq",
+       "boshqaruvchi",
+       "shift",
+       "kirish yo‘lagi"
+      ],
+      "a": "boshqaruvchi",
+      "why": "[[Управляющий гостиницей ответил вежливо.]] — Mehmonxona boshqaruvchisi odob bilan javob berdi.",
+      "say": "управляющий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dam oluvchi",
+       "oluvchi",
+       "kashfiyotchi (birinchi ochgan)",
+       "davra; kompaniya"
+      ],
+      "a": "dam oluvchi",
+      "why": "[[отдыхающий]] — dam oluvchi.",
+      "say": "отдыхающий"
+     },
+     {
+      "t": "mcq",
+      "q": "«dam oluvchi» ruschada qaysi?",
+      "opts": [
+       "глубина",
+       "мелодия",
+       "отдыхающий",
+       "девяносто"
+      ],
+      "a": "отдыхающий",
+      "why": "[[Отдыхающие гуляли по берегу моря.]] — Dam oluvchilar dengiz bo‘yida sayr qilishdi.",
+      "sayA": "отдыхающий"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "soniya",
+       "tagini chizmoq, ta’kidlamoq",
+       "endi boshlagan",
+       "olmaxon"
+      ],
+      "a": "endi boshlagan",
+      "why": "[[начинающий]] — endi boshlagan.",
+      "say": "начинающий"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Утром на площади стоял мужчина, державший в руках табличку: «Бесплатные советы». Люди, спешившие на работу, смотрели на него с удивлением.\nПервым остановился служащий банка.\n— Какие советы вы даёте? — спросил он.\n— Любые, — ответил мужчина. — Тридцать лет я был управляющим большой фабрикой, а теперь на пенсии. Опыт есть, а поделиться не с кем.\nПрохожий засмеялся, но рассказал о своей проблеме: начальник не слышал его идей. Мужчина, внимательно слушавший его, дал простой совет: «Не говорите, а покажите. Нарисуйте свою идею на одном листе».\nНа следующий день служащий вернулся с тортом: совет помог.\nПотом пришла девушка, искавшая первую работу, за ней — учащиеся колледжа, мечтающие о своём деле, и начинающий повар, боявшийся экзамена.\nЧерез месяц о мужчине узнало радио. Ведущая спросила:\n— Зачем вам это? Вы же не берёте денег.\n— Человек, помогающий другим, никогда не бывает безработным, — ответил он.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Lavhacha ushlagan odam ilgari kim bo‘lgan?",
+      "opts": [
+       "fabrika boshqaruvchisi",
+       "radio boshlovchisi",
+       "bank xizmatchisi",
+       "oshpaz"
+      ],
+      "a": "fabrika boshqaruvchisi",
+      "why": "[[Тридцать лет я был управляющим большой фабрикой]]",
+      "sayA": "Тридцать лет я был управляющим большой фабрикой"
+     },
+     {
+      "t": "mcq",
+      "q": "Bank xizmatchisining muammosi nima edi?",
+      "opts": [
+       "boshlig‘i g‘oyalarini eshitmasdi",
+       "ishdan bo‘shagan edi",
+       "oyligi kam edi",
+       "ishga kech qolardi"
+      ],
+      "a": "boshlig‘i g‘oyalarini eshitmasdi",
+      "why": "[[начальник не слышал его идей]]",
+      "sayA": "начальник не слышал его идей"
+     },
+     {
+      "t": "mcq",
+      "q": "Unga qanday maslahat berildi?",
+      "opts": [
+       "uzun xat yozish",
+       "g‘oyani bir varaqda chizib ko‘rsatish",
+       "ishni almashtirish",
+       "boshliq bilan janjallashish"
+      ],
+      "a": "g‘oyani bir varaqda chizib ko‘rsatish",
+      "why": "[[Нарисуйте свою идею на одном листе]]",
+      "sayA": "Нарисуйте свою идею на одном листе"
+     },
+     {
+      "t": "mcq",
+      "q": "Oshpaz nimadan qo‘rqardi?",
+      "opts": [
+       "radiodan",
+       "boshlig‘idan",
+       "yangi ishdan",
+       "imtihondan"
+      ],
+      "a": "imtihondan",
+      "why": "[[начинающий повар, боявшийся экзамена]]",
+      "sayA": "начинающий повар, боявшийся экзамена"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Интервью на радио",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов.\nB: Добрый вечер! Спасибо, что пригласили.\nA: Расскажите, кто ваши учащиеся?\nB: Это и служащие, уставшие от скучной работы, и безработные, и пенсионеры.\nA: А что самое трудное для начинающего?\nB: Не бояться ошибок. Человек, боящийся ошибок, ничему не научится.\nA: Что вы скажете молодёжи, думающей о будущем?\nB: Начинайте сегодня: завтра будет следующий урок.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это и служащие, уставшие от скучной работы, и безработные, и пенсионеры.",
+       "Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов.",
+       "Добрый вечер! Спасибо, что пригласили.",
+       "А что самое трудное для начинающего?"
+      ],
+      "a": "Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов.",
+      "why": "[[Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов.]]",
+      "say": "Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не бояться ошибок. Человек, боящийся ошибок, ничему не научится.",
+       "Расскажите, кто ваши учащиеся?",
+       "Что вы скажете молодёжи, думающей о будущем?",
+       "Добрый вечер! Спасибо, что пригласили."
+      ],
+      "a": "Добрый вечер! Спасибо, что пригласили.",
+      "why": "[[Добрый вечер! Спасибо, что пригласили.]]",
+      "say": "Добрый вечер! Спасибо, что пригласили."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Расскажите, кто ваши учащиеся?",
+       "Добрый вечер! Спасибо, что пригласили.",
+       "А что самое трудное для начинающего?",
+       "Не бояться ошибок. Человек, боящийся ошибок, ничему не научится."
+      ],
+      "a": "Расскажите, кто ваши учащиеся?",
+      "why": "[[Расскажите, кто ваши учащиеся?]]",
+      "say": "Расскажите, кто ваши учащиеся?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это и служащие, уставшие от скучной работы, и безработные, и пенсионеры.",
+       "Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов.",
+       "Расскажите, кто ваши учащиеся?",
+       "Начинайте сегодня: завтра будет следующий урок."
+      ],
+      "a": "Это и служащие, уставшие от скучной работы, и безработные, и пенсионеры.",
+      "why": "[[Это и служащие, уставшие от скучной работы, и безработные, и пенсионеры.]]",
+      "say": "Это и служащие, уставшие от скучной работы, и безработные, и пенсионеры."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А что самое трудное для начинающего?",
+       "Начинайте сегодня: завтра будет следующий урок.",
+       "Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов.",
+       "Не бояться ошибок. Человек, боящийся ошибок, ничему не научится."
+      ],
+      "a": "А что самое трудное для начинающего?",
+      "why": "[[А что самое трудное для начинающего?]]",
+      "say": "А что самое трудное для начинающего?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Добрый вечер! Спасибо, что пригласили.",
+       "Что вы скажете молодёжи, думающей о будущем?",
+       "Расскажите, кто ваши учащиеся?",
+       "Не бояться ошибок. Человек, боящийся ошибок, ничему не научится."
+      ],
+      "a": "Не бояться ошибок. Человек, боящийся ошибок, ничему не научится.",
+      "why": "[[Не бояться ошибок. Человек, боящийся ошибок, ничему не научится.]]",
+      "say": "Не бояться ошибок. Человек, боящийся ошибок, ничему не научится."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Что вы скажете молодёжи, думающей о будущем?",
+       "Это и служащие, уставшие от скучной работы, и безработные, и пенсионеры.",
+       "Добрый вечер! Спасибо, что пригласили.",
+       "Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов."
+      ],
+      "a": "Что вы скажете молодёжи, думающей о будущем?",
+      "why": "[[Что вы скажете молодёжи, думающей о будущем?]]",
+      "say": "Что вы скажете молодёжи, думающей о будущем?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Расскажите, кто ваши учащиеся?",
+       "Начинайте сегодня: завтра будет следующий урок.",
+       "Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов.",
+       "Что вы скажете молодёжи, думающей о будущем?"
+      ],
+      "a": "Начинайте сегодня: завтра будет следующий урок.",
+      "why": "[[Начинайте сегодня: завтра будет следующий урок.]]",
+      "say": "Начинайте сегодня: завтра будет следующий урок."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim nima ochgan?",
+      "opts": [
+       "radio",
+       "bank",
+       "kafe",
+       "dasturchilar maktabini"
+      ],
+      "a": "dasturchilar maktabini",
+      "why": "[[Максим, открывший школу программистов]]",
+      "say": "Добрый вечер! С вами ведущая Наташа, а в гостях у нас Максим, открывший школу программистов."
+     },
+     {
+      "t": "mcq",
+      "q": "Maktabda kimlar o‘qiydi?",
+      "opts": [
+       "faqat talabalar",
+       "faqat dasturchilar",
+       "faqat bolalar",
+       "xizmatchilar, ishsizlar va nafaqaxo‘rlar"
+      ],
+      "a": "xizmatchilar, ishsizlar va nafaqaxo‘rlar",
+      "why": "[[Это и служащие, уставшие от скучной работы, и безработные, и пенсионеры.]]",
+      "say": "Это и служащие, уставшие от скучной работы, и безработные, и пенсионеры."
+     },
+     {
+      "t": "mcq",
+      "q": "Endi boshlaganlar uchun eng qiyini nima?",
+      "opts": [
+       "ko‘p pul to‘lash",
+       "xatodan qo‘rqmaslik",
+       "ingliz tilini bilish",
+       "ertaroq turish"
+      ],
+      "a": "xatodan qo‘rqmaslik",
+      "why": "[[Не бояться ошибок.]]",
+      "say": "Не бояться ошибок. Человек, боящийся ошибок, ничему не научится."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kasbi yoki vazifasi jamiyatga foydali odam haqida yozing. «Который» o‘rniga sifatdosh ishlating (kamida 50 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 50,
+    "min_words": 50,
+    "model": "Моя тётя работает служащей в городской библиотеке. Она помогает учащимся, готовящимся к экзаменам, и пожилым людям, любящим читать. Два года назад тётя открыла курс для начинающих поэтов. Сначала пришли только трое, но люди, услышавшие о курсе, рассказали друзьям. Сейчас там занимается тридцать человек. Молодая ведущая местного радио, тоже писавшая стихи, сделала о них передачу. Тётя говорит, что настоящее общество начинается с внимания к каждому человеку.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 231,
+  "title": "33-hafta takrori",
+  "focus": "Faol sifatdoshlarni (читающий, читавший) mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 33-hafta takrori",
+    "min": 12,
+    "explain": "**Hozirgi zamon (faqat nesovershenniy):** «они» shakli − т + щий\nI tuslanish: [[они пишут]] → [[пишущий]]; [[они знают]] → [[знающий]]\nII tuslanish: [[они говорят]] → [[говорящий]]; [[они держат]] → [[держащий]]\n\n**O‘tgan zamon:**\nunlidan keyin **-вший**: [[читал]] → [[читавший]]; [[написал]] → [[написавший]]\nundoshdan keyin **-ший**: [[помог]] → [[помогший]]; [[вырос]] → [[выросший]]\nидти oilasi: [[пришёл]] → [[пришедший]]; [[нашёл]] → [[нашедший]]\n\n**-ся doim -ся:** [[учащийся]], [[вернувшаяся]], [[родившиеся]]\n\n**Moslashuv:** rod + son + kelishik — aniqlanayotgan ot bilan bir xil:\n[[Я вижу женщину, несущую цветы.]] — Gul ko‘tarib ketayotgan ayolni ko‘ryapman.\n[[Мы помогли людям, приехавшим издалека.]] — Uzoqdan kelgan odamlarga yordam berdik.\n[[Он дружит с соседом, живущим внизу.]] — U pastda yashaydigan qo‘shni bilan do‘st.\n\n**Vergul:** otdan keyin — bor, otdan oldin — yo‘q:\n[[Дети, играющие во дворе, шумят.]] [[Играющие во дворе дети шумят.]]\n\n**Sifatdosh va ravishdosh farqi:** sifatdosh otni («qanday?»), ravishdosh fe’lni («qanday qilib?») aniqlaydi:\n[[Девушка, читающая книгу, улыбается.]] — Kitob o‘qiyotgan qiz jilmayyapti.\n[[Читая книгу, девушка улыбается.]] — Qiz kitob o‘qib turib jilmayyapti.\n\n**«который» ni almashtirish:** faqat u ega bo‘lganda va kelasi zamonda emas.\n\n⚠️ Aldamchilar: [[бывший]] — sobiq, [[прохожий]] — o‘tkinchi, [[настоящий]] — haqiqiy, hozirgi; [[подъезд]] — uy kirish yo‘lagi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я знаю девушку, говоря___ на пяти языках.]]",
+      "opts": [
+       "щая",
+       "щей",
+       "щий",
+       "щую"
+      ],
+      "a": "щую",
+      "why": "[[девушку]] — vinitelniy: [[говорящую]].",
+      "sayA": "Я знаю девушку, говорящую на пяти языках."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Человек, на___ мой паспорт, позвонил мне.]] (topgan)",
+      "opts": [
+       "шедшая",
+       "ходящий",
+       "шёвший",
+       "шедший"
+      ],
+      "a": "шедший",
+      "why": "[[нашёл]] → [[нашедший]].",
+      "sayA": "Человек, нашедший мой паспорт, позвонил мне."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ музыку, Мадина готовит ужин.]] (tinglab)",
+      "opts": [
+       "Слушающая",
+       "Слушая",
+       "Слушавшая",
+       "Слушающую"
+      ],
+      "a": "Слушая",
+      "why": "Fe’lni aniqlaydi — ravishdosh: [[слушая]].",
+      "sayA": "Слушая музыку, Мадина готовит ужин."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Девочка, ___ музыку, — моя сестра Лола.]] (tinglayotgan)",
+      "opts": [
+       "слушающая",
+       "слушающую",
+       "послушав",
+       "слушая"
+      ],
+      "a": "слушающая",
+      "why": "Otni aniqlaydi — sifatdosh: [[слушающая]].",
+      "sayA": "Девочка, слушающая музыку, — моя сестра Лола."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы говорили с учителем, воспита___ нашего отца.]]",
+      "opts": [
+       "вшему",
+       "вшим",
+       "вший",
+       "вшего"
+      ],
+      "a": "вшим",
+      "why": "[[с учителем]] — tvoritelniy: [[воспитавшим]].",
+      "sayA": "Мы говорили с учителем, воспитавшим нашего отца."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda «который» ni faol sifatdoshga almashtirish mumkin?",
+      "opts": [
+       "Это фильм, который мы смотрели.",
+       "Я вижу человека, который ждёт автобус.",
+       "Придёт друг, который поможет нам завтра.",
+       "Вот дом, в котором я родился."
+      ],
+      "a": "Я вижу человека, который ждёт автобус.",
+      "why": "Ega va hozirgi zamon: [[человека, ждущего автобус]].",
+      "sayA": "человека, ждущего автобус"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Бывший управляющий]] — ma’nosi?",
+      "opts": [
+       "sobiq boshqaruvchi",
+       "yangi boshqaruvchi",
+       "qattiqqo‘l boshqaruvchi",
+       "bo‘lajak boshqaruvchi"
+      ],
+      "a": "sobiq boshqaruvchi",
+      "why": "[[бывший]] — sobiq.",
+      "say": "Бывший управляющий"
+     },
+     {
+      "t": "gap",
+      "q": "«Chet eldan qaytgan do‘stga» (вернуться): другу, ___ из-за границы",
+      "a": "вернувшемуся",
+      "why": "[[другу]] — datelniy: [[вернувшемуся]].",
+      "sayA": "другу"
+     },
+     {
+      "t": "gap",
+      "q": "«Yordamga muhtoj odamlar» (нуждаться): люди, ___ в помощи",
+      "a": "нуждающиеся",
+      "why": "[[они нуждаются]] → [[нуждающиеся]].",
+      "sayA": "они нуждаются"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "сообщество",
+      "pos": "",
+      "uz": "jamoa, hamjamiyat",
+      "ex": "Наш двор — маленькое сообщество. — Hovlimiz — kichik bir jamoa",
+      "pic": "🏘️"
+     },
+     {
+      "w": "свобода",
+      "pos": "",
+      "uz": "erkinlik",
+      "ex": "Свобода требует ответственности. — Erkinlik mas’uliyat talab qiladi",
+      "pic": "🕊️"
+     },
+     {
+      "w": "начинающий",
+      "pos": "",
+      "uz": "endi boshlagan",
+      "ex": "Это курс для начинающих водителей. — Bu yangi haydovchilar uchun kurs",
+      "pic": "🔰"
+     },
+     {
+      "w": "жилец",
+      "pos": "",
+      "uz": "turar joyda yashovchi",
+      "ex": "Жильцы дома купили новый лифт. — Uyda yashovchilar yangi lift sotib oldi",
+      "pic": "🏢"
+     },
+     {
+      "w": "служащий",
+      "pos": "",
+      "uz": "xizmatchi",
+      "ex": "Отец работал служащим в банке. — Otam bankda xizmatchi bo‘lib ishlagan",
+      "pic": "👔"
+     },
+     {
+      "w": "население",
+      "pos": "",
+      "uz": "aholi",
+      "ex": "Население города быстро растёт. — Shahar aholisi tez o‘smoqda",
+      "pic": "🏙️"
+     },
+     {
+      "w": "безработный",
+      "pos": "",
+      "uz": "ishsiz",
+      "ex": "Безработный ищет новое место. — Ishsiz odam yangi joy izlayapti",
+      "pic": "🔍"
+     },
+     {
+      "w": "тоска",
+      "pos": "",
+      "uz": "sog‘inch, g‘ussa",
+      "ex": "Тоска по дому прошла не сразу. — Uy sog‘inchi darrov o‘tmadi",
+      "pic": "😔"
+     },
+     {
+      "w": "пожертвование",
+      "pos": "",
+      "uz": "ehson, xayriya puli",
+      "ex": "Школа получила большое пожертвование. — Maktab katta xayriya puli oldi",
+      "pic": "💝"
+     },
+     {
+      "w": "пожилой",
+      "pos": "",
+      "uz": "keksa",
+      "ex": "Пожилой мужчина рассказал историю. — Keksa kishi voqea aytib berdi",
+      "pic": "👴"
+     },
+     {
+      "w": "уважение",
+      "pos": "",
+      "uz": "hurmat",
+      "ex": "Уважение к старшим важно всем. — Kattalarga hurmat hamma uchun muhim",
+      "pic": "🙇"
+     },
+     {
+      "w": "отдыхающий",
+      "pos": "",
+      "uz": "dam oluvchi",
+      "ex": "Отдыхающие гуляли по берегу моря. — Dam oluvchilar dengiz bo‘yida sayr qilishdi",
+      "pic": "🏖️"
+     },
+     {
+      "w": "воспитывать",
+      "pos": "",
+      "uz": "tarbiyalamoq",
+      "ex": "Бабушка воспитывала пятерых детей. — Buvim besh bolani tarbiyalagan",
+      "pic": "👵"
+     },
+     {
+      "w": "ценность",
+      "pos": "",
+      "uz": "qadriyat",
+      "ex": "Семья для нас — главная ценность. — Oila biz uchun asosiy qadriyat",
+      "pic": "💎"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«tarbiyalamoq» ruschada qaysi?",
+      "opts": [
+       "учебник",
+       "хотеть",
+       "часы",
+       "воспитывать"
+      ],
+      "a": "воспитывать",
+      "why": "[[Бабушка воспитывала пятерых детей.]] — Buvim besh bolani tarbiyalagan.",
+      "sayA": "воспитывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«dam oluvchi» ruschada qaysi?",
+      "opts": [
+       "слух",
+       "отдыхающий",
+       "порядок",
+       "лото"
+      ],
+      "a": "отдыхающий",
+      "why": "[[Отдыхающие гуляли по берегу моря.]] — Dam oluvchilar dengiz bo‘yida sayr qilishdi.",
+      "sayA": "отдыхающий"
+     },
+     {
+      "t": "mcq",
+      "q": "«jamoa, hamjamiyat» ruschada qaysi?",
+      "opts": [
+       "монета",
+       "сериал",
+       "сыр",
+       "сообщество"
+      ],
+      "a": "сообщество",
+      "why": "[[Наш двор — маленькое сообщество.]] — Hovlimiz — kichik bir jamoa.",
+      "sayA": "сообщество"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ценность]] — ma’nosi?",
+      "opts": [
+       "qanot",
+       "qadriyat",
+       "haykal",
+       "momaqaldiroq"
+      ],
+      "a": "qadriyat",
+      "why": "[[Семья для нас — главная ценность.]] — Oila biz uchun asosiy qadriyat.",
+      "say": "ценность"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bo‘ri",
+       "o‘smoq",
+       "boshlanish, boshi",
+       "jamoa, hamjamiyat"
+      ],
+      "a": "jamoa, hamjamiyat",
+      "why": "[[сообщество]] — jamoa, hamjamiyat.",
+      "say": "сообщество"
+     },
+     {
+      "t": "mcq",
+      "q": "[[начинающий]] — ma’nosi?",
+      "opts": [
+       "(bayram) qalpog‘i",
+       "endi boshlagan",
+       "tuxum",
+       "dasturchi"
+      ],
+      "a": "endi boshlagan",
+      "why": "[[Это курс для начинающих водителей.]] — Bu yangi haydovchilar uchun kurs.",
+      "say": "начинающий"
+     },
+     {
+      "t": "mcq",
+      "q": "«keksa» ruschada qaysi?",
+      "opts": [
+       "снег",
+       "срок",
+       "пожилой",
+       "кроссовки"
+      ],
+      "a": "пожилой",
+      "why": "[[Пожилой мужчина рассказал историю.]] — Keksa kishi voqea aytib berdi.",
+      "sayA": "пожилой"
+     },
+     {
+      "t": "mcq",
+      "q": "«sog‘inch, g‘ussa» ruschada qaysi?",
+      "opts": [
+       "балет",
+       "стремиться",
+       "правитель",
+       "тоска"
+      ],
+      "a": "тоска",
+      "why": "[[Тоска по дому прошла не сразу.]] — Uy sog‘inchi darrov o‘tmadi.",
+      "sayA": "тоска"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сообщество]] — ma’nosi?",
+      "opts": [
+       "perron",
+       "jamoa, hamjamiyat",
+       "maosh, oylik",
+       "yetkazib beruvchi, ta’minotchi"
+      ],
+      "a": "jamoa, hamjamiyat",
+      "why": "[[Наш двор — маленькое сообщество.]] — Hovlimiz — kichik bir jamoa.",
+      "say": "сообщество"
+     },
+     {
+      "t": "mcq",
+      "q": "«aholi» ruschada qaysi?",
+      "opts": [
+       "население",
+       "предупреждать",
+       "год",
+       "живот"
+      ],
+      "a": "население",
+      "why": "[[Население города быстро растёт.]] — Shahar aholisi tez o‘smoqda.",
+      "sayA": "население"
+     },
+     {
+      "t": "mcq",
+      "q": "«qadriyat» ruschada qaysi?",
+      "opts": [
+       "лото",
+       "ценность",
+       "верёвка",
+       "ориентир"
+      ],
+      "a": "ценность",
+      "why": "[[Семья для нас — главная ценность.]] — Oila biz uchun asosiy qadriyat.",
+      "sayA": "ценность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свобода]] — ma’nosi?",
+      "opts": [
+       "ko‘z",
+       "yutmoq (o‘yinda)",
+       "qadimiy",
+       "erkinlik"
+      ],
+      "a": "erkinlik",
+      "why": "[[Свобода требует ответственности.]] — Erkinlik mas’uliyat talab qiladi.",
+      "say": "свобода"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пожертвование]] — ma’nosi?",
+      "opts": [
+       "besh yuz",
+       "rubl",
+       "ehson, xayriya puli",
+       "sport to‘garagi, seksiya"
+      ],
+      "a": "ehson, xayriya puli",
+      "why": "[[Школа получила большое пожертвование.]] — Maktab katta xayriya puli oldi.",
+      "say": "пожертвование"
+     },
+     {
+      "t": "mcq",
+      "q": "[[служащий]] — ma’nosi?",
+      "opts": [
+       "xizmatchi",
+       "qilmoq",
+       "ko‘zgu, oyna",
+       "shovqin"
+      ],
+      "a": "xizmatchi",
+      "why": "[[Отец работал служащим в банке.]] — Otam bankda xizmatchi bo‘lib ishlagan.",
+      "say": "служащий"
+     },
+     {
+      "t": "mcq",
+      "q": "«xizmatchi» ruschada qaysi?",
+      "opts": [
+       "ошейник",
+       "праздник",
+       "служащий",
+       "подъезд"
+      ],
+      "a": "служащий",
+      "why": "[[Отец работал служащим в банке.]] — Otam bankda xizmatchi bo‘lib ishlagan.",
+      "sayA": "служащий"
+     },
+     {
+      "t": "mcq",
+      "q": "«ehson, xayriya puli» ruschada qaysi?",
+      "opts": [
+       "начало",
+       "вчера",
+       "пожертвование",
+       "страна"
+      ],
+      "a": "пожертвование",
+      "why": "[[Школа получила большое пожертвование.]] — Maktab katta xayriya puli oldi.",
+      "sayA": "пожертвование"
+     },
+     {
+      "t": "mcq",
+      "q": "[[население]] — ma’nosi?",
+      "opts": [
+       "aholi",
+       "tinglamoq",
+       "yopmoq",
+       "desert, shirinlik"
+      ],
+      "a": "aholi",
+      "why": "[[Население города быстро растёт.]] — Shahar aholisi tez o‘smoqda.",
+      "say": "население"
+     },
+     {
+      "t": "mcq",
+      "q": "[[безработный]] — ma’nosi?",
+      "opts": [
+       "sxema",
+       "yuk mashinasi",
+       "tashrif buyuruvchi",
+       "ishsiz"
+      ],
+      "a": "ishsiz",
+      "why": "[[Безработный ищет новое место.]] — Ishsiz odam yangi joy izlayapti.",
+      "say": "безработный"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qadriyat",
+       "minnatdorchilik",
+       "ta’lim, ma’lumot",
+       "universitet"
+      ],
+      "a": "qadriyat",
+      "why": "[[ценность]] — qadriyat.",
+      "say": "ценность"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ishsiz",
+       "doimiy oylik (mukofotsiz)",
+       "urilgan joy, lat",
+       "ko‘l"
+      ],
+      "a": "ishsiz",
+      "why": "[[безработный]] — ishsiz.",
+      "say": "безработный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[воспитывать]] — ma’nosi?",
+      "opts": [
+       "shifokor",
+       "tozalamoq",
+       "nomzod",
+       "tarbiyalamoq"
+      ],
+      "a": "tarbiyalamoq",
+      "why": "[[Бабушка воспитывала пятерых детей.]] — Buvim besh bolani tarbiyalagan.",
+      "say": "воспитывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«erkinlik» ruschada qaysi?",
+      "opts": [
+       "спички",
+       "продавщица",
+       "свобода",
+       "имя"
+      ],
+      "a": "свобода",
+      "why": "[[Свобода требует ответственности.]] — Erkinlik mas’uliyat talab qiladi.",
+      "sayA": "свобода"
+     },
+     {
+      "t": "mcq",
+      "q": "«turar joyda yashovchi» ruschada qaysi?",
+      "opts": [
+       "пустыня",
+       "простуда",
+       "кровать",
+       "жилец"
+      ],
+      "a": "жилец",
+      "why": "[[Жильцы дома купили новый лифт.]] — Uyda yashovchilar yangi lift sotib oldi.",
+      "sayA": "жилец"
+     },
+     {
+      "t": "mcq",
+      "q": "«hurmat» ruschada qaysi?",
+      "opts": [
+       "петь",
+       "операция",
+       "уважение",
+       "ведущий"
+      ],
+      "a": "уважение",
+      "why": "[[Уважение к старшим важно всем.]] — Kattalarga hurmat hamma uchun muhim.",
+      "sayA": "уважение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "sog‘inch, g‘ussa",
+       "suhbat, gap",
+       "kostyum",
+       "marshrutka (yo‘nalishli taksi)"
+      ],
+      "a": "sog‘inch, g‘ussa",
+      "why": "[[тоска]] — sog‘inch, g‘ussa.",
+      "say": "тоска"
+     },
+     {
+      "t": "mcq",
+      "q": "[[уважение]] — ma’nosi?",
+      "opts": [
+       "hurmat",
+       "byust (ko‘krakkacha haykal)",
+       "avtobus",
+       "sovg‘a"
+      ],
+      "a": "hurmat",
+      "why": "[[Уважение к старшим важно всем.]] — Kattalarga hurmat hamma uchun muhim.",
+      "say": "уважение"
+     },
+     {
+      "t": "mcq",
+      "q": "«ishsiz» ruschada qaysi?",
+      "opts": [
+       "безработный",
+       "стол",
+       "мир",
+       "доктор"
+      ],
+      "a": "безработный",
+      "why": "[[Безработный ищет новое место.]] — Ishsiz odam yangi joy izlayapti.",
+      "sayA": "безработный"
+     },
+     {
+      "t": "mcq",
+      "q": "«endi boshlagan» ruschada qaysi?",
+      "opts": [
+       "начинающий",
+       "корабль",
+       "коллекция",
+       "пример"
+      ],
+      "a": "начинающий",
+      "why": "[[Это курс для начинающих водителей.]] — Bu yangi haydovchilar uchun kurs.",
+      "sayA": "начинающий"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пожилой]] — ma’nosi?",
+      "opts": [
+       "piknik",
+       "kitob",
+       "muddat",
+       "keksa"
+      ],
+      "a": "keksa",
+      "why": "[[Пожилой мужчина рассказал историю.]] — Keksa kishi voqea aytib berdi.",
+      "say": "пожилой"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жилец]] — ma’nosi?",
+      "opts": [
+       "turar joyda yashovchi",
+       "shashka",
+       "oxir, yakun",
+       "tuman, mavze"
+      ],
+      "a": "turar joyda yashovchi",
+      "why": "[[Жильцы дома купили новый лифт.]] — Uyda yashovchilar yangi lift sotib oldi.",
+      "say": "жилец"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тоска]] — ma’nosi?",
+      "opts": [
+       "sohil ko‘chasi, sayilgoh",
+       "dara",
+       "ish suhbati",
+       "sog‘inch, g‘ussa"
+      ],
+      "a": "sog‘inch, g‘ussa",
+      "why": "[[Тоска по дому прошла не сразу.]] — Uy sog‘inchi darrov o‘tmadi.",
+      "say": "тоска"
+     },
+     {
+      "t": "mcq",
+      "q": "[[отдыхающий]] — ma’nosi?",
+      "opts": [
+       "doim",
+       "dam oluvchi",
+       "qo‘ymoq, solmoq (yotqizib)",
+       "qarmoq"
+      ],
+      "a": "dam oluvchi",
+      "why": "[[Отдыхающие гуляли по берегу моря.]] — Dam oluvchilar dengiz bo‘yida sayr qilishdi.",
+      "say": "отдыхающий"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "На окраине города стоит дом номер семь. Прохожие часто останавливаются перед ним: на стене висит длинная деревянная полка с надписью «Возьми или оставь».\nИсторию этой полки знает каждый житель, выросший на нашей улице.\nДесять лет назад Анна, работавшая учительницей, заметила мальчика, стоявшего у витрины книжного магазина. Он читал первую страницу книги, лежавшей за стеклом, и приходил туда каждый день.\nМальчика звали Тимур. Его семья, недавно приехавшая из провинции, не могла покупать книги.\nАнна не стала дарить ему деньги. Она попросила мужа сделать полку и поставила на неё пятьдесят книг. Прочитав одну, можно было взять следующую.\nСначала жильцы, не привыкшие к таким идеям, говорили: «За неделю всё унесут». Книги и правда исчезали, но на их месте появлялись новые.\nСлужащий банка приносил детективы, пожилая соседка — романы, а учащиеся колледжа — учебники.\nПотом рядом с книгами появились зонтики, игрушки и даже варенье. Люди, нуждающиеся в чём-то, брали без стыда, а люди, имеющие лишнее, оставляли без слов.\nНедавно у полки остановилась машина. Из неё вышел молодой человек, державший в руках большую коробку.\nЭто был Тимур, ставший писателем. В коробке лежала его первая книга, тридцать экземпляров.\nНа первой странице было всего две строчки: «Полке, научившей меня читать. И женщине, не прошедшей мимо».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Polkada nima deb yozilgan?",
+      "opts": [
+       "«Ol yoki qoldir»",
+       "«Bolalar uchun»",
+       "«Tegmang»",
+       "«Faqat kitoblar»"
+      ],
+      "a": "«Ol yoki qoldir»",
+      "why": "[[на стене висит длинная деревянная полка с надписью «Возьми или оставь»]]",
+      "sayA": "на стене висит длинная деревянная полка с надписью «Возьми или оставь»"
+     },
+     {
+      "t": "mcq",
+      "q": "Timur vitrina oldida nima qilardi?",
+      "opts": [
+       "kitob sotardi",
+       "o‘tkinchilardan pul so‘rardi",
+       "kitobning birinchi betini o‘qirdi",
+       "rasm chizardi"
+      ],
+      "a": "kitobning birinchi betini o‘qirdi",
+      "why": "[[Он читал первую страницу книги, лежавшей за стеклом]]",
+      "sayA": "Он читал первую страницу книги, лежавшей за стеклом"
+     },
+     {
+      "t": "mcq",
+      "q": "Qo‘shnilar boshida nima deb o‘ylashdi?",
+      "opts": [
+       "kitoblar eski",
+       "bir haftada hammasini olib ketishadi",
+       "juda foydali ish bo‘ladi",
+       "polka chiroyli emas"
+      ],
+      "a": "bir haftada hammasini olib ketishadi",
+      "why": "[[За неделю всё унесут]]",
+      "sayA": "За неделю всё унесут"
+     },
+     {
+      "t": "mcq",
+      "q": "Timur kim bo‘ldi?",
+      "opts": [
+       "duradgor",
+       "bank xizmatchisi",
+       "o‘qituvchi",
+       "yozuvchi"
+      ],
+      "a": "yozuvchi",
+      "why": "[[Это был Тимур, ставший писателем.]]",
+      "sayA": "Это был Тимур, ставший писателем."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Собрание добровольцев",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Друзья, начнём собрание. Сегодня мы говорим о людях, живущих одни.\nB: В нашем доме семь пожилых жильцов, нуждающихся в помощи.\nC: Я готова ходить к женщине, потерявшей мужа.\nA: Спасибо, Мадина. А кто будет покупать продукты?\nB: Мой брат, имеющий машину, свободен по четвергам.\nC: А ещё есть учащиеся, желающие помогать после уроков.\nA: Прекрасно! Дмитрий, вернувшийся из отпуска, составит список.\nB: Может быть, пригласим и бывшего старосту?\nA: Конечно, он человек, знающий всех соседей.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо, Мадина. А кто будет покупать продукты?",
+       "Может быть, пригласим и бывшего старосту?",
+       "Друзья, начнём собрание. Сегодня мы говорим о людях, живущих одни.",
+       "Прекрасно! Дмитрий, вернувшийся из отпуска, составит список."
+      ],
+      "a": "Друзья, начнём собрание. Сегодня мы говорим о людях, живущих одни.",
+      "why": "[[Друзья, начнём собрание. Сегодня мы говорим о людях, живущих одни.]]",
+      "say": "Друзья, начнём собрание. Сегодня мы говорим о людях, живущих одни."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мой брат, имеющий машину, свободен по четвергам.",
+       "Друзья, начнём собрание. Сегодня мы говорим о людях, живущих одни.",
+       "А ещё есть учащиеся, желающие помогать после уроков.",
+       "В нашем доме семь пожилых жильцов, нуждающихся в помощи."
+      ],
+      "a": "В нашем доме семь пожилых жильцов, нуждающихся в помощи.",
+      "why": "[[В нашем доме семь пожилых жильцов, нуждающихся в помощи.]]",
+      "say": "В нашем доме семь пожилых жильцов, нуждающихся в помощи."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я готова ходить к женщине, потерявшей мужа.",
+       "Друзья, начнём собрание. Сегодня мы говорим о людях, живущих одни.",
+       "Может быть, пригласим и бывшего старосту?",
+       "Спасибо, Мадина. А кто будет покупать продукты?"
+      ],
+      "a": "Я готова ходить к женщине, потерявшей мужа.",
+      "why": "[[Я готова ходить к женщине, потерявшей мужа.]]",
+      "say": "Я готова ходить к женщине, потерявшей мужа."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо, Мадина. А кто будет покупать продукты?",
+       "А ещё есть учащиеся, желающие помогать после уроков.",
+       "Друзья, начнём собрание. Сегодня мы говорим о людях, живущих одни.",
+       "В нашем доме семь пожилых жильцов, нуждающихся в помощи."
+      ],
+      "a": "Спасибо, Мадина. А кто будет покупать продукты?",
+      "why": "[[Спасибо, Мадина. А кто будет покупать продукты?]]",
+      "say": "Спасибо, Мадина. А кто будет покупать продукты?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я готова ходить к женщине, потерявшей мужа.",
+       "Прекрасно! Дмитрий, вернувшийся из отпуска, составит список.",
+       "Может быть, пригласим и бывшего старосту?",
+       "Мой брат, имеющий машину, свободен по четвергам."
+      ],
+      "a": "Мой брат, имеющий машину, свободен по четвергам.",
+      "why": "[[Мой брат, имеющий машину, свободен по четвергам.]]",
+      "say": "Мой брат, имеющий машину, свободен по четвергам."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Может быть, пригласим и бывшего старосту?",
+       "А ещё есть учащиеся, желающие помогать после уроков.",
+       "Спасибо, Мадина. А кто будет покупать продукты?",
+       "Я готова ходить к женщине, потерявшей мужа."
+      ],
+      "a": "А ещё есть учащиеся, желающие помогать после уроков.",
+      "why": "[[А ещё есть учащиеся, желающие помогать после уроков.]]",
+      "say": "А ещё есть учащиеся, желающие помогать после уроков."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо, Мадина. А кто будет покупать продукты?",
+       "Прекрасно! Дмитрий, вернувшийся из отпуска, составит список.",
+       "Я готова ходить к женщине, потерявшей мужа.",
+       "В нашем доме семь пожилых жильцов, нуждающихся в помощи."
+      ],
+      "a": "Прекрасно! Дмитрий, вернувшийся из отпуска, составит список.",
+      "why": "[[Прекрасно! Дмитрий, вернувшийся из отпуска, составит список.]]",
+      "say": "Прекрасно! Дмитрий, вернувшийся из отпуска, составит список."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Может быть, пригласим и бывшего старосту?",
+       "Конечно, он человек, знающий всех соседей.",
+       "Друзья, начнём собрание. Сегодня мы говорим о людях, живущих одни.",
+       "В нашем доме семь пожилых жильцов, нуждающихся в помощи."
+      ],
+      "a": "Может быть, пригласим и бывшего старосту?",
+      "why": "[[Может быть, пригласим и бывшего старосту?]]",
+      "say": "Может быть, пригласим и бывшего старосту?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мой брат, имеющий машину, свободен по четвергам.",
+       "Конечно, он человек, знающий всех соседей.",
+       "Спасибо, Мадина. А кто будет покупать продукты?",
+       "А ещё есть учащиеся, желающие помогать после уроков."
+      ],
+      "a": "Конечно, он человек, знающий всех соседей.",
+      "why": "[[Конечно, он человек, знающий всех соседей.]]",
+      "say": "Конечно, он человек, знающий всех соседей."
+     },
+     {
+      "t": "mcq",
+      "q": "Uyda nechta keksa yordamga muhtoj?",
+      "opts": [
+       "uchta",
+       "beshta",
+       "o‘nta",
+       "yettita"
+      ],
+      "a": "yettita",
+      "why": "[[В нашем доме семь пожилых жильцов, нуждающихся в помощи.]]",
+      "say": "В нашем доме семь пожилых жильцов, нуждающихся в помощи."
+     },
+     {
+      "t": "mcq",
+      "q": "B ning akasi qachon bo‘sh?",
+      "opts": [
+       "payshanba kunlari",
+       "har kuni",
+       "shanba kunlari",
+       "chorshanba kunlari"
+      ],
+      "a": "payshanba kunlari",
+      "why": "[[Мой брат, имеющий машину, свободен по четвергам.]]",
+      "say": "Мой брат, имеющий машину, свободен по четвергам."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega sobiq oqsoqolni chaqirishadi?",
+      "opts": [
+       "ro‘yxat tuzadi",
+       "puli ko‘p",
+       "mashinasi bor",
+       "hamma qo‘shnini taniydi"
+      ],
+      "a": "hamma qo‘shnini taniydi",
+      "why": "[[он человек, знающий всех соседей]]",
+      "say": "Может быть, пригласим и бывшего старосту? Конечно, он человек, знающий всех соседей."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Jamiyatga foyda keltirgan bir odam yoki guruh haqida hikoya yozing. Hozirgi va o‘tgan zamon faol sifatdoshlarini ishlating (kamida 60 so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 60,
+    "min_words": 60,
+    "model": "В нашем районе живёт Иван Петрович, проработавший в школе тридцать лет. После выхода на пенсию он не захотел сидеть дома. Он собрал подростков, гуляющих без дела, и создал команду добровольцев. Ребята, никогда раньше не работавшие в саду, посадили пятьдесят деревьев. Потом они помогли пожилой женщине, живущей одной, и покрасили ей забор. Жители, видевшие эту работу, тоже пришли с инструментами. Сейчас в команде сорок человек. Люди, приходящие в наш сад, не знают имени Ивана Петровича, но учащиеся школы помнят всё.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

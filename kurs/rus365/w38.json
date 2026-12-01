@@ -1,0 +1,4950 @@
+[
+ {
+  "day": 260,
+  "title": "Благодаря, согласно, вопреки: qonun va qoida",
+  "focus": "Qoidaga ko‘ra, birov tufayli yoki taqiqqa zid qilingan ishni aniq aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Благодаря, согласно, вопреки: qonun va qoida",
+    "min": 12,
+    "explain": "**Uchta kitobiy predlog — uchalasi ham DATELNIY kelishik bilan (кому? чему?):**\n**благодаря** — tufayli, sharofati bilan (yaxshi natija): [[благодаря адвокату]], [[благодаря закону]], [[благодаря вашей помощи]]\n**согласно** — -ga ko‘ra, -ga muvofiq: [[согласно закону]], [[согласно уставу]], [[согласно правилам]]\n**вопреки** — -ga zid, -ga qarshi o‘laroq: [[вопреки запрету]], [[вопреки ожиданиям]], [[вопреки совету врача]]\n\n[[Благодаря новому закону дворы стали тише.]] — Yangi qonun tufayli hovlilar tinchroq bo‘ldi.\n[[Согласно уставу школа открывается в восемь.]] — Ustavga ko‘ra maktab soat sakkizda ochiladi.\n[[Вопреки ожиданиям суд закончился быстро.]] — Kutilganiga zid ravishda sud tez tugadi.\n[[Он вошёл вопреки запрету.]] — U taqiqqa qaramay kirdi.\n\n**Olmosh bilan н- qo‘shilmaydi:** [[благодаря ему]], [[благодаря ей]], [[вопреки им]].\n**Butun gap bilan:** [[благодаря тому, что]] — -gani tufayli: [[Благодаря тому, что свидетель пришёл, суд узнал правду.]]\n\n⚠️ Ko‘p uchraydigan xato: «согласно закона», «благодаря соседа» emas, balki datelniy: [[согласно закону]], [[благодаря соседу]].\n⚠️ [[благодаря]] yomon natija bilan kulgili chiqadi: kasallik yoki avariya «tufayli rahmat» demaymiz.\n⚠️ Ikki xil [[благодаря]]: predlog bo‘lsa — datelniy ([[благодаря врачу]]), «благодарить» fe’lining ravishdoshi bo‘lsa — vinitelniy: [[Благодаря врача, она заплакала.]] — Shifokorga rahmat aytar ekan, yig‘lab yubordi.\n⚠️ Aldamchi: [[устав]] — tashkilot nizomi, charchoqqa aloqasi yo‘q ([[устать]] — charchamoq). [[порядочный человек]] — halol odam, «tartibli» emas.\nUrg‘u: благодарЯ, соглАсно, вопрекИ, закОн, кОдекс.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мы выиграли дело благодаря ___.]]",
+      "opts": [
+       "нашего адвоката",
+       "нашему адвокату",
+       "нашем адвокате",
+       "нашим адвокатом"
+      ],
+      "a": "нашему адвокату",
+      "why": "[[благодаря]] + datelniy: [[благодаря нашему адвокату]].",
+      "sayA": "Мы выиграли дело благодаря нашему адвокату."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Согласно ___ курить здесь нельзя.]]",
+      "opts": [
+       "новые правила",
+       "новых правил",
+       "новыми правилами",
+       "новым правилам"
+      ],
+      "a": "новым правилам",
+      "why": "[[согласно]] + datelniy ko‘plik: [[согласно новым правилам]].",
+      "sayA": "Согласно новым правилам курить здесь нельзя."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ запрету туристы купались в озере.]] (taqiqqa zid)",
+      "opts": [
+       "Вопреки",
+       "Благодаря",
+       "Подобно",
+       "Согласно"
+      ],
+      "a": "Вопреки",
+      "why": "Taqiqqa qarshi ish: [[вопреки запрету]].",
+      "sayA": "Вопреки запрету туристы купались в озере."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вопреки прогнозу весь день светило солнце.]] — prognoz qanday edi?",
+      "opts": [
+       "prognoz bo‘lmagan",
+       "quyosh va’da qilingan",
+       "yomg‘ir va’da qilingan",
+       "prognoz to‘g‘ri chiqqan"
+      ],
+      "a": "yomg‘ir va’da qilingan",
+      "why": "[[вопреки прогнозу]] — prognozga zid, aksincha bo‘ldi.",
+      "say": "Вопреки прогнозу весь день светило солнце."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Благодаря ___, что камера работала, вора нашли.]]",
+      "opts": [
+       "тем",
+       "того",
+       "то",
+       "тому"
+      ],
+      "a": "тому",
+      "why": "[[благодаря тому, что]] — datelniy.",
+      "sayA": "Благодаря тому, что камера работала, вора нашли."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda [[благодаря]] noo‘rin ishlatilgan?",
+      "opts": [
+       "Благодаря дождю выросла трава.",
+       "Благодаря врачам он выздоровел.",
+       "Благодаря тебе мы успели.",
+       "Благодаря аварии он сломал ногу."
+      ],
+      "a": "Благодаря аварии он сломал ногу.",
+      "why": "Yomon natija uchun [[из-за аварии]] deyiladi.",
+      "say": "благодаря"
+     },
+     {
+      "t": "gap",
+      "q": "«Ustavga ko‘ra» (устав): Согласно ___ клуба, взнос платят раз в год.",
+      "a": "уставу",
+      "why": "Datelniy: [[согласно уставу клуба]]",
+      "sayA": "согласно уставу клуба"
+     },
+     {
+      "t": "gap",
+      "q": "«Uning (ayolning) sharofati bilan»: Мы нашли документы благодаря ___.",
+      "a": "ей",
+      "why": "Predlogdan keyin н- qo‘shilmaydi: [[благодаря ей]]",
+      "sayA": "благодаря ей"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "закон",
+      "pos": "",
+      "uz": "qonun",
+      "ex": "Закон один для всех. — Qonun hamma uchun bitta",
+      "pic": "⚖️"
+     },
+     {
+      "w": "кодекс",
+      "pos": "",
+      "uz": "kodeks, qonunlar to‘plami",
+      "ex": "Водитель хорошо знает дорожный кодекс. — Haydovchi yo‘l kodeksini yaxshi biladi",
+      "pic": "📕"
+     },
+     {
+      "w": "устав",
+      "pos": "",
+      "uz": "ustav, nizom",
+      "ex": "Студенты прочитали устав университета. — Talabalar universitet ustavini o‘qishdi",
+      "pic": "📜"
+     },
+     {
+      "w": "соблюдать",
+      "pos": "",
+      "uz": "rioya qilmoq",
+      "ex": "Все жильцы соблюдают тишину. — Barcha yashovchilar tinchlikka rioya qiladi",
+      "pic": "🤫"
+     },
+     {
+      "w": "нарушитель",
+      "pos": "",
+      "uz": "qoidabuzar",
+      "ex": "Нарушителя нашли по номеру машины. — Qoidabuzarni mashina raqamidan topishdi",
+      "pic": "🚫"
+     },
+     {
+      "w": "правонарушение",
+      "pos": "",
+      "uz": "huquqbuzarlik",
+      "ex": "За правонарушение платят штраф. — Huquqbuzarlik uchun jarima to‘lanadi",
+      "pic": "🧾"
+     },
+     {
+      "w": "законопослушный",
+      "pos": "",
+      "uz": "qonunga itoatkor",
+      "ex": "Мой дед — законопослушный человек. — Bobom qonunga itoatkor odam",
+      "pic": "🙂"
+     },
+     {
+      "w": "обязывать",
+      "pos": "",
+      "uz": "majbur qilmoq (qonunan)",
+      "ex": "Закон обязывает всех платить налоги. — Qonun hammani soliq to‘lashga majbur qiladi",
+      "pic": "☝️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘tgan (vaqt)",
+       "asoschi",
+       "qonun",
+       "baliq ovlamoq"
+      ],
+      "a": "qonun",
+      "why": "[[закон]] — qonun.",
+      "say": "закон"
+     },
+     {
+      "t": "mcq",
+      "q": "«qonunga itoatkor» ruschada qaysi?",
+      "opts": [
+       "законопослушный",
+       "жираф",
+       "рентген",
+       "часто"
+      ],
+      "a": "законопослушный",
+      "why": "[[Мой дед — законопослушный человек.]] — Bobom qonunga itoatkor odam.",
+      "sayA": "законопослушный"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "soliq",
+       "bahslashmoq",
+       "qoidabuzar",
+       "ko‘ylak (erkaklarniki)"
+      ],
+      "a": "qoidabuzar",
+      "why": "[[нарушитель]] — qoidabuzar.",
+      "say": "нарушитель"
+     },
+     {
+      "t": "mcq",
+      "q": "«qoidabuzar» ruschada qaysi?",
+      "opts": [
+       "тётя",
+       "нарушитель",
+       "мазь",
+       "достоверность"
+      ],
+      "a": "нарушитель",
+      "why": "[[Нарушителя нашли по номеру машины.]] — Qoidabuzarni mashina raqamidan topishdi.",
+      "sayA": "нарушитель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[правонарушение]] — ma’nosi?",
+      "opts": [
+       "kadr",
+       "huquqbuzarlik",
+       "bu yerda",
+       "shim"
+      ],
+      "a": "huquqbuzarlik",
+      "why": "[[За правонарушение платят штраф.]] — Huquqbuzarlik uchun jarima to‘lanadi.",
+      "say": "правонарушение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[обязывать]] — ma’nosi?",
+      "opts": [
+       "suratga olish",
+       "qadimiy",
+       "ko‘ngilli, volontyor",
+       "majbur qilmoq (qonunan)"
+      ],
+      "a": "majbur qilmoq (qonunan)",
+      "why": "[[Закон обязывает всех платить налоги.]] — Qonun hammani soliq to‘lashga majbur qiladi.",
+      "say": "обязывать"
+     },
+     {
+      "t": "mcq",
+      "q": "«majbur qilmoq (qonunan)» ruschada qaysi?",
+      "opts": [
+       "зуб",
+       "трамвай",
+       "обязывать",
+       "флаг"
+      ],
+      "a": "обязывать",
+      "why": "[[Закон обязывает всех платить налоги.]] — Qonun hammani soliq to‘lashga majbur qiladi.",
+      "sayA": "обязывать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "eslamoq",
+       "kursdosh",
+       "stend",
+       "majbur qilmoq (qonunan)"
+      ],
+      "a": "majbur qilmoq (qonunan)",
+      "why": "[[обязывать]] — majbur qilmoq (qonunan).",
+      "say": "обязывать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кодекс]] — ma’nosi?",
+      "opts": [
+       "telefon",
+       "lastlar (suzish uchun)",
+       "men",
+       "kodeks, qonunlar to‘plami"
+      ],
+      "a": "kodeks, qonunlar to‘plami",
+      "why": "[[Водитель хорошо знает дорожный кодекс.]] — Haydovchi yo‘l kodeksini yaxshi biladi.",
+      "say": "кодекс"
+     },
+     {
+      "t": "mcq",
+      "q": "«rioya qilmoq» ruschada qaysi?",
+      "opts": [
+       "карусель",
+       "соблюдать",
+       "повязка",
+       "пожар"
+      ],
+      "a": "соблюдать",
+      "why": "[[Все жильцы соблюдают тишину.]] — Barcha yashovchilar tinchlikka rioya qiladi.",
+      "sayA": "соблюдать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[устав]] — ma’nosi?",
+      "opts": [
+       "lastlar (suzish uchun)",
+       "ustav, nizom",
+       "ishonmoq",
+       "buvi"
+      ],
+      "a": "ustav, nizom",
+      "why": "[[Студенты прочитали устав университета.]] — Talabalar universitet ustavini o‘qishdi.",
+      "say": "устав"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "chora; o‘lchov",
+       "ustav, nizom",
+       "kulol",
+       "yaxshi, joyida"
+      ],
+      "a": "ustav, nizom",
+      "why": "[[устав]] — ustav, nizom.",
+      "say": "устав"
+     },
+     {
+      "t": "mcq",
+      "q": "[[нарушитель]] — ma’nosi?",
+      "opts": [
+       "qoidabuzar",
+       "xotira",
+       "sarmoyador, investor",
+       "chalg‘imoq"
+      ],
+      "a": "qoidabuzar",
+      "why": "[[Нарушителя нашли по номеру машины.]] — Qoidabuzarni mashina raqamidan topishdi.",
+      "say": "нарушитель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[соблюдать]] — ma’nosi?",
+      "opts": [
+       "qaramoq, tomosha qilmoq",
+       "medal",
+       "rioya qilmoq",
+       "qoyil qolmoq"
+      ],
+      "a": "rioya qilmoq",
+      "why": "[[Все жильцы соблюдают тишину.]] — Barcha yashovchilar tinchlikka rioya qiladi.",
+      "say": "соблюдать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[законопослушный]] — ma’nosi?",
+      "opts": [
+       "teatr jamoasi, truppa",
+       "qonunga itoatkor",
+       "uyga",
+       "pazl"
+      ],
+      "a": "qonunga itoatkor",
+      "why": "[[Мой дед — законопослушный человек.]] — Bobom qonunga itoatkor odam.",
+      "say": "законопослушный"
+     },
+     {
+      "t": "mcq",
+      "q": "«huquqbuzarlik» ruschada qaysi?",
+      "opts": [
+       "долго",
+       "правонарушение",
+       "прогресс",
+       "слесарь"
+      ],
+      "a": "правонарушение",
+      "why": "[[За правонарушение платят штраф.]] — Huquqbuzarlik uchun jarima to‘lanadi.",
+      "sayA": "правонарушение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[закон]] — ma’nosi?",
+      "opts": [
+       "nishonlamoq",
+       "ruxsat bermoq",
+       "qayta topshirish",
+       "qonun"
+      ],
+      "a": "qonun",
+      "why": "[[Закон один для всех.]] — Qonun hamma uchun bitta.",
+      "say": "закон"
+     },
+     {
+      "t": "mcq",
+      "q": "«kodeks, qonunlar to‘plami» ruschada qaysi?",
+      "opts": [
+       "ведро",
+       "кодекс",
+       "угол",
+       "мозаика"
+      ],
+      "a": "кодекс",
+      "why": "[[Водитель хорошо знает дорожный кодекс.]] — Haydovchi yo‘l kodeksini yaxshi biladi.",
+      "sayA": "кодекс"
+     },
+     {
+      "t": "mcq",
+      "q": "«qonun» ruschada qaysi?",
+      "opts": [
+       "заражать",
+       "закон",
+       "посылка",
+       "шумный"
+      ],
+      "a": "закон",
+      "why": "[[Закон один для всех.]] — Qonun hamma uchun bitta.",
+      "sayA": "закон"
+     },
+     {
+      "t": "mcq",
+      "q": "«ustav, nizom» ruschada qaysi?",
+      "opts": [
+       "устав",
+       "живот",
+       "лимонад",
+       "сотрудник"
+      ],
+      "a": "устав",
+      "why": "[[Студенты прочитали устав университета.]] — Talabalar universitet ustavini o‘qishdi.",
+      "sayA": "устав"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Тихий час\nВ доме номер семь на Садовой улице никто не знал слова «тишина». На первом этаже до полуночи работал спортзал, на третьем Тимур учился играть на трубе, а на пятом по воскресеньям в шесть утра сверлили стену. Согласно городским правилам шуметь после одиннадцати вечера запрещено, но этих правил никто не читал.\nВсё изменилось благодаря Ольге, врачу скорой помощи. После ночной смены ей нужно было спать днём, а днём закон шуметь не запрещает. Вопреки советам подруги она не стала писать жалобу. Вместо этого она обошла все квартиры с листом бумаги и задала каждому один вопрос: «Когда вам нужна тишина?»\nОтветы удивили всех. Оказалось, что Тимур с радостью играл бы вечером, но боится соседей. Мужчина с пятого этажа сверлил на рассвете только потому, что потом уезжал на дачу. Из этих ответов жильцы составили свой устав: две страницы и ни одного штрафа. Согласно ему труба звучит с пяти до семи вечера, сверлить можно лишь в субботу после десяти, а по средам до обеда во всём доме тихо.\nПрошёл год. Вопреки всем прогнозам правила соблюдают. Благодаря тому, что каждый сам придумал хотя бы один пункт, нарушать их стало просто неловко.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Shahar qoidalariga ko‘ra nima taqiqlangan?",
+      "opts": [
+       "sport zalini ochish",
+       "yakshanba kuni ta’mirlash",
+       "kechqurun o‘n birdan keyin shovqin qilish",
+       "kunduzi musiqa chalish"
+      ],
+      "a": "kechqurun o‘n birdan keyin shovqin qilish",
+      "why": "[[Согласно городским правилам шуметь после одиннадцати вечера запрещено.]]",
+      "sayA": "Согласно городским правилам шуметь после одиннадцати вечера запрещено."
+     },
+     {
+      "t": "mcq",
+      "q": "Olga dugonasining maslahatiga zid nima qildi?",
+      "opts": [
+       "sudga murojaat qildi",
+       "ko‘chib ketdi",
+       "shikoyat yozdi",
+       "shikoyat yozmadi, xonadonlarni aylanib chiqdi"
+      ],
+      "a": "shikoyat yozmadi, xonadonlarni aylanib chiqdi",
+      "why": "[[Вопреки советам подруги она не стала писать жалобу.]]",
+      "sayA": "Вопреки советам подруги она не стала писать жалобу."
+     },
+     {
+      "t": "mcq",
+      "q": "Yangi ustavda nima yo‘q?",
+      "opts": [
+       "jarima",
+       "truba haqida band",
+       "chorshanba haqida band",
+       "vaqt jadvali"
+      ],
+      "a": "jarima",
+      "why": "[[две страницы и ни одного штрафа]]",
+      "sayA": "две страницы и ни одного штрафа"
+     },
+     {
+      "t": "mcq",
+      "q": "Nega qoidalarni buzish noqulay bo‘lib qoldi?",
+      "opts": [
+       "har kim kamida bitta bandni o‘zi o‘ylab topgan",
+       "jarima katta",
+       "Olga nazorat qiladi",
+       "kamera o‘rnatilgan"
+      ],
+      "a": "har kim kamida bitta bandni o‘zi o‘ylab topgan",
+      "why": "[[каждый сам придумал хотя бы один пункт]]",
+      "sayA": "каждый сам придумал хотя бы один пункт"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Kutubxona ustavi",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Извините, а почему я не могу взять этот словарь домой?\nB: Согласно уставу библиотеки, словари и редкие книги выдают только в читальном зале.\nA: Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!\nB: Значит, она выдала его вопреки правилам, и я вынуждена её предупредить.\nA: Нет-нет, не надо, она просто пожалела меня перед экзаменом.\nB: Понимаю, но устав обязывает нас относиться ко всем читателям одинаково.\nA: А если я буду приходить каждый вечер, до которого часа открыт зал?\nB: До девяти, а перед экзаменами благодаря просьбам студентов мы работаем до одиннадцати.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Извините, а почему я не могу взять этот словарь домой?",
+       "Нет-нет, не надо, она просто пожалела меня перед экзаменом.",
+       "Понимаю, но устав обязывает нас относиться ко всем читателям одинаково.",
+       "До девяти, а перед экзаменами благодаря просьбам студентов мы работаем до одиннадцати."
+      ],
+      "a": "Извините, а почему я не могу взять этот словарь домой?",
+      "why": "[[Извините, а почему я не могу взять этот словарь домой?]]",
+      "say": "Извините, а почему я не могу взять этот словарь домой?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет-нет, не надо, она просто пожалела меня перед экзаменом.",
+       "Согласно уставу библиотеки, словари и редкие книги выдают только в читальном зале.",
+       "А если я буду приходить каждый вечер, до которого часа открыт зал?",
+       "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!"
+      ],
+      "a": "Согласно уставу библиотеки, словари и редкие книги выдают только в читальном зале.",
+      "why": "[[Согласно уставу библиотеки, словари и редкие книги выдают только в читальном зале.]]",
+      "say": "Согласно уставу библиотеки, словари и редкие книги выдают только в читальном зале."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет-нет, не надо, она просто пожалела меня перед экзаменом.",
+       "Понимаю, но устав обязывает нас относиться ко всем читателям одинаково.",
+       "Согласно уставу библиотеки, словари и редкие книги выдают только в читальном зале.",
+       "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!"
+      ],
+      "a": "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!",
+      "why": "[[Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!]]",
+      "say": "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А если я буду приходить каждый вечер, до которого часа открыт зал?",
+       "До девяти, а перед экзаменами благодаря просьбам студентов мы работаем до одиннадцати.",
+       "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!",
+       "Значит, она выдала его вопреки правилам, и я вынуждена её предупредить."
+      ],
+      "a": "Значит, она выдала его вопреки правилам, и я вынуждена её предупредить.",
+      "why": "[[Значит, она выдала его вопреки правилам, и я вынуждена её предупредить.]]",
+      "say": "Значит, она выдала его вопреки правилам, и я вынуждена её предупредить."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А если я буду приходить каждый вечер, до которого часа открыт зал?",
+       "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!",
+       "Нет-нет, не надо, она просто пожалела меня перед экзаменом.",
+       "Согласно уставу библиотеки, словари и редкие книги выдают только в читальном зале."
+      ],
+      "a": "Нет-нет, не надо, она просто пожалела меня перед экзаменом.",
+      "why": "[[Нет-нет, не надо, она просто пожалела меня перед экзаменом.]]",
+      "say": "Нет-нет, не надо, она просто пожалела меня перед экзаменом."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!",
+       "До девяти, а перед экзаменами благодаря просьбам студентов мы работаем до одиннадцати.",
+       "Понимаю, но устав обязывает нас относиться ко всем читателям одинаково.",
+       "Согласно уставу библиотеки, словари и редкие книги выдают только в читальном зале."
+      ],
+      "a": "Понимаю, но устав обязывает нас относиться ко всем читателям одинаково.",
+      "why": "[[Понимаю, но устав обязывает нас относиться ко всем читателям одинаково.]]",
+      "say": "Понимаю, но устав обязывает нас относиться ко всем читателям одинаково."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!",
+       "А если я буду приходить каждый вечер, до которого часа открыт зал?",
+       "Извините, а почему я не могу взять этот словарь домой?",
+       "Значит, она выдала его вопреки правилам, и я вынуждена её предупредить."
+      ],
+      "a": "А если я буду приходить каждый вечер, до которого часа открыт зал?",
+      "why": "[[А если я буду приходить каждый вечер, до которого часа открыт зал?]]",
+      "say": "А если я буду приходить каждый вечер, до которого часа открыт зал?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "До девяти, а перед экзаменами благодаря просьбам студентов мы работаем до одиннадцати.",
+       "Нет-нет, не надо, она просто пожалела меня перед экзаменом.",
+       "А если я буду приходить каждый вечер, до которого часа открыт зал?",
+       "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас!"
+      ],
+      "a": "До девяти, а перед экзаменами благодаря просьбам студентов мы работаем до одиннадцати.",
+      "why": "[[До девяти, а перед экзаменами благодаря просьбам студентов мы работаем до одиннадцати.]]",
+      "say": "До девяти, а перед экзаменами благодаря просьбам студентов мы работаем до одиннадцати."
+     },
+     {
+      "t": "mcq",
+      "q": "Lug‘atlar qayerda beriladi?",
+      "opts": [
+       "faqat o‘quv zalida",
+       "faqat o‘qituvchilarga",
+       "internetda",
+       "uyga"
+      ],
+      "a": "faqat o‘quv zalida",
+      "why": "[[словари и редкие книги выдают только в читальном зале]]",
+      "say": "Согласно уставу библиотеки, словари и редкие книги выдают только в читальном зале."
+     },
+     {
+      "t": "mcq",
+      "q": "Atlas haqida nima to‘g‘ri?",
+      "opts": [
+       "ustavga ko‘ra berilgan",
+       "sotilgan",
+       "yo‘qolgan",
+       "qoidaga zid berilgan"
+      ],
+      "a": "qoidaga zid berilgan",
+      "why": "[[Значит, она выдала его вопреки правилам.]]",
+      "say": "Но на прошлой неделе благодаря вашей коллеге я взял домой целый атлас! Значит, она выдала его вопреки правилам, и я вынуждена её предупредить."
+     },
+     {
+      "t": "mcq",
+      "q": "Nega imtihon oldidan zal kechgacha ishlaydi?",
+      "opts": [
+       "kitob ko‘p bo‘lgani uchun",
+       "qonun talab qilgani uchun",
+       "xodimlar ko‘pligi uchun",
+       "talabalar so‘ragani sababli"
+      ],
+      "a": "talabalar so‘ragani sababli",
+      "why": "[[благодаря просьбам студентов]]",
+      "say": "До девяти, а перед экзаменами благодаря просьбам студентов мы работаем до одиннадцати."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyingiz, maktabingiz yoki ishxonangizdagi qoidalar haqida yozing: qoidaga ko‘ra nima mumkin, kim tufayli yaxshilandi, kim nimaga zid ish qiladi (согласно, благодаря, вопреки) (80+ so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "В нашей школе есть свой устав, который знают все ученики. Согласно этому уставу уроки начинаются в половине девятого, а опаздывать нельзя. Согласно правилам мы не пользуемся телефонами на занятиях: они лежат в специальном ящике у двери. Сначала это никому не нравилось. Однако благодаря новому правилу на переменах стало веселее: мы разговариваем, играем в шахматы и даже читаем. Конечно, некоторые вопреки запрету прячут телефон в кармане. Наша учительница не кричит на них, а просит рассказать всему классу, что интересного они там нашли. Благодаря её чувству юмора правила почти никто не нарушает. Мне кажется, что хорошее правило должно быть понятным и коротким.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 261,
+  "title": "Несмотря на: sud zalida",
+  "focus": "Biror narsaga qaramay sodir bo‘lgan ishni kitobiy va og‘zaki uslubda aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Несмотря на: sud zalida",
+    "min": 12,
+    "explain": "**несмотря на + VINITELNIY (что? кого?)** — -ga qaramay, -ga qaramasdan:\n[[несмотря на дождь]], [[несмотря на запрет]], [[несмотря на усталость]], [[несмотря на трудности]]\n[[Несмотря на поздний час, суд продолжался.]] — Vaqt kech bo‘lishiga qaramay sud davom etdi.\n[[Несмотря на просьбу адвоката, судья не сделал перерыва.]] — Advokat iltimosiga qaramay sudya tanaffus qilmadi.\n\n**Boshqa shakllari:**\n**невзирая на** + vinitelniy — kitobiyroq: [[невзирая на лица]] — hech kimni ajratmay (turg‘un ibora)\n**несмотря ни на что** — har qanday qiyinchilikka qaramay, nima bo‘lsa ham: [[Он говорил правду несмотря ни на что.]]\n**Olmosh bilan:** [[несмотря на это]] — shunga qaramay; [[несмотря на него]], [[несмотря на неё]] (**на** dan keyin н- bor!)\n\n**Butun gap bilan:** [[несмотря на то что]] ≈ [[хотя]] — garchi … -sa ham:\n[[Несмотря на то что улик было мало, его обвинили.]] — Dalil kam bo‘lsa ham, uni aybladilar.\n[[Хотя улик было мало, его обвинили.]] — xuddi shu ma’no, soddaroq.\n\n**вопреки bilan solishtiring:** [[вопреки совету]] (datelniy, kimningdir irodasiga qarshi) — [[несмотря на совет]] (vinitelniy, to‘siq bo‘la olmadi). Ob-havo, yosh, charchoq bilan [[несмотря на]] tabiiyroq.\n\n**Yozilishi:** predlog [[несмотря]] — qo‘shib. Ravishdosh [[не смотря]] — ajratib: [[Он прошёл мимо, не смотря на нас.]] — Bizga qaramay (ko‘z tashlamay) o‘tib ketdi.\n**Vergul:** [[несмотря на]] bilan boshlangan aylanma vergul bilan ajratiladi.\n⚠️ Aldamchi: [[суд]] — sud; [[судно]] — kema (ko‘pligi [[суда]]). [[защитник]] — himoyachi (advokat yoki futbolchi).\nUrg‘u: несмотрЯ, невзирАя, приговОр, подсудИмый.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Несмотря на ___, она пришла в суд.]]",
+      "opts": [
+       "болезнях",
+       "болезнь",
+       "болезней",
+       "болезнью"
+      ],
+      "a": "болезнь",
+      "why": "[[несмотря на]] + vinitelniy: [[несмотря на болезнь]].",
+      "sayA": "Несмотря на болезнь, она пришла в суд."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Несмотря на ___ погоду, все собрались у здания суда.]]",
+      "opts": [
+       "плохое",
+       "плохой",
+       "плохая",
+       "плохую"
+      ],
+      "a": "плохую",
+      "why": "Vinitelniy, ayol rodi: [[плохую погоду]].",
+      "sayA": "Несмотря на плохую погоду, все собрались у здания суда."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Несмотря ___, что улик было мало, его обвинили.]]",
+      "opts": [
+       "то",
+       "тому",
+       "на того",
+       "на то"
+      ],
+      "a": "на то",
+      "why": "[[несмотря на то, что]] — vinitelniy.",
+      "sayA": "Несмотря на то, что улик было мало, его обвинили."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda «ko‘z tashlamasdan» ma’nosi bor, shuning uchun ajratib yoziladi?",
+      "opts": [
+       "Он вышел, не смотря на часы.",
+       "Он вышел, несмотря на запрет.",
+       "Он вышел, несмотря на боль.",
+       "Он вышел, несмотря на дождь."
+      ],
+      "a": "Он вышел, не смотря на часы.",
+      "why": "[[не смотря на часы]] — soatga qaramasdan (ko‘z bilan), bu fe’ldan.",
+      "sayA": "не смотря на часы"
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ он устал, допрос продолжался.]] (garchi)",
+      "opts": [
+       "Вопреки",
+       "Хотя",
+       "Несмотря на",
+       "Невзирая на"
+      ],
+      "a": "Хотя",
+      "why": "Butun gapdan oldin: [[хотя]]. Predloglar esa ot talab qiladi.",
+      "sayA": "Хотя он устал, допрос продолжался."
+     },
+     {
+      "t": "mcq",
+      "q": "«Nima bo‘lishiga qaramay u haqiqatni aytdi»:",
+      "opts": [
+       "Он сказал правду несмотря ни на что.",
+       "Он сказал правду ни на что несмотря него.",
+       "Он сказал правду несмотря не на что.",
+       "Он сказал правду несмотря ничего."
+      ],
+      "a": "Он сказал правду несмотря ни на что.",
+      "why": "Turg‘un shakl: [[несмотря ни на что]].",
+      "sayA": "несмотря ни на что"
+     },
+     {
+      "t": "gap",
+      "q": "«Shunga qaramay» (это): У него было алиби. Несмотря на ___, его задержали.",
+      "a": "это",
+      "why": "[[Несмотря на это, его задержали.]]",
+      "sayA": "Несмотря на это, его задержали."
+     },
+     {
+      "t": "gap",
+      "q": "«Shovqinga qaramay» (шум): Несмотря на ___, судья говорил тихо.",
+      "a": "шум",
+      "why": "Jonsiz erkak rodi, vinitelniy: [[несмотря на шум]]",
+      "sayA": "несмотря на шум"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "суд",
+      "pos": "",
+      "uz": "sud",
+      "ex": "Суд начался ровно в десять. — Sud roppa-rosa o‘nda boshlandi",
+      "pic": "🏛️"
+     },
+     {
+      "w": "адвокат",
+      "pos": "",
+      "uz": "advokat",
+      "ex": "Адвокат задал свидетелю три вопроса. — Advokat guvohga uchta savol berdi",
+      "pic": "👨‍💼"
+     },
+     {
+      "w": "прокурор",
+      "pos": "",
+      "uz": "prokuror",
+      "ex": "Прокурор внимательно слушал свидетеля. — Prokuror guvohni diqqat bilan tingladi",
+      "pic": "👩‍⚖️"
+     },
+     {
+      "w": "подсудимый",
+      "pos": "",
+      "uz": "sudlanuvchi",
+      "ex": "Подсудимый сидел и молчал. — Sudlanuvchi jim o‘tirardi",
+      "pic": "🪑"
+     },
+     {
+      "w": "приговор",
+      "pos": "",
+      "uz": "hukm",
+      "ex": "Судья прочитал приговор вслух. — Sudya hukmni ovoz chiqarib o‘qidi",
+      "pic": "🔨"
+     },
+     {
+      "w": "невиновный",
+      "pos": "",
+      "uz": "aybsiz",
+      "ex": "Невиновный человек вышел на свободу. — Aybsiz odam ozodlikka chiqdi",
+      "pic": "🕊️"
+     },
+     {
+      "w": "алиби",
+      "pos": "",
+      "uz": "alibi (voqea joyida bo‘lmaganlik isboti)",
+      "ex": "У него есть надёжное алиби. — Uning ishonchli alibisi bor",
+      "pic": "🕰️"
+     },
+     {
+      "w": "правосудие",
+      "pos": "",
+      "uz": "odil sudlov",
+      "ex": "Правосудие не любит спешки. — Odil sudlov shoshqaloqlikni yoqtirmaydi",
+      "pic": "⚖️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«advokat» ruschada qaysi?",
+      "opts": [
+       "адвокат",
+       "мешок",
+       "родственник",
+       "раздавать"
+      ],
+      "a": "адвокат",
+      "why": "[[Адвокат задал свидетелю три вопроса.]] — Advokat guvohga uchta savol berdi.",
+      "sayA": "адвокат"
+     },
+     {
+      "t": "mcq",
+      "q": "«prokuror» ruschada qaysi?",
+      "opts": [
+       "премия",
+       "микроскоп",
+       "получаться",
+       "прокурор"
+      ],
+      "a": "прокурор",
+      "why": "[[Прокурор внимательно слушал свидетеля.]] — Prokuror guvohni diqqat bilan tingladi.",
+      "sayA": "прокурор"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приговор]] — ma’nosi?",
+      "opts": [
+       "hukm",
+       "gitara",
+       "qog‘oz qisqichi (skrepka)",
+       "hech qachon"
+      ],
+      "a": "hukm",
+      "why": "[[Судья прочитал приговор вслух.]] — Sudya hukmni ovoz chiqarib o‘qidi.",
+      "say": "приговор"
+     },
+     {
+      "t": "mcq",
+      "q": "[[прокурор]] — ma’nosi?",
+      "opts": [
+       "to‘rt yuz",
+       "hazil",
+       "prokuror",
+       "nashr etmoq, e’lon qilmoq"
+      ],
+      "a": "prokuror",
+      "why": "[[Прокурор внимательно слушал свидетеля.]] — Prokuror guvohni diqqat bilan tingladi.",
+      "say": "прокурор"
+     },
+     {
+      "t": "mcq",
+      "q": "«sudlanuvchi» ruschada qaysi?",
+      "opts": [
+       "подсудимый",
+       "планетарий",
+       "фото",
+       "клад"
+      ],
+      "a": "подсудимый",
+      "why": "[[Подсудимый сидел и молчал.]] — Sudlanuvchi jim o‘tirardi.",
+      "sayA": "подсудимый"
+     },
+     {
+      "t": "mcq",
+      "q": "«hukm» ruschada qaysi?",
+      "opts": [
+       "сводка",
+       "приговор",
+       "гора",
+       "полотенце"
+      ],
+      "a": "приговор",
+      "why": "[[Судья прочитал приговор вслух.]] — Sudya hukmni ovoz chiqarib o‘qidi.",
+      "sayA": "приговор"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ko‘rpa",
+       "osmon",
+       "qo‘lqop (besh barmoqli)",
+       "prokuror"
+      ],
+      "a": "prokuror",
+      "why": "[[прокурор]] — prokuror.",
+      "say": "прокурор"
+     },
+     {
+      "t": "mcq",
+      "q": "[[адвокат]] — ma’nosi?",
+      "opts": [
+       "bayram",
+       "advokat",
+       "ish, yumush",
+       "naqsh"
+      ],
+      "a": "advokat",
+      "why": "[[Адвокат задал свидетелю три вопроса.]] — Advokat guvohga uchta savol berdi.",
+      "say": "адвокат"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "salqin",
+       "poliklinika",
+       "advokat",
+       "fonar"
+      ],
+      "a": "advokat",
+      "why": "[[адвокат]] — advokat.",
+      "say": "адвокат"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kalendar, taqvim",
+       "virus",
+       "alibi (voqea joyida bo‘lmaganlik isboti)",
+       "muzqaymoq"
+      ],
+      "a": "alibi (voqea joyida bo‘lmaganlik isboti)",
+      "why": "[[алиби]] — alibi (voqea joyida bo‘lmaganlik isboti).",
+      "say": "алиби"
+     },
+     {
+      "t": "mcq",
+      "q": "«odil sudlov» ruschada qaysi?",
+      "opts": [
+       "правосудие",
+       "редактор",
+       "получать",
+       "зритель"
+      ],
+      "a": "правосудие",
+      "why": "[[Правосудие не любит спешки.]] — Odil sudlov shoshqaloqlikni yoqtirmaydi.",
+      "sayA": "правосудие"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "aybsiz",
+       "drel, parma",
+       "hazillashmoq",
+       "yashirmoq, aytmay qolmoq"
+      ],
+      "a": "aybsiz",
+      "why": "[[невиновный]] — aybsiz.",
+      "say": "невиновный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[алиби]] — ma’nosi?",
+      "opts": [
+       "alibi (voqea joyida bo‘lmaganlik isboti)",
+       "badanni qizdirish mashqi",
+       "mutaxassislik",
+       "kuzatib qo‘ymoq"
+      ],
+      "a": "alibi (voqea joyida bo‘lmaganlik isboti)",
+      "why": "[[У него есть надёжное алиби.]] — Uning ishonchli alibisi bor.",
+      "say": "алиби"
+     },
+     {
+      "t": "mcq",
+      "q": "«sud» ruschada qaysi?",
+      "opts": [
+       "суд",
+       "дерево",
+       "репетитор",
+       "единомышленник"
+      ],
+      "a": "суд",
+      "why": "[[Суд начался ровно в десять.]] — Sud roppa-rosa o‘nda boshlandi.",
+      "sayA": "суд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подсудимый]] — ma’nosi?",
+      "opts": [
+       "sudlanuvchi",
+       "qiziqmoq, berilmoq",
+       "sharbat",
+       "bilmoq (hunarni), qo‘lidan kelmoq"
+      ],
+      "a": "sudlanuvchi",
+      "why": "[[Подсудимый сидел и молчал.]] — Sudlanuvchi jim o‘tirardi.",
+      "say": "подсудимый"
+     },
+     {
+      "t": "mcq",
+      "q": "«alibi (voqea joyida bo‘lmaganlik isboti)» ruschada qaysi?",
+      "opts": [
+       "меню",
+       "котелок",
+       "алиби",
+       "беседка"
+      ],
+      "a": "алиби",
+      "why": "[[У него есть надёжное алиби.]] — Uning ishonchli alibisi bor.",
+      "sayA": "алиби"
+     },
+     {
+      "t": "mcq",
+      "q": "«aybsiz» ruschada qaysi?",
+      "opts": [
+       "затем",
+       "пожилой",
+       "невиновный",
+       "посёлок"
+      ],
+      "a": "невиновный",
+      "why": "[[Невиновный человек вышел на свободу.]] — Aybsiz odam ozodlikka chiqdi.",
+      "sayA": "невиновный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[суд]] — ma’nosi?",
+      "opts": [
+       "hamkasb",
+       "sud",
+       "pastda",
+       "modda"
+      ],
+      "a": "sud",
+      "why": "[[Суд начался ровно в десять.]] — Sud roppa-rosa o‘nda boshlandi.",
+      "say": "суд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[правосудие]] — ma’nosi?",
+      "opts": [
+       "odil sudlov",
+       "foydali, qulay",
+       "toshbaqa",
+       "mustaqil ta’lim"
+      ],
+      "a": "odil sudlov",
+      "why": "[[Правосудие не любит спешки.]] — Odil sudlov shoshqaloqlikni yoqtirmaydi.",
+      "say": "правосудие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[невиновный]] — ma’nosi?",
+      "opts": [
+       "palata (kasalxonada)",
+       "aybsiz",
+       "o‘rgimchak",
+       "garaj"
+      ],
+      "a": "aybsiz",
+      "why": "[[Невиновный человек вышел на свободу.]] — Aybsiz odam ozodlikka chiqdi.",
+      "say": "невиновный"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Три минуты\nДело казалось простым. Из музея пропала старинная монета, а камера на улице сняла человека в сером пальто, который выходил из дверей в восемнадцать ноль семь. Пальто принадлежало Максиму, ночному сторожу. Несмотря на то что монету у него не нашли, прокурор был уверен в его вине.\nЗащищала Максима молодой адвокат Нодира. Несмотря на небольшой опыт, она заметила то, чего не увидели другие. На записи за спиной человека висели уличные часы. Они показывали восемнадцать ноль четыре.\n«Камера спешит на три минуты», — сказала Нодира на суде. Прокурор только пожал плечами: что изменят три минуты? Несмотря на смех в зале, она спокойно продолжила. В восемнадцать ноль четыре Максим разговаривал по телефону с дочерью из своей квартиры в соседнем квартале. Звонок был сделан с домашнего аппарата и закончился в восемнадцать ноль пять. Если бы камера не спешила, Максим ещё успел бы за две минуты добежать до музея, но быть в двух местах одновременно не может никто.\nНевзирая на усталость, судья посмотрел запись шесть раз. Приговор был коротким: подсудимый невиновен. А пальто? Его, как выяснилось, украли из раздевалки накануне. Максим не заявил об этом, потому что постеснялся: сторож, у которого украли пальто, — плохой сторож.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Prokuror nimaga qaramay Maksimni aybdor deb hisobladi?",
+      "opts": [
+       "u kasal bo‘lsa ham",
+       "guvoh bo‘lmasa ham",
+       "kamera ishlamagan bo‘lsa ham",
+       "undan tanga topilmagan bo‘lsa ham"
+      ],
+      "a": "undan tanga topilmagan bo‘lsa ham",
+      "why": "[[Несмотря на то что монету у него не нашли, прокурор был уверен в его вине.]]",
+      "sayA": "Несмотря на то что монету у него не нашли, прокурор был уверен в его вине."
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira yozuvda nimani ko‘rdi?",
+      "opts": [
+       "Maksimning mashinasini",
+       "ikkinchi odamni",
+       "tangani",
+       "ko‘cha soatini"
+      ],
+      "a": "ko‘cha soatini",
+      "why": "[[На записи за спиной человека висели уличные часы.]]",
+      "sayA": "На записи за спиной человека висели уличные часы."
+     },
+     {
+      "t": "mcq",
+      "q": "18:04 da Maksim nima qilayotgan edi?",
+      "opts": [
+       "avtobusda ketayotgan edi",
+       "muzeydan chiqayotgan edi",
+       "uyidan qizi bilan telefonda gaplashayotgan edi",
+       "palto qidirayotgan edi"
+      ],
+      "a": "uyidan qizi bilan telefonda gaplashayotgan edi",
+      "why": "[[Максим разговаривал по телефону с дочерью из своей квартиры]]",
+      "sayA": "Максим разговаривал по телефону с дочерью из своей квартиры"
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim palto o‘g‘irlanganini nega aytmadi?",
+      "opts": [
+       "qo‘rqitishdi",
+       "bilmasdi",
+       "uyaldi",
+       "unutdi"
+      ],
+      "a": "uyaldi",
+      "why": "[[Максим не заявил об этом, потому что постеснялся]]",
+      "sayA": "Максим не заявил об этом, потому что постеснялся"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Suddan keyin",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Поздравляю! Несмотря на все трудности, вы выиграли это дело.\nB: Спасибо, хотя, честно говоря, вчера вечером я уже не верила в успех.\nA: Почему? Ведь у вашего клиента было алиби и два свидетеля.\nB: Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл.\nA: И что же вы сделали без свидетелей, попросили перенести суд?\nB: Попросила, но судья отказал, и тогда я показала запись с камеры.\nA: Говорят, прокурор после суда сам подошёл к вам и пожал руку.\nB: Да, несмотря на наш спор, он оказался очень порядочным человеком.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, несмотря на наш спор, он оказался очень порядочным человеком.",
+       "Поздравляю! Несмотря на все трудности, вы выиграли это дело.",
+       "Почему? Ведь у вашего клиента было алиби и два свидетеля.",
+       "Попросила, но судья отказал, и тогда я показала запись с камеры."
+      ],
+      "a": "Поздравляю! Несмотря на все трудности, вы выиграли это дело.",
+      "why": "[[Поздравляю! Несмотря на все трудности, вы выиграли это дело.]]",
+      "say": "Поздравляю! Несмотря на все трудности, вы выиграли это дело."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Спасибо, хотя, честно говоря, вчера вечером я уже не верила в успех.",
+       "Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл.",
+       "Почему? Ведь у вашего клиента было алиби и два свидетеля.",
+       "Поздравляю! Несмотря на все трудности, вы выиграли это дело."
+      ],
+      "a": "Спасибо, хотя, честно говоря, вчера вечером я уже не верила в успех.",
+      "why": "[[Спасибо, хотя, честно говоря, вчера вечером я уже не верила в успех.]]",
+      "say": "Спасибо, хотя, честно говоря, вчера вечером я уже не верила в успех."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Говорят, прокурор после суда сам подошёл к вам и пожал руку.",
+       "Почему? Ведь у вашего клиента было алиби и два свидетеля.",
+       "Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл.",
+       "Поздравляю! Несмотря на все трудности, вы выиграли это дело."
+      ],
+      "a": "Почему? Ведь у вашего клиента было алиби и два свидетеля.",
+      "why": "[[Почему? Ведь у вашего клиента было алиби и два свидетеля.]]",
+      "say": "Почему? Ведь у вашего клиента было алиби и два свидетеля."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И что же вы сделали без свидетелей, попросили перенести суд?",
+       "Да, несмотря на наш спор, он оказался очень порядочным человеком.",
+       "Спасибо, хотя, честно говоря, вчера вечером я уже не верила в успех.",
+       "Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл."
+      ],
+      "a": "Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл.",
+      "why": "[[Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл.]]",
+      "say": "Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И что же вы сделали без свидетелей, попросили перенести суд?",
+       "Почему? Ведь у вашего клиента было алиби и два свидетеля.",
+       "Говорят, прокурор после суда сам подошёл к вам и пожал руку.",
+       "Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл."
+      ],
+      "a": "И что же вы сделали без свидетелей, попросили перенести суд?",
+      "why": "[[И что же вы сделали без свидетелей, попросили перенести суд?]]",
+      "say": "И что же вы сделали без свидетелей, попросили перенести суд?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл.",
+       "Спасибо, хотя, честно говоря, вчера вечером я уже не верила в успех.",
+       "Поздравляю! Несмотря на все трудности, вы выиграли это дело.",
+       "Попросила, но судья отказал, и тогда я показала запись с камеры."
+      ],
+      "a": "Попросила, но судья отказал, и тогда я показала запись с камеры.",
+      "why": "[[Попросила, но судья отказал, и тогда я показала запись с камеры.]]",
+      "say": "Попросила, но судья отказал, и тогда я показала запись с камеры."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Попросила, но судья отказал, и тогда я показала запись с камеры.",
+       "Да, несмотря на наш спор, он оказался очень порядочным человеком.",
+       "Говорят, прокурор после суда сам подошёл к вам и пожал руку.",
+       "Почему? Ведь у вашего клиента было алиби и два свидетеля."
+      ],
+      "a": "Говорят, прокурор после суда сам подошёл к вам и пожал руку.",
+      "why": "[[Говорят, прокурор после суда сам подошёл к вам и пожал руку.]]",
+      "say": "Говорят, прокурор после суда сам подошёл к вам и пожал руку."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Почему? Ведь у вашего клиента было алиби и два свидетеля.",
+       "Спасибо, хотя, честно говоря, вчера вечером я уже не верила в успех.",
+       "Да, несмотря на наш спор, он оказался очень порядочным человеком.",
+       "Попросила, но судья отказал, и тогда я показала запись с камеры."
+      ],
+      "a": "Да, несмотря на наш спор, он оказался очень порядочным человеком.",
+      "why": "[[Да, несмотря на наш спор, он оказался очень порядочным человеком.]]",
+      "say": "Да, несмотря на наш спор, он оказался очень порядочным человеком."
+     },
+     {
+      "t": "mcq",
+      "q": "Ikkinchi guvoh haqida nima to‘g‘ri?",
+      "opts": [
+       "va’da bergan, lekin kelmadi",
+       "vaqtida keldi",
+       "yolg‘on gapirdi",
+       "kasal bo‘lib qoldi"
+      ],
+      "a": "va’da bergan, lekin kelmadi",
+      "why": "[[несмотря на обещание, просто не пришёл]]",
+      "say": "Один свидетель заболел, а второй, несмотря на обещание, просто не пришёл."
+     },
+     {
+      "t": "mcq",
+      "q": "Sudya rad etgach, u nima qildi?",
+      "opts": [
+       "chiqib ketdi",
+       "yangi guvoh topdi",
+       "kamera yozuvini ko‘rsatdi",
+       "shikoyat yozdi"
+      ],
+      "a": "kamera yozuvini ko‘rsatdi",
+      "why": "[[тогда я показала запись с камеры]]",
+      "say": "Попросила, но судья отказал, и тогда я показала запись с камеры."
+     },
+     {
+      "t": "mcq",
+      "q": "Prokuror suddan keyin nima qildi?",
+      "opts": [
+       "qo‘l qisib qo‘ydi",
+       "janjal qildi",
+       "indamay ketdi",
+       "hukmga qarshi chiqdi"
+      ],
+      "a": "qo‘l qisib qo‘ydi",
+      "why": "[[прокурор после суда сам подошёл к вам и пожал руку]]",
+      "say": "Говорят, прокурор после суда сам подошёл к вам и пожал руку. Да, несмотря на наш спор, он оказался очень порядочным человеком."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Qiyinchilikka qaramay maqsadiga yetgan yoki haqiqatni himoya qilgan odam haqida yozing (несмотря на, несмотря на то что, хотя, несмотря ни на что) (80+ so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Мой дядя Алишер работает адвокатом уже двадцать лет. Несмотря на большой опыт, он волнуется перед каждым судом, как студент перед экзаменом. Однажды к нему пришла пожилая женщина, у которой сосед забрал часть сада. Несмотря на то что у неё не было денег, дядя взялся за это дело. Сосед был богатым человеком, и все говорили, что выиграть невозможно. Хотя нужных документов в архиве не нашли, дядя отыскал старую фотографию, на которой хорошо был виден забор. Несмотря на протесты соседа, суд вернул женщине землю. Теперь каждую осень она приносит дяде корзину яблок. Он верит в правосудие несмотря ни на что.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 262,
+  "title": "В результате: jinoyat va uning izi",
+  "focus": "Voqeaning natijasini rasmiy xabar tilida aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: В результате: jinoyat va uning izi",
+    "min": 12,
+    "explain": "**в результате + RODITELNIY (чего?)** — natijasida:\n[[в результате кражи]], [[в результате расследования]], [[в результате ошибки]], [[в результате проверок]]\n[[В результате расследования преступление раскрыли.]] — Tergov natijasida jinoyat fosh etildi.\n[[В результате ошибки задержали невиновного.]] — Xato natijasida aybsiz odam ushlandi.\n\n**Butun gap bilan — ikki xil:**\n**в результате того, что** + SABAB: [[В результате того, что дверь не закрыли, вор вошёл свободно.]] — Eshik yopilmagani natijasida o‘g‘ri bemalol kirdi.\n…, **в результате чего** + OQIBAT: [[Дверь не закрыли, в результате чего вор вошёл свободно.]] — Eshikni yopishmadi, natijada o‘g‘ri bemalol kirdi.\n**в результате** (yolg‘iz, ravish kabi) — natijada: [[Все спорили, и в результате никто ничего не решил.]]\n\n**Yaqin vositalar (в итоге dan boshqasi roditelniy bilan):**\n**в итоге** — oxir-oqibat (yolg‘iz keladi, og‘zakiroq): [[В итоге вора поймали.]]\n**по итогам** — yakunlariga ko‘ra: [[по итогам проверки]], [[по итогам года]]\n**под влиянием** — ta’siri ostida: [[под влиянием друзей]]; **под угрозой** — xavfi ostida: [[под угрозой наказания]]\n**по вине** — aybi bilan: [[по вине водителя]]\n\n**Yaxshi ham, yomon ham bo‘lishi mumkin:** [[в результате]] betaraf, [[благодаря]] esa faqat yaxshi natija uchun.\n**O‘zbekcha bilan:** natijasida, oqibatida → [[в результате]]; lekin o‘zbekchada so‘z otdan keyin, ruschada otdan OLDIN turadi.\n⚠️ Aldamchi: [[приговорить]] — hukm qilmoq, «gaplashmoq» emas. [[задержать]] — ushlamoq ham, kechiktirmoq ham: [[рейс задержали]] — reys kechiktirildi.\nUrg‘u: результАт, крАжа, очевИдец, расслЕдование.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[В результате ___ никто не пострадал.]]",
+      "opts": [
+       "пожара",
+       "пожаром",
+       "пожар",
+       "пожару"
+      ],
+      "a": "пожара",
+      "why": "[[в результате]] + roditelniy: [[в результате пожара]].",
+      "sayA": "В результате пожара никто не пострадал."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Охранник уснул, ___ воры спокойно ушли.]] (natijada)",
+      "opts": [
+       "в результате чего",
+       "в результате того, что",
+       "несмотря на то что",
+       "благодаря"
+      ],
+      "a": "в результате чего",
+      "why": "Ikkinchi qism — oqibat: [[в результате чего]].",
+      "sayA": "Охранник уснул, в результате чего воры спокойно ушли."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ охранник уснул, воры спокойно ушли.]] (-gani natijasida)",
+      "opts": [
+       "В результате того, что",
+       "В результате",
+       "В итоге",
+       "В результате чего"
+      ],
+      "a": "В результате того, что",
+      "why": "Birinchi qism — sabab: [[в результате того, что]].",
+      "sayA": "В результате того, что охранник уснул, воры спокойно ушли."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Авария произошла ___ водителя автобуса.]] (aybi bilan)",
+      "opts": [
+       "по вину",
+       "по вине",
+       "под вины",
+       "по вины"
+      ],
+      "a": "по вине",
+      "why": "[[по вине]] + roditelniy: [[по вине водителя]].",
+      "sayA": "Авария произошла по вине водителя автобуса."
+     },
+     {
+      "t": "mcq",
+      "q": "[[По итогам ___ директора уволили.]]",
+      "opts": [
+       "проверкой",
+       "проверки",
+       "проверке",
+       "проверку"
+      ],
+      "a": "проверки",
+      "why": "[[по итогам]] + roditelniy: [[по итогам проверки]].",
+      "sayA": "По итогам проверки директора уволили."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Рейс задержали на два часа.]] — ma’nosi?",
+      "opts": [
+       "Reys ikki soatga kechiktirildi.",
+       "Reys ikki soat oldin ketdi.",
+       "Reysda odam ushlandi.",
+       "Reys ikki soat uchdi."
+      ],
+      "a": "Reys ikki soatga kechiktirildi.",
+      "why": "[[задержать]] — kechiktirmoq ma’nosi ham bor.",
+      "say": "Рейс задержали на два часа."
+     },
+     {
+      "t": "gap",
+      "q": "«Tergov natijasida» (расследование): В результате ___ нашли украденную картину.",
+      "a": "расследования",
+      "why": "Roditelniy, o‘rta rod: [[в результате расследования]]",
+      "sayA": "в результате расследования"
+     },
+     {
+      "t": "gap",
+      "q": "«Do‘stlari ta’siri ostida»: Он начал курить под ___ друзей.",
+      "a": "влиянием|воздействием",
+      "why": "[[под влиянием друзей]] — tvoritelniy, keyin roditelniy",
+      "sayA": "под влиянием друзей"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "преступление",
+      "pos": "",
+      "uz": "jinoyat",
+      "ex": "Это преступление раскрыли за сутки. — Bu jinoyat bir sutkada fosh etildi",
+      "pic": "🔍"
+     },
+     {
+      "w": "кража",
+      "pos": "",
+      "uz": "o‘g‘rilik",
+      "ex": "Ночью в магазине произошла кража. — Kechasi do‘konda o‘g‘rilik bo‘ldi",
+      "pic": "🥷"
+     },
+     {
+      "w": "мошенник",
+      "pos": "",
+      "uz": "firibgar",
+      "ex": "Мошенник назвал себя работником банка. — Firibgar o‘zini bank xodimi deb tanishtirdi",
+      "pic": "🎭"
+     },
+     {
+      "w": "карманник",
+      "pos": "",
+      "uz": "kissavur",
+      "ex": "Карманник вытащил кошелёк в автобусе. — Kissavur avtobusda hamyonni olib qo‘ydi",
+      "pic": "👛"
+     },
+     {
+      "w": "полицейский",
+      "pos": "",
+      "uz": "politsiyachi",
+      "ex": "Полицейский попросил показать документы. — Politsiyachi hujjatlarni ko‘rsatishni so‘radi",
+      "pic": "👮"
+     },
+     {
+      "w": "задерживать",
+      "pos": "",
+      "uz": "ushlamoq; kechiktirmoq",
+      "ex": "Полиция часто задерживает карманников на рынке. — Politsiya bozorda kissavurlarni tez-tez ushlaydi",
+      "pic": "🚓"
+     },
+     {
+      "w": "расследование",
+      "pos": "",
+      "uz": "tergov, surishtiruv",
+      "ex": "Расследование длилось почти полгода. — Tergov qariyb yarim yil davom etdi",
+      "pic": "🗂️"
+     },
+     {
+      "w": "наказание",
+      "pos": "",
+      "uz": "jazo",
+      "ex": "Наказание было мягким, но справедливым. — Jazo yumshoq, ammo adolatli edi",
+      "pic": "⛓️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[расследование]] — ma’nosi?",
+      "opts": [
+       "qon bosimi",
+       "aybsiz",
+       "tergov, surishtiruv",
+       "yuk mashinasi"
+      ],
+      "a": "tergov, surishtiruv",
+      "why": "[[Расследование длилось почти полгода.]] — Tergov qariyb yarim yil davom etdi.",
+      "say": "расследование"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tomon, taraf",
+       "kvartal (uylar qatori)",
+       "firibgar",
+       "qo‘shni (erkak)"
+      ],
+      "a": "firibgar",
+      "why": "[[мошенник]] — firibgar.",
+      "say": "мошенник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мошенник]] — ma’nosi?",
+      "opts": [
+       "xavfli",
+       "sekin",
+       "kundalik daftar",
+       "firibgar"
+      ],
+      "a": "firibgar",
+      "why": "[[Мошенник назвал себя работником банка.]] — Firibgar o‘zini bank xodimi deb tanishtirdi.",
+      "say": "мошенник"
+     },
+     {
+      "t": "mcq",
+      "q": "«kissavur» ruschada qaysi?",
+      "opts": [
+       "осмотр",
+       "аэропорт",
+       "сирена",
+       "карманник"
+      ],
+      "a": "карманник",
+      "why": "[[Карманник вытащил кошелёк в автобусе.]] — Kissavur avtobusda hamyonni olib qo‘ydi.",
+      "sayA": "карманник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hujayra",
+       "o‘g‘rilik",
+       "begemot",
+       "diqqatga sazovor joy"
+      ],
+      "a": "o‘g‘rilik",
+      "why": "[[кража]] — o‘g‘rilik.",
+      "say": "кража"
+     },
+     {
+      "t": "mcq",
+      "q": "«firibgar» ruschada qaysi?",
+      "opts": [
+       "рецепт",
+       "лодка",
+       "квартиросъёмщик",
+       "мошенник"
+      ],
+      "a": "мошенник",
+      "why": "[[Мошенник назвал себя работником банка.]] — Firibgar o‘zini bank xodimi deb tanishtirdi.",
+      "sayA": "мошенник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кража]] — ma’nosi?",
+      "opts": [
+       "qurilma",
+       "o‘g‘rilik",
+       "o‘ramoq, qadoqlamoq",
+       "odamlar"
+      ],
+      "a": "o‘g‘rilik",
+      "why": "[[Ночью в магазине произошла кража.]] — Kechasi do‘konda o‘g‘rilik bo‘ldi.",
+      "say": "кража"
+     },
+     {
+      "t": "mcq",
+      "q": "[[карманник]] — ma’nosi?",
+      "opts": [
+       "kissavur",
+       "yetim",
+       "hakam",
+       "sochini taramoq"
+      ],
+      "a": "kissavur",
+      "why": "[[Карманник вытащил кошелёк в автобусе.]] — Kissavur avtobusda hamyonni olib qo‘ydi.",
+      "say": "карманник"
+     },
+     {
+      "t": "mcq",
+      "q": "«politsiyachi» ruschada qaysi?",
+      "opts": [
+       "континент",
+       "полицейский",
+       "благодарность",
+       "знакомая"
+      ],
+      "a": "полицейский",
+      "why": "[[Полицейский попросил показать документы.]] — Politsiyachi hujjatlarni ko‘rsatishni so‘radi.",
+      "sayA": "полицейский"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘g‘rilik» ruschada qaysi?",
+      "opts": [
+       "кража",
+       "телевизор",
+       "невеста",
+       "пятьдесят"
+      ],
+      "a": "кража",
+      "why": "[[Ночью в магазине произошла кража.]] — Kechasi do‘konda o‘g‘rilik bo‘ldi.",
+      "sayA": "кража"
+     },
+     {
+      "t": "mcq",
+      "q": "[[задерживать]] — ma’nosi?",
+      "opts": [
+       "tarbiyalamoq",
+       "sirop",
+       "smena, ish navbati",
+       "ushlamoq; kechiktirmoq"
+      ],
+      "a": "ushlamoq; kechiktirmoq",
+      "why": "[[Полиция часто задерживает карманников на рынке.]] — Politsiya bozorda kissavurlarni tez-tez ushlaydi.",
+      "say": "задерживать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[наказание]] — ma’nosi?",
+      "opts": [
+       "niyat",
+       "jazo",
+       "nikoh to‘yi",
+       "xodim"
+      ],
+      "a": "jazo",
+      "why": "[[Наказание было мягким, но справедливым.]] — Jazo yumshoq, ammo adolatli edi.",
+      "say": "наказание"
+     },
+     {
+      "t": "mcq",
+      "q": "«jazo» ruschada qaysi?",
+      "opts": [
+       "банк",
+       "спальный мешок",
+       "наказание",
+       "качели"
+      ],
+      "a": "наказание",
+      "why": "[[Наказание было мягким, но справедливым.]] — Jazo yumshoq, ammo adolatli edi.",
+      "sayA": "наказание"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jazo",
+       "tog‘",
+       "o‘n ikki",
+       "oqsil"
+      ],
+      "a": "jazo",
+      "why": "[[наказание]] — jazo.",
+      "say": "наказание"
+     },
+     {
+      "t": "mcq",
+      "q": "«tergov, surishtiruv» ruschada qaysi?",
+      "opts": [
+       "корабль",
+       "расследование",
+       "дорога",
+       "любознательный"
+      ],
+      "a": "расследование",
+      "why": "[[Расследование длилось почти полгода.]] — Tergov qariyb yarim yil davom etdi.",
+      "sayA": "расследование"
+     },
+     {
+      "t": "mcq",
+      "q": "[[преступление]] — ma’nosi?",
+      "opts": [
+       "reys",
+       "jinoyat",
+       "gramm",
+       "ruxsat bermoq"
+      ],
+      "a": "jinoyat",
+      "why": "[[Это преступление раскрыли за сутки.]] — Bu jinoyat bir sutkada fosh etildi.",
+      "say": "преступление"
+     },
+     {
+      "t": "mcq",
+      "q": "[[полицейский]] — ma’nosi?",
+      "opts": [
+       "politsiyachi",
+       "erta, vaqtli",
+       "to‘rt",
+       "o‘n ikki"
+      ],
+      "a": "politsiyachi",
+      "why": "[[Полицейский попросил показать документы.]] — Politsiyachi hujjatlarni ko‘rsatishni so‘radi.",
+      "say": "полицейский"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qiziqmoq, berilmoq",
+       "ishonmoq",
+       "pochtachi",
+       "politsiyachi"
+      ],
+      "a": "politsiyachi",
+      "why": "[[полицейский]] — politsiyachi.",
+      "say": "полицейский"
+     },
+     {
+      "t": "mcq",
+      "q": "«ushlamoq; kechiktirmoq» ruschada qaysi?",
+      "opts": [
+       "долго",
+       "задерживать",
+       "сюрприз",
+       "запрещать"
+      ],
+      "a": "задерживать",
+      "why": "[[Полиция часто задерживает карманников на рынке.]] — Politsiya bozorda kissavurlarni tez-tez ushlaydi.",
+      "sayA": "задерживать"
+     },
+     {
+      "t": "mcq",
+      "q": "«jinoyat» ruschada qaysi?",
+      "opts": [
+       "скорость",
+       "население",
+       "наводнение",
+       "преступление"
+      ],
+      "a": "преступление",
+      "why": "[[Это преступление раскрыли за сутки.]] — Bu jinoyat bir sutkada fosh etildi.",
+      "sayA": "преступление"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Звонок из банка\nВ понедельник утром Анне Сергеевне, бывшей учительнице математики, позвонил вежливый мужчина. Он представился работником банка и сообщил, что в результате сбоя с её счёта вот-вот исчезнут все деньги. Чтобы их спасти, следовало назвать код из сообщения.\nАнна Сергеевна сорок лет проверяла контрольные и ошибки чувствовала сразу. «Молодой человек, — сказала она, — назовите сначала, какой процент по вкладу даёт ваш банк». Мошенник растерялся и ответил наугад. «Неверно. Садитесь, два», — по привычке произнесла она, но трубку не положила.\nОна говорила медленно, переспрашивала и жаловалась на плохую память. Тем временем внук с другого телефона звонил в полицию. Разговор продолжался пятьдесят минут, в результате чего специалисты успели определить, откуда звонят. Вечером троих молодых людей задержали на съёмной квартире.\nВ результате расследования выяснилось, что за полгода они обманули больше двухсот человек. Их ждало серьёзное наказание. Один из задержанных вдруг спросил следователя, как зовут ту женщину. Услышав имя, он покраснел: много лет назад Анна Сергеевна действительно ставила ему двойки.\nТеперь она по средам ведёт в библиотеке бесплатные занятия для пенсионеров. Тема первого урока записана на доске: «Настоящий банк никогда не спрашивает код».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Firibgar nima sababli pul yo‘qoladi dedi?",
+      "opts": [
+       "yangi qonun tufayli",
+       "xato to‘lov natijasida",
+       "nosozlik natijasida",
+       "o‘g‘rilik natijasida"
+      ],
+      "a": "nosozlik natijasida",
+      "why": "[[в результате сбоя с её счёта вот-вот исчезнут все деньги]]",
+      "sayA": "в результате сбоя с её счёта вот-вот исчезнут все деньги"
+     },
+     {
+      "t": "mcq",
+      "q": "Anna Sergeyevna firibgarni qanday tekshirdi?",
+      "opts": [
+       "kodni teskari aytdi",
+       "omonat foizini so‘radi",
+       "bankka bordi",
+       "ismini so‘radi"
+      ],
+      "a": "omonat foizini so‘radi",
+      "why": "[[назовите сначала, какой процент по вкладу даёт ваш банк]]",
+      "sayA": "назовите сначала, какой процент по вкладу даёт ваш банк"
+     },
+     {
+      "t": "mcq",
+      "q": "50 daqiqalik suhbat natijasida nima bo‘ldi?",
+      "opts": [
+       "telefon buzildi",
+       "qo‘ng‘iroq qayerdan ekani aniqlandi",
+       "pul yo‘qoldi",
+       "firibgar qochdi"
+      ],
+      "a": "qo‘ng‘iroq qayerdan ekani aniqlandi",
+      "why": "[[специалисты успели определить, откуда звонят]]",
+      "sayA": "специалисты успели определить, откуда звонят"
+     },
+     {
+      "t": "mcq",
+      "q": "Ushlanganlardan biri nega qizardi?",
+      "opts": [
+       "u xato qilgan edi",
+       "u Anna Sergeyevnaning sobiq o‘quvchisi edi",
+       "u qarindoshi edi",
+       "u kasal edi"
+      ],
+      "a": "u Anna Sergeyevnaning sobiq o‘quvchisi edi",
+      "why": "[[много лет назад Анна Сергеевна действительно ставила ему двойки]]",
+      "sayA": "много лет назад Анна Сергеевна действительно ставила ему двойки"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "O‘g‘rilik joyida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Добрый день, я из полиции. Расскажите по порядку, что у вас произошло.\nB: Мы уехали на дачу, а форточку на кухне не закрыли, в результате чего кто-то влез в квартиру.\nA: Что именно пропало: деньги, техника, украшения или документы?\nB: Вы не поверите, но пропал только пирог, который я испекла в пятницу.\nA: Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?\nB: Соседка видела на нашем подоконнике большого рыжего кота с нижнего этажа.\nA: Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем.\nB: И правильно, ведь виновата я сама: надо было закрыть форточку.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Соседка видела на нашем подоконнике большого рыжего кота с нижнего этажа.",
+       "Что именно пропало: деньги, техника, украшения или документы?",
+       "И правильно, ведь виновата я сама: надо было закрыть форточку.",
+       "Добрый день, я из полиции. Расскажите по порядку, что у вас произошло."
+      ],
+      "a": "Добрый день, я из полиции. Расскажите по порядку, что у вас произошло.",
+      "why": "[[Добрый день, я из полиции. Расскажите по порядку, что у вас произошло.]]",
+      "say": "Добрый день, я из полиции. Расскажите по порядку, что у вас произошло."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем.",
+       "Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?",
+       "Соседка видела на нашем подоконнике большого рыжего кота с нижнего этажа.",
+       "Мы уехали на дачу, а форточку на кухне не закрыли, в результате чего кто-то влез в квартиру."
+      ],
+      "a": "Мы уехали на дачу, а форточку на кухне не закрыли, в результате чего кто-то влез в квартиру.",
+      "why": "[[Мы уехали на дачу, а форточку на кухне не закрыли, в результате чего кто-то влез в квартиру.]]",
+      "say": "Мы уехали на дачу, а форточку на кухне не закрыли, в результате чего кто-то влез в квартиру."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вы не поверите, но пропал только пирог, который я испекла в пятницу.",
+       "И правильно, ведь виновата я сама: надо было закрыть форточку.",
+       "Что именно пропало: деньги, техника, украшения или документы?",
+       "Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?"
+      ],
+      "a": "Что именно пропало: деньги, техника, украшения или документы?",
+      "why": "[[Что именно пропало: деньги, техника, украшения или документы?]]",
+      "say": "Что именно пропало: деньги, техника, украшения или документы?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Что именно пропало: деньги, техника, украшения или документы?",
+       "Вы не поверите, но пропал только пирог, который я испекла в пятницу.",
+       "И правильно, ведь виновата я сама: надо было закрыть форточку.",
+       "Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?"
+      ],
+      "a": "Вы не поверите, но пропал только пирог, который я испекла в пятницу.",
+      "why": "[[Вы не поверите, но пропал только пирог, который я испекла в пятницу.]]",
+      "say": "Вы не поверите, но пропал только пирог, который я испекла в пятницу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем.",
+       "Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?",
+       "И правильно, ведь виновата я сама: надо было закрыть форточку.",
+       "Добрый день, я из полиции. Расскажите по порядку, что у вас произошло."
+      ],
+      "a": "Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?",
+      "why": "[[Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?]]",
+      "say": "Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вы не поверите, но пропал только пирог, который я испекла в пятницу.",
+       "Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем.",
+       "Соседка видела на нашем подоконнике большого рыжего кота с нижнего этажа.",
+       "Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?"
+      ],
+      "a": "Соседка видела на нашем подоконнике большого рыжего кота с нижнего этажа.",
+      "why": "[[Соседка видела на нашем подоконнике большого рыжего кота с нижнего этажа.]]",
+      "say": "Соседка видела на нашем подоконнике большого рыжего кота с нижнего этажа."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мы уехали на дачу, а форточку на кухне не закрыли, в результате чего кто-то влез в квартиру.",
+       "Есть ли очевидцы? Может быть, соседи кого-нибудь видели во дворе?",
+       "Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем.",
+       "Что именно пропало: деньги, техника, украшения или документы?"
+      ],
+      "a": "Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем.",
+      "why": "[[Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем.]]",
+      "say": "Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем.",
+       "И правильно, ведь виновата я сама: надо было закрыть форточку.",
+       "Что именно пропало: деньги, техника, украшения или документы?",
+       "Добрый день, я из полиции. Расскажите по порядку, что у вас произошло."
+      ],
+      "a": "И правильно, ведь виновата я сама: надо было закрыть форточку.",
+      "why": "[[И правильно, ведь виновата я сама: надо было закрыть форточку.]]",
+      "say": "И правильно, ведь виновата я сама: надо было закрыть форточку."
+     },
+     {
+      "t": "mcq",
+      "q": "Kvartiraga qanday kirishgan?",
+      "opts": [
+       "kalit o‘g‘irlangan",
+       "eshik buzilgan",
+       "oshxonaning darchasi ochiq qolgan",
+       "balkon orqali"
+      ],
+      "a": "oshxonaning darchasi ochiq qolgan",
+      "why": "[[форточку на кухне не закрыли]]",
+      "say": "Мы уехали на дачу, а форточку на кухне не закрыли, в результате чего кто-то влез в квартиру."
+     },
+     {
+      "t": "mcq",
+      "q": "Nima yo‘qolgan?",
+      "opts": [
+       "hujjatlar",
+       "texnika",
+       "pul va taqinchoq",
+       "faqat pirog"
+      ],
+      "a": "faqat pirog",
+      "why": "[[пропал только пирог, который я испекла в пятницу]]",
+      "say": "Вы не поверите, но пропал только пирог, который я испекла в пятницу."
+     },
+     {
+      "t": "mcq",
+      "q": "«O‘g‘ri» kim bo‘lib chiqdi?",
+      "opts": [
+       "pastki qavatdagi mushuk",
+       "begona bola",
+       "qo‘shni ayol",
+       "it"
+      ],
+      "a": "pastki qavatdagi mushuk",
+      "why": "[[большого рыжего кота с нижнего этажа]]",
+      "say": "Соседка видела на нашем подоконнике большого рыжего кота с нижнего этажа. Тогда расследование закончено: преступление раскрыто, но задерживать его мы не будем."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Gazeta uchun qisqa xabar yozing: qanday voqea bo‘ldi, sababi va natijasi nima (в результате, в результате чего, по вине, по итогам) (80+ so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "В субботу вечером в книжном магазине на улице Навои произошла необычная кража. По словам очевидцев, неизвестный молодой человек вошёл в зал за минуту до закрытия. Продавец в это время разговаривал по телефону, в результате чего не заметил вора. Пропала только одна книга — учебник уголовного права. В результате расследования полицейские нашли студента юридического института. Он объяснил, что утром у него экзамен, а денег на учебник нет. По итогам беседы с директором магазина было решено не наказывать его строго. Студент вернул книгу и теперь по выходным бесплатно помогает в магазине. Экзамен он, кстати, сдал на отлично.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 263,
+  "title": "По сравнению с, в отличие от: qonunlarni solishtirish",
+  "focus": "Ikki yil, ikki shahar yoki ikki qonunni kitobiy predloglar bilan solishtirasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: По сравнению с, в отличие от: qonunlarni solishtirish",
+    "min": 12,
+    "explain": "**Solishtirish va moslik predloglari:**\n**по сравнению с** + tvoritelniy — -ga nisbatan: [[по сравнению с прошлым годом]], [[по сравнению с соседями]]\n**в отличие от** + roditelniy — -dan farqli o‘laroq: [[в отличие от брата]], [[в отличие от старого закона]]\n**наряду с** + tvoritelniy — bilan bir qatorda: [[наряду со штрафом]], [[наряду с родителями]]\n**в соответствии с** + tvoritelniy — -ga muvofiq: [[в соответствии с законом]] (≈ [[согласно закону]])\n**независимо от** + roditelniy — -dan qat’i nazar: [[независимо от возраста]]\n\n[[По сравнению с прошлым годом преступность снизилась.]] — O‘tgan yilga nisbatan jinoyatchilik kamaydi.\n[[В отличие от брата, Лола соблюдает правила.]] — Akasidan farqli o‘laroq Lola qoidalarga rioya qiladi.\n[[Наряду со штрафом он получил предупреждение.]] — U jarima bilan bir qatorda ogohlantirish ham oldi.\n[[Закон действует независимо от возраста водителя.]] — Qonun haydovchi yoshidan qat’i nazar amal qiladi.\n\n**Miqdor farqi:** **на** (qancha farq) — [[снизиться на десять процентов]]; **в** (necha marta) — [[снизиться в два раза]]; **до** (natija) — [[снизиться до сорока]].\n**со:** [[со]] shakli с, з, ш, ж + undosh oldidan va ba’zi so‘zlarda: [[со штрафом]], [[со школой]], [[со мной]], [[со взрослыми]]; lekin [[с законом]].\n⚠️ «в отличии от», «по сравнению прошлым годом» — xato. To‘g‘risi: [[в отличие от]] (oxiri **-е**), [[по сравнению с]] (**с** tushmaydi).\n⚠️ Aldamchi: [[права]] — huquqlar ham, haydovchilik guvohnomasi ham ([[лишить прав]] — guvohnomadan mahrum qilmoq); [[пособие]] — nafaqa ham, o‘quv qo‘llanma ham.\nUrg‘u: сравнЕние, отлИчие, нарядУ, соотвЕтствие, превышЕние.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[По сравнению ___ летом аварий стало меньше.]] (o‘tgan yozga nisbatan)",
+      "opts": [
+       "прошлому",
+       "от прошлого",
+       "прошлым",
+       "с прошлым"
+      ],
+      "a": "с прошлым",
+      "why": "[[по сравнению с]] + tvoritelniy: [[по сравнению с прошлым летом]].",
+      "sayA": "По сравнению с прошлым летом аварий стало меньше."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В отличие ___ закона, новый очень короткий.]]",
+      "opts": [
+       "со старым",
+       "старому",
+       "на старый",
+       "от старого"
+      ],
+      "a": "от старого",
+      "why": "[[в отличие от]] + roditelniy.",
+      "sayA": "В отличие от старого закона, новый очень короткий."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В соответствии с ___ детей возят в специальном кресле.]]",
+      "opts": [
+       "законом",
+       "закона",
+       "законе",
+       "закону"
+      ],
+      "a": "законом",
+      "why": "[[в соответствии с]] + tvoritelniy: [[в соответствии с законом]].",
+      "sayA": "В соответствии с законом детей возят в специальном кресле."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Помощь получат все независимо от ___.]]",
+      "opts": [
+       "возраста",
+       "возрасту",
+       "возрастом",
+       "возраст"
+      ],
+      "a": "возраста",
+      "why": "[[независимо от]] + roditelniy.",
+      "sayA": "Помощь получат все независимо от возраста."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap to‘g‘ri yozilgan?",
+      "opts": [
+       "В отличие с меня, он всё помнит.",
+       "В отличие мне, он всё помнит.",
+       "В отличие от меня, он всё помнит.",
+       "В отличии от меня, он всё помнит."
+      ],
+      "a": "В отличие от меня, он всё помнит.",
+      "why": "[[в отличие от меня]] — oxirida **-е**.",
+      "sayA": "в отличие от меня"
+     },
+     {
+      "t": "mcq",
+      "q": "«Avariyalar soni ikki baravar kamaydi»:",
+      "opts": [
+       "Число аварий снизилось за два раза.",
+       "Число аварий снизилось в два раза.",
+       "Число аварий снизилось до двух.",
+       "Число аварий снизилось на два."
+      ],
+      "a": "Число аварий снизилось в два раза.",
+      "why": "Necha marta — **в**: [[в два раза]].",
+      "sayA": "в два раза"
+     },
+     {
+      "t": "gap",
+      "q": "«Jarima bilan bir qatorda» (предлог, 2 harf): Наряду ___ штрафом водитель получил предупреждение.",
+      "a": "со",
+      "why": "ш + undosh oldidan: [[со штрафом]]",
+      "sayA": "со штрафом"
+     },
+     {
+      "t": "gap",
+      "q": "«Kattalar bilan bir qatorda» (взрослые): Наряду со ___ в походе участвовали дети.",
+      "a": "взрослыми",
+      "why": "Tvoritelniy ko‘plik: [[наряду со взрослыми]]",
+      "sayA": "наряду со взрослыми"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "преступность",
+      "pos": "",
+      "uz": "jinoyatchilik",
+      "ex": "Преступность в городе заметно снизилась. — Shahardagi jinoyatchilik sezilarli kamaydi",
+      "pic": "📉"
+     },
+     {
+      "w": "законодательство",
+      "pos": "",
+      "uz": "qonunchilik",
+      "ex": "Он изучает трудовое законодательство. — U mehnat qonunchiligini o‘rganadi",
+      "pic": "📚"
+     },
+     {
+      "w": "смягчать",
+      "pos": "",
+      "uz": "yumshatmoq",
+      "ex": "Суд иногда смягчает наказание. — Sud ba’zan jazoni yumshatadi",
+      "pic": "🪶"
+     },
+     {
+      "w": "ужесточать",
+      "pos": "",
+      "uz": "qattiqlashtirmoq (qoidani)",
+      "ex": "Город ужесточает правила для водителей. — Shahar haydovchilar uchun qoidalarni qattiqlashtiryapti",
+      "pic": "🔩"
+     },
+     {
+      "w": "превышение",
+      "pos": "",
+      "uz": "oshirib yuborish (me’yordan)",
+      "ex": "Его оштрафовали за превышение скорости. — Uni tezlikni oshirgani uchun jarimaga tortishdi",
+      "pic": "🚗"
+     },
+     {
+      "w": "льгота",
+      "pos": "",
+      "uz": "imtiyoz",
+      "ex": "У студентов есть льгота на проезд. — Talabalarda yo‘l haqi imtiyozi bor",
+      "pic": "🎟️"
+     },
+     {
+      "w": "равноправие",
+      "pos": "",
+      "uz": "teng huquqlilik",
+      "ex": "Равноправие начинается в семье. — Teng huquqlilik oiladan boshlanadi",
+      "pic": "🤝"
+     },
+     {
+      "w": "полномочие",
+      "pos": "",
+      "uz": "vakolat",
+      "ex": "У директора широкие полномочия. — Direktorning vakolatlari keng",
+      "pic": "🗝️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«qattiqlashtirmoq (qoidani)» ruschada qaysi?",
+      "opts": [
+       "друзья",
+       "опаздывать",
+       "остров",
+       "ужесточать"
+      ],
+      "a": "ужесточать",
+      "why": "[[Город ужесточает правила для водителей.]] — Shahar haydovchilar uchun qoidalarni qattiqlashtiryapti.",
+      "sayA": "ужесточать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "so‘ramoq (iltimos qilib)",
+       "xayr (do‘stona)",
+       "uy bekasi, ega (ayol)",
+       "yumshatmoq"
+      ],
+      "a": "yumshatmoq",
+      "why": "[[смягчать]] — yumshatmoq.",
+      "say": "смягчать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ipoteka",
+       "to‘rt yuz",
+       "qurilish",
+       "jinoyatchilik"
+      ],
+      "a": "jinoyatchilik",
+      "why": "[[преступность]] — jinoyatchilik.",
+      "say": "преступность"
+     },
+     {
+      "t": "mcq",
+      "q": "«vakolat» ruschada qaysi?",
+      "opts": [
+       "промежуток",
+       "экономить",
+       "полномочие",
+       "патент"
+      ],
+      "a": "полномочие",
+      "why": "[[У директора широкие полномочия.]] — Direktorning vakolatlari keng.",
+      "sayA": "полномочие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[преступность]] — ma’nosi?",
+      "opts": [
+       "jinoyatchilik",
+       "(transportda) olib bormoq",
+       "o‘sish, taraqqiyot",
+       "grimchi"
+      ],
+      "a": "jinoyatchilik",
+      "why": "[[Преступность в городе заметно снизилась.]] — Shahardagi jinoyatchilik sezilarli kamaydi.",
+      "say": "преступность"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "vitrina",
+       "cho‘tka",
+       "hamkorlik",
+       "qonunchilik"
+      ],
+      "a": "qonunchilik",
+      "why": "[[законодательство]] — qonunchilik.",
+      "say": "законодательство"
+     },
+     {
+      "t": "mcq",
+      "q": "«jinoyatchilik» ruschada qaysi?",
+      "opts": [
+       "как дела",
+       "преступность",
+       "купе",
+       "тур"
+      ],
+      "a": "преступность",
+      "why": "[[Преступность в городе заметно снизилась.]] — Shahardagi jinoyatchilik sezilarli kamaydi.",
+      "sayA": "преступность"
+     },
+     {
+      "t": "mcq",
+      "q": "«qonunchilik» ruschada qaysi?",
+      "opts": [
+       "сокол",
+       "оказывать",
+       "страница",
+       "законодательство"
+      ],
+      "a": "законодательство",
+      "why": "[[Он изучает трудовое законодательство.]] — U mehnat qonunchiligini o‘rganadi.",
+      "sayA": "законодательство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[законодательство]] — ma’nosi?",
+      "opts": [
+       "yo‘lak, trotuar",
+       "qonunchilik",
+       "qo‘lqop (besh barmoqli)",
+       "xayriya"
+      ],
+      "a": "qonunchilik",
+      "why": "[[Он изучает трудовое законодательство.]] — U mehnat qonunchiligini o‘rganadi.",
+      "say": "законодательство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[полномочие]] — ma’nosi?",
+      "opts": [
+       "planetariy",
+       "tarjimai hol",
+       "parol",
+       "vakolat"
+      ],
+      "a": "vakolat",
+      "why": "[[У директора широкие полномочия.]] — Direktorning vakolatlari keng.",
+      "say": "полномочие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[равноправие]] — ma’nosi?",
+      "opts": [
+       "teng huquqlilik",
+       "erta, vaqtli",
+       "kecha, bazm",
+       "raqobatchi"
+      ],
+      "a": "teng huquqlilik",
+      "why": "[[Равноправие начинается в семье.]] — Teng huquqlilik oiladan boshlanadi.",
+      "say": "равноправие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[смягчать]] — ma’nosi?",
+      "opts": [
+       "sinov (zachyot)",
+       "taqiqlamoq",
+       "yumshatmoq",
+       "ishonchlilik"
+      ],
+      "a": "yumshatmoq",
+      "why": "[[Суд иногда смягчает наказание.]] — Sud ba’zan jazoni yumshatadi.",
+      "say": "смягчать"
+     },
+     {
+      "t": "mcq",
+      "q": "«yumshatmoq» ruschada qaysi?",
+      "opts": [
+       "смягчать",
+       "курс",
+       "спокойный",
+       "мозаика"
+      ],
+      "a": "смягчать",
+      "why": "[[Суд иногда смягчает наказание.]] — Sud ba’zan jazoni yumshatadi.",
+      "sayA": "смягчать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[превышение]] — ma’nosi?",
+      "opts": [
+       "oshirib yuborish (me’yordan)",
+       "maymun",
+       "suhbatdosh",
+       "xarita; karta"
+      ],
+      "a": "oshirib yuborish (me’yordan)",
+      "why": "[[Его оштрафовали за превышение скорости.]] — Uni tezlikni oshirgani uchun jarimaga tortishdi.",
+      "say": "превышение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "urishib qolmoq, janjallashmoq",
+       "vakolat",
+       "sayr",
+       "maydon"
+      ],
+      "a": "vakolat",
+      "why": "[[полномочие]] — vakolat.",
+      "say": "полномочие"
+     },
+     {
+      "t": "mcq",
+      "q": "«imtiyoz» ruschada qaysi?",
+      "opts": [
+       "доказывать",
+       "льгота",
+       "учебник",
+       "среда"
+      ],
+      "a": "льгота",
+      "why": "[[У студентов есть льгота на проезд.]] — Talabalarda yo‘l haqi imtiyozi bor.",
+      "sayA": "льгота"
+     },
+     {
+      "t": "mcq",
+      "q": "«teng huquqlilik» ruschada qaysi?",
+      "opts": [
+       "плотник",
+       "солнечный",
+       "равноправие",
+       "привычка"
+      ],
+      "a": "равноправие",
+      "why": "[[Равноправие начинается в семье.]] — Teng huquqlilik oiladan boshlanadi.",
+      "sayA": "равноправие"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ужесточать]] — ma’nosi?",
+      "opts": [
+       "talab qilmoq",
+       "qattiqlashtirmoq (qoidani)",
+       "paket, xalta",
+       "yo‘lovchi"
+      ],
+      "a": "qattiqlashtirmoq (qoidani)",
+      "why": "[[Город ужесточает правила для водителей.]] — Shahar haydovchilar uchun qoidalarni qattiqlashtiryapti.",
+      "say": "ужесточать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[льгота]] — ma’nosi?",
+      "opts": [
+       "jigar",
+       "qo‘l ostidagi xodim",
+       "orqa, bel",
+       "imtiyoz"
+      ],
+      "a": "imtiyoz",
+      "why": "[[У студентов есть льгота на проезд.]] — Talabalarda yo‘l haqi imtiyozi bor.",
+      "say": "льгота"
+     },
+     {
+      "t": "mcq",
+      "q": "«oshirib yuborish (me’yordan)» ruschada qaysi?",
+      "opts": [
+       "девушка",
+       "превышение",
+       "тамада",
+       "нуждающийся"
+      ],
+      "a": "превышение",
+      "why": "[[Его оштрафовали за превышение скорости.]] — Uni tezlikni oshirgani uchun jarimaga tortishdi.",
+      "sayA": "превышение"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Улыбка стоит дешевле\nВ одном небольшом городе главная улица спускалась с холма, и водители летели по ней, как с горки. Чтобы остановить превышение скорости, власти ужесточили правила: штраф вырос в три раза. По сравнению с предыдущим годом аварий действительно стало меньше, но всего на четыре процента. Водители просто научились тормозить перед камерой.\nТогда инженер Мадина предложила странную вещь. В отличие от своих коллег, она не хотела никого наказывать. На улице поставили табло, которое показывало скорость и лицо: если машина ехала медленно, лицо улыбалось, а если быстро — хмурилось. Наряду с табло появились ящики с цветами, из-за которых дорога казалась теснее.\nЧерез полгода результаты удивили даже скептиков. По сравнению со штрафами улыбка оказалась в десять раз дешевле, а число аварий снизилось вдвое. Притормаживали все, независимо от возраста и марки машины. Некоторые признавались, что им неловко «расстраивать» нарисованное лицо.\nСтрогий закон никто не отменил: в соответствии с ним опасных нарушителей по-прежнему лишают прав. Однако на главной улице штрафуют теперь редко. Говорят, последний штраф получил сам начальник полиции: он засмотрелся на цветы и припарковался прямо под табло, которое широко ему улыбалось.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Jarima uch baravar oshgach, avariyalar qanday o‘zgardi?",
+      "opts": [
+       "ko‘paydi",
+       "o‘zgarmadi",
+       "ikki baravar kamaydi",
+       "faqat to‘rt foizga kamaydi"
+      ],
+      "a": "faqat to‘rt foizga kamaydi",
+      "why": "[[аварий действительно стало меньше, но всего на четыре процента]]",
+      "sayA": "аварий действительно стало меньше, но всего на четыре процента"
+     },
+     {
+      "t": "mcq",
+      "q": "Madina hamkasblaridan nimasi bilan farq qildi?",
+      "opts": [
+       "yo‘lni yopmoqchi edi",
+       "hech kimni jazolashni istamadi",
+       "jarimani oshirmoqchi edi",
+       "kamera so‘radi"
+      ],
+      "a": "hech kimni jazolashni istamadi",
+      "why": "[[В отличие от своих коллег, она не хотела никого наказывать.]]",
+      "sayA": "В отличие от своих коллег, она не хотела никого наказывать."
+     },
+     {
+      "t": "mcq",
+      "q": "Gulli qutilar nimaga yordam berdi?",
+      "opts": [
+       "yo‘l torroq ko‘rinardi",
+       "havo tozalandi",
+       "mashina to‘xtatish qulaylashdi",
+       "soya bo‘ldi"
+      ],
+      "a": "yo‘l torroq ko‘rinardi",
+      "why": "[[ящики с цветами, из-за которых дорога казалась теснее]]",
+      "sayA": "ящики с цветами, из-за которых дорога казалась теснее"
+     },
+     {
+      "t": "mcq",
+      "q": "Oxirgi jarimani kim oldi?",
+      "opts": [
+       "avtobus haydovchisi",
+       "politsiya boshlig‘i",
+       "shahar hokimi",
+       "Madina"
+      ],
+      "a": "politsiya boshlig‘i",
+      "why": "[[последний штраф получил сам начальник полиции]]",
+      "sayA": "последний штраф получил сам начальник полиции"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Yangi va eski qoidalar",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Вы водите автобус двадцать лет. Что изменилось по сравнению с тем временем?\nB: Почти всё: раньше мы ездили без ремней, а теперь без них штрафуют каждого.\nA: Значит, законодательство стало строже? Вам это нравится или мешает?\nB: Нравится, потому что, в отличие от молодых, я помню, сколько было аварий.\nA: А какие льготы есть у водителей вашего возраста?\nB: Наряду с дополнительным отпуском нам каждый год бесплатно проверяют зрение и сердце.\nA: Проверяют всех водителей или только тех, кто старше пятидесяти лет?\nB: Всех, независимо от возраста, и это, по-моему, самое справедливое правило.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вы водите автобус двадцать лет. Что изменилось по сравнению с тем временем?",
+       "Проверяют всех водителей или только тех, кто старше пятидесяти лет?",
+       "Всех, независимо от возраста, и это, по-моему, самое справедливое правило.",
+       "Наряду с дополнительным отпуском нам каждый год бесплатно проверяют зрение и сердце."
+      ],
+      "a": "Вы водите автобус двадцать лет. Что изменилось по сравнению с тем временем?",
+      "why": "[[Вы водите автобус двадцать лет. Что изменилось по сравнению с тем временем?]]",
+      "say": "Вы водите автобус двадцать лет. Что изменилось по сравнению с тем временем?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А какие льготы есть у водителей вашего возраста?",
+       "Почти всё: раньше мы ездили без ремней, а теперь без них штрафуют каждого.",
+       "Всех, независимо от возраста, и это, по-моему, самое справедливое правило.",
+       "Значит, законодательство стало строже? Вам это нравится или мешает?"
+      ],
+      "a": "Почти всё: раньше мы ездили без ремней, а теперь без них штрафуют каждого.",
+      "why": "[[Почти всё: раньше мы ездили без ремней, а теперь без них штрафуют каждого.]]",
+      "say": "Почти всё: раньше мы ездили без ремней, а теперь без них штрафуют каждого."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Проверяют всех водителей или только тех, кто старше пятидесяти лет?",
+       "Всех, независимо от возраста, и это, по-моему, самое справедливое правило.",
+       "Почти всё: раньше мы ездили без ремней, а теперь без них штрафуют каждого.",
+       "Значит, законодательство стало строже? Вам это нравится или мешает?"
+      ],
+      "a": "Значит, законодательство стало строже? Вам это нравится или мешает?",
+      "why": "[[Значит, законодательство стало строже? Вам это нравится или мешает?]]",
+      "say": "Значит, законодательство стало строже? Вам это нравится или мешает?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Проверяют всех водителей или только тех, кто старше пятидесяти лет?",
+       "Нравится, потому что, в отличие от молодых, я помню, сколько было аварий.",
+       "Почти всё: раньше мы ездили без ремней, а теперь без них штрафуют каждого.",
+       "Всех, независимо от возраста, и это, по-моему, самое справедливое правило."
+      ],
+      "a": "Нравится, потому что, в отличие от молодых, я помню, сколько было аварий.",
+      "why": "[[Нравится, потому что, в отличие от молодых, я помню, сколько было аварий.]]",
+      "say": "Нравится, потому что, в отличие от молодых, я помню, сколько было аварий."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А какие льготы есть у водителей вашего возраста?",
+       "Наряду с дополнительным отпуском нам каждый год бесплатно проверяют зрение и сердце.",
+       "Всех, независимо от возраста, и это, по-моему, самое справедливое правило.",
+       "Почти всё: раньше мы ездили без ремней, а теперь без них штрафуют каждого."
+      ],
+      "a": "А какие льготы есть у водителей вашего возраста?",
+      "why": "[[А какие льготы есть у водителей вашего возраста?]]",
+      "say": "А какие льготы есть у водителей вашего возраста?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Значит, законодательство стало строже? Вам это нравится или мешает?",
+       "А какие льготы есть у водителей вашего возраста?",
+       "Наряду с дополнительным отпуском нам каждый год бесплатно проверяют зрение и сердце.",
+       "Вы водите автобус двадцать лет. Что изменилось по сравнению с тем временем?"
+      ],
+      "a": "Наряду с дополнительным отпуском нам каждый год бесплатно проверяют зрение и сердце.",
+      "why": "[[Наряду с дополнительным отпуском нам каждый год бесплатно проверяют зрение и сердце.]]",
+      "say": "Наряду с дополнительным отпуском нам каждый год бесплатно проверяют зрение и сердце."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Проверяют всех водителей или только тех, кто старше пятидесяти лет?",
+       "Значит, законодательство стало строже? Вам это нравится или мешает?",
+       "Наряду с дополнительным отпуском нам каждый год бесплатно проверяют зрение и сердце.",
+       "А какие льготы есть у водителей вашего возраста?"
+      ],
+      "a": "Проверяют всех водителей или только тех, кто старше пятидесяти лет?",
+      "why": "[[Проверяют всех водителей или только тех, кто старше пятидесяти лет?]]",
+      "say": "Проверяют всех водителей или только тех, кто старше пятидесяти лет?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Всех, независимо от возраста, и это, по-моему, самое справедливое правило.",
+       "Вы водите автобус двадцать лет. Что изменилось по сравнению с тем временем?",
+       "Значит, законодательство стало строже? Вам это нравится или мешает?",
+       "Проверяют всех водителей или только тех, кто старше пятидесяти лет?"
+      ],
+      "a": "Всех, независимо от возраста, и это, по-моему, самое справедливое правило.",
+      "why": "[[Всех, независимо от возраста, и это, по-моему, самое справедливое правило.]]",
+      "say": "Всех, независимо от возраста, и это, по-моему, самое справедливое правило."
+     },
+     {
+      "t": "mcq",
+      "q": "Ilgari qanday edi?",
+      "opts": [
+       "yo‘l tor edi",
+       "kamarsiz yurishardi",
+       "jarima katta edi",
+       "avtobus yo‘q edi"
+      ],
+      "a": "kamarsiz yurishardi",
+      "why": "[[раньше мы ездили без ремней]]",
+      "say": "Почти всё: раньше мы ездили без ремней, а теперь без них штрафуют каждого."
+     },
+     {
+      "t": "mcq",
+      "q": "Qo‘shimcha ta’til bilan bir qatorda qanday imtiyoz bor?",
+      "opts": [
+       "ko‘z va yurakni bepul tekshirish",
+       "tekin uy",
+       "bepul ovqat",
+       "erta pensiya"
+      ],
+      "a": "ko‘z va yurakni bepul tekshirish",
+      "why": "[[нам каждый год бесплатно проверяют зрение и сердце]]",
+      "say": "Наряду с дополнительным отпуском нам каждый год бесплатно проверяют зрение и сердце."
+     },
+     {
+      "t": "mcq",
+      "q": "Kimlar tekshiriladi?",
+      "opts": [
+       "faqat yoshlar",
+       "yoshidan qat’i nazar hamma",
+       "faqat 50 yoshdan oshganlar",
+       "faqat xohlaganlar"
+      ],
+      "a": "yoshidan qat’i nazar hamma",
+      "why": "[[Всех, независимо от возраста]]",
+      "say": "Всех, независимо от возраста, и это, по-моему, самое справедливое правило."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Ikki yil, ikki maktab yoki ikki shaharning qoidalarini solishtiring (по сравнению с, в отличие от, наряду с, независимо от) (80+ so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Два года назад я перешёл в новую школу, и теперь мне есть что сравнить. По сравнению со старой школой здесь гораздо больше правил. Например, в соответствии с уставом мы носим форму независимо от погоды и настроения. Сначала мне это не нравилось, но потом я понял, что так удобнее. В отличие от прежних учителей, новые учителя редко кричат и спокойно объясняют, зачем нужно каждое правило. Наряду с правилами для учеников есть правила и для взрослых: учитель тоже не имеет права опаздывать. По-моему, в этом и есть равноправие. По сравнению с прошлым годом я стал опаздывать в три раза реже.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 264,
+  "title": "В случае, при условии, за исключением: xavfsizlik qoidalari",
+  "focus": "E’lon va yo‘riqnomalardagi shart, istisno va maqsadni tushunasiz va aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: В случае, при условии, за исключением: xavfsizlik qoidalari",
+    "min": 12,
+    "explain": "**Yo‘riqnoma tili — predloglar va kelishiklar:**\n**в случае** + roditelniy — … bo‘lgan taqdirda: [[в случае пожара]], [[в случае необходимости]]\n**при условии** + roditelniy — … sharti bilan: [[при условии оплаты]]; gap bilan: [[при условии, что вы заплатите]]\n**при наличии** / **при отсутствии** + roditelniy — bor / yo‘q bo‘lganda: [[при наличии билета]], [[при отсутствии билета]]\n**за исключением** + roditelniy — -dan tashqari, istisno tarzida: [[за исключением воскресенья]] (≈ [[кроме воскресенья]])\n**в целях** + roditelniy — maqsadida: [[в целях безопасности]]\n**во избежание** + roditelniy — oldini olish uchun: [[во избежание аварии]]\n\n[[В случае пожара не пользуйтесь лифтом.]] — Yong‘in chiqqanda liftdan foydalanmang.\n[[Вход разрешён при наличии пропуска.]] — Kirish ruxsatnoma bo‘lganda mumkin.\n[[Музей открыт ежедневно, за исключением понедельника.]] — Muzey dushanbadan tashqari har kuni ochiq.\n[[Во избежание травм бегать запрещено.]] — Jarohatning oldini olish uchun yugurish taqiqlanadi.\n\n**Taqiq va ruxsat:** [[запрещается]] / [[разрешается]] + infinitiv: [[Запрещается трогать экспонаты.]] Ot bilan: [[вход воспрещён]].\n**-ие → -ии:** [[условие]] — [[при условии]]; [[наличие]] — [[при наличии]]; lekin [[во избежание]] — vinitelniy, oxiri **-е**.\n⚠️ [[в случае]] (taqdirda) va [[в этом случае]] (bu holda) — bitta ot, lekin [[на всякий случай]] — har ehtimolga qarshi.\n⚠️ Aldamchi: [[тревога]] — xavotir ham, xavf signali ham ([[учебная тревога]] — o‘quv mashg‘uloti); [[посторонний]] — begona, «postdagi qorovul» emas.\nUrg‘u: слУчай, избежАние, налИчие, исключЕние, огнетушИтель.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[В случае ___ звоните по этому номеру.]]",
+      "opts": [
+       "пожару",
+       "пожаре",
+       "пожаром",
+       "пожара"
+      ],
+      "a": "пожара",
+      "why": "[[в случае]] + roditelniy.",
+      "sayA": "В случае пожара звоните по этому номеру."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вход разрешён при наличии ___.]]",
+      "opts": [
+       "билетом",
+       "билет",
+       "билету",
+       "билета"
+      ],
+      "a": "билета",
+      "why": "[[при наличии]] + roditelniy: [[при наличии билета]].",
+      "sayA": "Вход разрешён при наличии билета."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Магазин работает каждый день, ___ воскресенья.]] (-dan tashqari)",
+      "opts": [
+       "при наличии",
+       "в случае",
+       "за исключением",
+       "в целях"
+      ],
+      "a": "за исключением",
+      "why": "Istisno: [[за исключением воскресенья]].",
+      "sayA": "Магазин работает каждый день, за исключением воскресенья."
+     },
+     {
+      "t": "mcq",
+      "q": "Maqsadni bildiradi:",
+      "opts": [
+       "за исключением опасности",
+       "в целях безопасности",
+       "при отсутствии опасности",
+       "в случае опасности"
+      ],
+      "a": "в целях безопасности",
+      "why": "[[в целях]] — maqsadida.",
+      "sayA": "в целях"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Во избежание ___ держитесь за поручень.]]",
+      "opts": [
+       "падением",
+       "падению",
+       "падении",
+       "падения"
+      ],
+      "a": "падения",
+      "why": "[[во избежание]] + roditelniy: [[во избежание падения]].",
+      "sayA": "Во избежание падения держитесь за поручень."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы вернём деньги при ___, что чек сохранился.]]",
+      "opts": [
+       "условие",
+       "условием",
+       "условии",
+       "условия"
+      ],
+      "a": "условии",
+      "why": "[[при]] + predlojniy, **-ие** → **-ии**: [[при условии, что]].",
+      "sayA": "Мы вернём деньги при условии, что чек сохранился."
+     },
+     {
+      "t": "gap",
+      "q": "«Zarurat tug‘ilganda» (необходимость): В случае ___ обращайтесь к вахтёру.",
+      "a": "необходимости",
+      "why": "Roditelniy: [[в случае необходимости]]",
+      "sayA": "в случае необходимости"
+     },
+     {
+      "t": "gap",
+      "q": "«Xavfsizlik maqsadida»: В ___ безопасности не прислоняйтесь к дверям.",
+      "a": "целях",
+      "why": "[[в целях безопасности]]",
+      "sayA": "в целях безопасности"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "безопасность",
+      "pos": "",
+      "uz": "xavfsizlik",
+      "ex": "Безопасность детей важнее скорости. — Bolalar xavfsizligi tezlikdan muhimroq",
+      "pic": "🦺"
+     },
+     {
+      "w": "инструкция",
+      "pos": "",
+      "uz": "yo‘riqnoma",
+      "ex": "Прочитайте инструкцию до конца. — Yo‘riqnomani oxirigacha o‘qing",
+      "pic": "📋"
+     },
+     {
+      "w": "запрет",
+      "pos": "",
+      "uz": "taqiq",
+      "ex": "Запрет на парковку действует ночью. — Mashina qo‘yish taqiqi tunda amal qiladi",
+      "pic": "⛔"
+     },
+     {
+      "w": "поручень",
+      "pos": "",
+      "uz": "tutqich (zina, avtobusda)",
+      "ex": "Пассажир крепко держится за поручень. — Yo‘lovchi tutqichni mahkam ushlab turibdi",
+      "pic": "🚌"
+     },
+     {
+      "w": "ограничение",
+      "pos": "",
+      "uz": "cheklov",
+      "ex": "На мосту введено ограничение скорости. — Ko‘prikda tezlik cheklovi joriy etilgan",
+      "pic": "🔻"
+     },
+     {
+      "w": "огнетушитель",
+      "pos": "",
+      "uz": "o‘t o‘chirgich",
+      "ex": "Огнетушитель висит у выхода. — O‘t o‘chirgich chiqish yonida osig‘liq",
+      "pic": "🧯"
+     },
+     {
+      "w": "посторонний",
+      "pos": "",
+      "uz": "begona",
+      "ex": "Посторонних людей в лабораторию не пускают. — Begona odamlarni laboratoriyaga kiritishmaydi",
+      "pic": "🙅"
+     },
+     {
+      "w": "вахтёр",
+      "pos": "",
+      "uz": "navbatchi-qorovul (binoda)",
+      "ex": "Вахтёр попросил показать пропуск. — Qorovul ruxsatnomani ko‘rsatishni so‘radi",
+      "pic": "🗝️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«navbatchi-qorovul (binoda)» ruschada qaysi?",
+      "opts": [
+       "морковь",
+       "единомышленник",
+       "лимонад",
+       "вахтёр"
+      ],
+      "a": "вахтёр",
+      "why": "[[Вахтёр попросил показать пропуск.]] — Qorovul ruxsatnomani ko‘rsatishni so‘radi.",
+      "sayA": "вахтёр"
+     },
+     {
+      "t": "mcq",
+      "q": "«o‘t o‘chirgich» ruschada qaysi?",
+      "opts": [
+       "сон",
+       "кот",
+       "заучивать",
+       "огнетушитель"
+      ],
+      "a": "огнетушитель",
+      "why": "[[Огнетушитель висит у выхода.]] — O‘t o‘chirgich chiqish yonida osig‘liq.",
+      "sayA": "огнетушитель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘t o‘chirgich",
+       "darvozabon",
+       "choynak",
+       "yo‘tal"
+      ],
+      "a": "o‘t o‘chirgich",
+      "why": "[[огнетушитель]] — o‘t o‘chirgich.",
+      "say": "огнетушитель"
+     },
+     {
+      "t": "mcq",
+      "q": "«tutqich (zina, avtobusda)» ruschada qaysi?",
+      "opts": [
+       "глина",
+       "скорость",
+       "поручень",
+       "канал"
+      ],
+      "a": "поручень",
+      "why": "[[Пассажир крепко держится за поручень.]] — Yo‘lovchi tutqichni mahkam ushlab turibdi.",
+      "sayA": "поручень"
+     },
+     {
+      "t": "mcq",
+      "q": "[[безопасность]] — ma’nosi?",
+      "opts": [
+       "xavfsizlik",
+       "qarag‘ay",
+       "ko‘zbo‘yama o‘yin",
+       "teleskop"
+      ],
+      "a": "xavfsizlik",
+      "why": "[[Безопасность детей важнее скорости.]] — Bolalar xavfsizligi tezlikdan muhimroq.",
+      "say": "безопасность"
+     },
+     {
+      "t": "mcq",
+      "q": "«taqiq» ruschada qaysi?",
+      "opts": [
+       "ждать",
+       "запрет",
+       "ссылка",
+       "программа"
+      ],
+      "a": "запрет",
+      "why": "[[Запрет на парковку действует ночью.]] — Mashina qo‘yish taqiqi tunda amal qiladi.",
+      "sayA": "запрет"
+     },
+     {
+      "t": "mcq",
+      "q": "[[запрет]] — ma’nosi?",
+      "opts": [
+       "nishonlamoq",
+       "taqiq",
+       "dazmollamoq",
+       "o‘rgimchak"
+      ],
+      "a": "taqiq",
+      "why": "[[Запрет на парковку действует ночью.]] — Mashina qo‘yish taqiqi tunda amal qiladi.",
+      "say": "запрет"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "delfin",
+       "xavfsizlik",
+       "stakan",
+       "topshiriq"
+      ],
+      "a": "xavfsizlik",
+      "why": "[[безопасность]] — xavfsizlik.",
+      "say": "безопасность"
+     },
+     {
+      "t": "mcq",
+      "q": "«cheklov» ruschada qaysi?",
+      "opts": [
+       "подчёркивать",
+       "ловить",
+       "пылесос",
+       "ограничение"
+      ],
+      "a": "ограничение",
+      "why": "[[На мосту введено ограничение скорости.]] — Ko‘prikda tezlik cheklovi joriy etilgan.",
+      "sayA": "ограничение"
+     },
+     {
+      "t": "mcq",
+      "q": "«begona» ruschada qaysi?",
+      "opts": [
+       "посторонний",
+       "принимать",
+       "обещание",
+       "дворец"
+      ],
+      "a": "посторонний",
+      "why": "[[Посторонних людей в лабораторию не пускают.]] — Begona odamlarni laboratoriyaga kiritishmaydi.",
+      "sayA": "посторонний"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qarsak chalmoq",
+       "pazl",
+       "begona",
+       "plyaj"
+      ],
+      "a": "begona",
+      "why": "[[посторонний]] — begona.",
+      "say": "посторонний"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ограничение]] — ma’nosi?",
+      "opts": [
+       "ruletka (o‘lchov tasmasi)",
+       "jo‘natuvchi",
+       "yaqinda",
+       "cheklov"
+      ],
+      "a": "cheklov",
+      "why": "[[На мосту введено ограничение скорости.]] — Ko‘prikda tezlik cheklovi joriy etilgan.",
+      "say": "ограничение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[посторонний]] — ma’nosi?",
+      "opts": [
+       "begona",
+       "qilmoq",
+       "suv toshqini",
+       "ishonchli, aniq"
+      ],
+      "a": "begona",
+      "why": "[[Посторонних людей в лабораторию не пускают.]] — Begona odamlarni laboratoriyaga kiritishmaydi.",
+      "say": "посторонний"
+     },
+     {
+      "t": "mcq",
+      "q": "[[огнетушитель]] — ma’nosi?",
+      "opts": [
+       "o‘t o‘chirgich",
+       "iqtibos",
+       "taksi",
+       "kurs ishi"
+      ],
+      "a": "o‘t o‘chirgich",
+      "why": "[[Огнетушитель висит у выхода.]] — O‘t o‘chirgich chiqish yonida osig‘liq.",
+      "say": "огнетушитель"
+     },
+     {
+      "t": "mcq",
+      "q": "«yo‘riqnoma» ruschada qaysi?",
+      "opts": [
+       "продавец",
+       "курс",
+       "обещание",
+       "инструкция"
+      ],
+      "a": "инструкция",
+      "why": "[[Прочитайте инструкцию до конца.]] — Yo‘riqnomani oxirigacha o‘qing.",
+      "sayA": "инструкция"
+     },
+     {
+      "t": "mcq",
+      "q": "[[инструкция]] — ma’nosi?",
+      "opts": [
+       "gugurt",
+       "olmoq (xat, baho)",
+       "kamtarlik",
+       "yo‘riqnoma"
+      ],
+      "a": "yo‘riqnoma",
+      "why": "[[Прочитайте инструкцию до конца.]] — Yo‘riqnomani oxirigacha o‘qing.",
+      "say": "инструкция"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вахтёр]] — ma’nosi?",
+      "opts": [
+       "me’mor",
+       "navbatchi-qorovul (binoda)",
+       "suratga olish",
+       "afisha"
+      ],
+      "a": "navbatchi-qorovul (binoda)",
+      "why": "[[Вахтёр попросил показать пропуск.]] — Qorovul ruxsatnomani ko‘rsatishni so‘radi.",
+      "say": "вахтёр"
+     },
+     {
+      "t": "mcq",
+      "q": "«xavfsizlik» ruschada qaysi?",
+      "opts": [
+       "турникет",
+       "безопасность",
+       "аптечка",
+       "бескорыстие"
+      ],
+      "a": "безопасность",
+      "why": "[[Безопасность детей важнее скорости.]] — Bolalar xavfsizligi tezlikdan muhimroq.",
+      "sayA": "безопасность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поручень]] — ma’nosi?",
+      "opts": [
+       "ratsion, kunlik ovqat",
+       "tutqich (zina, avtobusda)",
+       "orzu qilmoq",
+       "poydevor"
+      ],
+      "a": "tutqich (zina, avtobusda)",
+      "why": "[[Пассажир крепко держится за поручень.]] — Yo‘lovchi tutqichni mahkam ushlab turibdi.",
+      "say": "поручень"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "garaj",
+       "jonim bilan, mamnuniyat bilan",
+       "o‘chirmoq (olovni)",
+       "tutqich (zina, avtobusda)"
+      ],
+      "a": "tutqich (zina, avtobusda)",
+      "why": "[[поручень]] — tutqich (zina, avtobusda).",
+      "say": "поручень"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Инструкция дяди Вани\nВахтёр Иван Петрович проработал в институте тридцать лет и к правилам относился серьёзно. На стене у входа висела официальная инструкция на четырёх страницах: «В случае пожара… При отсутствии пропуска… За исключением лиц, имеющих разрешение…» Никто, за исключением самого Ивана Петровича, её до конца не дочитал.\nОднажды в лаборатории на втором этаже загорелся провод. Студенты растерялись: одни побежали к лифту, другие стали искать начальника. Иван Петрович поднялся по лестнице, снял со стены огнетушитель и за десять секунд потушил огонь. Потом вывел всех во двор и пересчитал.\nВечером он взял лист бумаги и переписал инструкцию по-своему. «Во избежание глупостей, — начиналась она, — сначала подумай, потом беги. В случае пожара лифт — твой враг, а лестница — друг. Посторонним вход запрещён, при условии, что они действительно посторонние, а не первокурсники, которые заблудились».\nДиректор хотел снять этот листок: он не соответствовал официальному стилю. Но на следующей учебной тревоге здание опустело за три минуты вместо обычных двенадцати. Теперь в институте висят обе инструкции. Официальную по-прежнему не читает никто. А у листка дяди Вани первого сентября фотографируются — разумеется, с разрешения вахтёра.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Rasmiy yo‘riqnomani kim oxirigacha o‘qigan?",
+      "opts": [
+       "direktor",
+       "hech kim, hatto Ivan Petrovich ham",
+       "barcha talabalar",
+       "faqat Ivan Petrovich"
+      ],
+      "a": "faqat Ivan Petrovich",
+      "why": "[[Никто, за исключением самого Ивана Петровича, её до конца не дочитал.]]",
+      "sayA": "Никто, за исключением самого Ивана Петровича, её до конца не дочитал."
+     },
+     {
+      "t": "mcq",
+      "q": "Yong‘in chiqqanda talabalar nima qildi?",
+      "opts": [
+       "uxlab qoldi",
+       "zinadan tushdi",
+       "sarosimaga tushdi",
+       "o‘t o‘chirgichni oldi"
+      ],
+      "a": "sarosimaga tushdi",
+      "why": "[[Студенты растерялись: одни побежали к лифту, другие стали искать начальника.]]",
+      "sayA": "Студенты растерялись: одни побежали к лифту, другие стали искать начальника."
+     },
+     {
+      "t": "mcq",
+      "q": "Direktor nega varaqni olib tashlamoqchi edi?",
+      "opts": [
+       "rasmiy uslubga mos emasdi",
+       "xatolari ko‘p edi",
+       "juda uzun edi",
+       "yong‘inga xavfli edi"
+      ],
+      "a": "rasmiy uslubga mos emasdi",
+      "why": "[[он не соответствовал официальному стилю]]",
+      "sayA": "он не соответствовал официальному стилю"
+     },
+     {
+      "t": "mcq",
+      "q": "Keyingi mashg‘ulotda bino qancha vaqtda bo‘shadi?",
+      "opts": [
+       "yarim soatda",
+       "o‘n soniyada",
+       "uch daqiqada",
+       "o‘n ikki daqiqada"
+      ],
+      "a": "uch daqiqada",
+      "why": "[[здание опустело за три минуты вместо обычных двенадцати]]",
+      "sayA": "здание опустело за три минуты вместо обычных двенадцати"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Muzeyga kirish qoidalari",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Уважаемые гости, прежде чем мы войдём в зал, послушайте несколько простых правил.\nA: Фотографировать разрешается везде, за исключением комнаты со старинными рукописями на третьем этаже.\nA: Там действует строгий запрет, так как яркий свет портит бумагу и краски.\nA: Во избежание несчастных случаев не бегайте по лестнице, она каменная и очень скользкая.\nA: В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает.\nA: Выйти и вернуться можно при условии, что вы сохранили билет до конца дня.\nA: В целях безопасности большие сумки и зонты оставляют в гардеробе у входа.\nA: И последнее ограничение: трогать экспонаты нельзя, но удивляться можно без разрешения.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Уважаемые гости, прежде чем мы войдём в зал, послушайте несколько простых правил.",
+       "Фотографировать разрешается везде, за исключением комнаты со старинными рукописями на третьем этаже.",
+       "Во избежание несчастных случаев не бегайте по лестнице, она каменная и очень скользкая.",
+       "И последнее ограничение: трогать экспонаты нельзя, но удивляться можно без разрешения."
+      ],
+      "a": "Уважаемые гости, прежде чем мы войдём в зал, послушайте несколько простых правил.",
+      "why": "[[Уважаемые гости, прежде чем мы войдём в зал, послушайте несколько простых правил.]]",
+      "say": "Уважаемые гости, прежде чем мы войдём в зал, послушайте несколько простых правил."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает.",
+       "Фотографировать разрешается везде, за исключением комнаты со старинными рукописями на третьем этаже.",
+       "И последнее ограничение: трогать экспонаты нельзя, но удивляться можно без разрешения.",
+       "Во избежание несчастных случаев не бегайте по лестнице, она каменная и очень скользкая."
+      ],
+      "a": "Фотографировать разрешается везде, за исключением комнаты со старинными рукописями на третьем этаже.",
+      "why": "[[Фотографировать разрешается везде, за исключением комнаты со старинными рукописями на третьем этаже.]]",
+      "say": "Фотографировать разрешается везде, за исключением комнаты со старинными рукописями на третьем этаже."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И последнее ограничение: трогать экспонаты нельзя, но удивляться можно без разрешения.",
+       "Уважаемые гости, прежде чем мы войдём в зал, послушайте несколько простых правил.",
+       "В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает.",
+       "Там действует строгий запрет, так как яркий свет портит бумагу и краски."
+      ],
+      "a": "Там действует строгий запрет, так как яркий свет портит бумагу и краски.",
+      "why": "[[Там действует строгий запрет, так как яркий свет портит бумагу и краски.]]",
+      "say": "Там действует строгий запрет, так как яркий свет портит бумагу и краски."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В целях безопасности большие сумки и зонты оставляют в гардеробе у входа.",
+       "В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает.",
+       "Во избежание несчастных случаев не бегайте по лестнице, она каменная и очень скользкая.",
+       "Там действует строгий запрет, так как яркий свет портит бумагу и краски."
+      ],
+      "a": "Во избежание несчастных случаев не бегайте по лестнице, она каменная и очень скользкая.",
+      "why": "[[Во избежание несчастных случаев не бегайте по лестнице, она каменная и очень скользкая.]]",
+      "say": "Во избежание несчастных случаев не бегайте по лестнице, она каменная и очень скользкая."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Фотографировать разрешается везде, за исключением комнаты со старинными рукописями на третьем этаже.",
+       "Там действует строгий запрет, так как яркий свет портит бумагу и краски.",
+       "В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает.",
+       "Выйти и вернуться можно при условии, что вы сохранили билет до конца дня."
+      ],
+      "a": "В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает.",
+      "why": "[[В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает.]]",
+      "say": "В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Там действует строгий запрет, так как яркий свет портит бумагу и краски.",
+       "И последнее ограничение: трогать экспонаты нельзя, но удивляться можно без разрешения.",
+       "Выйти и вернуться можно при условии, что вы сохранили билет до конца дня.",
+       "Во избежание несчастных случаев не бегайте по лестнице, она каменная и очень скользкая."
+      ],
+      "a": "Выйти и вернуться можно при условии, что вы сохранили билет до конца дня.",
+      "why": "[[Выйти и вернуться можно при условии, что вы сохранили билет до конца дня.]]",
+      "say": "Выйти и вернуться можно при условии, что вы сохранили билет до конца дня."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В целях безопасности большие сумки и зонты оставляют в гардеробе у входа.",
+       "Уважаемые гости, прежде чем мы войдём в зал, послушайте несколько простых правил.",
+       "В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает.",
+       "Выйти и вернуться можно при условии, что вы сохранили билет до конца дня."
+      ],
+      "a": "В целях безопасности большие сумки и зонты оставляют в гардеробе у входа.",
+      "why": "[[В целях безопасности большие сумки и зонты оставляют в гардеробе у входа.]]",
+      "say": "В целях безопасности большие сумки и зонты оставляют в гардеробе у входа."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И последнее ограничение: трогать экспонаты нельзя, но удивляться можно без разрешения.",
+       "В целях безопасности большие сумки и зонты оставляют в гардеробе у входа.",
+       "Выйти и вернуться можно при условии, что вы сохранили билет до конца дня.",
+       "В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает."
+      ],
+      "a": "И последнее ограничение: трогать экспонаты нельзя, но удивляться можно без разрешения.",
+      "why": "[[И последнее ограничение: трогать экспонаты нельзя, но удивляться можно без разрешения.]]",
+      "say": "И последнее ограничение: трогать экспонаты нельзя, но удивляться можно без разрешения."
+     },
+     {
+      "t": "mcq",
+      "q": "Qayerda suratga olish mumkin emas?",
+      "opts": [
+       "eski qo‘lyozmalar xonasida",
+       "garderobda",
+       "birinchi qavatda",
+       "zinada"
+      ],
+      "a": "eski qo‘lyozmalar xonasida",
+      "why": "[[за исключением комнаты со старинными рукописями]]",
+      "say": "Фотографировать разрешается везде, за исключением комнаты со старинными рукописями на третьем этаже. Там действует строгий запрет, так как яркий свет портит бумагу и краски."
+     },
+     {
+      "t": "mcq",
+      "q": "Trevoga bo‘lsa, qayoqqa borish kerak?",
+      "opts": [
+       "liftga",
+       "yashil eshikka",
+       "garderobga",
+       "uchinchi qavatga"
+      ],
+      "a": "yashil eshikka",
+      "why": "[[спокойно идите к зелёной двери]]",
+      "say": "В случае тревоги спокойно идите к зелёной двери, лифт в это время не работает."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi shart bilan chiqib, qaytib kirish mumkin?",
+      "opts": [
+       "chipta saqlangan bo‘lsa",
+       "yana pul to‘lansa",
+       "sumka qoldirilsa",
+       "ruxsatnoma olinsa"
+      ],
+      "a": "chipta saqlangan bo‘lsa",
+      "why": "[[при условии, что вы сохранили билет до конца дня]]",
+      "say": "Выйти и вернуться можно при условии, что вы сохранили билет до конца дня."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uy, sinfxona yoki hovuz uchun qiziqarli yo‘riqnoma yozing (в случае, при условии, за исключением, в целях, во избежание) (80+ so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Правила нашего бассейна. В целях безопасности дети до десяти лет плавают только вместе со взрослыми. Вход разрешается при наличии шапочки, полотенца и хорошего настроения. Во избежание травм запрещается бегать по мокрому полу и прыгать в воду спиной. Бассейн работает ежедневно, за исключением понедельника, когда мы меняем воду. В случае плохого самочувствия сразу позовите тренера: он сидит у синей двери. Посторонним вход в комнату тренера запрещён. Вы можете привести друга при условии, что он тоже прочитает эти правила. В случае потери ключа от шкафчика не волнуйтесь, у вахтёра есть запасной. Желаем вам приятного отдыха и ждём вас снова.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 265,
+  "title": "Вместо, помимо, за счёт, от имени: hujjat va meros",
+  "focus": "Hujjat tilidagi predloglarni tushunasiz va ularni to‘g‘ri yozasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Вместо, помимо, за счёт, от имени: hujjat va meros",
+    "min": 12,
+    "explain": "**Hujjatlarda ko‘p uchraydigan predloglar (hammasi roditelniy bilan):**\n**вместо** — o‘rniga: [[вместо отца]]; **взамен** — evaziga, almashtirib: [[взамен старого паспорта]]\n**помимо** — -dan tashqari, ustiga-ustak: [[помимо дома]]\n**за счёт** — hisobidan: [[за счёт завода]]; **в пользу** — foydasiga: [[в пользу сестры]]\n**от имени** — nomidan: [[от имени директора]]; **в присутствии** — ishtirokida: [[в присутствии нотариуса]]\n**в отношении** — nisbatan: [[в отношении детей]]\n\n[[Договор подписал брат вместо отца.]] — Shartnomani ota o‘rniga aka imzoladi.\n[[Помимо дома, он оставил внукам сад.]] — Uydan tashqari nevaralariga bog‘ ham qoldirdi.\n[[Ремонт сделали за счёт продавца.]] — Ta’mir sotuvchi hisobidan qilindi.\n[[Суд решил дело в пользу сестры.]] — Sud ishni singil foydasiga hal qildi.\n[[Завещание пишут в присутствии нотариуса.]] — Vasiyatnoma notarius ishtirokida yoziladi.\n\n**Qo‘shibmi, ajratib? (imlo)**\n**qo‘shib:** [[вместо]], [[взамен]], [[помимо]], [[вследствие]], [[ввиду]], [[насчёт]] (haqida): [[поговорим насчёт наследства]]\n**ajratib:** [[за счёт]], [[в отношении]], [[в случае]]; ot bo‘lsa: [[положить деньги на счёт]] — hisobga\n**помимо / вместо farqi:** [[помимо дома]] — uy HAM, yana boshqasi ham; [[вместо дома]] — uy EMAS, boshqasi.\n⚠️ [[кроме]] ko‘pincha «-dan boshqa» (istisno), [[помимо]] esa ko‘pincha «-dan tashqari yana» (qo‘shish) ma’nosida keladi. [[Все, кроме Тимура, подписали.]] — Timurdan boshqa hamma imzoladi.\n⚠️ Aldamchi: [[иск]] — sudga da’vo («искать» — qidirmoq); [[подпись]] — imzo, [[надпись]] — yozuv, [[расписка]] — tilxat.\nUrg‘u: вмЕсто, взамЕн, помИмо, завещАние, довЕренность, нотАриус.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Документы подписал сын вместо ___.]]",
+      "opts": [
+       "больной отец",
+       "больным отцом",
+       "больному отцу",
+       "больного отца"
+      ],
+      "a": "больного отца",
+      "why": "[[вместо]] + roditelniy.",
+      "sayA": "Документы подписал сын вместо больного отца."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ремонт сделали за счёт ___.]]",
+      "opts": [
+       "продавца",
+       "продавцу",
+       "продавце",
+       "продавцом"
+      ],
+      "a": "продавца",
+      "why": "[[за счёт]] + roditelniy: [[за счёт продавца]].",
+      "sayA": "Ремонт сделали за счёт продавца."
+     },
+     {
+      "t": "mcq",
+      "q": "«Onam menga uydan tashqari bog‘ ham qoldirdi» (ikkalasi ham):",
+      "opts": [
+       "Помимо дома, мама оставила мне сад.",
+       "Вместо дома мама оставила мне сад.",
+       "В пользу дома мама оставила мне сад.",
+       "За счёт дома мама оставила мне сад."
+      ],
+      "a": "Помимо дома, мама оставила мне сад.",
+      "why": "[[помимо]] — ustiga-ustak.",
+      "sayA": "помимо"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi yozuv to‘g‘ri? «Meros haqida gaplashdik»",
+      "opts": [
+       "Мы говорили насчёт наследством.",
+       "Мы говорили на счёт наследства.",
+       "Мы говорили на-счёт наследства.",
+       "Мы говорили насчёт наследства."
+      ],
+      "a": "Мы говорили насчёт наследства.",
+      "why": "«Haqida» ma’nosida qo‘shib: [[насчёт]], roditelniy bilan.",
+      "sayA": "насчёт"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я говорю от ___ всех жильцов.]] (nomidan)",
+      "opts": [
+       "имени",
+       "имя",
+       "имён",
+       "именем"
+      ],
+      "a": "имени",
+      "why": "[[имя]] — [[от имени]].",
+      "sayA": "Я говорю от имени всех жильцов."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Суд решил дело ___ истца.]] (foydasiga)",
+      "opts": [
+       "за счёт",
+       "в пользу",
+       "вместо",
+       "помимо"
+      ],
+      "a": "в пользу",
+      "why": "[[в пользу]] + roditelniy.",
+      "sayA": "Суд решил дело в пользу истца."
+     },
+     {
+      "t": "gap",
+      "q": "«Notarius ishtirokida» (нотариус): Он подписал бумаги в присутствии ___.",
+      "a": "нотариуса",
+      "why": "[[в присутствии нотариуса]]",
+      "sayA": "в присутствии нотариуса"
+     },
+     {
+      "t": "gap",
+      "q": "«Evaziga, o‘rniga yangisini» (в…, bitta so‘z): Мне выдали новый паспорт ___ старого.",
+      "a": "взамен|вместо",
+      "why": "[[Мне выдали новый паспорт взамен старого.]]",
+      "sayA": "Мне выдали новый паспорт взамен старого."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "наследство",
+      "pos": "",
+      "uz": "meros",
+      "ex": "Он получил в наследство старый дом. — U merosga eski uyni oldi",
+      "pic": "🏚️"
+     },
+     {
+      "w": "завещание",
+      "pos": "",
+      "uz": "vasiyatnoma",
+      "ex": "Завещание лежало в ящике стола. — Vasiyatnoma stol tortmasida yotardi",
+      "pic": "📜"
+     },
+     {
+      "w": "нотариус",
+      "pos": "",
+      "uz": "notarius",
+      "ex": "Нотариус проверил все документы. — Notarius barcha hujjatlarni tekshirdi",
+      "pic": "🖋️"
+     },
+     {
+      "w": "доверенность",
+      "pos": "",
+      "uz": "ishonchnoma",
+      "ex": "Без доверенности посылку не отдадут. — Ishonchnomasiz posilkani berishmaydi",
+      "pic": "📄"
+     },
+     {
+      "w": "иск",
+      "pos": "",
+      "uz": "da’vo (sudga)",
+      "ex": "Покупатель подал иск в суд. — Xaridor sudga da’vo kiritdi",
+      "pic": "📨"
+     },
+     {
+      "w": "наследник",
+      "pos": "",
+      "uz": "merosxo‘r",
+      "ex": "Наследники поделили сад поровну. — Merosxo‘rlar bog‘ni teng bo‘lib olishdi",
+      "pic": "👨‍👦"
+     },
+     {
+      "w": "законный",
+      "pos": "",
+      "uz": "qonuniy",
+      "ex": "У дома есть законный хозяин. — Uyning qonuniy egasi bor",
+      "pic": "✔️"
+     },
+     {
+      "w": "подпись",
+      "pos": "",
+      "uz": "imzo",
+      "ex": "Под договором стоит его подпись. — Shartnoma ostida uning imzosi turibdi",
+      "pic": "✍️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«ishonchnoma» ruschada qaysi?",
+      "opts": [
+       "доверенность",
+       "поступать",
+       "сторона",
+       "поликлиника"
+      ],
+      "a": "доверенность",
+      "why": "[[Без доверенности посылку не отдадут.]] — Ishonchnomasiz posilkani berishmaydi.",
+      "sayA": "доверенность"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "taslim bo‘lmoq",
+       "ishonchnoma",
+       "nafaqa, pensiya",
+       "yoshlar"
+      ],
+      "a": "ishonchnoma",
+      "why": "[[доверенность]] — ishonchnoma.",
+      "say": "доверенность"
+     },
+     {
+      "t": "mcq",
+      "q": "«notarius» ruschada qaysi?",
+      "opts": [
+       "нотариус",
+       "единомышленник",
+       "лаборант",
+       "ремень"
+      ],
+      "a": "нотариус",
+      "why": "[[Нотариус проверил все документы.]] — Notarius barcha hujjatlarni tekshirdi.",
+      "sayA": "нотариус"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kredit",
+       "notarius",
+       "urinib ko‘rmoq",
+       "nihoyat"
+      ],
+      "a": "notarius",
+      "why": "[[нотариус]] — notarius.",
+      "say": "нотариус"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shovqin qilmoq",
+       "yangilik, xabar",
+       "dugona",
+       "vasiyatnoma"
+      ],
+      "a": "vasiyatnoma",
+      "why": "[[завещание]] — vasiyatnoma.",
+      "say": "завещание"
+     },
+     {
+      "t": "mcq",
+      "q": "«vasiyatnoma» ruschada qaysi?",
+      "opts": [
+       "продлевать",
+       "завещание",
+       "история",
+       "читать"
+      ],
+      "a": "завещание",
+      "why": "[[Завещание лежало в ящике стола.]] — Vasiyatnoma stol tortmasida yotardi.",
+      "sayA": "завещание"
+     },
+     {
+      "t": "mcq",
+      "q": "[[доверенность]] — ma’nosi?",
+      "opts": [
+       "sherik (ishda)",
+       "ishonchnoma",
+       "dasturchi",
+       "tomchi dori"
+      ],
+      "a": "ishonchnoma",
+      "why": "[[Без доверенности посылку не отдадут.]] — Ishonchnomasiz posilkani berishmaydi.",
+      "say": "доверенность"
+     },
+     {
+      "t": "mcq",
+      "q": "«imzo» ruschada qaysi?",
+      "opts": [
+       "кастрюля",
+       "подпись",
+       "молоток",
+       "мыть"
+      ],
+      "a": "подпись",
+      "why": "[[Под договором стоит его подпись.]] — Shartnoma ostida uning imzosi turibdi.",
+      "sayA": "подпись"
+     },
+     {
+      "t": "mcq",
+      "q": "«meros» ruschada qaysi?",
+      "opts": [
+       "носить",
+       "двор",
+       "наследство",
+       "записывать"
+      ],
+      "a": "наследство",
+      "why": "[[Он получил в наследство старый дом.]] — U merosga eski uyni oldi.",
+      "sayA": "наследство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[нотариус]] — ma’nosi?",
+      "opts": [
+       "notarius",
+       "jamoa, hamjamiyat",
+       "pochta indeksi",
+       "dunyo xaritasi"
+      ],
+      "a": "notarius",
+      "why": "[[Нотариус проверил все документы.]] — Notarius barcha hujjatlarni tekshirdi.",
+      "say": "нотариус"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tugamoq",
+       "yupqa adyol, pled",
+       "plastir, yopishqoq malham",
+       "da’vo (sudga)"
+      ],
+      "a": "da’vo (sudga)",
+      "why": "[[иск]] — da’vo (sudga).",
+      "say": "иск"
+     },
+     {
+      "t": "mcq",
+      "q": "«merosxo‘r» ruschada qaysi?",
+      "opts": [
+       "наследник",
+       "смена",
+       "потомок",
+       "нормально"
+      ],
+      "a": "наследник",
+      "why": "[[Наследники поделили сад поровну.]] — Merosxo‘rlar bog‘ni teng bo‘lib olishdi.",
+      "sayA": "наследник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подпись]] — ma’nosi?",
+      "opts": [
+       "mo‘yqalam",
+       "imzo",
+       "shaxmatchi",
+       "kurs"
+      ],
+      "a": "imzo",
+      "why": "[[Под договором стоит его подпись.]] — Shartnoma ostida uning imzosi turibdi.",
+      "say": "подпись"
+     },
+     {
+      "t": "mcq",
+      "q": "[[законный]] — ma’nosi?",
+      "opts": [
+       "qonuniy",
+       "urinib ko‘rmoq",
+       "yarmarka",
+       "yakshanba"
+      ],
+      "a": "qonuniy",
+      "why": "[[У дома есть законный хозяин.]] — Uyning qonuniy egasi bor.",
+      "say": "законный"
+     },
+     {
+      "t": "mcq",
+      "q": "«da’vo (sudga)» ruschada qaysi?",
+      "opts": [
+       "иск",
+       "вторник",
+       "продавать",
+       "вебинар"
+      ],
+      "a": "иск",
+      "why": "[[Покупатель подал иск в суд.]] — Xaridor sudga da’vo kiritdi.",
+      "sayA": "иск"
+     },
+     {
+      "t": "mcq",
+      "q": "[[наследство]] — ma’nosi?",
+      "opts": [
+       "meros",
+       "kulrang",
+       "dushanba",
+       "baland ovozda"
+      ],
+      "a": "meros",
+      "why": "[[Он получил в наследство старый дом.]] — U merosga eski uyni oldi.",
+      "say": "наследство"
+     },
+     {
+      "t": "mcq",
+      "q": "«qonuniy» ruschada qaysi?",
+      "opts": [
+       "давление",
+       "законный",
+       "будни",
+       "отмена"
+      ],
+      "a": "законный",
+      "why": "[[У дома есть законный хозяин.]] — Uyning qonuniy egasi bor.",
+      "sayA": "законный"
+     },
+     {
+      "t": "mcq",
+      "q": "[[завещание]] — ma’nosi?",
+      "opts": [
+       "dacha, dala hovli",
+       "(turistik) to‘shama",
+       "ko‘mir",
+       "vasiyatnoma"
+      ],
+      "a": "vasiyatnoma",
+      "why": "[[Завещание лежало в ящике стола.]] — Vasiyatnoma stol tortmasida yotardi.",
+      "say": "завещание"
+     },
+     {
+      "t": "mcq",
+      "q": "[[наследник]] — ma’nosi?",
+      "opts": [
+       "syurpriz, kutilmagan sovg‘a",
+       "o‘z vaqtida",
+       "o‘tgan (vaqt)",
+       "merosxo‘r"
+      ],
+      "a": "merosxo‘r",
+      "why": "[[Наследники поделили сад поровну.]] — Merosxo‘rlar bog‘ni teng bo‘lib olishdi.",
+      "say": "наследник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[иск]] — ma’nosi?",
+      "opts": [
+       "loydan yasamoq",
+       "da’vo (sudga)",
+       "tanish (ayol)",
+       "kema"
+      ],
+      "a": "da’vo (sudga)",
+      "why": "[[Покупатель подал иск в суд.]] — Xaridor sudga da’vo kiritdi.",
+      "say": "иск"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Последняя шутка деда\nДед Максим всю жизнь чинил часы и любил загадки. Когда его не стало, нотариус пригласил к себе всех родственников и в их присутствии открыл завещание. Помимо дома и мастерской, в списке значилось нечто странное: «Самое дорогое оставляю тому, кто починит будильник вместо меня».\nБудильник был сломан лет двадцать. Старший внук Дмитрий сразу предложил отдать его мастеру за счёт семьи. Средняя внучка, Наташа, посоветовала купить новый взамен старого. Только младший, Иван, молча взял отвёртку. Две недели он сидел в мастерской, читал записи деда и впервые в жизни понял, какая это тонкая работа.\nКогда будильник наконец зазвонил, из него выпал листок. Родственники решили, что там номер счёта. Дмитрий на всякий случай сказал, что готов говорить от имени всех законных наследников. Но на листке было написано: «Теперь ты умеешь чинить часы. Это и есть самое дорогое. Насчёт денег не спорьте: их всё равно почти нет».\nНикто не стал подавать иск. Дмитрий смеялся громче всех и сам предложил разделить дом поровну, а от мастерской отказался в пользу брата. Сегодня над её дверью висит вывеска, под которой вместо подписи нарисован маленький будильник.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Vasiyatnoma qanday ochildi?",
+      "opts": [
+       "qarindoshlar ishtirokida",
+       "sudda",
+       "faqat Ivanning oldida",
+       "uyda, yolg‘iz"
+      ],
+      "a": "qarindoshlar ishtirokida",
+      "why": "[[в их присутствии открыл завещание]]",
+      "sayA": "в их присутствии открыл завещание"
+     },
+     {
+      "t": "mcq",
+      "q": "Natasha nima maslahat berdi?",
+      "opts": [
+       "sotishni",
+       "tashlab yuborishni",
+       "ustaga berishni",
+       "eskisining o‘rniga yangisini olishni"
+      ],
+      "a": "eskisining o‘rniga yangisini olishni",
+      "why": "[[посоветовала купить новый взамен старого]]",
+      "sayA": "посоветовала купить новый взамен старого"
+     },
+     {
+      "t": "mcq",
+      "q": "Boboning «eng qimmat» merosi nima edi?",
+      "opts": [
+       "eski budilnik",
+       "soat tuzatish mahorati",
+       "bankdagi pul",
+       "katta uy"
+      ],
+      "a": "soat tuzatish mahorati",
+      "why": "[[Теперь ты умеешь чинить часы. Это и есть самое дорогое.]]",
+      "sayA": "Теперь ты умеешь чинить часы. Это и есть самое дорогое."
+     },
+     {
+      "t": "mcq",
+      "q": "Ustaxona kimga qoldi?",
+      "opts": [
+       "Natashaga",
+       "Ivanga",
+       "Dmitriyga",
+       "notariusga"
+      ],
+      "a": "Ivanga",
+      "why": "[[от мастерской отказался в пользу брата]]",
+      "sayA": "от мастерской отказался в пользу брата"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Notarius qabulida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте, я хочу оформить доверенность на мамину машину, что для этого нужно?\nB: Помимо вашего паспорта, нужен паспорт мамы и документы на машину.\nA: Мама сейчас болеет, можно ли мне подписать бумаги вместо неё?\nB: Нет, подпись должна быть её, иначе доверенность не будет законной.\nA: Что же делать, ведь до вашей конторы она просто не дойдёт?\nB: В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии.\nA: Спасибо! А кто платит за такую поездку, вы или мы?\nB: Поездка за ваш счёт, но пенсионерам, по нашим правилам, полагается скидка.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте, я хочу оформить доверенность на мамину машину, что для этого нужно?",
+       "Спасибо! А кто платит за такую поездку, вы или мы?",
+       "Помимо вашего паспорта, нужен паспорт мамы и документы на машину.",
+       "Что же делать, ведь до вашей конторы она просто не дойдёт?"
+      ],
+      "a": "Здравствуйте, я хочу оформить доверенность на мамину машину, что для этого нужно?",
+      "why": "[[Здравствуйте, я хочу оформить доверенность на мамину машину, что для этого нужно?]]",
+      "say": "Здравствуйте, я хочу оформить доверенность на мамину машину, что для этого нужно?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Что же делать, ведь до вашей конторы она просто не дойдёт?",
+       "Помимо вашего паспорта, нужен паспорт мамы и документы на машину.",
+       "В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии.",
+       "Мама сейчас болеет, можно ли мне подписать бумаги вместо неё?"
+      ],
+      "a": "Помимо вашего паспорта, нужен паспорт мамы и документы на машину.",
+      "why": "[[Помимо вашего паспорта, нужен паспорт мамы и документы на машину.]]",
+      "say": "Помимо вашего паспорта, нужен паспорт мамы и документы на машину."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Поездка за ваш счёт, но пенсионерам, по нашим правилам, полагается скидка.",
+       "В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии.",
+       "Мама сейчас болеет, можно ли мне подписать бумаги вместо неё?",
+       "Помимо вашего паспорта, нужен паспорт мамы и документы на машину."
+      ],
+      "a": "Мама сейчас болеет, можно ли мне подписать бумаги вместо неё?",
+      "why": "[[Мама сейчас болеет, можно ли мне подписать бумаги вместо неё?]]",
+      "say": "Мама сейчас болеет, можно ли мне подписать бумаги вместо неё?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, подпись должна быть её, иначе доверенность не будет законной.",
+       "Спасибо! А кто платит за такую поездку, вы или мы?",
+       "Мама сейчас болеет, можно ли мне подписать бумаги вместо неё?",
+       "Что же делать, ведь до вашей конторы она просто не дойдёт?"
+      ],
+      "a": "Нет, подпись должна быть её, иначе доверенность не будет законной.",
+      "why": "[[Нет, подпись должна быть её, иначе доверенность не будет законной.]]",
+      "say": "Нет, подпись должна быть её, иначе доверенность не будет законной."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Что же делать, ведь до вашей конторы она просто не дойдёт?",
+       "Помимо вашего паспорта, нужен паспорт мамы и документы на машину.",
+       "Нет, подпись должна быть её, иначе доверенность не будет законной.",
+       "Спасибо! А кто платит за такую поездку, вы или мы?"
+      ],
+      "a": "Что же делать, ведь до вашей конторы она просто не дойдёт?",
+      "why": "[[Что же делать, ведь до вашей конторы она просто не дойдёт?]]",
+      "say": "Что же делать, ведь до вашей конторы она просто не дойдёт?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Поездка за ваш счёт, но пенсионерам, по нашим правилам, полагается скидка.",
+       "Здравствуйте, я хочу оформить доверенность на мамину машину, что для этого нужно?",
+       "Мама сейчас болеет, можно ли мне подписать бумаги вместо неё?",
+       "В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии."
+      ],
+      "a": "В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии.",
+      "why": "[[В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии.]]",
+      "say": "В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, подпись должна быть её, иначе доверенность не будет законной.",
+       "Спасибо! А кто платит за такую поездку, вы или мы?",
+       "Что же делать, ведь до вашей конторы она просто не дойдёт?",
+       "В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии."
+      ],
+      "a": "Спасибо! А кто платит за такую поездку, вы или мы?",
+      "why": "[[Спасибо! А кто платит за такую поездку, вы или мы?]]",
+      "say": "Спасибо! А кто платит за такую поездку, вы или мы?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Поездка за ваш счёт, но пенсионерам, по нашим правилам, полагается скидка.",
+       "Спасибо! А кто платит за такую поездку, вы или мы?",
+       "Что же делать, ведь до вашей конторы она просто не дойдёт?",
+       "В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии."
+      ],
+      "a": "Поездка за ваш счёт, но пенсионерам, по нашим правилам, полагается скидка.",
+      "why": "[[Поездка за ваш счёт, но пенсионерам, по нашим правилам, полагается скидка.]]",
+      "say": "Поездка за ваш счёт, но пенсионерам, по нашим правилам, полагается скидка."
+     },
+     {
+      "t": "mcq",
+      "q": "O‘z pasportidan tashqari nima kerak?",
+      "opts": [
+       "onasining pasporti va mashina hujjatlari",
+       "faqat pul",
+       "shifokor xati",
+       "vasiyatnoma"
+      ],
+      "a": "onasining pasporti va mashina hujjatlari",
+      "why": "[[нужен паспорт мамы и документы на машину]]",
+      "say": "Помимо вашего паспорта, нужен паспорт мамы и документы на машину."
+     },
+     {
+      "t": "mcq",
+      "q": "Ona o‘rniga imzolash mumkinmi?",
+      "opts": [
+       "ha, mumkin",
+       "faqat pul to‘lab mumkin",
+       "yo‘q, imzo onaniki bo‘lishi kerak",
+       "faqat sudda mumkin"
+      ],
+      "a": "yo‘q, imzo onaniki bo‘lishi kerak",
+      "why": "[[Нет, подпись должна быть её.]]",
+      "say": "Мама сейчас болеет, можно ли мне подписать бумаги вместо неё? Нет, подпись должна быть её, иначе доверенность не будет законной."
+     },
+     {
+      "t": "mcq",
+      "q": "Notarius qanday yechim taklif qildi?",
+      "opts": [
+       "telefonda imzolashni",
+       "o‘zi uyiga boradi",
+       "taksi yuborishni",
+       "bir oy kutishni"
+      ],
+      "a": "o‘zi uyiga boradi",
+      "why": "[[я приеду к вам домой]]",
+      "say": "В таком случае я приеду к вам домой, и она подпишет всё в моём присутствии."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Rasmiy voqeani yozing: hujjat, meros, shartnoma yoki xarid haqida (вместо, помимо, за счёт, от имени, в присутствии, насчёт) (80+ so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 80,
+    "min_words": 80,
+    "model": "Прошлой осенью мои родители купили квартиру. Помимо денег, понадобилось множество документов, и отец завёл для них отдельную папку. Договор подписывали у нотариуса, в присутствии двух свидетелей. Вместо мамы, которая была в командировке, пришла тётя с доверенностью. Она волновалась и три раза проверила каждую подпись. Насчёт ремонта договорились сразу: старую дверь прежний хозяин поменял за свой счёт. От имени всей семьи отец поблагодарил его и пригласил на чай. Взамен старого ключа нам дали новый, блестящий. Оказалось, что документы — это не так страшно, если внимательно читать всё, что написано мелкими буквами.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 266,
+  "title": "38-hafta takrori: qonun va jamiyat qoidalari",
+  "focus": "Murakkab predloglarning hammasini bitta matnda to‘g‘ri kelishik bilan ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 38-hafta takrori: qonun va jamiyat qoidalari",
+    "min": 12,
+    "explain": "**DATELNIY (кому? чему?):**\n[[благодаря закону]] — qonun tufayli; [[согласно уставу]] — ustavga ko‘ra; [[вопреки запрету]] — taqiqqa zid\n\n**VINITELNIY (кого? что?):**\n[[несмотря на запрет]] — taqiqqa qaramay; [[невзирая на лица]] — hech kimni ajratmay\n\n**TVORITELNIY (кем? чем?):**\n[[по сравнению с прошлым годом]] — o‘tgan yilga nisbatan; [[наряду со штрафом]] — jarima bilan bir qatorda; [[в соответствии с законом]] — qonunga muvofiq\n\n**RODITELNIY (кого? чего?) — eng ko‘p:**\n[[в результате кражи]] — o‘g‘rilik natijasida; [[по вине водителя]] — haydovchi aybi bilan; [[по итогам проверки]] — tekshiruv yakuniga ko‘ra\n[[в отличие от брата]] — akadan farqli; [[независимо от возраста]] — yoshdan qat’i nazar\n[[в случае пожара]] — yong‘in chiqsa; [[при условии оплаты]] — to‘lov sharti bilan; [[при наличии пропуска]] — ruxsatnoma bo‘lsa\n[[за исключением понедельника]] — dushanbadan tashqari; [[в целях безопасности]] — xavfsizlik uchun; [[во избежание травм]] — jarohat bo‘lmasligi uchun\n[[вместо отца]], [[взамен паспорта]], [[помимо дома]], [[за счёт завода]], [[в пользу сестры]], [[от имени класса]], [[в присутствии нотариуса]], [[насчёт наследства]]\n\n**Butun gap bilan:** [[благодаря тому, что]]; [[несмотря на то что]] ≈ [[хотя]]; [[в результате того, что]] (sabab) — [[в результате чего]] (oqibat); [[при условии, что]]\n\n**Bitta fikr, to‘rt predlog:**\n[[Он уехал благодаря приказу.]] — buyruq bunga imkon berdi\n[[Он уехал согласно приказу.]] — buyruqqa muvofiq\n[[Он уехал вопреки приказу.]] — buyruqqa zid\n[[Он уехал, несмотря на приказ.]] — buyruq to‘xtata olmadi\n⚠️ Xatolar: «согласно закона», «благодаря тебя», «в отличии от», «по сравнению прошлого года», «на счёт меня» (haqida ma’nosida).\n⚠️ Aldamchi: [[устав]] — nizom, [[устал]] — charchadi; [[иск]] — da’vo; [[подпись]] — imzo; [[права]] — huquqlar va haydovchilik guvohnomasi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Согласно ___ клуба, взнос платят осенью.]]",
+      "opts": [
+       "уставом",
+       "уставе",
+       "устава",
+       "уставу"
+      ],
+      "a": "уставу",
+      "why": "[[согласно]] + datelniy.",
+      "sayA": "Согласно уставу клуба, взнос платят осенью."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Несмотря на ___ адвоката, иск отклонили.]]",
+      "opts": [
+       "усилий",
+       "усилиями",
+       "усилиям",
+       "усилия"
+      ],
+      "a": "усилия",
+      "why": "[[несмотря на]] + vinitelniy ko‘plik: [[усилия]].",
+      "sayA": "Несмотря на усилия адвоката, иск отклонили."
+     },
+     {
+      "t": "mcq",
+      "q": "[[По сравнению с ___ законом новый мягче.]]",
+      "opts": [
+       "прежнего",
+       "прежнему",
+       "прежним",
+       "прежний"
+      ],
+      "a": "прежним",
+      "why": "[[по сравнению с]] + tvoritelniy.",
+      "sayA": "По сравнению с прежним законом новый мягче."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сторож забыл закрыть ворота, ___ собаки убежали.]] (natijada)",
+      "opts": [
+       "благодаря тому, что",
+       "при условии, что",
+       "в результате чего",
+       "несмотря на то что"
+      ],
+      "a": "в результате чего",
+      "why": "Oqibat: [[в результате чего]].",
+      "sayA": "Сторож забыл закрыть ворота, в результате чего собаки убежали."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ пожара пользуйтесь лестницей.]] (yong‘in chiqqan taqdirda)",
+      "opts": [
+       "В пользу",
+       "В случае",
+       "От имени",
+       "Взамен"
+      ],
+      "a": "В случае",
+      "why": "[[в случае]] + roditelniy.",
+      "sayA": "В случае пожара пользуйтесь лестницей."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gapda xato bor?",
+      "opts": [
+       "Мы успели вопреки прогнозу.",
+       "Мы успели благодаря тебя.",
+       "Мы успели, несмотря на дождь.",
+       "Мы успели благодаря ему."
+      ],
+      "a": "Мы успели благодаря тебя.",
+      "why": "To‘g‘risi: [[благодаря тебе]] — datelniy.",
+      "sayA": "благодаря тебе"
+     },
+     {
+      "t": "mcq",
+      "q": "«Ekskursiyaga Timurdan tashqari hamma bordi»:",
+      "opts": [
+       "На экскурсию поехали все вместо Тимура.",
+       "На экскурсию поехали все благодаря Тимуру.",
+       "На экскурсию поехали все, за исключением Тимура.",
+       "На экскурсию поехали все, несмотря на Тимура."
+      ],
+      "a": "На экскурсию поехали все, за исключением Тимура.",
+      "why": "Istisno: [[за исключением Тимура]].",
+      "sayA": "за исключением Тимура"
+     },
+     {
+      "t": "gap",
+      "q": "«Akamdan farqli o‘laroq»: В ___ от брата я всегда соблюдаю правила.",
+      "a": "отличие",
+      "why": "Oxiri **-е**: [[в отличие от брата]]",
+      "sayA": "в отличие от брата"
+     },
+     {
+      "t": "gap",
+      "q": "«Jarohatlarning oldini olish uchun» (травмы): Во избежание ___ наденьте шлем.",
+      "a": "травм",
+      "why": "Roditelniy ko‘plik: [[во избежание травм]]",
+      "sayA": "во избежание травм"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "правонарушение",
+      "pos": "",
+      "uz": "huquqbuzarlik",
+      "ex": "За правонарушение платят штраф. — Huquqbuzarlik uchun jarima to‘lanadi",
+      "pic": "🧾"
+     },
+     {
+      "w": "посторонний",
+      "pos": "",
+      "uz": "begona",
+      "ex": "Посторонних людей в лабораторию не пускают. — Begona odamlarni laboratoriyaga kiritishmaydi",
+      "pic": "🙅"
+     },
+     {
+      "w": "безопасность",
+      "pos": "",
+      "uz": "xavfsizlik",
+      "ex": "Безопасность детей важнее скорости. — Bolalar xavfsizligi tezlikdan muhimroq",
+      "pic": "🦺"
+     },
+     {
+      "w": "алиби",
+      "pos": "",
+      "uz": "alibi (voqea joyida bo‘lmaganlik isboti)",
+      "ex": "У него есть надёжное алиби. — Uning ishonchli alibisi bor",
+      "pic": "🕰️"
+     },
+     {
+      "w": "смягчать",
+      "pos": "",
+      "uz": "yumshatmoq",
+      "ex": "Суд иногда смягчает наказание. — Sud ba’zan jazoni yumshatadi",
+      "pic": "🪶"
+     },
+     {
+      "w": "соблюдать",
+      "pos": "",
+      "uz": "rioya qilmoq",
+      "ex": "Все жильцы соблюдают тишину. — Barcha yashovchilar tinchlikka rioya qiladi",
+      "pic": "🤫"
+     },
+     {
+      "w": "невиновный",
+      "pos": "",
+      "uz": "aybsiz",
+      "ex": "Невиновный человек вышел на свободу. — Aybsiz odam ozodlikka chiqdi",
+      "pic": "🕊️"
+     },
+     {
+      "w": "закон",
+      "pos": "",
+      "uz": "qonun",
+      "ex": "Закон один для всех. — Qonun hamma uchun bitta",
+      "pic": "⚖️"
+     },
+     {
+      "w": "суд",
+      "pos": "",
+      "uz": "sud",
+      "ex": "Суд начался ровно в десять. — Sud roppa-rosa o‘nda boshlandi",
+      "pic": "🏛️"
+     },
+     {
+      "w": "мошенник",
+      "pos": "",
+      "uz": "firibgar",
+      "ex": "Мошенник назвал себя работником банка. — Firibgar o‘zini bank xodimi deb tanishtirdi",
+      "pic": "🎭"
+     },
+     {
+      "w": "подпись",
+      "pos": "",
+      "uz": "imzo",
+      "ex": "Под договором стоит его подпись. — Shartnoma ostida uning imzosi turibdi",
+      "pic": "✍️"
+     },
+     {
+      "w": "преступление",
+      "pos": "",
+      "uz": "jinoyat",
+      "ex": "Это преступление раскрыли за сутки. — Bu jinoyat bir sutkada fosh etildi",
+      "pic": "🔍"
+     },
+     {
+      "w": "равноправие",
+      "pos": "",
+      "uz": "teng huquqlilik",
+      "ex": "Равноправие начинается в семье. — Teng huquqlilik oiladan boshlanadi",
+      "pic": "🤝"
+     },
+     {
+      "w": "льгота",
+      "pos": "",
+      "uz": "imtiyoz",
+      "ex": "У студентов есть льгота на проезд. — Talabalarda yo‘l haqi imtiyozi bor",
+      "pic": "🎟️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«jinoyat» ruschada qaysi?",
+      "opts": [
+       "зритель",
+       "изобретатель",
+       "гипотеза",
+       "преступление"
+      ],
+      "a": "преступление",
+      "why": "[[Это преступление раскрыли за сутки.]] — Bu jinoyat bir sutkada fosh etildi.",
+      "sayA": "преступление"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мошенник]] — ma’nosi?",
+      "opts": [
+       "topilma",
+       "firibgar",
+       "kechikish",
+       "patent"
+      ],
+      "a": "firibgar",
+      "why": "[[Мошенник назвал себя работником банка.]] — Firibgar o‘zini bank xodimi deb tanishtirdi.",
+      "say": "мошенник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[безопасность]] — ma’nosi?",
+      "opts": [
+       "yaxshi, joyida",
+       "e’lon qilingan maqola, chop etish",
+       "kuyov, qizining eri",
+       "xavfsizlik"
+      ],
+      "a": "xavfsizlik",
+      "why": "[[Безопасность детей важнее скорости.]] — Bolalar xavfsizligi tezlikdan muhimroq.",
+      "say": "безопасность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[правонарушение]] — ma’nosi?",
+      "opts": [
+       "ikki yuz",
+       "restoran",
+       "sayohatchi",
+       "huquqbuzarlik"
+      ],
+      "a": "huquqbuzarlik",
+      "why": "[[За правонарушение платят штраф.]] — Huquqbuzarlik uchun jarima to‘lanadi.",
+      "say": "правонарушение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shov-shuvli xabar",
+       "pudratchi",
+       "delegatsiya, vakillar guruhi",
+       "imzo"
+      ],
+      "a": "imzo",
+      "why": "[[подпись]] — imzo.",
+      "say": "подпись"
+     },
+     {
+      "t": "mcq",
+      "q": "[[преступление]] — ma’nosi?",
+      "opts": [
+       "jinoyat",
+       "avval, boshida",
+       "so‘m",
+       "hushtak chalmoq"
+      ],
+      "a": "jinoyat",
+      "why": "[[Это преступление раскрыли за сутки.]] — Bu jinoyat bir sutkada fosh etildi.",
+      "say": "преступление"
+     },
+     {
+      "t": "mcq",
+      "q": "[[закон]] — ma’nosi?",
+      "opts": [
+       "sochini taramoq",
+       "huquqbuzarlik",
+       "qonun",
+       "yig‘moq, termoq"
+      ],
+      "a": "qonun",
+      "why": "[[Закон один для всех.]] — Qonun hamma uchun bitta.",
+      "say": "закон"
+     },
+     {
+      "t": "mcq",
+      "q": "«alibi (voqea joyida bo‘lmaganlik isboti)» ruschada qaysi?",
+      "opts": [
+       "свежий",
+       "алиби",
+       "очередь",
+       "шахматы"
+      ],
+      "a": "алиби",
+      "why": "[[У него есть надёжное алиби.]] — Uning ishonchli alibisi bor.",
+      "sayA": "алиби"
+     },
+     {
+      "t": "mcq",
+      "q": "[[соблюдать]] — ma’nosi?",
+      "opts": [
+       "qarmoq",
+       "yog‘, sariyog‘",
+       "rioya qilmoq",
+       "flyaga, suv idishi"
+      ],
+      "a": "rioya qilmoq",
+      "why": "[[Все жильцы соблюдают тишину.]] — Barcha yashovchilar tinchlikka rioya qiladi.",
+      "say": "соблюдать"
+     },
+     {
+      "t": "mcq",
+      "q": "«yumshatmoq» ruschada qaysi?",
+      "opts": [
+       "смягчать",
+       "кольцо",
+       "впечатление",
+       "записка"
+      ],
+      "a": "смягчать",
+      "why": "[[Суд иногда смягчает наказание.]] — Sud ba’zan jazoni yumshatadi.",
+      "sayA": "смягчать"
+     },
+     {
+      "t": "mcq",
+      "q": "«rioya qilmoq» ruschada qaysi?",
+      "opts": [
+       "слушатель",
+       "обычай",
+       "соблюдать",
+       "ласточка"
+      ],
+      "a": "соблюдать",
+      "why": "[[Все жильцы соблюдают тишину.]] — Barcha yashovchilar tinchlikka rioya qiladi.",
+      "sayA": "соблюдать"
+     },
+     {
+      "t": "mcq",
+      "q": "«imtiyoz» ruschada qaysi?",
+      "opts": [
+       "партнёр",
+       "смеяться",
+       "незнакомец",
+       "льгота"
+      ],
+      "a": "льгота",
+      "why": "[[У студентов есть льгота на проезд.]] — Talabalarda yo‘l haqi imtiyozi bor.",
+      "sayA": "льгота"
+     },
+     {
+      "t": "mcq",
+      "q": "[[суд]] — ma’nosi?",
+      "opts": [
+       "sabzi",
+       "sud",
+       "so‘qmoq, yo‘lakcha",
+       "sekin"
+      ],
+      "a": "sud",
+      "why": "[[Суд начался ровно в десять.]] — Sud roppa-rosa o‘nda boshlandi.",
+      "say": "суд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[равноправие]] — ma’nosi?",
+      "opts": [
+       "tavsiyanoma",
+       "posyolka, kichik aholi joyi",
+       "premyera",
+       "teng huquqlilik"
+      ],
+      "a": "teng huquqlilik",
+      "why": "[[Равноправие начинается в семье.]] — Teng huquqlilik oiladan boshlanadi.",
+      "say": "равноправие"
+     },
+     {
+      "t": "mcq",
+      "q": "«aybsiz» ruschada qaysi?",
+      "opts": [
+       "крыло",
+       "кодекс",
+       "провинция",
+       "невиновный"
+      ],
+      "a": "невиновный",
+      "why": "[[Невиновный человек вышел на свободу.]] — Aybsiz odam ozodlikka chiqdi.",
+      "sayA": "невиновный"
+     },
+     {
+      "t": "mcq",
+      "q": "«qonun» ruschada qaysi?",
+      "opts": [
+       "закон",
+       "ежедневно",
+       "репортаж",
+       "мероприятие"
+      ],
+      "a": "закон",
+      "why": "[[Закон один для всех.]] — Qonun hamma uchun bitta.",
+      "sayA": "закон"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "chegara",
+       "flyaga, suv idishi",
+       "bayram",
+       "firibgar"
+      ],
+      "a": "firibgar",
+      "why": "[[мошенник]] — firibgar.",
+      "say": "мошенник"
+     },
+     {
+      "t": "mcq",
+      "q": "«xavfsizlik» ruschada qaysi?",
+      "opts": [
+       "усваивать",
+       "опечатка",
+       "безопасность",
+       "тётя"
+      ],
+      "a": "безопасность",
+      "why": "[[Безопасность детей важнее скорости.]] — Bolalar xavfsizligi tezlikdan muhimroq.",
+      "sayA": "безопасность"
+     },
+     {
+      "t": "mcq",
+      "q": "«begona» ruschada qaysi?",
+      "opts": [
+       "делиться",
+       "посторонний",
+       "управлять",
+       "плакать"
+      ],
+      "a": "посторонний",
+      "why": "[[Посторонних людей в лабораторию не пускают.]] — Begona odamlarni laboratoriyaga kiritishmaydi.",
+      "sayA": "посторонний"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "klub, to‘garak",
+       "xavfsizlik",
+       "navbatchi",
+       "yoqmoq"
+      ],
+      "a": "xavfsizlik",
+      "why": "[[безопасность]] — xavfsizlik.",
+      "say": "безопасность"
+     },
+     {
+      "t": "mcq",
+      "q": "«firibgar» ruschada qaysi?",
+      "opts": [
+       "мошенник",
+       "благодарить",
+       "бег",
+       "репетитор"
+      ],
+      "a": "мошенник",
+      "why": "[[Мошенник назвал себя работником банка.]] — Firibgar o‘zini bank xodimi deb tanishtirdi.",
+      "sayA": "мошенник"
+     },
+     {
+      "t": "mcq",
+      "q": "«teng huquqlilik» ruschada qaysi?",
+      "opts": [
+       "пешеход",
+       "фляга",
+       "там",
+       "равноправие"
+      ],
+      "a": "равноправие",
+      "why": "[[Равноправие начинается в семье.]] — Teng huquqlilik oiladan boshlanadi.",
+      "sayA": "равноправие"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "toshbaqa",
+       "jinoyat",
+       "qalamtarosh",
+       "uzuk"
+      ],
+      "a": "jinoyat",
+      "why": "[[преступление]] — jinoyat.",
+      "say": "преступление"
+     },
+     {
+      "t": "mcq",
+      "q": "[[льгота]] — ma’nosi?",
+      "opts": [
+       "bolg‘a",
+       "imtiyoz",
+       "qoralama",
+       "salom, assalomu alaykum (rasmiy)"
+      ],
+      "a": "imtiyoz",
+      "why": "[[У студентов есть льгота на проезд.]] — Talabalarda yo‘l haqi imtiyozi bor.",
+      "say": "льгота"
+     },
+     {
+      "t": "mcq",
+      "q": "[[алиби]] — ma’nosi?",
+      "opts": [
+       "alibi (voqea joyida bo‘lmaganlik isboti)",
+       "vakolat",
+       "seminar",
+       "hovli to‘yi (yangi uy bayrami)"
+      ],
+      "a": "alibi (voqea joyida bo‘lmaganlik isboti)",
+      "why": "[[У него есть надёжное алиби.]] — Uning ishonchli alibisi bor.",
+      "say": "алиби"
+     },
+     {
+      "t": "mcq",
+      "q": "«huquqbuzarlik» ruschada qaysi?",
+      "opts": [
+       "мешок",
+       "перчатка",
+       "правонарушение",
+       "брат"
+      ],
+      "a": "правонарушение",
+      "why": "[[За правонарушение платят штраф.]] — Huquqbuzarlik uchun jarima to‘lanadi.",
+      "sayA": "правонарушение"
+     },
+     {
+      "t": "mcq",
+      "q": "[[смягчать]] — ma’nosi?",
+      "opts": [
+       "esnamoq",
+       "yumshatmoq",
+       "(turistik) to‘shama",
+       "qaramoq, tomosha qilmoq"
+      ],
+      "a": "yumshatmoq",
+      "why": "[[Суд иногда смягчает наказание.]] — Sud ba’zan jazoni yumshatadi.",
+      "say": "смягчать"
+     },
+     {
+      "t": "mcq",
+      "q": "«sud» ruschada qaysi?",
+      "opts": [
+       "суд",
+       "лёгкие",
+       "тамада",
+       "скорая помощь"
+      ],
+      "a": "суд",
+      "why": "[[Суд начался ровно в десять.]] — Sud roppa-rosa o‘nda boshlandi.",
+      "sayA": "суд"
+     },
+     {
+      "t": "mcq",
+      "q": "«imzo» ruschada qaysi?",
+      "opts": [
+       "подпись",
+       "ложный",
+       "платить",
+       "рыбачить"
+      ],
+      "a": "подпись",
+      "why": "[[Под договором стоит его подпись.]] — Shartnoma ostida uning imzosi turibdi.",
+      "sayA": "подпись"
+     },
+     {
+      "t": "mcq",
+      "q": "[[подпись]] — ma’nosi?",
+      "opts": [
+       "imzo",
+       "va",
+       "talab qilmoq",
+       "sariq"
+      ],
+      "a": "imzo",
+      "why": "[[Под договором стоит его подпись.]] — Shartnoma ostida uning imzosi turibdi.",
+      "say": "подпись"
+     },
+     {
+      "t": "mcq",
+      "q": "[[посторонний]] — ma’nosi?",
+      "opts": [
+       "qizil",
+       "raqs tushmoq",
+       "imtiyoz",
+       "begona"
+      ],
+      "a": "begona",
+      "why": "[[Посторонних людей в лабораторию не пускают.]] — Begona odamlarni laboratoriyaga kiritishmaydi.",
+      "say": "посторонний"
+     },
+     {
+      "t": "mcq",
+      "q": "[[невиновный]] — ma’nosi?",
+      "opts": [
+       "ko‘prik",
+       "mehmon",
+       "aybsiz",
+       "intervyu"
+      ],
+      "a": "aybsiz",
+      "why": "[[Невиновный человек вышел на свободу.]] — Aybsiz odam ozodlikka chiqdi.",
+      "say": "невиновный"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Суд над качелями\nВ посёлке Садовом старые качели скрипели так громко, что их слышали даже на другом берегу реки. Вопреки просьбам соседей дети качались до темноты. Наконец пенсионер Дмитрий Иванович подал жалобу: согласно правилам посёлка шуметь после девяти вечера запрещено.\nУчительница Ольга Максимовна предложила решить спор необычно: провести настоящий суд, только школьный. Судьёй выбрали Лолу, самую спокойную девочку в классе. Прокурором стал Сардор, а защищать качели взялся Тимур, который, в отличие от других, на них ни разу не качался: он боялся высоты.\nВ день суда в актовом зале собрался весь посёлок, за исключением тех, кто болел. Сардор говорил уверенно. По сравнению с прошлым летом, заявил он, шум усилился вдвое, в результате чего пожилые люди плохо спят. Наряду с жалобами он показал запись скрипа, и зал засмеялся.\nПотом встал Тимур. Несмотря на волнение, он задал истцу только один вопрос: «Дмитрий Иванович, а кто сделал эти качели?» В зале стало тихо. «Я, — ответил старик. — Тридцать лет назад, для дочери». — «И они скрипели?» — «Нет, тогда я их каждую весну смазывал».\nПриговор Лола прочитала стоя. Качели признали невиновными. В целях общего спокойствия их должны были смазывать каждый месяц, причём не за счёт посёлка, а силами самих детей — при условии, что Дмитрий Иванович научит их это делать. Вместо штрафа обе стороны пили чай.\nТеперь вечерами у качелей снова шумно, но это смех, а не скрип. Благодаря суду Тимур тоже решился на них сесть. Правда, с закрытыми глазами.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Dmitriy Ivanovich nimaga asoslanib shikoyat qildi?",
+      "opts": [
+       "poselka qoidalariga",
+       "sud hukmiga",
+       "maktab ustaviga",
+       "shifokor maslahatiga"
+      ],
+      "a": "poselka qoidalariga",
+      "why": "[[согласно правилам посёлка шуметь после девяти вечера запрещено]]",
+      "sayA": "согласно правилам посёлка шуметь после девяти вечера запрещено"
+     },
+     {
+      "t": "mcq",
+      "q": "Timur boshqalardan nimasi bilan farq qilardi?",
+      "opts": [
+       "poselkada yashamasdi",
+       "eng yaxshi o‘quvchi edi",
+       "chol bilan qarindosh edi",
+       "arg‘imchoqda biror marta ham uchmagan"
+      ],
+      "a": "arg‘imchoqda biror marta ham uchmagan",
+      "why": "[[который, в отличие от других, на них ни разу не качался]]",
+      "sayA": "который, в отличие от других, на них ни разу не качался"
+     },
+     {
+      "t": "mcq",
+      "q": "Arg‘imchoqni kim yasagan edi?",
+      "opts": [
+       "Sardor",
+       "Dmitriy Ivanovichning o‘zi",
+       "Timurning otasi",
+       "maktab o‘quvchilari"
+      ],
+      "a": "Dmitriy Ivanovichning o‘zi",
+      "why": "«Kim yasagan?» savoliga chol «Men» deb javob beradi: [[Тридцать лет назад, для дочери.]]",
+      "sayA": "Тридцать лет назад, для дочери."
+     },
+     {
+      "t": "mcq",
+      "q": "Hukmga ko‘ra arg‘imchoqni kim moylaydi?",
+      "opts": [
+       "poselka ishchilari",
+       "o‘qituvchi",
+       "chol yolg‘iz o‘zi",
+       "bolalar"
+      ],
+      "a": "bolalar",
+      "why": "[[не за счёт посёлка, а силами самих детей]]",
+      "sayA": "не за счёт посёлка, а силами самих детей"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Radioda yurist bilan suhbat",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Сегодня у нас в гостях юрист Нодира. Скажите, почему люди нарушают правила?\nB: Чаще всего не вопреки закону, а потому, что просто его не знают.\nA: Например, какие законы плохо знают наши слушатели?\nB: Права покупателей. Согласно закону, товар с дефектом можно вернуть даже при отсутствии чека.\nA: Даже без чека? А если продавец, несмотря на закон, отказывается вернуть деньги?\nB: Тогда напишите жалобу, а в случае отказа подавайте иск в суд.\nA: Но суд — это дорого и долго, разве нет?\nB: По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл.\nA: То есть в случае победы покупатель судится за счёт магазина?\nB: Верно, и благодаря таким делам магазины стали гораздо внимательнее к качеству.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл.",
+       "Тогда напишите жалобу, а в случае отказа подавайте иск в суд.",
+       "Сегодня у нас в гостях юрист Нодира. Скажите, почему люди нарушают правила?",
+       "Верно, и благодаря таким делам магазины стали гораздо внимательнее к качеству."
+      ],
+      "a": "Сегодня у нас в гостях юрист Нодира. Скажите, почему люди нарушают правила?",
+      "why": "[[Сегодня у нас в гостях юрист Нодира. Скажите, почему люди нарушают правила?]]",
+      "say": "Сегодня у нас в гостях юрист Нодира. Скажите, почему люди нарушают правила?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Чаще всего не вопреки закону, а потому, что просто его не знают.",
+       "Верно, и благодаря таким делам магазины стали гораздо внимательнее к качеству.",
+       "То есть в случае победы покупатель судится за счёт магазина?",
+       "Но суд — это дорого и долго, разве нет?"
+      ],
+      "a": "Чаще всего не вопреки закону, а потому, что просто его не знают.",
+      "why": "[[Чаще всего не вопреки закону, а потому, что просто его не знают.]]",
+      "say": "Чаще всего не вопреки закону, а потому, что просто его не знают."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл.",
+       "Даже без чека? А если продавец, несмотря на закон, отказывается вернуть деньги?",
+       "Чаще всего не вопреки закону, а потому, что просто его не знают.",
+       "Например, какие законы плохо знают наши слушатели?"
+      ],
+      "a": "Например, какие законы плохо знают наши слушатели?",
+      "why": "[[Например, какие законы плохо знают наши слушатели?]]",
+      "say": "Например, какие законы плохо знают наши слушатели?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Права покупателей. Согласно закону, товар с дефектом можно вернуть даже при отсутствии чека.",
+       "Верно, и благодаря таким делам магазины стали гораздо внимательнее к качеству.",
+       "Сегодня у нас в гостях юрист Нодира. Скажите, почему люди нарушают правила?",
+       "Чаще всего не вопреки закону, а потому, что просто его не знают."
+      ],
+      "a": "Права покупателей. Согласно закону, товар с дефектом можно вернуть даже при отсутствии чека.",
+      "why": "[[Права покупателей. Согласно закону, товар с дефектом можно вернуть даже при отсутствии чека.]]",
+      "say": "Права покупателей. Согласно закону, товар с дефектом можно вернуть даже при отсутствии чека."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл.",
+       "Даже без чека? А если продавец, несмотря на закон, отказывается вернуть деньги?",
+       "Но суд — это дорого и долго, разве нет?",
+       "Чаще всего не вопреки закону, а потому, что просто его не знают."
+      ],
+      "a": "Даже без чека? А если продавец, несмотря на закон, отказывается вернуть деньги?",
+      "why": "[[Даже без чека? А если продавец, несмотря на закон, отказывается вернуть деньги?]]",
+      "say": "Даже без чека? А если продавец, несмотря на закон, отказывается вернуть деньги?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "То есть в случае победы покупатель судится за счёт магазина?",
+       "Даже без чека? А если продавец, несмотря на закон, отказывается вернуть деньги?",
+       "Но суд — это дорого и долго, разве нет?",
+       "Тогда напишите жалобу, а в случае отказа подавайте иск в суд."
+      ],
+      "a": "Тогда напишите жалобу, а в случае отказа подавайте иск в суд.",
+      "why": "[[Тогда напишите жалобу, а в случае отказа подавайте иск в суд.]]",
+      "say": "Тогда напишите жалобу, а в случае отказа подавайте иск в суд."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Даже без чека? А если продавец, несмотря на закон, отказывается вернуть деньги?",
+       "Например, какие законы плохо знают наши слушатели?",
+       "По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл.",
+       "Но суд — это дорого и долго, разве нет?"
+      ],
+      "a": "Но суд — это дорого и долго, разве нет?",
+      "why": "[[Но суд — это дорого и долго, разве нет?]]",
+      "say": "Но суд — это дорого и долго, разве нет?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Например, какие законы плохо знают наши слушатели?",
+       "Верно, и благодаря таким делам магазины стали гораздо внимательнее к качеству.",
+       "Права покупателей. Согласно закону, товар с дефектом можно вернуть даже при отсутствии чека.",
+       "По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл."
+      ],
+      "a": "По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл.",
+      "why": "[[По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл.]]",
+      "say": "По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "То есть в случае победы покупатель судится за счёт магазина?",
+       "Сегодня у нас в гостях юрист Нодира. Скажите, почему люди нарушают правила?",
+       "Права покупателей. Согласно закону, товар с дефектом можно вернуть даже при отсутствии чека.",
+       "Тогда напишите жалобу, а в случае отказа подавайте иск в суд."
+      ],
+      "a": "То есть в случае победы покупатель судится за счёт магазина?",
+      "why": "[[То есть в случае победы покупатель судится за счёт магазина?]]",
+      "say": "То есть в случае победы покупатель судится за счёт магазина?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Верно, и благодаря таким делам магазины стали гораздо внимательнее к качеству.",
+       "Но суд — это дорого и долго, разве нет?",
+       "Тогда напишите жалобу, а в случае отказа подавайте иск в суд.",
+       "По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл."
+      ],
+      "a": "Верно, и благодаря таким делам магазины стали гораздо внимательнее к качеству.",
+      "why": "[[Верно, и благодаря таким делам магазины стали гораздо внимательнее к качеству.]]",
+      "say": "Верно, и благодаря таким делам магазины стали гораздо внимательнее к качеству."
+     },
+     {
+      "t": "mcq",
+      "q": "Yuristning fikricha, odamlar ko‘pincha nega qoida buzadi?",
+      "opts": [
+       "qonunni yomon ko‘radi",
+       "jarima kam",
+       "qonunni bilmaydi",
+       "vaqti yo‘q"
+      ],
+      "a": "qonunni bilmaydi",
+      "why": "[[потому, что просто его не знают]]",
+      "say": "Чаще всего не вопреки закону, а потому, что просто его не знают."
+     },
+     {
+      "t": "mcq",
+      "q": "Nuqsonli tovarni cheksiz qaytarsa bo‘ladimi?",
+      "opts": [
+       "faqat birinchi kuni",
+       "yo‘q, hech qachon",
+       "faqat sud orqali",
+       "ha, qonunga ko‘ra bo‘ladi"
+      ],
+      "a": "ha, qonunga ko‘ra bo‘ladi",
+      "why": "[[товар с дефектом можно вернуть даже при отсутствии чека]]",
+      "say": "Права покупателей. Согласно закону, товар с дефектом можно вернуть даже при отсутствии чека."
+     },
+     {
+      "t": "mcq",
+      "q": "Sud xarajatini kim to‘laydi?",
+      "opts": [
+       "doim xaridor",
+       "davlat",
+       "doim do‘kon",
+       "yutqazgan tomon"
+      ],
+      "a": "yutqazgan tomon",
+      "why": "[[расходы оплачивает тот, кто проиграл]]",
+      "say": "По сравнению с прошлыми годами стало проще, а расходы оплачивает тот, кто проиграл."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "«Menga yoqadigan (yoki yoqmaydigan) qoida» mavzusida yozing. Hafta predloglaridan kamida oltitasini ishlating (90+ so‘z).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 90,
+    "min_words": 90,
+    "model": "Больше всего мне нравится правило, которое придумали в нашей семье. Согласно этому правилу за ужином никто не пользуется телефоном, независимо от возраста и важности дел. В случае нарушения виновный моет посуду за всех. Сначала мы часто спорили, и папа, несмотря на свой характер, мыл посуду чаще других. Однако по сравнению с прошлым годом мы стали больше разговаривать. Вместо новостей в интернете мы слушаем друг друга. В отличие от штрафа, мытьё посуды никого не обижает. Телефон можно взять только при условии, что звонит бабушка. Благодаря этому правилу я узнал много смешных историй о детстве своих родителей. По-моему, хорошие законы начинаются дома.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

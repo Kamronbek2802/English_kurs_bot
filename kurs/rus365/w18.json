@@ -1,0 +1,4807 @@
+[
+ {
+  "day": 120,
+  "title": "Datelniy: мне, тебе, ему, ей",
+  "focus": "O‘zingizni qanday his qilayotganingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Datelniy: мне, тебе, ему, ей",
+    "min": 12,
+    "explain": "**Datelniy kelishik** (kimga? nimaga?) — o‘zbekcha **-ga** (jo‘nalish) ga yaqin. Savoli: **кому? чему?** Avval olmoshlar:\n\nя — [[мне]] (menga) · ты — [[тебе]] (senga)\nон, оно — [[ему]] (unga) · она — [[ей]] (unga)\nмы — [[нам]] (bizga) · вы — [[вам]] (sizga)\nони — [[им]] (ularga)\nкто? — [[кому?]] (kimga?)\n\n**1. Kimga?** — дать, сказать, позвонить, помочь, купить:\n[[Дай мне воды.]] — Menga suv ber.\n[[Я позвоню тебе вечером.]] — Kechqurun senga qo‘ng‘iroq qilaman.\n[[Врач помог ему.]] — Shifokor unga yordam berdi.\n\n**2. Holat:** ruscha «men sovuqman» emas, «menga sovuq» deydi. Ega yo‘q!\n[[Мне холодно.]] — Sovqotyapman.\n[[Тебе жарко?]] — Issiqlab ketdingmi?\n[[Ей плохо.]] — Uning ahvoli yomon.\n[[Нам весело.]] — Biz xursandmiz (bizga qiziq).\nO‘tgan va kelasi zamon — **было / будет**: [[Мне было плохо.]] [[Завтра ему будет лучше.]]\n\n**3. Yosh:** [[Сколько вам лет?]] — Yoshingiz nechada? [[Мне двадцать лет.]] — Yigirma yoshdaman. [[Ему три года.]] — U uch yoshda.\n\nUrg‘u: мнЕ, тебЕ, емУ, вАм.\n\n⚠️ **Aldamchi:** [[больной]] — kasal (odam), [[большой]] — katta. Bitta harf farq qiladi! [[Больной]] sifat ham, ot («bemor») ham bo‘ladi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[___ холодно.]] (menga)",
+      "opts": [
+       "Меня",
+       "Я",
+       "Мне",
+       "Мной"
+      ],
+      "a": "Мне",
+      "why": "Holat — datelniy: [[Мне холодно.]]",
+      "sayA": "Мне холодно."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я позвоню ___ вечером.]] (senga)",
+      "opts": [
+       "ты",
+       "тебя",
+       "тебе",
+       "тобой"
+      ],
+      "a": "тебе",
+      "why": "позвонить кому? — [[Я позвоню тебе вечером.]]",
+      "sayA": "Я позвоню тебе вечером."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Анна больна. Врач помог ___.]]",
+      "opts": [
+       "ей",
+       "её",
+       "ему",
+       "она"
+      ],
+      "a": "ей",
+      "why": "Анна — она, datelniy: [[ей]].",
+      "sayA": "Анна больна. Врач помог ей."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сколько ___ лет?]] (sizga)",
+      "opts": [
+       "вам",
+       "вами",
+       "вас",
+       "вы"
+      ],
+      "a": "вам",
+      "why": "Yosh — datelniy: [[Сколько вам лет?]]",
+      "sayA": "Сколько вам лет?"
+     },
+     {
+      "t": "mcq",
+      "q": "«Kecha ahvolim yomon edi»:",
+      "opts": [
+       "Вчера мне было плохо.",
+       "Вчера я был плохо.",
+       "Вчера меня было плохо.",
+       "Вчера мне был плохо."
+      ],
+      "a": "Вчера мне было плохо.",
+      "why": "мне + было: [[Вчера мне было плохо.]]",
+      "sayA": "Вчера мне было плохо."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Им жарко.]] — ma’nosi?",
+      "opts": [
+       "Ular issiq odamlar.",
+       "Ular issiqlab ketishdi.",
+       "Biz issiqlab ketdik.",
+       "U issiqlab ketdi."
+      ],
+      "a": "Ular issiqlab ketishdi.",
+      "why": "[[им]] — ularga.",
+      "say": "Им жарко."
+     },
+     {
+      "t": "gap",
+      "q": "«Bizga qiziq (zavqli)»: ___ весело.",
+      "a": "Нам",
+      "why": "[[Нам весело.]]",
+      "sayA": "Нам весело."
+     },
+     {
+      "t": "gap",
+      "q": "«U (o‘g‘il bola) uch yoshda»: ___ три года.",
+      "a": "Ему",
+      "why": "[[Ему три года.]]",
+      "sayA": "Ему три года."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "температура",
+      "pos": "",
+      "uz": "harorat, isitma",
+      "ex": "У меня высокая температура. — Isitmam baland",
+      "pic": "🌡️"
+     },
+     {
+      "w": "кашель",
+      "pos": "",
+      "uz": "yo‘tal",
+      "ex": "У брата сильный кашель. — Akamda kuchli yo‘tal bor",
+      "pic": "😷"
+     },
+     {
+      "w": "насморк",
+      "pos": "",
+      "uz": "tumov",
+      "ex": "У него насморк и температура. — Unda tumov va isitma bor",
+      "pic": "🤧"
+     },
+     {
+      "w": "грипп",
+      "pos": "",
+      "uz": "gripp",
+      "ex": "Зимой часто бывает грипп. — Qishda gripp tez-tez uchraydi",
+      "pic": "🦠"
+     },
+     {
+      "w": "простуда",
+      "pos": "",
+      "uz": "shamollash",
+      "ex": "Это не грипп, а простуда. — Bu gripp emas, shamollash",
+      "pic": "🧣"
+     },
+     {
+      "w": "больной",
+      "pos": "",
+      "uz": "kasal, bemor",
+      "ex": "Больной мальчик лежит дома. — Kasal bola uyda yotibdi",
+      "pic": "🤒"
+     },
+     {
+      "w": "здоровый",
+      "pos": "",
+      "uz": "sog‘lom",
+      "ex": "Он сильный и здоровый. — U kuchli va sog‘lom",
+      "pic": "💪"
+     },
+     {
+      "w": "болеть",
+      "pos": "",
+      "uz": "kasal bo‘lmoq, og‘rimoq",
+      "ex": "Зимой я часто болею. — Qishda tez-tez kasal bo‘laman",
+      "pic": "🛌"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«yo‘tal» ruschada qaysi?",
+      "opts": [
+       "кашель",
+       "рынок",
+       "пляж",
+       "сосна"
+      ],
+      "a": "кашель",
+      "why": "[[У брата сильный кашель.]] — Akamda kuchli yo‘tal bor.",
+      "sayA": "кашель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[болеть]] — ma’nosi?",
+      "opts": [
+       "odamlar",
+       "kasal bo‘lmoq, og‘rimoq",
+       "va",
+       "shift"
+      ],
+      "a": "kasal bo‘lmoq, og‘rimoq",
+      "why": "[[Зимой я часто болею.]] — Qishda tez-tez kasal bo‘laman.",
+      "say": "болеть"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yemoq",
+       "kinoteatr",
+       "ta’mir",
+       "harorat, isitma"
+      ],
+      "a": "harorat, isitma",
+      "why": "[[температура]] — harorat, isitma.",
+      "say": "температура"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "rasm chizmoq",
+       "xaridor",
+       "sherik (ishda)",
+       "kasal, bemor"
+      ],
+      "a": "kasal, bemor",
+      "why": "[[больной]] — kasal, bemor.",
+      "say": "больной"
+     },
+     {
+      "t": "mcq",
+      "q": "«sog‘lom» ruschada qaysi?",
+      "opts": [
+       "внук",
+       "среда",
+       "здоровый",
+       "иногда"
+      ],
+      "a": "здоровый",
+      "why": "[[Он сильный и здоровый.]] — U kuchli va sog‘lom.",
+      "sayA": "здоровый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кашель]] — ma’nosi?",
+      "opts": [
+       "tulki",
+       "yo‘tal",
+       "qo‘shni (erkak)",
+       "sharq"
+      ],
+      "a": "yo‘tal",
+      "why": "[[У брата сильный кашель.]] — Akamda kuchli yo‘tal bor.",
+      "say": "кашель"
+     },
+     {
+      "t": "mcq",
+      "q": "«kasal, bemor» ruschada qaysi?",
+      "opts": [
+       "убирать",
+       "наконец",
+       "дело",
+       "больной"
+      ],
+      "a": "больной",
+      "why": "[[Больной мальчик лежит дома.]] — Kasal bola uyda yotibdi.",
+      "sayA": "больной"
+     },
+     {
+      "t": "mcq",
+      "q": "[[здоровый]] — ma’nosi?",
+      "opts": [
+       "shimol",
+       "sog‘lom",
+       "sartarosh",
+       "dorixona"
+      ],
+      "a": "sog‘lom",
+      "why": "[[Он сильный и здоровый.]] — U kuchli va sog‘lom.",
+      "say": "здоровый"
+     },
+     {
+      "t": "mcq",
+      "q": "[[больной]] — ma’nosi?",
+      "opts": [
+       "poytaxt",
+       "kasal, bemor",
+       "baraban, nog‘ora",
+       "tutun"
+      ],
+      "a": "kasal, bemor",
+      "why": "[[Больной мальчик лежит дома.]] — Kasal bola uyda yotibdi.",
+      "say": "больной"
+     },
+     {
+      "t": "mcq",
+      "q": "«gripp» ruschada qaysi?",
+      "opts": [
+       "грипп",
+       "библиотека",
+       "внизу",
+       "кроссворд"
+      ],
+      "a": "грипп",
+      "why": "[[Зимой часто бывает грипп.]] — Qishda gripp tez-tez uchraydi.",
+      "sayA": "грипп"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xona",
+       "kasal bo‘lmoq, og‘rimoq",
+       "kundalik daftar",
+       "yig‘ishtirmoq"
+      ],
+      "a": "kasal bo‘lmoq, og‘rimoq",
+      "why": "[[болеть]] — kasal bo‘lmoq, og‘rimoq.",
+      "say": "болеть"
+     },
+     {
+      "t": "mcq",
+      "q": "«harorat, isitma» ruschada qaysi?",
+      "opts": [
+       "лифт",
+       "ужинать",
+       "дружить",
+       "температура"
+      ],
+      "a": "температура",
+      "why": "[[У меня высокая температура.]] — Isitmam baland.",
+      "sayA": "температура"
+     },
+     {
+      "t": "mcq",
+      "q": "«tumov» ruschada qaysi?",
+      "opts": [
+       "насморк",
+       "внизу",
+       "дёшево",
+       "список"
+      ],
+      "a": "насморк",
+      "why": "[[У него насморк и температура.]] — Unda tumov va isitma bor.",
+      "sayA": "насморк"
+     },
+     {
+      "t": "mcq",
+      "q": "«kasal bo‘lmoq, og‘rimoq» ruschada qaysi?",
+      "opts": [
+       "жених",
+       "болеть",
+       "объяснять",
+       "молчать"
+      ],
+      "a": "болеть",
+      "why": "[[Зимой я часто болею.]] — Qishda tez-tez kasal bo‘laman.",
+      "sayA": "болеть"
+     },
+     {
+      "t": "mcq",
+      "q": "«shamollash» ruschada qaysi?",
+      "opts": [
+       "маршрут",
+       "стакан",
+       "простуда",
+       "компьютер"
+      ],
+      "a": "простуда",
+      "why": "[[Это не грипп, а простуда.]] — Bu gripp emas, shamollash.",
+      "sayA": "простуда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[простуда]] — ma’nosi?",
+      "opts": [
+       "shamollash",
+       "tushlik",
+       "xiyobon",
+       "kirishimli"
+      ],
+      "a": "shamollash",
+      "why": "[[Это не грипп, а простуда.]] — Bu gripp emas, shamollash.",
+      "say": "простуда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[грипп]] — ma’nosi?",
+      "opts": [
+       "to‘qimoq (jun ip bilan)",
+       "sport",
+       "gripp",
+       "indinga"
+      ],
+      "a": "gripp",
+      "why": "[[Зимой часто бывает грипп.]] — Qishda gripp tez-tez uchraydi.",
+      "say": "грипп"
+     },
+     {
+      "t": "mcq",
+      "q": "[[температура]] — ma’nosi?",
+      "opts": [
+       "ish kunlari",
+       "qizil",
+       "vazmin, tinch",
+       "harorat, isitma"
+      ],
+      "a": "harorat, isitma",
+      "why": "[[У меня высокая температура.]] — Isitmam baland.",
+      "say": "температура"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "xola, amma",
+       "shamollash",
+       "kvartira, xonadon",
+       "ayoz"
+      ],
+      "a": "shamollash",
+      "why": "[[простуда]] — shamollash.",
+      "say": "простуда"
+     },
+     {
+      "t": "mcq",
+      "q": "[[насморк]] — ma’nosi?",
+      "opts": [
+       "javob bermoq",
+       "qarag‘ay",
+       "piyoz",
+       "tumov"
+      ],
+      "a": "tumov",
+      "why": "[[У него насморк и температура.]] — Unda tumov va isitma bor.",
+      "say": "насморк"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Вчера Максим гулял в парке без шапки и шарфа. Был холодный ветер.\nВечером ему было плохо. Ему было то холодно, то жарко.\nМама спросила: «Что с тобой, сынок?»\n«Мама, мне плохо. Дай мне, пожалуйста, чай».\nМама дала ему горячий чай и градусник. Температура была высокая — тридцать восемь и пять!\nУтром пришёл врач. Врача зовут Ольга Ивановна.\nОна спросила: «Сколько тебе лет?» — «Мне десять лет».\nВрач посмотрела горло и сказала: «Это не грипп, это простуда».\nДнём Максиму позвонил друг Тимур.\n«Тебе скучно? — спросил он. — Я расскажу тебе новость: завтра контрольная!»\nМаксим улыбнулся: «Знаешь, теперь мне уже не скучно. Теперь мне весело!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Maksim nega kasal bo‘ldi?",
+      "opts": [
+       "Do‘stidan gripp yuqtirdi.",
+       "Ko‘p muzqaymoq yedi.",
+       "Sovuqda shapka va sharfsiz yurdi.",
+       "Sovuq suv ichdi."
+      ],
+      "a": "Sovuqda shapka va sharfsiz yurdi.",
+      "why": "[[Вчера Максим гулял в парке без шапки и шарфа.]]",
+      "sayA": "Вчера Максим гулял в парке без шапки и шарфа."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim necha yoshda?",
+      "opts": [
+       "o‘n",
+       "o‘n ikki",
+       "o‘ttiz sakkiz",
+       "sakkiz"
+      ],
+      "a": "o‘n",
+      "why": "[[Мне десять лет]]",
+      "sayA": "Мне десять лет"
+     },
+     {
+      "t": "mcq",
+      "q": "Timur qanday yangilik aytdi?",
+      "opts": [
+       "u ham kasal",
+       "ertaga nazorat ishi",
+       "maktabda bayram",
+       "ertaga dars yo‘q"
+      ],
+      "a": "ertaga nazorat ishi",
+      "why": "[[завтра контрольная!]]",
+      "sayA": "завтра контрольная!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Kasal do‘st",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Алло, Лола! Почему ты не в школе?\nB: Мне плохо. У меня кашель и насморк.\nA: А температура есть?\nB: Да, тридцать восемь. Мне очень холодно.\nA: Мама дома? Она дала тебе чай?\nB: Да, с мёдом. Мне уже лучше.\nA: Хорошо. Я позвоню тебе вечером.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо. Я позвоню тебе вечером.",
+       "А температура есть?",
+       "Алло, Лола! Почему ты не в школе?",
+       "Да, тридцать восемь. Мне очень холодно."
+      ],
+      "a": "Алло, Лола! Почему ты не в школе?",
+      "why": "[[Алло, Лола! Почему ты не в школе?]]",
+      "say": "Алло, Лола! Почему ты не в школе?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А температура есть?",
+       "Да, с мёдом. Мне уже лучше.",
+       "Мама дома? Она дала тебе чай?",
+       "Мне плохо. У меня кашель и насморк."
+      ],
+      "a": "Мне плохо. У меня кашель и насморк.",
+      "why": "[[Мне плохо. У меня кашель и насморк.]]",
+      "say": "Мне плохо. У меня кашель и насморк."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А температура есть?",
+       "Мама дома? Она дала тебе чай?",
+       "Хорошо. Я позвоню тебе вечером.",
+       "Мне плохо. У меня кашель и насморк."
+      ],
+      "a": "А температура есть?",
+      "why": "[[А температура есть?]]",
+      "say": "А температура есть?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, с мёдом. Мне уже лучше.",
+       "Мама дома? Она дала тебе чай?",
+       "Мне плохо. У меня кашель и насморк.",
+       "Да, тридцать восемь. Мне очень холодно."
+      ],
+      "a": "Да, тридцать восемь. Мне очень холодно.",
+      "why": "[[Да, тридцать восемь. Мне очень холодно.]]",
+      "say": "Да, тридцать восемь. Мне очень холодно."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мне плохо. У меня кашель и насморк.",
+       "Мама дома? Она дала тебе чай?",
+       "Да, с мёдом. Мне уже лучше.",
+       "А температура есть?"
+      ],
+      "a": "Мама дома? Она дала тебе чай?",
+      "why": "[[Мама дома? Она дала тебе чай?]]",
+      "say": "Мама дома? Она дала тебе чай?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мама дома? Она дала тебе чай?",
+       "Мне плохо. У меня кашель и насморк.",
+       "Да, с мёдом. Мне уже лучше.",
+       "Хорошо. Я позвоню тебе вечером."
+      ],
+      "a": "Да, с мёдом. Мне уже лучше.",
+      "why": "[[Да, с мёдом. Мне уже лучше.]]",
+      "say": "Да, с мёдом. Мне уже лучше."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мне плохо. У меня кашель и насморк.",
+       "Мама дома? Она дала тебе чай?",
+       "Хорошо. Я позвоню тебе вечером.",
+       "Алло, Лола! Почему ты не в школе?"
+      ],
+      "a": "Хорошо. Я позвоню тебе вечером.",
+      "why": "[[Хорошо. Я позвоню тебе вечером.]]",
+      "say": "Хорошо. Я позвоню тебе вечером."
+     },
+     {
+      "t": "mcq",
+      "q": "Lolada nima bor?",
+      "opts": [
+       "gripp",
+       "tish og‘rig‘i",
+       "faqat isitma",
+       "yo‘tal va tumov"
+      ],
+      "a": "yo‘tal va tumov",
+      "why": "[[У меня кашель и насморк.]]",
+      "say": "Мне плохо. У меня кашель и насморк."
+     },
+     {
+      "t": "mcq",
+      "q": "Lolaning isitmasi qancha?",
+      "opts": [
+       "isitmasi yo‘q",
+       "o‘ttiz to‘qqiz",
+       "o‘ttiz sakkiz",
+       "o‘ttiz yetti"
+      ],
+      "a": "o‘ttiz sakkiz",
+      "why": "[[Да, тридцать восемь.]]",
+      "say": "Да, тридцать восемь. Мне очень холодно."
+     },
+     {
+      "t": "mcq",
+      "q": "Onasi Lolaga nima berdi?",
+      "opts": [
+       "asalli choy",
+       "sut",
+       "limonli choy",
+       "suv"
+      ],
+      "a": "asalli choy",
+      "why": "[[Да, с мёдом.]]",
+      "say": "Мама дома? Она дала тебе чай? Да, с мёдом. Мне уже лучше."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kecha yoki bugun o‘zingizni qanday his qilganingizni 4–5 gapda yozing (мне холодно, мне плохо, ему, ей…).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Вчера мне было плохо. У меня были кашель и насморк. Мне было очень холодно. Мама дала мне чай с мёдом. Вечером я позвонил другу: ему тоже было плохо.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 121,
+  "title": "Datelniy: брату, врачу, учителю",
+  "focus": "Kimga yordam berganingiz va nima berganingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Datelniy: брату, врачу, учителю",
+    "min": 12,
+    "explain": "**Otlarning datelniy kelishigi: erkak va o‘rta rod (birlik)**\n\nUndosh → **-у**: брат — [[брату]], врач — [[врачу]], друг — [[другу]]\n**-ь, -й** → **-ю**: учитель — [[учителю]], Алексей — [[Алексею]]\n**-о** → **-у**: окно — [[окну]], **-е** → **-ю**: море — [[морю]]\n**Unli tushadi:** отец — [[отцу]], ребёнок — [[ребёнку]]\n\nErkak ismlari ham shunday: Иван — [[Ивану]], Тимур — [[Тимуру]], Алишер — [[Алишеру]].\n**Diqqat:** папа, дедушка, дядя, Миша — erkak bo‘lsa ham ayol rodi kabi **-е**: [[папе]], [[дедушке]], [[дяде]].\n\n**Datelniy talab qiladigan fe’llar (kimga?):**\n[[давать]] / [[дать]] — bermoq · [[помогать]] / [[помочь]] — yordam bermoq\n[[звонить]] / [[позвонить]] — qo‘ng‘iroq qilmoq · [[советовать]] / [[посоветовать]] — maslahat bermoq\n[[говорить]] / [[сказать]] — aytmoq · [[писать]] / [[написать]] — yozmoq\n[[отвечать]] / [[ответить]] — javob bermoq · [[мешать]] — xalaqit bermoq\n\n[[Медсестра помогает врачу.]] — Hamshira shifokorga yordam beradi.\n[[Я дал брату сироп.]] — Ukamga sirop berdim.\n[[Анна позвонила отцу.]] — Anna otasiga qo‘ng‘iroq qildi.\n[[Врач советует пациенту много пить.]] — Shifokor bemorga ko‘p ichishni maslahat beradi.\n[[Скажи Тимуру правду.]] — Timurga rostini ayt.\n[[Я написал учителю письмо.]] — O‘qituvchiga xat yozdim.\n[[Не мешай ребёнку спать.]] — Bolaning uxlashiga xalaqit berma.\n\nSolishtiring: [[Я вижу врача.]] (kimni? — vinitelniy), [[Я звоню врачу.]] (kimga? — datelniy).\n⚠️ **Aldamchi:** [[скорая помощь]] — aynan «tez yordam»; [[пациент]] va [[больной]] — bemor.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Медсестра помогает ___.]]",
+      "opts": [
+       "врач",
+       "врачом",
+       "врачу",
+       "врача"
+      ],
+      "a": "врачу",
+      "why": "помогать кому? — [[Медсестра помогает врачу.]]",
+      "sayA": "Медсестра помогает врачу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я написал письмо ___.]]",
+      "opts": [
+       "учителу",
+       "учителю",
+       "учителя",
+       "учителем"
+      ],
+      "a": "учителю",
+      "why": "-ь → -ю: [[Я написал письмо учителю.]]",
+      "sayA": "Я написал письмо учителю."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Анна позвонила ___.]] (otasiga)",
+      "opts": [
+       "отцом",
+       "отецу",
+       "отцу",
+       "отца"
+      ],
+      "a": "отцу",
+      "why": "отец — unli tushadi: [[Анна позвонила отцу.]]",
+      "sayA": "Анна позвонила отцу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он дал лекарство ___.]] (bobosiga)",
+      "opts": [
+       "дедушку",
+       "дедушка",
+       "дедушкой",
+       "дедушке"
+      ],
+      "a": "дедушке",
+      "why": "-а → -е: [[Он дал лекарство дедушке.]]",
+      "sayA": "Он дал лекарство дедушке."
+     },
+     {
+      "t": "mcq",
+      "q": "«Timurga rostini ayt»:",
+      "opts": [
+       "Скажи Тимуром правду.",
+       "Скажи Тимура правду.",
+       "Скажи Тимур правду.",
+       "Скажи Тимуру правду."
+      ],
+      "a": "Скажи Тимуру правду.",
+      "why": "сказать кому? — [[Скажи Тимуру правду.]]",
+      "sayA": "Скажи Тимуру правду."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Врач советует пациенту отдыхать.]] — kim kimga maslahat beryapti?",
+      "opts": [
+       "bemor shifokorga",
+       "hamshira bemorga",
+       "shifokor hamshiraga",
+       "shifokor bemorga"
+      ],
+      "a": "shifokor bemorga",
+      "why": "[[врач]] — ega, [[пациенту]] — kimga.",
+      "say": "Врач советует пациенту отдыхать."
+     },
+     {
+      "t": "gap",
+      "q": "«Men akamga yordam beraman» (брат): Я помогаю ___.",
+      "a": "брату",
+      "why": "[[Я помогаю брату.]]",
+      "sayA": "Я помогаю брату."
+     },
+     {
+      "t": "gap",
+      "q": "«Bolaga xalaqit berma» (ребёнок): Не мешай ___.",
+      "a": "ребёнку|ребенку",
+      "why": "е tushadi: [[Не мешай ребёнку.]]",
+      "sayA": "Не мешай ребёнку."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "советовать",
+      "pos": "",
+      "uz": "maslahat bermoq",
+      "ex": "Что вы советуете пациенту? — Bemorga nima maslahat berasiz?",
+      "pic": "💬"
+     },
+     {
+      "w": "мешать",
+      "pos": "",
+      "uz": "xalaqit bermoq",
+      "ex": "Шум мешает больному. — Shovqin bemorga xalaqit beradi",
+      "pic": "🔇"
+     },
+     {
+      "w": "палата",
+      "pos": "",
+      "uz": "palata (kasalxonada)",
+      "ex": "Дедушка лежит в палате. — Bobom palatada yotibdi",
+      "pic": "🏥"
+     },
+     {
+      "w": "пациент",
+      "pos": "",
+      "uz": "bemor, patsiyent",
+      "ex": "Пациент ждёт в коридоре. — Bemor yo‘lakda kutyapti",
+      "pic": "🧑‍🦽"
+     },
+     {
+      "w": "медсестра",
+      "pos": "",
+      "uz": "hamshira",
+      "ex": "Медсестра принесла градусник. — Hamshira termometr olib keldi",
+      "pic": "👩‍⚕️"
+     },
+     {
+      "w": "лечить",
+      "pos": "",
+      "uz": "davolamoq",
+      "ex": "Врач лечит ребёнка. — Shifokor bolani davolaydi",
+      "pic": "🩺"
+     },
+     {
+      "w": "халат",
+      "pos": "",
+      "uz": "xalat",
+      "ex": "Врач надел белый халат. — Shifokor oq xalat kiydi",
+      "pic": "🥼"
+     },
+     {
+      "w": "скорая помощь",
+      "pos": "",
+      "uz": "tez yordam",
+      "ex": "Скорая помощь уже едет. — Tez yordam yo‘lda",
+      "pic": "🚑"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[медсестра]] — ma’nosi?",
+      "opts": [
+       "hamshira",
+       "tutmoq (baliq va h.k.)",
+       "salom (do‘stona)",
+       "yo‘q"
+      ],
+      "a": "hamshira",
+      "why": "[[Медсестра принесла градусник.]] — Hamshira termometr olib keldi.",
+      "say": "медсестра"
+     },
+     {
+      "t": "mcq",
+      "q": "«xalat» ruschada qaysi?",
+      "opts": [
+       "лес",
+       "халат",
+       "думать",
+       "одноклассник"
+      ],
+      "a": "халат",
+      "why": "[[Врач надел белый халат.]] — Shifokor oq xalat kiydi.",
+      "sayA": "халат"
+     },
+     {
+      "t": "mcq",
+      "q": "«bemor, patsiyent» ruschada qaysi?",
+      "opts": [
+       "пациент",
+       "перерыв",
+       "брюки",
+       "четыре"
+      ],
+      "a": "пациент",
+      "why": "[[Пациент ждёт в коридоре.]] — Bemor yo‘lakda kutyapti.",
+      "sayA": "пациент"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "cho‘tka",
+       "xalaqit bermoq",
+       "yo‘l",
+       "eslab turmoq, yodda saqlamoq"
+      ],
+      "a": "xalaqit bermoq",
+      "why": "[[мешать]] — xalaqit bermoq.",
+      "say": "мешать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[советовать]] — ma’nosi?",
+      "opts": [
+       "eslatmoq",
+       "yangi, toza (yegulik, havo)",
+       "mo‘yqalam",
+       "maslahat bermoq"
+      ],
+      "a": "maslahat bermoq",
+      "why": "[[Что вы советуете пациенту?]] — Bemorga nima maslahat berasiz?.",
+      "say": "советовать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ekskursiya",
+       "menyu",
+       "sabzavotlar",
+       "palata (kasalxonada)"
+      ],
+      "a": "palata (kasalxonada)",
+      "why": "[[палата]] — palata (kasalxonada).",
+      "say": "палата"
+     },
+     {
+      "t": "mcq",
+      "q": "«palata (kasalxonada)» ruschada qaysi?",
+      "opts": [
+       "иногда",
+       "одежда",
+       "палата",
+       "перерыв"
+      ],
+      "a": "палата",
+      "why": "[[Дедушка лежит в палате.]] — Bobom palatada yotibdi.",
+      "sayA": "палата"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bemor, patsiyent",
+       "iltimos; arzimaydi",
+       "eskalator",
+       "erta, vaqtli"
+      ],
+      "a": "bemor, patsiyent",
+      "why": "[[пациент]] — bemor, patsiyent.",
+      "say": "пациент"
+     },
+     {
+      "t": "mcq",
+      "q": "[[палата]] — ma’nosi?",
+      "opts": [
+       "to‘rt yuz",
+       "eskalator",
+       "palata (kasalxonada)",
+       "qovurmoq"
+      ],
+      "a": "palata (kasalxonada)",
+      "why": "[[Дедушка лежит в палате.]] — Bobom palatada yotibdi.",
+      "say": "палата"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hamshira",
+       "piyoda",
+       "vaqt",
+       "singil (erkalab)"
+      ],
+      "a": "hamshira",
+      "why": "[[медсестра]] — hamshira.",
+      "say": "медсестра"
+     },
+     {
+      "t": "mcq",
+      "q": "«hamshira» ruschada qaysi?",
+      "opts": [
+       "раньше",
+       "медсестра",
+       "груша",
+       "имя"
+      ],
+      "a": "медсестра",
+      "why": "[[Медсестра принесла градусник.]] — Hamshira termometr olib keldi.",
+      "sayA": "медсестра"
+     },
+     {
+      "t": "mcq",
+      "q": "[[скорая помощь]] — ma’nosi?",
+      "opts": [
+       "to‘rt",
+       "hazillashmoq",
+       "tez yordam",
+       "qilmoq"
+      ],
+      "a": "tez yordam",
+      "why": "[[Скорая помощь уже едет.]] — Tez yordam yo‘lda.",
+      "say": "скорая помощь"
+     },
+     {
+      "t": "mcq",
+      "q": "«maslahat bermoq» ruschada qaysi?",
+      "opts": [
+       "вдруг",
+       "вечер",
+       "советовать",
+       "спасибо"
+      ],
+      "a": "советовать",
+      "why": "[[Что вы советуете пациенту?]] — Bemorga nima maslahat berasiz?.",
+      "sayA": "советовать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лечить]] — ma’nosi?",
+      "opts": [
+       "tush payti",
+       "ichmoq",
+       "telefon",
+       "davolamoq"
+      ],
+      "a": "davolamoq",
+      "why": "[[Врач лечит ребёнка.]] — Shifokor bolani davolaydi.",
+      "say": "лечить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мешать]] — ma’nosi?",
+      "opts": [
+       "xushchaqchaq",
+       "xalaqit bermoq",
+       "tom",
+       "jiddiy"
+      ],
+      "a": "xalaqit bermoq",
+      "why": "[[Шум мешает больному.]] — Shovqin bemorga xalaqit beradi.",
+      "say": "мешать"
+     },
+     {
+      "t": "mcq",
+      "q": "«xalaqit bermoq» ruschada qaysi?",
+      "opts": [
+       "мешать",
+       "соседка",
+       "варить",
+       "лиса"
+      ],
+      "a": "мешать",
+      "why": "[[Шум мешает больному.]] — Shovqin bemorga xalaqit beradi.",
+      "sayA": "мешать"
+     },
+     {
+      "t": "mcq",
+      "q": "«tez yordam» ruschada qaysi?",
+      "opts": [
+       "клоун",
+       "помнить",
+       "скорая помощь",
+       "одноклассник"
+      ],
+      "a": "скорая помощь",
+      "why": "[[Скорая помощь уже едет.]] — Tez yordam yo‘lda.",
+      "sayA": "скорая помощь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[халат]] — ma’nosi?",
+      "opts": [
+       "aka, uka",
+       "stul",
+       "xalat",
+       "chegirma"
+      ],
+      "a": "xalat",
+      "why": "[[Врач надел белый халат.]] — Shifokor oq xalat kiydi.",
+      "say": "халат"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пациент]] — ma’nosi?",
+      "opts": [
+       "xushmuomalalik bilan",
+       "bemor, patsiyent",
+       "qishloq",
+       "suhbat, gap"
+      ],
+      "a": "bemor, patsiyent",
+      "why": "[[Пациент ждёт в коридоре.]] — Bemor yo‘lakda kutyapti.",
+      "say": "пациент"
+     },
+     {
+      "t": "mcq",
+      "q": "«davolamoq» ruschada qaysi?",
+      "opts": [
+       "лечить",
+       "клоун",
+       "мешать",
+       "вставать"
+      ],
+      "a": "лечить",
+      "why": "[[Врач лечит ребёнка.]] — Shifokor bolani davolaydi.",
+      "sayA": "лечить"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Вечером дедушке было плохо. Бабушка сразу позвонила в скорую помощь.\nСкорая приехала через десять минут.\nМолодой врач помог дедушке и сказал: «Мы поедем в больницу».\nУтром вся семья была там. Дедушка лежал у окна и улыбался.\nПапа дал дедушке газету, а мама — суп и фрукты.\nЯ подарил дедушке свою маленькую шахматную доску.\n«Врач советует мне отдыхать, — сказал дедушка. — Но соседу по палате скучно!»\nЕго сосед, Иван Петрович, тоже любит шахматы.\nМедсестра сказала мне: «Не мешай пациенту, ему нужно спать».\nА дедушка ответил ей: «Он мне не мешает. Он меня лечит!»\nЧерез неделю дедушка был уже дома. Иван Петрович часто звонит другу.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Tez yordam qachon keldi?",
+      "opts": [
+       "besh daqiqadan keyin",
+       "bir soatdan keyin",
+       "ertalab",
+       "o‘n daqiqadan keyin"
+      ],
+      "a": "o‘n daqiqadan keyin",
+      "why": "[[Скорая приехала через десять минут.]]",
+      "sayA": "Скорая приехала через десять минут."
+     },
+     {
+      "t": "mcq",
+      "q": "Dadam bobomga nima berdi?",
+      "opts": [
+       "shaxmat",
+       "sho‘rva",
+       "gazeta",
+       "meva"
+      ],
+      "a": "gazeta",
+      "why": "[[Папа дал дедушке газету, а мама — суп и фрукты.]]",
+      "sayA": "Папа дал дедушке газету, а мама — суп и фрукты."
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan Petrovich kim?",
+      "opts": [
+       "palatadosh qo‘shni",
+       "shifokor",
+       "amaki",
+       "hamshira"
+      ],
+      "a": "palatadosh qo‘shni",
+      "why": "[[Его сосед, Иван Петрович, тоже любит шахматы.]]",
+      "sayA": "Его сосед, Иван Петрович, тоже любит шахматы."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Kasalxonada",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Мой брат лежит у вас. Вот сок и фрукты.\nB: Здравствуйте! Как его зовут?\nA: Алишер. Я хочу дать ему телефон и книгу.\nB: Хорошо, я скажу врачу.\nA: Как он? Ему лучше?\nB: Да, врач помог Алишеру. Температуры уже нет.\nA: Спасибо! Я позвоню отцу и всё ему расскажу.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Как его зовут?",
+       "Алишер. Я хочу дать ему телефон и книгу.",
+       "Хорошо, я скажу врачу.",
+       "Здравствуйте! Мой брат лежит у вас. Вот сок и фрукты."
+      ],
+      "a": "Здравствуйте! Мой брат лежит у вас. Вот сок и фрукты.",
+      "why": "[[Здравствуйте! Мой брат лежит у вас. Вот сок и фрукты.]]",
+      "say": "Здравствуйте! Мой брат лежит у вас. Вот сок и фрукты."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Как его зовут?",
+       "Здравствуйте! Мой брат лежит у вас. Вот сок и фрукты.",
+       "Хорошо, я скажу врачу.",
+       "Да, врач помог Алишеру. Температуры уже нет."
+      ],
+      "a": "Здравствуйте! Как его зовут?",
+      "why": "[[Здравствуйте! Как его зовут?]]",
+      "say": "Здравствуйте! Как его зовут?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Как его зовут?",
+       "Как он? Ему лучше?",
+       "Алишер. Я хочу дать ему телефон и книгу.",
+       "Хорошо, я скажу врачу."
+      ],
+      "a": "Алишер. Я хочу дать ему телефон и книгу.",
+      "why": "[[Алишер. Я хочу дать ему телефон и книгу.]]",
+      "say": "Алишер. Я хочу дать ему телефон и книгу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Мой брат лежит у вас. Вот сок и фрукты.",
+       "Да, врач помог Алишеру. Температуры уже нет.",
+       "Спасибо! Я позвоню отцу и всё ему расскажу.",
+       "Хорошо, я скажу врачу."
+      ],
+      "a": "Хорошо, я скажу врачу.",
+      "why": "[[Хорошо, я скажу врачу.]]",
+      "say": "Хорошо, я скажу врачу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Как его зовут?",
+       "Как он? Ему лучше?",
+       "Алишер. Я хочу дать ему телефон и книгу.",
+       "Хорошо, я скажу врачу."
+      ],
+      "a": "Как он? Ему лучше?",
+      "why": "[[Как он? Ему лучше?]]",
+      "say": "Как он? Ему лучше?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Алишер. Я хочу дать ему телефон и книгу.",
+       "Здравствуйте! Как его зовут?",
+       "Да, врач помог Алишеру. Температуры уже нет.",
+       "Хорошо, я скажу врачу."
+      ],
+      "a": "Да, врач помог Алишеру. Температуры уже нет.",
+      "why": "[[Да, врач помог Алишеру. Температуры уже нет.]]",
+      "say": "Да, врач помог Алишеру. Температуры уже нет."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Как его зовут?",
+       "Да, врач помог Алишеру. Температуры уже нет.",
+       "Спасибо! Я позвоню отцу и всё ему расскажу.",
+       "Хорошо, я скажу врачу."
+      ],
+      "a": "Спасибо! Я позвоню отцу и всё ему расскажу.",
+      "why": "[[Спасибо! Я позвоню отцу и всё ему расскажу.]]",
+      "say": "Спасибо! Я позвоню отцу и всё ему расскажу."
+     },
+     {
+      "t": "mcq",
+      "q": "U ukasiga (akasiga) nima bermoqchi?",
+      "opts": [
+       "pul",
+       "shaxmat",
+       "telefon va kitob",
+       "gazeta va suv"
+      ],
+      "a": "telefon va kitob",
+      "why": "[[Я хочу дать ему телефон и книгу.]]",
+      "say": "Алишер. Я хочу дать ему телефон и книгу."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisherning ahvoli qanday?",
+      "opts": [
+       "yomon, isitmasi baland",
+       "yaxshi, isitmasi yo‘q",
+       "o‘zgarmadi",
+       "uyiga ketdi"
+      ],
+      "a": "yaxshi, isitmasi yo‘q",
+      "why": "[[Температуры уже нет.]]",
+      "say": "Как он? Ему лучше? Да, врач помог Алишеру. Температуры уже нет."
+     },
+     {
+      "t": "mcq",
+      "q": "U kimga qo‘ng‘iroq qiladi?",
+      "opts": [
+       "shifokorga",
+       "otasiga",
+       "onasiga",
+       "Alisherga"
+      ],
+      "a": "otasiga",
+      "why": "[[Я позвоню отцу и всё ему расскажу.]]",
+      "say": "Спасибо! Я позвоню отцу и всё ему расскажу."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kimga nima berdingiz, kimga yordam berdingiz yoki qo‘ng‘iroq qildingiz? 4–5 gap yozing (-у / -ю).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Вчера мой друг болел. Я позвонил другу и его отцу. Потом я купил сок и дал его Тимуру. Я помог другу сделать уроки. Вечером я написал учителю письмо.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 122,
+  "title": "Datelniy: маме, сестре, Марии",
+  "focus": "Ayol rodidagi otlarni datelniyda ishlatasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Datelniy: маме, сестре, Марии",
+    "min": 12,
+    "explain": "**Ayol rodi, datelniy (birlik):**\n\n**-а, -я** → **-е**: мама — [[маме]], сестра — [[сестре]], тётя — [[тёте]], Анна — [[Анне]]\n**-ия** → **-ии**: Мария — [[Марии]], [[операция]] — [[операции]]\n**-ь** → **-и**: дочь — [[дочери]], мать — [[матери]], кровать — [[кровати]], боль — [[боли]]\n\n**Diqqat:** bu qo‘shimchalar **predlojniy** bilan bir xil: [[о маме]] va [[маме]]. Farqi — savol va predlog: о ком? / кому?\n\nSifat va egalik (ayol rodi) → **-ей / -ой**: [[моей сестре]], [[старой бабушке]]\nErkak rodi → **-ему / -ому**: [[моему брату]], [[старому другу]]\n\n[[Врач дал маме рецепт.]] — Shifokor onamga retsept berdi.\n[[Купи бабушке витамины.]] — Buvimga vitamin sotib ol.\n[[Мы позвонили тёте Лоле.]] — Lola xolaga qo‘ng‘iroq qildik.\n[[Сколько лет твоей дочери?]] — Qizing necha yoshda?\n[[Моей сестре пятнадцать лет.]] — Singlim o‘n besh yoshda.\n[[Нодире было плохо.]] — Nodiraning ahvoli yomon edi.\n[[Дай Наташе сироп.]] — Natashaga sirop ber.\n[[Медсестра сделала Марии укол.]] — Hamshira Mariyaga ukol qildi.\n\nOt bilan holat ham shunday: [[Маме холодно.]] — Onam sovqotyapti.\n\n⚠️ **Aldamchi:** [[рецепт]] — shifokor retsepti ham, taom retsepti ham. [[Таблетка]] — tabletka, lekin [[таблица]] — jadval.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Купи ___ витамины.]] (buvimga)",
+      "opts": [
+       "бабушка",
+       "бабушке",
+       "бабушку",
+       "бабушкой"
+      ],
+      "a": "бабушке",
+      "why": "кому? -а → -е: [[Купи бабушке витамины.]]",
+      "sayA": "Купи бабушке витамины."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Медсестра сделала ___ укол.]]",
+      "opts": [
+       "Мария",
+       "Марию",
+       "Марие",
+       "Марии"
+      ],
+      "a": "Марии",
+      "why": "-ия → -ии: [[Медсестра сделала Марии укол.]]",
+      "sayA": "Медсестра сделала Марии укол."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Сколько лет твоей ___?]]",
+      "opts": [
+       "дочерь",
+       "дочерью",
+       "дочь",
+       "дочери"
+      ],
+      "a": "дочери",
+      "why": "дочь → дочери: [[Сколько лет твоей дочери?]]",
+      "sayA": "Сколько лет твоей дочери?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Моей ___ пятнадцать лет.]]",
+      "opts": [
+       "сестре",
+       "сестрой",
+       "сестру",
+       "сестра"
+      ],
+      "a": "сестре",
+      "why": "Yosh — datelniy: [[Моей сестре пятнадцать лет.]]",
+      "sayA": "Моей сестре пятнадцать лет."
+     },
+     {
+      "t": "mcq",
+      "q": "«Nodiraning ahvoli yomon edi»:",
+      "opts": [
+       "Нодире было плохо.",
+       "Нодире был плохо.",
+       "Нодиру было плохо.",
+       "Нодира была плохо."
+      ],
+      "a": "Нодире было плохо.",
+      "why": "Holat — datelniy + было: [[Нодире было плохо.]]",
+      "sayA": "Нодире было плохо."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Врач дал маме рецепт.]] — ma’nosi?",
+      "opts": [
+       "Onam shifokorga retsept berdi.",
+       "Shifokor onamdan retsept oldi.",
+       "Shifokor onamga retsept berdi.",
+       "Shifokor onamni davoladi."
+      ],
+      "a": "Shifokor onamga retsept berdi.",
+      "why": "[[маме]] — onamga.",
+      "say": "Врач дал маме рецепт."
+     },
+     {
+      "t": "gap",
+      "q": "«Annaga qo‘ng‘iroq qil»: Позвони ___.",
+      "a": "Анне",
+      "why": "[[Позвони Анне.]]",
+      "sayA": "Позвони Анне."
+     },
+     {
+      "t": "gap",
+      "q": "«Onam sovqotyapti»: ___ холодно.",
+      "a": "Маме",
+      "why": "[[Маме холодно.]]",
+      "sayA": "Маме холодно."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "таблетка",
+      "pos": "",
+      "uz": "tabletka",
+      "ex": "Выпей одну таблетку утром. — Ertalab bitta tabletka ich",
+      "pic": "💊"
+     },
+     {
+      "w": "сироп",
+      "pos": "",
+      "uz": "sirop",
+      "ex": "Этот сироп сладкий. — Bu sirop shirin",
+      "pic": "🍯"
+     },
+     {
+      "w": "мазь",
+      "pos": "",
+      "uz": "malham, maz",
+      "ex": "Купи бабушке эту мазь. — Buvimga bu malhamni sotib ol",
+      "pic": "🧴"
+     },
+     {
+      "w": "капли",
+      "pos": "",
+      "uz": "tomchi dori",
+      "ex": "Купи сестре капли от насморка. — Singlimga tumov uchun tomchi dori sotib ol",
+      "pic": "💧"
+     },
+     {
+      "w": "витамин",
+      "pos": "",
+      "uz": "vitamin",
+      "ex": "В лимоне есть витамин. — Limonda vitamin bor",
+      "pic": "🍋"
+     },
+     {
+      "w": "укол",
+      "pos": "",
+      "uz": "ukol",
+      "ex": "Медсестра сделала мне укол. — Hamshira menga ukol qildi",
+      "pic": "💉"
+     },
+     {
+      "w": "бинт",
+      "pos": "",
+      "uz": "bint",
+      "ex": "Дай медсестре чистый бинт. — Hamshiraga toza bint ber",
+      "pic": "🩹"
+     },
+     {
+      "w": "вата",
+      "pos": "",
+      "uz": "paxta (tibbiy)",
+      "ex": "В аптечке есть бинт и вата. — Aptechkada bint va paxta bor",
+      "pic": "☁️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "konsert",
+       "mushuk (erkak)",
+       "hisob (chek)",
+       "vitamin"
+      ],
+      "a": "vitamin",
+      "why": "[[витамин]] — vitamin.",
+      "say": "витамин"
+     },
+     {
+      "t": "mcq",
+      "q": "[[бинт]] — ma’nosi?",
+      "opts": [
+       "bint",
+       "o‘ng tomonda",
+       "bu yerga",
+       "antenna"
+      ],
+      "a": "bint",
+      "why": "[[Дай медсестре чистый бинт.]] — Hamshiraga toza bint ber.",
+      "say": "бинт"
+     },
+     {
+      "t": "mcq",
+      "q": "«ukol» ruschada qaysi?",
+      "opts": [
+       "сын",
+       "плакать",
+       "укол",
+       "ровесник"
+      ],
+      "a": "укол",
+      "why": "[[Медсестра сделала мне укол.]] — Hamshira menga ukol qildi.",
+      "sayA": "укол"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сироп]] — ma’nosi?",
+      "opts": [
+       "sirop",
+       "piyoda",
+       "raqam belgisi",
+       "shovqin"
+      ],
+      "a": "sirop",
+      "why": "[[Этот сироп сладкий.]] — Bu sirop shirin.",
+      "say": "сироп"
+     },
+     {
+      "t": "mcq",
+      "q": "«vitamin» ruschada qaysi?",
+      "opts": [
+       "соперник",
+       "мыло",
+       "наконец",
+       "витамин"
+      ],
+      "a": "витамин",
+      "why": "[[В лимоне есть витамин.]] — Limonda vitamin bor.",
+      "sayA": "витамин"
+     },
+     {
+      "t": "mcq",
+      "q": "[[витамин]] — ma’nosi?",
+      "opts": [
+       "retsept",
+       "sirk",
+       "vitamin",
+       "shkaf, javon"
+      ],
+      "a": "vitamin",
+      "why": "[[В лимоне есть витамин.]] — Limonda vitamin bor.",
+      "say": "витамин"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мазь]] — ma’nosi?",
+      "opts": [
+       "umid",
+       "malham, maz",
+       "uzun",
+       "muzlatkich"
+      ],
+      "a": "malham, maz",
+      "why": "[[Купи бабушке эту мазь.]] — Buvimga bu malhamni sotib ol.",
+      "say": "мазь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[вата]] — ma’nosi?",
+      "opts": [
+       "hamyon",
+       "kechqurun (vaqt qismi)",
+       "planetariy",
+       "paxta (tibbiy)"
+      ],
+      "a": "paxta (tibbiy)",
+      "why": "[[В аптечке есть бинт и вата.]] — Aptechkada bint va paxta bor.",
+      "say": "вата"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "quruvchi",
+       "lift",
+       "tomchi dori",
+       "xona"
+      ],
+      "a": "tomchi dori",
+      "why": "[[капли]] — tomchi dori.",
+      "say": "капли"
+     },
+     {
+      "t": "mcq",
+      "q": "[[капли]] — ma’nosi?",
+      "opts": [
+       "dengiz",
+       "tomchi dori",
+       "juma",
+       "bayroq"
+      ],
+      "a": "tomchi dori",
+      "why": "[[Купи сестре капли от насморка.]] — Singlimga tumov uchun tomchi dori sotib ol.",
+      "say": "капли"
+     },
+     {
+      "t": "mcq",
+      "q": "«sirop» ruschada qaysi?",
+      "opts": [
+       "холодильник",
+       "сироп",
+       "башня",
+       "парикмахер"
+      ],
+      "a": "сироп",
+      "why": "[[Этот сироп сладкий.]] — Bu sirop shirin.",
+      "sayA": "сироп"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "enaga",
+       "shapka, qalpoq",
+       "roman",
+       "sirop"
+      ],
+      "a": "sirop",
+      "why": "[[сироп]] — sirop.",
+      "say": "сироп"
+     },
+     {
+      "t": "mcq",
+      "q": "«malham, maz» ruschada qaysi?",
+      "opts": [
+       "ворона",
+       "парковка",
+       "мазь",
+       "пока"
+      ],
+      "a": "мазь",
+      "why": "[[Купи бабушке эту мазь.]] — Buvimga bu malhamni sotib ol.",
+      "sayA": "мазь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[таблетка]] — ma’nosi?",
+      "opts": [
+       "tabletka",
+       "garaj",
+       "payshanba",
+       "yaqin"
+      ],
+      "a": "tabletka",
+      "why": "[[Выпей одну таблетку утром.]] — Ertalab bitta tabletka ich.",
+      "say": "таблетка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "quvnoq, xursand",
+       "malham, maz",
+       "tanlamoq",
+       "poytaxt"
+      ],
+      "a": "malham, maz",
+      "why": "[[мазь]] — malham, maz.",
+      "say": "мазь"
+     },
+     {
+      "t": "mcq",
+      "q": "«paxta (tibbiy)» ruschada qaysi?",
+      "opts": [
+       "карандаш",
+       "столб",
+       "вата",
+       "бинт"
+      ],
+      "a": "вата",
+      "why": "[[В аптечке есть бинт и вата.]] — Aptechkada bint va paxta bor.",
+      "sayA": "вата"
+     },
+     {
+      "t": "mcq",
+      "q": "[[укол]] — ma’nosi?",
+      "opts": [
+       "do‘stlar",
+       "ukol",
+       "telefon qilmoq",
+       "hech qachon"
+      ],
+      "a": "ukol",
+      "why": "[[Медсестра сделала мне укол.]] — Hamshira menga ukol qildi.",
+      "say": "укол"
+     },
+     {
+      "t": "mcq",
+      "q": "«tomchi dori» ruschada qaysi?",
+      "opts": [
+       "игрушка",
+       "сын",
+       "часы",
+       "капли"
+      ],
+      "a": "капли",
+      "why": "[[Купи сестре капли от насморка.]] — Singlimga tumov uchun tomchi dori sotib ol.",
+      "sayA": "капли"
+     },
+     {
+      "t": "mcq",
+      "q": "«bint» ruschada qaysi?",
+      "opts": [
+       "бинт",
+       "тур",
+       "гараж",
+       "свитер"
+      ],
+      "a": "бинт",
+      "why": "[[Дай медсестре чистый бинт.]] — Hamshiraga toza bint ber.",
+      "sayA": "бинт"
+     },
+     {
+      "t": "mcq",
+      "q": "«tabletka» ruschada qaysi?",
+      "opts": [
+       "таблетка",
+       "назад",
+       "куда",
+       "крыша"
+      ],
+      "a": "таблетка",
+      "why": "[[Выпей одну таблетку утром.]] — Ertalab bitta tabletka ich.",
+      "sayA": "таблетка"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сегодня утром Мадина пошла в аптеку. У неё был длинный список.\nБабушке нужна мазь, маме — витамины, а маленькой сестре — сироп от кашля.\nВ аптеке работает тётя Нодира. Она знает всю их семью.\n«Здравствуй, Мадина! Как здоровье бабушки?» — спросила она.\n«Спасибо, бабушке уже лучше. Вот рецепт, врач дал его маме».\nТётя Нодира дала Мадине мазь, таблетки и сироп.\n«Скажи маме: сестре — одна ложка утром и одна ложка вечером».\nПотом она открыла маленькую коробку: «А это тебе — витамин со вкусом апельсина!»\nДома сестра не хотела пить сироп: «Он горький!»\nМадина дала сестре свой витамин и сказала: «Сначала сироп, потом подарок».\nСестра выпила сироп и засмеялась: «Он же сладкий! Дай ещё!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Buviga nima kerak?",
+      "opts": [
+       "ukol",
+       "malham",
+       "vitamin",
+       "sirop"
+      ],
+      "a": "malham",
+      "why": "[[Бабушке нужна мазь]]",
+      "sayA": "Бабушке нужна мазь"
+     },
+     {
+      "t": "mcq",
+      "q": "Nodira xola qayerda ishlaydi?",
+      "opts": [
+       "maktabda",
+       "dorixonada",
+       "do‘konda",
+       "kasalxonada"
+      ],
+      "a": "dorixonada",
+      "why": "[[В аптеке работает тётя Нодира.]]",
+      "sayA": "В аптеке работает тётя Нодира."
+     },
+     {
+      "t": "mcq",
+      "q": "Madina singlisiga nima berdi?",
+      "opts": [
+       "apelsin",
+       "o‘z vitaminini",
+       "tabletka",
+       "konfet"
+      ],
+      "a": "o‘z vitaminini",
+      "why": "[[Мадина дала сестре свой витамин]]",
+      "sayA": "Мадина дала сестре свой витамин"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Dorixonada",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Дайте, пожалуйста, сироп от кашля.\nB: Кому? Взрослому или ребёнку?\nA: Моей дочери. Ей шесть лет.\nB: Вот хороший сироп. Давайте дочери одну ложку утром и вечером.\nA: Спасибо. И ещё мазь — моей маме.\nB: У вас есть рецепт?\nA: Да, вот он. Врач написал его вчера.\nB: С вас пятьдесят тысяч сумов.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "С вас пятьдесят тысяч сумов.",
+       "Здравствуйте! Дайте, пожалуйста, сироп от кашля.",
+       "У вас есть рецепт?",
+       "Вот хороший сироп. Давайте дочери одну ложку утром и вечером."
+      ],
+      "a": "Здравствуйте! Дайте, пожалуйста, сироп от кашля.",
+      "why": "[[Здравствуйте! Дайте, пожалуйста, сироп от кашля.]]",
+      "say": "Здравствуйте! Дайте, пожалуйста, сироп от кашля."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Кому? Взрослому или ребёнку?",
+       "Спасибо. И ещё мазь — моей маме.",
+       "Моей дочери. Ей шесть лет.",
+       "Здравствуйте! Дайте, пожалуйста, сироп от кашля."
+      ],
+      "a": "Кому? Взрослому или ребёнку?",
+      "why": "[[Кому? Взрослому или ребёнку?]]",
+      "say": "Кому? Взрослому или ребёнку?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "У вас есть рецепт?",
+       "Здравствуйте! Дайте, пожалуйста, сироп от кашля.",
+       "Спасибо. И ещё мазь — моей маме.",
+       "Моей дочери. Ей шесть лет."
+      ],
+      "a": "Моей дочери. Ей шесть лет.",
+      "why": "[[Моей дочери. Ей шесть лет.]]",
+      "say": "Моей дочери. Ей шесть лет."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот хороший сироп. Давайте дочери одну ложку утром и вечером.",
+       "Кому? Взрослому или ребёнку?",
+       "У вас есть рецепт?",
+       "Да, вот он. Врач написал его вчера."
+      ],
+      "a": "Вот хороший сироп. Давайте дочери одну ложку утром и вечером.",
+      "why": "[[Вот хороший сироп. Давайте дочери одну ложку утром и вечером.]]",
+      "say": "Вот хороший сироп. Давайте дочери одну ложку утром и вечером."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Моей дочери. Ей шесть лет.",
+       "Здравствуйте! Дайте, пожалуйста, сироп от кашля.",
+       "Спасибо. И ещё мазь — моей маме.",
+       "С вас пятьдесят тысяч сумов."
+      ],
+      "a": "Спасибо. И ещё мазь — моей маме.",
+      "why": "[[Спасибо. И ещё мазь — моей маме.]]",
+      "say": "Спасибо. И ещё мазь — моей маме."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот хороший сироп. Давайте дочери одну ложку утром и вечером.",
+       "Спасибо. И ещё мазь — моей маме.",
+       "С вас пятьдесят тысяч сумов.",
+       "У вас есть рецепт?"
+      ],
+      "a": "У вас есть рецепт?",
+      "why": "[[У вас есть рецепт?]]",
+      "say": "У вас есть рецепт?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, вот он. Врач написал его вчера.",
+       "С вас пятьдесят тысяч сумов.",
+       "Кому? Взрослому или ребёнку?",
+       "Здравствуйте! Дайте, пожалуйста, сироп от кашля."
+      ],
+      "a": "Да, вот он. Врач написал его вчера.",
+      "why": "[[Да, вот он. Врач написал его вчера.]]",
+      "say": "Да, вот он. Врач написал его вчера."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Моей дочери. Ей шесть лет.",
+       "У вас есть рецепт?",
+       "С вас пятьдесят тысяч сумов.",
+       "Спасибо. И ещё мазь — моей маме."
+      ],
+      "a": "С вас пятьдесят тысяч сумов.",
+      "why": "[[С вас пятьдесят тысяч сумов.]]",
+      "say": "С вас пятьдесят тысяч сумов."
+     },
+     {
+      "t": "mcq",
+      "q": "Sirop kimga kerak?",
+      "opts": [
+       "o‘g‘liga",
+       "onasiga",
+       "qiziga",
+       "o‘ziga"
+      ],
+      "a": "qiziga",
+      "why": "[[Моей дочери. Ей шесть лет.]]",
+      "say": "Кому? Взрослому или ребёнку? Моей дочери. Ей шесть лет."
+     },
+     {
+      "t": "mcq",
+      "q": "Siropni qachon ichish kerak?",
+      "opts": [
+       "kuniga uch marta",
+       "ertalab va kechqurun",
+       "faqat kechqurun",
+       "tushlikdan keyin"
+      ],
+      "a": "ertalab va kechqurun",
+      "why": "[[Давайте дочери одну ложку утром и вечером.]]",
+      "say": "Вот хороший сироп. Давайте дочери одну ложку утром и вечером."
+     },
+     {
+      "t": "mcq",
+      "q": "U onasiga nima oladi?",
+      "opts": [
+       "vitamin",
+       "sirop",
+       "bint",
+       "malham"
+      ],
+      "a": "malham",
+      "why": "[[И ещё мазь — моей маме.]]",
+      "say": "Спасибо. И ещё мазь — моей маме."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Dorixonadan oilangiz a’zolariga nima oldingiz? 4–5 gap yozing (маме, бабушке, сестре…).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Вчера я был в аптеке. Маме я купил витамины, а бабушке — мазь. Сестре шесть лет, у неё кашель. Я купил ей сладкий сироп. Врач написал маме рецепт.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 123,
+  "title": "У меня болит голова",
+  "focus": "Shifokorga qayeringiz og‘riyotganini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: У меня болит голова",
+    "min": 12,
+    "explain": "«Boshim og‘riyapti» ruscha: **у + roditelniy + болит + a’zo (bosh kelishikda).**\n\n[[У меня болит голова.]] — Boshim og‘riyapti.\n[[У тебя болит горло?]] — Tomog‘ing og‘riyaptimi?\n[[У него болит спина.]] — Uning beli (orqasi) og‘riyapti.\n[[У неё болят зубы.]] — Uning tishlari og‘riyapti.\n\n**Bitta a’zo — болит, ko‘p — болят:** [[болит нога]], lekin [[болят ноги]]; [[болит ухо]], lekin [[болят уши]].\n**O‘tgan zamon** (a’zoning rodi bo‘yicha): [[болел живот]], [[болела голова]], [[болело горло]], [[болели зубы]].\n**Inkor:** [[У меня не болит голова.]] — Boshim og‘rimayapti.\n\n**Ot bilan — roditelniy:** [[У брата болит рука.]] [[У мамы болит спина.]] [[У Анны болит зуб.]]\n(erkak rodi: **-а / -я**, ayol rodi: **-ы / -и**)\n\n**Savol:** [[Что у вас болит?]] — Qayeringiz og‘riyapti?\n\n**Egalik aytilmaydi:** «моя голова болит» emas, [[у меня болит голова]].\n\nBitta fe’l, ikki xil tuslanish:\nog‘rimoq: [[болит]], [[болят]] (faqat a’zo haqida)\nkasal bo‘lmoq: [[я болею]], [[он болеет]] (odam haqida): [[Брат болеет.]] — Akam kasal.\n\n**Ko‘plik alohida:** ухо — [[уши]], глаз — [[глаза]], зуб — [[зубы]].\n⚠️ **Aldamchi:** [[живот]] — qorin (tirik jon emas); [[рука]] — qo‘l, [[ручка]] esa — ruchka yoki tutqich.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[У меня ___ голова.]]",
+      "opts": [
+       "болею",
+       "болят",
+       "болит",
+       "болеет"
+      ],
+      "a": "болит",
+      "why": "Bitta a’zo — болит: [[У меня болит голова.]]",
+      "sayA": "У меня болит голова."
+     },
+     {
+      "t": "mcq",
+      "q": "[[У неё ___ зубы.]]",
+      "opts": [
+       "болят",
+       "болею",
+       "болеют",
+       "болит"
+      ],
+      "a": "болят",
+      "why": "Ko‘plik — болят: [[У неё болят зубы.]]",
+      "sayA": "У неё болят зубы."
+     },
+     {
+      "t": "mcq",
+      "q": "[[У ___ болит спина.]] (onamning)",
+      "opts": [
+       "маме",
+       "мама",
+       "маму",
+       "мамы"
+      ],
+      "a": "мамы",
+      "why": "у + roditelniy: [[У мамы болит спина.]]",
+      "sayA": "У мамы болит спина."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вчера у меня ___ горло.]]",
+      "opts": [
+       "болели",
+       "болел",
+       "болела",
+       "болело"
+      ],
+      "a": "болело",
+      "why": "горло — o‘rta rod: [[Вчера у меня болело горло.]]",
+      "sayA": "Вчера у меня болело горло."
+     },
+     {
+      "t": "mcq",
+      "q": "«Qayeringiz og‘riyapti?»:",
+      "opts": [
+       "Где вы болит?",
+       "Что вам болеет?",
+       "Что у вас болит?",
+       "Кто у вас болит?"
+      ],
+      "a": "Что у вас болит?",
+      "why": "[[Что у вас болит?]]",
+      "sayA": "Что у вас болит?"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Брат болеет.]] — ma’nosi?",
+      "opts": [
+       "Akam kasal.",
+       "Akamning qo‘li og‘riyapti.",
+       "Akamga yordam berishdi.",
+       "Akam sog‘lom."
+      ],
+      "a": "Akam kasal.",
+      "why": "[[болеть]] odam haqida — kasal bo‘lmoq.",
+      "say": "Брат болеет."
+     },
+     {
+      "t": "gap",
+      "q": "«Uning (o‘g‘il bola) qorni og‘riyapti»: У него ___ живот.",
+      "a": "болит",
+      "why": "[[У него болит живот.]]",
+      "sayA": "У него болит живот."
+     },
+     {
+      "t": "gap",
+      "q": "«Kecha boshim og‘ridi»: Вчера у меня ___ голова.",
+      "a": "болела",
+      "why": "голова — ayol rodi: [[Вчера у меня болела голова.]]",
+      "sayA": "Вчера у меня болела голова."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "голова",
+      "pos": "",
+      "uz": "bosh",
+      "ex": "У папы болит голова. — Dadamning boshi og‘riyapti",
+      "pic": "🧑"
+     },
+     {
+      "w": "горло",
+      "pos": "",
+      "uz": "tomoq",
+      "ex": "Горло красное и болит. — Tomoq qizargan va og‘riyapti",
+      "pic": "🗣️"
+     },
+     {
+      "w": "живот",
+      "pos": "",
+      "uz": "qorin",
+      "ex": "У ребёнка болит живот. — Bolaning qorni og‘riyapti",
+      "pic": "🫃"
+     },
+     {
+      "w": "спина",
+      "pos": "",
+      "uz": "orqa, bel",
+      "ex": "Вечером у мамы болит спина. — Kechqurun onamning beli og‘riydi",
+      "pic": "🧍"
+     },
+     {
+      "w": "зуб",
+      "pos": "",
+      "uz": "tish",
+      "ex": "Этот зуб не болит. — Bu tish og‘rimayapti",
+      "pic": "🦷"
+     },
+     {
+      "w": "рука",
+      "pos": "",
+      "uz": "qo‘l",
+      "ex": "Правая рука болит. — O‘ng qo‘l og‘riyapti",
+      "pic": "💪"
+     },
+     {
+      "w": "нога",
+      "pos": "",
+      "uz": "oyoq",
+      "ex": "Вчера у него болела нога. — Kecha uning oyog‘i og‘ridi",
+      "pic": "🦵"
+     },
+     {
+      "w": "ухо",
+      "pos": "",
+      "uz": "quloq",
+      "ex": "У сестры болит левое ухо. — Singlimning chap qulog‘i og‘riyapti",
+      "pic": "👂"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[живот]] — ma’nosi?",
+      "opts": [
+       "pochta",
+       "qorin",
+       "chorraha",
+       "o‘tirmoq"
+      ],
+      "a": "qorin",
+      "why": "[[У ребёнка болит живот.]] — Bolaning qorni og‘riyapti.",
+      "say": "живот"
+     },
+     {
+      "t": "mcq",
+      "q": "«tish» ruschada qaysi?",
+      "opts": [
+       "киоск",
+       "такси",
+       "жираф",
+       "зуб"
+      ],
+      "a": "зуб",
+      "why": "[[Этот зуб не болит.]] — Bu tish og‘rimayapti.",
+      "sayA": "зуб"
+     },
+     {
+      "t": "mcq",
+      "q": "«oyoq» ruschada qaysi?",
+      "opts": [
+       "голубой",
+       "тётя",
+       "ужин",
+       "нога"
+      ],
+      "a": "нога",
+      "why": "[[Вчера у него болела нога.]] — Kecha uning oyog‘i og‘ridi.",
+      "sayA": "нога"
+     },
+     {
+      "t": "mcq",
+      "q": "[[голова]] — ma’nosi?",
+      "opts": [
+       "dam olish, hordiq",
+       "bosh",
+       "natija",
+       "mashina, avtomobil"
+      ],
+      "a": "bosh",
+      "why": "[[У папы болит голова.]] — Dadamning boshi og‘riyapti.",
+      "say": "голова"
+     },
+     {
+      "t": "mcq",
+      "q": "[[спина]] — ma’nosi?",
+      "opts": [
+       "hovuz, ko‘lcha",
+       "rahmat",
+       "o‘ynamoq",
+       "orqa, bel"
+      ],
+      "a": "orqa, bel",
+      "why": "[[Вечером у мамы болит спина.]] — Kechqurun onamning beli og‘riydi.",
+      "say": "спина"
+     },
+     {
+      "t": "mcq",
+      "q": "«orqa, bel» ruschada qaysi?",
+      "opts": [
+       "танцевать",
+       "спина",
+       "аттракцион",
+       "ремень"
+      ],
+      "a": "спина",
+      "why": "[[Вечером у мамы болит спина.]] — Kechqurun onamning beli og‘riydi.",
+      "sayA": "спина"
+     },
+     {
+      "t": "mcq",
+      "q": "«bosh» ruschada qaysi?",
+      "opts": [
+       "зарядка",
+       "помнить",
+       "тысяча",
+       "голова"
+      ],
+      "a": "голова",
+      "why": "[[У папы болит голова.]] — Dadamning boshi og‘riyapti.",
+      "sayA": "голова"
+     },
+     {
+      "t": "mcq",
+      "q": "«qo‘l» ruschada qaysi?",
+      "opts": [
+       "поездка",
+       "друзья",
+       "рука",
+       "тоже"
+      ],
+      "a": "рука",
+      "why": "[[Правая рука болит.]] — O‘ng qo‘l og‘riyapti.",
+      "sayA": "рука"
+     },
+     {
+      "t": "mcq",
+      "q": "[[нога]] — ma’nosi?",
+      "opts": [
+       "oyoq",
+       "yoki",
+       "bolalik",
+       "tortmoq (vaznini)"
+      ],
+      "a": "oyoq",
+      "why": "[[Вчера у него болела нога.]] — Kecha uning oyog‘i og‘ridi.",
+      "say": "нога"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "orqa, bel",
+       "baqirmoq",
+       "yangilik, xabar",
+       "auditoriya"
+      ],
+      "a": "orqa, bel",
+      "why": "[[спина]] — orqa, bel.",
+      "say": "спина"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рука]] — ma’nosi?",
+      "opts": [
+       "qorin",
+       "qo‘l",
+       "yo‘l",
+       "o‘ynamoq"
+      ],
+      "a": "qo‘l",
+      "why": "[[Правая рука болит.]] — O‘ng qo‘l og‘riyapti.",
+      "say": "рука"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bosh",
+       "ona (rasmiyroq)",
+       "jiddiy",
+       "burilish"
+      ],
+      "a": "bosh",
+      "why": "[[голова]] — bosh.",
+      "say": "голова"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ухо]] — ma’nosi?",
+      "opts": [
+       "qabul qilmoq",
+       "quloq",
+       "konsert",
+       "yostiq"
+      ],
+      "a": "quloq",
+      "why": "[[У сестры болит левое ухо.]] — Singlimning chap qulog‘i og‘riyapti.",
+      "say": "ухо"
+     },
+     {
+      "t": "mcq",
+      "q": "«quloq» ruschada qaysi?",
+      "opts": [
+       "ухо",
+       "дорого",
+       "кисть",
+       "напоминать"
+      ],
+      "a": "ухо",
+      "why": "[[У сестры болит левое ухо.]] — Singlimning chap qulog‘i og‘riyapti.",
+      "sayA": "ухо"
+     },
+     {
+      "t": "mcq",
+      "q": "«qorin» ruschada qaysi?",
+      "opts": [
+       "рано",
+       "утка",
+       "одеяло",
+       "живот"
+      ],
+      "a": "живот",
+      "why": "[[У ребёнка болит живот.]] — Bolaning qorni og‘riyapti.",
+      "sayA": "живот"
+     },
+     {
+      "t": "mcq",
+      "q": "«tomoq» ruschada qaysi?",
+      "opts": [
+       "официант",
+       "список",
+       "пачка",
+       "горло"
+      ],
+      "a": "горло",
+      "why": "[[Горло красное и болит.]] — Tomoq qizargan va og‘riyapti.",
+      "sayA": "горло"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "oyoq",
+       "shim",
+       "darvoza",
+       "orzu qilmoq"
+      ],
+      "a": "oyoq",
+      "why": "[[нога]] — oyoq.",
+      "say": "нога"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qo‘l",
+       "g‘arb",
+       "yengil; oson",
+       "olov"
+      ],
+      "a": "qo‘l",
+      "why": "[[рука]] — qo‘l.",
+      "say": "рука"
+     },
+     {
+      "t": "mcq",
+      "q": "[[горло]] — ma’nosi?",
+      "opts": [
+       "kelajak",
+       "qo‘shni (ayol)",
+       "yarim",
+       "tomoq"
+      ],
+      "a": "tomoq",
+      "why": "[[Горло красное и болит.]] — Tomoq qizargan va og‘riyapti.",
+      "say": "горло"
+     },
+     {
+      "t": "mcq",
+      "q": "[[зуб]] — ma’nosi?",
+      "opts": [
+       "choynak",
+       "tish",
+       "ko‘ylak (ayollarniki)",
+       "konduktor"
+      ],
+      "a": "tish",
+      "why": "[[Этот зуб не болит.]] — Bu tish og‘rimayapti.",
+      "say": "зуб"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В понедельник утром Иван говорит маме: «Мама, у меня болит голова!»\nМама смотрит на градусник: температура нормальная.\n«И горло болит, — говорит Иван. — И живот. И левая нога!»\n«А правая?» — спрашивает мама. — «Правая не болит».\nМама звонит врачу. Через час врач уже у них дома.\n«Что у тебя болит?» — спрашивает он.\n«Всё! Голова, горло, живот и правая нога».\nМама говорит: «Сынок, утром у тебя болела левая нога!»\nВрач улыбнулся: «Я знаю эту болезнь. Какой у вас сегодня урок?»\n«Контрольная по математике», — тихо сказал Иван.\n«Тогда вот мой рецепт: стакан чая, тетрадь и учебник. Завтра ничего не будет болеть!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Ivanning isitmasi bormi?",
+      "opts": [
+       "Yo‘q, harorati normal.",
+       "Ha, biroz.",
+       "Termometr yo‘q.",
+       "Ha, baland."
+      ],
+      "a": "Yo‘q, harorati normal.",
+      "why": "[[температура нормальная]]",
+      "sayA": "температура нормальная"
+     },
+     {
+      "t": "mcq",
+      "q": "Ertalab uning qaysi oyog‘i og‘rigan edi?",
+      "opts": [
+       "ikkalasi",
+       "o‘ng",
+       "chap",
+       "hech qaysi"
+      ],
+      "a": "chap",
+      "why": "[[утром у тебя болела левая нога!]]",
+      "sayA": "утром у тебя болела левая нога!"
+     },
+     {
+      "t": "mcq",
+      "q": "Ivanning haqiqiy «kasalligi» nima?",
+      "opts": [
+       "nazorat ishidan qochish",
+       "tish og‘rig‘i",
+       "shamollash",
+       "gripp"
+      ],
+      "a": "nazorat ishidan qochish",
+      "why": "[[Контрольная по математике]]",
+      "sayA": "Контрольная по математике"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Shifokor qabulida",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Садитесь. Что у вас болит?\nB: Здравствуйте, доктор. У меня болят горло и голова.\nA: Давно болит горло?\nB: Три дня. А голова болит со вчерашнего дня.\nA: Откройте рот. Да, горло красное. А уши не болят?\nB: Нет, уши не болят.\nA: Хорошо. Пейте тёплую воду и много отдыхайте.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Три дня. А голова болит со вчерашнего дня.",
+       "Хорошо. Пейте тёплую воду и много отдыхайте.",
+       "Здравствуйте! Садитесь. Что у вас болит?",
+       "Здравствуйте, доктор. У меня болят горло и голова."
+      ],
+      "a": "Здравствуйте! Садитесь. Что у вас болит?",
+      "why": "[[Здравствуйте! Садитесь. Что у вас болит?]]",
+      "say": "Здравствуйте! Садитесь. Что у вас болит?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте, доктор. У меня болят горло и голова.",
+       "Здравствуйте! Садитесь. Что у вас болит?",
+       "Хорошо. Пейте тёплую воду и много отдыхайте.",
+       "Нет, уши не болят."
+      ],
+      "a": "Здравствуйте, доктор. У меня болят горло и голова.",
+      "why": "[[Здравствуйте, доктор. У меня болят горло и голова.]]",
+      "say": "Здравствуйте, доктор. У меня болят горло и голова."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Откройте рот. Да, горло красное. А уши не болят?",
+       "Здравствуйте, доктор. У меня болят горло и голова.",
+       "Три дня. А голова болит со вчерашнего дня.",
+       "Давно болит горло?"
+      ],
+      "a": "Давно болит горло?",
+      "why": "[[Давно болит горло?]]",
+      "say": "Давно болит горло?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Давно болит горло?",
+       "Хорошо. Пейте тёплую воду и много отдыхайте.",
+       "Три дня. А голова болит со вчерашнего дня.",
+       "Откройте рот. Да, горло красное. А уши не болят?"
+      ],
+      "a": "Три дня. А голова болит со вчерашнего дня.",
+      "why": "[[Три дня. А голова болит со вчерашнего дня.]]",
+      "say": "Три дня. А голова болит со вчерашнего дня."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, уши не болят.",
+       "Откройте рот. Да, горло красное. А уши не болят?",
+       "Здравствуйте, доктор. У меня болят горло и голова.",
+       "Три дня. А голова болит со вчерашнего дня."
+      ],
+      "a": "Откройте рот. Да, горло красное. А уши не болят?",
+      "why": "[[Откройте рот. Да, горло красное. А уши не болят?]]",
+      "say": "Откройте рот. Да, горло красное. А уши не болят?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Давно болит горло?",
+       "Нет, уши не болят.",
+       "Здравствуйте! Садитесь. Что у вас болит?",
+       "Откройте рот. Да, горло красное. А уши не болят?"
+      ],
+      "a": "Нет, уши не болят.",
+      "why": "[[Нет, уши не болят.]]",
+      "say": "Нет, уши не болят."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, уши не болят.",
+       "Здравствуйте! Садитесь. Что у вас болит?",
+       "Здравствуйте, доктор. У меня болят горло и голова.",
+       "Хорошо. Пейте тёплую воду и много отдыхайте."
+      ],
+      "a": "Хорошо. Пейте тёплую воду и много отдыхайте.",
+      "why": "[[Хорошо. Пейте тёплую воду и много отдыхайте.]]",
+      "say": "Хорошо. Пейте тёплую воду и много отдыхайте."
+     },
+     {
+      "t": "mcq",
+      "q": "Bemorning qayeri og‘riyapti?",
+      "opts": [
+       "tomog‘i va boshi",
+       "tishi va qulog‘i",
+       "qorni",
+       "beli"
+      ],
+      "a": "tomog‘i va boshi",
+      "why": "[[У меня болят горло и голова.]]",
+      "say": "Здравствуйте, доктор. У меня болят горло и голова."
+     },
+     {
+      "t": "mcq",
+      "q": "Tomog‘i necha kundan beri og‘riyapti?",
+      "opts": [
+       "bir kun",
+       "ikki kun",
+       "bir hafta",
+       "uch kun"
+      ],
+      "a": "uch kun",
+      "why": "[[Три дня.]]",
+      "say": "Давно болит горло? Три дня. А голова болит со вчерашнего дня."
+     },
+     {
+      "t": "mcq",
+      "q": "Shifokor nima maslahat beradi?",
+      "opts": [
+       "iliq suv ichish va dam olish",
+       "sport bilan shug‘ullanish",
+       "kasalxonaga yotish",
+       "ukol olish"
+      ],
+      "a": "iliq suv ichish va dam olish",
+      "why": "[[Пейте тёплую воду и много отдыхайте.]]",
+      "say": "Хорошо. Пейте тёплую воду и много отдыхайте."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Oilangizda kimning qayeri og‘riyapti yoki og‘rigan edi? 4–5 gap yozing (болит, болят, болел…).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Сегодня у меня болит горло. У брата болят уши, а у мамы болит голова. Вчера у папы болела спина. Только у бабушки ничего не болит! Она здоровая и весёлая.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 124,
+  "title": "Мне нужно, мне нужен",
+  "focus": "Sizga nima kerakligini va nima qilishingiz kerakligini aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Мне нужно, мне нужен",
+    "min": 12,
+    "explain": "O‘zbekcha «menga … kerak» ruschada ham datelniy bilan: **мне нужно…**\n\n**1. Ish kerak: datelniy + нужно / надо + infinitiv** (o‘zgarmaydi):\n[[Мне нужно отдыхать.]] — Menga dam olish kerak.\n[[Тебе надо пить много воды.]] — Ko‘p suv ichishing kerak.\n[[Брату нужно принять лекарство.]] — Akam dori ichishi kerak.\n\n**2. Narsa kerak: datelniy + нужен / нужна / нужно / нужны + ot** — otning rodiga moslashadi:\nerkak: [[Мне нужен врач.]] — Menga shifokor kerak.\nayol: [[Мне нужна таблетка.]] — Menga tabletka kerak.\no‘rta: [[Мне нужно лекарство.]] — Menga dori kerak.\nko‘plik: [[Мне нужны витамины.]] — Menga vitaminlar kerak.\nKerak narsa — **bosh kelishikda** (ega).\n\n**3. Zamon:** o‘tgan — [[Мне нужно было отдыхать.]], [[Мне нужен был врач.]], [[Нужна была операция.]]\nkelasi — [[Мне нужно будет сдать анализ.]], [[Мне нужна будет помощь.]]\n\n**4. Inkor:** [[Тебе не нужно вставать.]] — Turishing shart emas. [[Мне не нужны таблетки.]] — Menga tabletka kerak emas.\n\n[[Кому нужен градусник?]] — Termometr kimga kerak?\n[[Бабушке нужна помощь.]] — Buvimga yordam kerak.\n\nUrg‘u: нУжен, нужнА, нУжно, нужнЫ.\n⚠️ **Aldamchi:** dori uchun [[пить лекарство]] yoki [[принимать лекарство]] deyiladi; «есть» (yemoq) ishlatilmaydi. [[Давление]] — qon bosimi (va fizik bosim).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мне ___ врач.]]",
+      "opts": [
+       "нужна",
+       "нужно",
+       "нужны",
+       "нужен"
+      ],
+      "a": "нужен",
+      "why": "врач — erkak rodi: [[Мне нужен врач.]]",
+      "sayA": "Мне нужен врач."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Бабушке ___ операция.]]",
+      "opts": [
+       "нужны",
+       "нужен",
+       "нужна",
+       "нужно"
+      ],
+      "a": "нужна",
+      "why": "операция — ayol rodi: [[Бабушке нужна операция.]]",
+      "sayA": "Бабушке нужна операция."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Нам ___ витамины.]]",
+      "opts": [
+       "нужно",
+       "нужна",
+       "нужен",
+       "нужны"
+      ],
+      "a": "нужны",
+      "why": "Ko‘plik — нужны: [[Нам нужны витамины.]]",
+      "sayA": "Нам нужны витамины."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ нужно отдыхать.]] (akamga)",
+      "opts": [
+       "Братом",
+       "Брат",
+       "Брату",
+       "Брата"
+      ],
+      "a": "Брату",
+      "why": "Datelniy + нужно: [[Брату нужно отдыхать.]]",
+      "sayA": "Брату нужно отдыхать."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ko‘p suv ichishing kerak»:",
+      "opts": [
+       "Тебе надо пьёшь много воды.",
+       "Тебе надо пить много воды.",
+       "Ты надо пить много воды.",
+       "Тебя надо пьёшь много воды."
+      ],
+      "a": "Тебе надо пить много воды.",
+      "why": "Datelniy + надо + infinitiv: [[Тебе надо пить много воды.]]",
+      "sayA": "Тебе надо пить много воды."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Тебе не нужно вставать.]] — ma’nosi?",
+      "opts": [
+       "Turishing kerak.",
+       "Turishing shart emas.",
+       "Senga hech kim kerak emas.",
+       "Sen turmading."
+      ],
+      "a": "Turishing shart emas.",
+      "why": "[[не нужно]] — kerak emas, shart emas.",
+      "say": "Тебе не нужно вставать."
+     },
+     {
+      "t": "gap",
+      "q": "«Menga dori kerak»: Мне ___ лекарство.",
+      "a": "нужно",
+      "why": "лекарство — o‘rta rod: [[Мне нужно лекарство.]]",
+      "sayA": "Мне нужно лекарство."
+     },
+     {
+      "t": "gap",
+      "q": "«Kimga termometr kerak?»: ___ нужен градусник?",
+      "a": "Кому",
+      "why": "[[Кому нужен градусник?]]",
+      "sayA": "Кому нужен градусник?"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "лекарство",
+      "pos": "",
+      "uz": "dori",
+      "ex": "Это лекарство нужно пить утром. — Bu dorini ertalab ichish kerak",
+      "pic": "💊"
+     },
+     {
+      "w": "градусник",
+      "pos": "",
+      "uz": "termometr",
+      "ex": "Дай мне градусник, пожалуйста. — Menga termometr ber, iltimos",
+      "pic": "🌡️"
+     },
+     {
+      "w": "осмотр",
+      "pos": "",
+      "uz": "ko‘rik",
+      "ex": "Завтра у меня осмотр. — Ertaga menda ko‘rik bor",
+      "pic": "🔍"
+     },
+     {
+      "w": "анализ",
+      "pos": "",
+      "uz": "tahlil (analiz)",
+      "ex": "Мне нужно сдать анализ крови. — Qon tahlili topshirishim kerak",
+      "pic": "🧪"
+     },
+     {
+      "w": "операция",
+      "pos": "",
+      "uz": "operatsiya",
+      "ex": "Операция была очень короткая. — Operatsiya juda qisqa bo‘ldi",
+      "pic": "🏥"
+     },
+     {
+      "w": "давление",
+      "pos": "",
+      "uz": "qon bosimi",
+      "ex": "У бабушки высокое давление. — Buvimning qon bosimi baland",
+      "pic": "🩺"
+     },
+     {
+      "w": "пульс",
+      "pos": "",
+      "uz": "puls",
+      "ex": "Врач проверил мой пульс. — Shifokor pulsimni tekshirdi",
+      "pic": "💓"
+     },
+     {
+      "w": "кровь",
+      "pos": "",
+      "uz": "qon",
+      "ex": "Медсестра взяла кровь. — Hamshira qon oldi",
+      "pic": "🩸"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[пульс]] — ma’nosi?",
+      "opts": [
+       "soat (asbob)",
+       "puls",
+       "bo‘lak, parcha",
+       "yelim"
+      ],
+      "a": "puls",
+      "why": "[[Врач проверил мой пульс.]] — Shifokor pulsimni tekshirdi.",
+      "say": "пульс"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘rik» ruschada qaysi?",
+      "opts": [
+       "морковь",
+       "осмотр",
+       "няня",
+       "стул"
+      ],
+      "a": "осмотр",
+      "why": "[[Завтра у меня осмотр.]] — Ertaga menda ko‘rik bor.",
+      "sayA": "осмотр"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кровь]] — ma’nosi?",
+      "opts": [
+       "kim",
+       "(piyoda) borib turmoq, yurmoq",
+       "qorin",
+       "qon"
+      ],
+      "a": "qon",
+      "why": "[[Медсестра взяла кровь.]] — Hamshira qon oldi.",
+      "say": "кровь"
+     },
+     {
+      "t": "mcq",
+      "q": "«puls» ruschada qaysi?",
+      "opts": [
+       "пульс",
+       "шесть",
+       "громко",
+       "арбуз"
+      ],
+      "a": "пульс",
+      "why": "[[Врач проверил мой пульс.]] — Shifokor pulsimni tekshirdi.",
+      "sayA": "пульс"
+     },
+     {
+      "t": "mcq",
+      "q": "«tahlil (analiz)» ruschada qaysi?",
+      "opts": [
+       "пазл",
+       "анализ",
+       "тост",
+       "торжество"
+      ],
+      "a": "анализ",
+      "why": "[[Мне нужно сдать анализ крови.]] — Qon tahlili topshirishim kerak.",
+      "sayA": "анализ"
+     },
+     {
+      "t": "mcq",
+      "q": "[[операция]] — ma’nosi?",
+      "opts": [
+       "oltmish",
+       "biz",
+       "qor",
+       "operatsiya"
+      ],
+      "a": "operatsiya",
+      "why": "[[Операция была очень короткая.]] — Operatsiya juda qisqa bo‘ldi.",
+      "say": "операция"
+     },
+     {
+      "t": "mcq",
+      "q": "«qon bosimi» ruschada qaysi?",
+      "opts": [
+       "санаторий",
+       "давление",
+       "самолёт",
+       "умный"
+      ],
+      "a": "давление",
+      "why": "[[У бабушки высокое давление.]] — Buvimning qon bosimi baland.",
+      "sayA": "давление"
+     },
+     {
+      "t": "mcq",
+      "q": "«dori» ruschada qaysi?",
+      "opts": [
+       "двести",
+       "лекарство",
+       "машина",
+       "кошка"
+      ],
+      "a": "лекарство",
+      "why": "[[Это лекарство нужно пить утром.]] — Bu dorini ertalab ichish kerak.",
+      "sayA": "лекарство"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "jiddiy",
+       "balkon",
+       "qon",
+       "bino"
+      ],
+      "a": "qon",
+      "why": "[[кровь]] — qon.",
+      "say": "кровь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "nikoh to‘yi",
+       "suhbatlashmoq",
+       "darvoza",
+       "puls"
+      ],
+      "a": "puls",
+      "why": "[[пульс]] — puls.",
+      "say": "пульс"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лекарство]] — ma’nosi?",
+      "opts": [
+       "dori",
+       "karam",
+       "tanaffus",
+       "uzoq emas"
+      ],
+      "a": "dori",
+      "why": "[[Это лекарство нужно пить утром.]] — Bu dorini ertalab ichish kerak.",
+      "say": "лекарство"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "termometr",
+       "sirk",
+       "qarindosh",
+       "yil"
+      ],
+      "a": "termometr",
+      "why": "[[градусник]] — termometr.",
+      "say": "градусник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[анализ]] — ma’nosi?",
+      "opts": [
+       "orzu",
+       "tahlil (analiz)",
+       "er-xotin",
+       "salom, assalomu alaykum (rasmiy)"
+      ],
+      "a": "tahlil (analiz)",
+      "why": "[[Мне нужно сдать анализ крови.]] — Qon tahlili topshirishim kerak.",
+      "say": "анализ"
+     },
+     {
+      "t": "mcq",
+      "q": "«operatsiya» ruschada qaysi?",
+      "opts": [
+       "операция",
+       "забывать",
+       "куда",
+       "варить"
+      ],
+      "a": "операция",
+      "why": "[[Операция была очень короткая.]] — Operatsiya juda qisqa bo‘ldi.",
+      "sayA": "операция"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "dori",
+       "qaychi",
+       "tush payti",
+       "kasalxona"
+      ],
+      "a": "dori",
+      "why": "[[лекарство]] — dori.",
+      "say": "лекарство"
+     },
+     {
+      "t": "mcq",
+      "q": "[[осмотр]] — ma’nosi?",
+      "opts": [
+       "raqam belgisi",
+       "ko‘rik",
+       "hovuz, ko‘lcha",
+       "poyezd"
+      ],
+      "a": "ko‘rik",
+      "why": "[[Завтра у меня осмотр.]] — Ertaga menda ko‘rik bor.",
+      "say": "осмотр"
+     },
+     {
+      "t": "mcq",
+      "q": "«qon» ruschada qaysi?",
+      "opts": [
+       "кровь",
+       "скучно",
+       "дневник",
+       "внучка"
+      ],
+      "a": "кровь",
+      "why": "[[Медсестра взяла кровь.]] — Hamshira qon oldi.",
+      "sayA": "кровь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[давление]] — ma’nosi?",
+      "opts": [
+       "uchmoq (samolyotda)",
+       "qon bosimi",
+       "yumshoq",
+       "tartib"
+      ],
+      "a": "qon bosimi",
+      "why": "[[У бабушки высокое давление.]] — Buvimning qon bosimi baland.",
+      "say": "давление"
+     },
+     {
+      "t": "mcq",
+      "q": "«termometr» ruschada qaysi?",
+      "opts": [
+       "перерыв",
+       "градусник",
+       "сторона",
+       "горло"
+      ],
+      "a": "градусник",
+      "why": "[[Дай мне градусник, пожалуйста.]] — Menga termometr ber, iltimos.",
+      "sayA": "градусник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[градусник]] — ma’nosi?",
+      "opts": [
+       "termometr",
+       "tumov",
+       "uyqu, tush",
+       "iltimos"
+      ],
+      "a": "termometr",
+      "why": "[[Дай мне градусник, пожалуйста.]] — Menga termometr ber, iltimos.",
+      "say": "градусник"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Ольге сорок лет. Она работает в офисе и весь день сидит.\nВчера вечером у неё болела голова, и давление было высокое.\nУтром она пошла в поликлинику. Врач проверил пульс и давление.\n«Вам нужно сдать анализ крови, — сказал он. — И ещё вам надо много ходить».\n«Мне нужно лекарство?» — спросила Ольга.\n«Нет, лекарство вам не нужно. Вам нужен сон, нужна прогулка и нужны овощи».\nДома Ольга рассказала всё мужу и сыну.\n«Папе тоже нужна прогулка! — сказал сын. — Он всегда лежит на диване».\nТеперь каждый вечер вся семья гуляет в парке. Им весело!\nЧерез месяц врач снова проверил Ольге давление. Оно было нормальное.\n«Какое лекарство вы пили?» — улыбнулся врач. — «Парк, доктор! Один час в день».",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Shifokor Olgaga nima topshirishni aytdi?",
+      "opts": [
+       "imtihon",
+       "retsept",
+       "hujjat",
+       "qon tahlili"
+      ],
+      "a": "qon tahlili",
+      "why": "[[Вам нужно сдать анализ крови]]",
+      "sayA": "Вам нужно сдать анализ крови"
+     },
+     {
+      "t": "mcq",
+      "q": "Olgaga nima kerak emas?",
+      "opts": [
+       "uyqu",
+       "sabzavot",
+       "sayr",
+       "dori"
+      ],
+      "a": "dori",
+      "why": "[[Нет, лекарство вам не нужно.]]",
+      "sayA": "Нет, лекарство вам не нужно."
+     },
+     {
+      "t": "mcq",
+      "q": "Oila endi har oqshom nima qiladi?",
+      "opts": [
+       "divanda yotadi",
+       "bog‘da sayr qiladi",
+       "sport zaliga boradi",
+       "shifokorga boradi"
+      ],
+      "a": "bog‘da sayr qiladi",
+      "why": "[[каждый вечер вся семья гуляет в парке]]",
+      "sayA": "каждый вечер вся семья гуляет в парке"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Nima kerak?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Доктор, мне нужна операция?\nB: Нет, операция вам не нужна. Вам нужно отдыхать.\nA: А какое лекарство мне нужно пить?\nB: Вот это: одна таблетка утром.\nA: Мне нужно сдать анализ?\nB: Да, завтра утром. Не завтракайте, пожалуйста.\nA: А чай пить можно?\nB: Нет. Только воду.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мне нужно сдать анализ?",
+       "Доктор, мне нужна операция?",
+       "Вот это: одна таблетка утром.",
+       "Нет, операция вам не нужна. Вам нужно отдыхать."
+      ],
+      "a": "Доктор, мне нужна операция?",
+      "why": "[[Доктор, мне нужна операция?]]",
+      "say": "Доктор, мне нужна операция?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Нет, операция вам не нужна. Вам нужно отдыхать.",
+       "А какое лекарство мне нужно пить?",
+       "Вот это: одна таблетка утром.",
+       "Нет. Только воду."
+      ],
+      "a": "Нет, операция вам не нужна. Вам нужно отдыхать.",
+      "why": "[[Нет, операция вам не нужна. Вам нужно отдыхать.]]",
+      "say": "Нет, операция вам не нужна. Вам нужно отдыхать."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А чай пить можно?",
+       "Нет. Только воду.",
+       "А какое лекарство мне нужно пить?",
+       "Мне нужно сдать анализ?"
+      ],
+      "a": "А какое лекарство мне нужно пить?",
+      "why": "[[А какое лекарство мне нужно пить?]]",
+      "say": "А какое лекарство мне нужно пить?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мне нужно сдать анализ?",
+       "А чай пить можно?",
+       "Доктор, мне нужна операция?",
+       "Вот это: одна таблетка утром."
+      ],
+      "a": "Вот это: одна таблетка утром.",
+      "why": "[[Вот это: одна таблетка утром.]]",
+      "say": "Вот это: одна таблетка утром."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А чай пить можно?",
+       "А какое лекарство мне нужно пить?",
+       "Вот это: одна таблетка утром.",
+       "Мне нужно сдать анализ?"
+      ],
+      "a": "Мне нужно сдать анализ?",
+      "why": "[[Мне нужно сдать анализ?]]",
+      "say": "Мне нужно сдать анализ?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, завтра утром. Не завтракайте, пожалуйста.",
+       "А чай пить можно?",
+       "Мне нужно сдать анализ?",
+       "Нет. Только воду."
+      ],
+      "a": "Да, завтра утром. Не завтракайте, пожалуйста.",
+      "why": "[[Да, завтра утром. Не завтракайте, пожалуйста.]]",
+      "say": "Да, завтра утром. Не завтракайте, пожалуйста."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А чай пить можно?",
+       "Доктор, мне нужна операция?",
+       "А какое лекарство мне нужно пить?",
+       "Нет, операция вам не нужна. Вам нужно отдыхать."
+      ],
+      "a": "А чай пить можно?",
+      "why": "[[А чай пить можно?]]",
+      "say": "А чай пить можно?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, завтра утром. Не завтракайте, пожалуйста.",
+       "А чай пить можно?",
+       "Мне нужно сдать анализ?",
+       "Нет. Только воду."
+      ],
+      "a": "Нет. Только воду.",
+      "why": "[[Нет. Только воду.]]",
+      "say": "Нет. Только воду."
+     },
+     {
+      "t": "mcq",
+      "q": "Bemorga nima qilish kerak?",
+      "opts": [
+       "dam olish",
+       "operatsiya",
+       "ukol olish",
+       "yugurish"
+      ],
+      "a": "dam olish",
+      "why": "[[Вам нужно отдыхать.]]",
+      "say": "Нет, операция вам не нужна. Вам нужно отдыхать."
+     },
+     {
+      "t": "mcq",
+      "q": "Dorini qachon ichish kerak?",
+      "opts": [
+       "ertalab",
+       "har soatda",
+       "kechqurun",
+       "tushda"
+      ],
+      "a": "ertalab",
+      "why": "[[одна таблетка утром]]",
+      "say": "Вот это: одна таблетка утром."
+     },
+     {
+      "t": "mcq",
+      "q": "Tahlildan oldin nima ichsa bo‘ladi?",
+      "opts": [
+       "sut",
+       "choy",
+       "sharbat",
+       "faqat suv"
+      ],
+      "a": "faqat suv",
+      "why": "[[Нет. Только воду.]]",
+      "say": "А чай пить можно? Нет. Только воду."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Kasal do‘stingizga nima kerakligi va nima qilishi kerakligini 4–5 gapda yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Тимур болеет. Ему нужно лежать дома и много отдыхать. Ему нужен горячий чай с лимоном. Ещё ему нужны витамины и таблетки. Завтра ему надо сдать анализ крови.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 125,
+  "title": "К врачу, по улице",
+  "focus": "Poliklinikada qabulga yozilasiz va yo‘lni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: К врачу, по улице",
+    "min": 12,
+    "explain": "**Datelniy bilan ikki muhim predlog: к va по.**\n\n**1. к — odam oldiga, biror narsa tomon** (к кому? к чему?):\n[[Я иду к врачу.]] — Shifokorga ketyapman.\n[[Завтра мы поедем к бабушке.]] — Ertaga buvimnikiga boramiz.\n[[Иди ко мне!]] — Oldimga kel!\n[[Подойдите к окну.]] — Deraza oldiga boring (keling).\n\n**Diqqat:** joy — **в / на + vinitelniy**, odam — **к + datelniy**: [[в поликлинику]], lekin [[к врачу]]. «в врача» yoki «на врача» demang.\nIkkalasi birga: [[Я иду в поликлинику к врачу.]]\nVaqt: [[к вечеру]] — kechga tomon, [[к девяти]] — soat to‘qqizga.\n**н qo‘shiladi:** [[к нему]], [[к ней]], [[к ним]]. Lekin: [[ко мне]], [[к тебе]], [[к нам]], [[к вам]].\n\n**Uch savol:** куда? [[к врачу]] · где? [[у врача]] · откуда? [[от врача]]\n\n**2. по + datelniy:**\nyuza bo‘ylab: [[Мы гуляем по парку.]] — Bog‘ bo‘ylab sayr qilamiz.\n[[Врач идёт по коридору.]] — Shifokor yo‘lakdan ketyapti.\naloqa vositasi: [[по телефону]], [[по радио]] · fan: [[урок по химии]]\n[[Запишите меня по телефону.]] — Meni telefon orqali yozib qo‘ying.\n\n⚠️ **Aldamchi:** [[приём]] — shifokor qabuli; [[очередь]] — navbat. [[Кабинет]] — xona (shifokorniki ham); [[кабинет министров]] esa — vazirlar mahkamasi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Завтра я пойду ___ врачу.]]",
+      "opts": [
+       "в",
+       "к",
+       "у",
+       "на"
+      ],
+      "a": "к",
+      "why": "Odam oldiga — к + datelniy: [[Завтра я пойду к врачу.]]",
+      "sayA": "Завтра я пойду к врачу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы гуляем по ___.]]",
+      "opts": [
+       "парке",
+       "парка",
+       "парку",
+       "парком"
+      ],
+      "a": "парку",
+      "why": "по + datelniy: [[Мы гуляем по парку.]]",
+      "sayA": "Мы гуляем по парку."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Летом мы поедем к ___.]] (buvimnikiga)",
+      "opts": [
+       "бабушкой",
+       "бабушке",
+       "бабушки",
+       "бабушку"
+      ],
+      "a": "бабушке",
+      "why": "к + datelniy: [[Летом мы поедем к бабушке.]]",
+      "sayA": "Летом мы поедем к бабушке."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Врач в кабинете. Я иду к ___.]] (unga)",
+      "opts": [
+       "нему",
+       "его",
+       "него",
+       "ему"
+      ],
+      "a": "нему",
+      "why": "к dan keyin н: [[Врач в кабинете. Я иду к нему.]]",
+      "sayA": "Врач в кабинете. Я иду к нему."
+     },
+     {
+      "t": "mcq",
+      "q": "«Poliklinikaga, shifokorga ketyapman»:",
+      "opts": [
+       "Я иду в поликлинике к врачу.",
+       "Я иду в поликлинику к врачу.",
+       "Я иду в поликлинику в врача.",
+       "Я иду к поликлинику в врача."
+      ],
+      "a": "Я иду в поликлинику к врачу.",
+      "why": "Joy — в + vinitelniy, odam — к + datelniy: [[Я иду в поликлинику к врачу.]]",
+      "sayA": "Я иду в поликлинику к врачу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я говорю по телефону.]] — ma’nosi?",
+      "opts": [
+       "Telefon sotib olyapman.",
+       "Telefonda gaplashyapman.",
+       "Telefon haqida gaplashyapman.",
+       "Telefonga qarayapman."
+      ],
+      "a": "Telefonda gaplashyapman.",
+      "why": "[[по телефону]] — telefon orqali.",
+      "say": "Я говорю по телефону."
+     },
+     {
+      "t": "gap",
+      "q": "«Oldimga kel!»: Иди ко ___!",
+      "a": "мне",
+      "why": "[[Иди ко мне!]]",
+      "sayA": "Иди ко мне!"
+     },
+     {
+      "t": "gap",
+      "q": "«Shifokor yo‘lakdan ketyapti» (коридор): Врач идёт по ___.",
+      "a": "коридору",
+      "why": "[[Врач идёт по коридору.]]",
+      "sayA": "Врач идёт по коридору."
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "поликлиника",
+      "pos": "",
+      "uz": "poliklinika",
+      "ex": "Поликлиника находится на новой улице. — Poliklinika yangi ko‘chada joylashgan",
+      "pic": "🏥"
+     },
+     {
+      "w": "приём",
+      "pos": "",
+      "uz": "qabul (shifokorda)",
+      "ex": "Приём у врача в девять. — Shifokor qabuli to‘qqizda",
+      "pic": "🗓️"
+     },
+     {
+      "w": "карточка",
+      "pos": "",
+      "uz": "kartochka (tibbiy)",
+      "ex": "Моя карточка в регистратуре. — Tibbiy kartam qabulxonada",
+      "pic": "🗂️"
+     },
+     {
+      "w": "стоматолог",
+      "pos": "",
+      "uz": "tish shifokori",
+      "ex": "Завтра я пойду к стоматологу. — Ertaga tish shifokoriga boraman",
+      "pic": "🦷"
+     },
+     {
+      "w": "терапевт",
+      "pos": "",
+      "uz": "terapevt",
+      "ex": "Мой терапевт — опытный врач. — Mening terapevtim — tajribali shifokor",
+      "pic": "👨‍⚕️"
+     },
+     {
+      "w": "регистратура",
+      "pos": "",
+      "uz": "qabulxona (poliklinikada)",
+      "ex": "Регистратура на первом этаже. — Qabulxona birinchi qavatda",
+      "pic": "🪟"
+     },
+     {
+      "w": "сердце",
+      "pos": "",
+      "uz": "yurak",
+      "ex": "Врач слушает моё сердце. — Shifokor yuragimni eshityapti",
+      "pic": "❤️"
+     },
+     {
+      "w": "глаз",
+      "pos": "",
+      "uz": "ko‘z",
+      "ex": "У мамы болит левый глаз. — Onamning chap ko‘zi og‘riyapti",
+      "pic": "👁️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[терапевт]] — ma’nosi?",
+      "opts": [
+       "terapevt",
+       "momaqaldiroq",
+       "o‘rmon",
+       "tuman"
+      ],
+      "a": "terapevt",
+      "why": "[[Мой терапевт — опытный врач.]] — Mening terapevtim — tajribali shifokor.",
+      "say": "терапевт"
+     },
+     {
+      "t": "mcq",
+      "q": "[[регистратура]] — ma’nosi?",
+      "opts": [
+       "sut",
+       "ikki yuz",
+       "ham",
+       "qabulxona (poliklinikada)"
+      ],
+      "a": "qabulxona (poliklinikada)",
+      "why": "[[Регистратура на первом этаже.]] — Qabulxona birinchi qavatda.",
+      "say": "регистратура"
+     },
+     {
+      "t": "mcq",
+      "q": "[[глаз]] — ma’nosi?",
+      "opts": [
+       "dam olmoq",
+       "it",
+       "payshanba",
+       "ko‘z"
+      ],
+      "a": "ko‘z",
+      "why": "[[У мамы болит левый глаз.]] — Onamning chap ko‘zi og‘riyapti.",
+      "say": "глаз"
+     },
+     {
+      "t": "mcq",
+      "q": "«tish shifokori» ruschada qaysi?",
+      "opts": [
+       "одноклассница",
+       "капли",
+       "прохожий",
+       "стоматолог"
+      ],
+      "a": "стоматолог",
+      "why": "[[Завтра я пойду к стоматологу.]] — Ertaga tish shifokoriga boraman.",
+      "sayA": "стоматолог"
+     },
+     {
+      "t": "mcq",
+      "q": "«qabul (shifokorda)» ruschada qaysi?",
+      "opts": [
+       "велосипед",
+       "приём",
+       "колбаса",
+       "линейка"
+      ],
+      "a": "приём",
+      "why": "[[Приём у врача в девять.]] — Shifokor qabuli to‘qqizda.",
+      "sayA": "приём"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поликлиника]] — ma’nosi?",
+      "opts": [
+       "ancha oldin, anchadan beri",
+       "poliklinika",
+       "kesib o‘tmoq",
+       "baqirmoq"
+      ],
+      "a": "poliklinika",
+      "why": "[[Поликлиника находится на новой улице.]] — Poliklinika yangi ko‘chada joylashgan.",
+      "say": "поликлиника"
+     },
+     {
+      "t": "mcq",
+      "q": "[[приём]] — ma’nosi?",
+      "opts": [
+       "parda",
+       "taklif qilmoq, chaqirmoq",
+       "bobo, buva",
+       "qabul (shifokorda)"
+      ],
+      "a": "qabul (shifokorda)",
+      "why": "[[Приём у врача в девять.]] — Shifokor qabuli to‘qqizda.",
+      "say": "приём"
+     },
+     {
+      "t": "mcq",
+      "q": "[[стоматолог]] — ma’nosi?",
+      "opts": [
+       "baqirmoq",
+       "tish shifokori",
+       "chizg‘ich",
+       "keyin"
+      ],
+      "a": "tish shifokori",
+      "why": "[[Завтра я пойду к стоматологу.]] — Ertaga tish shifokoriga boraman.",
+      "say": "стоматолог"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kuch",
+       "tuxum",
+       "bo‘yamoq",
+       "kartochka (tibbiy)"
+      ],
+      "a": "kartochka (tibbiy)",
+      "why": "[[карточка]] — kartochka (tibbiy).",
+      "say": "карточка"
+     },
+     {
+      "t": "mcq",
+      "q": "«kartochka (tibbiy)» ruschada qaysi?",
+      "opts": [
+       "рисунок",
+       "ремонт",
+       "карточка",
+       "вязать"
+      ],
+      "a": "карточка",
+      "why": "[[Моя карточка в регистратуре.]] — Tibbiy kartam qabulxonada.",
+      "sayA": "карточка"
+     },
+     {
+      "t": "mcq",
+      "q": "«terapevt» ruschada qaysi?",
+      "opts": [
+       "белый",
+       "ориентир",
+       "далеко",
+       "терапевт"
+      ],
+      "a": "терапевт",
+      "why": "[[Мой терапевт — опытный врач.]] — Mening terapevtim — tajribali shifokor.",
+      "sayA": "терапевт"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сердце]] — ma’nosi?",
+      "opts": [
+       "tantana",
+       "xalaqit bermoq",
+       "birdan, to‘satdan",
+       "yurak"
+      ],
+      "a": "yurak",
+      "why": "[[Врач слушает моё сердце.]] — Shifokor yuragimni eshityapti.",
+      "say": "сердце"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qoshiq",
+       "(transportda) bormoq",
+       "shift",
+       "yurak"
+      ],
+      "a": "yurak",
+      "why": "[[сердце]] — yurak.",
+      "say": "сердце"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bir vaqtda",
+       "«zebra» (o‘tish joyi)",
+       "poliklinika",
+       "nonushta qilmoq"
+      ],
+      "a": "poliklinika",
+      "why": "[[поликлиника]] — poliklinika.",
+      "say": "поликлиника"
+     },
+     {
+      "t": "mcq",
+      "q": "«yurak» ruschada qaysi?",
+      "opts": [
+       "компания",
+       "тетрадь",
+       "искать",
+       "сердце"
+      ],
+      "a": "сердце",
+      "why": "[[Врач слушает моё сердце.]] — Shifokor yuragimni eshityapti.",
+      "sayA": "сердце"
+     },
+     {
+      "t": "mcq",
+      "q": "«poliklinika» ruschada qaysi?",
+      "opts": [
+       "пятьсот",
+       "решение",
+       "поликлиника",
+       "столица"
+      ],
+      "a": "поликлиника",
+      "why": "[[Поликлиника находится на новой улице.]] — Poliklinika yangi ko‘chada joylashgan.",
+      "sayA": "поликлиника"
+     },
+     {
+      "t": "mcq",
+      "q": "«qabulxona (poliklinikada)» ruschada qaysi?",
+      "opts": [
+       "весело",
+       "регистратура",
+       "серьёзный",
+       "забор"
+      ],
+      "a": "регистратура",
+      "why": "[[Регистратура на первом этаже.]] — Qabulxona birinchi qavatda.",
+      "sayA": "регистратура"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘z» ruschada qaysi?",
+      "opts": [
+       "глаз",
+       "половина",
+       "яйцо",
+       "клуб"
+      ],
+      "a": "глаз",
+      "why": "[[У мамы болит левый глаз.]] — Onamning chap ko‘zi og‘riyapti.",
+      "sayA": "глаз"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qabul (shifokorda)",
+       "kit",
+       "ko‘z",
+       "televizor"
+      ],
+      "a": "ko‘z",
+      "why": "[[глаз]] — ko‘z.",
+      "say": "глаз"
+     },
+     {
+      "t": "mcq",
+      "q": "[[карточка]] — ma’nosi?",
+      "opts": [
+       "tabletka",
+       "sharf",
+       "antenna",
+       "kartochka (tibbiy)"
+      ],
+      "a": "kartochka (tibbiy)",
+      "why": "[[Моя карточка в регистратуре.]] — Tibbiy kartam qabulxonada.",
+      "say": "карточка"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "У Дмитрия три дня болел зуб, но он очень боится стоматолога.\n«Иди к врачу!» — говорила жена. — «Завтра пойду», — отвечал он.\nВ пятницу зуб болел очень сильно. Дмитрий позвонил в поликлинику.\nЕго записали по телефону: приём в десять часов.\nУтром он поехал в поликлинику на автобусе и подошёл к регистратуре.\n«Вам на второй этаж, по коридору направо, к стоматологу Анне Ивановне».\nДмитрий медленно шёл по коридору. У кабинета была очередь.\nРядом сидела девочка. Ей было семь лет. «Вы тоже к Анне Ивановне?» — спросила она.\n«Да, — ответил Дмитрий. — А тебе не страшно?»\n«Нет! Я пойду первая, а потом расскажу вам всё».\nЧерез десять минут девочка вышла и улыбнулась: «Идите к ней, она добрая!»\nИ Дмитрий смело вошёл в кабинет.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Dmitriy qanday qabulga yozildi?",
+      "opts": [
+       "xotini yozdirdi",
+       "internet orqali",
+       "telefon orqali",
+       "qabulxonada"
+      ],
+      "a": "telefon orqali",
+      "why": "[[Его записали по телефону: приём в десять часов.]]",
+      "sayA": "Его записали по телефону: приём в десять часов."
+     },
+     {
+      "t": "mcq",
+      "q": "Tish shifokori qaysi qavatda?",
+      "opts": [
+       "ikkinchi",
+       "birinchi",
+       "to‘rtinchi",
+       "uchinchi"
+      ],
+      "a": "ikkinchi",
+      "why": "[[Вам на второй этаж, по коридору направо]]",
+      "sayA": "Вам на второй этаж, по коридору направо"
+     },
+     {
+      "t": "mcq",
+      "q": "Qizcha Dmitriyga oxirida nima dedi?",
+      "opts": [
+       "Navbat uzun.",
+       "Qo‘rqaman.",
+       "Shifokor yo‘q.",
+       "Shifokor mehribon."
+      ],
+      "a": "Shifokor mehribon.",
+      "why": "[[Идите к ней, она добрая!]]",
+      "sayA": "Идите к ней, она добрая!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Telefonda yozilish",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Поликлиника, слушаю вас.\nB: Здравствуйте! Запишите меня, пожалуйста, к терапевту.\nA: Что у вас болит?\nB: У меня болит сердце, и давление высокое.\nA: Приём есть завтра в девять или в три часа.\nB: Я приду к девяти. Куда мне идти?\nA: Кабинет номер двенадцать, третий этаж, по коридору налево.\nB: Большое спасибо! До свидания.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Поликлиника, слушаю вас.",
+       "Я приду к девяти. Куда мне идти?",
+       "Большое спасибо! До свидания.",
+       "Здравствуйте! Запишите меня, пожалуйста, к терапевту."
+      ],
+      "a": "Поликлиника, слушаю вас.",
+      "why": "[[Поликлиника, слушаю вас.]]",
+      "say": "Поликлиника, слушаю вас."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я приду к девяти. Куда мне идти?",
+       "Что у вас болит?",
+       "Кабинет номер двенадцать, третий этаж, по коридору налево.",
+       "Здравствуйте! Запишите меня, пожалуйста, к терапевту."
+      ],
+      "a": "Здравствуйте! Запишите меня, пожалуйста, к терапевту.",
+      "why": "[[Здравствуйте! Запишите меня, пожалуйста, к терапевту.]]",
+      "say": "Здравствуйте! Запишите меня, пожалуйста, к терапевту."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Поликлиника, слушаю вас.",
+       "У меня болит сердце, и давление высокое.",
+       "Большое спасибо! До свидания.",
+       "Что у вас болит?"
+      ],
+      "a": "Что у вас болит?",
+      "why": "[[Что у вас болит?]]",
+      "say": "Что у вас болит?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Запишите меня, пожалуйста, к терапевту.",
+       "Большое спасибо! До свидания.",
+       "Поликлиника, слушаю вас.",
+       "У меня болит сердце, и давление высокое."
+      ],
+      "a": "У меня болит сердце, и давление высокое.",
+      "why": "[[У меня болит сердце, и давление высокое.]]",
+      "say": "У меня болит сердце, и давление высокое."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Запишите меня, пожалуйста, к терапевту.",
+       "Что у вас болит?",
+       "Большое спасибо! До свидания.",
+       "Приём есть завтра в девять или в три часа."
+      ],
+      "a": "Приём есть завтра в девять или в три часа.",
+      "why": "[[Приём есть завтра в девять или в три часа.]]",
+      "say": "Приём есть завтра в девять или в три часа."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я приду к девяти. Куда мне идти?",
+       "Поликлиника, слушаю вас.",
+       "Приём есть завтра в девять или в три часа.",
+       "Большое спасибо! До свидания."
+      ],
+      "a": "Я приду к девяти. Куда мне идти?",
+      "why": "[[Я приду к девяти. Куда мне идти?]]",
+      "say": "Я приду к девяти. Куда мне идти?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Поликлиника, слушаю вас.",
+       "У меня болит сердце, и давление высокое.",
+       "Кабинет номер двенадцать, третий этаж, по коридору налево.",
+       "Приём есть завтра в девять или в три часа."
+      ],
+      "a": "Кабинет номер двенадцать, третий этаж, по коридору налево.",
+      "why": "[[Кабинет номер двенадцать, третий этаж, по коридору налево.]]",
+      "say": "Кабинет номер двенадцать, третий этаж, по коридору налево."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Здравствуйте! Запишите меня, пожалуйста, к терапевту.",
+       "Поликлиника, слушаю вас.",
+       "Приём есть завтра в девять или в три часа.",
+       "Большое спасибо! До свидания."
+      ],
+      "a": "Большое спасибо! До свидания.",
+      "why": "[[Большое спасибо! До свидания.]]",
+      "say": "Большое спасибо! До свидания."
+     },
+     {
+      "t": "mcq",
+      "q": "Bemor kimga yozilmoqchi?",
+      "opts": [
+       "hamshiraga",
+       "terapevtga",
+       "ko‘z shifokoriga",
+       "tish shifokoriga"
+      ],
+      "a": "terapevtga",
+      "why": "[[Запишите меня, пожалуйста, к терапевту.]]",
+      "say": "Здравствуйте! Запишите меня, пожалуйста, к терапевту."
+     },
+     {
+      "t": "mcq",
+      "q": "U qachon keladi?",
+      "opts": [
+       "indinga",
+       "ertaga to‘qqizda",
+       "bugun to‘qqizda",
+       "ertaga uchda"
+      ],
+      "a": "ertaga to‘qqizda",
+      "why": "[[Я приду к девяти.]]",
+      "say": "Приём есть завтра в девять или в три часа. Я приду к девяти. Куда мне идти?"
+     },
+     {
+      "t": "mcq",
+      "q": "Xona qayerda?",
+      "opts": [
+       "uchinchi qavat, chapda",
+       "ikkinchi qavat, o‘ngda",
+       "uchinchi qavat, o‘ngda",
+       "birinchi qavat, chapda"
+      ],
+      "a": "uchinchi qavat, chapda",
+      "why": "[[третий этаж, по коридору налево]]",
+      "say": "Кабинет номер двенадцать, третий этаж, по коридору налево."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Shifokorga borganingiz haqida 4–5 gap yozing (к врачу, по коридору, приём, очередь).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Вчера у меня болел глаз. Утром я пошёл в поликлинику к врачу. Я долго шёл по коридору. К нему была большая очередь. Врач дал мне рецепт.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 126,
+  "title": "18-hafta takrori: datelniy kelishik",
+  "focus": "Sog‘liq haqida gaplashib, datelniyni mustahkamlaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 18-hafta takrori: datelniy kelishik",
+    "min": 12,
+    "explain": "**1. Olmoshlar:** [[мне]], [[тебе]], [[ему]], [[ей]], [[нам]], [[вам]], [[им]], [[кому?]]\n\n**2. Otlar (birlik):**\nerkak va o‘rta rod — **-у / -ю**: [[брату]], [[врачу]], [[учителю]], [[отцу]]\nayol rodi — **-е**: [[маме]], [[сестре]], [[Анне]]; **-ия → -ии**: [[Марии]]; **-ь → -и**: [[дочери]], [[матери]]\nпапа, дедушка, дядя — **-е**: [[папе]], [[дедушке]]\n\n**3. Datelniy qayerda kerak:**\nfe’llar: [[помогать другу]], [[звонить маме]], [[советовать пациенту]], [[мешать отцу]]\nholat: [[Мне холодно.]], o‘tgan — [[Мне было холодно.]], kelasi — [[Мне будет холодно.]]\nyosh: [[Сестре десять лет.]]\n\n**4. Kerak:** [[Мне нужно отдыхать.]] (o‘zgarmaydi)\n[[нужен врач]], [[нужна помощь]], [[нужно лекарство]], [[нужны таблетки]] (otga moslashadi)\n\n**5. Predloglar:** [[к врачу]], [[ко мне]], [[к нему]]; [[по коридору]], [[по телефону]]\n\n**6. Og‘riq — datelniy emas!** у + roditelniy: [[У меня болит голова.]], [[У брата болят зубы.]], [[Вчера у меня болело горло.]]\nSolishtiring: [[Мне плохо.]], lekin [[У меня болит живот.]]\n\n⚠️ **Aldamchilar:** [[больной]] — kasal, [[большой]] — katta; [[живот]] — qorin; [[рецепт]] — dori va taom retsepti; [[пить лекарство]] — dori ichmoq («есть» emas).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Врач помог ___.]] (Annaga)",
+      "opts": [
+       "Анна",
+       "Анной",
+       "Анне",
+       "Анну"
+      ],
+      "a": "Анне",
+      "why": "помочь кому? — [[Врач помог Анне.]]",
+      "sayA": "Врач помог Анне."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ нужна помощь.]] (otamga: отец)",
+      "opts": [
+       "Отца",
+       "Отцу",
+       "Отец",
+       "Отцом"
+      ],
+      "a": "Отцу",
+      "why": "Datelniy + нужна: [[Отцу нужна помощь.]]",
+      "sayA": "Отцу нужна помощь."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мне ___ таблетки.]]",
+      "opts": [
+       "нужно",
+       "нужны",
+       "нужен",
+       "нужна"
+      ],
+      "a": "нужны",
+      "why": "Ko‘plik — нужны: [[Мне нужны таблетки.]]",
+      "sayA": "Мне нужны таблетки."
+     },
+     {
+      "t": "mcq",
+      "q": "[[___ болит голова.]] (mening)",
+      "opts": [
+       "Меня",
+       "Мной",
+       "Мне",
+       "У меня"
+      ],
+      "a": "У меня",
+      "why": "Og‘riq — у + roditelniy: [[У меня болит голова.]]",
+      "sayA": "У меня болит голова."
+     },
+     {
+      "t": "mcq",
+      "q": "«Kecha biz sovqotdik»:",
+      "opts": [
+       "Вчера нам был холодно.",
+       "Вчера нам было холодно.",
+       "Вчера нас было холодно.",
+       "Вчера мы были холодно."
+      ],
+      "a": "Вчера нам было холодно.",
+      "why": "нам + было: [[Вчера нам было холодно.]]",
+      "sayA": "Вчера нам было холодно."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap xato?",
+      "opts": [
+       "Я иду в больницу.",
+       "Я иду в врача.",
+       "Я иду к врачу.",
+       "Я звоню врачу."
+      ],
+      "a": "Я иду в врача.",
+      "why": "Odam oldiga — к: [[Я иду к врачу.]]",
+      "sayA": "Я иду к врачу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Дочери Марии пять лет.]] — ma’nosi?",
+      "opts": [
+       "Mariyaning beshta qizi bor.",
+       "Qizi Mariyadan besh yosh kichik.",
+       "Mariyaning qizi besh yoshda.",
+       "Mariya besh yoshda."
+      ],
+      "a": "Mariyaning qizi besh yoshda.",
+      "why": "[[дочери]] — datelniy (kimga?), [[Марии]] — roditelniy (kimning?).",
+      "say": "Дочери Марии пять лет."
+     },
+     {
+      "t": "gap",
+      "q": "«O‘qituvchiga qo‘ng‘iroq qil» (учитель): Позвони ___.",
+      "a": "учителю",
+      "why": "[[Позвони учителю.]]",
+      "sayA": "Позвони учителю."
+     },
+     {
+      "t": "gap",
+      "q": "«Tishlarim og‘riyapti»: У меня ___ зубы.",
+      "a": "болят",
+      "why": "[[У меня болят зубы.]]",
+      "sayA": "У меня болят зубы."
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "градусник",
+      "pos": "",
+      "uz": "termometr",
+      "ex": "Дай мне градусник, пожалуйста. — Menga termometr ber, iltimos",
+      "pic": "🌡️"
+     },
+     {
+      "w": "нога",
+      "pos": "",
+      "uz": "oyoq",
+      "ex": "Вчера у него болела нога. — Kecha uning oyog‘i og‘ridi",
+      "pic": "🦵"
+     },
+     {
+      "w": "зуб",
+      "pos": "",
+      "uz": "tish",
+      "ex": "Этот зуб не болит. — Bu tish og‘rimayapti",
+      "pic": "🦷"
+     },
+     {
+      "w": "спина",
+      "pos": "",
+      "uz": "orqa, bel",
+      "ex": "Вечером у мамы болит спина. — Kechqurun onamning beli og‘riydi",
+      "pic": "🧍"
+     },
+     {
+      "w": "стоматолог",
+      "pos": "",
+      "uz": "tish shifokori",
+      "ex": "Завтра я пойду к стоматологу. — Ertaga tish shifokoriga boraman",
+      "pic": "🦷"
+     },
+     {
+      "w": "болеть",
+      "pos": "",
+      "uz": "kasal bo‘lmoq, og‘rimoq",
+      "ex": "Зимой я часто болею. — Qishda tez-tez kasal bo‘laman",
+      "pic": "🛌"
+     },
+     {
+      "w": "грипп",
+      "pos": "",
+      "uz": "gripp",
+      "ex": "Зимой часто бывает грипп. — Qishda gripp tez-tez uchraydi",
+      "pic": "🦠"
+     },
+     {
+      "w": "голова",
+      "pos": "",
+      "uz": "bosh",
+      "ex": "У папы болит голова. — Dadamning boshi og‘riyapti",
+      "pic": "🧑"
+     },
+     {
+      "w": "укол",
+      "pos": "",
+      "uz": "ukol",
+      "ex": "Медсестра сделала мне укол. — Hamshira menga ukol qildi",
+      "pic": "💉"
+     },
+     {
+      "w": "сердце",
+      "pos": "",
+      "uz": "yurak",
+      "ex": "Врач слушает моё сердце. — Shifokor yuragimni eshityapti",
+      "pic": "❤️"
+     },
+     {
+      "w": "пациент",
+      "pos": "",
+      "uz": "bemor, patsiyent",
+      "ex": "Пациент ждёт в коридоре. — Bemor yo‘lakda kutyapti",
+      "pic": "🧑‍🦽"
+     },
+     {
+      "w": "давление",
+      "pos": "",
+      "uz": "qon bosimi",
+      "ex": "У бабушки высокое давление. — Buvimning qon bosimi baland",
+      "pic": "🩺"
+     },
+     {
+      "w": "ухо",
+      "pos": "",
+      "uz": "quloq",
+      "ex": "У сестры болит левое ухо. — Singlimning chap qulog‘i og‘riyapti",
+      "pic": "👂"
+     },
+     {
+      "w": "карточка",
+      "pos": "",
+      "uz": "kartochka (tibbiy)",
+      "ex": "Моя карточка в регистратуре. — Tibbiy kartam qabulxonada",
+      "pic": "🗂️"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[стоматолог]] — ma’nosi?",
+      "opts": [
+       "yuk mashinasi",
+       "tish shifokori",
+       "pazl",
+       "kilometr"
+      ],
+      "a": "tish shifokori",
+      "why": "[[Завтра я пойду к стоматологу.]] — Ertaga tish shifokoriga boraman.",
+      "say": "стоматолог"
+     },
+     {
+      "t": "mcq",
+      "q": "«bemor, patsiyent» ruschada qaysi?",
+      "opts": [
+       "сидеть",
+       "говорить",
+       "пациент",
+       "завтрак"
+      ],
+      "a": "пациент",
+      "why": "[[Пациент ждёт в коридоре.]] — Bemor yo‘lakda kutyapti.",
+      "sayA": "пациент"
+     },
+     {
+      "t": "mcq",
+      "q": "«qon bosimi» ruschada qaysi?",
+      "opts": [
+       "давление",
+       "полдень",
+       "солнечный",
+       "жарить"
+      ],
+      "a": "давление",
+      "why": "[[У бабушки высокое давление.]] — Buvimning qon bosimi baland.",
+      "sayA": "давление"
+     },
+     {
+      "t": "mcq",
+      "q": "[[давление]] — ma’nosi?",
+      "opts": [
+       "yurak",
+       "dazmol",
+       "o‘n ikki",
+       "qon bosimi"
+      ],
+      "a": "qon bosimi",
+      "why": "[[У бабушки высокое давление.]] — Buvimning qon bosimi baland.",
+      "say": "давление"
+     },
+     {
+      "t": "mcq",
+      "q": "«tish» ruschada qaysi?",
+      "opts": [
+       "парк",
+       "автор",
+       "повторять",
+       "зуб"
+      ],
+      "a": "зуб",
+      "why": "[[Этот зуб не болит.]] — Bu tish og‘rimayapti.",
+      "sayA": "зуб"
+     },
+     {
+      "t": "mcq",
+      "q": "[[градусник]] — ma’nosi?",
+      "opts": [
+       "ism",
+       "termometr",
+       "jo‘nash",
+       "hafta"
+      ],
+      "a": "termometr",
+      "why": "[[Дай мне градусник, пожалуйста.]] — Menga termometr ber, iltimos.",
+      "say": "градусник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yo‘q",
+       "qaynona (erining onasi)",
+       "kasal bo‘lmoq, og‘rimoq",
+       "zavod"
+      ],
+      "a": "kasal bo‘lmoq, og‘rimoq",
+      "why": "[[болеть]] — kasal bo‘lmoq, og‘rimoq.",
+      "say": "болеть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[болеть]] — ma’nosi?",
+      "opts": [
+       "qavat",
+       "mol, mahsulot",
+       "kasal bo‘lmoq, og‘rimoq",
+       "otkritka"
+      ],
+      "a": "kasal bo‘lmoq, og‘rimoq",
+      "why": "[[Зимой я часто болею.]] — Qishda tez-tez kasal bo‘laman.",
+      "say": "болеть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[нога]] — ma’nosi?",
+      "opts": [
+       "hech qachon",
+       "balkon",
+       "nikoh to‘yi",
+       "oyoq"
+      ],
+      "a": "oyoq",
+      "why": "[[Вчера у него болела нога.]] — Kecha uning oyog‘i og‘ridi.",
+      "say": "нога"
+     },
+     {
+      "t": "mcq",
+      "q": "«bosh» ruschada qaysi?",
+      "opts": [
+       "транспорт",
+       "голова",
+       "дрова",
+       "восемь"
+      ],
+      "a": "голова",
+      "why": "[[У папы болит голова.]] — Dadamning boshi og‘riyapti.",
+      "sayA": "голова"
+     },
+     {
+      "t": "mcq",
+      "q": "«orqa, bel» ruschada qaysi?",
+      "opts": [
+       "спина",
+       "вставать",
+       "позавчера",
+       "карта"
+      ],
+      "a": "спина",
+      "why": "[[Вечером у мамы болит спина.]] — Kechqurun onamning beli og‘riydi.",
+      "sayA": "спина"
+     },
+     {
+      "t": "mcq",
+      "q": "«kasal bo‘lmoq, og‘rimoq» ruschada qaysi?",
+      "opts": [
+       "болеть",
+       "гладить",
+       "прогулка",
+       "болтать"
+      ],
+      "a": "болеть",
+      "why": "[[Зимой я часто болею.]] — Qishda tez-tez kasal bo‘laman.",
+      "sayA": "болеть"
+     },
+     {
+      "t": "mcq",
+      "q": "«tish shifokori» ruschada qaysi?",
+      "opts": [
+       "куртка",
+       "стоматолог",
+       "неделя",
+       "топор"
+      ],
+      "a": "стоматолог",
+      "why": "[[Завтра я пойду к стоматологу.]] — Ertaga tish shifokoriga boraman.",
+      "sayA": "стоматолог"
+     },
+     {
+      "t": "mcq",
+      "q": "[[зуб]] — ma’nosi?",
+      "opts": [
+       "yosh",
+       "gramm",
+       "tish",
+       "parda"
+      ],
+      "a": "tish",
+      "why": "[[Этот зуб не болит.]] — Bu tish og‘rimayapti.",
+      "say": "зуб"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "pastda",
+       "daraxt, yog‘och",
+       "ukol",
+       "qon bosimi"
+      ],
+      "a": "qon bosimi",
+      "why": "[[давление]] — qon bosimi.",
+      "say": "давление"
+     },
+     {
+      "t": "mcq",
+      "q": "«yurak» ruschada qaysi?",
+      "opts": [
+       "жить",
+       "подъезд",
+       "дружить",
+       "сердце"
+      ],
+      "a": "сердце",
+      "why": "[[Врач слушает моё сердце.]] — Shifokor yuragimni eshityapti.",
+      "sayA": "сердце"
+     },
+     {
+      "t": "mcq",
+      "q": "[[спина]] — ma’nosi?",
+      "opts": [
+       "besh yuz",
+       "tanimoq, tanib qolmoq",
+       "uchrashuv",
+       "orqa, bel"
+      ],
+      "a": "orqa, bel",
+      "why": "[[Вечером у мамы болит спина.]] — Kechqurun onamning beli og‘riydi.",
+      "say": "спина"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пациент]] — ma’nosi?",
+      "opts": [
+       "televizor",
+       "qabulxona (poliklinikada)",
+       "bemor, patsiyent",
+       "tush payti"
+      ],
+      "a": "bemor, patsiyent",
+      "why": "[[Пациент ждёт в коридоре.]] — Bemor yo‘lakda kutyapti.",
+      "say": "пациент"
+     },
+     {
+      "t": "mcq",
+      "q": "[[укол]] — ma’nosi?",
+      "opts": [
+       "karusel, aylanma o‘yin",
+       "pochtachi",
+       "stansiya, bekat (metro)",
+       "ukol"
+      ],
+      "a": "ukol",
+      "why": "[[Медсестра сделала мне укол.]] — Hamshira menga ukol qildi.",
+      "say": "укол"
+     },
+     {
+      "t": "mcq",
+      "q": "[[голова]] — ma’nosi?",
+      "opts": [
+       "bosh",
+       "davra; kompaniya",
+       "yomg‘ir",
+       "qabulxona (poliklinikada)"
+      ],
+      "a": "bosh",
+      "why": "[[У папы болит голова.]] — Dadamning boshi og‘riyapti.",
+      "say": "голова"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ухо]] — ma’nosi?",
+      "opts": [
+       "ming",
+       "ekskursiya",
+       "quloq",
+       "parda"
+      ],
+      "a": "quloq",
+      "why": "[[У сестры болит левое ухо.]] — Singlimning chap qulog‘i og‘riyapti.",
+      "say": "ухо"
+     },
+     {
+      "t": "mcq",
+      "q": "«quloq» ruschada qaysi?",
+      "opts": [
+       "мыть",
+       "дети",
+       "ухо",
+       "сторона"
+      ],
+      "a": "ухо",
+      "why": "[[У сестры болит левое ухо.]] — Singlimning chap qulog‘i og‘riyapti.",
+      "sayA": "ухо"
+     },
+     {
+      "t": "mcq",
+      "q": "«kartochka (tibbiy)» ruschada qaysi?",
+      "opts": [
+       "карточка",
+       "попугай",
+       "четверть",
+       "кошка"
+      ],
+      "a": "карточка",
+      "why": "[[Моя карточка в регистратуре.]] — Tibbiy kartam qabulxonada.",
+      "sayA": "карточка"
+     },
+     {
+      "t": "mcq",
+      "q": "«gripp» ruschada qaysi?",
+      "opts": [
+       "чёрный",
+       "грузовик",
+       "наверху",
+       "грипп"
+      ],
+      "a": "грипп",
+      "why": "[[Зимой часто бывает грипп.]] — Qishda gripp tez-tez uchraydi.",
+      "sayA": "грипп"
+     },
+     {
+      "t": "mcq",
+      "q": "«termometr» ruschada qaysi?",
+      "opts": [
+       "знать",
+       "стол",
+       "новость",
+       "градусник"
+      ],
+      "a": "градусник",
+      "why": "[[Дай мне градусник, пожалуйста.]] — Menga termometr ber, iltimos.",
+      "sayA": "градусник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kechikmoq",
+       "tish",
+       "dush",
+       "tinglamoq"
+      ],
+      "a": "tish",
+      "why": "[[зуб]] — tish.",
+      "say": "зуб"
+     },
+     {
+      "t": "mcq",
+      "q": "«ukol» ruschada qaysi?",
+      "opts": [
+       "праздновать",
+       "ответ",
+       "дверь",
+       "укол"
+      ],
+      "a": "укол",
+      "why": "[[Медсестра сделала мне укол.]] — Hamshira menga ukol qildi.",
+      "sayA": "укол"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сердце]] — ma’nosi?",
+      "opts": [
+       "o‘tirmoq",
+       "supurgi",
+       "yurak",
+       "muallif"
+      ],
+      "a": "yurak",
+      "why": "[[Врач слушает моё сердце.]] — Shifokor yuragimni eshityapti.",
+      "say": "сердце"
+     },
+     {
+      "t": "mcq",
+      "q": "[[карточка]] — ma’nosi?",
+      "opts": [
+       "singil (erkalab)",
+       "svetofor",
+       "kartochka (tibbiy)",
+       "kiosk, do‘koncha"
+      ],
+      "a": "kartochka (tibbiy)",
+      "why": "[[Моя карточка в регистратуре.]] — Tibbiy kartam qabulxonada.",
+      "say": "карточка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tengdosh",
+       "bank",
+       "stadion",
+       "orqa, bel"
+      ],
+      "a": "orqa, bel",
+      "why": "[[спина]] — orqa, bel.",
+      "say": "спина"
+     },
+     {
+      "t": "mcq",
+      "q": "«oyoq» ruschada qaysi?",
+      "opts": [
+       "мир",
+       "терапевт",
+       "нога",
+       "мороженое"
+      ],
+      "a": "нога",
+      "why": "[[Вчера у него болела нога.]] — Kecha uning oyog‘i og‘ridi.",
+      "sayA": "нога"
+     },
+     {
+      "t": "mcq",
+      "q": "[[грипп]] — ma’nosi?",
+      "opts": [
+       "qimmat (qimmatga)",
+       "(piyoda) borib turmoq, yurmoq",
+       "gripp",
+       "egizaklar"
+      ],
+      "a": "gripp",
+      "why": "[[Зимой часто бывает грипп.]] — Qishda gripp tez-tez uchraydi.",
+      "say": "грипп"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В декабре вся семья Алишера болела. Первым заболел маленький Тимур.\nУ него были насморк и кашель, ему было то жарко, то холодно.\nМама позвонила врачу, и врач приехала к ним домой.\n«Ребёнку нужно лежать и много пить, — сказала она. — И ему нужен этот сироп».\nНа следующий день у мамы болело горло, а у папы — голова.\nМаме и папе тоже нужны были таблетки.\nПотом заболела бабушка. Врач советовала бабушке отдыхать и не вставать.\nТолько Алишеру было хорошо. Он ходил в аптеку, готовил суп и давал всем лекарства.\nОн звонил дяде Ивану и спрашивал его: «Как готовить куриный суп?»\nДядя объяснял ему рецепт по телефону.\nВечером Алишер читал Тимуру сказки, а бабушке — газету.\nЧерез неделю всем было уже хорошо. Мама сказала Алишеру: «Спасибо, доктор!»\n«Пожалуйста! — ответил он. — Но теперь мне нужен отпуск. И торт!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Birinchi bo‘lib kim kasal bo‘ldi?",
+      "opts": [
+       "onam",
+       "Alisher",
+       "Timur",
+       "buvi"
+      ],
+      "a": "Timur",
+      "why": "[[Первым заболел маленький Тимур.]]",
+      "sayA": "Первым заболел маленький Тимур."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisherga sho‘rva retseptini kim aytdi?",
+      "opts": [
+       "amaki Ivan",
+       "onasi",
+       "buvi",
+       "shifokor"
+      ],
+      "a": "amaki Ivan",
+      "why": "[[Дядя объяснял ему рецепт по телефону.]]",
+      "sayA": "Дядя объяснял ему рецепт по телефону."
+     },
+     {
+      "t": "mcq",
+      "q": "Oxirida Alisher nima so‘radi?",
+      "opts": [
+       "pul",
+       "dori va choy",
+       "yangi telefon",
+       "dam olish va tort"
+      ],
+      "a": "dam olish va tort",
+      "why": "[[теперь мне нужен отпуск. И торт!]]",
+      "sayA": "теперь мне нужен отпуск. И торт!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Do‘stga maslahat",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Привет, Максим! Почему ты такой грустный?\nB: Мне плохо. У меня болит спина, и ночью я не спал.\nA: Тебе нужно пойти к врачу!\nB: Я уже был у врача. Она дала мне мазь.\nA: И что она тебе посоветовала?\nB: Не сидеть весь день и каждый вечер гулять по парку.\nA: Отличный совет! Я пойду с тобой.\nB: Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?\nA: Да, ей нужны витамины и сироп.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Отличный совет! Я пойду с тобой.",
+       "Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?",
+       "Привет, Максим! Почему ты такой грустный?",
+       "И что она тебе посоветовала?"
+      ],
+      "a": "Привет, Максим! Почему ты такой грустный?",
+      "why": "[[Привет, Максим! Почему ты такой грустный?]]",
+      "say": "Привет, Максим! Почему ты такой грустный?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я уже был у врача. Она дала мне мазь.",
+       "Мне плохо. У меня болит спина, и ночью я не спал.",
+       "Да, ей нужны витамины и сироп.",
+       "Тебе нужно пойти к врачу!"
+      ],
+      "a": "Мне плохо. У меня болит спина, и ночью я не спал.",
+      "why": "[[Мне плохо. У меня болит спина, и ночью я не спал.]]",
+      "say": "Мне плохо. У меня болит спина, и ночью я не спал."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не сидеть весь день и каждый вечер гулять по парку.",
+       "И что она тебе посоветовала?",
+       "Тебе нужно пойти к врачу!",
+       "Да, ей нужны витамины и сироп."
+      ],
+      "a": "Тебе нужно пойти к врачу!",
+      "why": "[[Тебе нужно пойти к врачу!]]",
+      "say": "Тебе нужно пойти к врачу!"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "И что она тебе посоветовала?",
+       "Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?",
+       "Тебе нужно пойти к врачу!",
+       "Я уже был у врача. Она дала мне мазь."
+      ],
+      "a": "Я уже был у врача. Она дала мне мазь.",
+      "why": "[[Я уже был у врача. Она дала мне мазь.]]",
+      "say": "Я уже был у врача. Она дала мне мазь."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я уже был у врача. Она дала мне мазь.",
+       "Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?",
+       "Тебе нужно пойти к врачу!",
+       "И что она тебе посоветовала?"
+      ],
+      "a": "И что она тебе посоветовала?",
+      "why": "[[И что она тебе посоветовала?]]",
+      "say": "И что она тебе посоветовала?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не сидеть весь день и каждый вечер гулять по парку.",
+       "Да, ей нужны витамины и сироп.",
+       "Привет, Максим! Почему ты такой грустный?",
+       "Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?"
+      ],
+      "a": "Не сидеть весь день и каждый вечер гулять по парку.",
+      "why": "[[Не сидеть весь день и каждый вечер гулять по парку.]]",
+      "say": "Не сидеть весь день и каждый вечер гулять по парку."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Отличный совет! Я пойду с тобой.",
+       "Мне плохо. У меня болит спина, и ночью я не спал.",
+       "Тебе нужно пойти к врачу!",
+       "Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?"
+      ],
+      "a": "Отличный совет! Я пойду с тобой.",
+      "why": "[[Отличный совет! Я пойду с тобой.]]",
+      "say": "Отличный совет! Я пойду с тобой."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет, Максим! Почему ты такой грустный?",
+       "Мне плохо. У меня болит спина, и ночью я не спал.",
+       "Отличный совет! Я пойду с тобой.",
+       "Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?"
+      ],
+      "a": "Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?",
+      "why": "[[Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?]]",
+      "say": "Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет, Максим! Почему ты такой грустный?",
+       "Я уже был у врача. Она дала мне мазь.",
+       "Тебе нужно пойти к врачу!",
+       "Да, ей нужны витамины и сироп."
+      ],
+      "a": "Да, ей нужны витамины и сироп.",
+      "why": "[[Да, ей нужны витамины и сироп.]]",
+      "say": "Да, ей нужны витамины и сироп."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksimning qayeri og‘riyapti?",
+      "opts": [
+       "oyog‘i",
+       "boshi",
+       "tishi",
+       "beli (orqasi)"
+      ],
+      "a": "beli (orqasi)",
+      "why": "[[У меня болит спина, и ночью я не спал.]]",
+      "say": "Мне плохо. У меня болит спина, и ночью я не спал."
+     },
+     {
+      "t": "mcq",
+      "q": "Shifokor unga nima berdi?",
+      "opts": [
+       "ukol",
+       "sirop",
+       "vitamin",
+       "malham"
+      ],
+      "a": "malham",
+      "why": "[[Она дала мне мазь.]]",
+      "say": "Я уже был у врача. Она дала мне мазь."
+     },
+     {
+      "t": "mcq",
+      "q": "Singlisiga nima kerak?",
+      "opts": [
+       "malham va bint",
+       "termometr",
+       "tabletka",
+       "vitamin va sirop"
+      ],
+      "a": "vitamin va sirop",
+      "why": "[[ей нужны витамины и сироп]]",
+      "say": "Спасибо! А что нужно твоей сестре? Ты идёшь в аптеку? Да, ей нужны витамины и сироп."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Oilangizda kim kasal bo‘lgan edi, qayeri og‘ridi, unga nima kerak bo‘ldi, siz qanday yordam berdingiz? 5–6 gap yozing.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 15,
+    "min_words": 15,
+    "model": "Зимой моя бабушка болела. У бабушки болели голова и горло, и ей было холодно. Мама позвонила врачу. Врач сказал: «Вам нужно отдыхать и пить чай». Я пошёл в аптеку и купил бабушке таблетки и сироп. Вечером я читал ей книгу. Через неделю бабушке было хорошо!",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,4781 @@
+[
+ {
+  "day": 155,
+  "title": "Мочь: men qila olaman",
+  "focus": "Nima qila olishingiz va nima qila olmasligingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Мочь: men qila olaman",
+    "min": 12,
+    "explain": "[[мочь]] — qila olmoq (kuchi, vaqti, imkoni bor). Undan keyin **infinitiv** keladi.\n\n**Hozirgi zamon (г va ж almashadi):**\nя — [[могу]]\nты — [[можешь]]\nон, она — [[может]]\nмы — [[можем]]\nвы — [[можете]]\nони — [[могут]]\nEsda tuting: faqat я va они da **г**, qolganida **ж**. Urg‘u: mogU, mOzhesh, mOgut (могУ, мОжешь, мОгут).\n\n[[Я могу помочь тебе.]] — Men senga yordam bera olaman.\n[[Ты можешь починить кран?]] — Jo‘mrakni tuzata olasanmi?\n[[Он не может поднять мешок.]] — U qopni ko‘tara olmaydi.\n[[Мы можем купить билеты сегодня.]] — Biz chiptalarni bugun sotib olishimiz mumkin.\n[[Вы можете говорить громко?]] — Baland gapira olasizmi?\n[[Они не могут ждать.]] — Ular kuta olishmaydi.\n[[Сегодня я не могу, я занят.]] — Bugun qila olmayman, bandman.\n[[Может быть, завтра.]] — Balki ertaga.\n\n**O‘zbekcha bilan farqi:** o‘zbekchada «-a olmoq» fe’lga qo‘shiladi, ruschada esa [[могу]] alohida so‘z, undan keyin infinitiv turadi. Inkor [[не]] uning oldida: [[не могу прийти]].\n**Можно va мочь:** [[можно]] shaxssiz («mumkin»), [[мочь]] esa shaxsga qarab tuslanadi.\n⚠️ Aldamchi: [[кран]] — ham jo‘mrak, ham yuk ko‘taradigan kran. [[Может быть]] — «balki»; bu ibora tuslanmaydi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Я ___ помочь вам.]]",
+      "opts": [
+       "может",
+       "можешь",
+       "могут",
+       "могу"
+      ],
+      "a": "могу",
+      "why": "я — [[могу]].",
+      "sayA": "Я могу помочь вам."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы ___ купить билеты завтра.]]",
+      "opts": [
+       "могут",
+       "можем",
+       "можете",
+       "могем"
+      ],
+      "a": "можем",
+      "why": "мы da г emas, ж: [[можем]].",
+      "sayA": "Мы можем купить билеты завтра."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Они не ___ ждать.]]",
+      "opts": [
+       "можем",
+       "могут",
+       "может",
+       "можут"
+      ],
+      "a": "могут",
+      "why": "они da г qaytadi: [[могут]].",
+      "sayA": "Они не могут ждать."
+     },
+     {
+      "t": "mcq",
+      "q": "«U (yigit) qopni ko‘tara olmaydi»:",
+      "opts": [
+       "Он не может поднять мешок.",
+       "Он может не поднял мешок.",
+       "Он не может поднимет мешок.",
+       "Он не могу поднять мешок."
+      ],
+      "a": "Он не может поднять мешок.",
+      "why": "Мочь + infinitiv: [[не может поднять]].",
+      "sayA": "не может поднять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Может быть, завтра.]] — ma’nosi?",
+      "opts": [
+       "Ertaga albatta.",
+       "Ertaga bo‘la oladi.",
+       "Balki ertaga.",
+       "Ertaga mumkin emas."
+      ],
+      "a": "Balki ertaga.",
+      "why": "[[может быть]] — balki.",
+      "say": "Может быть, завтра."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ты ___ починить кран?]]",
+      "opts": [
+       "могешь",
+       "можете",
+       "могу",
+       "можешь"
+      ],
+      "a": "можешь",
+      "why": "ты — [[можешь]].",
+      "sayA": "Ты можешь починить кран?"
+     },
+     {
+      "t": "gap",
+      "q": "«Siz kuta olasizmi?»: Вы ___ подождать?",
+      "a": "можете",
+      "why": "вы — [[можете]].",
+      "sayA": "можете"
+     },
+     {
+      "t": "gap",
+      "q": "«Men bugun qila olmayman» (мочь): Сегодня я не ___.",
+      "a": "могу",
+      "why": "я — [[могу]].",
+      "sayA": "могу"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "мочь",
+      "pos": "",
+      "uz": "qila olmoq",
+      "ex": "Я не могу открыть дверь. — Men eshikni ocha olmayapman",
+      "pic": "💪"
+     },
+     {
+      "w": "поднимать",
+      "pos": "",
+      "uz": "ko‘tarmoq",
+      "ex": "Не надо поднимать тяжёлый мешок. — Og‘ir qopni ko‘tarma",
+      "pic": "🏋️"
+     },
+     {
+      "w": "тащить",
+      "pos": "",
+      "uz": "sudramoq, sudrab olib bormoq",
+      "ex": "Он не может тащить этот мешок. — U bu qopni sudray olmaydi",
+      "pic": "🧺"
+     },
+     {
+      "w": "толкать",
+      "pos": "",
+      "uz": "itarmoq",
+      "ex": "Машина стоит, надо толкать её. — Mashina turib qoldi, uni itarish kerak",
+      "pic": "🚗"
+     },
+     {
+      "w": "тянуть",
+      "pos": "",
+      "uz": "tortmoq",
+      "ex": "Тяни верёвку сильнее! — Arqonni kuchliroq tort!",
+      "pic": "🪢"
+     },
+     {
+      "w": "тяжесть",
+      "pos": "",
+      "uz": "og‘irlik, yuk",
+      "ex": "Я не могу поднять такую тяжесть. — Bunday og‘irlikni ko‘tara olmayman",
+      "pic": "⚖️"
+     },
+     {
+      "w": "дрель",
+      "pos": "",
+      "uz": "drel, parma",
+      "ex": "У папы есть новая дрель. — Dadamning yangi dreli bor",
+      "pic": "🔩"
+     },
+     {
+      "w": "крутить",
+      "pos": "",
+      "uz": "burab aylantirmoq",
+      "ex": "Я не могу крутить этот кран. — Bu jo‘mrakni bura olmayapman",
+      "pic": "🔄"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«og‘irlik, yuk» ruschada qaysi?",
+      "opts": [
+       "тяжесть",
+       "скоро",
+       "пруд",
+       "записка"
+      ],
+      "a": "тяжесть",
+      "why": "[[Я не могу поднять такую тяжесть.]] — Bunday og‘irlikni ko‘tara olmayman.",
+      "sayA": "тяжесть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дрель]] — ma’nosi?",
+      "opts": [
+       "drel, parma",
+       "deraza",
+       "oshxona (maktab, ishxona)",
+       "ruletka (o‘lchov tasmasi)"
+      ],
+      "a": "drel, parma",
+      "why": "[[У папы есть новая дрель.]] — Dadamning yangi dreli bor.",
+      "say": "дрель"
+     },
+     {
+      "t": "mcq",
+      "q": "«drel, parma» ruschada qaysi?",
+      "opts": [
+       "балет",
+       "дрель",
+       "столица",
+       "ответ"
+      ],
+      "a": "дрель",
+      "why": "[[У папы есть новая дрель.]] — Dadamning yangi dreli bor.",
+      "sayA": "дрель"
+     },
+     {
+      "t": "mcq",
+      "q": "«burab aylantirmoq» ruschada qaysi?",
+      "opts": [
+       "крутить",
+       "результат",
+       "кот",
+       "расчёска"
+      ],
+      "a": "крутить",
+      "why": "[[Я не могу крутить этот кран.]] — Bu jo‘mrakni bura olmayapman.",
+      "sayA": "крутить"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "qaynota (xotinining otasi)",
+       "og‘irlik, yuk",
+       "serial",
+       "haydovchi"
+      ],
+      "a": "og‘irlik, yuk",
+      "why": "[[тяжесть]] — og‘irlik, yuk.",
+      "say": "тяжесть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тяжесть]] — ma’nosi?",
+      "opts": [
+       "shapka, qalpoq",
+       "tanbeh, izoh",
+       "vitamin",
+       "og‘irlik, yuk"
+      ],
+      "a": "og‘irlik, yuk",
+      "why": "[[Я не могу поднять такую тяжесть.]] — Bunday og‘irlikni ko‘tara olmayman.",
+      "say": "тяжесть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поднимать]] — ma’nosi?",
+      "opts": [
+       "kashta tikmoq",
+       "yoqmoq",
+       "jeton",
+       "ko‘tarmoq"
+      ],
+      "a": "ko‘tarmoq",
+      "why": "[[Не надо поднимать тяжёлый мешок.]] — Og‘ir qopni ko‘tarma.",
+      "say": "поднимать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[крутить]] — ma’nosi?",
+      "opts": [
+       "tahlil (analiz)",
+       "burab aylantirmoq",
+       "tengdosh",
+       "garaj"
+      ],
+      "a": "burab aylantirmoq",
+      "why": "[[Я не могу крутить этот кран.]] — Bu jo‘mrakni bura olmayapman.",
+      "say": "крутить"
+     },
+     {
+      "t": "mcq",
+      "q": "«tortmoq» ruschada qaysi?",
+      "opts": [
+       "тянуть",
+       "купюра",
+       "прогулка",
+       "дым"
+      ],
+      "a": "тянуть",
+      "why": "[[Тяни верёвку сильнее!]] — Arqonni kuchliroq tort!.",
+      "sayA": "тянуть"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "(soat) mili",
+       "ko‘tarmoq",
+       "yuvmoq",
+       "menyu"
+      ],
+      "a": "ko‘tarmoq",
+      "why": "[[поднимать]] — ko‘tarmoq.",
+      "say": "поднимать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тащить]] — ma’nosi?",
+      "opts": [
+       "rasm chizish",
+       "birinchi sinf o‘quvchisi",
+       "eshik",
+       "sudramoq, sudrab olib bormoq"
+      ],
+      "a": "sudramoq, sudrab olib bormoq",
+      "why": "[[Он не может тащить этот мешок.]] — U bu qopni sudray olmaydi.",
+      "say": "тащить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[толкать]] — ma’nosi?",
+      "opts": [
+       "itarmoq",
+       "xarita; karta",
+       "tushlik",
+       "kesmoq"
+      ],
+      "a": "itarmoq",
+      "why": "[[Машина стоит, надо толкать её.]] — Mashina turib qoldi, uni itarish kerak.",
+      "say": "толкать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мочь]] — ma’nosi?",
+      "opts": [
+       "xaridor",
+       "qila olmoq",
+       "yemoq",
+       "raqam belgisi"
+      ],
+      "a": "qila olmoq",
+      "why": "[[Я не могу открыть дверь.]] — Men eshikni ocha olmayapman.",
+      "say": "мочь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tayyorlamoq, pishirmoq",
+       "nol",
+       "stakan",
+       "sudramoq, sudrab olib bormoq"
+      ],
+      "a": "sudramoq, sudrab olib bormoq",
+      "why": "[[тащить]] — sudramoq, sudrab olib bormoq.",
+      "say": "тащить"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kasal bo‘lmoq, og‘rimoq",
+       "cho‘milmoq",
+       "mangal (kabob pishirgich)",
+       "burab aylantirmoq"
+      ],
+      "a": "burab aylantirmoq",
+      "why": "[[крутить]] — burab aylantirmoq.",
+      "say": "крутить"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘tarmoq» ruschada qaysi?",
+      "opts": [
+       "джинсы",
+       "аудитория",
+       "бульвар",
+       "поднимать"
+      ],
+      "a": "поднимать",
+      "why": "[[Не надо поднимать тяжёлый мешок.]] — Og‘ir qopni ko‘tarma.",
+      "sayA": "поднимать"
+     },
+     {
+      "t": "mcq",
+      "q": "«itarmoq» ruschada qaysi?",
+      "opts": [
+       "толкать",
+       "учитель",
+       "пассажир",
+       "посылка"
+      ],
+      "a": "толкать",
+      "why": "[[Машина стоит, надо толкать её.]] — Mashina turib qoldi, uni itarish kerak.",
+      "sayA": "толкать"
+     },
+     {
+      "t": "mcq",
+      "q": "«sudramoq, sudrab olib bormoq» ruschada qaysi?",
+      "opts": [
+       "тащить",
+       "слева",
+       "время",
+       "отец"
+      ],
+      "a": "тащить",
+      "why": "[[Он не может тащить этот мешок.]] — U bu qopni sudray olmaydi.",
+      "sayA": "тащить"
+     },
+     {
+      "t": "mcq",
+      "q": "«qila olmoq» ruschada qaysi?",
+      "opts": [
+       "мочь",
+       "сердце",
+       "линейка",
+       "обратно"
+      ],
+      "a": "мочь",
+      "why": "[[Я не могу открыть дверь.]] — Men eshikni ocha olmayapman.",
+      "sayA": "мочь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тянуть]] — ma’nosi?",
+      "opts": [
+       "egizaklar",
+       "muzey",
+       "kuy, ohang",
+       "tortmoq"
+      ],
+      "a": "tortmoq",
+      "why": "[[Тяни верёвку сильнее!]] — Arqonni kuchliroq tort!.",
+      "say": "тянуть"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Утром на кухне сломался кран. Вода шла и шла.\n— Мастер может прийти только вечером, — сказала мама.\n— Я могу починить кран! — сказал папа и взял инструмент.\nОн работал час. Кран не работал, и теперь не работала ещё и лампа.\n— Папа, можно я посмотрю? — спросила Лола. Ей десять лет.\n— Ты не можешь чинить кран, ты ещё маленькая! — ответил брат Тимур.\nЛола взяла отвёртку и тихо села у крана.\nЧерез пять минут она сказала: «Готово!»\nВода не шла. Все смотрели на Лолу и молчали.\n— Где ты научилась? — спросил папа.\n— Дедушка чинит всё дома, а я всегда сижу рядом и смотрю.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Usta qachon kela oladi?",
+      "opts": [
+       "ertaga",
+       "hozir",
+       "faqat kechqurun",
+       "tushda"
+      ],
+      "a": "faqat kechqurun",
+      "why": "[[Мастер может прийти только вечером.]]",
+      "sayA": "Мастер может прийти только вечером."
+     },
+     {
+      "t": "mcq",
+      "q": "Jo‘mrakni kim tuzatdi?",
+      "opts": [
+       "Timur",
+       "dada",
+       "Lola",
+       "usta"
+      ],
+      "a": "Lola",
+      "why": "[[Через пять минут она сказала: «Готово!»]]",
+      "sayA": "Через пять минут она сказала: «Готово!»"
+     },
+     {
+      "t": "mcq",
+      "q": "Lola buni qayerda o‘rgangan?",
+      "opts": [
+       "dadasidan",
+       "bobosining yonida",
+       "maktabda",
+       "internetda"
+      ],
+      "a": "bobosining yonida",
+      "why": "[[Дедушка чинит всё дома, а я всегда сижу рядом и смотрю.]]",
+      "sayA": "Дедушка чинит всё дома, а я всегда сижу рядом и смотрю."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Помоги мне!",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Максим, ты можешь мне помочь?\nB: Конечно, могу. Что нужно сделать?\nA: Надо поднять этот мешок на третий этаж.\nB: Ой, какой тяжёлый! Один я не могу.\nA: Давай вместе. Анна тоже может помочь.\nB: Нет, она сегодня не может, у неё урок.\nA: Ладно, мы можем сделать это вдвоём.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Давай вместе. Анна тоже может помочь.",
+       "Надо поднять этот мешок на третий этаж.",
+       "Конечно, могу. Что нужно сделать?",
+       "Максим, ты можешь мне помочь?"
+      ],
+      "a": "Максим, ты можешь мне помочь?",
+      "why": "[[Максим, ты можешь мне помочь?]]",
+      "say": "Максим, ты можешь мне помочь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Конечно, могу. Что нужно сделать?",
+       "Ой, какой тяжёлый! Один я не могу.",
+       "Давай вместе. Анна тоже может помочь.",
+       "Максим, ты можешь мне помочь?"
+      ],
+      "a": "Конечно, могу. Что нужно сделать?",
+      "why": "[[Конечно, могу. Что нужно сделать?]]",
+      "say": "Конечно, могу. Что нужно сделать?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Максим, ты можешь мне помочь?",
+       "Надо поднять этот мешок на третий этаж.",
+       "Нет, она сегодня не может, у неё урок.",
+       "Конечно, могу. Что нужно сделать?"
+      ],
+      "a": "Надо поднять этот мешок на третий этаж.",
+      "why": "[[Надо поднять этот мешок на третий этаж.]]",
+      "say": "Надо поднять этот мешок на третий этаж."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ой, какой тяжёлый! Один я не могу.",
+       "Конечно, могу. Что нужно сделать?",
+       "Нет, она сегодня не может, у неё урок.",
+       "Ладно, мы можем сделать это вдвоём."
+      ],
+      "a": "Ой, какой тяжёлый! Один я не могу.",
+      "why": "[[Ой, какой тяжёлый! Один я не могу.]]",
+      "say": "Ой, какой тяжёлый! Один я не могу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Конечно, могу. Что нужно сделать?",
+       "Надо поднять этот мешок на третий этаж.",
+       "Давай вместе. Анна тоже может помочь.",
+       "Максим, ты можешь мне помочь?"
+      ],
+      "a": "Давай вместе. Анна тоже может помочь.",
+      "why": "[[Давай вместе. Анна тоже может помочь.]]",
+      "say": "Давай вместе. Анна тоже может помочь."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ой, какой тяжёлый! Один я не могу.",
+       "Нет, она сегодня не может, у неё урок.",
+       "Ладно, мы можем сделать это вдвоём.",
+       "Давай вместе. Анна тоже может помочь."
+      ],
+      "a": "Нет, она сегодня не может, у неё урок.",
+      "why": "[[Нет, она сегодня не может, у неё урок.]]",
+      "say": "Нет, она сегодня не может, у неё урок."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Ладно, мы можем сделать это вдвоём.",
+       "Нет, она сегодня не может, у неё урок.",
+       "Максим, ты можешь мне помочь?",
+       "Конечно, могу. Что нужно сделать?"
+      ],
+      "a": "Ладно, мы можем сделать это вдвоём.",
+      "why": "[[Ладно, мы можем сделать это вдвоём.]]",
+      "say": "Ладно, мы можем сделать это вдвоём."
+     },
+     {
+      "t": "mcq",
+      "q": "Nima qilish kerak?",
+      "opts": [
+       "qopni uchinchi qavatga ko‘tarish",
+       "eshikni tuzatish",
+       "mix qoqish",
+       "qopni sotish"
+      ],
+      "a": "qopni uchinchi qavatga ko‘tarish",
+      "why": "[[Надо поднять этот мешок на третий этаж.]]",
+      "say": "Надо поднять этот мешок на третий этаж."
+     },
+     {
+      "t": "mcq",
+      "q": "Maksim nega bir o‘zi qila olmaydi?",
+      "opts": [
+       "qo‘li og‘riyapti",
+       "lift ishlamayapti",
+       "qop og‘ir",
+       "vaqti yo‘q"
+      ],
+      "a": "qop og‘ir",
+      "why": "[[Ой, какой тяжёлый! Один я не могу.]]",
+      "say": "Ой, какой тяжёлый! Один я не могу."
+     },
+     {
+      "t": "mcq",
+      "q": "Anna nega yordam bera olmaydi?",
+      "opts": [
+       "uyda emas",
+       "kasal",
+       "uxlayapti",
+       "darsi bor"
+      ],
+      "a": "darsi bor",
+      "why": "[[Она сегодня не может, у неё урок.]]",
+      "say": "Нет, она сегодня не может, у неё урок."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Uyda nima qila olasiz va nima qila olmaysiz? Oilangiz haqida ham yozing (мочь bilan).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 25,
+    "min_words": 25,
+    "model": "Я могу чинить стул и готовить ужин. Я не могу поднять тяжёлый мешок. Мой папа может починить всё, у него есть хороший инструмент. Моя мама может работать весь день. Мы можем вместе убирать дом.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 156,
+  "title": "Мог, могла, смогу",
+  "focus": "Kecha nima qila olganingizni va ertaga nima qila olishingizni aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Мог, могла, смогу",
+    "min": 12,
+    "explain": "**Мочь — o‘tgan zamon:**\nон — [[мог]] (**-л** yo‘q!)\nона — [[могла]]\nоно — [[могло]]\nони, мы, вы — [[могли]]\nUrg‘u oxirida: mogLA (моглА), моглО, моглИ.\n\n[[Вчера я не мог спать.]] — Kecha uxlay olmadim (erkak gapiradi).\n[[Она не могла найти ключ.]] — U kalitni topa olmadi.\n[[Мы могли гулять весь день.]] — Biz kun bo‘yi sayr qila olardik.\n\n**Kelasi zamon:** [[смочь]] — tugallangan juftlik: [[смогу]], [[сможешь]], [[сможет]], [[сможем]], [[сможете]], [[смогут]].\n[[Завтра я смогу прийти.]] — Ertaga kela olaman.\n[[Ты сможешь позвонить вечером?]] — Kechqurun telefon qila olasanmi?\n[[Она не сможет сдать экзамен.]] — U imtihonni topshira olmaydi.\n«Буду мочь» deyilmaydi, har doim [[смогу]].\n\n**Смог va мог (o‘tgan zamon):**\n[[Я смог!]] — Uddaladim! (bir marta, natija bor)\n[[Я мог помочь, но не помог.]] — Yordam bera olardim, lekin bermadim (imkon bor edi).\n[[смог]], [[смогла]], [[смогли]] — uddaladi (-di, -dik).\n\n**Получиться** ham shu ma’noda: [[У меня получилось!]] — Uddaladim! [[У меня не получается.]] — Eplay olmayapman.\n⚠️ Aldamchi: [[успевать]] — «ulgurmoq», o‘zbekcha «muvaffaqiyat» emas; [[успех]] — muvaffaqiyat.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Вчера Нодира не ___ найти ключ.]]",
+      "opts": [
+       "мочь",
+       "мог",
+       "могла",
+       "могли"
+      ],
+      "a": "могла",
+      "why": "она — [[могла]].",
+      "sayA": "Вчера Нодира не могла найти ключ."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вчера Дмитрий не ___ спать.]]",
+      "opts": [
+       "могл",
+       "могла",
+       "могу",
+       "мог"
+      ],
+      "a": "мог",
+      "why": "он da **-л** yo‘q: [[мог]].",
+      "sayA": "Вчера Дмитрий не мог спать."
+     },
+     {
+      "t": "mcq",
+      "q": "«Ertaga kela olaman»:",
+      "opts": [
+       "Завтра я смогу приду.",
+       "Завтра я смогу прийти.",
+       "Завтра я буду мочь прийти.",
+       "Завтра я мог прийти."
+      ],
+      "a": "Завтра я смогу прийти.",
+      "why": "Kelasi zamon: [[смогу]].",
+      "sayA": "смогу"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Завтра они не ___ прийти.]]",
+      "opts": [
+       "смогут",
+       "сможут",
+       "могли",
+       "смогли"
+      ],
+      "a": "смогут",
+      "why": "они — [[смогут]]; kelasi zamon.",
+      "sayA": "Завтра они не смогут прийти."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я мог помочь, но не помог.]] — ma’nosi?",
+      "opts": [
+       "Yordam bera olmayman.",
+       "Yordam beraman.",
+       "Yordam berdim, lekin kam.",
+       "Yordam bera olardim, lekin bermadim."
+      ],
+      "a": "Yordam bera olardim, lekin bermadim.",
+      "why": "[[мог]] — imkon bor edi.",
+      "say": "Я мог помочь, но не помог."
+     },
+     {
+      "t": "mcq",
+      "q": "[[У меня получилось!]] — ma’nosi?",
+      "opts": [
+       "Oldim!",
+       "Eplay olmayapman.",
+       "Menda bor edi.",
+       "Uddaladim!"
+      ],
+      "a": "Uddaladim!",
+      "why": "[[получиться]] — uddasidan chiqmoq, natija bo‘lmoq.",
+      "say": "У меня получилось!"
+     },
+     {
+      "t": "gap",
+      "q": "«Biz kecha kela olmadik»: Мы вчера не ___ прийти. (смочь)",
+      "a": "смогли|могли",
+      "why": "Ko‘plik o‘tgan zamon: [[смогли]].",
+      "sayA": "смогли"
+     },
+     {
+      "t": "gap",
+      "q": "«Sen kechqurun telefon qila olasanmi?» (kelasi zamon): Ты ___ позвонить вечером?",
+      "a": "сможешь",
+      "why": "ты — [[сможешь]].",
+      "sayA": "сможешь"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "смочь",
+      "pos": "",
+      "uz": "uddalay olmoq",
+      "ex": "Завтра я смогу приехать. — Ertaga kela olaman",
+      "pic": "🙌"
+     },
+     {
+      "w": "пробовать",
+      "pos": "",
+      "uz": "urinib ko‘rmoq",
+      "ex": "Попробуй ещё раз, ты сможешь! — Yana bir urinib ko‘r, uddalaysan!",
+      "pic": "🔁"
+     },
+     {
+      "w": "решаться",
+      "pos": "",
+      "uz": "jur’at qilmoq, qaror qilmoq",
+      "ex": "Он долго не мог решиться. — U uzoq vaqt jur’at qila olmadi",
+      "pic": "🤔"
+     },
+     {
+      "w": "попытка",
+      "pos": "",
+      "uz": "urinish",
+      "ex": "Это его первая попытка. — Bu uning birinchi urinishi",
+      "pic": "🎯"
+     },
+     {
+      "w": "справляться",
+      "pos": "",
+      "uz": "eplamoq",
+      "ex": "Она хорошо справляется с работой. — U ishni yaxshi eplayapti",
+      "pic": "✅"
+     },
+     {
+      "w": "сдаваться",
+      "pos": "",
+      "uz": "taslim bo‘lmoq",
+      "ex": "Нельзя сдаваться так быстро! — Bunchalik tez taslim bo‘lish mumkin emas!",
+      "pic": "🏳️"
+     },
+     {
+      "w": "достижение",
+      "pos": "",
+      "uz": "yutuq, erishilgan natija",
+      "ex": "Это моё первое достижение. — Bu mening birinchi yutug‘im",
+      "pic": "🏆"
+     },
+     {
+      "w": "получаться",
+      "pos": "",
+      "uz": "chiqmoq, uddasidan chiqmoq",
+      "ex": "У меня всё получается! — Hamma ishim chiqyapti!",
+      "pic": "🌟"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "urinib ko‘rmoq",
+       "qaytmoq",
+       "dazmol",
+       "nevara (o‘g‘il)"
+      ],
+      "a": "urinib ko‘rmoq",
+      "why": "[[пробовать]] — urinib ko‘rmoq.",
+      "say": "пробовать"
+     },
+     {
+      "t": "mcq",
+      "q": "«jur’at qilmoq, qaror qilmoq» ruschada qaysi?",
+      "opts": [
+       "молчать",
+       "анализ",
+       "виза",
+       "решаться"
+      ],
+      "a": "решаться",
+      "why": "[[Он долго не мог решиться.]] — U uzoq vaqt jur’at qila olmadi.",
+      "sayA": "решаться"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tutun",
+       "yutuq, erishilgan natija",
+       "velosiped",
+       "qayoqqa"
+      ],
+      "a": "yutuq, erishilgan natija",
+      "why": "[[достижение]] — yutuq, erishilgan natija.",
+      "say": "достижение"
+     },
+     {
+      "t": "mcq",
+      "q": "«eplamoq» ruschada qaysi?",
+      "opts": [
+       "близнецы",
+       "завуч",
+       "крепость",
+       "справляться"
+      ],
+      "a": "справляться",
+      "why": "[[Она хорошо справляется с работой.]] — U ishni yaxshi eplayapti.",
+      "sayA": "справляться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[попытка]] — ma’nosi?",
+      "opts": [
+       "ryukzak, orqa sumka",
+       "qo‘lqop (besh barmoqli)",
+       "urinish",
+       "o‘yinchoq"
+      ],
+      "a": "urinish",
+      "why": "[[Это его первая попытка.]] — Bu uning birinchi urinishi.",
+      "say": "попытка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "eplamoq",
+       "ichmoq",
+       "ona (rasmiyroq)",
+       "yig‘ishtirish, tozalash"
+      ],
+      "a": "eplamoq",
+      "why": "[[справляться]] — eplamoq.",
+      "say": "справляться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сдаваться]] — ma’nosi?",
+      "opts": [
+       "taslim bo‘lmoq",
+       "qaytmoq",
+       "fermer",
+       "o‘ng tomonda"
+      ],
+      "a": "taslim bo‘lmoq",
+      "why": "[[Нельзя сдаваться так быстро!]] — Bunchalik tez taslim bo‘lish mumkin emas!.",
+      "say": "сдаваться"
+     },
+     {
+      "t": "mcq",
+      "q": "«urinish» ruschada qaysi?",
+      "opts": [
+       "болтать",
+       "беспорядок",
+       "попытка",
+       "часто"
+      ],
+      "a": "попытка",
+      "why": "[[Это его первая попытка.]] — Bu uning birinchi urinishi.",
+      "sayA": "попытка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[смочь]] — ma’nosi?",
+      "opts": [
+       "uddalay olmoq",
+       "quti",
+       "jurnal",
+       "kreslo, yumshoq o‘rindiq"
+      ],
+      "a": "uddalay olmoq",
+      "why": "[[Завтра я смогу приехать.]] — Ertaga kela olaman.",
+      "say": "смочь"
+     },
+     {
+      "t": "mcq",
+      "q": "«uddalay olmoq» ruschada qaysi?",
+      "opts": [
+       "зонт",
+       "смочь",
+       "дедушка",
+       "скорая помощь"
+      ],
+      "a": "смочь",
+      "why": "[[Завтра я смогу приехать.]] — Ertaga kela olaman.",
+      "sayA": "смочь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[получаться]] — ma’nosi?",
+      "opts": [
+       "ancha oldin, anchadan beri",
+       "avval, boshida",
+       "yostiq",
+       "chiqmoq, uddasidan chiqmoq"
+      ],
+      "a": "chiqmoq, uddasidan chiqmoq",
+      "why": "[[У меня всё получается!]] — Hamma ishim chiqyapti!.",
+      "say": "получаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«yutuq, erishilgan natija» ruschada qaysi?",
+      "opts": [
+       "холодильник",
+       "букет",
+       "достижение",
+       "целый"
+      ],
+      "a": "достижение",
+      "why": "[[Это моё первое достижение.]] — Bu mening birinchi yutug‘im.",
+      "sayA": "достижение"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "kolbasa",
+       "traktor",
+       "multfilm",
+       "chiqmoq, uddasidan chiqmoq"
+      ],
+      "a": "chiqmoq, uddasidan chiqmoq",
+      "why": "[[получаться]] — chiqmoq, uddasidan chiqmoq.",
+      "say": "получаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«chiqmoq, uddasidan chiqmoq» ruschada qaysi?",
+      "opts": [
+       "учительская",
+       "скучный",
+       "получаться",
+       "разговаривать"
+      ],
+      "a": "получаться",
+      "why": "[[У меня всё получается!]] — Hamma ishim chiqyapti!.",
+      "sayA": "получаться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пробовать]] — ma’nosi?",
+      "opts": [
+       "urinib ko‘rmoq",
+       "surat, fotosurat",
+       "eslamoq",
+       "majburiyat, vazifa"
+      ],
+      "a": "urinib ko‘rmoq",
+      "why": "[[Попробуй ещё раз, ты сможешь!]] — Yana bir urinib ko‘r, uddalaysan!.",
+      "say": "пробовать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[решаться]] — ma’nosi?",
+      "opts": [
+       "jur’at qilmoq, qaror qilmoq",
+       "qo‘rqmoq",
+       "sinfdosh",
+       "yordam bermoq"
+      ],
+      "a": "jur’at qilmoq, qaror qilmoq",
+      "why": "[[Он долго не мог решиться.]] — U uzoq vaqt jur’at qila olmadi.",
+      "say": "решаться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[достижение]] — ma’nosi?",
+      "opts": [
+       "taksi",
+       "filarmoniya",
+       "yakshanba",
+       "yutuq, erishilgan natija"
+      ],
+      "a": "yutuq, erishilgan natija",
+      "why": "[[Это моё первое достижение.]] — Bu mening birinchi yutug‘im.",
+      "say": "достижение"
+     },
+     {
+      "t": "mcq",
+      "q": "«urinib ko‘rmoq» ruschada qaysi?",
+      "opts": [
+       "чистить",
+       "замечание",
+       "пробовать",
+       "спальный мешок"
+      ],
+      "a": "пробовать",
+      "why": "[[Попробуй ещё раз, ты сможешь!]] — Yana bir urinib ko‘r, uddalaysan!.",
+      "sayA": "пробовать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[справляться]] — ma’nosi?",
+      "opts": [
+       "keyin",
+       "yoqmoq",
+       "eplamoq",
+       "qal’a"
+      ],
+      "a": "eplamoq",
+      "why": "[[Она хорошо справляется с работой.]] — U ishni yaxshi eplayapti.",
+      "say": "справляться"
+     },
+     {
+      "t": "mcq",
+      "q": "«taslim bo‘lmoq» ruschada qaysi?",
+      "opts": [
+       "карта",
+       "сдаваться",
+       "работать",
+       "номер"
+      ],
+      "a": "сдаваться",
+      "why": "[[Нельзя сдаваться так быстро!]] — Bunchalik tez taslim bo‘lish mumkin emas!.",
+      "sayA": "сдаваться"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В прошлом году Алишер не мог плавать. Он очень боялся воды.\nЕго сестра могла плавать весь день, а он сидел на берегу.\n— Я никогда не смогу! — говорил он.\n— Сможешь! Одна попытка каждый день, и всё получится, — отвечала сестра.\nПервый день был трудный. Алишер не мог даже опустить лицо в воду.\nНа второй день он смог простоять в воде десять минут.\nПотом была неудача: он выпил много воды и сказал: «Я сдаюсь!»\nНо утром он снова пошёл в бассейн.\nЧерез месяц Алишер смог проплыть пять метров. Сестра громко кричала: «Ура!»\nТеперь он плавает каждое утро и не боится. Он обещал сестре: «Летом я смогу плавать в море!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "O‘tgan yili Alisher nima qila olmas edi?",
+      "opts": [
+       "suza olmas edi",
+       "yura olmas edi",
+       "yoza olmas edi",
+       "o‘qiy olmas edi"
+      ],
+      "a": "suza olmas edi",
+      "why": "[[В прошлом году Алишер не мог плавать.]]",
+      "sayA": "В прошлом году Алишер не мог плавать."
+     },
+     {
+      "t": "mcq",
+      "q": "Ikkinchi kuni u nimani uddaladi?",
+      "opts": [
+       "dengizda suzishni",
+       "besh metr suzishni",
+       "suvda o‘n daqiqa turishni",
+       "sho‘ng‘ishni"
+      ],
+      "a": "suvda o‘n daqiqa turishni",
+      "why": "[[На второй день он смог простоять в воде десять минут.]]",
+      "sayA": "На второй день он смог простоять в воде десять минут."
+     },
+     {
+      "t": "mcq",
+      "q": "Alisher nimani va’da qildi?",
+      "opts": [
+       "suv ichmaslikni",
+       "har kuni o‘qishni",
+       "yozda dengizda suzishni",
+       "basseynga bormaslikni"
+      ],
+      "a": "yozda dengizda suzishni",
+      "why": "[[Летом я смогу плавать в море!]]",
+      "sayA": "Летом я смогу плавать в море!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Ты сможешь приехать?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Алло, Наташа! Ты сможешь приехать завтра?\nB: Не знаю, я не успеваю. У меня много работы.\nA: Но ты обещала заранее! Я уже купил билеты.\nB: Извини, я смогу приехать только в субботу.\nA: В субботу я не смогу, я буду у бабушки.\nB: А в воскресенье у тебя получится?\nA: Да, в воскресенье всё получится. Жду тебя!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А в воскресенье у тебя получится?",
+       "Не знаю, я не успеваю. У меня много работы.",
+       "Извини, я смогу приехать только в субботу.",
+       "Алло, Наташа! Ты сможешь приехать завтра?"
+      ],
+      "a": "Алло, Наташа! Ты сможешь приехать завтра?",
+      "why": "[[Алло, Наташа! Ты сможешь приехать завтра?]]",
+      "say": "Алло, Наташа! Ты сможешь приехать завтра?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Алло, Наташа! Ты сможешь приехать завтра?",
+       "Извини, я смогу приехать только в субботу.",
+       "Не знаю, я не успеваю. У меня много работы.",
+       "Но ты обещала заранее! Я уже купил билеты."
+      ],
+      "a": "Не знаю, я не успеваю. У меня много работы.",
+      "why": "[[Не знаю, я не успеваю. У меня много работы.]]",
+      "say": "Не знаю, я не успеваю. У меня много работы."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Алло, Наташа! Ты сможешь приехать завтра?",
+       "Извини, я смогу приехать только в субботу.",
+       "А в воскресенье у тебя получится?",
+       "Но ты обещала заранее! Я уже купил билеты."
+      ],
+      "a": "Но ты обещала заранее! Я уже купил билеты.",
+      "why": "[[Но ты обещала заранее! Я уже купил билеты.]]",
+      "say": "Но ты обещала заранее! Я уже купил билеты."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А в воскресенье у тебя получится?",
+       "В субботу я не смогу, я буду у бабушки.",
+       "Извини, я смогу приехать только в субботу.",
+       "Не знаю, я не успеваю. У меня много работы."
+      ],
+      "a": "Извини, я смогу приехать только в субботу.",
+      "why": "[[Извини, я смогу приехать только в субботу.]]",
+      "say": "Извини, я смогу приехать только в субботу."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Извини, я смогу приехать только в субботу.",
+       "В субботу я не смогу, я буду у бабушки.",
+       "Но ты обещала заранее! Я уже купил билеты.",
+       "Не знаю, я не успеваю. У меня много работы."
+      ],
+      "a": "В субботу я не смогу, я буду у бабушки.",
+      "why": "[[В субботу я не смогу, я буду у бабушки.]]",
+      "say": "В субботу я не смогу, я буду у бабушки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Алло, Наташа! Ты сможешь приехать завтра?",
+       "А в воскресенье у тебя получится?",
+       "Да, в воскресенье всё получится. Жду тебя!",
+       "Извини, я смогу приехать только в субботу."
+      ],
+      "a": "А в воскресенье у тебя получится?",
+      "why": "[[А в воскресенье у тебя получится?]]",
+      "say": "А в воскресенье у тебя получится?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, в воскресенье всё получится. Жду тебя!",
+       "В субботу я не смогу, я буду у бабушки.",
+       "Не знаю, я не успеваю. У меня много работы.",
+       "Но ты обещала заранее! Я уже купил билеты."
+      ],
+      "a": "Да, в воскресенье всё получится. Жду тебя!",
+      "why": "[[Да, в воскресенье всё получится. Жду тебя!]]",
+      "say": "Да, в воскресенье всё получится. Жду тебя!"
+     },
+     {
+      "t": "mcq",
+      "q": "Natasha nega ertaga kela olmasligi mumkin?",
+      "opts": [
+       "chipta yo‘q",
+       "kasal",
+       "sayohatda",
+       "ishi ko‘p"
+      ],
+      "a": "ishi ko‘p",
+      "why": "[[Не знаю, я не успеваю. У меня много работы.]]",
+      "say": "Не знаю, я не успеваю. У меня много работы."
+     },
+     {
+      "t": "mcq",
+      "q": "Natasha qachon kela oladi?",
+      "opts": [
+       "dushanbada",
+       "shanbada",
+       "juma kuni",
+       "bugun"
+      ],
+      "a": "shanbada",
+      "why": "[[Я смогу приехать только в субботу.]]",
+      "say": "Извини, я смогу приехать только в субботу."
+     },
+     {
+      "t": "mcq",
+      "q": "Uchrashuv qachon bo‘ladi?",
+      "opts": [
+       "yakshanba kuni",
+       "shanba kuni",
+       "kelasi oyda",
+       "ertaga"
+      ],
+      "a": "yakshanba kuni",
+      "why": "[[Да, в воскресенье всё получится.]]",
+      "say": "Да, в воскресенье всё получится. Жду тебя!"
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Bir narsani uddalay olgan kuningiz haqida yozing: avval nima qila olmas edingiz, keyin nima bo‘ldi?",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 25,
+    "min_words": 25,
+    "model": "Раньше я не мог кататься на велосипеде. Первая попытка была плохая: я упал. Но я не сдался и каждый день учился. Мой брат помогал мне. Через неделю я смог проехать сто метров. У меня получилось! Летом я смогу ездить на работу.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 157,
+  "title": "Уметь va мочь: farqi nima?",
+  "focus": "Qanday hunaringiz borligini aytasiz va «мочь» bilan adashtirmaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Уметь va мочь: farqi nima?",
+    "min": 12,
+    "explain": "**Уметь** — o‘rganib olingan ko‘nikma: «…ni bilmoq, qo‘lidan kelmoq».\n**Мочь** — imkon, kuch, vaqt bor.\n\n**Уметь tuslanishi (muntazam):** я [[умею]], ты [[умеешь]], он [[умеет]], мы [[умеем]], вы [[умеете]], они [[умеют]].\nO‘tgan zamon: [[умел]], [[умела]], [[умели]].\n\n[[Я умею плавать.]] — Suzishni bilaman (o‘rganganman).\n[[Я не могу плавать сегодня, я болею.]] — Bugun suza olmayman, kasalman.\n[[Она умеет шить.]] — U tikishni biladi.\n[[Ты умеешь играть на скрипке?]] — Skripka chala olasanmi?\n[[Мой брат умеет водить машину, но сейчас не может: он устал.]] — Akam mashina haydashni biladi, lekin hozir hayday olmaydi: charchagan.\n[[Раньше мы не умели вязать.]] — Ilgari to‘qishni bilmas edik.\n\n**Знать** — ma’lumot bilmoq: [[Я знаю этот город.]] — Bu shaharni bilaman. Infinitiv bilan **уметь**, ot bilan **знать**: [[знать язык]], lekin [[уметь говорить]].\n«Men suzishni bilaman» — «знаю плавать» emas, [[умею плавать]]. Bu o‘zbeklarda eng ko‘p uchraydigan xato!\n\n**Уметь + nesovershenniy fe’l:** [[умею читать]], [[умею готовить]] («умею прочитать» deyilmaydi).\n**O‘ynamoq:** asbob — [[играть на скрипке]] (на + predlojniy); sport — [[играть в футбол]] (в + vinitelniy).\n⚠️ Aldamchi: [[фокус]] — ko‘zbo‘yamachilik, sehrli o‘yin (fotoapparat fokusi ham shu so‘z).",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Моя бабушка ___ вязать.]] (o‘rgangan hunar)",
+      "opts": [
+       "умеет",
+       "умеют",
+       "умею",
+       "знает"
+      ],
+      "a": "умеет",
+      "why": "Ko‘nikma: [[умеет вязать]].",
+      "sayA": "Моя бабушка умеет вязать."
+     },
+     {
+      "t": "mcq",
+      "q": "«Men suzishni bilaman»:",
+      "opts": [
+       "Я знаю плавать.",
+       "Я знаю плаваю.",
+       "Я умею плаваю.",
+       "Я умею плавать."
+      ],
+      "a": "Я умею плавать.",
+      "why": "Infinitiv bilan [[уметь]].",
+      "sayA": "уметь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я ___ этот город.]]",
+      "opts": [
+       "могу",
+       "умею",
+       "знаю",
+       "умеет"
+      ],
+      "a": "знаю",
+      "why": "Ot bilan: [[знаю город]].",
+      "sayA": "Я знаю этот город."
+     },
+     {
+      "t": "mcq",
+      "q": "«Men suzishni bilaman, lekin bugun suza olmayman, kasalman»:",
+      "opts": [
+       "Я могу плавать, но сегодня не знаю, я болею.",
+       "Я умею плавать, но сегодня не могу, я болею.",
+       "Я умею плаваю, но сегодня не могу, я болею.",
+       "Я знаю плавать, но сегодня не умею, я болею."
+      ],
+      "a": "Я умею плавать, но сегодня не могу, я болею.",
+      "why": "Hunar — уметь, imkon — мочь: [[Я умею плавать, но сегодня не могу.]]",
+      "sayA": "Я умею плавать, но сегодня не могу."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Он умеет играть ___ скрипке.]]",
+      "opts": [
+       "по",
+       "на",
+       "в",
+       "с"
+      ],
+      "a": "на",
+      "why": "Musiqa asbobi: [[играть на скрипке]].",
+      "sayA": "Он умеет играть на скрипке."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Раньше они не ___ шить.]]",
+      "opts": [
+       "умели",
+       "умеют",
+       "умел",
+       "умела"
+      ],
+      "a": "умели",
+      "why": "O‘tgan zamon, ko‘plik: [[умели]].",
+      "sayA": "Раньше они не умели шить."
+     },
+     {
+      "t": "gap",
+      "q": "«Sen tikishni bilasanmi?»: Ты ___ шить?",
+      "a": "умеешь",
+      "why": "ты — [[умеешь]].",
+      "sayA": "умеешь"
+     },
+     {
+      "t": "gap",
+      "q": "«Biz ruscha o‘qishni bilamiz»: Мы ___ читать по-русски.",
+      "a": "умеем",
+      "why": "мы — [[умеем]].",
+      "sayA": "умеем"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "уметь",
+      "pos": "",
+      "uz": "bilmoq (hunarni), qo‘lidan kelmoq",
+      "ex": "Я не умею готовить плов. — Palov pishirishni bilmayman",
+      "pic": "🧑‍🍳"
+     },
+     {
+      "w": "нырять",
+      "pos": "",
+      "uz": "sho‘ng‘imoq",
+      "ex": "Дети любят нырять в бассейне. — Bolalar basseynda sho‘ng‘ishni yaxshi ko‘radi",
+      "pic": "🤿"
+     },
+     {
+      "w": "свистеть",
+      "pos": "",
+      "uz": "hushtak chalmoq",
+      "ex": "Мой брат умеет громко свистеть. — Akam baland hushtak chala oladi",
+      "pic": "😙"
+     },
+     {
+      "w": "сочинять",
+      "pos": "",
+      "uz": "(she’r, qo‘shiq) to‘qimoq",
+      "ex": "Лола умеет сочинять песни. — Lola qo‘shiq to‘qishni biladi",
+      "pic": "🎼"
+     },
+     {
+      "w": "жонглировать",
+      "pos": "",
+      "uz": "koptok o‘ynatmoq, jonglyorlik qilmoq",
+      "ex": "Тимур учится жонглировать. — Timur jonglyorlikni o‘rganyapti",
+      "pic": "🤹"
+     },
+     {
+      "w": "скрипка",
+      "pos": "",
+      "uz": "skripka",
+      "ex": "Его скрипка очень старая. — Uning skripkasi juda eski",
+      "pic": "🎻"
+     },
+     {
+      "w": "фокус",
+      "pos": "",
+      "uz": "ko‘zbo‘yama o‘yin",
+      "ex": "Покажи нам новый фокус! — Bizga yangi fokus ko‘rsat!",
+      "pic": "🎩"
+     },
+     {
+      "w": "чертить",
+      "pos": "",
+      "uz": "chizmoq (chizma)",
+      "ex": "Инженер должен чертить аккуратно. — Muhandis puxta chizishi kerak",
+      "pic": "📐"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«(she’r, qo‘shiq) to‘qimoq» ruschada qaysi?",
+      "opts": [
+       "нитка",
+       "балкон",
+       "сочинять",
+       "часы"
+      ],
+      "a": "сочинять",
+      "why": "[[Лола умеет сочинять песни.]] — Lola qo‘shiq to‘qishni biladi.",
+      "sayA": "сочинять"
+     },
+     {
+      "t": "mcq",
+      "q": "«sho‘ng‘imoq» ruschada qaysi?",
+      "opts": [
+       "нырять",
+       "спички",
+       "ярмарка",
+       "запрещать"
+      ],
+      "a": "нырять",
+      "why": "[[Дети любят нырять в бассейне.]] — Bolalar basseynda sho‘ng‘ishni yaxshi ko‘radi.",
+      "sayA": "нырять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жонглировать]] — ma’nosi?",
+      "opts": [
+       "piyoda",
+       "dam olmoq",
+       "koptok o‘ynatmoq, jonglyorlik qilmoq",
+       "chelak"
+      ],
+      "a": "koptok o‘ynatmoq, jonglyorlik qilmoq",
+      "why": "[[Тимур учится жонглировать.]] — Timur jonglyorlikni o‘rganyapti.",
+      "say": "жонглировать"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "pochtachi",
+       "shoh ko‘cha, prospekt",
+       "tort",
+       "skripka"
+      ],
+      "a": "skripka",
+      "why": "[[скрипка]] — skripka.",
+      "say": "скрипка"
+     },
+     {
+      "t": "mcq",
+      "q": "«hushtak chalmoq» ruschada qaysi?",
+      "opts": [
+       "улыбаться",
+       "свистеть",
+       "гора",
+       "очки"
+      ],
+      "a": "свистеть",
+      "why": "[[Мой брат умеет громко свистеть.]] — Akam baland hushtak chala oladi.",
+      "sayA": "свистеть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[свистеть]] — ma’nosi?",
+      "opts": [
+       "to‘quv ignalari (sim)",
+       "telefon",
+       "itarmoq",
+       "hushtak chalmoq"
+      ],
+      "a": "hushtak chalmoq",
+      "why": "[[Мой брат умеет громко свистеть.]] — Akam baland hushtak chala oladi.",
+      "say": "свистеть"
+     },
+     {
+      "t": "mcq",
+      "q": "«chizmoq (chizma)» ruschada qaysi?",
+      "opts": [
+       "партнёр",
+       "серый",
+       "чертить",
+       "мультфильм"
+      ],
+      "a": "чертить",
+      "why": "[[Инженер должен чертить аккуратно.]] — Muhandis puxta chizishi kerak.",
+      "sayA": "чертить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[нырять]] — ma’nosi?",
+      "opts": [
+       "sho‘ng‘imoq",
+       "qimmat (qimmatga)",
+       "muqova",
+       "supurmoq"
+      ],
+      "a": "sho‘ng‘imoq",
+      "why": "[[Дети любят нырять в бассейне.]] — Bolalar basseynda sho‘ng‘ishni yaxshi ko‘radi.",
+      "say": "нырять"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "taksi",
+       "kitob",
+       "yemoq",
+       "ko‘zbo‘yama o‘yin"
+      ],
+      "a": "ko‘zbo‘yama o‘yin",
+      "why": "[[фокус]] — ko‘zbo‘yama o‘yin.",
+      "say": "фокус"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "o‘ttiz",
+       "yupqa adyol, pled",
+       "ilmoq (to‘quv ilmog‘i)",
+       "bilmoq (hunarni), qo‘lidan kelmoq"
+      ],
+      "a": "bilmoq (hunarni), qo‘lidan kelmoq",
+      "why": "[[уметь]] — bilmoq (hunarni), qo‘lidan kelmoq.",
+      "say": "уметь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "hushtak chalmoq",
+       "qo‘ng‘iroq",
+       "bob (kitobda)",
+       "qorin"
+      ],
+      "a": "hushtak chalmoq",
+      "why": "[[свистеть]] — hushtak chalmoq.",
+      "say": "свистеть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[фокус]] — ma’nosi?",
+      "opts": [
+       "kolleksioner",
+       "savol",
+       "ko‘zbo‘yama o‘yin",
+       "qovurmoq"
+      ],
+      "a": "ko‘zbo‘yama o‘yin",
+      "why": "[[Покажи нам новый фокус!]] — Bizga yangi fokus ko‘rsat!.",
+      "say": "фокус"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сочинять]] — ma’nosi?",
+      "opts": [
+       "o‘ramoq, qadoqlamoq",
+       "aka, uka",
+       "roppa-rosa",
+       "(she’r, qo‘shiq) to‘qimoq"
+      ],
+      "a": "(she’r, qo‘shiq) to‘qimoq",
+      "why": "[[Лола умеет сочинять песни.]] — Lola qo‘shiq to‘qishni biladi.",
+      "say": "сочинять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[чертить]] — ma’nosi?",
+      "opts": [
+       "birinchi sinf o‘quvchisi",
+       "yig‘moq, termoq",
+       "chizmoq (chizma)",
+       "bino"
+      ],
+      "a": "chizmoq (chizma)",
+      "why": "[[Инженер должен чертить аккуратно.]] — Muhandis puxta chizishi kerak.",
+      "say": "чертить"
+     },
+     {
+      "t": "mcq",
+      "q": "[[скрипка]] — ma’nosi?",
+      "opts": [
+       "artmoq",
+       "ota (rasmiyroq)",
+       "skripka",
+       "kasal, bemor"
+      ],
+      "a": "skripka",
+      "why": "[[Его скрипка очень старая.]] — Uning skripkasi juda eski.",
+      "say": "скрипка"
+     },
+     {
+      "t": "mcq",
+      "q": "«koptok o‘ynatmoq, jonglyorlik qilmoq» ruschada qaysi?",
+      "opts": [
+       "клоун",
+       "аттракцион",
+       "жонглировать",
+       "ученик"
+      ],
+      "a": "жонглировать",
+      "why": "[[Тимур учится жонглировать.]] — Timur jonglyorlikni o‘rganyapti.",
+      "sayA": "жонглировать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[уметь]] — ma’nosi?",
+      "opts": [
+       "navigator",
+       "kulrang",
+       "bilmoq (hunarni), qo‘lidan kelmoq",
+       "hamyon"
+      ],
+      "a": "bilmoq (hunarni), qo‘lidan kelmoq",
+      "why": "[[Я не умею готовить плов.]] — Palov pishirishni bilmayman.",
+      "say": "уметь"
+     },
+     {
+      "t": "mcq",
+      "q": "«skripka» ruschada qaysi?",
+      "opts": [
+       "кассир",
+       "почта",
+       "скрипка",
+       "беспорядок"
+      ],
+      "a": "скрипка",
+      "why": "[[Его скрипка очень старая.]] — Uning skripkasi juda eski.",
+      "sayA": "скрипка"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘zbo‘yama o‘yin» ruschada qaysi?",
+      "opts": [
+       "нота",
+       "инструмент",
+       "ложка",
+       "фокус"
+      ],
+      "a": "фокус",
+      "why": "[[Покажи нам новый фокус!]] — Bizga yangi fokus ko‘rsat!.",
+      "sayA": "фокус"
+     },
+     {
+      "t": "mcq",
+      "q": "«bilmoq (hunarni), qo‘lidan kelmoq» ruschada qaysi?",
+      "opts": [
+       "уметь",
+       "потом",
+       "бабушка",
+       "встреча"
+      ],
+      "a": "уметь",
+      "why": "[[Я не умею готовить плов.]] — Palov pishirishni bilmayman.",
+      "sayA": "уметь"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В нашем классе был «День талантов». Каждый показал, что он умеет делать.\nМадина умеет шить. Она показала красивое платье: сама сшила!\nСардор умеет жонглировать, но в этот день не мог: у него болела рука.\nОльга играла на скрипке. Было тихо, и все слушали.\n— А я ничего не умею, — грустно сказал Иван.\n— Неправда! — ответила учительница. — Ты умеешь слушать и помогать.\nИван подумал и пошёл на сцену.\n— Я умею показывать фокус, — сказал он. — Дедушка научил меня.\nОн взял пустую шапку и достал оттуда яблоко!\nУчительница засмеялась: «Иван, это моё яблоко!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Madina nimani biladi?",
+      "opts": [
+       "jonglyorlikni",
+       "tikishni",
+       "to‘qishni",
+       "skripka chalishni"
+      ],
+      "a": "tikishni",
+      "why": "[[Мадина умеет шить.]]",
+      "sayA": "Мадина умеет шить."
+     },
+     {
+      "t": "mcq",
+      "q": "Sardor nega chiqa olmadi?",
+      "opts": [
+       "uyalardi",
+       "qo‘li og‘riyotgan edi",
+       "kasal edi",
+       "o‘rganmagan edi"
+      ],
+      "a": "qo‘li og‘riyotgan edi",
+      "why": "[[Сардор умеет жонглировать, но в этот день не мог: у него болела рука.]]",
+      "sayA": "Сардор умеет жонглировать, но в этот день не мог: у него болела рука."
+     },
+     {
+      "t": "mcq",
+      "q": "Ivan bosh kiyimdan nima oldi?",
+      "opts": [
+       "soat",
+       "olma",
+       "to‘p",
+       "gul"
+      ],
+      "a": "olma",
+      "why": "[[Он взял пустую шапку и достал оттуда яблоко!]]",
+      "sayA": "Он взял пустую шапку и достал оттуда яблоко!"
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Что ты умеешь?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Лола, что ты умеешь делать?\nB: Я умею вязать и немного играю на скрипке.\nA: Здорово! А нырять умеешь?\nB: Нет, нырять я не умею. А ты?\nA: Я умею нырять, но сейчас не могу, болит ухо.\nB: А водить машину ты умеешь?\nA: Да, умею, я научился в прошлом году.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Лола, что ты умеешь делать?",
+       "Нет, нырять я не умею. А ты?",
+       "Я умею нырять, но сейчас не могу, болит ухо.",
+       "Здорово! А нырять умеешь?"
+      ],
+      "a": "Лола, что ты умеешь делать?",
+      "why": "[[Лола, что ты умеешь делать?]]",
+      "say": "Лола, что ты умеешь делать?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я умею нырять, но сейчас не могу, болит ухо.",
+       "Я умею вязать и немного играю на скрипке.",
+       "Здорово! А нырять умеешь?",
+       "А водить машину ты умеешь?"
+      ],
+      "a": "Я умею вязать и немного играю на скрипке.",
+      "why": "[[Я умею вязать и немного играю на скрипке.]]",
+      "say": "Я умею вязать и немного играю на скрипке."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я умею вязать и немного играю на скрипке.",
+       "Здорово! А нырять умеешь?",
+       "Нет, нырять я не умею. А ты?",
+       "Да, умею, я научился в прошлом году."
+      ],
+      "a": "Здорово! А нырять умеешь?",
+      "why": "[[Здорово! А нырять умеешь?]]",
+      "say": "Здорово! А нырять умеешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Да, умею, я научился в прошлом году.",
+       "Лола, что ты умеешь делать?",
+       "А водить машину ты умеешь?",
+       "Нет, нырять я не умею. А ты?"
+      ],
+      "a": "Нет, нырять я не умею. А ты?",
+      "why": "[[Нет, нырять я не умею. А ты?]]",
+      "say": "Нет, нырять я не умею. А ты?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я умею вязать и немного играю на скрипке.",
+       "Нет, нырять я не умею. А ты?",
+       "Я умею нырять, но сейчас не могу, болит ухо.",
+       "Здорово! А нырять умеешь?"
+      ],
+      "a": "Я умею нырять, но сейчас не могу, болит ухо.",
+      "why": "[[Я умею нырять, но сейчас не могу, болит ухо.]]",
+      "say": "Я умею нырять, но сейчас не могу, болит ухо."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я умею нырять, но сейчас не могу, болит ухо.",
+       "Да, умею, я научился в прошлом году.",
+       "А водить машину ты умеешь?",
+       "Нет, нырять я не умею. А ты?"
+      ],
+      "a": "А водить машину ты умеешь?",
+      "why": "[[А водить машину ты умеешь?]]",
+      "say": "А водить машину ты умеешь?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Лола, что ты умеешь делать?",
+       "Я умею вязать и немного играю на скрипке.",
+       "Да, умею, я научился в прошлом году.",
+       "Здорово! А нырять умеешь?"
+      ],
+      "a": "Да, умею, я научился в прошлом году.",
+      "why": "[[Да, умею, я научился в прошлом году.]]",
+      "say": "Да, умею, я научился в прошлом году."
+     },
+     {
+      "t": "mcq",
+      "q": "Lola nima qila oladi?",
+      "opts": [
+       "to‘qishni biladi va skripka chaladi",
+       "tikadi",
+       "sho‘ng‘iydi",
+       "mashina haydaydi"
+      ],
+      "a": "to‘qishni biladi va skripka chaladi",
+      "why": "[[Я умею вязать и немного играю на скрипке.]]",
+      "say": "Я умею вязать и немного играю на скрипке."
+     },
+     {
+      "t": "mcq",
+      "q": "U nega hozir sho‘ng‘iy olmaydi?",
+      "opts": [
+       "qulog‘i og‘riyapti",
+       "suv sovuq",
+       "vaqti yo‘q",
+       "basseyn yopiq"
+      ],
+      "a": "qulog‘i og‘riyapti",
+      "why": "[[Сейчас не могу, болит ухо.]]",
+      "say": "Я умею нырять, но сейчас не могу, болит ухо."
+     },
+     {
+      "t": "mcq",
+      "q": "U mashina haydashni qachon o‘rgandi?",
+      "opts": [
+       "bolaligida",
+       "kecha",
+       "bu yil",
+       "o‘tgan yili"
+      ],
+      "a": "o‘tgan yili",
+      "why": "[[Я научился в прошлом году.]]",
+      "say": "Да, умею, я научился в прошлом году."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Siz va oilangiz nimalarni bilasiz (уметь), bugun esa nimani qila olmaysiz (не мочь)?",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 25,
+    "min_words": 25,
+    "model": "Я умею плавать и играть на гитаре, но не умею вязать. Сегодня я не могу играть, болит рука. Моя сестра умеет шить, она сшила мне рубашку. Мой папа умеет водить машину. Бабушка знает много языков.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 158,
+  "title": "Одна книга, две книги: 1–4",
+  "focus": "1, 2, 3, 4 sonlari bilan narsalarni to‘g‘ri sanaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Одна книга, две книги: 1–4",
+    "min": 12,
+    "explain": "O‘zbekchada ot sondan keyin o‘zgarmaydi («ikkita kitob»), ruschada o‘zgaradi!\n\n**1 — bosh kelishik birlik, son rodga moslashadi:**\n[[один стол]] — bitta stol (он)\n[[одна книга]] — bitta kitob (она)\n[[одно окно]] — bitta deraza (оно)\n\n**2, 3, 4 — roditelniy kelishik BIRLIK:**\nон: **-а / -я** — [[два стола]], [[три дня]], [[четыре карандаша]]\nона: **-ы / -и** — [[две книги]], [[три сестры]], [[четыре недели]]\nоно: **-а / -я** — [[два окна]], [[три письма]], [[четыре моря]]\n\n**два yoki две?** он va оно bilan [[два]], она bilan [[две]]: [[два брата]], [[два яблока]], [[две сестры]].\nтри va четыре o‘zgarmaydi.\n\n[[У меня два брата и одна сестра.]] — Ikkita akam va bitta opam bor.\n[[На столе три чашки.]] — Stolda uchta piyola bor.\n[[Я купил четыре яблока.]] — To‘rtta olma sotib oldim.\n[[В комнате два окна и одна дверь.]] — Xonada ikkita deraza va bitta eshik bor.\n[[Мы ждали три часа.]] — Uch soat kutdik.\n[[Дай мне две пуговицы.]] — Menga ikkita tugma ber.\n\n**Qochma unli:** [[день]] — [[два дня]], [[отец]] — [[два отца]], [[подарок]] — [[три подарка]].\n**Maxsus:** [[час]] — [[два часа]]; [[год]] — [[три года]]; [[раз]] — [[два раза]].\n⚠️ Esda tuting: [[часы]], [[ножницы]], [[брюки]] faqat ko‘plikda: [[одни часы]], [[одни ножницы]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[У меня ___ брата.]]",
+      "opts": [
+       "два",
+       "одна",
+       "две",
+       "один"
+      ],
+      "a": "два",
+      "why": "Erkak rodi, birlik roditelniy: [[два брата]].",
+      "sayA": "У меня два брата."
+     },
+     {
+      "t": "mcq",
+      "q": "[[На столе ___ чашки.]]",
+      "opts": [
+       "одна",
+       "два",
+       "две",
+       "одно"
+      ],
+      "a": "две",
+      "why": "Ayol rodi: [[две чашки]].",
+      "sayA": "На столе две чашки."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Я купил три ___.]] (olma)",
+      "opts": [
+       "яблока",
+       "яблоко",
+       "яблоку",
+       "яблоком"
+      ],
+      "a": "яблока",
+      "why": "2–4 + birlik roditelniy: [[три яблока]].",
+      "sayA": "Я купил три яблока."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мы ждали четыре ___.]] (kun)",
+      "opts": [
+       "дню",
+       "день",
+       "дня",
+       "дне"
+      ],
+      "a": "дня",
+      "why": "день — qochma unli: [[четыре дня]].",
+      "sayA": "Мы ждали четыре дня."
+     },
+     {
+      "t": "mcq",
+      "q": "«Bitta deraza»:",
+      "opts": [
+       "один окно",
+       "одну окно",
+       "одно окно",
+       "одна окно"
+      ],
+      "a": "одно окно",
+      "why": "Srednyi rod: [[одно окно]].",
+      "sayA": "одно окно"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi birikma to‘g‘ri?",
+      "opts": [
+       "две неделя",
+       "два недели",
+       "две недели",
+       "два неделя"
+      ],
+      "a": "две недели",
+      "why": "неделя — ayol rodi: [[две недели]].",
+      "sayA": "две недели"
+     },
+     {
+      "t": "gap",
+      "q": "«Uchta opa-singil» (сестра): три ___",
+      "a": "сестры",
+      "why": "Roditelniy birlik: [[три сестры]].",
+      "sayA": "три сестры"
+     },
+     {
+      "t": "gap",
+      "q": "«Ikkita stol» (стол): два ___",
+      "a": "стола",
+      "why": "Roditelniy birlik: [[два стола]].",
+      "sayA": "два стола"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "пуговица",
+      "pos": "",
+      "uz": "tugma",
+      "ex": "На рубашке только одна пуговица. — Ko‘ylakda faqat bitta tugma bor",
+      "pic": "🔘"
+     },
+     {
+      "w": "лента",
+      "pos": "",
+      "uz": "lenta, tasma",
+      "ex": "У девочки две красные ленты. — Qizchada ikkita qizil lenta bor",
+      "pic": "🎀"
+     },
+     {
+      "w": "булавка",
+      "pos": "",
+      "uz": "to‘g‘nog‘ich",
+      "ex": "Дай мне две булавки, пожалуйста. — Menga ikkita to‘g‘nog‘ich ber, iltimos",
+      "pic": "📍"
+     },
+     {
+      "w": "кисточка",
+      "pos": "",
+      "uz": "mo‘yqalam (kichik)",
+      "ex": "У меня только одна кисточка. — Menda faqat bitta mo‘yqalam bor",
+      "pic": "🖌️"
+     },
+     {
+      "w": "краска",
+      "pos": "",
+      "uz": "bo‘yoq",
+      "ex": "Зелёная краска уже высохла. — Yashil bo‘yoq allaqachon quridi",
+      "pic": "🎨"
+     },
+     {
+      "w": "картон",
+      "pos": "",
+      "uz": "karton",
+      "ex": "Мы вырезали круг из картона. — Kartondan doira kesib oldik",
+      "pic": "📦"
+     },
+     {
+      "w": "ткань",
+      "pos": "",
+      "uz": "mato",
+      "ex": "Мама купила мягкую ткань. — Onam yumshoq mato sotib oldi",
+      "pic": "🧣"
+     },
+     {
+      "w": "бусина",
+      "pos": "",
+      "uz": "munchoq (bitta)",
+      "ex": "Большая бусина упала на пол. — Katta munchoq polga tushdi",
+      "pic": "📿"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«lenta, tasma» ruschada qaysi?",
+      "opts": [
+       "опасно",
+       "граница",
+       "лента",
+       "заниматься"
+      ],
+      "a": "лента",
+      "why": "[[У девочки две красные ленты.]] — Qizchada ikkita qizil lenta bor.",
+      "sayA": "лента"
+     },
+     {
+      "t": "mcq",
+      "q": "«karton» ruschada qaysi?",
+      "opts": [
+       "флаг",
+       "спортзал",
+       "царапина",
+       "картон"
+      ],
+      "a": "картон",
+      "why": "[[Мы вырезали круг из картона.]] — Kartondan doira kesib oldik.",
+      "sayA": "картон"
+     },
+     {
+      "t": "mcq",
+      "q": "[[пуговица]] — ma’nosi?",
+      "opts": [
+       "tugma",
+       "navbat",
+       "nima",
+       "stul"
+      ],
+      "a": "tugma",
+      "why": "[[На рубашке только одна пуговица.]] — Ko‘ylakda faqat bitta tugma bor.",
+      "say": "пуговица"
+     },
+     {
+      "t": "mcq",
+      "q": "[[бусина]] — ma’nosi?",
+      "opts": [
+       "chipta, bilet",
+       "hushtak chalmoq",
+       "ro‘yxat",
+       "munchoq (bitta)"
+      ],
+      "a": "munchoq (bitta)",
+      "why": "[[Большая бусина упала на пол.]] — Katta munchoq polga tushdi.",
+      "say": "бусина"
+     },
+     {
+      "t": "mcq",
+      "q": "«tugma» ruschada qaysi?",
+      "opts": [
+       "бинт",
+       "здоровый",
+       "пуговица",
+       "маршрут"
+      ],
+      "a": "пуговица",
+      "why": "[[На рубашке только одна пуговица.]] — Ko‘ylakda faqat bitta tugma bor.",
+      "sayA": "пуговица"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tirbandlik; tiqin",
+       "tahlil (analiz)",
+       "tepada",
+       "tugma"
+      ],
+      "a": "tugma",
+      "why": "[[пуговица]] — tugma.",
+      "say": "пуговица"
+     },
+     {
+      "t": "mcq",
+      "q": "«mo‘yqalam (kichik)» ruschada qaysi?",
+      "opts": [
+       "расти",
+       "кисточка",
+       "поздравление",
+       "ужинать"
+      ],
+      "a": "кисточка",
+      "why": "[[У меня только одна кисточка.]] — Menda faqat bitta mo‘yqalam bor.",
+      "sayA": "кисточка"
+     },
+     {
+      "t": "mcq",
+      "q": "«munchoq (bitta)» ruschada qaysi?",
+      "opts": [
+       "пульс",
+       "охранник",
+       "знак",
+       "бусина"
+      ],
+      "a": "бусина",
+      "why": "[[Большая бусина упала на пол.]] — Katta munchoq polga tushdi.",
+      "sayA": "бусина"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ткань]] — ma’nosi?",
+      "opts": [
+       "mato",
+       "qo‘lqop (besh barmoqli)",
+       "dushanba",
+       "ukol"
+      ],
+      "a": "mato",
+      "why": "[[Мама купила мягкую ткань.]] — Onam yumshoq mato sotib oldi.",
+      "say": "ткань"
+     },
+     {
+      "t": "mcq",
+      "q": "[[кисточка]] — ma’nosi?",
+      "opts": [
+       "mo‘yqalam (kichik)",
+       "qishloq",
+       "(soat) mili",
+       "qimmat; aziz"
+      ],
+      "a": "mo‘yqalam (kichik)",
+      "why": "[[У меня только одна кисточка.]] — Menda faqat bitta mo‘yqalam bor.",
+      "say": "кисточка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yo‘lak, koridor",
+       "tayyorlamoq, pishirmoq",
+       "chilangar, santexnik",
+       "mato"
+      ],
+      "a": "mato",
+      "why": "[[ткань]] — mato.",
+      "say": "ткань"
+     },
+     {
+      "t": "mcq",
+      "q": "[[булавка]] — ma’nosi?",
+      "opts": [
+       "changyutgich",
+       "to‘g‘nog‘ich",
+       "o‘quvchi",
+       "qirg‘oq"
+      ],
+      "a": "to‘g‘nog‘ich",
+      "why": "[[Дай мне две булавки, пожалуйста.]] — Menga ikkita to‘g‘nog‘ich ber, iltimos.",
+      "say": "булавка"
+     },
+     {
+      "t": "mcq",
+      "q": "[[картон]] — ma’nosi?",
+      "opts": [
+       "karton",
+       "muallif",
+       "tanaffus",
+       "qishloq"
+      ],
+      "a": "karton",
+      "why": "[[Мы вырезали круг из картона.]] — Kartondan doira kesib oldik.",
+      "say": "картон"
+     },
+     {
+      "t": "mcq",
+      "q": "«mato» ruschada qaysi?",
+      "opts": [
+       "увлекаться",
+       "дневник",
+       "ткань",
+       "маска"
+      ],
+      "a": "ткань",
+      "why": "[[Мама купила мягкую ткань.]] — Onam yumshoq mato sotib oldi.",
+      "sayA": "ткань"
+     },
+     {
+      "t": "mcq",
+      "q": "[[краска]] — ma’nosi?",
+      "opts": [
+       "bo‘yoq",
+       "mix",
+       "o‘quvchi",
+       "dori"
+      ],
+      "a": "bo‘yoq",
+      "why": "[[Зелёная краска уже высохла.]] — Yashil bo‘yoq allaqachon quridi.",
+      "say": "краска"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "mo‘yqalam (kichik)",
+       "masala; vazifa",
+       "konditsioner",
+       "dori"
+      ],
+      "a": "mo‘yqalam (kichik)",
+      "why": "[[кисточка]] — mo‘yqalam (kichik).",
+      "say": "кисточка"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "to‘quv ignalari (sim)",
+       "karton",
+       "sug‘ormoq (gulni)",
+       "turnir"
+      ],
+      "a": "karton",
+      "why": "[[картон]] — karton.",
+      "say": "картон"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лента]] — ma’nosi?",
+      "opts": [
+       "kim",
+       "lenta, tasma",
+       "soqol olmoq",
+       "sinfdosh"
+      ],
+      "a": "lenta, tasma",
+      "why": "[[У девочки две красные ленты.]] — Qizchada ikkita qizil lenta bor.",
+      "say": "лента"
+     },
+     {
+      "t": "mcq",
+      "q": "«bo‘yoq» ruschada qaysi?",
+      "opts": [
+       "продавщица",
+       "краска",
+       "район",
+       "штраф"
+      ],
+      "a": "краска",
+      "why": "[[Зелёная краска уже высохла.]] — Yashil bo‘yoq allaqachon quridi.",
+      "sayA": "краска"
+     },
+     {
+      "t": "mcq",
+      "q": "«to‘g‘nog‘ich» ruschada qaysi?",
+      "opts": [
+       "грипп",
+       "пятно",
+       "булавка",
+       "вкусно"
+      ],
+      "a": "булавка",
+      "why": "[[Дай мне две булавки, пожалуйста.]] — Menga ikkita to‘g‘nog‘ich ber, iltimos.",
+      "sayA": "булавка"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В субботу Нодира решила сделать подарок бабушке.\nНа столе лежали одна старая рубашка, две пуговицы, три нитки и иголка.\n— Что ты делаешь? — спросил брат Тимур.\n— Хочу сделать куклу. Но мне нужны ещё два кармана и одна кисточка.\nТимур нашёл две кисточки и четыре краски.\nОни работали три часа. Мама помогла: она умеет шить.\nКукла получилась смешная: два глаза разные, одна рука длинная.\n— Не получилось, — сказала Нодира и заплакала.\n— Подожди, — ответил Тимур, — у бабушки нет такой куклы!\nВечером бабушка увидела подарок и засмеялась.\n— У меня четыре внука и одна кукла, — сказала она. — И кукла очень хорошая!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Stolda nechta tugma bor edi?",
+      "opts": [
+       "to‘rtta",
+       "bitta",
+       "uchta",
+       "ikkita"
+      ],
+      "a": "ikkita",
+      "why": "[[На столе лежали одна старая рубашка, две пуговицы, три нитки и иголка.]]",
+      "sayA": "На столе лежали одна старая рубашка, две пуговицы, три нитки и иголка."
+     },
+     {
+      "t": "mcq",
+      "q": "Ular necha soat ishlashdi?",
+      "opts": [
+       "bir soat",
+       "to‘rt soat",
+       "ikki soat",
+       "uch soat"
+      ],
+      "a": "uch soat",
+      "why": "[[Они работали три часа.]]",
+      "sayA": "Они работали три часа."
+     },
+     {
+      "t": "mcq",
+      "q": "Qo‘g‘irchoqning nimasi boshqacha chiqdi?",
+      "opts": [
+       "boshi kichik edi",
+       "oyog‘i yo‘q edi",
+       "juda katta edi",
+       "ko‘zlari har xil, bir qo‘li uzun"
+      ],
+      "a": "ko‘zlari har xil, bir qo‘li uzun",
+      "why": "[[Кукла получилась смешная: два глаза разные, одна рука длинная.]]",
+      "sayA": "Кукла получилась смешная: два глаза разные, одна рука длинная."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "В магазине для рукоделия",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Здравствуйте! Мне нужна одна иголка и две нитки.\nB: Пожалуйста. Нитки красные или белые?\nA: Одна красная и одна белая. И ещё три пуговицы.\nB: Вот три пуговицы. Что ещё?\nA: Две кисточки и четыре краски, пожалуйста.\nB: У нас только три краски: синяя, жёлтая и зелёная.\nA: Хорошо, тогда три краски и один клей.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Две кисточки и четыре краски, пожалуйста.",
+       "Пожалуйста. Нитки красные или белые?",
+       "Здравствуйте! Мне нужна одна иголка и две нитки.",
+       "Вот три пуговицы. Что ещё?"
+      ],
+      "a": "Здравствуйте! Мне нужна одна иголка и две нитки.",
+      "why": "[[Здравствуйте! Мне нужна одна иголка и две нитки.]]",
+      "say": "Здравствуйте! Мне нужна одна иголка и две нитки."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Хорошо, тогда три краски и один клей.",
+       "Пожалуйста. Нитки красные или белые?",
+       "Одна красная и одна белая. И ещё три пуговицы.",
+       "Здравствуйте! Мне нужна одна иголка и две нитки."
+      ],
+      "a": "Пожалуйста. Нитки красные или белые?",
+      "why": "[[Пожалуйста. Нитки красные или белые?]]",
+      "say": "Пожалуйста. Нитки красные или белые?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот три пуговицы. Что ещё?",
+       "У нас только три краски: синяя, жёлтая и зелёная.",
+       "Одна красная и одна белая. И ещё три пуговицы.",
+       "Здравствуйте! Мне нужна одна иголка и две нитки."
+      ],
+      "a": "Одна красная и одна белая. И ещё три пуговицы.",
+      "why": "[[Одна красная и одна белая. И ещё три пуговицы.]]",
+      "say": "Одна красная и одна белая. И ещё три пуговицы."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот три пуговицы. Что ещё?",
+       "Здравствуйте! Мне нужна одна иголка и две нитки.",
+       "Пожалуйста. Нитки красные или белые?",
+       "Две кисточки и четыре краски, пожалуйста."
+      ],
+      "a": "Вот три пуговицы. Что ещё?",
+      "why": "[[Вот три пуговицы. Что ещё?]]",
+      "say": "Вот три пуговицы. Что ещё?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Вот три пуговицы. Что ещё?",
+       "Две кисточки и четыре краски, пожалуйста.",
+       "Хорошо, тогда три краски и один клей.",
+       "Здравствуйте! Мне нужна одна иголка и две нитки."
+      ],
+      "a": "Две кисточки и четыре краски, пожалуйста.",
+      "why": "[[Две кисточки и четыре краски, пожалуйста.]]",
+      "say": "Две кисточки и четыре краски, пожалуйста."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "У нас только три краски: синяя, жёлтая и зелёная.",
+       "Хорошо, тогда три краски и один клей.",
+       "Здравствуйте! Мне нужна одна иголка и две нитки.",
+       "Вот три пуговицы. Что ещё?"
+      ],
+      "a": "У нас только три краски: синяя, жёлтая и зелёная.",
+      "why": "[[У нас только три краски: синяя, жёлтая и зелёная.]]",
+      "say": "У нас только три краски: синяя, жёлтая и зелёная."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Одна красная и одна белая. И ещё три пуговицы.",
+       "Пожалуйста. Нитки красные или белые?",
+       "Здравствуйте! Мне нужна одна иголка и две нитки.",
+       "Хорошо, тогда три краски и один клей."
+      ],
+      "a": "Хорошо, тогда три краски и один клей.",
+      "why": "[[Хорошо, тогда три краски и один клей.]]",
+      "say": "Хорошо, тогда три краски и один клей."
+     },
+     {
+      "t": "mcq",
+      "q": "U birinchi nima so‘radi?",
+      "opts": [
+       "bitta yelim",
+       "ikkita igna va bitta ip",
+       "bitta igna va ikkita ip",
+       "uchta tugma"
+      ],
+      "a": "bitta igna va ikkita ip",
+      "why": "[[Мне нужна одна иголка и две нитки.]]",
+      "say": "Здравствуйте! Мне нужна одна иголка и две нитки."
+     },
+     {
+      "t": "mcq",
+      "q": "Nechta bo‘yoq so‘radi?",
+      "opts": [
+       "uchta",
+       "to‘rtta",
+       "ikkita",
+       "bitta"
+      ],
+      "a": "to‘rtta",
+      "why": "[[Две кисточки и четыре краски, пожалуйста.]]",
+      "say": "Две кисточки и четыре краски, пожалуйста."
+     },
+     {
+      "t": "mcq",
+      "q": "Nechta bo‘yoq bor ekan?",
+      "opts": [
+       "bitta",
+       "to‘rtta",
+       "ikkita",
+       "uchta"
+      ],
+      "a": "uchta",
+      "why": "[[У нас только три краски: синяя, жёлтая и зелёная.]]",
+      "say": "У нас только три краски: синяя, жёлтая и зелёная."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Xonangizda nechta narsa bor? 1–4 sonlari bilan yozing (stol, deraza, chiroq, kitob…).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 25,
+    "min_words": 25,
+    "model": "В моей комнате одно окно, одна дверь и два стола. На столе лежат три книги и четыре карандаша. На стене две картины и одни часы. У меня два стула и одна лампа. Мне нужны ещё две полки.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 159,
+  "title": "Пять книг: 5 dan ko‘p",
+  "focus": "5 va undan ko‘p narsani ruscha to‘g‘ri sanaysiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: Пять книг: 5 dan ko‘p",
+    "min": 12,
+    "explain": "**5, 6, 7 … 20 — roditelniy KO‘PLIK.**\n\n**Qo‘shimchalar:**\n**1. Nol (qo‘shimcha yo‘q)** — она -а va оно -о: [[книга]] — [[пять книг]], [[минута]] — [[десять минут]], [[слово]] — [[шесть слов]], [[неделя]] — [[семь недель]].\nOrada ikki undosh bo‘lsa, **о / е** qo‘shiladi: [[девушка]] — [[пять девушек]], [[окно]] — [[шесть окон]], [[сестра]] — [[пять сестёр]], [[письмо]] — [[пять писем]].\n**2. -ов** — он, qattiq undosh: [[стол]] — [[пять столов]], [[час]] — [[шесть часов]], [[билет]] — [[десять билетов]].\n**3. -ев** — он, -й va (urg‘usiz) -ц: [[музей]] — [[пять музеев]], [[месяц]] — [[шесть месяцев]].\n**4. -ей** — ь, ж, ш, ч, щ dan keyin: [[рубль]] — [[пять рублей]], [[день]] — [[семь дней]], [[ключ]] — [[шесть ключей]], [[ночь]] — [[пять ночей]], [[врач]] — [[пять врачей]].\n\n**Maxsus:** [[год]] — [[пять лет]]; [[человек]] — [[пять человек]]; [[раз]] — [[пять раз]]; [[ребёнок]] — [[пять детей]]; [[друг]] — [[пять друзей]]; [[брат]] — [[пять братьев]].\n\n[[В классе двенадцать столов.]] — Sinfda o‘n ikkita stol bor.\n[[Билет стоит сто рублей.]] — Chipta yuz rubl turadi.\n[[Мне двадцать лет.]] — Men yigirma yoshdaman.\n[[На конкурсе было десять человек.]] — Tanlovda o‘n kishi bor edi.\n[[Я выучил пятнадцать слов.]] — O‘n beshta so‘z yodladim.\n\n**Uchlik:** [[одна книга]] — [[две книги]] — [[пять книг]]; [[один год]] — [[два года]] — [[пять лет]]; [[один час]] — [[три часа]] — [[шесть часов]].\n⚠️ Aldamchi: [[приз]] — yutuq, mukofot; [[премия]] — pul mukofoti.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[На столе пять ___.]] (kitob)",
+      "opts": [
+       "книги",
+       "книг",
+       "книгам",
+       "книга"
+      ],
+      "a": "книг",
+      "why": "5+ ko‘plik roditelniy: [[пять книг]].",
+      "sayA": "На столе пять книг."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Мне двадцать ___.]] (yosh)",
+      "opts": [
+       "года",
+       "годы",
+       "лет",
+       "год"
+      ],
+      "a": "лет",
+      "why": "[[год]] — [[лет]]: [[двадцать лет]].",
+      "sayA": "Мне двадцать лет."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Билет стоит десять ___.]]",
+      "opts": [
+       "рубля",
+       "рубль",
+       "рублей",
+       "рублёв"
+      ],
+      "a": "рублей",
+      "why": "ь dan keyin **-ей**: [[десять рублей]].",
+      "sayA": "Билет стоит десять рублей."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В музее шесть ___.]] (zal)",
+      "opts": [
+       "зала",
+       "залов",
+       "зал",
+       "залы"
+      ],
+      "a": "залов",
+      "why": "Erkak rodi qattiq undosh: [[шесть залов]].",
+      "sayA": "В музее шесть залов."
+     },
+     {
+      "t": "mcq",
+      "q": "«Besh kun»:",
+      "opts": [
+       "пять дней",
+       "пять днев",
+       "пять дня",
+       "пять день"
+      ],
+      "a": "пять дней",
+      "why": "день — [[пять дней]].",
+      "sayA": "пять дней"
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi qator to‘g‘ri?",
+      "opts": [
+       "одна минута, две минут, пять минуты",
+       "одна минута, две минуты, пять минут",
+       "одна минута, два минуты, пять минут",
+       "один минута, две минуты, пять минуты"
+      ],
+      "a": "одна минута, две минуты, пять минут",
+      "why": "[[Одна минута, две минуты, пять минут.]]",
+      "sayA": "Одна минута, две минуты, пять минут."
+     },
+     {
+      "t": "gap",
+      "q": "«Yettita deraza» (окно): семь ___",
+      "a": "окон",
+      "why": "Orada **о** chiqadi: [[семь окон]].",
+      "sayA": "семь окон"
+     },
+     {
+      "t": "gap",
+      "q": "«Beshta do‘st» (друг): пять ___",
+      "a": "друзей",
+      "why": "Maxsus shakl: [[пять друзей]].",
+      "sayA": "пять друзей"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "навык",
+      "pos": "",
+      "uz": "ko‘nikma",
+      "ex": "Чтение — очень важный навык. — O‘qish — juda muhim ko‘nikma",
+      "pic": "🧠"
+     },
+     {
+      "w": "способность",
+      "pos": "",
+      "uz": "qobiliyat",
+      "ex": "У неё есть способность к музыке. — Unda musiqaga qobiliyat bor",
+      "pic": "🎼"
+     },
+     {
+      "w": "талант",
+      "pos": "",
+      "uz": "iste’dod",
+      "ex": "У Лолы настоящий талант. — Lolada haqiqiy iste’dod bor",
+      "pic": "💎"
+     },
+     {
+      "w": "участник",
+      "pos": "",
+      "uz": "qatnashchi",
+      "ex": "Каждый участник получил номер. — Har bir qatnashchi raqam oldi",
+      "pic": "🙋"
+     },
+     {
+      "w": "финал",
+      "pos": "",
+      "uz": "final",
+      "ex": "В финале было четыре участника. — Finalda to‘rtta qatnashchi bor edi",
+      "pic": "🥇"
+     },
+     {
+      "w": "кубок",
+      "pos": "",
+      "uz": "kubok",
+      "ex": "Пять команд хотят получить кубок. — Beshta jamoa kubokni olmoqchi",
+      "pic": "🏆"
+     },
+     {
+      "w": "задание",
+      "pos": "",
+      "uz": "topshiriq",
+      "ex": "Последнее задание было трудное. — Oxirgi topshiriq qiyin edi",
+      "pic": "📝"
+     },
+     {
+      "w": "конкурс",
+      "pos": "",
+      "uz": "tanlov",
+      "ex": "Завтра будет большой конкурс. — Ertaga katta tanlov bo‘ladi",
+      "pic": "🥇"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[кубок]] — ma’nosi?",
+      "opts": [
+       "qozoncha, kastryulka",
+       "safar",
+       "kubok",
+       "bola, chaqaloq"
+      ],
+      "a": "kubok",
+      "why": "[[Пять команд хотят получить кубок.]] — Beshta jamoa kubokni olmoqchi.",
+      "say": "кубок"
+     },
+     {
+      "t": "mcq",
+      "q": "«tanlov» ruschada qaysi?",
+      "opts": [
+       "конкурс",
+       "скрепка",
+       "набережная",
+       "час"
+      ],
+      "a": "конкурс",
+      "why": "[[Завтра будет большой конкурс.]] — Ertaga katta tanlov bo‘ladi.",
+      "sayA": "конкурс"
+     },
+     {
+      "t": "mcq",
+      "q": "[[навык]] — ma’nosi?",
+      "opts": [
+       "markaz",
+       "kasal, bemor",
+       "tablo",
+       "ko‘nikma"
+      ],
+      "a": "ko‘nikma",
+      "why": "[[Чтение — очень важный навык.]] — O‘qish — juda muhim ko‘nikma.",
+      "say": "навык"
+     },
+     {
+      "t": "mcq",
+      "q": "«final» ruschada qaysi?",
+      "opts": [
+       "цена",
+       "финал",
+       "синий",
+       "кладовка"
+      ],
+      "a": "финал",
+      "why": "[[В финале было четыре участника.]] — Finalda to‘rtta qatnashchi bor edi.",
+      "sayA": "финал"
+     },
+     {
+      "t": "mcq",
+      "q": "«qatnashchi» ruschada qaysi?",
+      "opts": [
+       "участник",
+       "заниматься",
+       "осмотр",
+       "люди"
+      ],
+      "a": "участник",
+      "why": "[[Каждый участник получил номер.]] — Har bir qatnashchi raqam oldi.",
+      "sayA": "участник"
+     },
+     {
+      "t": "mcq",
+      "q": "[[финал]] — ma’nosi?",
+      "opts": [
+       "birinchi sinf o‘quvchisi",
+       "qovurmoq",
+       "yo‘nalish, marshrut",
+       "final"
+      ],
+      "a": "final",
+      "why": "[[В финале было четыре участника.]] — Finalda to‘rtta qatnashchi bor edi.",
+      "say": "финал"
+     },
+     {
+      "t": "mcq",
+      "q": "[[конкурс]] — ma’nosi?",
+      "opts": [
+       "tanlov",
+       "odatda",
+       "yaxshi, joyida",
+       "shoshilinch"
+      ],
+      "a": "tanlov",
+      "why": "[[Завтра будет большой конкурс.]] — Ertaga katta tanlov bo‘ladi.",
+      "say": "конкурс"
+     },
+     {
+      "t": "mcq",
+      "q": "[[участник]] — ma’nosi?",
+      "opts": [
+       "janr",
+       "qatnashchi",
+       "tanaffus",
+       "yengil; oson"
+      ],
+      "a": "qatnashchi",
+      "why": "[[Каждый участник получил номер.]] — Har bir qatnashchi raqam oldi.",
+      "say": "участник"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "rasm chizmoq",
+       "tanlov",
+       "tushlik qilmoq",
+       "orzu"
+      ],
+      "a": "tanlov",
+      "why": "[[конкурс]] — tanlov.",
+      "say": "конкурс"
+     },
+     {
+      "t": "mcq",
+      "q": "«topshiriq» ruschada qaysi?",
+      "opts": [
+       "внук",
+       "идея",
+       "задание",
+       "вечеринка"
+      ],
+      "a": "задание",
+      "why": "[[Последнее задание было трудное.]] — Oxirgi topshiriq qiyin edi.",
+      "sayA": "задание"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "topshiriq",
+       "shamollash",
+       "burchak",
+       "so‘z"
+      ],
+      "a": "topshiriq",
+      "why": "[[задание]] — topshiriq.",
+      "say": "задание"
+     },
+     {
+      "t": "mcq",
+      "q": "«iste’dod» ruschada qaysi?",
+      "opts": [
+       "капуста",
+       "рисовать",
+       "вход",
+       "талант"
+      ],
+      "a": "талант",
+      "why": "[[У Лолы настоящий талант.]] — Lolada haqiqiy iste’dod bor.",
+      "sayA": "талант"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘nikma» ruschada qaysi?",
+      "opts": [
+       "танцевать",
+       "навык",
+       "тихо",
+       "знакомиться"
+      ],
+      "a": "навык",
+      "why": "[[Чтение — очень важный навык.]] — O‘qish — juda muhim ko‘nikma.",
+      "sayA": "навык"
+     },
+     {
+      "t": "mcq",
+      "q": "[[способность]] — ma’nosi?",
+      "opts": [
+       "qirg‘oq",
+       "ruxsat bermoq",
+       "qobiliyat",
+       "sevmoq, yaxshi ko‘rmoq"
+      ],
+      "a": "qobiliyat",
+      "why": "[[У неё есть способность к музыке.]] — Unda musiqaga qobiliyat bor.",
+      "say": "способность"
+     },
+     {
+      "t": "mcq",
+      "q": "[[задание]] — ma’nosi?",
+      "opts": [
+       "maydoncha",
+       "topshiriq",
+       "faxrlanmoq",
+       "kasb"
+      ],
+      "a": "topshiriq",
+      "why": "[[Последнее задание было трудное.]] — Oxirgi topshiriq qiyin edi.",
+      "say": "задание"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "quloq",
+       "kubok",
+       "banka (idish)",
+       "kuch"
+      ],
+      "a": "kubok",
+      "why": "[[кубок]] — kubok.",
+      "say": "кубок"
+     },
+     {
+      "t": "mcq",
+      "q": "[[талант]] — ma’nosi?",
+      "opts": [
+       "iste’dod",
+       "ko‘l",
+       "tablo",
+       "katok (konki maydoni)"
+      ],
+      "a": "iste’dod",
+      "why": "[[У Лолы настоящий талант.]] — Lolada haqiqiy iste’dod bor.",
+      "say": "талант"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yaxshi",
+       "avtoturargoh",
+       "iste’dod",
+       "nol"
+      ],
+      "a": "iste’dod",
+      "why": "[[талант]] — iste’dod.",
+      "say": "талант"
+     },
+     {
+      "t": "mcq",
+      "q": "«qobiliyat» ruschada qaysi?",
+      "opts": [
+       "способность",
+       "сыр",
+       "пластырь",
+       "переходить"
+      ],
+      "a": "способность",
+      "why": "[[У неё есть способность к музыке.]] — Unda musiqaga qobiliyat bor.",
+      "sayA": "способность"
+     },
+     {
+      "t": "mcq",
+      "q": "«kubok» ruschada qaysi?",
+      "opts": [
+       "тост",
+       "такси",
+       "кубок",
+       "дело"
+      ],
+      "a": "кубок",
+      "why": "[[Пять команд хотят получить кубок.]] — Beshta jamoa kubokni olmoqchi.",
+      "sayA": "кубок"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "В нашем городе был конкурс «Кто что умеет?»\nУчаствовало двадцать человек: десять мальчиков и десять девочек.\nКаждый участник получил шесть заданий. На задание было пять минут.\nПервое задание: прочитать десять слов и написать их без ошибок.\nВторое: сшить сумку из восьми кусочков ткани.\nДмитрий справился с четырьмя заданиями, но пятое не сделал.\nАнна сделала шесть заданий! Её талант увидели все.\nПоследнее было самое смешное: съесть семь яблок без рук.\nПобедитель получил приз: сто книг и двенадцать билетов в кино.\n— Зачем мне сто книг? У меня дома уже двести! — сказала Анна.\nИ подарила свой приз школьной библиотеке.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Tanlovda necha kishi qatnashdi?",
+      "opts": [
+       "olti",
+       "yuz",
+       "yigirma",
+       "o‘n"
+      ],
+      "a": "yigirma",
+      "why": "[[Участвовало двадцать человек: десять мальчиков и десять девочек.]]",
+      "sayA": "Участвовало двадцать человек: десять мальчиков и десять девочек."
+     },
+     {
+      "t": "mcq",
+      "q": "Har bir topshiriqqa necha daqiqa berildi?",
+      "opts": [
+       "besh",
+       "o‘n",
+       "yetti",
+       "olti"
+      ],
+      "a": "besh",
+      "why": "[[На задание было пять минут.]]",
+      "sayA": "На задание было пять минут."
+     },
+     {
+      "t": "mcq",
+      "q": "Anna yutuqni nima qildi?",
+      "opts": [
+       "sotdi",
+       "do‘stiga berdi",
+       "uyiga olib ketdi",
+       "maktab kutubxonasiga sovg‘a qildi"
+      ],
+      "a": "maktab kutubxonasiga sovg‘a qildi",
+      "why": "[[И подарила свой приз школьной библиотеке.]]",
+      "sayA": "И подарила свой приз школьной библиотеке."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Сколько?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Иван, сколько участников на конкурсе?\nB: Пятнадцать человек, я считал.\nA: А сколько заданий?\nB: Шесть заданий, и на каждое десять минут.\nA: Это много! А какой приз?\nB: Победитель получит восемь билетов в театр.\nA: Я хочу приз, у меня есть семь дней на подготовку!",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Пятнадцать человек, я считал.",
+       "Победитель получит восемь билетов в театр.",
+       "Иван, сколько участников на конкурсе?",
+       "А сколько заданий?"
+      ],
+      "a": "Иван, сколько участников на конкурсе?",
+      "why": "[[Иван, сколько участников на конкурсе?]]",
+      "say": "Иван, сколько участников на конкурсе?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это много! А какой приз?",
+       "Я хочу приз, у меня есть семь дней на подготовку!",
+       "Пятнадцать человек, я считал.",
+       "Шесть заданий, и на каждое десять минут."
+      ],
+      "a": "Пятнадцать человек, я считал.",
+      "why": "[[Пятнадцать человек, я считал.]]",
+      "say": "Пятнадцать человек, я считал."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Победитель получит восемь билетов в театр.",
+       "А сколько заданий?",
+       "Я хочу приз, у меня есть семь дней на подготовку!",
+       "Пятнадцать человек, я считал."
+      ],
+      "a": "А сколько заданий?",
+      "why": "[[А сколько заданий?]]",
+      "say": "А сколько заданий?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я хочу приз, у меня есть семь дней на подготовку!",
+       "Это много! А какой приз?",
+       "А сколько заданий?",
+       "Шесть заданий, и на каждое десять минут."
+      ],
+      "a": "Шесть заданий, и на каждое десять минут.",
+      "why": "[[Шесть заданий, и на каждое десять минут.]]",
+      "say": "Шесть заданий, и на каждое десять минут."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Иван, сколько участников на конкурсе?",
+       "А сколько заданий?",
+       "Это много! А какой приз?",
+       "Я хочу приз, у меня есть семь дней на подготовку!"
+      ],
+      "a": "Это много! А какой приз?",
+      "why": "[[Это много! А какой приз?]]",
+      "say": "Это много! А какой приз?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А сколько заданий?",
+       "Победитель получит восемь билетов в театр.",
+       "Иван, сколько участников на конкурсе?",
+       "Пятнадцать человек, я считал."
+      ],
+      "a": "Победитель получит восемь билетов в театр.",
+      "why": "[[Победитель получит восемь билетов в театр.]]",
+      "say": "Победитель получит восемь билетов в театр."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Я хочу приз, у меня есть семь дней на подготовку!",
+       "Иван, сколько участников на конкурсе?",
+       "А сколько заданий?",
+       "Шесть заданий, и на каждое десять минут."
+      ],
+      "a": "Я хочу приз, у меня есть семь дней на подготовку!",
+      "why": "[[Я хочу приз, у меня есть семь дней на подготовку!]]",
+      "say": "Я хочу приз, у меня есть семь дней на подготовку!"
+     },
+     {
+      "t": "mcq",
+      "q": "Necha kishi qatnashadi?",
+      "opts": [
+       "yigirma",
+       "o‘n",
+       "o‘n besh",
+       "olti"
+      ],
+      "a": "o‘n besh",
+      "why": "[[Пятнадцать человек, я считал.]]",
+      "say": "Пятнадцать человек, я считал."
+     },
+     {
+      "t": "mcq",
+      "q": "Bitta topshiriqqa qancha vaqt beriladi?",
+      "opts": [
+       "olti daqiqa",
+       "sakkiz daqiqa",
+       "o‘n daqiqa",
+       "yetti daqiqa"
+      ],
+      "a": "o‘n daqiqa",
+      "why": "[[Шесть заданий, и на каждое десять минут.]]",
+      "say": "Шесть заданий, и на каждое десять минут."
+     },
+     {
+      "t": "mcq",
+      "q": "G‘olib nima oladi?",
+      "opts": [
+       "sakkizta teatr chiptasi",
+       "kitob",
+       "pul",
+       "yetti kunlik sayohat"
+      ],
+      "a": "sakkizta teatr chiptasi",
+      "why": "[[Победитель получит восемь билетов в театр.]]",
+      "say": "Победитель получит восемь билетов в театр."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Tanlov haqida yozing: necha kishi, necha topshiriq, necha daqiqa, qanday yutuq? 5+ sonlarni ishlating.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 25,
+    "min_words": 25,
+    "model": "Завтра в школе будет конкурс. Участвует двадцать человек. У нас шесть заданий, и на каждое пять минут. Я выучил пятнадцать слов и прочитал семь текстов. Победитель получит приз: десять книг и восемь билетов в кино. Надеюсь, у меня получится!",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 160,
+  "title": "21 книга, 22 книги, 25 книг; много, сколько",
+  "focus": "Katta sonlarni va «ko‘p, kam, bir nechta»ni to‘g‘ri aytasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 21 книга, 22 книги, 25 книг; много, сколько",
+    "min": 12,
+    "explain": "**Qo‘shma sonda oxirgi so‘zga qarang:**\n…1 ([[двадцать один]], [[тридцать один]]) — birlik bosh kelishik: [[двадцать одна книга]], [[тридцать один рубль]]\n…2, 3, 4 — birlik roditelniy: [[двадцать два года]], [[сорок три книги]]\n…5, 6, 7, 8, 9, 0 — ko‘plik roditelniy: [[двадцать пять книг]], [[тридцать лет]], [[сто рублей]]\n**11–14 — istisno, doim ko‘plik roditelniy:** [[одиннадцать книг]], [[двенадцать лет]], [[тринадцать дней]], [[четырнадцать рублей]]\n\n**Один / одна / одно ham moslashadi:** [[двадцать один дом]], [[двадцать одна книга]], [[двадцать одно окно]].\n\n**Miqdor so‘zlari + roditelniy:**\n[[много]] — ko‘p, [[мало]] — kam, [[сколько]] — qancha, [[столько]] — shuncha, [[несколько]] — bir nechta\nSanaladigan — KO‘PLIK: [[много книг]], [[мало людей]], [[сколько дней]], [[несколько минут]]\nSanalmaydigan — BIRLIK: [[много воды]], [[мало времени]], [[немного хлеба]]\n\n[[У меня двадцать два рубля.]] — Menda yigirma ikki rubl bor.\n[[Ей тридцать один год.]] — U o‘ttiz bir yoshda.\n[[В зале сто одиннадцать человек.]] — Zalda yuz o‘n bir kishi bor.\n[[Сколько стоит билет? Двадцать три рубля.]] — Chipta qancha? Yigirma uch rubl.\n[[У меня мало времени.]] — Vaqtim kam.\n[[Я видел этот фильм несколько раз.]] — Bu filmni bir necha marta ko‘rganman.\n\n**Человек:** [[пять человек]], [[сколько человек]], [[несколько человек]]; lekin [[много людей]], [[мало людей]].\n⚠️ Aldamchi: [[балл]] — ball (baho birligi), o‘qilishi [[бал]] bilan bir xil, u esa raqs kechasi.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Ей двадцать один ___.]] (yosh)",
+      "opts": [
+       "год",
+       "года",
+       "годы",
+       "лет"
+      ],
+      "a": "год",
+      "why": "Oxiri 1: [[двадцать один год]].",
+      "sayA": "Ей двадцать один год."
+     },
+     {
+      "t": "mcq",
+      "q": "[[У меня тридцать два ___.]] (rubl)",
+      "opts": [
+       "рубль",
+       "рубля",
+       "рублей",
+       "рублям"
+      ],
+      "a": "рубля",
+      "why": "Oxiri 2: birlik roditelniy: [[тридцать два рубля]].",
+      "sayA": "У меня тридцать два рубля."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Ему тринадцать ___.]] (yosh)",
+      "opts": [
+       "годов",
+       "лет",
+       "года",
+       "год"
+      ],
+      "a": "лет",
+      "why": "11–14 istisno: [[тринадцать лет]].",
+      "sayA": "Ему тринадцать лет."
+     },
+     {
+      "t": "mcq",
+      "q": "[[У меня мало ___.]] (vaqt)",
+      "opts": [
+       "время",
+       "временем",
+       "времена",
+       "времени"
+      ],
+      "a": "времени",
+      "why": "Sanalmaydigan ot, birlik roditelniy: [[мало времени]].",
+      "sayA": "У меня мало времени."
+     },
+     {
+      "t": "mcq",
+      "q": "[[В библиотеке много ___.]] (kitob)",
+      "opts": [
+       "книгу",
+       "книга",
+       "книг",
+       "книги"
+      ],
+      "a": "книг",
+      "why": "Sanaladigan ot: [[много книг]].",
+      "sayA": "В библиотеке много книг."
+     },
+     {
+      "t": "mcq",
+      "q": "«Zalda yuz yigirma to‘rt kishi bor» (человек):",
+      "opts": [
+       "В зале сто двадцать четыре человека.",
+       "В зале сто двадцать четыре человек.",
+       "В зале сто двадцать четыре людей.",
+       "В зале сто двадцать четыре человеки."
+      ],
+      "a": "В зале сто двадцать четыре человека.",
+      "why": "Oxiri 4: [[четыре человека]].",
+      "sayA": "четыре человека"
+     },
+     {
+      "t": "gap",
+      "q": "«Yigirma bitta kitob» (bitta = ?): двадцать ___ книга",
+      "a": "одна",
+      "why": "книга — ayol rodi: [[двадцать одна книга]].",
+      "sayA": "двадцать одна книга"
+     },
+     {
+      "t": "gap",
+      "q": "«Bir necha daqiqa» (минута): несколько ___",
+      "a": "минут",
+      "why": "Ko‘plik roditelniy: [[несколько минут]].",
+      "sayA": "несколько минут"
+     }
+    ]
+   },
+   {
+    "id": "vocab",
+    "kind": "vocab",
+    "title": "Yangi so‘zlar",
+    "min": 12,
+    "words": [
+     {
+      "w": "зритель",
+      "pos": "",
+      "uz": "tomoshabin",
+      "ex": "Каждый зритель получил билет. — Har bir tomoshabin chipta oldi",
+      "pic": "👀"
+     },
+     {
+      "w": "ряд",
+      "pos": "",
+      "uz": "qator",
+      "ex": "Мы сидели в первом ряду. — Birinchi qatorda o‘tirdik",
+      "pic": "💺"
+     },
+     {
+      "w": "балл",
+      "pos": "",
+      "uz": "ball, baho",
+      "ex": "Он получил высокий балл. — U yuqori ball oldi",
+      "pic": "💯"
+     },
+     {
+      "w": "очко",
+      "pos": "",
+      "uz": "ochko",
+      "ex": "Наша команда получила три очка. — Jamoamiz uch ochko oldi",
+      "pic": "➕"
+     },
+     {
+      "w": "рекорд",
+      "pos": "",
+      "uz": "rekord",
+      "ex": "Это новый рекорд города. — Bu shaharning yangi rekordi",
+      "pic": "🏅"
+     },
+     {
+      "w": "жюри",
+      "pos": "",
+      "uz": "hakamlar hay’ati",
+      "ex": "Жюри думало двадцать минут. — Hakamlar hay’ati yigirma daqiqa o‘yladi",
+      "pic": "👩‍⚖️"
+     },
+     {
+      "w": "выступление",
+      "pos": "",
+      "uz": "chiqish, namoyish",
+      "ex": "Её выступление длилось три минуты. — Uning chiqishi uch daqiqa davom etdi",
+      "pic": "🎤"
+     },
+     {
+      "w": "несколько",
+      "pos": "",
+      "uz": "bir nechta",
+      "ex": "Я ждал несколько минут. — Bir necha daqiqa kutdim",
+      "pic": "🔢"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "«bir nechta» ruschada qaysi?",
+      "opts": [
+       "выключать",
+       "улыбаться",
+       "несколько",
+       "обещать"
+      ],
+      "a": "несколько",
+      "why": "[[Я ждал несколько минут.]] — Bir necha daqiqa kutdim.",
+      "sayA": "несколько"
+     },
+     {
+      "t": "mcq",
+      "q": "«qator» ruschada qaysi?",
+      "opts": [
+       "парикмахерская",
+       "ряд",
+       "восток",
+       "санаторий"
+      ],
+      "a": "ряд",
+      "why": "[[Мы сидели в первом ряду.]] — Birinchi qatorda o‘tirdik.",
+      "sayA": "ряд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[ряд]] — ma’nosi?",
+      "opts": [
+       "teatr",
+       "shanba",
+       "diktant",
+       "qator"
+      ],
+      "a": "qator",
+      "why": "[[Мы сидели в первом ряду.]] — Birinchi qatorda o‘tirdik.",
+      "say": "ряд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[балл]] — ma’nosi?",
+      "opts": [
+       "o‘tirmoq",
+       "ball, baho",
+       "xat",
+       "menyu"
+      ],
+      "a": "ball, baho",
+      "why": "[[Он получил высокий балл.]] — U yuqori ball oldi.",
+      "say": "балл"
+     },
+     {
+      "t": "mcq",
+      "q": "«ochko» ruschada qaysi?",
+      "opts": [
+       "музей",
+       "альбом",
+       "очко",
+       "лаборатория"
+      ],
+      "a": "очко",
+      "why": "[[Наша команда получила три очка.]] — Jamoamiz uch ochko oldi.",
+      "sayA": "очко"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "bir nechta",
+       "ko‘zoynak",
+       "tushunarli, ravshan",
+       "soyabon, zont"
+      ],
+      "a": "bir nechta",
+      "why": "[[несколько]] — bir nechta.",
+      "say": "несколько"
+     },
+     {
+      "t": "mcq",
+      "q": "[[жюри]] — ma’nosi?",
+      "opts": [
+       "hakamlar hay’ati",
+       "park",
+       "joy, o‘rin",
+       "jilmaymoq"
+      ],
+      "a": "hakamlar hay’ati",
+      "why": "[[Жюри думало двадцать минут.]] — Hakamlar hay’ati yigirma daqiqa o‘yladi.",
+      "say": "жюри"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "tarvuz",
+       "ochko",
+       "ota (rasmiyroq)",
+       "hamyon"
+      ],
+      "a": "ochko",
+      "why": "[[очко]] — ochko.",
+      "say": "очко"
+     },
+     {
+      "t": "mcq",
+      "q": "«chiqish, namoyish» ruschada qaysi?",
+      "opts": [
+       "везти",
+       "куда",
+       "выступление",
+       "кит"
+      ],
+      "a": "выступление",
+      "why": "[[Её выступление длилось три минуты.]] — Uning chiqishi uch daqiqa davom etdi.",
+      "sayA": "выступление"
+     },
+     {
+      "t": "mcq",
+      "q": "[[зритель]] — ma’nosi?",
+      "opts": [
+       "qon bosimi",
+       "tomoshabin",
+       "jimjit, tinch",
+       "uch yuz"
+      ],
+      "a": "tomoshabin",
+      "why": "[[Каждый зритель получил билет.]] — Har bir tomoshabin chipta oldi.",
+      "say": "зритель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "ball, baho",
+       "yo‘lak, koridor",
+       "niyat",
+       "tezlik"
+      ],
+      "a": "ball, baho",
+      "why": "[[балл]] — ball, baho.",
+      "say": "балл"
+     },
+     {
+      "t": "mcq",
+      "q": "«hakamlar hay’ati» ruschada qaysi?",
+      "opts": [
+       "жюри",
+       "карточка",
+       "нет",
+       "охранник"
+      ],
+      "a": "жюри",
+      "why": "[[Жюри думало двадцать минут.]] — Hakamlar hay’ati yigirma daqiqa o‘yladi.",
+      "sayA": "жюри"
+     },
+     {
+      "t": "mcq",
+      "q": "[[несколько]] — ma’nosi?",
+      "opts": [
+       "bir nechta",
+       "tomchi dori",
+       "chiqish joyi",
+       "do‘stlar"
+      ],
+      "a": "bir nechta",
+      "why": "[[Я ждал несколько минут.]] — Bir necha daqiqa kutdim.",
+      "say": "несколько"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "rekord",
+       "sabr",
+       "transport almashtirish",
+       "tez-tez"
+      ],
+      "a": "rekord",
+      "why": "[[рекорд]] — rekord.",
+      "say": "рекорд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[выступление]] — ma’nosi?",
+      "opts": [
+       "surat, foto",
+       "pardoz qilmoq",
+       "urinish",
+       "chiqish, namoyish"
+      ],
+      "a": "chiqish, namoyish",
+      "why": "[[Её выступление длилось три минуты.]] — Uning chiqishi uch daqiqa davom etdi.",
+      "say": "выступление"
+     },
+     {
+      "t": "mcq",
+      "q": "«rekord» ruschada qaysi?",
+      "opts": [
+       "рекорд",
+       "парень",
+       "строитель",
+       "лужа"
+      ],
+      "a": "рекорд",
+      "why": "[[Это новый рекорд города.]] — Bu shaharning yangi rekordi.",
+      "sayA": "рекорд"
+     },
+     {
+      "t": "mcq",
+      "q": "[[рекорд]] — ma’nosi?",
+      "opts": [
+       "rekord",
+       "flomaster",
+       "chodir",
+       "issiq (havo, kun)"
+      ],
+      "a": "rekord",
+      "why": "[[Это новый рекорд города.]] — Bu shaharning yangi rekordi.",
+      "say": "рекорд"
+     },
+     {
+      "t": "mcq",
+      "q": "«ball, baho» ruschada qaysi?",
+      "opts": [
+       "балл",
+       "пульс",
+       "пара",
+       "касса"
+      ],
+      "a": "балл",
+      "why": "[[Он получил высокий балл.]] — U yuqori ball oldi.",
+      "sayA": "балл"
+     },
+     {
+      "t": "mcq",
+      "q": "[[очко]] — ma’nosi?",
+      "opts": [
+       "portfel",
+       "ta’mir",
+       "yarmarka",
+       "ochko"
+      ],
+      "a": "ochko",
+      "why": "[[Наша команда получила три очка.]] — Jamoamiz uch ochko oldi.",
+      "say": "очко"
+     },
+     {
+      "t": "mcq",
+      "q": "«tomoshabin» ruschada qaysi?",
+      "opts": [
+       "колонна",
+       "вместе",
+       "человек",
+       "зритель"
+      ],
+      "a": "зритель",
+      "why": "[[Каждый зритель получил билет.]] — Har bir tomoshabin chipta oldi.",
+      "sayA": "зритель"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Сегодня в школе праздник талантов. В зале двадцать один ряд, и в каждом ряду двенадцать мест.\nЗрителей было много: двести сорок три человека!\nНа сцену вышло тридцать два участника. Жюри сидело в первом ряду.\nСначала Тимур жонглировал. Он держал четыре мяча двадцать две секунды. Это новый рекорд школы!\nПотом Наташа читала стихи. Она знает сто одно стихотворение, но прочитала только два.\nСардор показал несколько фокусов. В шляпе было пять яблок, а через секунду — ни одного!\nВ конце Лола играла на скрипке. Её выступление длилось одиннадцать минут.\nЖюри думало четырнадцать минут. Победитель получил девяносто один балл.\nЭто был Сардор! Он взял приз и сказал: «А яблоки я вам верну!»",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Zalda nechta tomoshabin bor edi?",
+      "opts": [
+       "o‘ttiz ikki",
+       "yuz bir",
+       "ikki yuz qirq uch",
+       "yigirma bir"
+      ],
+      "a": "ikki yuz qirq uch",
+      "why": "[[Зрителей было много: двести сорок три человека!]]",
+      "sayA": "Зрителей было много: двести сорок три человека!"
+     },
+     {
+      "t": "mcq",
+      "q": "Timurning rekordi necha soniya?",
+      "opts": [
+       "o‘n to‘rt",
+       "to‘rt",
+       "yigirma ikki",
+       "o‘n bir"
+      ],
+      "a": "yigirma ikki",
+      "why": "[[Он держал четыре мяча двадцать две секунды.]]",
+      "sayA": "Он держал четыре мяча двадцать две секунды."
+     },
+     {
+      "t": "mcq",
+      "q": "G‘olib necha ball oldi?",
+      "opts": [
+       "to‘qson bir",
+       "sakson bir",
+       "yuz bir",
+       "to‘qson"
+      ],
+      "a": "to‘qson bir",
+      "why": "[[Победитель получил девяносто один балл.]]",
+      "sayA": "Победитель получил девяносто один балл."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Сколько мест в зале?",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Мадина, сколько рядов в зале?\nB: Двадцать один ряд, а мест двести пятьдесят два.\nA: Это много! А сколько участников?\nB: Сорок четыре участника и одно жюри.\nA: Сколько минут длится выступление?\nB: Не больше трёх минут, у нас мало времени.\nA: А какой рекорд по баллам?\nB: Девяносто один балл, его поставили несколько лет назад.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Мадина, сколько рядов в зале?",
+       "Девяносто один балл, его поставили несколько лет назад.",
+       "Не больше трёх минут, у нас мало времени.",
+       "Сорок четыре участника и одно жюри."
+      ],
+      "a": "Мадина, сколько рядов в зале?",
+      "why": "[[Мадина, сколько рядов в зале?]]",
+      "say": "Мадина, сколько рядов в зале?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "А какой рекорд по баллам?",
+       "Это много! А сколько участников?",
+       "Двадцать один ряд, а мест двести пятьдесят два.",
+       "Мадина, сколько рядов в зале?"
+      ],
+      "a": "Двадцать один ряд, а мест двести пятьдесят два.",
+      "why": "[[Двадцать один ряд, а мест двести пятьдесят два.]]",
+      "say": "Двадцать один ряд, а мест двести пятьдесят два."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это много! А сколько участников?",
+       "Мадина, сколько рядов в зале?",
+       "А какой рекорд по баллам?",
+       "Сколько минут длится выступление?"
+      ],
+      "a": "Это много! А сколько участников?",
+      "why": "[[Это много! А сколько участников?]]",
+      "say": "Это много! А сколько участников?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это много! А сколько участников?",
+       "Сорок четыре участника и одно жюри.",
+       "Девяносто один балл, его поставили несколько лет назад.",
+       "А какой рекорд по баллам?"
+      ],
+      "a": "Сорок четыре участника и одно жюри.",
+      "why": "[[Сорок четыре участника и одно жюри.]]",
+      "say": "Сорок четыре участника и одно жюри."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сколько минут длится выступление?",
+       "Мадина, сколько рядов в зале?",
+       "Двадцать один ряд, а мест двести пятьдесят два.",
+       "Сорок четыре участника и одно жюри."
+      ],
+      "a": "Сколько минут длится выступление?",
+      "why": "[[Сколько минут длится выступление?]]",
+      "say": "Сколько минут длится выступление?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сколько минут длится выступление?",
+       "Двадцать один ряд, а мест двести пятьдесят два.",
+       "Не больше трёх минут, у нас мало времени.",
+       "А какой рекорд по баллам?"
+      ],
+      "a": "Не больше трёх минут, у нас мало времени.",
+      "why": "[[Не больше трёх минут, у нас мало времени.]]",
+      "say": "Не больше трёх минут, у нас мало времени."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Это много! А сколько участников?",
+       "Двадцать один ряд, а мест двести пятьдесят два.",
+       "Мадина, сколько рядов в зале?",
+       "А какой рекорд по баллам?"
+      ],
+      "a": "А какой рекорд по баллам?",
+      "why": "[[А какой рекорд по баллам?]]",
+      "say": "А какой рекорд по баллам?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Не больше трёх минут, у нас мало времени.",
+       "Это много! А сколько участников?",
+       "Девяносто один балл, его поставили несколько лет назад.",
+       "Мадина, сколько рядов в зале?"
+      ],
+      "a": "Девяносто один балл, его поставили несколько лет назад.",
+      "why": "[[Девяносто один балл, его поставили несколько лет назад.]]",
+      "say": "Девяносто один балл, его поставили несколько лет назад."
+     },
+     {
+      "t": "mcq",
+      "q": "Zalda nechta qator bor?",
+      "opts": [
+       "yigirma ikki",
+       "yigirma",
+       "ikki yuz",
+       "yigirma bir"
+      ],
+      "a": "yigirma bir",
+      "why": "[[Двадцать один ряд, а мест двести пятьдесят два.]]",
+      "say": "Двадцать один ряд, а мест двести пятьдесят два."
+     },
+     {
+      "t": "mcq",
+      "q": "Nechta qatnashchi bor?",
+      "opts": [
+       "qirq to‘rt",
+       "o‘n to‘rt",
+       "yigirma to‘rt",
+       "qirq"
+      ],
+      "a": "qirq to‘rt",
+      "why": "[[Сорок четыре участника и одно жюри.]]",
+      "say": "Сорок четыре участника и одно жюри."
+     },
+     {
+      "t": "mcq",
+      "q": "Rekord qachon o‘rnatilgan?",
+      "opts": [
+       "shu yili",
+       "kecha",
+       "yigirma bir yil oldin",
+       "bir necha yil oldin"
+      ],
+      "a": "bir necha yil oldin",
+      "why": "[[Девяносто один балл, его поставили несколько лет назад.]]",
+      "say": "Девяносто один балл, его поставили несколько лет назад."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "Shahringiz yoki maktabingiz haqida sonlar bilan yozing: necha yosh, necha kitob, necha kishi (qo‘shma sonlar, много, мало).",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 25,
+    "min_words": 25,
+    "model": "В нашей школе двадцать один класс и восемьсот двадцать два человека. В библиотеке много книг: три тысячи. У нас сорок три учителя. Мне двадцать один год, моей сестре двенадцать лет. У меня мало времени, но я читаю несколько страниц в день.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ },
+ {
+  "day": 161,
+  "title": "23-hafta takrori: qila olaman",
+  "focus": "мочь, уметь va sonli birikmalarni takrorlab, ko‘nikmalaringiz haqida erkin gapirasiz.",
+  "blocks": [
+   {
+    "id": "grammar",
+    "kind": "grammar",
+    "title": "Qoida: 23-hafta takrori: qila olaman",
+    "min": 12,
+    "explain": "**Hafta qoidalari bir joyda:**\n\n**1. Мочь (imkon):** [[могу]], [[можешь]], [[может]], [[можем]], [[можете]], [[могут]]\n**2. O‘tgan zamon:** [[мог]], [[могла]], [[могло]], [[могли]]\n**3. Kelasi zamon:** [[смогу]], [[сможешь]], [[сможет]], [[сможем]], [[сможете]], [[смогут]]\n**4. Уметь (o‘rganilgan hunar):** [[Я умею плавать.]] — Suzishni bilaman.\n**5. Знать (ma’lumot):** [[Я знаю этот язык.]] — Bu tilni bilaman.\n**6. Uddalamoq:** [[У меня получилось!]] — Uddaladim! [[Я смог!]] — Eplay oldim!\n\n**7. Sonlar bilan kelishik:**\n1 — [[один стол]], [[одна книга]], [[одно окно]]\n2, 3, 4 — [[два стола]], [[две книги]], [[три окна]]\n5–20 — [[пять столов]], [[шесть книг]], [[семь окон]]\n**8. Qo‘shma son:** [[двадцать одна книга]], [[двадцать две книги]], [[двадцать пять книг]]; 11–14 — [[двенадцать книг]].\n**9. Miqdor:** [[много друзей]], [[мало времени]], [[несколько минут]], [[сколько человек]]\n\n**Maxsus shakllar:** [[год]] — [[два года]] — [[пять лет]]; [[человек]] — [[два человека]] — [[пять человек]]; [[друг]] — [[пять друзей]]; [[день]] — [[пять дней]].\n\nSolishtiring: [[Он умеет петь.]] — U qo‘shiq aytishni biladi. [[Он не может петь, у него болит горло.]] — U ayta olmaydi, tomog‘i og‘riyapti.\n⚠️ Esda tuting: «знаю плавать» emas, [[умею плавать]]; «буду мочь» emas, [[смогу]].",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[Мадина ___ шить, она научилась в школе.]]",
+      "opts": [
+       "может быть",
+       "знает",
+       "умеют",
+       "умеет"
+      ],
+      "a": "умеет",
+      "why": "Hunar: [[умеет шить]].",
+      "sayA": "Мадина умеет шить, она научилась в школе."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Завтра мы не ___ прийти.]]",
+      "opts": [
+       "смогли",
+       "сможем",
+       "могли",
+       "смогут"
+      ],
+      "a": "сможем",
+      "why": "мы, kelasi zamon: [[сможем]].",
+      "sayA": "Завтра мы не сможем прийти."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Вчера брат не ___ спать.]]",
+      "opts": [
+       "мог",
+       "можете",
+       "могл",
+       "могла"
+      ],
+      "a": "мог",
+      "why": "он, o‘tgan zamon: [[мог]].",
+      "sayA": "Вчера брат не мог спать."
+     },
+     {
+      "t": "mcq",
+      "q": "[[На полке двадцать три ___.]] (kitob)",
+      "opts": [
+       "книга",
+       "книге",
+       "книг",
+       "книги"
+      ],
+      "a": "книги",
+      "why": "Oxiri 3, birlik roditelniy: [[двадцать три книги]].",
+      "sayA": "На полке двадцать три книги."
+     },
+     {
+      "t": "mcq",
+      "q": "[[Нам одиннадцать ___.]] (yosh)",
+      "opts": [
+       "годам",
+       "года",
+       "лет",
+       "год"
+      ],
+      "a": "лет",
+      "why": "11 istisno: [[одиннадцать лет]].",
+      "sayA": "Нам одиннадцать лет."
+     },
+     {
+      "t": "mcq",
+      "q": "Qaysi gap xato?",
+      "opts": [
+       "Я люблю танцевать.",
+       "Я умею танцевать.",
+       "Я могу танцевать.",
+       "Я знаю танцевать."
+      ],
+      "a": "Я знаю танцевать.",
+      "why": "To‘g‘risi: [[Я умею танцевать.]]",
+      "sayA": "Я умею танцевать."
+     },
+     {
+      "t": "mcq",
+      "q": "[[У нас мало ___.]] (vaqt)",
+      "opts": [
+       "времени",
+       "времена",
+       "время",
+       "временем"
+      ],
+      "a": "времени",
+      "why": "Sanalmaydigan: [[мало времени]].",
+      "sayA": "У нас мало времени."
+     },
+     {
+      "t": "gap",
+      "q": "«Ikkita skripka» (скрипка): две ___",
+      "a": "скрипки",
+      "why": "Birlik roditelniy: [[две скрипки]].",
+      "sayA": "две скрипки"
+     },
+     {
+      "t": "gap",
+      "q": "«Uddaladim!» (смочь, erkak): Я ___!",
+      "a": "смог",
+      "why": "**-л** yo‘q: [[смог]].",
+      "sayA": "смог"
+     }
+    ]
+   },
+   {
+    "id": "review",
+    "kind": "review",
+    "title": "Hafta so‘zlari: takrorlash",
+    "min": 12,
+    "words": [
+     {
+      "w": "поднимать",
+      "pos": "",
+      "uz": "ko‘tarmoq",
+      "ex": "Не надо поднимать тяжёлый мешок. — Og‘ir qopni ko‘tarma",
+      "pic": "🏋️"
+     },
+     {
+      "w": "зритель",
+      "pos": "",
+      "uz": "tomoshabin",
+      "ex": "Каждый зритель получил билет. — Har bir tomoshabin chipta oldi",
+      "pic": "👀"
+     },
+     {
+      "w": "конкурс",
+      "pos": "",
+      "uz": "tanlov",
+      "ex": "Завтра будет большой конкурс. — Ertaga katta tanlov bo‘ladi",
+      "pic": "🥇"
+     },
+     {
+      "w": "талант",
+      "pos": "",
+      "uz": "iste’dod",
+      "ex": "У Лолы настоящий талант. — Lolada haqiqiy iste’dod bor",
+      "pic": "💎"
+     },
+     {
+      "w": "тянуть",
+      "pos": "",
+      "uz": "tortmoq",
+      "ex": "Тяни верёвку сильнее! — Arqonni kuchliroq tort!",
+      "pic": "🪢"
+     },
+     {
+      "w": "картон",
+      "pos": "",
+      "uz": "karton",
+      "ex": "Мы вырезали круг из картона. — Kartondan doira kesib oldik",
+      "pic": "📦"
+     },
+     {
+      "w": "дрель",
+      "pos": "",
+      "uz": "drel, parma",
+      "ex": "У папы есть новая дрель. — Dadamning yangi dreli bor",
+      "pic": "🔩"
+     },
+     {
+      "w": "навык",
+      "pos": "",
+      "uz": "ko‘nikma",
+      "ex": "Чтение — очень важный навык. — O‘qish — juda muhim ko‘nikma",
+      "pic": "🧠"
+     },
+     {
+      "w": "способность",
+      "pos": "",
+      "uz": "qobiliyat",
+      "ex": "У неё есть способность к музыке. — Unda musiqaga qobiliyat bor",
+      "pic": "🎼"
+     },
+     {
+      "w": "лента",
+      "pos": "",
+      "uz": "lenta, tasma",
+      "ex": "У девочки две красные ленты. — Qizchada ikkita qizil lenta bor",
+      "pic": "🎀"
+     },
+     {
+      "w": "мочь",
+      "pos": "",
+      "uz": "qila olmoq",
+      "ex": "Я не могу открыть дверь. — Men eshikni ocha olmayapman",
+      "pic": "💪"
+     },
+     {
+      "w": "получаться",
+      "pos": "",
+      "uz": "chiqmoq, uddasidan chiqmoq",
+      "ex": "У меня всё получается! — Hamma ishim chiqyapti!",
+      "pic": "🌟"
+     },
+     {
+      "w": "сочинять",
+      "pos": "",
+      "uz": "(she’r, qo‘shiq) to‘qimoq",
+      "ex": "Лола умеет сочинять песни. — Lola qo‘shiq to‘qishni biladi",
+      "pic": "🎼"
+     },
+     {
+      "w": "тащить",
+      "pos": "",
+      "uz": "sudramoq, sudrab olib bormoq",
+      "ex": "Он не может тащить этот мешок. — U bu qopni sudray olmaydi",
+      "pic": "🧺"
+     }
+    ],
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "[[тянуть]] — ma’nosi?",
+      "opts": [
+       "tortmoq",
+       "payshanba",
+       "rejalashtirmoq",
+       "bojxona"
+      ],
+      "a": "tortmoq",
+      "why": "[[Тяни верёвку сильнее!]] — Arqonni kuchliroq tort!.",
+      "say": "тянуть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[лента]] — ma’nosi?",
+      "opts": [
+       "o‘lcham, razmer",
+       "yuvmoq",
+       "muammo",
+       "lenta, tasma"
+      ],
+      "a": "lenta, tasma",
+      "why": "[[У девочки две красные ленты.]] — Qizchada ikkita qizil lenta bor.",
+      "say": "лента"
+     },
+     {
+      "t": "mcq",
+      "q": "[[конкурс]] — ma’nosi?",
+      "opts": [
+       "qadah so‘zi",
+       "yo‘l haqi; qatnov",
+       "dacha, dala hovli",
+       "tanlov"
+      ],
+      "a": "tanlov",
+      "why": "[[Завтра будет большой конкурс.]] — Ertaga katta tanlov bo‘ladi.",
+      "say": "конкурс"
+     },
+     {
+      "t": "mcq",
+      "q": "«qila olmoq» ruschada qaysi?",
+      "opts": [
+       "пятьдесят",
+       "мочь",
+       "укол",
+       "дежурный"
+      ],
+      "a": "мочь",
+      "why": "[[Я не могу открыть дверь.]] — Men eshikni ocha olmayapman.",
+      "sayA": "мочь"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "shift",
+       "chiqmoq, uddasidan chiqmoq",
+       "ovqat bermoq, boqmoq",
+       "tarelka"
+      ],
+      "a": "chiqmoq, uddasidan chiqmoq",
+      "why": "[[получаться]] — chiqmoq, uddasidan chiqmoq.",
+      "say": "получаться"
+     },
+     {
+      "t": "mcq",
+      "q": "[[сочинять]] — ma’nosi?",
+      "opts": [
+       "opa, singil",
+       "(she’r, qo‘shiq) to‘qimoq",
+       "rasm chizish",
+       "mazali"
+      ],
+      "a": "(she’r, qo‘shiq) to‘qimoq",
+      "why": "[[Лола умеет сочинять песни.]] — Lola qo‘shiq to‘qishni biladi.",
+      "say": "сочинять"
+     },
+     {
+      "t": "mcq",
+      "q": "[[дрель]] — ma’nosi?",
+      "opts": [
+       "yutmoq (o‘yinda)",
+       "drel, parma",
+       "iltimos",
+       "yillik (sana)"
+      ],
+      "a": "drel, parma",
+      "why": "[[У папы есть новая дрель.]] — Dadamning yangi dreli bor.",
+      "say": "дрель"
+     },
+     {
+      "t": "mcq",
+      "q": "«(she’r, qo‘shiq) to‘qimoq» ruschada qaysi?",
+      "opts": [
+       "ты",
+       "гараж",
+       "сочинять",
+       "нос"
+      ],
+      "a": "сочинять",
+      "why": "[[Лола умеет сочинять песни.]] — Lola qo‘shiq to‘qishni biladi.",
+      "sayA": "сочинять"
+     },
+     {
+      "t": "mcq",
+      "q": "«chiqmoq, uddasidan chiqmoq» ruschada qaysi?",
+      "opts": [
+       "жёлтый",
+       "киоск",
+       "получаться",
+       "девушка"
+      ],
+      "a": "получаться",
+      "why": "[[У меня всё получается!]] — Hamma ishim chiqyapti!.",
+      "sayA": "получаться"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "erta, vaqtli",
+       "qo‘riqchi",
+       "sudramoq, sudrab olib bormoq",
+       "to‘xtamoq, bas qilmoq"
+      ],
+      "a": "sudramoq, sudrab olib bormoq",
+      "why": "[[тащить]] — sudramoq, sudrab olib bormoq.",
+      "say": "тащить"
+     },
+     {
+      "t": "mcq",
+      "q": "«tomoshabin» ruschada qaysi?",
+      "opts": [
+       "спортзал",
+       "зритель",
+       "театр",
+       "иголка"
+      ],
+      "a": "зритель",
+      "why": "[[Каждый зритель получил билет.]] — Har bir tomoshabin chipta oldi.",
+      "sayA": "зритель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[картон]] — ma’nosi?",
+      "opts": [
+       "kassir",
+       "shifokor",
+       "keng",
+       "karton"
+      ],
+      "a": "karton",
+      "why": "[[Мы вырезали круг из картона.]] — Kartondan doira kesib oldik.",
+      "say": "картон"
+     },
+     {
+      "t": "mcq",
+      "q": "«tortmoq» ruschada qaysi?",
+      "opts": [
+       "клей",
+       "тянуть",
+       "работать",
+       "кухня"
+      ],
+      "a": "тянуть",
+      "why": "[[Тяни верёвку сильнее!]] — Arqonni kuchliroq tort!.",
+      "sayA": "тянуть"
+     },
+     {
+      "t": "mcq",
+      "q": "[[талант]] — ma’nosi?",
+      "opts": [
+       "iste’dod",
+       "gamak (osma to‘r)",
+       "chegara",
+       "kasb"
+      ],
+      "a": "iste’dod",
+      "why": "[[У Лолы настоящий талант.]] — Lolada haqiqiy iste’dod bor.",
+      "say": "талант"
+     },
+     {
+      "t": "mcq",
+      "q": "[[зритель]] — ma’nosi?",
+      "opts": [
+       "(ishdan) ta’til",
+       "yaxshi, joyida",
+       "formula",
+       "tomoshabin"
+      ],
+      "a": "tomoshabin",
+      "why": "[[Каждый зритель получил билет.]] — Har bir tomoshabin chipta oldi.",
+      "say": "зритель"
+     },
+     {
+      "t": "mcq",
+      "q": "[[навык]] — ma’nosi?",
+      "opts": [
+       "chamadon",
+       "ko‘nikma",
+       "krujka",
+       "vazmin, tinch"
+      ],
+      "a": "ko‘nikma",
+      "why": "[[Чтение — очень важный навык.]] — O‘qish — juda muhim ko‘nikma.",
+      "say": "навык"
+     },
+     {
+      "t": "mcq",
+      "q": "«lenta, tasma» ruschada qaysi?",
+      "opts": [
+       "лента",
+       "грамм",
+       "ловить",
+       "откладывать"
+      ],
+      "a": "лента",
+      "why": "[[У девочки две красные ленты.]] — Qizchada ikkita qizil lenta bor.",
+      "sayA": "лента"
+     },
+     {
+      "t": "mcq",
+      "q": "[[получаться]] — ma’nosi?",
+      "opts": [
+       "pastda",
+       "chiqmoq, uddasidan chiqmoq",
+       "gugurt",
+       "jur’at qilmoq, qaror qilmoq"
+      ],
+      "a": "chiqmoq, uddasidan chiqmoq",
+      "why": "[[У меня всё получается!]] — Hamma ishim chiqyapti!.",
+      "say": "получаться"
+     },
+     {
+      "t": "mcq",
+      "q": "«sudramoq, sudrab olib bormoq» ruschada qaysi?",
+      "opts": [
+       "газета",
+       "кассир",
+       "искать",
+       "тащить"
+      ],
+      "a": "тащить",
+      "why": "[[Он не может тащить этот мешок.]] — U bu qopni sudray olmaydi.",
+      "sayA": "тащить"
+     },
+     {
+      "t": "mcq",
+      "q": "«tanlov» ruschada qaysi?",
+      "opts": [
+       "конкурс",
+       "зоопарк",
+       "лента",
+       "стакан"
+      ],
+      "a": "конкурс",
+      "why": "[[Завтра будет большой конкурс.]] — Ertaga katta tanlov bo‘ladi.",
+      "sayA": "конкурс"
+     },
+     {
+      "t": "mcq",
+      "q": "«qobiliyat» ruschada qaysi?",
+      "opts": [
+       "скорость",
+       "покупать",
+       "способность",
+       "пакет"
+      ],
+      "a": "способность",
+      "why": "[[У неё есть способность к музыке.]] — Unda musiqaga qobiliyat bor.",
+      "sayA": "способность"
+     },
+     {
+      "t": "mcq",
+      "q": "«karton» ruschada qaysi?",
+      "opts": [
+       "рюкзак",
+       "парк",
+       "картон",
+       "балкон"
+      ],
+      "a": "картон",
+      "why": "[[Мы вырезали круг из картона.]] — Kartondan doira kesib oldik.",
+      "sayA": "картон"
+     },
+     {
+      "t": "mcq",
+      "q": "[[мочь]] — ma’nosi?",
+      "opts": [
+       "tahlil (analiz)",
+       "ob-havo",
+       "piyoda sayohat, yurish",
+       "qila olmoq"
+      ],
+      "a": "qila olmoq",
+      "why": "[[Я не могу открыть дверь.]] — Men eshikni ocha olmayapman.",
+      "say": "мочь"
+     },
+     {
+      "t": "mcq",
+      "q": "[[тащить]] — ma’nosi?",
+      "opts": [
+       "qaynota (xotinining otasi)",
+       "sudramoq, sudrab olib bormoq",
+       "to‘qimoq (jun ip bilan)",
+       "qahva"
+      ],
+      "a": "sudramoq, sudrab olib bormoq",
+      "why": "[[Он не может тащить этот мешок.]] — U bu qopni sudray olmaydi.",
+      "say": "тащить"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘tarmoq» ruschada qaysi?",
+      "opts": [
+       "куртка",
+       "каждый",
+       "штраф",
+       "поднимать"
+      ],
+      "a": "поднимать",
+      "why": "[[Не надо поднимать тяжёлый мешок.]] — Og‘ir qopni ko‘tarma.",
+      "sayA": "поднимать"
+     },
+     {
+      "t": "mcq",
+      "q": "[[поднимать]] — ma’nosi?",
+      "opts": [
+       "ko‘tarmoq",
+       "sxema",
+       "misol",
+       "chiqish, namoyish"
+      ],
+      "a": "ko‘tarmoq",
+      "why": "[[Не надо поднимать тяжёлый мешок.]] — Og‘ir qopni ko‘tarma.",
+      "say": "поднимать"
+     },
+     {
+      "t": "mcq",
+      "q": "«ko‘nikma» ruschada qaysi?",
+      "opts": [
+       "полдень",
+       "навык",
+       "детство",
+       "пятьсот"
+      ],
+      "a": "навык",
+      "why": "[[Чтение — очень важный навык.]] — O‘qish — juda muhim ko‘nikma.",
+      "sayA": "навык"
+     },
+     {
+      "t": "mcq",
+      "q": "[[способность]] — ma’nosi?",
+      "opts": [
+       "ko‘rsatkich",
+       "pochta",
+       "qarz; burch",
+       "qobiliyat"
+      ],
+      "a": "qobiliyat",
+      "why": "[[У неё есть способность к музыке.]] — Unda musiqaga qobiliyat bor.",
+      "say": "способность"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "pasport",
+       "banknot, qog‘oz pul",
+       "aravacha",
+       "tortmoq"
+      ],
+      "a": "tortmoq",
+      "why": "[[тянуть]] — tortmoq.",
+      "say": "тянуть"
+     },
+     {
+      "t": "mcq",
+      "q": "«drel, parma» ruschada qaysi?",
+      "opts": [
+       "ягода",
+       "жена",
+       "дрель",
+       "закрывать"
+      ],
+      "a": "дрель",
+      "why": "[[У папы есть новая дрель.]] — Dadamning yangi dreli bor.",
+      "sayA": "дрель"
+     },
+     {
+      "t": "mcq",
+      "q": "🎧 Eshitgan so‘zingizning ma’nosi?",
+      "opts": [
+       "yod",
+       "yo‘l",
+       "qobiliyat",
+       "manzil"
+      ],
+      "a": "qobiliyat",
+      "why": "[[способность]] — qobiliyat.",
+      "say": "способность"
+     },
+     {
+      "t": "mcq",
+      "q": "«iste’dod» ruschada qaysi?",
+      "opts": [
+       "тележка",
+       "телефон",
+       "талант",
+       "командировка"
+      ],
+      "a": "талант",
+      "why": "[[У Лолы настоящий талант.]] — Lolada haqiqiy iste’dod bor.",
+      "sayA": "талант"
+     }
+    ]
+   },
+   {
+    "id": "reading",
+    "kind": "reading",
+    "title": "O‘qish",
+    "min": 8,
+    "tip": "Avval ovoz chiqarib o‘zingiz o‘qing, so‘ng savollarga javob bering.",
+    "text": "Дедушке Алишера восемьдесят один год. Он умеет всё: шить, чинить часы и даже водить трактор.\n— В детстве у меня было три мечты, — рассказывает он. — Первая: научиться плавать. Вторая: увидеть море. Третья: научиться играть на скрипке.\nПлавать он научился в двенадцать лет: он нырял в реке с пятью друзьями.\nМоре он увидел в двадцать пять лет и два часа не мог уйти с берега.\nА на скрипке он не умел играть шестьдесят лет.\n— Не хватало времени, — говорит он. — У меня было четверо детей и одна работа.\nВ прошлом году Алишер купил ему скрипку. Старую, за двести рублей.\n— Я не смогу, поздно, — сказал дедушка.\nНо он не сдался. Каждый день он играл двадцать минут. Первые недели кот убегал из комнаты.\nЧерез сто дней дедушка сыграл свою первую мелодию. На ней было только семь нот.\nВся семья слушала: тридцать два человека! Бабушка плакала.\n— У меня получилось, — тихо сказал дедушка. — Теперь могу начинать сначала.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Bobo suzishni necha yoshda o‘rgandi?",
+      "opts": [
+       "oltmish yoshda",
+       "sakson yoshda",
+       "o‘n ikki yoshda",
+       "yigirma besh yoshda"
+      ],
+      "a": "o‘n ikki yoshda",
+      "why": "[[Плавать он научился в двенадцать лет.]]",
+      "sayA": "Плавать он научился в двенадцать лет."
+     },
+     {
+      "t": "mcq",
+      "q": "Bobo nega avval skripka chala olmas edi?",
+      "opts": [
+       "vaqti yetmas edi",
+       "skripkani yoqtirmasdi",
+       "pul yetmas edi",
+       "yoshi kichik edi"
+      ],
+      "a": "vaqti yetmas edi",
+      "why": "[[Не хватало времени.]]",
+      "sayA": "Не хватало времени."
+     },
+     {
+      "t": "mcq",
+      "q": "U yuz kundan keyin nima qildi?",
+      "opts": [
+       "skripkani sotdi",
+       "cholg‘u sotib oldi",
+       "dengizga bordi",
+       "birinchi kuyini chaldi"
+      ],
+      "a": "birinchi kuyini chaldi",
+      "why": "[[Через сто дней дедушка сыграл свою первую мелодию.]]",
+      "sayA": "Через сто дней дедушка сыграл свою первую мелодию."
+     }
+    ]
+   },
+   {
+    "id": "listening",
+    "kind": "listening",
+    "title": "Новое хобби",
+    "min": 8,
+    "tip": "Har savol oldidagi 🔊 ni bosing, takrorlang, keyin javobni belgilang. To‘liq matn javobdan keyin ochiladi.",
+    "voices": {
+     "A": "male",
+     "B": "male",
+     "C": "male",
+     "D": "male",
+     "E": "male",
+     "F": "male"
+    },
+    "script": "A: Привет, Дмитрий! Что ты умеешь делать?\nB: Умею жонглировать, но только три мяча.\nA: Три мяча — это хорошо! А я не смогу и два.\nB: Сможешь! Я учился шесть месяцев, по двадцать минут в день.\nA: У меня мало времени. У меня двое детей и работа.\nB: Попробуй пять минут. Это не много.\nA: Хорошо. А где ты купил мячи?\nB: В магазине у парка. Пять мячей стоят сто двадцать рублей.\nA: Ладно, куплю сегодня, и через неделю покажу.",
+    "qs": [
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Привет, Дмитрий! Что ты умеешь делать?",
+       "У меня мало времени. У меня двое детей и работа.",
+       "В магазине у парка. Пять мячей стоят сто двадцать рублей.",
+       "Попробуй пять минут. Это не много."
+      ],
+      "a": "Привет, Дмитрий! Что ты умеешь делать?",
+      "why": "[[Привет, Дмитрий! Что ты умеешь делать?]]",
+      "say": "Привет, Дмитрий! Что ты умеешь делать?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Умею жонглировать, но только три мяча.",
+       "Попробуй пять минут. Это не много.",
+       "Хорошо. А где ты купил мячи?",
+       "Сможешь! Я учился шесть месяцев, по двадцать минут в день."
+      ],
+      "a": "Умею жонглировать, но только три мяча.",
+      "why": "[[Умею жонглировать, но только три мяча.]]",
+      "say": "Умею жонглировать, но только три мяча."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Три мяча — это хорошо! А я не смогу и два.",
+       "Попробуй пять минут. Это не много.",
+       "Привет, Дмитрий! Что ты умеешь делать?",
+       "В магазине у парка. Пять мячей стоят сто двадцать рублей."
+      ],
+      "a": "Три мяча — это хорошо! А я не смогу и два.",
+      "why": "[[Три мяча — это хорошо! А я не смогу и два.]]",
+      "say": "Три мяча — это хорошо! А я не смогу и два."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Сможешь! Я учился шесть месяцев, по двадцать минут в день.",
+       "Привет, Дмитрий! Что ты умеешь делать?",
+       "Попробуй пять минут. Это не много.",
+       "Хорошо. А где ты купил мячи?"
+      ],
+      "a": "Сможешь! Я учился шесть месяцев, по двадцать минут в день.",
+      "why": "[[Сможешь! Я учился шесть месяцев, по двадцать минут в день.]]",
+      "say": "Сможешь! Я учился шесть месяцев, по двадцать минут в день."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В магазине у парка. Пять мячей стоят сто двадцать рублей.",
+       "Умею жонглировать, но только три мяча.",
+       "Сможешь! Я учился шесть месяцев, по двадцать минут в день.",
+       "У меня мало времени. У меня двое детей и работа."
+      ],
+      "a": "У меня мало времени. У меня двое детей и работа.",
+      "why": "[[У меня мало времени. У меня двое детей и работа.]]",
+      "say": "У меня мало времени. У меня двое детей и работа."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Попробуй пять минут. Это не много.",
+       "Три мяча — это хорошо! А я не смогу и два.",
+       "Сможешь! Я учился шесть месяцев, по двадцать минут в день.",
+       "Хорошо. А где ты купил мячи?"
+      ],
+      "a": "Попробуй пять минут. Это не много.",
+      "why": "[[Попробуй пять минут. Это не много.]]",
+      "say": "Попробуй пять минут. Это не много."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В магазине у парка. Пять мячей стоят сто двадцать рублей.",
+       "Хорошо. А где ты купил мячи?",
+       "Попробуй пять минут. Это не много.",
+       "Ладно, куплю сегодня, и через неделю покажу."
+      ],
+      "a": "Хорошо. А где ты купил мячи?",
+      "why": "[[Хорошо. А где ты купил мячи?]]",
+      "say": "Хорошо. А где ты купил мячи?"
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "В магазине у парка. Пять мячей стоят сто двадцать рублей.",
+       "Привет, Дмитрий! Что ты умеешь делать?",
+       "Три мяча — это хорошо! А я не смогу и два.",
+       "У меня мало времени. У меня двое детей и работа."
+      ],
+      "a": "В магазине у парка. Пять мячей стоят сто двадцать рублей.",
+      "why": "[[В магазине у парка. Пять мячей стоят сто двадцать рублей.]]",
+      "say": "В магазине у парка. Пять мячей стоят сто двадцать рублей."
+     },
+     {
+      "t": "mcq",
+      "q": "Eshitgan gapingiz qaysi?",
+      "opts": [
+       "Три мяча — это хорошо! А я не смогу и два.",
+       "Сможешь! Я учился шесть месяцев, по двадцать минут в день.",
+       "Ладно, куплю сегодня, и через неделю покажу.",
+       "Попробуй пять минут. Это не много."
+      ],
+      "a": "Ладно, куплю сегодня, и через неделю покажу.",
+      "why": "[[Ладно, куплю сегодня, и через неделю покажу.]]",
+      "say": "Ладно, куплю сегодня, и через неделю покажу."
+     },
+     {
+      "t": "mcq",
+      "q": "Dmitriy nechta to‘p bilan o‘ynata oladi?",
+      "opts": [
+       "beshta",
+       "to‘rtta",
+       "ikkita",
+       "uchta"
+      ],
+      "a": "uchta",
+      "why": "[[Умею жонглировать, но только три мяча.]]",
+      "say": "Умею жонглировать, но только три мяча."
+     },
+     {
+      "t": "mcq",
+      "q": "U qancha vaqt o‘rgandi?",
+      "opts": [
+       "ikki yil",
+       "yigirma kun",
+       "yarim yil va bir oy",
+       "olti oy"
+      ],
+      "a": "olti oy",
+      "why": "[[Я учился шесть месяцев, по двадцать минут в день.]]",
+      "say": "Сможешь! Я учился шесть месяцев, по двадцать минут в день."
+     },
+     {
+      "t": "mcq",
+      "q": "Beshta to‘p qancha turadi?",
+      "opts": [
+       "yuz rubl",
+       "yuz yigirma bir rubl",
+       "yigirma rubl",
+       "yuz yigirma rubl"
+      ],
+      "a": "yuz yigirma rubl",
+      "why": "[[Пять мячей стоят сто двадцать рублей.]]",
+      "say": "В магазине у парка. Пять мячей стоят сто двадцать рублей."
+     }
+    ]
+   },
+   {
+    "id": "writing",
+    "kind": "writing",
+    "title": "Yozish",
+    "min": 8,
+    "task": "O‘zingiz haqingizda: necha yoshdasiz, nechta narsangiz bor, nima qila olasiz, nimani bilasiz va nimani ertaga uddalay olasiz? 6–7 gap.",
+    "task_uz": "Telefon klaviaturasiga rus tilini qo‘shib oling (Sozlamalar → Til va klaviatura → Русский). Ё o‘rniga Е yozsangiz ham bo‘ladi.",
+    "words": 30,
+    "min_words": 30,
+    "model": "Мне двадцать один год. У меня два брата и одна сестра. Я умею плавать и немного играю на скрипке. Я могу помочь маме готовить, но сегодня не могу, у меня мало времени. Завтра я смогу выучить двадцать пять новых слов. Раньше я не умел вязать, а теперь у меня получается.",
+    "check": [
+     "Ot, sifat va fe’l rodi hamda soni mosmi (новый дом, новая книга)?",
+     "Kelishik qo‘shimchalari to‘g‘rimi (в школе, с другом, нет времени)?",
+     "Gap bosh harf bilan boshlanib, tinish belgisi bilan tugadimi?"
+    ]
+   }
+  ]
+ }
+]

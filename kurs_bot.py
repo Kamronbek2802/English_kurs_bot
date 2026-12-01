@@ -1115,7 +1115,7 @@ _AR_LET = str.maketrans({"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "
 
 def _norm_ans(s) -> str:
     s = _AR_MARK.sub("", str(s or "")).translate(_AR_LET)          # arabcha: harakatsiz va hamzasiz yozilgani ham to'g'ri
-    s = s.replace("İ", "i").lower().replace("ı", "i").replace("’", "'").replace("‘", "'").strip()
+    s = s.replace("İ", "i").lower().replace("ı", "i").replace("ё", "е").replace("’", "'").replace("‘", "'").strip()          # ruscha: ё o'rniga е ham to'g'ri
     s = re.sub(r"[^\w' ]+", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
     return re.sub(r"^(the|a|an) ", "", s)
@@ -4219,7 +4219,7 @@ def duel_lg(course) -> str:
     return kurs_lang(course) if course in _kurs else "en"
 
 
-LG_DUEL = {"ar": ("🕌", "Arab", "arab", "Arabchasini"), "tr": ("🇹🇷", "Turk", "turk", "Turkchasini")}      # alohida dueli bor kurslar
+LG_DUEL = {"ar": ("🕌", "Arab", "arab", "Arabchasini"), "tr": ("🇹🇷", "Turk", "turk", "Turkchasini"), "ru": ("🇷🇺", "Rus", "rus", "Ruschasini")}      # alohida dueli bor kurslar
 
 
 def duel_self_qs(pool: list, seed: int, lg: str) -> list:
