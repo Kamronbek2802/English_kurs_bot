@@ -1,0 +1,795 @@
+{
+ "day": 32,
+ "title": "0-shart gap va havo sayohati",
+ "focus": "Bugun umumiy haqiqat va qoidalarni 0-shart gap (zero conditional) bilan aytishni, sarlavha moslashni va «afzallik — kamchilik» inshosining kirish-xulosasini o‘rganamiz.",
+ "blocks": [
+  {
+   "id": "vocab",
+   "kind": "vocab",
+   "title": "Lug‘at: Aeroport va parvoz",
+   "min": 15,
+   "words": [
+    {
+     "w": "airline",
+     "pos": "n",
+     "uz": "aviakompaniya",
+     "ex": "This airline flies to more than sixty cities."
+    },
+    {
+     "w": "boarding pass",
+     "pos": "n",
+     "uz": "samolyotga chiqish taloni",
+     "ex": "Please show your passport and boarding pass."
+    },
+    {
+     "w": "security check",
+     "pos": "n",
+     "uz": "xavfsizlik tekshiruvi",
+     "ex": "Liquids are checked at the security check."
+    },
+    {
+     "w": "hand luggage",
+     "pos": "n",
+     "uz": "qo‘l yuki",
+     "ex": "You can take one small bag as hand luggage."
+    },
+    {
+     "w": "baggage reclaim",
+     "pos": "n",
+     "uz": "yukni qaytarib olish joyi",
+     "ex": "We waited for our suitcases at baggage reclaim."
+    },
+    {
+     "w": "customs",
+     "pos": "n",
+     "uz": "bojxona",
+     "ex": "His bag was opened at customs."
+    },
+    {
+     "w": "runway",
+     "pos": "n",
+     "uz": "uchish-qo‘nish yo‘lagi",
+     "ex": "The plane was standing on the runway."
+    },
+    {
+     "w": "take off",
+     "pos": "phr v",
+     "uz": "havoga ko‘tarilmoq",
+     "ex": "The plane took off on time."
+    },
+    {
+     "w": "land",
+     "pos": "v",
+     "uz": "qo‘nmoq",
+     "ex": "We landed in Istanbul at midnight."
+    },
+    {
+     "w": "jet lag",
+     "pos": "n",
+     "uz": "soat mintaqasi almashganda bo‘ladigan holsizlik",
+     "ex": "I had terrible jet lag after the flight to Tokyo."
+    },
+    {
+     "w": "time zone",
+     "pos": "n",
+     "uz": "soat mintaqasi",
+     "ex": "Russia has eleven time zones."
+    },
+    {
+     "w": "long-haul",
+     "pos": "adj",
+     "uz": "uzoq masofali (parvoz)",
+     "ex": "Long-haul flights can be very tiring."
+    }
+   ],
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "The place where you collect your suitcases after a flight is…",
+     "opts": [
+      "baggage reclaim",
+      "customs",
+      "the runway",
+      "the security check"
+     ],
+     "a": "baggage reclaim",
+     "why": "Baggage reclaim — yukni qaytarib olish joyi."
+    },
+    {
+     "t": "gap",
+     "q": "Our plane took ___ twenty minutes late.",
+     "a": "off",
+     "why": "take off — havoga ko‘tarilmoq (o‘tgan zamon: took off)."
+    },
+    {
+     "t": "mcq",
+     "q": "A flight of twelve hours is a ___ flight.",
+     "opts": [
+      "long-time zone",
+      "boarding",
+      "landing",
+      "long-haul"
+     ],
+     "a": "long-haul",
+     "why": "Long-haul — uzoq masofali."
+    },
+    {
+     "t": "gap",
+     "q": "You can't get on the plane without a boarding ___.",
+     "a": "pass|card",
+     "why": "Boarding pass — chiqish taloni; boarding card ham deyiladi."
+    },
+    {
+     "t": "mcq",
+     "q": "The opposite of 'take off' is…",
+     "opts": [
+      "board",
+      "fly",
+      "land",
+      "check in"
+     ],
+     "a": "land",
+     "why": "take off ↔ land (qo‘nmoq)."
+    },
+    {
+     "t": "gap",
+     "q": "After flying from Tashkent to New York I couldn't sleep for three nights because of jet ___.",
+     "a": "lag",
+     "why": "Jet lag — soat mintaqasi almashganda bo‘ladigan holsizlik."
+    },
+    {
+     "t": "mcq",
+     "q": "When you travel from Uzbekistan to France, you cross several time ___.",
+     "opts": [
+      "regions",
+      "zones",
+      "lags",
+      "borders"
+     ],
+     "a": "zones",
+     "why": "Time zone — soat mintaqasi."
+    },
+    {
+     "t": "gap",
+     "q": "Put your laptop in your hand ___, not in your suitcase.",
+     "a": "luggage|baggage",
+     "why": "Hand luggage (yoki hand baggage) — qo‘l yuki; sanalmaydi."
+    },
+    {
+     "t": "mcq",
+     "q": "At ___, officers may ask if you are bringing food into the country.",
+     "opts": [
+      "runway",
+      "boarding",
+      "customs",
+      "airline"
+     ],
+     "a": "customs",
+     "why": "Customs — bojxona (doim -s bilan)."
+    },
+    {
+     "t": "gap",
+     "q": "The ___ lost my suitcase, but it was returned two days later. (aviakompaniya)",
+     "a": "airline",
+     "why": "Airline — aviakompaniya."
+    },
+    {
+     "t": "mcq",
+     "q": "Planes take off and land on a…",
+     "opts": [
+      "gate",
+      "lounge",
+      "platform",
+      "runway"
+     ],
+     "a": "runway",
+     "why": "Runway — uchish-qo‘nish yo‘lagi."
+    },
+    {
+     "t": "gap",
+     "q": "All bags go through an X-ray machine at the ___ check.",
+     "a": "security",
+     "why": "Security check — xavfsizlik tekshiruvi."
+    },
+    {
+     "t": "mcq",
+     "q": "Which word is uncountable?",
+     "opts": [
+      "luggage",
+      "suitcase",
+      "passenger",
+      "airline"
+     ],
+     "a": "luggage",
+     "why": "luggage sanalmaydi: a piece of luggage (✗ luggages)."
+    },
+    {
+     "t": "gap",
+     "q": "The plane ___ safely in spite of the storm. (land, o‘tgan zamon)",
+     "a": "landed",
+     "why": "land → landed — qo‘ndi."
+    },
+    {
+     "t": "mcq",
+     "q": "We're lucky: we have only hand luggage, so we don't need to go to…",
+     "opts": [
+      "the boarding gate",
+      "baggage reclaim",
+      "passport control",
+      "the plane"
+     ],
+     "a": "baggage reclaim",
+     "why": "Faqat qo‘l yuki bo‘lsa, baggage reclaim ga borish shart emas."
+    },
+    {
+     "t": "gap",
+     "q": "There are 24 main time ___ in the world. (ko‘plik)",
+     "a": "zones",
+     "why": "time zone → time zones."
+    },
+    {
+     "t": "mcq",
+     "q": "Passengers often suffer from jet lag after…",
+     "opts": [
+      "a short flight to the north",
+      "a train journey to the next town",
+      "a long wait at the airport",
+      "a flight across many time zones"
+     ],
+     "a": "a flight across many time zones",
+     "why": "Jet lag bir nechta soat mintaqasini kesib o‘tganda bo‘ladi."
+    },
+    {
+     "t": "mcq",
+     "q": "The plane ___ at 6.00 and arrived in Dubai at 9.30.",
+     "opts": [
+      "took off",
+      "took up",
+      "took out",
+      "took over"
+     ],
+     "a": "took off",
+     "why": "take off — uchmoq; o‘tgan zamon: took off."
+    },
+    {
+     "t": "gap",
+     "q": "How many ___ of luggage do you have? (dona)",
+     "a": "pieces|items",
+     "why": "luggage sanalmaydi: pieces / items of luggage."
+    },
+    {
+     "t": "gap",
+     "q": "The officers at ___ found two kilos of cheese in his bag. (bojxona)",
+     "a": "customs",
+     "why": "at customs — bojxonada."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "kind": "grammar",
+   "title": "0-shart gap (Zero Conditional)",
+   "min": 20,
+   "explain": "**Tuzilishi: If + Present Simple, Present Simple**\nDoim to‘g‘ri bo‘lgan narsalar: tabiat qonuni, umumiy haqiqat, odat, qoida.\n• If you **heat** water to 100 °C, it **boils**. (tabiat)\n• If passengers **arrive** late, they **lose** their seats. (qoida)\n• If I **fly** at night, I never **sleep**. (odat)\n\n**If yoki when?** 0-shartda ikkalasi ham ishlatiladi, ma’no deyarli bir xil:\n• If / When the temperature falls below zero, water freezes.\n\n**Vergul**: If-qism oldin kelsa — vergul bor; keyin kelsa — yo‘q.\n• If you cross six time zones, you get jet lag.\n• You get jet lag if you cross six time zones.\n\n**Inkor**: don't / doesn't: If you **don't eat**, you get hungry.\n**unless = if not**: The machine doesn't work **unless** you press this button. (= if you don't press)\n✗ unless you don't press — ikki inkor, xato.\n\n**Passiv bilan**: If a bag **is left** alone, it **is taken** away by security.\n\n**Buyruq va modal bilan** (ko‘rsatma, maslahat, qoida):\n• If you feel sick, **tell** the crew.\n• If your bag is too heavy, you **have to** pay extra.\n\n**Odatiy xatolar**\n✗ If you will heat ice, it melts. → ✓ If you **heat** ice, it melts. (if dan keyin will yo‘q)\n✗ If a person cross time zones… → ✓ If a person **crosses**…\n✗ If you are tired, so you sleep. → ✓ If you are tired, you sleep. (if bilan «so» kelmaydi)\n\nIELTS uchun: Task 2 da sababni tushuntirish: «If people **travel** by train, they **produce** less pollution.»",
+   "qs": [
+    {
+     "t": "gap",
+     "q": "If you heat ice, it ___ (melt).",
+     "a": "melts",
+     "why": "Tabiat qonuni: If + Present, Present; it → melts."
+    },
+    {
+     "t": "mcq",
+     "q": "If a passenger ___ late, the gate is closed.",
+     "opts": [
+      "will arrive",
+      "arrive",
+      "arrives",
+      "arrived"
+     ],
+     "a": "arrives",
+     "why": "if dan keyin Present Simple; a passenger — birlik: arrives."
+    },
+    {
+     "t": "gap",
+     "q": "Plants ___ (die) if they don't get water.",
+     "a": "die",
+     "why": "Umumiy haqiqat; plants — ko‘plik: die."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence is correct?",
+     "opts": [
+      "If you will mix blue and yellow, you get green.",
+      "If you mix blue and yellow, you get green.",
+      "If you mix blue and yellow, so you get green.",
+      "If you mixing blue and yellow, you get green."
+     ],
+     "a": "If you mix blue and yellow, you get green.",
+     "why": "if dan keyin will yo‘q; «so» ham kelmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "If it ___ (rain), the matches are played indoors.",
+     "a": "rains",
+     "why": "it → rains."
+    },
+    {
+     "t": "gap",
+     "q": "My grandmother ___ (feel) ill if she travels by boat.",
+     "a": "feels",
+     "why": "Odat, 3-shaxs birlik: feels."
+    },
+    {
+     "t": "mcq",
+     "q": "The door doesn't open ___ you press the button.",
+     "opts": [
+      "unless",
+      "if",
+      "when not",
+      "without"
+     ],
+     "a": "unless",
+     "why": "unless = if not: tugmani bosmasangiz, ochilmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "If you ___ (not / have) a boarding pass, they don't let you on the plane.",
+     "a": "don't have|do not have|haven't got",
+     "why": "Inkor: don't have."
+    },
+    {
+     "t": "mcq",
+     "q": "___ you cross several time zones, your body clock gets confused.",
+     "opts": [
+      "Unless",
+      "When",
+      "So",
+      "Because of"
+     ],
+     "a": "When",
+     "why": "When = if (0-shartda): har safar shunday bo‘ladi."
+    },
+    {
+     "t": "gap",
+     "q": "Water ___ (freeze) if the temperature falls below zero.",
+     "a": "freezes",
+     "why": "Water — birlik (sanalmaydi): freezes."
+    },
+    {
+     "t": "mcq",
+     "q": "If your ears hurt during the flight, ___ some chewing gum.",
+     "opts": [
+      "you tried",
+      "trying",
+      "try",
+      "to try"
+     ],
+     "a": "try",
+     "why": "If + Present, buyruq: try."
+    },
+    {
+     "t": "gap",
+     "q": "If a bag ___ (leave) alone at the airport, it is taken away. (passiv)",
+     "a": "is left",
+     "why": "Passiv: is left — sumka qarovsiz qoldirilsa."
+    },
+    {
+     "t": "mcq",
+     "q": "If people eat late at night, they often ___ badly.",
+     "opts": [
+      "sleeps",
+      "will to sleep",
+      "slept",
+      "sleep"
+     ],
+     "a": "sleep",
+     "why": "Umumiy odat; they → sleep."
+    },
+    {
+     "t": "gap",
+     "q": "Find the mistake: 'If a child will be under two, it flies for free.' Write the correct words: If a child ___ under two… (1 so‘z)",
+     "a": "is",
+     "why": "if dan keyin will kelmaydi: is."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence needs a comma?",
+     "opts": [
+      "If I fly at night I never sleep.",
+      "I never sleep if I fly at night.",
+      "Call me if you feel ill.",
+      "It stops when you press this."
+     ],
+     "a": "If I fly at night I never sleep.",
+     "why": "If-qism gap boshida — vergul kerak: If I fly at night, I never sleep."
+    },
+    {
+     "t": "gap",
+     "q": "You don't get a refund ___ you have insurance. (= if you don't have)",
+     "a": "unless",
+     "why": "unless = if not."
+    },
+    {
+     "t": "mcq",
+     "q": "'The lights go out unless you move.' This means…",
+     "opts": [
+      "If you move, the lights go out.",
+      "The lights go out when you move.",
+      "If you don't move, the lights go out.",
+      "You move if the lights go out."
+     ],
+     "a": "If you don't move, the lights go out.",
+     "why": "unless you move = if you don't move."
+    },
+    {
+     "t": "gap",
+     "q": "What ___ (happen) if you put oil in water? — It stays on top.",
+     "a": "happens",
+     "why": "So‘roq so‘zi ega bo‘lganda yordamchi fe’l kerak emas: What happens…?"
+    },
+    {
+     "t": "gap",
+     "q": "What do you do if your flight ___ (be) cancelled?",
+     "a": "is",
+     "why": "your flight — birlik: is (passiv: is cancelled)."
+    },
+    {
+     "t": "mcq",
+     "q": "If luggage weighs more than 23 kilos, passengers ___ pay extra.",
+     "opts": [
+      "has to",
+      "have to",
+      "having to",
+      "had to"
+     ],
+     "a": "have to",
+     "why": "Qoida: passengers (ko‘plik) have to."
+    },
+    {
+     "t": "gap",
+     "q": "If someone ___ (be) allergic to nuts, the crew are told before the flight.",
+     "a": "is",
+     "why": "someone — birlik: is."
+    },
+    {
+     "t": "mcq",
+     "q": "I always get a headache ___ I don't drink enough water.",
+     "opts": [
+      "unless",
+      "so",
+      "while not",
+      "if"
+     ],
+     "a": "if",
+     "why": "if I don't drink; unless bo‘lsa, ikki inkor bo‘lardi."
+    },
+    {
+     "t": "gap",
+     "q": "If the crew ___ (tell) you to sit down, you have to sit down.",
+     "a": "tell|tells",
+     "why": "crew — jamoa oti: tell (yoki tells); if dan keyin Present Simple."
+    },
+    {
+     "t": "mcq",
+     "q": "___ the sun sets, it gets cold quickly in the desert.",
+     "opts": [
+      "Unless",
+      "Why",
+      "When",
+      "Until"
+     ],
+     "a": "When",
+     "why": "When — har doim shunday: quyosh botganda."
+    },
+    {
+     "t": "gap",
+     "q": "The alarm ___ (ring) if somebody opens this door.",
+     "a": "rings",
+     "why": "Qoida: the alarm → rings."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "kind": "reading",
+   "title": "Reading: Matching headings — Why Your Body Hates Long Flights",
+   "min": 30,
+   "tip": "Ilmiy-ommabop matnda abzaslarning vazifasi har xil bo‘ladi: muammo, sabab, tajriba, maslahat, xulosa. Har abzas yoniga bir so‘z bilan vazifasini yozing («problem», «cause», «advice»…) — sarlavha tanlash osonlashadi. Bugun sarlavhalarning ba’zilari savol shaklida: abzas o‘sha savolga javob berishini tekshiring.",
+   "text": "Why Your Body Hates Long Flights\n\nA  You land in a distant city at nine in the morning. The sun is shining, the streets are busy and your holiday has begun, but all you want to do is sleep. At midnight, on the other hand, you lie in bed with your eyes wide open. You feel hungry at strange times, you have a slight headache, and you find it hard to concentrate on anything. If this sounds familiar, you have experienced jet lag, a condition that affects most people who fly across several time zones.\n\nB  The cause lies in a tiny part of the brain, no bigger than a grain of rice. It works like a clock and tells the rest of the body when to wake up, when to eat and when to rest. One of its tools is a substance called melatonin, which is produced when darkness falls and makes us feel sleepy. The clock does not run perfectly, so it is corrected every day by light. If we stay in one place, this system works so smoothly that we never notice it. When we suddenly move to a place where the sun rises eight hours earlier, however, the clock in the brain and the clock on the wall no longer agree.\n\nC  Before the age of the jet, nobody had this problem. If a person crosses an ocean by ship, the time changes by only an hour or less each day, and the body follows without difficulty. Even early aeroplanes were slow and stopped often to take on fuel. It was only in the 1950s and 1960s, when fast passenger jets made it possible to cross six time zones in one night, that large numbers of travellers began to complain. The expression 'jet lag' itself first appeared in the 1960s.\n\nD  Not all journeys are equally hard. If you fly from north to south, you may be tired, but you do not suffer from jet lag, because you stay in roughly the same time zone. Direction also matters when you cross zones. Most people find it easier to travel west than east. The reason is simple: the natural day of the human body clock is a little longer than twenty-four hours. If you fly west, your day becomes longer, and the body accepts this quite easily. If you fly east, your day becomes shorter, and you have to fall asleep before your body is ready.\n\nE  It would be wrong to blame everything on the clock. A passenger on a long-haul flight sits for many hours in a small space, and the blood moves more slowly through the legs. The air in the cabin is very dry, often drier than the air in a desert, so the skin, the eyes and the throat suffer. The noise of the engines never stops, and sleep is broken by announcements and by neighbours who want to get past. If you feel terrible after a flight to the south, these are the reasons.\n\nF  What can be done? Doctors agree that light is the best medicine. If travellers spend the morning outdoors after a flight to the east, their clock usually moves forward more quickly. Meals should be eaten at local times, and short sleeps during the day should last no longer than half an hour. During the flight it helps to drink plenty of water, walk along the aisle and avoid coffee. Some people take melatonin tablets, but in many countries they cannot be bought without a doctor's permission.\n\nG  Even with the best advice, the body needs time. A common rule says that a traveller needs about one day to recover for every time zone that is crossed, although there are great differences between individuals. Older people usually need longer. For this reason sports teams often arrive at an important competition a week or more before the first match, and business travellers are advised not to sign contracts on their first day. If you cannot give your body those days, it is best to plan something easy, forgive yourself for being slow and remember that the clock always catches up in the end.",
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph A.",
+     "opts": [
+      "i. Signs that something is wrong",
+      "ii. How the cabin itself causes discomfort",
+      "iii. Ways to make jet lag less serious",
+      "iv. How does the body know the time?",
+      "v. Why airlines sell more night flights",
+      "vi. A problem created by speed",
+      "vii. Allowing enough days to recover",
+      "viii. The importance of where you are heading",
+      "ix. Why pilots are not affected by jet lag"
+     ],
+     "a": "i. Signs that something is wrong",
+     "why": "A: belgilar sanaladi — uyqu, ochlik, bosh og‘rig‘i, diqqatni jamlay olmaslik."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph B.",
+     "opts": [
+      "i. Signs that something is wrong",
+      "ii. How the cabin itself causes discomfort",
+      "iii. Ways to make jet lag less serious",
+      "iv. How does the body know the time?",
+      "v. Why airlines sell more night flights",
+      "vi. A problem created by speed",
+      "vii. Allowing enough days to recover",
+      "viii. The importance of where you are heading",
+      "ix. Why pilots are not affected by jet lag"
+     ],
+     "a": "iv. How does the body know the time?",
+     "why": "B: miyadagi «soat» va melatonin — tana vaqtni qanday bilishi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph C.",
+     "opts": [
+      "i. Signs that something is wrong",
+      "ii. How the cabin itself causes discomfort",
+      "iii. Ways to make jet lag less serious",
+      "iv. How does the body know the time?",
+      "v. Why airlines sell more night flights",
+      "vi. A problem created by speed",
+      "vii. Allowing enough days to recover",
+      "viii. The importance of where you are heading",
+      "ix. Why pilots are not affected by jet lag"
+     ],
+     "a": "vi. A problem created by speed",
+     "why": "C: kema sekin edi, muammo tez uchadigan jetlar bilan paydo bo‘ldi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph D.",
+     "opts": [
+      "i. Signs that something is wrong",
+      "ii. How the cabin itself causes discomfort",
+      "iii. Ways to make jet lag less serious",
+      "iv. How does the body know the time?",
+      "v. Why airlines sell more night flights",
+      "vi. A problem created by speed",
+      "vii. Allowing enough days to recover",
+      "viii. The importance of where you are heading",
+      "ix. Why pilots are not affected by jet lag"
+     ],
+     "a": "viii. The importance of where you are heading",
+     "why": "D: yo‘nalish muhim — shimol-janub, g‘arb, sharq."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph E.",
+     "opts": [
+      "i. Signs that something is wrong",
+      "ii. How the cabin itself causes discomfort",
+      "iii. Ways to make jet lag less serious",
+      "iv. How does the body know the time?",
+      "v. Why airlines sell more night flights",
+      "vi. A problem created by speed",
+      "vii. Allowing enough days to recover",
+      "viii. The importance of where you are heading",
+      "ix. Why pilots are not affected by jet lag"
+     ],
+     "a": "ii. How the cabin itself causes discomfort",
+     "why": "E: tor joy, quruq havo, shovqin — salonning o‘zi noqulaylik tug‘diradi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph F.",
+     "opts": [
+      "i. Signs that something is wrong",
+      "ii. How the cabin itself causes discomfort",
+      "iii. Ways to make jet lag less serious",
+      "iv. How does the body know the time?",
+      "v. Why airlines sell more night flights",
+      "vi. A problem created by speed",
+      "vii. Allowing enough days to recover",
+      "viii. The importance of where you are heading",
+      "ix. Why pilots are not affected by jet lag"
+     ],
+     "a": "iii. Ways to make jet lag less serious",
+     "why": "F: yorug‘lik, mahalliy vaqtda ovqat, suv — yengillatish yo‘llari."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph G.",
+     "opts": [
+      "i. Signs that something is wrong",
+      "ii. How the cabin itself causes discomfort",
+      "iii. Ways to make jet lag less serious",
+      "iv. How does the body know the time?",
+      "v. Why airlines sell more night flights",
+      "vi. A problem created by speed",
+      "vii. Allowing enough days to recover",
+      "viii. The importance of where you are heading",
+      "ix. Why pilots are not affected by jet lag"
+     ],
+     "a": "vii. Allowing enough days to recover",
+     "why": "G: tiklanishga vaqt kerak — har mintaqaga taxminan bir kun."
+    },
+    {
+     "t": "tfng",
+     "q": "Melatonin is produced in the body when it gets dark.",
+     "a": "TRUE",
+     "why": "B: «which is produced when darkness falls»."
+    },
+    {
+     "t": "tfng",
+     "q": "Most people find flying east easier than flying west.",
+     "a": "FALSE",
+     "why": "D: «Most people find it easier to travel west than east»."
+    },
+    {
+     "t": "tfng",
+     "q": "Women suffer from jet lag more than men.",
+     "a": "NOT GIVEN",
+     "why": "Matnda ayol va erkaklar solishtirilmagan (faqat keksalar haqida bor)."
+    },
+    {
+     "t": "short",
+     "q": "The air in the cabin of a plane may be drier than in a ___. (ONE WORD)",
+     "a": "desert",
+     "why": "E: «often drier than the air in a desert»."
+    },
+    {
+     "t": "short",
+     "q": "Doctors say that the best medicine for jet lag is ___. (ONE WORD)",
+     "a": "light",
+     "why": "F: «light is the best medicine»."
+    },
+    {
+     "t": "short",
+     "q": "Business people are advised not to sign ___ on their first day. (ONE WORD)",
+     "a": "contracts",
+     "why": "G: «advised not to sign contracts on their first day»."
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "kind": "listening",
+   "title": "Listening 1-bo‘lim: Yo‘qolgan chamadon",
+   "min": 20,
+   "tip": "Yo‘qolgan buyum formasi — 1-bo‘limning odatiy vaziyati. Tinglashdan oldin kerakli turdagi so‘zni taxmin qiling: rang (sifat), material (ot), parvoz raqami (harf + raqam), manzil. Raqamlarni inglizcha eshitib, darrov raqam bilan yozing.",
+   "script": "A: Good evening. Baggage services. Can I help you?\nB: I hope so. I've been waiting at baggage reclaim for forty minutes, but my suitcase hasn't arrived.\nA: I'm sorry to hear that. I'll fill in a form for you. May I have your surname, please?\nB: It's Marlowe. M-A-R-L-O-W-E.\nA: Thank you. And which flight were you on?\nB: The one from Lisbon. The flight number is QR 628… no, sorry, that was my first flight. From Lisbon it was TP 356.\nA: TP 356. So you changed planes in Lisbon?\nB: Yes, I started in São Paulo. I only had fifty minutes between the two flights.\nA: Ah. If passengers have less than an hour, their bags sometimes miss the second plane. Don't worry. Can you describe the suitcase?\nB: It's medium-sized and it's dark green.\nA: Is it hard or soft? What's it made of?\nB: It's hard. It's plastic, with two wheels, and there's a yellow ribbon on the handle.\nA: A yellow ribbon. That's useful, because it makes the bag easy to recognise. And what's inside?\nB: Mostly clothes. But there's also a camera, and it's quite expensive. I know I should have put it in my hand luggage.\nA: I'm afraid you're right. If something valuable is lost, the airline doesn't pay for it. But bags are nearly always found. Now, where are you staying?\nB: At the Park Hotel, in Bridge Street.\nA: And how long will you be there?\nB: Until Friday. After that I'll be at my cousin's house.\nA: That's fine. There's another flight from Lisbon tonight, but your bag will probably come on the first flight tomorrow morning, which lands at eight fifteen. We'll send it to your hotel by taxi.\nB: Thank you. What time will it get there?\nA: Before midday, I think. Can you give me a phone number?\nB: It's 07700 900 461.\nA: 07700 900 461. Good. If the bag isn't found within three days, you can ask for money to buy clothes.\nB: OK. And tonight I don't even have a toothbrush!\nA: We can give you a small bag with a toothbrush and some soap. Here you are. And this is your reference number. If you call us, please have it ready: it's LH 94.\nB: LH 94. Thank you for your help.",
+   "voices": {
+    "A": "female",
+    "B": "male"
+   },
+   "qs": [
+    {
+     "t": "short",
+     "q": "Surname: ___",
+     "a": "Marlowe",
+     "why": "Harflab aytildi: M-A-R-L-O-W-E."
+    },
+    {
+     "t": "short",
+     "q": "Number of last flight: TP ___",
+     "a": "356",
+     "why": "QR 628 — birinchi parvoz (distraktor); Lissabondan TP 356."
+    },
+    {
+     "t": "mcq",
+     "q": "Why was the suitcase probably lost?",
+     "opts": [
+      "It was too heavy.",
+      "The flight was cancelled.",
+      "The label came off.",
+      "There was little time between flights."
+     ],
+     "a": "There was little time between flights.",
+     "why": "Faqat 50 daqiqa bor edi; bir soatdan kam bo‘lsa, yuk ulgurmaydi."
+    },
+    {
+     "t": "short",
+     "q": "Colour of suitcase: dark ___",
+     "a": "green",
+     "why": "«it's dark green». Sariq — lentaning rangi."
+    },
+    {
+     "t": "short",
+     "q": "Made of: ___",
+     "a": "plastic",
+     "why": "«It's plastic, with two wheels»."
+    },
+    {
+     "t": "short",
+     "q": "There is a yellow ___ on the handle. (ONE WORD)",
+     "a": "ribbon",
+     "why": "«there's a yellow ribbon on the handle»."
+    },
+    {
+     "t": "short",
+     "q": "Most valuable thing inside: a ___",
+     "a": "camera",
+     "why": "«there's also a camera, and it's quite expensive»."
+    },
+    {
+     "t": "mcq",
+     "q": "Where will the suitcase be sent?",
+     "opts": [
+      "to a hotel",
+      "to his cousin's house",
+      "to the airport office",
+      "to Lisbon"
+     ],
+     "a": "to a hotel",
+     "why": "«We'll send it to your hotel by taxi»."
+    },
+    {
+     "t": "short",
+     "q": "The morning flight from Lisbon lands at ___",
+     "a": "8.15|8:15|eight fifteen|quarter past eight",
+     "why": "«the first flight tomorrow morning, which lands at eight fifteen»."
+    },
+    {
+     "t": "mcq",
+     "q": "What does the woman give the man?",
+     "opts": [
+      "money for clothes",
+      "a toothbrush and soap",
+      "a taxi ticket",
+      "a new suitcase"
+     ],
+     "a": "a toothbrush and soap",
+     "why": "«a small bag with a toothbrush and some soap». Pul — uch kundan keyin."
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "kind": "writing",
+   "title": "Writing Task 2: «Advantages and disadvantages» — kirish va xulosa",
+   "min": 25,
+   "task": "Read the Task 2 question below.\n\nCheap flights allow more and more people to travel abroad. Do the advantages of this development outweigh the disadvantages?\n\nWrite ONLY the introduction and the conclusion (100–130 words together). Leave an empty line between them.",
+   "task_uz": "«Outweigh» = ustun kelmoq. Savol: afzalliklar kamchiliklardan KO‘PMI? Javob aniq bo‘lishi shart: «the advantages are greater» yoki «the disadvantages are greater».\nKirish: 1) mavzu (paraphrase: cheap flights → low-cost air travel); 2) «Although this has some drawbacks, such as…, I believe that the advantages are greater because…».\nXulosa: 1) «In conclusion,…» — ustun tomon va sababi; 2) kamchilikni tan olish + tavsiya. Kamida bitta 0-shart gap ishlating: «If people travel, they learn…».",
+   "words": 100,
+   "model": "In recent years, low-cost airlines have made it possible for many ordinary people to fly to other countries. Although this has some drawbacks, such as pollution and noise near airports, I believe that the advantages are greater, because travel opens people's minds and helps poorer regions to earn money.\n\nIn conclusion, cheap flights do harm the environment, and this problem should not be ignored. However, if people visit other countries, they learn to respect different ways of life, and their money creates jobs for local families. For these reasons, I feel that the benefits are more important than the drawbacks, but airlines should be asked to use cleaner planes.",
+   "check": [
+    "Savoldagi «outweigh» ga aniq javob bormi (advantages are greater / disadvantages are greater)?",
+    "Cheap flights boshqa so‘z bilan aytilganmi (low-cost airlines, inexpensive air travel)?",
+    "Kamida bitta 0-shart gap bormi va if dan keyin will yo‘qmi?",
+    "Kirish va xulosadagi pozitsiya bir xilmi?",
+    "100–130 so‘z, ikki abzasmi?"
+   ]
+  },
+  {
+   "id": "speaking",
+   "kind": "speaking",
+   "title": "Speaking 1-qism: Sayohat va aeroport",
+   "min": 15,
+   "part": 1,
+   "model": "Yes, I do. I don't travel very often, but I love seeing new places and trying local food. If I have a few free days, I usually visit another city with my family.\n\nI normally go by train, because it's comfortable and it isn't expensive. If I travel by car for more than two hours, I feel sick, so the train is much better for me.\n\nIf I have to wait for a long time, I listen to music or play a game on my phone. Sometimes I also learn English words, and the time goes quickly. At a station I like to watch people and guess where they're going.\n\nI always take a power bank and a bottle of water. If my phone dies, I get nervous, because my ticket is usually on it. I also pack a warm jacket, even in spring.\n\nI prefer travelling with other people. If something goes wrong, it's easier when you have a friend with you, and it's nice to share the good moments too.",
+   "phrases": [
+    "I don't … very often, but…",
+    "If I have a few free days, I usually…",
+    "I normally go by…",
+    "If I have to wait, I…",
+    "even in spring",
+    "If something goes wrong,…",
+    "It depends on…",
+    "I'd rather … than …"
+   ],
+   "task_uz": "Har javob 2–3 gap: javob + sabab yoki misol. Kamida uch marta 0-shart gap ishlating (If I travel by car, I feel sick). Darhol javob bering, yodlamang. Javobingizni telefoningizga yozib oling, so‘ng aytganingizni yozib, tekshirishga yuboring.",
+   "qs": [
+    "Do you like travelling?",
+    "How do you usually travel when you go to another city?",
+    "Have you ever been to an airport?",
+    "What do you do if you have to wait a long time for a bus, a train or a plane?",
+    "What do you always take with you when you travel?",
+    "Do you prefer travelling alone or with other people?"
+   ]
+  }
+ ]
+}

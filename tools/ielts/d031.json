@@ -1,0 +1,808 @@
+{
+ "day": 31,
+ "title": "Aktivmi, passivmi? Ommaviy turizm",
+ "focus": "Bugun aktiv va passivni vaziyatga qarab tanlashni (by / with, passiv bo‘lmaydigan fe’llar), sarlavha moslashni va «ikki fikr» inshosining kirish-xulosasini mashq qilamiz.",
+ "blocks": [
+  {
+   "id": "vocab",
+   "kind": "vocab",
+   "title": "Lug‘at: Ommaviy turizm",
+   "min": 15,
+   "words": [
+    {
+     "w": "mass tourism",
+     "pos": "n",
+     "uz": "ommaviy turizm",
+     "ex": "Mass tourism has changed many quiet fishing villages."
+    },
+    {
+     "w": "tourist attraction",
+     "pos": "n",
+     "uz": "sayyohlar boradigan diqqatga sazovor joy",
+     "ex": "The castle is the region's main tourist attraction."
+    },
+    {
+     "w": "landmark",
+     "pos": "n",
+     "uz": "shaharning mashhur binosi yoki belgisi",
+     "ex": "The clock tower is the city's best-known landmark."
+    },
+    {
+     "w": "overcrowded",
+     "pos": "adj",
+     "uz": "haddan tashqari gavjum",
+     "ex": "The beaches are overcrowded in August."
+    },
+    {
+     "w": "queue",
+     "pos": "n/v",
+     "uz": "navbat; navbatda turmoq",
+     "ex": "We waited in a long queue for tickets."
+    },
+    {
+     "w": "local people",
+     "pos": "n",
+     "uz": "mahalliy aholi",
+     "ex": "Local people complain about the noise."
+    },
+    {
+     "w": "heritage site",
+     "pos": "n",
+     "uz": "meros obyekti (himoyadagi tarixiy joy)",
+     "ex": "The old town is a world heritage site."
+    },
+    {
+     "w": "restore",
+     "pos": "v",
+     "uz": "qayta tiklamoq, ta’mirlamoq",
+     "ex": "The palace was restored in the 1990s."
+    },
+    {
+     "w": "souvenir",
+     "pos": "n",
+     "uz": "esdalik sovg‘a",
+     "ex": "I bought a small plate as a souvenir."
+    },
+    {
+     "w": "off the beaten track",
+     "pos": "phr",
+     "uz": "sayyohlar kam boradigan, chekka joyda",
+     "ex": "We love villages that are off the beaten track."
+    },
+    {
+     "w": "peak season",
+     "pos": "n",
+     "uz": "sayyohlik mavsumining eng qizg‘in davri",
+     "ex": "Prices double in peak season."
+    },
+    {
+     "w": "tourist trap",
+     "pos": "n",
+     "uz": "sayyohlardan ko‘p pul olinadigan joy",
+     "ex": "That café on the main square is a real tourist trap."
+    }
+   ],
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "An 'overcrowded' beach is…",
+     "opts": [
+      "too full of people",
+      "very clean",
+      "far from the city",
+      "closed to visitors"
+     ],
+     "a": "too full of people",
+     "why": "Overcrowded — haddan tashqari gavjum."
+    },
+    {
+     "t": "gap",
+     "q": "I bought a fridge magnet as a ___ of our trip.",
+     "a": "souvenir",
+     "why": "Souvenir — safardan esdalik."
+    },
+    {
+     "t": "mcq",
+     "q": "Which phrase means 'far from the places most tourists visit'?",
+     "opts": [
+      "in peak season",
+      "off the beaten track",
+      "in the queue",
+      "on the landmark"
+     ],
+     "a": "off the beaten track",
+     "why": "Off the beaten track — sayyohlar kam boradigan joyda."
+    },
+    {
+     "t": "gap",
+     "q": "The old theatre was carefully ___ after the fire, and now it looks like new. (restore)",
+     "a": "restored",
+     "why": "restore → was restored — qayta tiklandi."
+    },
+    {
+     "t": "mcq",
+     "q": "Prices are highest during ___.",
+     "opts": [
+      "off the beaten track",
+      "heritage site",
+      "low time",
+      "peak season"
+     ],
+     "a": "peak season",
+     "why": "Peak season — eng qizg‘in mavsum."
+    },
+    {
+     "t": "gap",
+     "q": "We stood in a ___ for two hours to get into the museum.",
+     "a": "queue|line",
+     "why": "Queue — navbat; AQSH inglizchasida line."
+    },
+    {
+     "t": "mcq",
+     "q": "A restaurant with bad food and very high prices for visitors is a…",
+     "opts": [
+      "tourist attraction",
+      "heritage site",
+      "tourist trap",
+      "landmark"
+     ],
+     "a": "tourist trap",
+     "why": "Tourist trap — sayyohlardan ortiqcha pul olinadigan joy."
+    },
+    {
+     "t": "gap",
+     "q": "The Eiffel Tower is the most famous ___ in Paris. (mashhur bino, bitta so‘z)",
+     "a": "landmark|attraction",
+     "why": "Landmark — shaharning mashhur binosi; attraction ham bo‘ladi."
+    },
+    {
+     "t": "mcq",
+     "q": "___ tourism means that very large numbers of people visit the same places.",
+     "opts": [
+      "Crowd",
+      "Peak",
+      "Massive of",
+      "Mass"
+     ],
+     "a": "Mass",
+     "why": "Mass tourism — ommaviy turizm (turg‘un birikma)."
+    },
+    {
+     "t": "gap",
+     "q": "Some ___ people earn money from tourism, but others complain about it. (mahalliy)",
+     "a": "local",
+     "why": "Local people — mahalliy aholi."
+    },
+    {
+     "t": "mcq",
+     "q": "A place that is protected because of its history or culture is a…",
+     "opts": [
+      "heritage site",
+      "peak season",
+      "tourist trap",
+      "beaten track"
+     ],
+     "a": "heritage site",
+     "why": "Heritage site — himoyadagi meros obyekti."
+    },
+    {
+     "t": "gap",
+     "q": "The water park is the most popular tourist ___ in the area. (attract → ot)",
+     "a": "attraction",
+     "why": "attract → attraction: tourist attraction."
+    },
+    {
+     "t": "mcq",
+     "q": "The ___ of the old bridge took three years.",
+     "opts": [
+      "restore",
+      "restored",
+      "restoration",
+      "restoring of"
+     ],
+     "a": "restoration",
+     "why": "restore (fe’l) → restoration (ot): qayta tiklash."
+    },
+    {
+     "t": "gap",
+     "q": "The old town has become so ___ that you can hardly walk in summer. (juda gavjum)",
+     "a": "overcrowded|crowded",
+     "why": "Overcrowded (crowded ham bo‘ladi) — gavjum."
+    },
+    {
+     "t": "gap",
+     "q": "We avoided the big resorts and found a village off the beaten ___.",
+     "a": "track|path",
+     "why": "off the beaten track; AQSHda off the beaten path ham deyiladi."
+    },
+    {
+     "t": "mcq",
+     "q": "People who live in a place all the time are the…",
+     "opts": [
+      "tourists",
+      "local people",
+      "tour guides",
+      "visitors"
+     ],
+     "a": "local people",
+     "why": "Local people — mahalliy aholi."
+    },
+    {
+     "t": "mcq",
+     "q": "Which word can be both a noun and a verb?",
+     "opts": [
+      "souvenir",
+      "queue",
+      "landmark",
+      "overcrowded"
+     ],
+     "a": "queue",
+     "why": "queue (n) — navbat; to queue (v) — navbatda turmoq."
+    },
+    {
+     "t": "gap",
+     "q": "Book early if you want to travel in peak ___.",
+     "a": "season",
+     "why": "Peak season — turg‘un birikma."
+    },
+    {
+     "t": "mcq",
+     "q": "Tourists were ___ for hours to see the painting.",
+     "opts": [
+      "queuing",
+      "restoring",
+      "attracting",
+      "landing"
+     ],
+     "a": "queuing",
+     "why": "queue (v): were queuing for hours — soatlab navbatda turishdi."
+    },
+    {
+     "t": "gap",
+     "q": "Beautiful beaches ___ thousands of visitors every year. (attraction → fe’l)",
+     "a": "attract",
+     "why": "attraction (ot) → attract (fe’l); ega ko‘plik — attract."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "kind": "grammar",
+   "title": "Aktiv yoki passiv: to‘g‘ri tanlash",
+   "min": 20,
+   "explain": "**Qachon passiv?**\n1) Bajaruvchi noma’lum: My bag **was stolen**.\n2) Bajaruvchi aniq va muhim emas: The streets **are cleaned** every night.\n3) Jarayon va rasmiy uslub (Task 1 process, ilmiy matn): The tickets **are printed** and **sent** to visitors.\n4) Gap mavzusi ob’yekt bo‘lsa: The castle is famous. It **was built** in 1420.\n\n**Qachon aktiv?** Bajaruvchi muhim bo‘lsa va gap qisqa, aniq chiqsa: Tourists **spend** a lot of money here.\n\n**by va with**\n• by + bajaruvchi: The wall was painted **by** children.\n• with + asbob/material: The wall was painted **with** small brushes. The hall was filled **with** people.\n\n**Ikki to‘ldiruvchili fe’llar** (give, offer, send, show, tell, pay): odatda ODAM ega bo‘ladi:\n• They gave us a map. → **We were given** a map. (A map was given to us — kamroq)\n\n**Passiv BO‘LMAYDIGAN fe’llar** (to‘ldiruvchisi yo‘q): happen, occur, arrive, appear, disappear, rise, fall, increase (o‘zi), exist, become, consist of, belong to.\n✗ The accident was happened. → ✓ The accident happened.\n✗ The number was risen. → ✓ The number rose.\n✗ The city is consisted of two parts. → ✓ The city consists of two parts.\n\n**Fikrni xolis aytish**\n• It is said / believed / thought that tourism creates jobs.\n• Tourism is seen as / is considered (to be) a good source of income.\n\n**be born** — doim passiv: I was born in 2008. (✗ I born / I am born in 2008)",
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "The town ___ by thousands of people every day.",
+     "opts": [
+      "visits",
+      "is visiting",
+      "is visited",
+      "visited"
+     ],
+     "a": "is visited",
+     "why": "«by thousands of people» — bajaruvchi by bilan: passiv."
+    },
+    {
+     "t": "gap",
+     "q": "Tourists ___ (spend) a lot of money in this town every summer.",
+     "a": "spend",
+     "why": "Ega (tourists) ishni o‘zi bajaradi — aktiv, Present Simple."
+    },
+    {
+     "t": "mcq",
+     "q": "The accident ___ near the old bridge yesterday.",
+     "opts": [
+      "was happened",
+      "is happened",
+      "has been happened",
+      "happened"
+     ],
+     "a": "happened",
+     "why": "happen — passiv bo‘lmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "We ___ (give) a free map when we arrived.",
+     "a": "were given",
+     "why": "Xaritani bizga berishdi — odam ega bo‘lgan passiv: were given."
+    },
+    {
+     "t": "mcq",
+     "q": "The hall was filled ___ visitors.",
+     "opts": [
+      "by",
+      "with",
+      "of",
+      "from"
+     ],
+     "a": "with",
+     "why": "be filled with — material/mazmun oldidan with."
+    },
+    {
+     "t": "gap",
+     "q": "The murals were painted ___ local artists.",
+     "a": "by",
+     "why": "Bajaruvchi (artists) — by."
+    },
+    {
+     "t": "gap",
+     "q": "The stones were cut ___ special tools.",
+     "a": "with|using",
+     "why": "Asbob (tools) — with (yoki using)."
+    },
+    {
+     "t": "mcq",
+     "q": "The number of tourists ___ sharply in 2019.",
+     "opts": [
+      "rose",
+      "was risen",
+      "was rose",
+      "is risen"
+     ],
+     "a": "rose",
+     "why": "rise — to‘ldiruvchisiz fe’l, passiv bo‘lmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "I ___ (be born) in a small village near the sea.",
+     "a": "was born",
+     "why": "be born — o‘tmish: was born."
+    },
+    {
+     "t": "mcq",
+     "q": "The national park ___ three islands.",
+     "opts": [
+      "is consisted of",
+      "consists",
+      "consists of",
+      "is consisting by"
+     ],
+     "a": "consists of",
+     "why": "consist of — passivda ishlatilmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "It is ___ (believe) that the tower is 800 years old.",
+     "a": "believed",
+     "why": "It is believed that… — xolis fikr."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence is correct?",
+     "opts": [
+      "The castle is belonged to the state.",
+      "The castle is belonging to the state.",
+      "The castle was belong to the state.",
+      "The castle belongs to the state."
+     ],
+     "a": "The castle belongs to the state.",
+     "why": "belong to — passiv ham, continuous ham bo‘lmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "Tourism is often ___ (see) as a good source of income.",
+     "a": "seen",
+     "why": "be seen as — «… deb qaraladi»."
+    },
+    {
+     "t": "mcq",
+     "q": "The guide ___ us an interesting story about the palace.",
+     "opts": [
+      "told",
+      "was told",
+      "is told",
+      "has been told"
+     ],
+     "a": "told",
+     "why": "Gid o‘zi aytgan, «us» to‘ldiruvchi bor — aktiv."
+    },
+    {
+     "t": "gap",
+     "q": "Visitors ___ (not / allow) to touch the paintings. (Present Simple)",
+     "a": "are not allowed|aren't allowed",
+     "why": "be allowed to: are not allowed to touch."
+    },
+    {
+     "t": "mcq",
+     "q": "The old houses ___ last year, and now they look wonderful.",
+     "opts": [
+      "restored",
+      "are restored",
+      "have restored",
+      "were restored"
+     ],
+     "a": "were restored",
+     "why": "Uylarni kimdir tiklagan; last year — were restored."
+    },
+    {
+     "t": "gap",
+     "q": "The fire destroyed the market. → The market ___ ___ by the fire. (2 so‘z)",
+     "a": "was destroyed",
+     "why": "Past Simple passiv: was destroyed."
+    },
+    {
+     "t": "mcq",
+     "q": "Over the last ten years, many traditional shops ___.",
+     "opts": [
+      "have been disappeared",
+      "are disappeared",
+      "have disappeared",
+      "were disappeared"
+     ],
+     "a": "have disappeared",
+     "why": "disappear — to‘ldiruvchisiz fe’l: faqat aktiv."
+    },
+    {
+     "t": "gap",
+     "q": "They offered my sister a job at the hotel. → My sister ___ ___ a job at the hotel. (2 so‘z)",
+     "a": "was offered",
+     "why": "Ikki to‘ldiruvchili fe’l, odam ega: was offered."
+    },
+    {
+     "t": "mcq",
+     "q": "In peak season, rooms ___ months in advance.",
+     "opts": [
+      "book",
+      "are booked",
+      "are booking",
+      "booked by"
+     ],
+     "a": "are booked",
+     "why": "Xonalar band qilinadi — odat: are booked."
+    },
+    {
+     "t": "gap",
+     "q": "Nobody knows how the ring ___ (disappear) from the museum last week.",
+     "a": "disappeared",
+     "why": "disappear passiv bo‘lmaydi; last week — Past Simple."
+    },
+    {
+     "t": "mcq",
+     "q": "Find the correct sentence.",
+     "opts": [
+      "Serious problems were occurred during the festival.",
+      "Serious problems are occurred during the festival.",
+      "Serious problems have been occurred during the festival.",
+      "Serious problems occurred during the festival."
+     ],
+     "a": "Serious problems occurred during the festival.",
+     "why": "occur — faqat aktiv."
+    },
+    {
+     "t": "gap",
+     "q": "The entrance fee ___ (introduce) in 2015 to protect the site.",
+     "a": "was introduced",
+     "why": "Kimdir joriy etgan, 2015: was introduced."
+    },
+    {
+     "t": "mcq",
+     "q": "Guests ___ the safety rules on the first day of each tour.",
+     "opts": [
+      "tell",
+      "are telling",
+      "are told",
+      "told to"
+     ],
+     "a": "are told",
+     "why": "Mehmonlarga aytiladi — odam ega bo‘lgan passiv: are told."
+    },
+    {
+     "t": "gap",
+     "q": "Souvenirs are sold everywhere, but most of them are ___ (make) in other countries.",
+     "a": "made",
+     "why": "are made — ishlab chiqariladi."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "kind": "reading",
+   "title": "Reading: Matching headings — Too Many Visitors?",
+   "min": 30,
+   "tip": "Bu matnda misollar ko‘p (shahar va joy nomlari). Sarlavha misolning nomini emas, misol NIMANI isbotlashini aytadi. Abzasda bitta misol bo‘lsa, o‘zingizdan so‘rang: «Muallif buni nega aytdi?» Javob — odatda birinchi yoki oxirgi gapda. Bugun vaqtni o‘lchang: 13 savol — 20 daqiqa.",
+   "text": "Too Many Visitors?\n\nA  For a long time, the success of a holiday destination was measured in a very simple way: the more visitors it received, the better. Tourism offices proudly announced every new record, and nobody asked whether a place could be 'full'. That attitude is now changing. In a growing number of cities, islands and national parks, people are worried not about too few guests but about too many. The word 'overtourism', which was hardly known before 2015, is now found in newspapers all over the world.\n\nB  Several developments explain how this happened. Flights have become cheaper, and the number of people in the world who can afford them has grown quickly. Large cruise ships can bring five thousand passengers to a small port in a single morning. Social media plays a part as well. A photograph of a beautiful lake can be seen by millions of users within days, and many of them then want to stand in exactly the same spot and take exactly the same picture.\n\nC  The effects are felt most strongly by the people who live in popular places. Streets become so overcrowded that residents cannot get to work on time. Shops that once sold bread or repaired shoes are replaced by shops that sell souvenirs and ice cream, because tourists will pay more. Flats are rented to visitors by the night, so fewer of them are available for local families, and young people may be forced to move away from the town where they were born.\n\nD  Nature can also suffer. Maya Bay, a small beach in Thailand, became famous after it was shown in a film in the year 2000. Before long it was receiving up to five thousand people a day, and much of the coral in its shallow water was damaged by boats and swimmers. In 2018 the bay was closed completely. Young coral was planted, the boats were kept out, and after some time small sharks were seen there again. When the beach was reopened in 2022, boats were no longer allowed to enter the bay, and only a limited number of visitors could be on the sand at one time.\n\nE  Other places have tried to solve the problem with money and timetables. In 2024 Venice, in Italy, began to charge people who come only for the day a small fee on the busiest dates of the year. At Machu Picchu, the ancient city in the mountains of Peru, tickets are sold for a particular hour, and visitors must follow a fixed path through the ruins. Such measures do not please everybody. Critics say that a fee of a few euros will not stop anyone, and that rich travellers will always be able to pay.\n\nF  A different idea is to spread visitors more evenly. Some countries now advertise the spring and the autumn instead of the summer, and they promote regions that are off the beaten track. The advantages seem obvious: the crowded places can breathe, and poorer areas receive some income. There is a danger, however. If a quiet village suddenly becomes fashionable, it may not have enough toilets, parking spaces or rubbish bins, and the original problem is simply moved from one place to another.\n\nG  Tourists themselves are perhaps the missing part of the solution. Nobody likes to think of himself or herself as the problem; it is always the other visitors who make the queue so long. Yet small decisions matter. A person who stays for four nights instead of four hours, eats in family restaurants and visits a famous landmark early in the morning does far less harm and leaves far more money behind. Places do not need visitors to disappear. They need them to behave a little more like guests.",
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph A.",
+     "opts": [
+      "i. The power of individual choices",
+      "ii. Life made harder for those who live there",
+      "iii. Giving a damaged place time to recover",
+      "iv. Sending tourists to other places and at other times",
+      "v. How film companies choose beaches",
+      "vi. A change in the way success is seen",
+      "vii. Limiting numbers through prices and fixed times",
+      "viii. Reasons behind the growth",
+      "ix. Why cruise ships should be banned"
+     ],
+     "a": "vi. A change in the way success is seen",
+     "why": "A: ilgari «the more visitors… the better», endi bu qarash o‘zgaryapti."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph B.",
+     "opts": [
+      "i. The power of individual choices",
+      "ii. Life made harder for those who live there",
+      "iii. Giving a damaged place time to recover",
+      "iv. Sending tourists to other places and at other times",
+      "v. How film companies choose beaches",
+      "vi. A change in the way success is seen",
+      "vii. Limiting numbers through prices and fixed times",
+      "viii. Reasons behind the growth",
+      "ix. Why cruise ships should be banned"
+     ],
+     "a": "viii. Reasons behind the growth",
+     "why": "B: «Several developments explain how this happened» — arzon parvoz, kemalar, ijtimoiy tarmoq. ix xato: taqiqlash haqida gap yo‘q."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph C.",
+     "opts": [
+      "i. The power of individual choices",
+      "ii. Life made harder for those who live there",
+      "iii. Giving a damaged place time to recover",
+      "iv. Sending tourists to other places and at other times",
+      "v. How film companies choose beaches",
+      "vi. A change in the way success is seen",
+      "vii. Limiting numbers through prices and fixed times",
+      "viii. Reasons behind the growth",
+      "ix. Why cruise ships should be banned"
+     ],
+     "a": "ii. Life made harder for those who live there",
+     "why": "C: aholi ishga kech qoladi, do‘konlar o‘zgaradi, yoshlar ko‘chib ketadi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph D.",
+     "opts": [
+      "i. The power of individual choices",
+      "ii. Life made harder for those who live there",
+      "iii. Giving a damaged place time to recover",
+      "iv. Sending tourists to other places and at other times",
+      "v. How film companies choose beaches",
+      "vi. A change in the way success is seen",
+      "vii. Limiting numbers through prices and fixed times",
+      "viii. Reasons behind the growth",
+      "ix. Why cruise ships should be banned"
+     ],
+     "a": "iii. Giving a damaged place time to recover",
+     "why": "D: Maya Bay yopildi va tiklandi. v xato: film faqat mashhurlik sababi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph E.",
+     "opts": [
+      "i. The power of individual choices",
+      "ii. Life made harder for those who live there",
+      "iii. Giving a damaged place time to recover",
+      "iv. Sending tourists to other places and at other times",
+      "v. How film companies choose beaches",
+      "vi. A change in the way success is seen",
+      "vii. Limiting numbers through prices and fixed times",
+      "viii. Reasons behind the growth",
+      "ix. Why cruise ships should be banned"
+     ],
+     "a": "vii. Limiting numbers through prices and fixed times",
+     "why": "E: Venetsiyada to‘lov, Machu Picchuda soatli chipta — «money and timetables»."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph F.",
+     "opts": [
+      "i. The power of individual choices",
+      "ii. Life made harder for those who live there",
+      "iii. Giving a damaged place time to recover",
+      "iv. Sending tourists to other places and at other times",
+      "v. How film companies choose beaches",
+      "vi. A change in the way success is seen",
+      "vii. Limiting numbers through prices and fixed times",
+      "viii. Reasons behind the growth",
+      "ix. Why cruise ships should be banned"
+     ],
+     "a": "iv. Sending tourists to other places and at other times",
+     "why": "F: bahor/kuz va kam ma’lum hududlarni targ‘ib qilish."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph G.",
+     "opts": [
+      "i. The power of individual choices",
+      "ii. Life made harder for those who live there",
+      "iii. Giving a damaged place time to recover",
+      "iv. Sending tourists to other places and at other times",
+      "v. How film companies choose beaches",
+      "vi. A change in the way success is seen",
+      "vii. Limiting numbers through prices and fixed times",
+      "viii. Reasons behind the growth",
+      "ix. Why cruise ships should be banned"
+     ],
+     "a": "i. The power of individual choices",
+     "why": "G: «small decisions matter» — har bir sayyohning tanlovi."
+    },
+    {
+     "t": "tfng",
+     "q": "The word 'overtourism' was widely used before 2015.",
+     "a": "FALSE",
+     "why": "A: «was hardly known before 2015»."
+    },
+    {
+     "t": "tfng",
+     "q": "After Maya Bay was reopened, boats were allowed to enter it again.",
+     "a": "FALSE",
+     "why": "D: «boats were no longer allowed to enter the bay»."
+    },
+    {
+     "t": "tfng",
+     "q": "The fee in Venice is paid on every day of the year.",
+     "a": "FALSE",
+     "why": "E: faqat «on the busiest dates of the year»."
+    },
+    {
+     "t": "tfng",
+     "q": "Machu Picchu receives more visitors than Venice.",
+     "a": "NOT GIVEN",
+     "why": "E: ikki joydagi sayyohlar soni solishtirilmagan."
+    },
+    {
+     "t": "short",
+     "q": "Critics think that high costs will not be a problem for rich ___. (ONE WORD)",
+     "a": "travellers|travelers",
+     "why": "E: «rich travellers will always be able to pay»."
+    },
+    {
+     "t": "short",
+     "q": "A village that becomes popular too quickly may lack toilets, parking spaces or rubbish ___. (ONE WORD)",
+     "a": "bins",
+     "why": "F: «toilets, parking spaces or rubbish bins»."
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "kind": "listening",
+   "title": "Listening 3-bo‘lim: Turizm loyihasi muhokamasi",
+   "min": 20,
+   "tip": "3-bo‘limda talabalar fikr almashadi. Uch xil ishora bor: taklif («What about…?»), rad («I'm not sure», «The problem is…») va qaror («Let's do that», «OK, agreed»). Savol odatda QARORNI so‘raydi. Kim nima deganini ham kuzating: A — Nina, B — Omar.",
+   "script": "A: Hi Omar. Shall we talk about our presentation on tourism? It's only two weeks away.\nB: Yes, good idea, Nina. First of all, which place are we going to talk about? I was thinking of Venice, because there's so much information.\nA: That's the problem, though. Everybody in our group will choose Venice. I'd prefer somewhere smaller, like the island we read about in the seminar.\nB: You mean Karlo Island, with the turtles? OK, you're right. It'll be more original.\nA: Great. Now, I've found some figures. In 1990 the island was visited by about nine thousand people a year. Last year it was ninety thousand.\nB: Wow, that's ten times more. And why did it become so popular? Was it because of a film?\nA: No, the main reason was that an airport was opened there. Before that, it could only be reached by a slow boat.\nB: I see. So what effects should we talk about? Rubbish on the beaches, I suppose.\nA: Well, the rubbish is collected every morning, so the beaches are actually quite clean. The biggest problem, according to the report, is water. The hotels use so much that there isn't enough for the farms in summer.\nB: That's interesting. I hadn't expected that. And are there any good effects?\nA: Yes, quite a few. A new school was built with the money from tourism, and young people don't leave the island any more.\nB: Good, so it's balanced. What about solutions? I think the number of flights should be limited.\nA: I'm not sure. The local people are against that because they need the jobs. But I like the idea of a small tax. Visitors pay two dollars a night, and the money is used to protect the turtles.\nB: Yes, agreed. Let's present the tax as our main solution.\nA: OK. How shall we divide the work? I could do the introduction and the history.\nB: Fine, then I'll make the charts, and I'll talk about the effects. Shall we do the conclusion together?\nA: Yes. And how long should it be? I've heard fifteen minutes.\nB: No, that was last year. Doctor Reed said ten minutes this time, plus five minutes for questions.\nA: Right. And we mustn't forget to send her our slides by Wednesday evening, the day before the presentation.\nB: OK. Let's meet again on Monday, after the lecture. We can use the computer room.\nA: Isn't it being painted? Let's go to the café instead.\nB: OK. See you there.",
+   "voices": {
+    "A": "female",
+    "B": "male"
+   },
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "Why does Nina not want to talk about Venice?",
+     "opts": [
+      "There is too little information about it.",
+      "Other students will probably choose it.",
+      "She has already visited it.",
+      "Their tutor told them not to."
+     ],
+     "a": "Other students will probably choose it.",
+     "why": "«Everybody in our group will choose Venice»."
+    },
+    {
+     "t": "short",
+     "q": "Visitors to Karlo Island last year: ___",
+     "a": "90,000|90000|ninety thousand|90 000",
+     "why": "1990-yilda 9 ming, o‘tgan yili «ninety thousand»."
+    },
+    {
+     "t": "mcq",
+     "q": "Why did the island become popular?",
+     "opts": [
+      "An airport was opened.",
+      "It was shown in a film.",
+      "A new boat service started.",
+      "A big hotel was advertised."
+     ],
+     "a": "An airport was opened.",
+     "why": "«the main reason was that an airport was opened there». Film — distraktor."
+    },
+    {
+     "t": "mcq",
+     "q": "What is the biggest problem on the island?",
+     "opts": [
+      "The beaches are dirty.",
+      "There is not enough water.",
+      "Turtles are disappearing.",
+      "Young people are leaving."
+     ],
+     "a": "There is not enough water.",
+     "why": "«The biggest problem, according to the report, is water»."
+    },
+    {
+     "t": "short",
+     "q": "Positive effect: a new ___ was built. (ONE WORD)",
+     "a": "school",
+     "why": "«A new school was built with the money from tourism»."
+    },
+    {
+     "t": "mcq",
+     "q": "What do local people think about limiting flights?",
+     "opts": [
+      "They strongly support it.",
+      "They have not been asked.",
+      "They are against it.",
+      "They want it only in summer."
+     ],
+     "a": "They are against it.",
+     "why": "«The local people are against that because they need the jobs»."
+    },
+    {
+     "t": "short",
+     "q": "Their main solution is a small ___ on visitors. (ONE WORD)",
+     "a": "tax",
+     "why": "«Let's present the tax as our main solution»."
+    },
+    {
+     "t": "mcq",
+     "q": "Which part will Omar do?",
+     "opts": [
+      "the charts",
+      "the introduction",
+      "the history",
+      "the slides about turtles"
+     ],
+     "a": "the charts",
+     "why": "«then I'll make the charts, and I'll talk about the effects». Kirish va tarix — Nina."
+    },
+    {
+     "t": "short",
+     "q": "Length of the presentation: ___ minutes (without questions)",
+     "a": "10|ten",
+     "why": "15 — o‘tgan yilgi; bu yil 10 daqiqa + 5 daqiqa savollar."
+    },
+    {
+     "t": "short",
+     "q": "They will meet on Monday in the ___. (ONE WORD)",
+     "a": "café|cafe",
+     "why": "Kompyuter xonasi bo‘yalyapti — «Let's go to the café instead»."
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "kind": "writing",
+   "title": "Writing Task 2: «Discuss both views» — kirish va xulosa",
+   "min": 25,
+   "task": "Read the Task 2 question below.\n\nSome people think that tourism brings more problems than benefits to local people. Others believe that it is good for them. Discuss both views and give your own opinion.\n\nWrite ONLY the introduction and the conclusion (100–130 words together). Leave an empty line between them.",
+   "task_uz": "«Discuss both views» savolida javob uch qismdan iborat: 1-fikr, 2-fikr va SIZNING fikringiz.\nKirish (2 gap): 1) «Some people believe that…, while others feel that…» (o‘z so‘zlaringiz bilan); 2) «I agree with the second view, as long as…» — pozitsiya.\nXulosa (2 gap): 1) ikki fikrning qisqa yakuni — «In conclusion, tourism can…, but…»; 2) pozitsiya + tavsiya («should be used to…»).\nKirish va xulosadagi pozitsiya bir xil bo‘lsin, lekin so‘zlar takrorlanmasin. Kamida ikkita passiv ishlating.",
+   "words": 100,
+   "model": "It is sometimes argued that tourists cause more harm than good in the places they visit, because prices rise and the streets become noisy. Other people, however, believe that tourism improves the lives of local people by giving them work. In my view, the benefits are greater, as long as the number of visitors is controlled.\n\nIn conclusion, tourism can make daily life more difficult for local people, especially in peak season, but it also creates jobs and brings money that can be spent on roads and schools. I believe that tourism should be supported, but clear limits should be set so that towns are not damaged by too many visitors.",
+   "check": [
+    "Kirishda ikkala fikr ham bormi (some… / others…)?",
+    "O‘z pozitsiyangiz kirishda ham, xulosada ham bir xilmi?",
+    "Xulosada kirish gaplari so‘zma-so‘z takrorlanmaganmi?",
+    "Kamida ikkita passiv bormi (It is argued…, should be supported)?",
+    "100–130 so‘z, ikki abzas, orasida bo‘sh qatormi?"
+   ]
+  },
+  {
+   "id": "speaking",
+   "kind": "speaking",
+   "title": "Speaking 2-qism: Gavjum joy",
+   "min": 15,
+   "part": 2,
+   "model": "I'd like to describe Chorsu Bazaar, which is probably the most crowded place I've ever been to. It's in the old part of Tashkent, and it's easy to find because it's covered by a huge blue dome that can be seen from far away.\n\nI went there last autumn with my mother. We were preparing for my sister's wedding, so we needed a lot of fruit, nuts and sweets, and everybody says that they're sold there at the best prices.\n\nWhen we arrived, at about ten in the morning, thousands of people were already walking between the stalls. On the ground floor you can see long rows of meat and cheese, and dried fruit is sold upstairs. Some men were carrying boxes on their heads and shouting at people to move. We were offered something to taste at almost every stall, so I wasn't hungry at all by the end.\n\nHow did I feel? At first I was a bit nervous, because I don't like crowds and I was afraid that I'd lose my mother. But after half an hour I started to enjoy it. The place was noisy, but it was full of colours and smells, and people were friendly. I wouldn't go there every day, but it's a great experience for a visitor.",
+   "phrases": [
+    "…which is probably the most crowded place I've ever been to",
+    "It can be seen from far away.",
+    "Everybody says that…",
+    "When we arrived, … were already …ing",
+    "We were offered…",
+    "At first I was a bit nervous, because…",
+    "It was full of colours and smells.",
+    "It's a great experience for…"
+   ],
+   "task_uz": "1 daqiqa reja, 1,5–2 daqiqa nutq. Joyni sezgilar bilan tasvirlang: nima ko‘rdingiz, nima eshitdingiz, qanday hid bor edi. Present Perfect + superlative (the most crowded place I've ever been to) ni albatta ishlating. Javobingizni telefoningizga yozib oling, so‘ng aytganingizni yozib, tekshirishga yuboring.",
+   "qs": [
+    "Describe a crowded place you have been to.\nYou should say:\nwhere it was\nwhen and why you went there\nwhat you saw and did there\nand explain how you felt about being in this place."
+   ]
+  }
+ ]
+}

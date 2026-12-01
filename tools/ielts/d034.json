@@ -1,0 +1,784 @@
+{
+ "day": 34,
+ "title": "Passiv va shart gaplar birga: ekoturizm",
+ "focus": "Bugun hafta grammatikasini birlashtiramiz (passiv + 0/1-shart gap), sarlavha moslashni vaqt bilan bajaramiz va kirish-tana-xulosadan iborat to‘liq Task 2 inshoni yozamiz.",
+ "blocks": [
+  {
+   "id": "vocab",
+   "kind": "vocab",
+   "title": "Lug‘at: Tabiat va ekoturizm",
+   "min": 15,
+   "words": [
+    {
+     "w": "ecotourism",
+     "pos": "n",
+     "uz": "ekoturizm (tabiatga zarar yetkazmaydigan turizm)",
+     "ex": "Ecotourism helps to protect forests and wildlife."
+    },
+    {
+     "w": "wildlife",
+     "pos": "n",
+     "uz": "yovvoyi tabiat, yovvoyi hayvonlar",
+     "ex": "The island is famous for its wildlife."
+    },
+    {
+     "w": "national park",
+     "pos": "n",
+     "uz": "milliy bog‘ (qo‘riqlanadigan hudud)",
+     "ex": "Hunting is not allowed in the national park."
+    },
+    {
+     "w": "scenery",
+     "pos": "n",
+     "uz": "manzara, tabiat ko‘rinishi",
+     "ex": "The mountain scenery was beautiful."
+    },
+    {
+     "w": "breathtaking",
+     "pos": "adj",
+     "uz": "hayratlanarli, nafasni to‘xtatadigan",
+     "ex": "The view from the top was breathtaking."
+    },
+    {
+     "w": "unspoilt",
+     "pos": "adj",
+     "uz": "buzilmagan, tabiiy holicha qolgan",
+     "ex": "We found an unspoilt beach with no hotels."
+    },
+    {
+     "w": "trekking",
+     "pos": "n",
+     "uz": "tog‘da uzoq piyoda yurish",
+     "ex": "They went trekking in the mountains for a week."
+    },
+    {
+     "w": "wilderness",
+     "pos": "n",
+     "uz": "yovvoyi tabiat hududi (odam yashamaydigan joy)",
+     "ex": "They spent three days in the wilderness without seeing a single house."
+    },
+    {
+     "w": "carbon footprint",
+     "pos": "n",
+     "uz": "uglerod izi (odamning havoga chiqargan CO₂ miqdori)",
+     "ex": "Flying increases your carbon footprint."
+    },
+    {
+     "w": "endangered",
+     "pos": "adj",
+     "uz": "yo‘qolib ketish xavfi ostidagi",
+     "ex": "The snow leopard is an endangered animal."
+    },
+    {
+     "w": "guided tour",
+     "pos": "n",
+     "uz": "gid bilan sayohat",
+     "ex": "We took a guided tour of the caves."
+    },
+    {
+     "w": "coastline",
+     "pos": "n",
+     "uz": "qirg‘oq chizig‘i",
+     "ex": "The country has a long and rocky coastline."
+    }
+   ],
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "A beach that has not been changed by building or tourism is…",
+     "opts": [
+      "breathtaking",
+      "endangered",
+      "unspoilt",
+      "overbooked"
+     ],
+     "a": "unspoilt",
+     "why": "Unspoilt — buzilmagan, tabiiy holicha."
+    },
+    {
+     "t": "gap",
+     "q": "We saw deer, eagles and wild goats: the ___ there is amazing.",
+     "a": "wildlife",
+     "why": "Wildlife — yovvoyi hayvonlar (sanalmaydi)."
+    },
+    {
+     "t": "mcq",
+     "q": "An animal that may soon disappear completely is…",
+     "opts": [
+      "unspoilt",
+      "wild",
+      "dangerous",
+      "endangered"
+     ],
+     "a": "endangered",
+     "why": "Endangered — yo‘qolib ketish xavfi ostida."
+    },
+    {
+     "t": "gap",
+     "q": "If you travel by train instead of by plane, your carbon ___ will be smaller.",
+     "a": "footprint",
+     "why": "Carbon footprint — uglerod izi."
+    },
+    {
+     "t": "mcq",
+     "q": "Walking for several days in the mountains is called…",
+     "opts": [
+      "trekking",
+      "sightseeing",
+      "camping",
+      "boarding"
+     ],
+     "a": "trekking",
+     "why": "Trekking — tog‘da uzoq piyoda yurish."
+    },
+    {
+     "t": "gap",
+     "q": "There are no roads, shops or houses in this ___ — only forest and rivers. (yovvoyi hudud)",
+     "a": "wilderness",
+     "why": "Wilderness — odam yashamaydigan yovvoyi tabiat hududi."
+    },
+    {
+     "t": "mcq",
+     "q": "The view from the top of the mountain was ___.",
+     "opts": [
+      "endangered",
+      "breathtaking",
+      "unspoilt",
+      "overcrowded"
+     ],
+     "a": "breathtaking",
+     "why": "Breathtaking — hayratlanarli (manzara haqida)."
+    },
+    {
+     "t": "gap",
+     "q": "Tourism that protects nature and helps local people is called ___.",
+     "a": "ecotourism",
+     "why": "Ecotourism — ekoturizm."
+    },
+    {
+     "t": "mcq",
+     "q": "Which word is uncountable?",
+     "opts": [
+      "mountain",
+      "scenery",
+      "coastline",
+      "tour"
+     ],
+     "a": "scenery",
+     "why": "Scenery sanalmaydi: ✗ sceneries, ✗ a scenery."
+    },
+    {
+     "t": "gap",
+     "q": "The ___ of Norway is more than 25,000 kilometres long. (qirg‘oq chizig‘i)",
+     "a": "coastline",
+     "why": "Coastline — qirg‘oq chizig‘i."
+    },
+    {
+     "t": "mcq",
+     "q": "On a ___, an expert explains what you are looking at.",
+     "opts": [
+      "guided tour",
+      "wilderness",
+      "carbon footprint",
+      "package price"
+     ],
+     "a": "guided tour",
+     "why": "Guided tour — gid bilan sayohat."
+    },
+    {
+     "t": "gap",
+     "q": "Yellowstone was the first ___ park in the world, created in 1872.",
+     "a": "national",
+     "why": "National park — milliy bog‘. Yellowstone 1872-yilda tashkil etilgan."
+    },
+    {
+     "t": "mcq",
+     "q": "Hunting ___ in most national parks.",
+     "opts": [
+      "does not allow",
+      "not allowed",
+      "is not allowing",
+      "is not allowed"
+     ],
+     "a": "is not allowed",
+     "why": "Passiv: is not allowed."
+    },
+    {
+     "t": "gap",
+     "q": "The tigers are protected because they are ___. (yo‘qolib ketish xavfida)",
+     "a": "endangered",
+     "why": "Endangered — xavf ostida."
+    },
+    {
+     "t": "mcq",
+     "q": "'The scenery' means…",
+     "opts": [
+      "the people in a place",
+      "the history of a place",
+      "what the land around you looks like",
+      "the weather in a place"
+     ],
+     "a": "what the land around you looks like",
+     "why": "Scenery — manzara, atrofning ko‘rinishi."
+    },
+    {
+     "t": "gap",
+     "q": "The forest is ___ by rangers who stop people from cutting trees. (protect, V3)",
+     "a": "protected",
+     "why": "be protected — qo‘riqlanadi."
+    },
+    {
+     "t": "mcq",
+     "q": "Which activity has the largest carbon footprint?",
+     "opts": [
+      "a bicycle ride",
+      "a walk in the park",
+      "a long-haul flight",
+      "a train ride to the next town"
+     ],
+     "a": "a long-haul flight",
+     "why": "Uzoq parvoz eng ko‘p CO₂ chiqaradi."
+    },
+    {
+     "t": "gap",
+     "q": "We drove along the ___ and stopped at every beach. (qirg‘oq)",
+     "a": "coastline|coast",
+     "why": "Coastline / coast — qirg‘oq."
+    },
+    {
+     "t": "mcq",
+     "q": "A ___ tour of the old town starts every hour from the main square.",
+     "opts": [
+      "guided",
+      "guiding",
+      "guide's",
+      "guidance"
+     ],
+     "a": "guided",
+     "why": "Guided tour — gid boshchiligidagi sayohat."
+    },
+    {
+     "t": "gap",
+     "q": "Mountain ___ attracts many tourists to Nepal every year. (tog‘da piyoda yurish)",
+     "a": "trekking|hiking",
+     "why": "Trekking (hiking) — tog‘da piyoda yurish."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "kind": "grammar",
+   "title": "Takrorlash: passiv + 0/1-shart gaplar",
+   "min": 20,
+   "explain": "**Bu hafta o‘rganganlarimiz bitta jadvalda**\n• Present Simple passiv: is / are + V3 → The park **is visited** by…\n• Past Simple passiv: was / were + V3 → The bridge **was built** in…\n• Perfect passiv: has / have / had **been** + V3\n• Continuous passiv: is / was **being** + V3\n• will / modal passiv: will / can / must / should **be** + V3\n• 0-shart: If + Present, Present → If you **feed** wild animals, they **lose** their fear of people.\n• 1-shart: If + Present, will + V1 → If you **leave** rubbish, the river **will be** polluted.\n\n**Ularni birlashtirish**\nShart gapning ikkala qismida ham passiv bo‘lishi mumkin:\n• If the forest **is cut** down, many animals **will be lost**.\n• If visitors **are not controlled**, the coral **is damaged**. (umumiy haqiqat)\n• Rubbish **must be taken** home if there **are** no bins.\n\n**Tekshiruv ro‘yxati (yozganingizdan keyin)**\n1) Passivda «be» bormi? (✗ The park visited → ✓ The park **is** visited)\n2) V3 to‘g‘rimi? (built, taken, seen, written, chosen, given)\n3) be ega bilan mosmi? (animals **are**, the animal **is**)\n4) If dan keyin will yo‘qmi?\n5) to‘ldiruvchisiz fe’llar (happen, arrive, rise, disappear) passivga qo‘yilmaganmi?\n\nIELTS Writing uchun eng foydali qolip: «If + muammo (passiv), natija (will be + V3).» Masalan: If more trees **are planted**, cities **will be** cooler.",
+   "qs": [
+    {
+     "t": "gap",
+     "q": "If the forest ___ (cut) down, many birds will lose their homes.",
+     "a": "is cut",
+     "why": "if-qism, passiv Present: is cut."
+    },
+    {
+     "t": "mcq",
+     "q": "If visitors ___ to feed the bears, the bears become dangerous.",
+     "opts": [
+      "will be allowed",
+      "are allowed",
+      "allow",
+      "allowed"
+     ],
+     "a": "are allowed",
+     "why": "0-shart, passiv: are allowed."
+    },
+    {
+     "t": "gap",
+     "q": "The national park ___ (create) in 1975.",
+     "a": "was created",
+     "why": "1975 — Past passiv."
+    },
+    {
+     "t": "mcq",
+     "q": "If more trains are built, fewer people ___ by car.",
+     "opts": [
+      "travel will",
+      "will be travelled",
+      "are travelling",
+      "will travel"
+     ],
+     "a": "will travel",
+     "why": "1-shart natijasi, aktiv: will travel."
+    },
+    {
+     "t": "gap",
+     "q": "The coral ___ (damage) if boats come too close. (0-shart, passiv)",
+     "a": "is damaged",
+     "why": "Umumiy haqiqat: is damaged."
+    },
+    {
+     "t": "mcq",
+     "q": "Since 2010, ten new hotels ___ in the valley.",
+     "opts": [
+      "were opened",
+      "have opened by",
+      "have been opened",
+      "are opened"
+     ],
+     "a": "have been opened",
+     "why": "Since 2010 — Present Perfect passiv."
+    },
+    {
+     "t": "gap",
+     "q": "Rubbish must ___ (take) home by all visitors.",
+     "a": "be taken",
+     "why": "must + be + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "If you ___ quietly, you will see more animals.",
+     "opts": [
+      "will walk",
+      "walk",
+      "walked",
+      "are walked"
+     ],
+     "a": "walk",
+     "why": "if dan keyin Present Simple."
+    },
+    {
+     "t": "gap",
+     "q": "At the moment a new path ___ (build) to the waterfall.",
+     "a": "is being built",
+     "why": "At the moment — is being + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence is correct?",
+     "opts": [
+      "If the river is polluted, the fish will die.",
+      "If the river will be polluted, the fish will die.",
+      "If the river polluted, the fish will die.",
+      "If the river is polluted, the fish will be died."
+     ],
+     "a": "If the river is polluted, the fish will die.",
+     "why": "if + Present passiv; die — passiv bo‘lmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "The rare birds ___ (not / see) here since 1990.",
+     "a": "have not been seen|haven't been seen",
+     "why": "since — Present Perfect passiv inkor."
+    },
+    {
+     "t": "gap",
+     "q": "If tickets ___ (sell) online, the queues will be shorter.",
+     "a": "are sold",
+     "why": "if + Present passiv: are sold."
+    },
+    {
+     "t": "mcq",
+     "q": "A lot of plastic ___ into the sea every year.",
+     "opts": [
+      "are thrown",
+      "throws",
+      "is threw",
+      "is thrown"
+     ],
+     "a": "is thrown",
+     "why": "plastic sanalmaydi: is thrown."
+    },
+    {
+     "t": "gap",
+     "q": "Unless the snow leopard ___ (protect), it will disappear.",
+     "a": "is protected",
+     "why": "unless + Present passiv."
+    },
+    {
+     "t": "mcq",
+     "q": "The number of visitors ___ every year since the park opened.",
+     "opts": [
+      "has been increased",
+      "has increased",
+      "was increased",
+      "is increased"
+     ],
+     "a": "has increased",
+     "why": "increase (o‘zi ko‘payish) — bu yerda to‘ldiruvchisiz, aktiv."
+    },
+    {
+     "t": "gap",
+     "q": "If you ___ (touch) a jellyfish, it stings you.",
+     "a": "touch",
+     "why": "0-shart: Present Simple."
+    },
+    {
+     "t": "mcq",
+     "q": "When the guide arrived, the tents ___.",
+     "opts": [
+      "were being put up",
+      "were putting up",
+      "are being put up",
+      "have been put up"
+     ],
+     "a": "were being put up",
+     "why": "O‘tmishda davom etgan jarayon: were being + V3."
+    },
+    {
+     "t": "gap",
+     "q": "Fires ___ (not / allow) in the forest in summer.",
+     "a": "are not allowed|aren't allowed",
+     "why": "Qoida, passiv inkor."
+    },
+    {
+     "t": "mcq",
+     "q": "If too many people ___ the beach, it will be closed.",
+     "opts": [
+      "will visit",
+      "are visited",
+      "visited",
+      "visit"
+     ],
+     "a": "visit",
+     "why": "if dan keyin Present; aktiv (odamlar tashrif buyuradi)."
+    },
+    {
+     "t": "gap",
+     "q": "More trees should ___ (plant) in our cities.",
+     "a": "be planted",
+     "why": "should + be + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "By the time the rangers arrived, the fire ___.",
+     "opts": [
+      "has been put out",
+      "was putting out",
+      "had been put out",
+      "had put out"
+     ],
+     "a": "had been put out",
+     "why": "Kelishdan oldin — Past Perfect passiv."
+    },
+    {
+     "t": "gap",
+     "q": "The waterfall ___ (can / reach) only on foot.",
+     "a": "can be reached",
+     "why": "can + be + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "Find the mistake: 'The park (1) is visit (2) by (3) many (4) families.'",
+     "opts": [
+      "2",
+      "3",
+      "1",
+      "4"
+     ],
+     "a": "1",
+     "why": "1: is visited (V3 kerak)."
+    },
+    {
+     "t": "gap",
+     "q": "I'll send you photos as soon as I ___ (get) home.",
+     "a": "get",
+     "why": "as soon as + Present Simple."
+    },
+    {
+     "t": "mcq",
+     "q": "If the weather ___ good, the boat trip will go ahead.",
+     "opts": [
+      "will be",
+      "was",
+      "be",
+      "is"
+     ],
+     "a": "is",
+     "why": "if + Present Simple: is."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "kind": "reading",
+   "title": "Reading: Matching headings — Can Tourism Save Wild Places?",
+   "min": 30,
+   "tip": "Bugun imtihon tezligida ishlang: 13 savolga 20 daqiqa. Tartib: 1) sarlavhalarni o‘qing (1 daqiqa); 2) har abzasni o‘qib, sarlavha tanlang (12 daqiqa); 3) TFNG va qisqa javoblar (6 daqiqa); 4) tekshirish (1 daqiqa). Ishonchsiz javobni bo‘sh qoldirmang — imtihonda noto‘g‘ri javob uchun ball olinmaydi, lekin ayirilmaydi ham.",
+   "text": "Can Tourism Save Wild Places?\n\nA  Imagine two forests of the same size. In the first, the trees are cut down and sold, and the land is turned into fields. In the second, the trees are left standing, and visitors pay to walk under them and to watch the birds and monkeys that live there. Which forest earns more money for the local community? For a long time the answer seemed obvious: the first one. Ecotourism is based on the hope that the second forest can win, and that people will protect nature if nature pays them to do so.\n\nB  The word 'ecotourism' became popular in the 1980s, but the idea has older roots. In East Africa, wildlife watching began to grow in the second half of the twentieth century, when hunting trips were becoming less acceptable. Instead of guns, visitors carried cameras. Lodges were built near the national parks, and guides learned to find lions, elephants and giraffes for their guests. A single elephant, some economists calculated, could bring far more money alive, through tourism over many years, than dead.\n\nC  Costa Rica, in Central America, is often given as an example of success. In the middle of the twentieth century, large parts of its forest were cleared for cattle. From the 1980s onwards, however, the country protected much of its land in parks and reserves, and it began to advertise its rainforests, volcanoes and beaches to visitors from abroad. Today more than a quarter of the country's land is protected in some way, and forest covers about half of it. Tourism has become one of the country's most important sources of income.\n\nD  Not every project labelled 'eco' deserves the name, however. Some hotels put a picture of a leaf on their website and call themselves green, but they still use huge amounts of water and energy. Critics call this 'greenwashing'. A traveller who flies across the world to stay in an 'eco-lodge' may also produce more carbon than he or she saves by turning off the lights. Without clear rules and independent checks, it is hard for customers to tell the real thing from the advertisement.\n\nE  Even honest projects can harm the animals they are designed to protect. If whales are followed by too many boats, they change their behaviour and spend less time feeding. If monkeys are fed by visitors, they lose their fear of people and may become aggressive. Researchers have found that some birds leave their nests when groups of walkers come too close. For this reason, good ecotourism projects limit the number of visitors, keep them on paths and explain the rules before the tour begins.\n\nF  The most important question may be who receives the money. If a lodge is owned by a foreign company and the guides come from the capital, the villagers living next to the park see only the trucks driving past. They have little reason to stop cutting trees or hunting. Where local people are employed, trained and given a share of the income, the results are usually much better. In some places, former hunters have become the best guides, because nobody knows the animals better than they do.\n\nG  Ecotourism, then, is neither a miracle nor a lie. It cannot protect every forest, and it depends on visitors who may stop coming if there is a war, an illness or an economic crisis. But when it is planned carefully, controlled honestly and shared fairly, it can give wild places a value that everyone can see. Perhaps the second forest can win after all.",
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph A.",
+     "opts": [
+      "i. A country that changed direction",
+      "ii. Making sure that local communities benefit",
+      "iii. The danger of disturbing animals",
+      "iv. A choice between two futures",
+      "v. Why volcanoes attract visitors",
+      "vi. From hunting to watching",
+      "vii. A useful tool, but not a perfect one",
+      "viii. When 'green' is only a word",
+      "ix. The high price of eco-lodges"
+     ],
+     "a": "iv. A choice between two futures",
+     "why": "A: ikki o‘rmon — kesiladimi yoki saqlanib, sayyoh olib keladimi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph B.",
+     "opts": [
+      "i. A country that changed direction",
+      "ii. Making sure that local communities benefit",
+      "iii. The danger of disturbing animals",
+      "iv. A choice between two futures",
+      "v. Why volcanoes attract visitors",
+      "vi. From hunting to watching",
+      "vii. A useful tool, but not a perfect one",
+      "viii. When 'green' is only a word",
+      "ix. The high price of eco-lodges"
+     ],
+     "a": "vi. From hunting to watching",
+     "why": "B: «Instead of guns, visitors carried cameras» — ovdan tomoshaga."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph C.",
+     "opts": [
+      "i. A country that changed direction",
+      "ii. Making sure that local communities benefit",
+      "iii. The danger of disturbing animals",
+      "iv. A choice between two futures",
+      "v. Why volcanoes attract visitors",
+      "vi. From hunting to watching",
+      "vii. A useful tool, but not a perfect one",
+      "viii. When 'green' is only a word",
+      "ix. The high price of eco-lodges"
+     ],
+     "a": "i. A country that changed direction",
+     "why": "C: Kosta-Rika avval o‘rmonni kesgan, 1980-yillardan himoya qilgan. v xato: vulqonlar faqat bir detal."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph D.",
+     "opts": [
+      "i. A country that changed direction",
+      "ii. Making sure that local communities benefit",
+      "iii. The danger of disturbing animals",
+      "iv. A choice between two futures",
+      "v. Why volcanoes attract visitors",
+      "vi. From hunting to watching",
+      "vii. A useful tool, but not a perfect one",
+      "viii. When 'green' is only a word",
+      "ix. The high price of eco-lodges"
+     ],
+     "a": "viii. When 'green' is only a word",
+     "why": "D: «greenwashing» — yashil faqat so‘zda. ix xato: narx haqida gap yo‘q."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph E.",
+     "opts": [
+      "i. A country that changed direction",
+      "ii. Making sure that local communities benefit",
+      "iii. The danger of disturbing animals",
+      "iv. A choice between two futures",
+      "v. Why volcanoes attract visitors",
+      "vi. From hunting to watching",
+      "vii. A useful tool, but not a perfect one",
+      "viii. When 'green' is only a word",
+      "ix. The high price of eco-lodges"
+     ],
+     "a": "iii. The danger of disturbing animals",
+     "why": "E: kitlar, maymunlar, qushlar bezovta qilinadi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph F.",
+     "opts": [
+      "i. A country that changed direction",
+      "ii. Making sure that local communities benefit",
+      "iii. The danger of disturbing animals",
+      "iv. A choice between two futures",
+      "v. Why volcanoes attract visitors",
+      "vi. From hunting to watching",
+      "vii. A useful tool, but not a perfect one",
+      "viii. When 'green' is only a word",
+      "ix. The high price of eco-lodges"
+     ],
+     "a": "ii. Making sure that local communities benefit",
+     "why": "F: pul mahalliy aholiga yetishi kerak."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph G.",
+     "opts": [
+      "i. A country that changed direction",
+      "ii. Making sure that local communities benefit",
+      "iii. The danger of disturbing animals",
+      "iv. A choice between two futures",
+      "v. Why volcanoes attract visitors",
+      "vi. From hunting to watching",
+      "vii. A useful tool, but not a perfect one",
+      "viii. When 'green' is only a word",
+      "ix. The high price of eco-lodges"
+     ],
+     "a": "vii. A useful tool, but not a perfect one",
+     "why": "G: «neither a miracle nor a lie» — foydali, lekin mukammal emas."
+    },
+    {
+     "t": "tfng",
+     "q": "Wildlife watching in East Africa grew as hunting trips became less acceptable.",
+     "a": "TRUE",
+     "why": "B: «when hunting trips were becoming less acceptable»."
+    },
+    {
+     "t": "tfng",
+     "q": "Today about half of Costa Rica is covered by forest.",
+     "a": "TRUE",
+     "why": "C: «forest covers about half of it»."
+    },
+    {
+     "t": "tfng",
+     "q": "Costa Rica receives more tourists than any other country in Central America.",
+     "a": "NOT GIVEN",
+     "why": "C: boshqa davlatlar bilan solishtirilmagan."
+    },
+    {
+     "t": "tfng",
+     "q": "Former hunters are never employed as guides.",
+     "a": "FALSE",
+     "why": "F: «former hunters have become the best guides»."
+    },
+    {
+     "t": "short",
+     "q": "Critics use the word ___ for hotels that only pretend to be green. (ONE WORD)",
+     "a": "greenwashing",
+     "why": "D: «Critics call this 'greenwashing'»."
+    },
+    {
+     "t": "short",
+     "q": "Monkeys that are fed by visitors may become ___. (ONE WORD)",
+     "a": "aggressive",
+     "why": "E: «they lose their fear of people and may become aggressive»."
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "kind": "listening",
+   "title": "Listening 4-bo‘lim: Ma’ruza — qo‘riqxonada turizm",
+   "min": 20,
+   "tip": "4-bo‘lim — bitta ma’ruzachi, akademik mavzu, savollar odatda konspekt (notes) shaklida. Har bo‘shliqqa ko‘pincha BITTA so‘z kerak. Ma’ruzachi «firstly», «another reason», «finally», «for example» desa — yangi bo‘shliq yaqin. So‘zni eshitganingizdek yozing, sinonim bilan almashtirmang.",
+   "script": "A: Good morning. In today's lecture I'm going to talk about a small nature reserve on the coast, which I'll call Seal Bay, and about how it has managed the tourists who come to see its animals. The reserve was set up in 1985 to protect a colony of grey seals. At that time only a few hundred people visited each year, mostly birdwatchers. Things changed in the late nineties, when a television programme about the seals was shown. In the following summer, visitor numbers rose to about forty thousand. The managers soon noticed problems. People walked onto the beach and came very close to the young seals. If a mother seal is frightened, she sometimes leaves her baby, and some of the babies died. The second problem was erosion. The grass on the cliffs was destroyed by thousands of feet, and parts of the path fell into the sea. So, what was done? Firstly, the beach was closed to the public during the breeding season, which here runs from October to December. Secondly, a wooden platform was built on top of the cliff. From there, visitors can watch the seals through telescopes without disturbing them. Thirdly, visitors now have to buy tickets for a particular time. Only sixty people are allowed in each hour. Some people were angry at first, and the managers were worried that numbers would fall. In fact, the opposite happened. Visitors said that the experience was calmer and that they could see more. The money from tickets is used to pay young people from the nearby village to work as guides. Has it worked? The results are encouraging. The number of seal babies born each year has doubled since the rules were introduced. However, one challenge remains. Many visitors still arrive by car, and on busy days the narrow road to the reserve is blocked. Next year a bus service from the railway station will be tested. If it is successful, the car park may be closed completely in the summer. In the second half of the lecture, we'll compare Seal Bay with a reserve in a very different climate.",
+   "voices": {
+    "A": "male"
+   },
+   "qs": [
+    {
+     "t": "short",
+     "q": "The reserve was set up in ___ to protect grey seals.",
+     "a": "1985",
+     "why": "«The reserve was set up in 1985»."
+    },
+    {
+     "t": "short",
+     "q": "Visitor numbers increased after a ___ programme was shown. (ONE WORD)",
+     "a": "television|TV",
+     "why": "«a television programme about the seals was shown»."
+    },
+    {
+     "t": "short",
+     "q": "Number of visitors in the following summer: about ___",
+     "a": "40,000|40000|forty thousand|40 000",
+     "why": "«visitor numbers rose to about forty thousand»."
+    },
+    {
+     "t": "short",
+     "q": "Problem 2: ___ of the cliffs (ONE WORD)",
+     "a": "erosion",
+     "why": "«The second problem was erosion»."
+    },
+    {
+     "t": "short",
+     "q": "The beach is closed during the ___ season. (ONE WORD)",
+     "a": "breeding",
+     "why": "«closed to the public during the breeding season»."
+    },
+    {
+     "t": "short",
+     "q": "Visitors watch the seals from a wooden ___. (ONE WORD)",
+     "a": "platform",
+     "why": "«a wooden platform was built on top of the cliff»."
+    },
+    {
+     "t": "short",
+     "q": "Maximum number of visitors per hour: ___",
+     "a": "60|sixty",
+     "why": "«Only sixty people are allowed in each hour»."
+    },
+    {
+     "t": "short",
+     "q": "Ticket money pays local young people to work as ___. (ONE WORD)",
+     "a": "guides",
+     "why": "«to work as guides»."
+    },
+    {
+     "t": "mcq",
+     "q": "What has happened to the number of seal babies?",
+     "opts": [
+      "It has doubled.",
+      "It has fallen.",
+      "It has stayed the same.",
+      "It has increased slightly."
+     ],
+     "a": "It has doubled.",
+     "why": "«has doubled since the rules were introduced»."
+    },
+    {
+     "t": "short",
+     "q": "Next year, a ___ service from the station will be tested. (ONE WORD)",
+     "a": "bus",
+     "why": "«a bus service from the railway station will be tested»."
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "kind": "writing",
+   "title": "Writing Task 2: To‘liq insho (opinion)",
+   "min": 40,
+   "task": "You should spend about 40 minutes on this task.\n\nSome people think that national parks and other areas of natural beauty should be closed to tourists in order to protect them. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+   "task_uz": "Bu haftaning yakuniy mashqi — to‘liq insho (40 daqiqa, 250+ so‘z). Reja (5 daqiqa): pozitsiya va ikki sabab. Tuzilish:\n1) Kirish (2 gap) — 29-kundagi formula: mavzu + pozitsiya va ikki sabab.\n2) 1-tana abzasi — 1-sabab + tushuntirish + misol.\n3) 2-tana abzasi — 2-sabab + tushuntirish + misol (yoki qarshi fikr va uni rad etish).\n4) Xulosa (2 gap) — 30-kundagi formula: «In conclusion…» + tavsiya.\nKamida 3 ta passiv va 2 ta shart gap ishlating. Oxirgi 5 daqiqada grammatika blokidagi tekshiruv ro‘yxati bo‘yicha xatolarni qidiring.",
+   "words": 250,
+   "model": "Many people today are worried that beautiful natural areas are being damaged by large numbers of visitors. For this reason, some argue that national parks should be completely closed to tourists. I disagree with this view, because tourism pays for the protection of these places and it helps people to understand why nature is important.\n\nFirstly, national parks need money, and much of it comes from visitors. Rangers must be paid, paths have to be repaired and rubbish has to be collected. If tourists are not allowed to enter, this money will disappear, and governments may not want to pay the full cost. In some countries, for example, entrance tickets cover most of the money that is spent on the parks. Closing them could therefore lead to less protection, not more.\n\nSecondly, people protect what they know and love. When families walk in a forest or see wild animals with their own eyes, they understand why these places must be saved. Children who visit a national park often remember the trip for years, and some of them later choose to study nature or to work in it. If parks are closed, nature becomes something that people only see on screens, and it is easier to ignore problems that you never see.\n\nAdmittedly, too many visitors can cause serious harm, especially in small or sensitive areas. However, this problem can be solved without closing parks completely. The number of tickets can be limited, some areas can be closed during the breeding season, and visitors can be kept on clear paths.\n\nIn conclusion, closing natural areas to tourists would remove an important source of money and would separate people from nature. Instead, visitors should be welcomed, but their numbers and behaviour should be carefully controlled.",
+   "check": [
+    "Kamida 250 so‘z va 4–5 abzas bormi?",
+    "Kirishda pozitsiya va ikki sabab aniq aytilganmi; xulosada pozitsiya o‘zgarmaganmi?",
+    "Har tana abzasida asosiy fikr → tushuntirish → misol bormi?",
+    "Kamida 3 ta passiv (must be paid, can be solved…) va 2 ta shart gap bormi?",
+    "If dan keyin will yo‘qmi; passivda «be» va V3 to‘g‘rimi?",
+    "Qarshi fikr tan olinib, javob berilganmi (Admittedly… However…)?"
+   ]
+  },
+  {
+   "id": "speaking",
+   "kind": "speaking",
+   "title": "Speaking 2-qism: Go‘zal tabiat maskani",
+   "min": 15,
+   "part": 2,
+   "model": "I'd like to describe Charvak Lake, which is in the mountains about eighty kilometres north-east of Tashkent. Actually, it's an artificial lake, because it was created when a dam was built in the 1970s, but it looks completely natural.\n\nI went there last August with my classmates after our exams. We stayed for two nights in a small campsite near the water.\n\nThe scenery is breathtaking. The water is a bright blue-green colour, and it's surrounded by high mountains, which are covered with snow in winter. In summer you can swim, hire a boat or go trekking in the hills. Early in the morning, before the tourists arrive, it's so quiet that you can hear only birds. We climbed a hill one evening and watched the sunset from the top. I took about two hundred photos that evening!\n\nWhy do I think it's beautiful? Mainly because of the contrast between the water and the mountains. Every hour the colours change. But to be honest, some parts of the shore are not very clean, because rubbish is often left by visitors. If people don't take their rubbish home, I'm afraid the lake will lose its beauty. So I hope it will be protected better in the future.",
+   "phrases": [
+    "I'd like to describe…, which is in…",
+    "It was created when…",
+    "The scenery is breathtaking.",
+    "It's surrounded by…, which are covered with…",
+    "In summer you can…",
+    "Early in the morning, before…,",
+    "What I like most is the contrast between…",
+    "If people don't…, I'm afraid…will…"
+   ],
+   "task_uz": "1 daqiqa reja, 2 daqiqa nutq. Bu haftaning hamma grammatikasini ishlating: passiv (was created, is surrounded by), 0-shart (If you go early, it's quiet), 1-shart (If people don't…, the lake will…). Bugungi lug‘atdan kamida 4 ta so‘z qo‘shing. Javobingizni telefoningizga yozib oling, so‘ng aytganingizni yozib, tekshirishga yuboring.",
+   "qs": [
+    "Describe a natural place that you think is beautiful.\nYou should say:\nwhere it is\nwhen you went there\nwhat you can see and do there\nand explain why you think it is beautiful."
+   ]
+  }
+ ]
+}

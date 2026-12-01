@@ -36,7 +36,7 @@ for f in sorted(H.glob("d[0-9][0-9][0-9].txt")):
         for k in ("tr", "ex"):
             if re.search("[‘ʻqxw]", w[k]):
                 E(f"turkchada yo'q harf: {w[k]}")
-        if B.low(w["tr"]).split()[-1][:2] not in B.low(w["ex"]):
+        if not any(x[:2] in B.low(w["ex"]) for x in B.low(w["tr"]).split()):          # «arz etmek» → «arz ederim»: fe'l yumshaydi, boshqa so'z ham yetadi
             E(f"misolda so'z yo'q: {w['tr']} / {w['ex']}")
     if not d.get("title") or not d.get("focus"):
         E("# sarlavha | maqsad yo'q")

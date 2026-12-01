@@ -1,0 +1,784 @@
+{
+ "day": 29,
+ "title": "Passiv (Present va Past Simple) va sayohatga tayyorgarlik",
+ "focus": "Bugun passivning ikki asosiy zamonini (Present Simple va Past Simple), abzasga sarlavha tanlashni va Task 2 kirishini ikki gapda yozishni o‘rganamiz.",
+ "blocks": [
+  {
+   "id": "vocab",
+   "kind": "vocab",
+   "title": "Lug‘at: Sayohat va yo‘l",
+   "min": 15,
+   "words": [
+    {
+     "w": "journey",
+     "pos": "n",
+     "uz": "safar, yo‘l (bir joydan ikkinchisiga)",
+     "ex": "The journey from Tashkent to Samarkand takes about two hours by fast train."
+    },
+    {
+     "w": "destination",
+     "pos": "n",
+     "uz": "boradigan joy, manzil",
+     "ex": "Spain is a popular holiday destination."
+    },
+    {
+     "w": "itinerary",
+     "pos": "n",
+     "uz": "sayohat rejasi (kunma-kun)",
+     "ex": "Our itinerary includes two days in Bukhara."
+    },
+    {
+     "w": "package holiday",
+     "pos": "n",
+     "uz": "tayyor tur paket (yo‘l + mehmonxona)",
+     "ex": "We bought a package holiday that included flights, meals and a hotel."
+    },
+    {
+     "w": "sightseeing",
+     "pos": "n",
+     "uz": "diqqatga sazovor joylarni ko‘rish",
+     "ex": "We went sightseeing in the old town."
+    },
+    {
+     "w": "departure",
+     "pos": "n",
+     "uz": "jo‘nash, jo‘nab ketish",
+     "ex": "Our departure was planned for six in the morning."
+    },
+    {
+     "w": "arrival",
+     "pos": "n",
+     "uz": "yetib kelish",
+     "ex": "On arrival, guests are given a map of the city."
+    },
+    {
+     "w": "delay",
+     "pos": "n/v",
+     "uz": "kechikish; kechiktirmoq",
+     "ex": "There was a two-hour delay because of fog."
+    },
+    {
+     "w": "passenger",
+     "pos": "n",
+     "uz": "yo‘lovchi",
+     "ex": "The bus can carry fifty passengers."
+    },
+    {
+     "w": "board",
+     "pos": "v",
+     "uz": "(poyezd, samolyotga) chiqmoq",
+     "ex": "Passengers are asked to board the train ten minutes early."
+    },
+    {
+     "w": "in advance",
+     "pos": "phr",
+     "uz": "oldindan",
+     "ex": "Tickets are cheaper if you buy them in advance."
+    },
+    {
+     "w": "travel light",
+     "pos": "phr",
+     "uz": "kam yuk bilan sayohat qilmoq",
+     "ex": "I always travel light, with just one small bag."
+    }
+   ],
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "A ___ is a place that someone is travelling to.",
+     "opts": [
+      "destination",
+      "departure",
+      "delay",
+      "passenger"
+     ],
+     "a": "destination",
+     "why": "Destination — boradigan joy, manzil."
+    },
+    {
+     "t": "gap",
+     "q": "The train was late: there was a 40-minute ___.",
+     "a": "delay",
+     "why": "Delay — kechikish. «a 40-minute delay»."
+    },
+    {
+     "t": "mcq",
+     "q": "Which holiday includes flights and a hotel in one price?",
+     "opts": [
+      "a sightseeing trip",
+      "a package holiday",
+      "a school holiday",
+      "a day out"
+     ],
+     "a": "a package holiday",
+     "why": "Package holiday — yo‘l va mehmonxona bitta narxda sotiladigan tayyor tur."
+    },
+    {
+     "t": "gap",
+     "q": "The ___ from my village to the capital takes six hours by bus. (safar, yo‘l)",
+     "a": "journey|trip",
+     "why": "Journey — bir joydan ikkinchisiga yo‘l; trip ham to‘g‘ri bo‘ladi."
+    },
+    {
+     "t": "mcq",
+     "q": "'I always travel light' means…",
+     "opts": [
+      "I only travel during the day",
+      "I travel very cheaply",
+      "I take very little luggage",
+      "I never travel far"
+     ],
+     "a": "I take very little luggage",
+     "why": "Travel light — kam yuk bilan sayohat qilmoq. Bu yerda light — «yengil»."
+    },
+    {
+     "t": "gap",
+     "q": "Buy your tickets in ___ because they sell out quickly.",
+     "a": "advance",
+     "why": "In advance — oldindan (turg‘un birikma)."
+    },
+    {
+     "t": "mcq",
+     "q": "Passengers may now ___ the train at platform 4.",
+     "opts": [
+      "arrive",
+      "depart",
+      "delay",
+      "board"
+     ],
+     "a": "board",
+     "why": "Board a train — poyezdga chiqmoq. «arrive the train» xato (arrive at/in)."
+    },
+    {
+     "t": "gap",
+     "q": "We spent the whole day ___ in Rome and took hundreds of photos. (sightsee + ing)",
+     "a": "sightseeing",
+     "why": "Spend time + -ing: spent the day sightseeing."
+    },
+    {
+     "t": "mcq",
+     "q": "On ___ at the hotel, guests receive a free drink.",
+     "opts": [
+      "arrival",
+      "itinerary",
+      "journey",
+      "destination"
+     ],
+     "a": "arrival",
+     "why": "On arrival — yetib kelganda."
+    },
+    {
+     "t": "gap",
+     "q": "The guide gave us a detailed ___ that showed the plan for every day.",
+     "a": "itinerary",
+     "why": "Itinerary — kunma-kun sayohat rejasi."
+    },
+    {
+     "t": "gap",
+     "q": "All ___ must wear seat belts on the coach. (yo‘lovchilar)",
+     "a": "passengers",
+     "why": "Passenger — yo‘lovchi; «must» dan oldin «all» bilan ko‘plik: passengers."
+    },
+    {
+     "t": "mcq",
+     "q": "The opposite of 'arrival' is…",
+     "opts": [
+      "destination",
+      "delay",
+      "departure",
+      "journey"
+     ],
+     "a": "departure",
+     "why": "Arrival (kelish) ↔ departure (jo‘nash)."
+    },
+    {
+     "t": "gap",
+     "q": "The screen shows the time of ___ of each plane. (depart → ot: jo‘nash)",
+     "a": "departure",
+     "why": "depart (fe’l) → departure (ot)."
+    },
+    {
+     "t": "mcq",
+     "q": "Which word goes with 'sightseeing'?",
+     "opts": [
+      "make",
+      "go",
+      "have",
+      "play"
+     ],
+     "a": "go",
+     "why": "Go sightseeing — turg‘un birikma (go + -ing)."
+    },
+    {
+     "t": "gap",
+     "q": "Our train was ___ for an hour by heavy snow. (delay, V3)",
+     "a": "delayed",
+     "why": "be delayed — kechikmoq, ushlanib qolmoq (passiv shakl)."
+    },
+    {
+     "t": "mcq",
+     "q": "Paris is one of the most popular tourist ___ in the world.",
+     "opts": [
+      "itineraries",
+      "journeys",
+      "arrivals",
+      "destinations"
+     ],
+     "a": "destinations",
+     "why": "Tourist destination — sayyohlar boradigan joy."
+    },
+    {
+     "t": "gap",
+     "q": "Please be at gate 12 at 5.40, because we start to ___ the plane at 5.45. (chiqmoq)",
+     "a": "board",
+     "why": "Board the plane — samolyotga chiqmoq."
+    },
+    {
+     "t": "mcq",
+     "q": "We got there at noon after a long and tiring ___.",
+     "opts": [
+      "passenger",
+      "departure",
+      "destination",
+      "journey"
+     ],
+     "a": "journey",
+     "why": "A long and tiring journey — uzoq va charchatadigan yo‘l."
+    },
+    {
+     "t": "mcq",
+     "q": "You should book the hotel two months ___.",
+     "opts": [
+      "on arrival",
+      "in advance",
+      "in delay",
+      "by journey"
+     ],
+     "a": "in advance",
+     "why": "In advance — oldindan: two months in advance."
+    },
+    {
+     "t": "gap",
+     "q": "They chose a package ___ because everything was included in the price.",
+     "a": "holiday|tour|trip",
+     "why": "Package holiday — tayyor tur; package tour va package trip ham to‘g‘ri."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "kind": "grammar",
+   "title": "Passiv: Present Simple va Past Simple",
+   "min": 20,
+   "explain": "**Passiv nima uchun kerak?**\nIshni KIM bajargani emas, ish YOKI ob’yekt muhim bo‘lsa, passiv ishlatamiz:\n• Aktiv: They clean the rooms every day.\n• Passiv: The rooms **are cleaned** every day. (kim tozalashi muhim emas)\n\n**Tuzilishi: be + V3 (past participle)**\n• Present Simple: am / is / are + V3 → Tickets **are sold** online.\n• Past Simple: was / were + V3 → The hotel **was built** in 1998.\n\n**Inkor va so‘roq**\n• Breakfast **isn't included** in the price.\n• The tickets **weren't checked**.\n• **Is** breakfast **included**? — Yes, it is.\n• When **was** the bridge **built**?\n\n**Aktivdan passivga**\n1) Aktivdagi to‘ldiruvchi (object) egaga aylanadi: They sell **maps** here → **Maps** are sold here.\n2) be fe’li yangi egaga va zamonga moslashadi: a map **is** / maps **are** / a map **was** / maps **were**.\n3) Fe’l V3 ga qo‘yiladi: sell → sold, write → written.\n\n**by + bajaruvchi** — faqat muhim bo‘lsa:\n• The park was designed **by** a young architect.\n• Rice is grown here (by farmers — ortiqcha, aytilmaydi).\n\n**Odatiy xatolar**\n✗ The hotel built in 1998. → ✓ The hotel **was** built in 1998.\n✗ Tickets are sell here. → ✓ Tickets are **sold** here.\n✗ The letters was sent. → ✓ The letters **were** sent.\n✗ The bus was arrived late. → ✓ The bus arrived late. (arrive — to‘ldiruvchisiz fe’l, passiv bo‘lmaydi)\n\nIELTS uchun: matnlarda passiv juda ko‘p; insho kirishida «It is often said that…», «Tourism is seen as…» foydali.",
+   "qs": [
+    {
+     "t": "gap",
+     "q": "English ___ (speak) in most hotels here.",
+     "a": "is spoken",
+     "why": "Present Simple passiv: English — birlik, is + spoken."
+    },
+    {
+     "t": "gap",
+     "q": "The old bridge ___ (build) in 1890.",
+     "a": "was built",
+     "why": "1890 — o‘tgan zamon, birlik: was + built."
+    },
+    {
+     "t": "mcq",
+     "q": "Tickets ___ at the station every day from 6 a.m.",
+     "opts": [
+      "are sold",
+      "are sell",
+      "is sold",
+      "sold"
+     ],
+     "a": "are sold",
+     "why": "Tickets — ko‘plik, odat: are + V3 (sold)."
+    },
+    {
+     "t": "gap",
+     "q": "The rooms ___ (clean) every morning.",
+     "a": "are cleaned",
+     "why": "every morning — odat; rooms — ko‘plik: are cleaned."
+    },
+    {
+     "t": "mcq",
+     "q": "The museum ___ by two million people last year.",
+     "opts": [
+      "is visited",
+      "visited",
+      "was visited",
+      "were visited"
+     ],
+     "a": "was visited",
+     "why": "last year — Past Simple; museum — birlik: was visited."
+    },
+    {
+     "t": "gap",
+     "q": "Our bags ___ (steal) on the beach yesterday.",
+     "a": "were stolen",
+     "why": "bags — ko‘plik, yesterday: were + stolen (steal–stole–stolen)."
+    },
+    {
+     "t": "mcq",
+     "q": "___ breakfast included in the price?",
+     "opts": [
+      "Is",
+      "Does",
+      "Are",
+      "Do"
+     ],
+     "a": "Is",
+     "why": "Passiv so‘roq: Is + ega + V3."
+    },
+    {
+     "t": "gap",
+     "q": "Passports ___ (not / check) at this border nowadays.",
+     "a": "are not checked|aren't checked",
+     "why": "nowadays — Present; ko‘plik inkor: are not checked."
+    },
+    {
+     "t": "mcq",
+     "q": "When ___ the first railway in this country ___?",
+     "opts": [
+      "did … build",
+      "was … build",
+      "were … built",
+      "was … built"
+     ],
+     "a": "was … built",
+     "why": "Past passiv so‘roq: was + ega + V3; railway — birlik."
+    },
+    {
+     "t": "gap",
+     "q": "The flights ___ (cancel) last night because of the storm.",
+     "a": "were cancelled|were canceled",
+     "why": "last night, ko‘plik: were cancelled."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence is correct?",
+     "opts": [
+      "The letter was wrote by my aunt.",
+      "The letter was written by my aunt.",
+      "The letter written by my aunt yesterday.",
+      "The letter is wrote by my aunt."
+     ],
+     "a": "The letter was written by my aunt.",
+     "why": "was + V3: written (wrote — V2)."
+    },
+    {
+     "t": "gap",
+     "q": "This carpet ___ (make) by hand in 1950.",
+     "a": "was made",
+     "why": "1950 — o‘tgan zamon: was made."
+    },
+    {
+     "t": "mcq",
+     "q": "Rice ___ in many parts of Asia.",
+     "opts": [
+      "are grown",
+      "is grew",
+      "is grown",
+      "grows by"
+     ],
+     "a": "is grown",
+     "why": "Rice sanalmaydi — birlik: is + grown."
+    },
+    {
+     "t": "gap",
+     "q": "The keys ___ (leave) at reception this morning, so you can't find them in the room.",
+     "a": "were left",
+     "why": "keys — ko‘plik; this morning (tugagan ish): were left."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the active verb that is correct: The bus ___ at 9 o'clock last night.",
+     "opts": [
+      "was arrived",
+      "arrived",
+      "is arrived",
+      "were arrived"
+     ],
+     "a": "arrived",
+     "why": "arrive — to‘ldiruvchisiz fe’l, passivda ishlatilmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "Lunch ___ (serve) from twelve to two every day.",
+     "a": "is served",
+     "why": "Odat, birlik: is served."
+    },
+    {
+     "t": "gap",
+     "q": "Where ___ these photos taken? (o‘tgan zamon)",
+     "a": "were",
+     "why": "photos — ko‘plik, o‘tgan: were … taken."
+    },
+    {
+     "t": "mcq",
+     "q": "Change to passive: 'They closed the road in May.'",
+     "opts": [
+      "The road is closed in May.",
+      "The road closed in May.",
+      "The road were closed in May.",
+      "The road was closed in May."
+     ],
+     "a": "The road was closed in May.",
+     "why": "closed (Past Simple) → was closed."
+    },
+    {
+     "t": "mcq",
+     "q": "Change to passive: 'People use this app all over the world.'",
+     "opts": [
+      "This app is used all over the world.",
+      "This app was used all over the world.",
+      "This app uses all over the world.",
+      "This app are used all over the world."
+     ],
+     "a": "This app is used all over the world.",
+     "why": "use (Present Simple), app birlik → is used."
+    },
+    {
+     "t": "gap",
+     "q": "The tower was designed ___ a famous engineer.",
+     "a": "by",
+     "why": "Bajaruvchi oldidan — by."
+    },
+    {
+     "t": "gap",
+     "q": "We ___ (tell) to wait outside, so we waited.",
+     "a": "were told",
+     "why": "waited — o‘tgan zamon; we were told (tell–told–told)."
+    },
+    {
+     "t": "mcq",
+     "q": "The city ___ by tourists in the 1970s, so it had no hotels.",
+     "opts": [
+      "isn't visited",
+      "didn't visited",
+      "wasn't visited",
+      "weren't visited"
+     ],
+     "a": "wasn't visited",
+     "why": "1970s — o‘tgan; city — birlik: wasn't visited."
+    },
+    {
+     "t": "gap",
+     "q": "About 40,000 visitors ___ (welcome) by the park every summer.",
+     "a": "are welcomed",
+     "why": "every summer — odat; visitors ko‘plik: are welcomed."
+    },
+    {
+     "t": "mcq",
+     "q": "Find the mistake: 'The suitcases (1) was (2) lost (3) by the (4) airline.'",
+     "opts": [
+      "2",
+      "3",
+      "4",
+      "1"
+     ],
+     "a": "1",
+     "why": "suitcases — ko‘plik: were lost."
+    },
+    {
+     "t": "gap",
+     "q": "It is often ___ (say) that travel broadens the mind.",
+     "a": "said",
+     "why": "It is often said that… (say → said) — insho kirishi uchun foydali passiv ibora."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "kind": "reading",
+   "title": "Reading: Matching headings — How Holidays Became Ordinary",
+   "min": 30,
+   "tip": "Matching headings: sarlavha abzasning ASOSIY g‘oyasini aytadi, bitta detalni emas. 1) Avval sarlavhalarni o‘qing va kalit so‘zni belgilang. 2) Abzasning birinchi ikki gapini va oxirgi gapini o‘qing. 3) O‘z so‘zingiz bilan 3–4 so‘zda «bu abzas nima haqida?» deb yozing, keyin sarlavhani qidiring. 4) Ikki sarlavha orasida qolsangiz, «abzasning ko‘p gaplari qaysi biriga xizmat qiladi?» deb so‘rang. 5) Vaqt: 15–18 daqiqa.",
+   "text": "How Holidays Became Ordinary\n\nA  Every summer, hundreds of millions of people pack a suitcase and leave home for no other reason than pleasure. For many families, a week at the sea or a few days in another city is a normal part of the year. It is easy to forget how new this habit is. For most of human history, people did not go away for fun. They travelled because they had to: to trade goods, to look for work, to visit a sick relative or to escape from war. The holiday, in the modern sense of the word, is a fairly recent invention.\n\nB  One of the first groups to travel for other reasons were the sons of rich European families. In the seventeenth and eighteenth centuries, many young men from these families were sent abroad for a year or more when they finished their education. The trip was known as the Grand Tour, and its main stops were the great cities of France and Italy. The travellers were expected to study art, practise foreign languages and learn good manners. They were usually accompanied by an older teacher, whose job was to keep them safe and to make sure that they did not waste their time or their fathers' money. Such a trip was extremely expensive, so ordinary people could only dream of it.\n\nC  The situation began to change in the middle of the nineteenth century, when railway lines were built across Britain and other parts of Europe. Before that time, a journey of a hundred kilometres by horse and carriage was slow, uncomfortable and costly. By train, the same distance was covered in a few hours, and the cheapest seats were not beyond the reach of a factory worker. Railway companies soon noticed that their trains were half empty on Sundays and began to sell special low-price tickets to the coast. Small fishing villages were turned into busy seaside towns almost overnight.\n\nD  Cheap transport was not enough, however. A worker who lost a day's pay for every day away from the factory could not be absent for long. In the first half of the twentieth century, workers' organisations in several countries demanded holidays with pay. In France, a law that gave every worker two weeks of paid holiday was passed in 1936, and in Britain a similar law, which promised one week, followed two years later. For the first time, large numbers of people had both free days and money to spend on them.\n\nE  After the Second World War, the aeroplane opened a new chapter. The first passenger jets entered service in the 1950s, and flying times were cut almost in half. Travel companies bought large numbers of seats and hotel rooms in advance and sold them together at one price. The package holiday was not popular only because it was cheap. It was also simple: meals, transport and a place to sleep were all organised by someone else, and customers with no experience of foreign countries and no knowledge of foreign languages felt safe.\n\nF  Today, the package is no longer the only choice. Since the 1990s, the internet has allowed travellers to compare prices, read other people's opinions and plan an itinerary on their own. Low-cost airlines have made a weekend abroad cheaper than a good pair of shoes. Many people now take several short breaks each year instead of one long holiday, and some combine their trips with work, answering emails from a café by the sea.\n\nG  Yet it would be a mistake to think that everyone travels. Even in wealthy countries, a considerable number of families stay at home every year because they cannot afford to go anywhere. In poorer parts of the world, foreign travel is still limited to a small minority, and for many people the cost of a visa alone is higher than a month's salary. The holiday may have become ordinary, but it has not become universal.",
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph A.",
+     "opts": [
+      "i. Freedom to organise your own trip",
+      "ii. Why paid time off was needed",
+      "iii. The dangers of early rail travel",
+      "iv. Travel as education for the rich",
+      "v. A modern idea, not an ancient one",
+      "vi. Opportunities that are not shared by all",
+      "vii. Trips sold as a complete product",
+      "viii. How trains brought travel to ordinary people",
+      "ix. Why factory owners disliked holidays"
+     ],
+     "a": "v. A modern idea, not an ancient one",
+     "why": "A: dam olish uchun sayohat — «a fairly recent invention»; ilgari odamlar zarurat tufayli yurishgan."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph B.",
+     "opts": [
+      "i. Freedom to organise your own trip",
+      "ii. Why paid time off was needed",
+      "iii. The dangers of early rail travel",
+      "iv. Travel as education for the rich",
+      "v. A modern idea, not an ancient one",
+      "vi. Opportunities that are not shared by all",
+      "vii. Trips sold as a complete product",
+      "viii. How trains brought travel to ordinary people",
+      "ix. Why factory owners disliked holidays"
+     ],
+     "a": "iv. Travel as education for the rich",
+     "why": "B: boy oilalarning o‘g‘illari san’at, til va odob o‘rganish uchun yuborilgan — ta’lim sayohati."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph C.",
+     "opts": [
+      "i. Freedom to organise your own trip",
+      "ii. Why paid time off was needed",
+      "iii. The dangers of early rail travel",
+      "iv. Travel as education for the rich",
+      "v. A modern idea, not an ancient one",
+      "vi. Opportunities that are not shared by all",
+      "vii. Trips sold as a complete product",
+      "viii. How trains brought travel to ordinary people",
+      "ix. Why factory owners disliked holidays"
+     ],
+     "a": "viii. How trains brought travel to ordinary people",
+     "why": "C: temir yo‘l arzon va tez bo‘lgani uchun zavod ishchisi ham sayohat qila oldi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph D.",
+     "opts": [
+      "i. Freedom to organise your own trip",
+      "ii. Why paid time off was needed",
+      "iii. The dangers of early rail travel",
+      "iv. Travel as education for the rich",
+      "v. A modern idea, not an ancient one",
+      "vi. Opportunities that are not shared by all",
+      "vii. Trips sold as a complete product",
+      "viii. How trains brought travel to ordinary people",
+      "ix. Why factory owners disliked holidays"
+     ],
+     "a": "ii. Why paid time off was needed",
+     "why": "D: arzon transport yetarli emas edi; ishchiga haq to‘lanadigan ta’til kerak edi (1936-yil qonuni)."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph E.",
+     "opts": [
+      "i. Freedom to organise your own trip",
+      "ii. Why paid time off was needed",
+      "iii. The dangers of early rail travel",
+      "iv. Travel as education for the rich",
+      "v. A modern idea, not an ancient one",
+      "vi. Opportunities that are not shared by all",
+      "vii. Trips sold as a complete product",
+      "viii. How trains brought travel to ordinary people",
+      "ix. Why factory owners disliked holidays"
+     ],
+     "a": "vii. Trips sold as a complete product",
+     "why": "E: samolyot o‘rni va mehmonxona «together at one price» sotilgan — package holiday."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph F.",
+     "opts": [
+      "i. Freedom to organise your own trip",
+      "ii. Why paid time off was needed",
+      "iii. The dangers of early rail travel",
+      "iv. Travel as education for the rich",
+      "v. A modern idea, not an ancient one",
+      "vi. Opportunities that are not shared by all",
+      "vii. Trips sold as a complete product",
+      "viii. How trains brought travel to ordinary people",
+      "ix. Why factory owners disliked holidays"
+     ],
+     "a": "i. Freedom to organise your own trip",
+     "why": "F: internet odamlarga safarni «on their own» rejalashtirish imkonini berdi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph G.",
+     "opts": [
+      "i. Freedom to organise your own trip",
+      "ii. Why paid time off was needed",
+      "iii. The dangers of early rail travel",
+      "iv. Travel as education for the rich",
+      "v. A modern idea, not an ancient one",
+      "vi. Opportunities that are not shared by all",
+      "vii. Trips sold as a complete product",
+      "viii. How trains brought travel to ordinary people",
+      "ix. Why factory owners disliked holidays"
+     ],
+     "a": "vi. Opportunities that are not shared by all",
+     "why": "G: «it has not become universal» — hamma ham sayohat qila olmaydi."
+    },
+    {
+     "t": "tfng",
+     "q": "Young men on the Grand Tour normally travelled with an older companion.",
+     "a": "TRUE",
+     "why": "B: «They were usually accompanied by an older teacher»."
+    },
+    {
+     "t": "tfng",
+     "q": "Railway companies sold cheaper tickets because their trains were too crowded on Sundays.",
+     "a": "FALSE",
+     "why": "C: aksincha, yakshanba kuni poyezdlar «half empty» edi."
+    },
+    {
+     "t": "tfng",
+     "q": "British workers were given a longer paid holiday than French workers.",
+     "a": "FALSE",
+     "why": "D: Fransiyada ikki hafta, Britaniyada bir hafta."
+    },
+    {
+     "t": "tfng",
+     "q": "Most package holidays in the 1950s were sold to people living in large cities.",
+     "a": "NOT GIVEN",
+     "why": "E: mijozlar qayerda yashagani aytilmagan."
+    },
+    {
+     "t": "short",
+     "q": "Package holidays were attractive to people without ___ of foreign countries. (ONE WORD)",
+     "a": "experience",
+     "why": "E: «customers with no experience of foreign countries»."
+    },
+    {
+     "t": "short",
+     "q": "For some people in poorer countries, the price of a ___ is more than they earn in a month. (ONE WORD)",
+     "a": "visa",
+     "why": "G: «the cost of a visa alone is higher than a month's salary»."
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "kind": "listening",
+   "title": "Listening 1-bo‘lim: Tog‘ safarini band qilish",
+   "min": 20,
+   "tip": "1-bo‘limda ma’lumot savollar tartibida keladi. Raqam va sanalarda o‘zgarishga tayyor turing: mijoz birinchi aytgan kun yoki narx ko‘pincha o‘zgaradi («Actually…», «I'm afraid…»). Javobni eshitgan zahoti yozing va keyingi savolga o‘ting.",
+   "script": "A: Good morning, Blue Valley Travel. Laura speaking. How can I help?\nB: Hello. I saw your three-day mountain trip on the internet and I'd like to book it, please.\nA: Certainly. Let me take your details first. What's your name?\nB: It's Peter Hadley. Hadley is spelt H-A-D-L-E-Y.\nA: Thank you, Mr Hadley. And how many people is the booking for?\nB: Well, I was going to come with my wife and my two sons, but my older son has exams, so there will be three of us.\nA: Three people. Fine. And when would you like to travel? The trip leaves every Friday in June.\nB: We'd like the seventh of June, if possible.\nA: I'm afraid the seventh is full. There are places on the fourteenth or the twenty-first.\nB: The fourteenth, then. My wife is working on the twenty-first.\nA: Lovely. The coach leaves from outside the public library on Castle Street.\nB: Not from the bus station?\nA: No, the bus station is being repaired at the moment, so please don't go there. Departure is at seven fifteen, but passengers are asked to be there by seven o'clock.\nB: OK. And how long does the journey take?\nA: About four and a half hours, with one short stop for coffee.\nB: Where will we be staying?\nA: In a small family hotel called the Pine House. All the rooms have a view of the lake.\nB: Sounds wonderful. Are meals included?\nA: Breakfast and dinner are included every day. Lunch isn't, but there's a bakery near the hotel and it's quite cheap.\nB: Good. And what's the total price?\nA: It's one hundred and sixty pounds for adults and ninety-five for children under twelve. How old is your son?\nB: He's ten.\nA: So that's two adults and one child. Four hundred and fifteen pounds altogether.\nB: Fine. Is there anything special that we should bring?\nA: The weather is usually warm, but the paths are rocky, so strong boots are really important. Towels are provided by the hotel, so you don't need those.\nB: Great. How can I pay?\nA: A deposit of fifty pounds is needed today by card, and the rest can be paid one week before the trip.\nB: Perfect. I'll get my card.",
+   "voices": {
+    "A": "female",
+    "B": "male"
+   },
+   "qs": [
+    {
+     "t": "short",
+     "q": "Surname: ___",
+     "a": "Hadley",
+     "why": "Harflab aytildi: H-A-D-L-E-Y."
+    },
+    {
+     "t": "short",
+     "q": "Number of people: ___",
+     "a": "3|three",
+     "why": "To‘rt kishi bo‘lmoqchi edi, lekin katta o‘g‘lining imtihoni bor — uch kishi."
+    },
+    {
+     "t": "short",
+     "q": "Date of the trip: ___ June",
+     "a": "14|14th|fourteenth|the fourteenth",
+     "why": "7-iyun to‘la, 21-iyunda xotini ishlaydi — 14-iyun."
+    },
+    {
+     "t": "short",
+     "q": "The coach leaves from outside the public ___. (ONE WORD)",
+     "a": "library",
+     "why": "«outside the public library on Castle Street». Avtovokzal — distraktor."
+    },
+    {
+     "t": "mcq",
+     "q": "What time should passengers be at the meeting point?",
+     "opts": [
+      "7.15",
+      "7.00",
+      "7.30",
+      "4.30"
+     ],
+     "a": "7.00",
+     "why": "Avtobus 7:15 da jo‘naydi, lekin yo‘lovchilar 7:00 gacha kelishi kerak."
+    },
+    {
+     "t": "short",
+     "q": "Name of hotel: the ___ House (ONE WORD)",
+     "a": "Pine",
+     "why": "«a small family hotel called the Pine House»."
+    },
+    {
+     "t": "mcq",
+     "q": "Which meal is NOT included in the price?",
+     "opts": [
+      "breakfast",
+      "dinner",
+      "lunch",
+      "both breakfast and dinner"
+     ],
+     "a": "lunch",
+     "why": "«Breakfast and dinner are included… Lunch isn't»."
+    },
+    {
+     "t": "short",
+     "q": "Total price: £___",
+     "a": "415|four hundred and fifteen",
+     "why": "160 + 160 + 95 = 415: «Four hundred and fifteen pounds altogether»."
+    },
+    {
+     "t": "short",
+     "q": "Bring: strong ___ (ONE WORD)",
+     "a": "boots",
+     "why": "«strong boots are really important». Sochiq (towels) mehmonxonada beriladi."
+    },
+    {
+     "t": "short",
+     "q": "Amount to pay today: £___",
+     "a": "50|fifty",
+     "why": "«A deposit of fifty pounds is needed today»."
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "kind": "writing",
+   "title": "Writing Task 2: Kirish (ikki gap formulasi)",
+   "min": 20,
+   "task": "Read the Task 2 question below.\n\nSome people think that the best way to learn about another country is to visit it. Others believe that books and films are enough. To what extent do you agree that visiting a country is the best way to learn about it?\n\nWrite ONLY the introduction (50–70 words). Paraphrase the topic and give your clear opinion.",
+   "task_uz": "Bu haftaning maqsadi — Task 2 ning kirish va xulosasini tez va to‘g‘ri yozish. Kirish formulasi (5 daqiqa):\n1-gap — MAVZU: savolni o‘z so‘zlaringiz bilan. Sinonim toping (learn about → understand; visit → travel to), gap tuzilishini o‘zgartiring (aktiv → passiv: «It is often said that…»).\n2-gap — JAVOB: pozitsiyangiz + ikki sababning nomi («In my opinion, … because … and …»).\nYozmang: «Nowadays this is a very hot topic», «I will discuss this essay», misol, statistika va shaxsiy hikoya. Kirishda kamida bitta passiv ishlating.",
+   "words": 50,
+   "model": "It is often said that travelling to a foreign country is the only real way to understand it, while other people feel that they can learn enough from books and films. In my opinion, visiting a place is the best way to learn about it, because travellers can talk to local people and see how they live every day.",
+   "check": [
+    "1-gapda mavzu o‘z so‘zlaringiz bilan aytilganmi (2–3 ta sinonim)?",
+    "2-gapda pozitsiya va ikki sabab bormi?",
+    "Kamida bitta passiv ishlatilganmi (It is said that… / is seen as…)?",
+    "50–70 so‘z, 2–3 gap: ortiqcha misol va hikoya yo‘qmi?",
+    "«Nowadays…» yoki «I will discuss…» kabi yodlangan bo‘sh iboralar yo‘qmi?"
+   ]
+  },
+  {
+   "id": "speaking",
+   "kind": "speaking",
+   "title": "Speaking 2-qism: Mehmonga tavsiya qiladigan shahar",
+   "min": 15,
+   "part": 2,
+   "model": "I'd like to talk about Samarkand, which is one of the oldest cities in my country. It's in the south-east of Uzbekistan, about three hundred kilometres from Tashkent. It's very easy to get there. You can drive, but I think the best way is the fast train, because it takes only about two hours and the seats are comfortable.\n\nThe main thing that visitors can see is Registan Square. Three beautiful old buildings stand around it, and they are covered with blue tiles. They were built hundreds of years ago, when Samarkand was a centre of trade and science. In the evening they are lit up and it looks like a picture from a fairy tale. Visitors can also go to the observatory of Ulugbek, and they can try the local bread, which is famous all over the country.\n\nI think tourists would enjoy Samarkand because it has history, but it's also a living city. You can walk in the parks, sit in a tea house and talk to friendly people. The food is delicious and it isn't expensive. So if a friend from abroad asked me where to go, I'd say Samarkand first.",
+   "phrases": [
+    "I'd like to talk about…",
+    "It's in the south-east of…",
+    "The best way to get there is…",
+    "It was built … years ago.",
+    "They are covered with…",
+    "It's famous for…",
+    "What visitors like most is…",
+    "If a friend asked me where to go, I'd say…"
+   ],
+   "task_uz": "1 daqiqa tayyorlaning: har savolga 2–3 so‘z yozing. So‘ng 1,5–2 daqiqa gapiring. Joy tasvirlashda tartib: qayerda → qanday boriladi → nima ko‘rinadi → nima his qilinadi. Kamida ikkita passiv ishlating (was built, is covered with, is known for). Javobingizni telefoningizga yozib oling, so‘ng aytganingizni yozib, tekshirishga yuboring.",
+   "qs": [
+    "Describe a city or town in your country that visitors would enjoy.\nYou should say:\nwhere it is\nhow people can get there\nwhat visitors can see and do there\nand explain why you think visitors would enjoy it."
+   ]
+  }
+ ]
+}

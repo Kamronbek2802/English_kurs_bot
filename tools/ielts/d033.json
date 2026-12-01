@@ -1,0 +1,789 @@
+{
+ "day": 33,
+ "title": "1-shart gap va safar hujjatlari",
+ "focus": "Bugun kelajakdagi real shartni 1-shart gap (first conditional) bilan aytishni, sarlavha moslashni va «muammo — yechim» inshosining kirish-xulosasini mashq qilamiz.",
+ "blocks": [
+  {
+   "id": "vocab",
+   "kind": "vocab",
+   "title": "Lug‘at: Hujjat, pul va muammolar",
+   "min": 15,
+   "words": [
+    {
+     "w": "visa",
+     "pos": "n",
+     "uz": "viza, kirish ruxsatnomasi",
+     "ex": "You need a visa to enter this country."
+    },
+    {
+     "w": "travel insurance",
+     "pos": "n",
+     "uz": "sayohat sug‘urtasi",
+     "ex": "Travel insurance paid for his hospital bill."
+    },
+    {
+     "w": "currency",
+     "pos": "n",
+     "uz": "valyuta, pul birligi",
+     "ex": "The currency of Japan is the yen."
+    },
+    {
+     "w": "exchange rate",
+     "pos": "n",
+     "uz": "valyuta kursi",
+     "ex": "The exchange rate is better at the bank than at the airport."
+    },
+    {
+     "w": "valid",
+     "pos": "adj",
+     "uz": "amal qiladigan, yaroqli",
+     "ex": "Your passport must be valid for six months."
+    },
+    {
+     "w": "expire",
+     "pos": "v",
+     "uz": "muddati tugamoq",
+     "ex": "My visa expires on the tenth of May."
+    },
+    {
+     "w": "cancel",
+     "pos": "v",
+     "uz": "bekor qilmoq",
+     "ex": "We had to cancel our trip because of illness."
+    },
+    {
+     "w": "refund",
+     "pos": "n/v",
+     "uz": "qaytarilgan pul; pulni qaytarmoq",
+     "ex": "They gave us a full refund."
+    },
+    {
+     "w": "pickpocket",
+     "pos": "n",
+     "uz": "cho‘ntakkesar",
+     "ex": "Be careful: there are pickpockets on the metro."
+    },
+    {
+     "w": "embassy",
+     "pos": "n",
+     "uz": "elchixona",
+     "ex": "He went to the embassy because he had lost his passport."
+    },
+    {
+     "w": "set off",
+     "pos": "phr v",
+     "uz": "yo‘lga chiqmoq",
+     "ex": "We set off early to avoid the traffic."
+    },
+    {
+     "w": "get lost",
+     "pos": "phr",
+     "uz": "adashib qolmoq",
+     "ex": "We got lost in the narrow streets of the old town."
+    }
+   ],
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "A document that allows you to enter a foreign country is a…",
+     "opts": [
+      "refund",
+      "visa",
+      "currency",
+      "rate"
+     ],
+     "a": "visa",
+     "why": "Visa — kirish ruxsatnomasi."
+    },
+    {
+     "t": "gap",
+     "q": "The flight was cancelled, so the airline gave us a full ___.",
+     "a": "refund",
+     "why": "a full refund — to‘liq qaytarilgan pul."
+    },
+    {
+     "t": "mcq",
+     "q": "My passport ___ next month, so I need a new one.",
+     "opts": [
+      "cancels",
+      "sets off",
+      "expires",
+      "refunds"
+     ],
+     "a": "expires",
+     "why": "expire — muddati tugamoq."
+    },
+    {
+     "t": "gap",
+     "q": "We set ___ at five in the morning and arrived at noon.",
+     "a": "off|out",
+     "why": "set off — yo‘lga chiqmoq; set out ham shu ma’noda."
+    },
+    {
+     "t": "mcq",
+     "q": "Someone who steals money from people's pockets is a…",
+     "opts": [
+      "pickpocket",
+      "passenger",
+      "tourist",
+      "guide"
+     ],
+     "a": "pickpocket",
+     "why": "Pickpocket — cho‘ntakkesar."
+    },
+    {
+     "t": "gap",
+     "q": "The dollar is the ___ of the USA. (pul birligi)",
+     "a": "currency",
+     "why": "Currency — valyuta, pul birligi."
+    },
+    {
+     "t": "mcq",
+     "q": "If your passport is stolen abroad, you should go to your country's…",
+     "opts": [
+      "exchange",
+      "insurance",
+      "agency",
+      "embassy"
+     ],
+     "a": "embassy",
+     "why": "Embassy — elchixona."
+    },
+    {
+     "t": "gap",
+     "q": "This ticket is only ___ today; you can't use it tomorrow. (yaroqli)",
+     "a": "valid",
+     "why": "Valid — amal qiladigan, yaroqli."
+    },
+    {
+     "t": "mcq",
+     "q": "What does travel insurance do?",
+     "opts": [
+      "gives you permission to enter a country",
+      "changes your money",
+      "pays if you have an accident or lose your bags",
+      "books your hotel"
+     ],
+     "a": "pays if you have an accident or lose your bags",
+     "why": "Sug‘urta baxtsiz hodisa yoki yo‘qotishda pul to‘laydi."
+    },
+    {
+     "t": "gap",
+     "q": "We had no map, so we got ___ in the forest.",
+     "a": "lost",
+     "why": "get lost — adashib qolmoq."
+    },
+    {
+     "t": "gap",
+     "q": "What is today's exchange ___ for the euro?",
+     "a": "rate",
+     "why": "Exchange rate — valyuta kursi."
+    },
+    {
+     "t": "mcq",
+     "q": "The opposite of 'valid' is…",
+     "opts": [
+      "unvalid",
+      "invalid",
+      "disvalid",
+      "misvalid"
+     ],
+     "a": "invalid",
+     "why": "valid ↔ invalid (in- old qo‘shimchasi)."
+    },
+    {
+     "t": "mcq",
+     "q": "They ___ the concert because the singer was ill.",
+     "opts": [
+      "cancelled",
+      "expired",
+      "set off",
+      "exchanged"
+     ],
+     "a": "cancelled",
+     "why": "cancel — bekor qilmoq."
+    },
+    {
+     "t": "gap",
+     "q": "You can ___ your money at the bank in the airport. (valyuta almashtirmoq)",
+     "a": "exchange|change",
+     "why": "exchange (change) money — pul almashtirmoq."
+    },
+    {
+     "t": "mcq",
+     "q": "Which verb goes with 'a visa'?",
+     "opts": [
+      "make up",
+      "do for",
+      "set off",
+      "apply for"
+     ],
+     "a": "apply for",
+     "why": "apply for a visa — vizaga hujjat topshirmoq."
+    },
+    {
+     "t": "gap",
+     "q": "If I buy travel ___, it will pay for the doctor.",
+     "a": "insurance",
+     "why": "Travel insurance — sayohat sug‘urtasi."
+    },
+    {
+     "t": "mcq",
+     "q": "You will get lost if you…",
+     "opts": [
+      "don't have insurance",
+      "have a visa",
+      "don't know the way",
+      "change your currency"
+     ],
+     "a": "don't know the way",
+     "why": "get lost — yo‘lni bilmagan adashadi."
+    },
+    {
+     "t": "gap",
+     "q": "The shop refused to ___ the price of the broken suitcase. (pulni qaytarmoq, fe’l)",
+     "a": "refund",
+     "why": "refund (v) — pulni qaytarmoq."
+    },
+    {
+     "t": "mcq",
+     "q": "Your visa is valid until 1 June. On 2 June it…",
+     "opts": [
+      "will be valid",
+      "will be refunded",
+      "will set off",
+      "will have expired"
+     ],
+     "a": "will have expired",
+     "why": "1-iyundan keyin muddati tugagan bo‘ladi: expire."
+    },
+    {
+     "t": "gap",
+     "q": "Keep your phone in a safe pocket, because ___ often work in crowded buses. (ko‘plik)",
+     "a": "pickpockets|thieves",
+     "why": "Pickpockets — cho‘ntakkesarlar (thieves — o‘g‘rilar ham mos)."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "kind": "grammar",
+   "title": "1-shart gap (First Conditional)",
+   "min": 20,
+   "explain": "**Tuzilishi: If + Present Simple, will + V1**\nKelajakda real bo‘lishi mumkin bo‘lgan shart va uning natijasi:\n• If it **rains** tomorrow, we **will stay** at home.\n• If you **don't book** now, you **won't find** a room.\n• **Will** you **call** me if the train **is** late?\n\n**Eng muhim qoida**: if dan keyin will YO‘Q.\n✗ If I will have time, I will call. → ✓ If I **have** time, I **will** call.\n\n**will o‘rniga** modal yoki buyruq:\n• If you leave early, you **may / might / can** catch the first bus.\n• If you lose your card, **call** the bank at once.\n\n**Vaqt bog‘lovchilari** — xuddi if kabi, keyin Present (will emas):\nwhen, as soon as, before, after, until\n• I'll text you **as soon as** we **land**.\n• Wait here **until** the guide **comes**.\n\n**if yoki when?**\n• **If** I go to London… (balki boraman, balki yo‘q)\n• **When** I go to London… (aniq boraman)\n\n**unless = if not**: We'll miss the plane **unless** we hurry. (= if we don't hurry)\n**in case** — ehtiyot shart: Take an umbrella **in case** it rains. (yomg‘ir yog‘ib qolishi mumkin)\n\n**0 yoki 1-shart?**\n• 0: If you heat ice, it **melts**. (doim shunday)\n• 1: If you leave the ice cream here, it **will melt**. (aynan shu vaziyat)\n\n**Passiv bilan**: If tickets **are sold** online, queues **will be reduced**.\n\nIELTS uchun: Task 2 yechim gaplari: «If governments **invest** in trains, fewer people **will fly**.»",
+   "qs": [
+    {
+     "t": "gap",
+     "q": "If it ___ (rain) tomorrow, we will cancel the picnic.",
+     "a": "rains",
+     "why": "if dan keyin Present Simple: it rains."
+    },
+    {
+     "t": "mcq",
+     "q": "If you don't hurry, you ___ the bus.",
+     "opts": [
+      "miss",
+      "will miss",
+      "would miss",
+      "missed"
+     ],
+     "a": "will miss",
+     "why": "1-shart natijasi: will + V1."
+    },
+    {
+     "t": "gap",
+     "q": "If we set off now, we ___ (arrive) before dark.",
+     "a": "will arrive|'ll arrive",
+     "why": "will + V1."
+    },
+    {
+     "t": "mcq",
+     "q": "I'll phone you as soon as we ___.",
+     "opts": [
+      "land",
+      "will land",
+      "landed",
+      "are landing"
+     ],
+     "a": "land",
+     "why": "as soon as dan keyin Present Simple."
+    },
+    {
+     "t": "gap",
+     "q": "You won't get a visa ___ you fill in this form. (= if you don't)",
+     "a": "unless|until",
+     "why": "unless = if not; until («to‘ldirmaguningizcha») ham to‘g‘ri."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence is correct?",
+     "opts": [
+      "If she will have time, she will help us.",
+      "If she will have time, she helps us.",
+      "If she had time, she will help us.",
+      "If she has time, she will help us."
+     ],
+     "a": "If she has time, she will help us.",
+     "why": "if + Present, will + V1."
+    },
+    {
+     "t": "gap",
+     "q": "If the hotel is full, where ___ we sleep tonight? (1 so‘z)",
+     "a": "will|shall|can",
+     "why": "1-shart so‘roq natijasi: will + ega + V1 (shall/can ham bo‘ladi)."
+    },
+    {
+     "t": "gap",
+     "q": "Wait here until the guide ___ (come) back.",
+     "a": "comes",
+     "why": "until dan keyin Present Simple: the guide comes."
+    },
+    {
+     "t": "mcq",
+     "q": "Take some cash ___ the shop doesn't accept cards.",
+     "opts": [
+      "unless",
+      "in case",
+      "until",
+      "as soon as"
+     ],
+     "a": "in case",
+     "why": "in case — ehtiyot shart: karta qabul qilinmasligi mumkin."
+    },
+    {
+     "t": "gap",
+     "q": "If I ___ (not / find) my passport, I'll go to the embassy.",
+     "a": "don't find|do not find|can't find",
+     "why": "Inkor Present: don't find."
+    },
+    {
+     "t": "mcq",
+     "q": "We'll have dinner when Dad ___ home.",
+     "opts": [
+      "gets",
+      "will get",
+      "got",
+      "is going to get"
+     ],
+     "a": "gets",
+     "why": "when (kelajak) dan keyin Present Simple."
+    },
+    {
+     "t": "gap",
+     "q": "If you pay today, you ___ (get) a ten per cent discount.",
+     "a": "will get|'ll get|get|can get",
+     "why": "Natija: will get (umumiy qoida sifatida get ham bo‘ladi)."
+    },
+    {
+     "t": "mcq",
+     "q": "My plane lands at six. I'll call you ___ I arrive.",
+     "opts": [
+      "if",
+      "unless",
+      "when",
+      "in case"
+     ],
+     "a": "when",
+     "why": "Aniq bo‘ladigan ish — when."
+    },
+    {
+     "t": "gap",
+     "q": "She ___ (not / pass) the exam if she doesn't study.",
+     "a": "won't pass|will not pass",
+     "why": "Natija inkori: won't + V1."
+    },
+    {
+     "t": "mcq",
+     "q": "If your card ___, call the bank at once.",
+     "opts": [
+      "will be stolen",
+      "steals",
+      "is stolen",
+      "will steal"
+     ],
+     "a": "is stolen",
+     "why": "if dan keyin Present; passiv: is stolen."
+    },
+    {
+     "t": "gap",
+     "q": "If more trains are built, the roads ___ (be) less busy.",
+     "a": "will be|'ll be",
+     "why": "1-shart natijasi: will be."
+    },
+    {
+     "t": "mcq",
+     "q": "You can't enter the park ___ you have a ticket.",
+     "opts": [
+      "if",
+      "unless",
+      "when",
+      "because"
+     ],
+     "a": "unless",
+     "why": "unless = if not."
+    },
+    {
+     "t": "gap",
+     "q": "What will you do if you ___ (miss) the last train?",
+     "a": "miss",
+     "why": "if dan keyin Present Simple: you miss."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence talks about a general truth (zero conditional)?",
+     "opts": [
+      "If you don't water this plant, it will die.",
+      "If it doesn't rain soon, the plant will die.",
+      "If I buy a plant, I'll water it.",
+      "If you don't water plants, they die."
+     ],
+     "a": "If you don't water plants, they die.",
+     "why": "Present + Present — umumiy haqiqat."
+    },
+    {
+     "t": "gap",
+     "q": "I'll give you the key before I ___ (leave).",
+     "a": "leave",
+     "why": "before dan keyin Present Simple."
+    },
+    {
+     "t": "mcq",
+     "q": "If we travel in peak season, the hotels ___ expensive.",
+     "opts": [
+      "will be",
+      "will",
+      "are being",
+      "would"
+     ],
+     "a": "will be",
+     "why": "will + be + sifat."
+    },
+    {
+     "t": "gap",
+     "q": "Find the mistake and write the correct word: 'If you will visit Khiva, you will love it.' → If you ___ Khiva… (1 so‘z)",
+     "a": "visit",
+     "why": "if dan keyin will yo‘q: visit."
+    },
+    {
+     "t": "mcq",
+     "q": "'Unless we leave now, we'll be late' means…",
+     "opts": [
+      "If we leave now, we'll be late.",
+      "We'll leave now if we are late.",
+      "When we leave now, we'll be late.",
+      "If we don't leave now, we'll be late."
+     ],
+     "a": "If we don't leave now, we'll be late.",
+     "why": "unless = if not."
+    },
+    {
+     "t": "gap",
+     "q": "If the museum ___ (yopiq bo‘lsa, 2 so‘z) on Monday, we'll go there on Tuesday.",
+     "a": "is closed",
+     "why": "is closed — yopiq bo‘lsa."
+    },
+    {
+     "t": "gap",
+     "q": "If the price falls, I ___ (might / buy) the ticket.",
+     "a": "might buy",
+     "why": "might + V1 — ehtimol (will o‘rniga)."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "kind": "reading",
+   "title": "Reading: Matching headings — The Little Book That Opens Borders",
+   "min": 30,
+   "tip": "Bu matn tarixiy ketma-ketlikda yozilgan: har abzas yangi davr yoki yangi jihat. Vaqt belgilarini (in the fifteenth century, after the war, today) belgilang — ular abzas chegarasini va g‘oyasini ko‘rsatadi. TFNG savollarida «birinchi», «barcha», «faqat» kabi mutlaq so‘zlarni alohida tekshiring.",
+   "text": "The Little Book That Opens Borders\n\nA  It is usually no bigger than a hand and has only about thirty or forty pages, yet few objects have so much power over our lives. If you have the right passport, a border officer will look at it for a few seconds and wave you through. If you do not have one, or if it expired yesterday, you will not even be allowed to board the plane. Most of us never ask where this little book came from or why we accept its power so easily.\n\nB  The idea that a traveller should carry a document is very old. Rulers in the ancient world sometimes gave their messengers a letter that asked others to let them pass in safety. In England, a law from the early fifteenth century, in the time of King Henry the Fifth, mentioned such letters, which were called 'safe conducts'. They were not, however, proof of who somebody was or where he came from. They were more like a request from one powerful person to another: please do not harm the man who carries this paper.\n\nC  Surprisingly, as travel became easier, documents became less important. When railways spread across Europe in the second half of the nineteenth century, so many people were crossing borders that it was almost impossible to check them all. One country after another stopped asking for papers. In the years before 1914, a person with enough money could travel through most of western Europe without showing a passport to anyone. Many people at the time believed that passports belonged to the past and would soon disappear for ever.\n\nD  The First World War changed everything. Governments were afraid of spies, and they also wanted to stop skilled workers and soldiers from leaving. Strict controls were introduced at borders, and travellers had to carry papers with a photograph. These rules were described as temporary, but when the war ended, they stayed. Many people disliked them and felt that they were being treated like criminals.\n\nE  The new documents caused confusion because every country had its own design. Some were large sheets of paper that had to be folded, and officers often could not read the language. In 1920 an international meeting was held in Paris to solve the problem. It was agreed that a passport should be a small book with thirty-two pages and that the information should be given in at least two languages, one of which should be French. Since then the form of the passport has changed surprisingly little, even though the technology inside it has changed a great deal.\n\nF  In 1980 a common standard was introduced for passports that could be read by a machine. Today most new passports contain an electronic chip, which stores a digital picture of the owner's face. At many airports, travellers no longer speak to an officer at all; a camera compares the face with the picture, and a gate opens. Supporters of these systems say that they are faster and that they make it far more difficult to use a stolen or false document. Others worry about what will happen to all this personal information if the computers are attacked.\n\nG  There is another side to the story. Not all passports are equal. The citizens of some countries can visit more than 180 places without a visa, while the citizens of others can visit fewer than 40. A student from a poorer country may have to pay a high fee, wait for months and answer dozens of questions for a trip that a student from a richer country can arrange in an evening. And for the millions of people in the world who are not recognised as citizens of any state, there is no book at all. The passport opens doors, but it opens them much wider for some people than for others.",
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph A.",
+     "opts": [
+      "i. Temporary rules that did not go away",
+      "ii. Agreeing on one form",
+      "iii. A small object with great influence",
+      "iv. The high cost of printing passports",
+      "v. Letters that asked for protection",
+      "vi. Faster checks and new worries",
+      "vii. A time when papers were hardly needed",
+      "viii. Unequal chances to travel",
+      "ix. How spies made false documents"
+     ],
+     "a": "iii. A small object with great influence",
+     "why": "A: «few objects have so much power over our lives» — kichik, lekin kuchli buyum."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph B.",
+     "opts": [
+      "i. Temporary rules that did not go away",
+      "ii. Agreeing on one form",
+      "iii. A small object with great influence",
+      "iv. The high cost of printing passports",
+      "v. Letters that asked for protection",
+      "vi. Faster checks and new worries",
+      "vii. A time when papers were hardly needed",
+      "viii. Unequal chances to travel",
+      "ix. How spies made false documents"
+     ],
+     "a": "v. Letters that asked for protection",
+     "why": "B: xavfsiz o‘tkazishni so‘ragan maktublar («safe conducts»)."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph C.",
+     "opts": [
+      "i. Temporary rules that did not go away",
+      "ii. Agreeing on one form",
+      "iii. A small object with great influence",
+      "iv. The high cost of printing passports",
+      "v. Letters that asked for protection",
+      "vi. Faster checks and new worries",
+      "vii. A time when papers were hardly needed",
+      "viii. Unequal chances to travel",
+      "ix. How spies made false documents"
+     ],
+     "a": "vii. A time when papers were hardly needed",
+     "why": "C: XIX asr oxirida hujjat so‘ralmay qo‘ydi — 1914-yilgacha passportsiz yurish mumkin edi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph D.",
+     "opts": [
+      "i. Temporary rules that did not go away",
+      "ii. Agreeing on one form",
+      "iii. A small object with great influence",
+      "iv. The high cost of printing passports",
+      "v. Letters that asked for protection",
+      "vi. Faster checks and new worries",
+      "vii. A time when papers were hardly needed",
+      "viii. Unequal chances to travel",
+      "ix. How spies made false documents"
+     ],
+     "a": "i. Temporary rules that did not go away",
+     "why": "D: «described as temporary, but when the war ended, they stayed». ix xato: ayg‘oqchilar faqat sabab sifatida aytilgan."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph E.",
+     "opts": [
+      "i. Temporary rules that did not go away",
+      "ii. Agreeing on one form",
+      "iii. A small object with great influence",
+      "iv. The high cost of printing passports",
+      "v. Letters that asked for protection",
+      "vi. Faster checks and new worries",
+      "vii. A time when papers were hardly needed",
+      "viii. Unequal chances to travel",
+      "ix. How spies made false documents"
+     ],
+     "a": "ii. Agreeing on one form",
+     "why": "E: 1920-yil Parij uchrashuvi — yagona shakl kelishildi."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph F.",
+     "opts": [
+      "i. Temporary rules that did not go away",
+      "ii. Agreeing on one form",
+      "iii. A small object with great influence",
+      "iv. The high cost of printing passports",
+      "v. Letters that asked for protection",
+      "vi. Faster checks and new worries",
+      "vii. A time when papers were hardly needed",
+      "viii. Unequal chances to travel",
+      "ix. How spies made false documents"
+     ],
+     "a": "vi. Faster checks and new worries",
+     "why": "F: chip va kamera — tezroq, lekin shaxsiy ma’lumot xavotiri bor."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for Paragraph G.",
+     "opts": [
+      "i. Temporary rules that did not go away",
+      "ii. Agreeing on one form",
+      "iii. A small object with great influence",
+      "iv. The high cost of printing passports",
+      "v. Letters that asked for protection",
+      "vi. Faster checks and new worries",
+      "vii. A time when papers were hardly needed",
+      "viii. Unequal chances to travel",
+      "ix. How spies made false documents"
+     ],
+     "a": "viii. Unequal chances to travel",
+     "why": "G: «Not all passports are equal» — imkoniyatlar teng emas."
+    },
+    {
+     "t": "tfng",
+     "q": "'Safe conducts' proved the identity of the person who carried them.",
+     "a": "FALSE",
+     "why": "B: «They were not, however, proof of who somebody was»."
+    },
+    {
+     "t": "tfng",
+     "q": "Before 1914, some people thought that passports would not exist in the future.",
+     "a": "TRUE",
+     "why": "C: «Many people… believed that passports… would soon disappear for ever»."
+    },
+    {
+     "t": "tfng",
+     "q": "Henry the Fifth often travelled abroad with a safe conduct himself.",
+     "a": "NOT GIVEN",
+     "why": "B: qonun uning davrida bo‘lgani aytilgan; o‘zining safarlari haqida ma’lumot yo‘q."
+    },
+    {
+     "t": "short",
+     "q": "According to the 1920 agreement, a passport should have ___ pages.",
+     "a": "thirty-two|32|thirty two",
+     "why": "E: «a small book with thirty-two pages»."
+    },
+    {
+     "t": "short",
+     "q": "One of the languages in the passport had to be ___. (ONE WORD)",
+     "a": "French",
+     "why": "E: «one of which should be French»."
+    },
+    {
+     "t": "short",
+     "q": "A digital picture of the owner's face is kept on an electronic ___. (ONE WORD)",
+     "a": "chip",
+     "why": "F: «contain an electronic chip, which stores a digital picture»."
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "kind": "listening",
+   "title": "Listening 2-bo‘lim: Guruh safari oldidan yig‘ilish",
+   "min": 20,
+   "tip": "Bugungi nutqda shartlar ko‘p: «If it rains…, we'll…», «unless…», «as soon as…». Savol ko‘pincha shartning NATIJASINI so‘raydi. «if» ni eshitsangiz, ikkala qismni ham eshitib oling — javob ikkinchisida bo‘lishi mumkin.",
+   "script": "A: Hello, everybody, and thank you for coming to this meeting about our trip to the Arden Mountains. I'm Claire, and I'll be your group leader. Let me go through the plan. We'll set off on Saturday morning at half past six from the main gate of the college. The bus can't wait, so if you're late, you'll have to take a train and meet us there. The journey will take about five hours, and we'll stop for lunch at a farm on the way, where we'll be given soup and fresh bread. Now, documents. Because we're crossing the border, everyone needs a passport, and it must be valid for at least three months. If yours expires before December, please tell me today. You don't need a visa. Travel insurance is already included in the price, so you don't have to buy it, but please fill in the green form with any health problems. Next, money. You can pay by card in the town, but in the mountain villages only cash is accepted. I suggest that you bring about sixty euros. Don't change your money at the border, because the exchange rate there is terrible. If you go to the post office in the town, you'll get a much better rate. We'll be there by two o'clock. Let me talk about activities. On Sunday we're going to walk to the waterfall. If the weather is bad, we'll visit the clock museum instead, and the walk will be moved to Monday. For Tuesday you can choose between horse riding and a cooking class. Horse riding costs extra, so unless you've paid for it by Thursday, we'll put your name down for cooking. Finally, safety. The mountains are beautiful, but phones don't work everywhere. Always walk in groups of at least three. If you get lost, don't keep walking. Stay where you are and blow the whistle that we'll give you. And if anything is stolen, come to me first, before you go to the police, because I speak the language. One more thing about packing. You'll be given sleeping bags, so please don't bring your own, but do bring a torch. The path to our cabins isn't lit at night. That's all from me. Are there any questions?",
+   "voices": {
+    "A": "female"
+   },
+   "qs": [
+    {
+     "t": "short",
+     "q": "The bus leaves from the main ___ of the college. (ONE WORD)",
+     "a": "gate",
+     "why": "«from the main gate of the college»."
+    },
+    {
+     "t": "mcq",
+     "q": "What will happen if a student is late?",
+     "opts": [
+      "They will have to travel by train.",
+      "The bus will wait for ten minutes.",
+      "They will lose their money.",
+      "The leader will drive them."
+     ],
+     "a": "They will have to travel by train.",
+     "why": "«if you're late, you'll have to take a train and meet us there»."
+    },
+    {
+     "t": "short",
+     "q": "They will stop for lunch at a ___. (ONE WORD)",
+     "a": "farm",
+     "why": "«we'll stop for lunch at a farm on the way»."
+    },
+    {
+     "t": "short",
+     "q": "Passports must be valid for at least ___ months.",
+     "a": "three|3",
+     "why": "«it must be valid for at least three months»."
+    },
+    {
+     "t": "short",
+     "q": "Health problems must be written on the ___ form. (ONE WORD)",
+     "a": "green",
+     "why": "«please fill in the green form with any health problems»."
+    },
+    {
+     "t": "mcq",
+     "q": "Where does Claire advise students to change their money?",
+     "opts": [
+      "at the border",
+      "at the post office",
+      "at the college",
+      "in the mountain villages"
+     ],
+     "a": "at the post office",
+     "why": "Chegarada kurs yomon; pochtada yaxshiroq."
+    },
+    {
+     "t": "mcq",
+     "q": "What will the group do on Sunday if the weather is bad?",
+     "opts": [
+      "go horse riding",
+      "have a cooking class",
+      "visit a museum",
+      "walk to the waterfall"
+     ],
+     "a": "visit a museum",
+     "why": "«If the weather is bad, we'll visit the clock museum instead»."
+    },
+    {
+     "t": "short",
+     "q": "Students who haven't paid for horse riding by ___ will do the cooking class.",
+     "a": "Thursday",
+     "why": "«unless you've paid for it by Thursday, we'll put your name down for cooking»."
+    },
+    {
+     "t": "short",
+     "q": "Students who get lost should stay where they are and blow a ___. (ONE WORD)",
+     "a": "whistle",
+     "why": "«Stay where you are and blow the whistle»."
+    },
+    {
+     "t": "short",
+     "q": "Students should bring a ___. (ONE WORD)",
+     "a": "torch",
+     "why": "Sleeping bag beriladi (distraktor); «do bring a torch»."
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "kind": "writing",
+   "title": "Writing Task 2: «Problems and solutions» — kirish va xulosa",
+   "min": 25,
+   "task": "Read the Task 2 question below.\n\nIn many historic cities, large numbers of tourists are causing problems. What problems do tourists cause, and how can these problems be solved?\n\nWrite ONLY the introduction and the conclusion (100–130 words together). Leave an empty line between them.",
+   "task_uz": "«Problem — solution» savolida fikr (agree/disagree) so‘ralmaydi. Ikki savolga javob bering: qanday muammolar? qanday yechimlar?\nKirish: 1) mavzu (paraphrase); 2) «This essay will look at…» — ikki muammo va ikki yechimni NOMLANG (tushuntirmang).\nXulosa: 1) «In conclusion, … are the main problems»; 2) yechim + 1-shart gap: «If city governments limit…, … will…».\nKamida ikkita 1-shart gap va ikkita passiv ishlating. Muammo va yechim bir-biriga mos bo‘lsin: gavjumlik ↔ cheklov, qimmat ijara ↔ qonun.",
+   "words": 100,
+   "model": "Old and beautiful cities are becoming more and more popular with visitors, and this has created some serious difficulties. The main problems are overcrowded streets and higher rents for local families, but I believe that both of them can be solved if the number of visitors is limited and holiday flats are controlled.\n\nIn conclusion, when too many tourists come to a historic city, daily life becomes harder and homes become more expensive for the people who live there. If tickets for popular sights are sold only for a fixed time, the crowds will become smaller. Similarly, if clear rules about holiday flats are introduced, more homes will be kept for residents. With these steps, such cities will be able to welcome guests and protect their own people.",
+   "check": [
+    "Ikkala savolga ham javob bormi (muammolar VA yechimlar)?",
+    "Har muammoga mos yechim ko‘rsatilganmi?",
+    "Kamida ikkita 1-shart gap bormi va if dan keyin will yo‘qmi?",
+    "Passiv ishlatilganmi (can be solved, are sold, will be kept)?",
+    "100–130 so‘z, ikki abzasmi?"
+   ]
+  },
+  {
+   "id": "speaking",
+   "kind": "speaking",
+   "title": "Speaking 2-qism: Bormoqchi bo‘lgan joy",
+   "min": 15,
+   "part": 2,
+   "model": "I'd like to talk about Istanbul, a city in Turkey that I really want to visit. It's a very special place because one part of it is in Europe and the other part is in Asia.\n\nI know about it from my uncle, who worked there for two years. He showed me hundreds of photos, and he always brought us sweets and tea glasses as souvenirs. I've also watched some travel videos about the city on the internet.\n\nIf I go there, I'll take a boat along the Bosphorus first, because my uncle says that the city looks best from the water. Then I'll visit the Grand Bazaar. It was built in the fifteenth century and it has thousands of small shops. If I have enough money, I'll buy a lamp for my mother. And of course, I'll try the street food, especially fish sandwiches and roasted chestnuts.\n\nThere are two main reasons why I want to go. Firstly, I'm interested in history, and many old buildings there have been restored beautifully. Secondly, Turkish is quite similar to Uzbek, so I think I'll understand a lot. If I pass my exams with good marks, my parents will probably let me go next summer. I can't wait!",
+   "phrases": [
+    "I'd like to talk about…, a city in…",
+    "I know about it from…",
+    "If I go there, I'll…",
+    "If I have enough money, I'll…",
+    "It was built in…",
+    "There are two main reasons why…",
+    "…so I think I'll…",
+    "I can't wait!"
+   ],
+   "task_uz": "1 daqiqa reja, 1,5–2 daqiqa nutq. Kelajak haqida bo‘lgani uchun kamida uchta 1-shart gap ishlating (If I go there, I'll…). Savolda «would like» — orzu: I'd like to visit… Javobingizni telefoningizga yozib oling, so‘ng aytganingizni yozib, tekshirishga yuboring.",
+   "qs": [
+    "Describe a place you would like to visit in the future.\nYou should say:\nwhere it is\nhow you know about it\nwhat you will do there if you go\nand explain why you want to visit this place."
+   ]
+  }
+ ]
+}
