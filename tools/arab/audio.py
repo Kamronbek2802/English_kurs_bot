@@ -1,6 +1,6 @@
 """Arab kursi audiosi (Piper, internetsiz): kurs/arab365/audio/arNN.m4a + .json. NN — ikki haftalik bo'lak (1–14-kun → ar01).
 Kerak: pip install piper-tts imageio-ffmpeg; ovoz modeli ar_JO-kareem-medium.onnx
-Ishlatish: python tools/arab/audio.py <model.onnx> [bo'lak raqami]"""
+Ishlatish: python tools/arab/audio.py <model.onnx> [bo'lak raqami | qosh]"""
 import json
 import re
 import subprocess
@@ -67,8 +67,12 @@ for f in sorted(K.glob("w*.json")):
                 if ln.strip():
                     s[norm(ln.split(":", 1)[1])] = 1
 (K / "audio").mkdir(exist_ok=True)
+if sys.argv[2:3] == ["qosh"]:      # tuzatishdan keyin: ar01–ar27 da yo'q matnlargina — qo'shimcha ar28 (katta bo'laklar qayta yasalmaydi)
+    have = {k.split("|", 1)[1] for f in (K / "audio").glob("ar[0-9][0-9].json") if f.stem != "ar28" for k in json.loads(f.read_text(encoding="utf-8"))["clips"]}
+    packs = {28: {t: 1 for s in packs.values() for t in s if t not in have}}
+    print("yetishmagan:", len(packs[28]))
 for n, texts in packs.items():
-    if len(sys.argv) > 2 and int(sys.argv[2]) != n:
+    if len(sys.argv) > 2 and sys.argv[2] != "qosh" and int(sys.argv[2]) != n or not texts:
         continue
     sr, pcm, clips = voice.config.sample_rate, bytearray(), {}
     pad = b"\0\0" * int(sr * GAP)

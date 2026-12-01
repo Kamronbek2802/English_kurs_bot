@@ -9,7 +9,7 @@
     "kind": "grammar",
     "title": "Harflar: ا ب ت ث",
     "min": 12,
-    "explain": "**Arab yozuvi qanday ishlaydi?**\n1) O‘ngdan chapga yoziladi va o‘qiladi.\n2) 28 ta harf bor, hammasi undosh. Qisqa unlilar harf ustiga yoki ostiga qo‘yiladi — bu **harakat**.\n3) Harflar bir-biriga ulanadi, shuning uchun har harfning 4 xil shakli bor.\n\n**Uchta harakat**\nبَ — fatha (ustida chiziq): a\nبِ — kasra (ostida chiziq): i\nبُ — zamma (ustida kichik vov): u",
+    "explain": "**Arab yozuvi qanday ishlaydi?**\n1) O‘ngdan chapga yoziladi va o‘qiladi.\n2) 28 ta harf bor, hammasi undosh. Qisqa unlilar harf ustiga yoki ostiga qo‘yiladi — bu **harakat**.\n3) Harflar bir-biriga ulanadi, shuning uchun ko‘p harflarning 4 xil shakli bor.\n\n**Uchta harakat**\nبَ — fatha (ustida chiziq): a\nبِ — kasra (ostida chiziq): i\nبُ — zamma (ustida kichik vov): u",
     "letters": [
      {
       "c": "ا",
@@ -268,9 +268,10 @@
       "t": "mcq",
       "q": "Arab yozuvi qaysi tomondan o‘qiladi?",
       "opts": [
-       "chapdan o‘ngga",
        "yuqoridan pastga",
-       "o‘ngdan chapga"
+       "pastdan yuqoriga",
+       "o‘ngdan chapga",
+       "chapdan o‘ngga"
       ],
       "a": "o‘ngdan chapga",
       "why": "Kitob ham o‘ng tomondan ochiladi."
@@ -279,13 +280,40 @@
       "t": "mcq",
       "q": "Harf ostidagi chiziq (kasra) qaysi unli?",
       "opts": [
+       "o",
        "i",
        "a",
        "u"
       ],
       "a": "i",
-      "why": "بِ = bi.",
+      "why": "بِ — bi.",
       "sayA": "بِ"
+     },
+     {
+      "t": "mcq",
+      "q": "Harf ustidagi kichik vov (zamma) qaysi unli?",
+      "opts": [
+       "i",
+       "a",
+       "e",
+       "u"
+      ],
+      "a": "u",
+      "why": "بُ — bu.",
+      "sayA": "بُ"
+     },
+     {
+      "t": "mcq",
+      "q": "Ustida uchta nuqta bor harf qaysi?",
+      "opts": [
+       "ب",
+       "ت",
+       "ث",
+       "ا"
+      ],
+      "a": "ث",
+      "why": "ث — thāʼ.",
+      "sayA": "ثَاءْ"
      }
     ]
    },
@@ -341,181 +369,12 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "ثَوْبٌ — ma’nosi?",
-      "opts": [
-       "uzuk",
-       "daraxtlar",
-       "anjir",
-       "kiyim, ko‘ylak"
-      ],
-      "a": "kiyim, ko‘ylak",
-      "why": "ثَوْبٌ (thawbun) — kiyim, ko‘ylak.",
-      "say": "ثَوْبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "تِينٌ — ma’nosi?",
-      "opts": [
-       "baliq",
-       "anjir",
-       "yog‘",
-       "sut"
-      ],
-      "a": "anjir",
-      "why": "تِينٌ (tīnun) — anjir.",
-      "say": "تِينٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«olma» arabchada qaysi?",
-      "opts": [
-       "سَيْفٌ",
-       "خَاتَمٌ",
-       "تُفَّاحٌ",
-       "حَلِيبٌ"
-      ],
-      "a": "تُفَّاحٌ",
-      "why": "هٰذَا تُفَّاحٌ — Bu olma.",
-      "sayA": "تُفَّاحٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«eshik» arabchada qaysi?",
-      "opts": [
-       "بَابٌ",
-       "جَبَلٌ",
-       "بَيْتٌ",
-       "رَجُلٌ"
-      ],
-      "a": "بَابٌ",
-      "why": "هٰذَا بَابٌ — Bu eshik.",
-      "sayA": "بَابٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "بَيْتٌ — o‘qilishi?",
-      "opts": [
-       "tuffāḥun",
-       "thawbun",
-       "xubzun",
-       "baytun"
-      ],
-      "a": "baytun",
-      "why": "بَيْتٌ = baytun.",
-      "sayA": "بَيْتٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«uy» arabchada qaysi?",
-      "opts": [
-       "بَيْتٌ",
-       "زَيْتٌ",
-       "دَرْسٌ",
-       "خَاتَمٌ"
-      ],
-      "a": "بَيْتٌ",
-      "why": "هٰذَا بَيْتٌ — Bu uy.",
-      "sayA": "بَيْتٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "تِينٌ — o‘qilishi?",
-      "opts": [
-       "tuffāḥun",
-       "ḥalībun",
-       "tīnun",
-       "ḍayfun"
-      ],
-      "a": "tīnun",
-      "why": "تِينٌ = tīnun.",
-      "sayA": "تِينٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«kiyim, ko‘ylak» arabchada qaysi?",
-      "opts": [
-       "حَبْلٌ",
-       "ثَوْبٌ",
-       "تُفَّاحٌ",
-       "بِنْتٌ"
-      ],
-      "a": "ثَوْبٌ",
-      "why": "هٰذَا ثَوْبٌ — Bu ko‘ylak.",
-      "sayA": "ثَوْبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "بَيْتٌ — ma’nosi?",
-      "opts": [
-       "kiyim, ko‘ylak",
-       "non",
-       "uy",
-       "eshik"
-      ],
-      "a": "uy",
-      "why": "بَيْتٌ (baytun) — uy.",
-      "say": "بَيْتٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "بَابٌ — o‘qilishi?",
-      "opts": [
-       "thawbun",
-       "wardun",
-       "bābun",
-       "shamsun"
-      ],
-      "a": "bābun",
-      "why": "بَابٌ = bābun.",
-      "sayA": "بَابٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«qiz bola» arabchada qaysi?",
-      "opts": [
-       "وَرْدٌ",
-       "بِنْتٌ",
-       "جَمَلٌ",
-       "تِينٌ"
-      ],
-      "a": "بِنْتٌ",
-      "why": "هٰذِهِ بِنْتٌ — Bu qiz bola.",
-      "sayA": "بِنْتٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«anjir» arabchada qaysi?",
-      "opts": [
-       "سَمَكٌ",
-       "حَبْلٌ",
-       "وَرْدٌ",
-       "تِينٌ"
-      ],
-      "a": "تِينٌ",
-      "why": "هٰذَا تِينٌ — Bu anjir.",
-      "sayA": "تِينٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "بِنْتٌ — ma’nosi?",
-      "opts": [
-       "qiz bola",
-       "gul (atirgul)",
-       "yog‘",
-       "uzuk"
-      ],
-      "a": "qiz bola",
-      "why": "بِنْتٌ (bintun) — qiz bola.",
-      "say": "بِنْتٌ"
-     },
-     {
-      "t": "mcq",
       "q": "تُفَّاحٌ — ma’nosi?",
       "opts": [
-       "gul (atirgul)",
-       "kiyim, ko‘ylak",
+       "yog‘",
+       "uzuk",
        "olma",
-       "hovli"
+       "dars"
       ],
       "a": "olma",
       "why": "تُفَّاحٌ (tuffāḥun) — olma.",
@@ -526,9 +385,9 @@
       "q": "بَابٌ — ma’nosi?",
       "opts": [
        "eshik",
-       "yoz",
+       "daraxtlar",
        "kiyim, ko‘ylak",
-       "tog‘"
+       "olma"
       ],
       "a": "eshik",
       "why": "بَابٌ (bābun) — eshik.",
@@ -536,16 +395,185 @@
      },
      {
       "t": "mcq",
+      "q": "تُفَّاحٌ — o‘qilishi?",
+      "opts": [
+       "ḥalībun",
+       "baytun",
+       "xātamun",
+       "tuffāḥun"
+      ],
+      "a": "tuffāḥun",
+      "why": "تُفَّاحٌ = tuffāḥun.",
+      "sayA": "تُفَّاحٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "بِنْتٌ — ma’nosi?",
+      "opts": [
+       "qiz bola",
+       "qilich",
+       "sut",
+       "uzuk"
+      ],
+      "a": "qiz bola",
+      "why": "بِنْتٌ (bintun) — qiz bola.",
+      "say": "بِنْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "ثَوْبٌ — ma’nosi?",
+      "opts": [
+       "gul (atirgul)",
+       "baliq",
+       "kiyim, ko‘ylak",
+       "arqon"
+      ],
+      "a": "kiyim, ko‘ylak",
+      "why": "ثَوْبٌ (thawbun) — kiyim, ko‘ylak.",
+      "say": "ثَوْبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "تِينٌ — o‘qilishi?",
+      "opts": [
+       "rajulun",
+       "tīnun",
+       "tuffāḥun",
+       "xubzun"
+      ],
+      "a": "tīnun",
+      "why": "تِينٌ = tīnun.",
+      "sayA": "تِينٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«anjir» arabchada qaysi?",
+      "opts": [
+       "سَمَكٌ",
+       "جَبَلٌ",
+       "تِينٌ",
+       "حَلِيبٌ"
+      ],
+      "a": "تِينٌ",
+      "why": "هٰذَا تِينٌ — Bu anjir.",
+      "sayA": "تِينٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "بَيْتٌ — ma’nosi?",
+      "opts": [
+       "yog‘",
+       "uzuk",
+       "uy",
+       "gul (atirgul)"
+      ],
+      "a": "uy",
+      "why": "بَيْتٌ (baytun) — uy.",
+      "say": "بَيْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«olma» arabchada qaysi?",
+      "opts": [
+       "حَبْلٌ",
+       "تُفَّاحٌ",
+       "تِينٌ",
+       "ثَوْبٌ"
+      ],
+      "a": "تُفَّاحٌ",
+      "why": "هٰذَا تُفَّاحٌ — Bu olma.",
+      "sayA": "تُفَّاحٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "تِينٌ — ma’nosi?",
+      "opts": [
+       "tog‘",
+       "eshik",
+       "erkak kishi",
+       "anjir"
+      ],
+      "a": "anjir",
+      "why": "تِينٌ (tīnun) — anjir.",
+      "say": "تِينٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«uy» arabchada qaysi?",
+      "opts": [
+       "بَيْتٌ",
+       "وَرْدٌ",
+       "تُفَّاحٌ",
+       "جَمَلٌ"
+      ],
+      "a": "بَيْتٌ",
+      "why": "هٰذَا بَيْتٌ — Bu uy.",
+      "sayA": "بَيْتٌ"
+     },
+     {
+      "t": "mcq",
       "q": "ثَوْبٌ — o‘qilishi?",
       "opts": [
-       "thawbun",
+       "shamsun",
        "rajulun",
-       "darsun",
-       "wardun"
+       "thawbun",
+       "tuffāḥun"
       ],
       "a": "thawbun",
       "why": "ثَوْبٌ = thawbun.",
       "sayA": "ثَوْبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«kiyim, ko‘ylak» arabchada qaysi?",
+      "opts": [
+       "ثَوْبٌ",
+       "تُفَّاحٌ",
+       "خُبْزٌ",
+       "تِينٌ"
+      ],
+      "a": "ثَوْبٌ",
+      "why": "هٰذَا ثَوْبٌ — Bu ko‘ylak.",
+      "sayA": "ثَوْبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "بِنْتٌ — o‘qilishi?",
+      "opts": [
+       "bintun",
+       "baytun",
+       "ḍayfun",
+       "wardun"
+      ],
+      "a": "bintun",
+      "why": "بِنْتٌ = bintun.",
+      "sayA": "بِنْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«qiz bola» arabchada qaysi?",
+      "opts": [
+       "حَلِيبٌ",
+       "تِينٌ",
+       "بِنْتٌ",
+       "ضَيْفٌ"
+      ],
+      "a": "بِنْتٌ",
+      "why": "هٰذِهِ بِنْتٌ — Bu qiz bola.",
+      "sayA": "بِنْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«eshik» arabchada qaysi?",
+      "opts": [
+       "بَابٌ",
+       "ثَوْبٌ",
+       "بِنْتٌ",
+       "حَبْلٌ"
+      ],
+      "a": "بَابٌ",
+      "why": "هٰذَا بَابٌ — Bu eshik.",
+      "sayA": "بَابٌ"
      }
     ]
    },
@@ -562,9 +590,9 @@
       "q": "تُ — qanday o‘qiladi?",
       "opts": [
        "bu",
-       "ti",
        "tu",
-       "ta"
+       "ta",
+       "ti"
       ],
       "a": "tu",
       "why": "Zamma — u.",
@@ -574,10 +602,10 @@
       "t": "mcq",
       "q": "بَابٌ — qanday o‘qiladi?",
       "opts": [
-       "bābun",
-       "baytun",
        "tābun",
-       "bintun"
+       "baytun",
+       "bintun",
+       "bābun"
       ],
       "a": "bābun",
       "why": "با — cho‘ziq ā.",
@@ -587,10 +615,10 @@
       "t": "mcq",
       "q": "ثِ — qanday o‘qiladi?",
       "opts": [
-       "bi",
+       "tha",
        "thi",
-       "ti",
-       "tha"
+       "bi",
+       "ti"
       ],
       "a": "thi",
       "why": "Uch nuqta — th, kasra — i.",
@@ -614,8 +642,8 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "qiz bola",
        "uy",
+       "kiyim, ko‘ylak",
        "eshik",
        "olma"
       ],
@@ -627,10 +655,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
+       "qiz bola",
        "kiyim, ko‘ylak",
        "uy",
-       "anjir",
-       "qiz bola"
+       "anjir"
       ],
       "a": "uy",
       "why": "بَيْتٌ (baytun) — uy.",
@@ -640,8 +668,8 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "uy",
-       "olma",
+       "qiz bola",
+       "eshik",
        "anjir",
        "kiyim, ko‘ylak"
       ],
@@ -654,9 +682,9 @@
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
        "eshik",
-       "kiyim, ko‘ylak",
+       "olma",
        "anjir",
-       "olma"
+       "kiyim, ko‘ylak"
       ],
       "a": "olma",
       "why": "تُفَّاحٌ (tuffāḥun) — olma.",
@@ -666,8 +694,8 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "uy",
-       "anjir",
+       "eshik",
+       "kiyim, ko‘ylak",
        "olma",
        "qiz bola"
       ],
@@ -931,6 +959,32 @@
       ],
       "a": "ḥ",
       "why": "ح — ḥāʼ."
+     },
+     {
+      "t": "mcq",
+      "q": "Nuqtasi ichida (pastida) bo‘lgan harf qaysi?",
+      "opts": [
+       "خ",
+       "ح",
+       "ث",
+       "ج"
+      ],
+      "a": "ج",
+      "why": "ج — jīm.",
+      "sayA": "جِيمْ"
+     },
+     {
+      "t": "mcq",
+      "q": "حِ — qanday o‘qiladi?",
+      "opts": [
+       "xi",
+       "ji",
+       "ḥa",
+       "ḥi"
+      ],
+      "a": "ḥi",
+      "why": "Nuqtasiz — ḥ, kasra — i.",
+      "sayA": "حِ"
      }
     ]
    },
@@ -986,25 +1040,12 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "حَبْلٌ — o‘qilishi?",
-      "opts": [
-       "dhahabun",
-       "shamsun",
-       "ḥablun",
-       "darsun"
-      ],
-      "a": "ḥablun",
-      "why": "حَبْلٌ = ḥablun.",
-      "sayA": "حَبْلٌ"
-     },
-     {
-      "t": "mcq",
       "q": "«non» arabchada qaysi?",
       "opts": [
-       "خُبْزٌ",
-       "ذَهَبٌ",
-       "شَمْسٌ",
-       "خَاتَمٌ"
+       "بَيْتٌ",
+       "خَاتَمٌ",
+       "سَيْفٌ",
+       "خُبْزٌ"
       ],
       "a": "خُبْزٌ",
       "why": "هٰذَا خُبْزٌ — Bu non.",
@@ -1012,51 +1053,25 @@
      },
      {
       "t": "mcq",
-      "q": "جَمَلٌ — ma’nosi?",
+      "q": "حَبْلٌ — o‘qilishi?",
       "opts": [
-       "non",
-       "quyosh",
-       "anjir",
-       "tuya"
+       "jabalun",
+       "darsun",
+       "ḥablun",
+       "dhahabun"
       ],
-      "a": "tuya",
-      "why": "جَمَلٌ (jamalun) — tuya.",
-      "say": "جَمَلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«tuya» arabchada qaysi?",
-      "opts": [
-       "ثَوْبٌ",
-       "شَجَرٌ",
-       "جَمَلٌ",
-       "ذَهَبٌ"
-      ],
-      "a": "جَمَلٌ",
-      "why": "هٰذَا جَمَلٌ — Bu tuya.",
-      "sayA": "جَمَلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "خُبْزٌ — ma’nosi?",
-      "opts": [
-       "yog‘",
-       "uzuk",
-       "sut",
-       "non"
-      ],
-      "a": "non",
-      "why": "خُبْزٌ (xubzun) — non.",
-      "say": "خُبْزٌ"
+      "a": "ḥablun",
+      "why": "حَبْلٌ = ḥablun.",
+      "sayA": "حَبْلٌ"
      },
      {
       "t": "mcq",
       "q": "حَلِيبٌ — ma’nosi?",
       "opts": [
-       "uy",
-       "non",
-       "sut",
-       "eshik"
+       "dars",
+       "yog‘",
+       "yoz",
+       "sut"
       ],
       "a": "sut",
       "why": "حَلِيبٌ (ḥalībun) — sut.",
@@ -1064,115 +1079,11 @@
      },
      {
       "t": "mcq",
-      "q": "خَاتَمٌ — ma’nosi?",
-      "opts": [
-       "uzuk",
-       "baliq",
-       "eshik",
-       "dars"
-      ],
-      "a": "uzuk",
-      "why": "خَاتَمٌ (xātamun) — uzuk.",
-      "say": "خَاتَمٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "جَبَلٌ — ma’nosi?",
-      "opts": [
-       "yog‘",
-       "tog‘",
-       "yoz",
-       "dars"
-      ],
-      "a": "tog‘",
-      "why": "جَبَلٌ (jabalun) — tog‘.",
-      "say": "جَبَلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«sut» arabchada qaysi?",
-      "opts": [
-       "جَبَلٌ",
-       "بَيْتٌ",
-       "تِينٌ",
-       "حَلِيبٌ"
-      ],
-      "a": "حَلِيبٌ",
-      "why": "هٰذَا حَلِيبٌ — Bu sut.",
-      "sayA": "حَلِيبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "جَبَلٌ — o‘qilishi?",
-      "opts": [
-       "tuffāḥun",
-       "shajarun",
-       "ṣayfun",
-       "jabalun"
-      ],
-      "a": "jabalun",
-      "why": "جَبَلٌ = jabalun.",
-      "sayA": "جَبَلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«arqon» arabchada qaysi?",
-      "opts": [
-       "بَيْتٌ",
-       "سَيْفٌ",
-       "حَبْلٌ",
-       "خَاتَمٌ"
-      ],
-      "a": "حَبْلٌ",
-      "why": "هٰذَا حَبْلٌ — Bu arqon.",
-      "sayA": "حَبْلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "خَاتَمٌ — o‘qilishi?",
-      "opts": [
-       "tīnun",
-       "baytun",
-       "jamalun",
-       "xātamun"
-      ],
-      "a": "xātamun",
-      "why": "خَاتَمٌ = xātamun.",
-      "sayA": "خَاتَمٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "حَبْلٌ — ma’nosi?",
-      "opts": [
-       "arqon",
-       "tuya",
-       "qiz bola",
-       "tog‘"
-      ],
-      "a": "arqon",
-      "why": "حَبْلٌ (ḥablun) — arqon.",
-      "say": "حَبْلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«uzuk» arabchada qaysi?",
-      "opts": [
-       "دَارٌ",
-       "تُفَّاحٌ",
-       "خَاتَمٌ",
-       "وَرْدٌ"
-      ],
-      "a": "خَاتَمٌ",
-      "why": "هٰذَا خَاتَمٌ — Bu uzuk.",
-      "sayA": "خَاتَمٌ"
-     },
-     {
-      "t": "mcq",
       "q": "جَمَلٌ — o‘qilishi?",
       "opts": [
+       "rajulun",
        "ṣayfun",
        "jamalun",
-       "shamsun",
        "ḥablun"
       ],
       "a": "jamalun",
@@ -1181,16 +1092,159 @@
      },
      {
       "t": "mcq",
+      "q": "خُبْزٌ — o‘qilishi?",
+      "opts": [
+       "xubzun",
+       "jabalun",
+       "ṣayfun",
+       "sayfun"
+      ],
+      "a": "xubzun",
+      "why": "خُبْزٌ = xubzun.",
+      "sayA": "خُبْزٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "خَاتَمٌ — ma’nosi?",
+      "opts": [
+       "non",
+       "uzuk",
+       "uy",
+       "anjir"
+      ],
+      "a": "uzuk",
+      "why": "خَاتَمٌ (xātamun) — uzuk.",
+      "say": "خَاتَمٌ"
+     },
+     {
+      "t": "mcq",
       "q": "«tog‘» arabchada qaysi?",
       "opts": [
-       "جَبَلٌ",
-       "بَيْتٌ",
-       "دَرْسٌ",
-       "سَمَكٌ"
+       "وَرْدٌ",
+       "تُفَّاحٌ",
+       "دَارٌ",
+       "جَبَلٌ"
       ],
       "a": "جَبَلٌ",
       "why": "هٰذَا جَبَلٌ — Bu tog‘.",
       "sayA": "جَبَلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«uzuk» arabchada qaysi?",
+      "opts": [
+       "تُفَّاحٌ",
+       "شَجَرٌ",
+       "صَيْفٌ",
+       "خَاتَمٌ"
+      ],
+      "a": "خَاتَمٌ",
+      "why": "هٰذَا خَاتَمٌ — Bu uzuk.",
+      "sayA": "خَاتَمٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«tuya» arabchada qaysi?",
+      "opts": [
+       "ذَهَبٌ",
+       "خَاتَمٌ",
+       "جَمَلٌ",
+       "شَمْسٌ"
+      ],
+      "a": "جَمَلٌ",
+      "why": "هٰذَا جَمَلٌ — Bu tuya.",
+      "sayA": "جَمَلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "جَمَلٌ — ma’nosi?",
+      "opts": [
+       "non",
+       "yog‘",
+       "uzuk",
+       "tuya"
+      ],
+      "a": "tuya",
+      "why": "جَمَلٌ (jamalun) — tuya.",
+      "say": "جَمَلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "خُبْزٌ — ma’nosi?",
+      "opts": [
+       "non",
+       "tuya",
+       "qiz bola",
+       "arqon"
+      ],
+      "a": "non",
+      "why": "خُبْزٌ (xubzun) — non.",
+      "say": "خُبْزٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "حَبْلٌ — ma’nosi?",
+      "opts": [
+       "oltin",
+       "daraxtlar",
+       "arqon",
+       "kiyim, ko‘ylak"
+      ],
+      "a": "arqon",
+      "why": "حَبْلٌ (ḥablun) — arqon.",
+      "say": "حَبْلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "خَاتَمٌ — o‘qilishi?",
+      "opts": [
+       "baytun",
+       "xātamun",
+       "jamalun",
+       "shamsun"
+      ],
+      "a": "xātamun",
+      "why": "خَاتَمٌ = xātamun.",
+      "sayA": "خَاتَمٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "جَبَلٌ — ma’nosi?",
+      "opts": [
+       "tog‘",
+       "dars",
+       "eshik",
+       "baliq"
+      ],
+      "a": "tog‘",
+      "why": "جَبَلٌ (jabalun) — tog‘.",
+      "say": "جَبَلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«arqon» arabchada qaysi?",
+      "opts": [
+       "ثَوْبٌ",
+       "حَبْلٌ",
+       "تِينٌ",
+       "ذَهَبٌ"
+      ],
+      "a": "حَبْلٌ",
+      "why": "هٰذَا حَبْلٌ — Bu arqon.",
+      "sayA": "حَبْلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«sut» arabchada qaysi?",
+      "opts": [
+       "سَمَكٌ",
+       "حَلِيبٌ",
+       "بَيْتٌ",
+       "دَرْسٌ"
+      ],
+      "a": "حَلِيبٌ",
+      "why": "هٰذَا حَلِيبٌ — Bu sut.",
+      "sayA": "حَلِيبٌ"
      }
     ]
    },
@@ -1206,9 +1260,9 @@
       "t": "mcq",
       "q": "خُ — qanday o‘qiladi?",
       "opts": [
-       "xa",
-       "xu",
        "ju",
+       "xu",
+       "xa",
        "ḥu"
       ],
       "a": "xu",
@@ -1232,8 +1286,8 @@
       "t": "mcq",
       "q": "خُبْزٌ — ma’nosi?",
       "opts": [
-       "tog‘",
        "non",
+       "tog‘",
        "uzuk",
        "sut"
       ],
@@ -1259,10 +1313,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "anjir",
-       "tuya",
        "non",
-       "sut"
+       "eshik",
+       "anjir",
+       "tog‘"
       ],
       "a": "non",
       "why": "خُبْزٌ (xubzun) — non.",
@@ -1272,10 +1326,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "sut",
        "arqon",
-       "non",
-       "olma"
+       "kiyim, ko‘ylak",
+       "qiz bola",
+       "sut"
       ],
       "a": "sut",
       "why": "حَلِيبٌ (ḥalībun) — sut.",
@@ -1285,10 +1339,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "tuya",
-       "eshik",
+       "sut",
        "anjir",
-       "tog‘"
+       "arqon",
+       "tuya"
       ],
       "a": "tuya",
       "why": "جَمَلٌ (jamalun) — tuya.",
@@ -1299,9 +1353,9 @@
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
        "tog‘",
-       "kiyim, ko‘ylak",
-       "qiz bola",
-       "uzuk"
+       "uzuk",
+       "olma",
+       "eshik"
       ],
       "a": "uzuk",
       "why": "خَاتَمٌ (xātamun) — uzuk.",
@@ -1311,10 +1365,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "tuya",
        "anjir",
-       "arqon",
-       "tog‘"
+       "tog‘",
+       "sut",
+       "arqon"
       ],
       "a": "tog‘",
       "why": "جَبَلٌ (jabalun) — tog‘.",
@@ -1643,6 +1697,32 @@
       "a": "ز",
       "why": "ز — zāy.",
       "sayA": "زَايْ"
+     },
+     {
+      "t": "mcq",
+      "q": "ذِ — qanday o‘qiladi?",
+      "opts": [
+       "zi",
+       "dha",
+       "dhi",
+       "di"
+      ],
+      "a": "dhi",
+      "why": "Nuqtali dāl — dh, kasra — i.",
+      "sayA": "ذِ"
+     },
+     {
+      "t": "mcq",
+      "q": "د ustiga nuqta qo‘yilsa qaysi harf bo‘ladi?",
+      "opts": [
+       "ذ",
+       "ز",
+       "ر",
+       "خ"
+      ],
+      "a": "ذ",
+      "why": "ذ — dhāl.",
+      "sayA": "ذَالْ"
      }
     ]
    },
@@ -1698,25 +1778,12 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "«erkak kishi» arabchada qaysi?",
-      "opts": [
-       "بَابٌ",
-       "بَيْتٌ",
-       "رَجُلٌ",
-       "خَاتَمٌ"
-      ],
-      "a": "رَجُلٌ",
-      "why": "هٰذَا رَجُلٌ — Bu erkak kishi.",
-      "sayA": "رَجُلٌ"
-     },
-     {
-      "t": "mcq",
       "q": "«oltin» arabchada qaysi?",
       "opts": [
-       "سَمَكٌ",
-       "حَبْلٌ",
-       "بَيْتٌ",
-       "ذَهَبٌ"
+       "دَارٌ",
+       "ذَهَبٌ",
+       "بِنْتٌ",
+       "وَرْدٌ"
       ],
       "a": "ذَهَبٌ",
       "why": "هٰذَا ذَهَبٌ — Bu oltin.",
@@ -1724,38 +1791,12 @@
      },
      {
       "t": "mcq",
-      "q": "«dars» arabchada qaysi?",
-      "opts": [
-       "دَرْسٌ",
-       "تِينٌ",
-       "شَمْسٌ",
-       "حَبْلٌ"
-      ],
-      "a": "دَرْسٌ",
-      "why": "هٰذَا دَرْسٌ — Bu dars.",
-      "sayA": "دَرْسٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "وَرْدٌ — ma’nosi?",
-      "opts": [
-       "dars",
-       "gul (atirgul)",
-       "mehmon",
-       "uzuk"
-      ],
-      "a": "gul (atirgul)",
-      "why": "وَرْدٌ (wardun) — gul (atirgul).",
-      "say": "وَرْدٌ"
-     },
-     {
-      "t": "mcq",
       "q": "«yog‘» arabchada qaysi?",
       "opts": [
-       "بَيْتٌ",
-       "زَيْتٌ",
        "تُفَّاحٌ",
-       "رَجُلٌ"
+       "زَيْتٌ",
+       "رَجُلٌ",
+       "وَرْدٌ"
       ],
       "a": "زَيْتٌ",
       "why": "هٰذَا زَيْتٌ — Bu yog‘.",
@@ -1763,38 +1804,12 @@
      },
      {
       "t": "mcq",
-      "q": "دَارٌ — ma’nosi?",
-      "opts": [
-       "sut",
-       "qiz bola",
-       "hovli",
-       "yoz"
-      ],
-      "a": "hovli",
-      "why": "دَارٌ (dārun) — hovli.",
-      "say": "دَارٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "ذَهَبٌ — o‘qilishi?",
-      "opts": [
-       "dārun",
-       "tīnun",
-       "ḍayfun",
-       "dhahabun"
-      ],
-      "a": "dhahabun",
-      "why": "ذَهَبٌ = dhahabun.",
-      "sayA": "ذَهَبٌ"
-     },
-     {
-      "t": "mcq",
       "q": "ذَهَبٌ — ma’nosi?",
       "opts": [
-       "yog‘",
-       "baliq",
-       "qilich",
-       "oltin"
+       "uzuk",
+       "yoz",
+       "oltin",
+       "quyosh"
       ],
       "a": "oltin",
       "why": "ذَهَبٌ (dhahabun) — oltin.",
@@ -1802,11 +1817,24 @@
      },
      {
       "t": "mcq",
+      "q": "دَارٌ — o‘qilishi?",
+      "opts": [
+       "thawbun",
+       "ḥablun",
+       "shajarun",
+       "dārun"
+      ],
+      "a": "dārun",
+      "why": "دَارٌ = dārun.",
+      "sayA": "دَارٌ"
+     },
+     {
+      "t": "mcq",
       "q": "دَرْسٌ — ma’nosi?",
       "opts": [
-       "qilich",
-       "gul (atirgul)",
-       "hovli",
+       "eshik",
+       "tuya",
+       "erkak kishi",
        "dars"
       ],
       "a": "dars",
@@ -1815,11 +1843,24 @@
      },
      {
       "t": "mcq",
+      "q": "«dars» arabchada qaysi?",
+      "opts": [
+       "تُفَّاحٌ",
+       "بَيْتٌ",
+       "زَيْتٌ",
+       "دَرْسٌ"
+      ],
+      "a": "دَرْسٌ",
+      "why": "هٰذَا دَرْسٌ — Bu dars.",
+      "sayA": "دَرْسٌ"
+     },
+     {
+      "t": "mcq",
       "q": "رَجُلٌ — o‘qilishi?",
       "opts": [
+       "dārun",
        "jabalun",
-       "shajarun",
-       "ḥablun",
+       "tīnun",
        "rajulun"
       ],
       "a": "rajulun",
@@ -1828,25 +1869,25 @@
      },
      {
       "t": "mcq",
-      "q": "دَارٌ — o‘qilishi?",
+      "q": "وَرْدٌ — o‘qilishi?",
       "opts": [
-       "xubzun",
-       "jabalun",
        "dārun",
-       "baytun"
+       "jamalun",
+       "wardun",
+       "sayfun"
       ],
-      "a": "dārun",
-      "why": "دَارٌ = dārun.",
-      "sayA": "دَارٌ"
+      "a": "wardun",
+      "why": "وَرْدٌ = wardun.",
+      "sayA": "وَرْدٌ"
      },
      {
       "t": "mcq",
       "q": "«gul (atirgul)» arabchada qaysi?",
       "opts": [
        "وَرْدٌ",
-       "دَارٌ",
-       "بِنْتٌ",
-       "زَيْتٌ"
+       "جَبَلٌ",
+       "خُبْزٌ",
+       "حَبْلٌ"
       ],
       "a": "وَرْدٌ",
       "why": "هٰذَا وَرْدٌ — Bu gul.",
@@ -1854,25 +1895,77 @@
      },
      {
       "t": "mcq",
-      "q": "رَجُلٌ — ma’nosi?",
+      "q": "دَرْسٌ — o‘qilishi?",
       "opts": [
-       "erkak kishi",
-       "eshik",
-       "daraxtlar",
-       "tuya"
+       "darsun",
+       "bintun",
+       "wardun",
+       "zaytun"
       ],
-      "a": "erkak kishi",
-      "why": "رَجُلٌ (rajulun) — erkak kishi.",
-      "say": "رَجُلٌ"
+      "a": "darsun",
+      "why": "دَرْسٌ = darsun.",
+      "sayA": "دَرْسٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "زَيْتٌ — ma’nosi?",
+      "opts": [
+       "anjir",
+       "quyosh",
+       "yog‘",
+       "tog‘"
+      ],
+      "a": "yog‘",
+      "why": "زَيْتٌ (zaytun) — yog‘.",
+      "say": "زَيْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "وَرْدٌ — ma’nosi?",
+      "opts": [
+       "arqon",
+       "baliq",
+       "uy",
+       "gul (atirgul)"
+      ],
+      "a": "gul (atirgul)",
+      "why": "وَرْدٌ (wardun) — gul (atirgul).",
+      "say": "وَرْدٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«erkak kishi» arabchada qaysi?",
+      "opts": [
+       "رَجُلٌ",
+       "شَمْسٌ",
+       "تِينٌ",
+       "جَبَلٌ"
+      ],
+      "a": "رَجُلٌ",
+      "why": "هٰذَا رَجُلٌ — Bu erkak kishi.",
+      "sayA": "رَجُلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "دَارٌ — ma’nosi?",
+      "opts": [
+       "qilich",
+       "baliq",
+       "daraxtlar",
+       "hovli"
+      ],
+      "a": "hovli",
+      "why": "دَارٌ (dārun) — hovli.",
+      "say": "دَارٌ"
      },
      {
       "t": "mcq",
       "q": "«hovli» arabchada qaysi?",
       "opts": [
-       "بِنْتٌ",
-       "جَبَلٌ",
+       "بَابٌ",
+       "بَيْتٌ",
        "دَارٌ",
-       "ذَهَبٌ"
+       "خَاتَمٌ"
       ],
       "a": "دَارٌ",
       "why": "هٰذِهِ دَارٌ — Bu hovli.",
@@ -1880,29 +1973,16 @@
      },
      {
       "t": "mcq",
-      "q": "زَيْتٌ — o‘qilishi?",
+      "q": "رَجُلٌ — ma’nosi?",
       "opts": [
-       "tuffāḥun",
-       "rajulun",
-       "ḥablun",
-       "zaytun"
+       "mehmon",
+       "qiz bola",
+       "dars",
+       "erkak kishi"
       ],
-      "a": "zaytun",
-      "why": "زَيْتٌ = zaytun.",
-      "sayA": "زَيْتٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "زَيْتٌ — ma’nosi?",
-      "opts": [
-       "yog‘",
-       "oltin",
-       "quyosh",
-       "yoz"
-      ],
-      "a": "yog‘",
-      "why": "زَيْتٌ (zaytun) — yog‘.",
-      "say": "زَيْتٌ"
+      "a": "erkak kishi",
+      "why": "رَجُلٌ (rajulun) — erkak kishi.",
+      "say": "رَجُلٌ"
      }
     ]
    },
@@ -1918,10 +1998,10 @@
       "t": "mcq",
       "q": "ذُ — qanday o‘qiladi?",
       "opts": [
-       "zu",
-       "du",
        "ru",
-       "dhu"
+       "zu",
+       "dhu",
+       "du"
       ],
       "a": "dhu",
       "why": "Nuqtali dāl — dh.",
@@ -1931,10 +2011,10 @@
       "t": "mcq",
       "q": "رَجُلٌ — qanday o‘qiladi?",
       "opts": [
+       "zajulun",
        "dajulun",
-       "rijalun",
        "rajulun",
-       "zajulun"
+       "rijalun"
       ],
       "a": "rajulun",
       "why": "ra-ju-lun.",
@@ -1944,10 +2024,10 @@
       "t": "mcq",
       "q": "دَرْسٌ — ma’nosi?",
       "opts": [
-       "hovli",
+       "dars",
        "gul",
-       "oltin",
-       "dars"
+       "hovli",
+       "oltin"
       ],
       "a": "dars",
       "why": "darsun.",
@@ -1971,10 +2051,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "dars",
-       "anjir",
-       "kiyim, ko‘ylak",
-       "olma"
+       "qiz bola",
+       "tog‘",
+       "arqon",
+       "dars"
       ],
       "a": "dars",
       "why": "دَرْسٌ (darsun) — dars.",
@@ -1985,9 +2065,9 @@
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
        "erkak kishi",
-       "eshik",
-       "kiyim, ko‘ylak",
-       "dars"
+       "gul (atirgul)",
+       "non",
+       "tog‘"
       ],
       "a": "erkak kishi",
       "why": "رَجُلٌ (rajulun) — erkak kishi.",
@@ -1997,10 +2077,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "tuya",
-       "hovli",
-       "uzuk",
-       "oltin"
+       "oltin",
+       "yog‘",
+       "tog‘",
+       "hovli"
       ],
       "a": "oltin",
       "why": "ذَهَبٌ (dhahabun) — oltin.",
@@ -2010,10 +2090,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "oltin",
-       "arqon",
-       "yog‘",
-       "qiz bola"
+       "uzuk",
+       "tog‘",
+       "dars",
+       "yog‘"
       ],
       "a": "yog‘",
       "why": "زَيْتٌ (zaytun) — yog‘.",
@@ -2024,9 +2104,9 @@
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
        "hovli",
-       "tog‘",
-       "gul (atirgul)",
-       "arqon"
+       "dars",
+       "olma",
+       "qiz bola"
       ],
       "a": "hovli",
       "why": "دَارٌ (dārun) — hovli.",
@@ -2355,6 +2435,32 @@
       "a": "yoz",
       "why": "ص bilan — yoz fasli.",
       "say": "صَيْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "Ustida uchta nuqta bor harf qaysi?",
+      "opts": [
+       "س",
+       "ض",
+       "ص",
+       "ش"
+      ],
+      "a": "ش",
+      "why": "ش — shīn.",
+      "sayA": "شِينْ"
+     },
+     {
+      "t": "mcq",
+      "q": "ضَ — qanday o‘qiladi?",
+      "opts": [
+       "ḍa",
+       "ṣa",
+       "da",
+       "ḍu"
+      ],
+      "a": "ḍa",
+      "why": "ض — qalin d, fatha — a.",
+      "sayA": "ضَ"
      }
     ]
    },
@@ -2410,90 +2516,12 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "سَيْفٌ — o‘qilishi?",
-      "opts": [
-       "shajarun",
-       "zaytun",
-       "sayfun",
-       "bintun"
-      ],
-      "a": "sayfun",
-      "why": "سَيْفٌ = sayfun.",
-      "sayA": "سَيْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«yoz» arabchada qaysi?",
-      "opts": [
-       "شَمْسٌ",
-       "بَيْتٌ",
-       "صَيْفٌ",
-       "بَابٌ"
-      ],
-      "a": "صَيْفٌ",
-      "why": "هٰذَا صَيْفٌ — Bu yoz.",
-      "sayA": "صَيْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«mehmon» arabchada qaysi?",
-      "opts": [
-       "صَيْفٌ",
-       "حَلِيبٌ",
-       "ضَيْفٌ",
-       "دَرْسٌ"
-      ],
-      "a": "ضَيْفٌ",
-      "why": "هٰذَا ضَيْفٌ — Bu mehmon.",
-      "sayA": "ضَيْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "سَمَكٌ — ma’nosi?",
-      "opts": [
-       "anjir",
-       "baliq",
-       "olma",
-       "qilich"
-      ],
-      "a": "baliq",
-      "why": "سَمَكٌ (samakun) — baliq.",
-      "say": "سَمَكٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "شَمْسٌ — ma’nosi?",
-      "opts": [
-       "yog‘",
-       "hovli",
-       "quyosh",
-       "erkak kishi"
-      ],
-      "a": "quyosh",
-      "why": "شَمْسٌ (shamsun) — quyosh.",
-      "say": "شَمْسٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "ضَيْفٌ — o‘qilishi?",
-      "opts": [
-       "ḍayfun",
-       "jamalun",
-       "bābun",
-       "baytun"
-      ],
-      "a": "ḍayfun",
-      "why": "ضَيْفٌ = ḍayfun.",
-      "sayA": "ضَيْفٌ"
-     },
-     {
-      "t": "mcq",
       "q": "شَجَرٌ — o‘qilishi?",
       "opts": [
-       "dārun",
-       "xātamun",
-       "shamsun",
-       "shajarun"
+       "ḥablun",
+       "shajarun",
+       "xubzun",
+       "ḥalībun"
       ],
       "a": "shajarun",
       "why": "شَجَرٌ = shajarun.",
@@ -2503,10 +2531,10 @@
       "t": "mcq",
       "q": "شَجَرٌ — ma’nosi?",
       "opts": [
-       "arqon",
+       "mehmon",
+       "olma",
        "daraxtlar",
-       "oltin",
-       "qilich"
+       "arqon"
       ],
       "a": "daraxtlar",
       "why": "شَجَرٌ (shajarun) — daraxtlar.",
@@ -2516,10 +2544,10 @@
       "t": "mcq",
       "q": "«daraxtlar» arabchada qaysi?",
       "opts": [
-       "رَجُلٌ",
        "شَجَرٌ",
-       "زَيْتٌ",
-       "ضَيْفٌ"
+       "ضَيْفٌ",
+       "حَلِيبٌ",
+       "دَرْسٌ"
       ],
       "a": "شَجَرٌ",
       "why": "هٰذَا شَجَرٌ — Bu daraxtlar.",
@@ -2527,76 +2555,11 @@
      },
      {
       "t": "mcq",
-      "q": "سَيْفٌ — ma’nosi?",
-      "opts": [
-       "tuya",
-       "non",
-       "qilich",
-       "baliq"
-      ],
-      "a": "qilich",
-      "why": "سَيْفٌ (sayfun) — qilich.",
-      "say": "سَيْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "صَيْفٌ — ma’nosi?",
-      "opts": [
-       "uzuk",
-       "yoz",
-       "kiyim, ko‘ylak",
-       "eshik"
-      ],
-      "a": "yoz",
-      "why": "صَيْفٌ (ṣayfun) — yoz.",
-      "say": "صَيْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "سَمَكٌ — o‘qilishi?",
-      "opts": [
-       "tuffāḥun",
-       "samakun",
-       "jabalun",
-       "wardun"
-      ],
-      "a": "samakun",
-      "why": "سَمَكٌ = samakun.",
-      "sayA": "سَمَكٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«qilich» arabchada qaysi?",
-      "opts": [
-       "دَرْسٌ",
-       "خَاتَمٌ",
-       "صَيْفٌ",
-       "سَيْفٌ"
-      ],
-      "a": "سَيْفٌ",
-      "why": "هٰذَا سَيْفٌ — Bu qilich.",
-      "sayA": "سَيْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«baliq» arabchada qaysi?",
-      "opts": [
-       "زَيْتٌ",
-       "جَمَلٌ",
-       "بَابٌ",
-       "سَمَكٌ"
-      ],
-      "a": "سَمَكٌ",
-      "why": "هٰذَا سَمَكٌ — Bu baliq.",
-      "sayA": "سَمَكٌ"
-     },
-     {
-      "t": "mcq",
       "q": "ضَيْفٌ — ma’nosi?",
       "opts": [
-       "arqon",
-       "yoz",
-       "olma",
+       "tuya",
+       "yog‘",
+       "eshik",
        "mehmon"
       ],
       "a": "mehmon",
@@ -2605,12 +2568,155 @@
      },
      {
       "t": "mcq",
+      "q": "«yoz» arabchada qaysi?",
+      "opts": [
+       "ضَيْفٌ",
+       "صَيْفٌ",
+       "دَرْسٌ",
+       "خَاتَمٌ"
+      ],
+      "a": "صَيْفٌ",
+      "why": "هٰذَا صَيْفٌ — Bu yoz.",
+      "sayA": "صَيْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "ضَيْفٌ — o‘qilishi?",
+      "opts": [
+       "dārun",
+       "ḍayfun",
+       "xātamun",
+       "shamsun"
+      ],
+      "a": "ḍayfun",
+      "why": "ضَيْفٌ = ḍayfun.",
+      "sayA": "ضَيْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«baliq» arabchada qaysi?",
+      "opts": [
+       "ضَيْفٌ",
+       "رَجُلٌ",
+       "سَمَكٌ",
+       "زَيْتٌ"
+      ],
+      "a": "سَمَكٌ",
+      "why": "هٰذَا سَمَكٌ — Bu baliq.",
+      "sayA": "سَمَكٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "صَيْفٌ — o‘qilishi?",
+      "opts": [
+       "bintun",
+       "ṣayfun",
+       "zaytun",
+       "xubzun"
+      ],
+      "a": "ṣayfun",
+      "why": "صَيْفٌ = ṣayfun.",
+      "sayA": "صَيْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«qilich» arabchada qaysi?",
+      "opts": [
+       "جَمَلٌ",
+       "سَيْفٌ",
+       "بِنْتٌ",
+       "شَجَرٌ"
+      ],
+      "a": "سَيْفٌ",
+      "why": "هٰذَا سَيْفٌ — Bu qilich.",
+      "sayA": "سَيْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "شَمْسٌ — ma’nosi?",
+      "opts": [
+       "eshik",
+       "uzuk",
+       "kiyim, ko‘ylak",
+       "quyosh"
+      ],
+      "a": "quyosh",
+      "why": "شَمْسٌ (shamsun) — quyosh.",
+      "say": "شَمْسٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "صَيْفٌ — ma’nosi?",
+      "opts": [
+       "baliq",
+       "non",
+       "tuya",
+       "yoz"
+      ],
+      "a": "yoz",
+      "why": "صَيْفٌ (ṣayfun) — yoz.",
+      "say": "صَيْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "سَيْفٌ — ma’nosi?",
+      "opts": [
+       "yoz",
+       "arqon",
+       "mehmon",
+       "qilich"
+      ],
+      "a": "qilich",
+      "why": "سَيْفٌ (sayfun) — qilich.",
+      "say": "سَيْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "سَمَكٌ — o‘qilishi?",
+      "opts": [
+       "ḥalībun",
+       "dārun",
+       "xubzun",
+       "samakun"
+      ],
+      "a": "samakun",
+      "why": "سَمَكٌ = samakun.",
+      "sayA": "سَمَكٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "سَمَكٌ — ma’nosi?",
+      "opts": [
+       "baliq",
+       "arqon",
+       "qilich",
+       "oltin"
+      ],
+      "a": "baliq",
+      "why": "سَمَكٌ (samakun) — baliq.",
+      "say": "سَمَكٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«mehmon» arabchada qaysi?",
+      "opts": [
+       "ضَيْفٌ",
+       "بَابٌ",
+       "بَيْتٌ",
+       "سَمَكٌ"
+      ],
+      "a": "ضَيْفٌ",
+      "why": "هٰذَا ضَيْفٌ — Bu mehmon.",
+      "sayA": "ضَيْفٌ"
+     },
+     {
+      "t": "mcq",
       "q": "«quyosh» arabchada qaysi?",
       "opts": [
-       "سَيْفٌ",
-       "ضَيْفٌ",
-       "حَبْلٌ",
-       "شَمْسٌ"
+       "شَجَرٌ",
+       "شَمْسٌ",
+       "بَيْتٌ",
+       "بَابٌ"
       ],
       "a": "شَمْسٌ",
       "why": "هٰذِهِ شَمْسٌ — Bu quyosh.",
@@ -2630,10 +2736,10 @@
       "t": "mcq",
       "q": "ضُ — qanday o‘qiladi?",
       "opts": [
-       "ḍu",
+       "du",
        "ṣu",
-       "shu",
-       "du"
+       "ḍu",
+       "shu"
       ],
       "a": "ḍu",
       "why": "ḍād — qalin d.",
@@ -2643,10 +2749,10 @@
       "t": "mcq",
       "q": "شَمْسٌ — qanday o‘qiladi?",
       "opts": [
-       "shamsun",
        "shamsin",
-       "shajarun",
-       "samsun"
+       "samsun",
+       "shamsun",
+       "shajarun"
       ],
       "a": "shamsun",
       "why": "sh-m-s.",
@@ -2656,10 +2762,10 @@
       "t": "mcq",
       "q": "ضَيْفٌ — ma’nosi?",
       "opts": [
+       "quyosh",
        "yoz",
-       "mehmon",
        "qilich",
-       "quyosh"
+       "mehmon"
       ],
       "a": "mehmon",
       "why": "ḍayfun.",
@@ -2683,10 +2789,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "uzuk",
+       "sut",
+       "mehmon",
        "baliq",
-       "tog‘",
-       "qiz bola"
+       "tuya"
       ],
       "a": "baliq",
       "why": "سَمَكٌ (samakun) — baliq.",
@@ -2696,10 +2802,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "daraxtlar",
+       "sut",
+       "baliq",
        "tuya",
-       "non",
-       "arqon"
+       "daraxtlar"
       ],
       "a": "daraxtlar",
       "why": "شَجَرٌ (shajarun) — daraxtlar.",
@@ -2709,10 +2815,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "erkak kishi",
-       "uy",
-       "mehmon",
-       "daraxtlar"
+       "tog‘",
+       "hovli",
+       "baliq",
+       "mehmon"
       ],
       "a": "mehmon",
       "why": "ضَيْفٌ (ḍayfun) — mehmon.",
@@ -2722,10 +2828,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "mehmon",
-       "tuya",
        "yoz",
-       "sut"
+       "qiz bola",
+       "gul (atirgul)",
+       "dars"
       ],
       "a": "yoz",
       "why": "صَيْفٌ (ṣayfun) — yoz.",
@@ -2735,10 +2841,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "baliq",
+       "dars",
+       "tog‘",
        "quyosh",
-       "tuya",
-       "sut"
+       "eshik"
       ],
       "a": "quyosh",
       "why": "شَمْسٌ (shamsun) — quyosh.",
@@ -3066,6 +3172,32 @@
       ],
       "a": "qalin t",
       "why": "ṭāʼ."
+     },
+     {
+      "t": "mcq",
+      "q": "عِ — qanday o‘qiladi?",
+      "opts": [
+       "ʻa",
+       "gʻi",
+       "ʻi",
+       "ṭi"
+      ],
+      "a": "ʻi",
+      "why": "ʻayn, kasra — i.",
+      "sayA": "عِ"
+     },
+     {
+      "t": "mcq",
+      "q": "ط ustiga nuqta qo‘yilsa qaysi harf bo‘ladi?",
+      "opts": [
+       "ذ",
+       "ض",
+       "غ",
+       "ظ"
+      ],
+      "a": "ظ",
+      "why": "ظ — ẓāʼ.",
+      "sayA": "ظَاءْ"
      }
     ]
    },
@@ -3121,11 +3253,128 @@
     "qs": [
      {
       "t": "mcq",
+      "q": "«qarg‘a» arabchada qaysi?",
+      "opts": [
+       "غُرَابٌ",
+       "ظَرْفٌ",
+       "طَبِيبٌ",
+       "جَبَلٌ"
+      ],
+      "a": "غُرَابٌ",
+      "why": "هٰذَا غُرَابٌ — Bu qarg‘a.",
+      "sayA": "غُرَابٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "غُرَابٌ — o‘qilishi?",
+      "opts": [
+       "ṭabībun",
+       "zaytun",
+       "sayfun",
+       "gʻurābun"
+      ],
+      "a": "gʻurābun",
+      "why": "غُرَابٌ = gʻurābun.",
+      "sayA": "غُرَابٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "طَبِيبٌ — o‘qilishi?",
+      "opts": [
+       "ṭabībun",
+       "shajarun",
+       "tīnun",
+       "ḥablun"
+      ],
+      "a": "ṭabībun",
+      "why": "طَبِيبٌ = ṭabībun.",
+      "sayA": "طَبِيبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«shifokor» arabchada qaysi?",
+      "opts": [
+       "شَجَرٌ",
+       "جَمَلٌ",
+       "عِنَبٌ",
+       "طَبِيبٌ"
+      ],
+      "a": "طَبِيبٌ",
+      "why": "هٰذَا طَبِيبٌ — Bu shifokor.",
+      "sayA": "طَبِيبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "غُرَابٌ — ma’nosi?",
+      "opts": [
+       "oltin",
+       "qarg‘a",
+       "hovli",
+       "uy"
+      ],
+      "a": "qarg‘a",
+      "why": "غُرَابٌ (gʻurābun) — qarg‘a.",
+      "say": "غُرَابٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«uzum» arabchada qaysi?",
+      "opts": [
+       "صَيْفٌ",
+       "حَبْلٌ",
+       "عِنَبٌ",
+       "ذَهَبٌ"
+      ],
+      "a": "عِنَبٌ",
+      "why": "هٰذَا عِنَبٌ — Bu uzum.",
+      "sayA": "عِنَبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«asal» arabchada qaysi?",
+      "opts": [
+       "عَسَلٌ",
+       "غُرَابٌ",
+       "بِنْتٌ",
+       "ضَيْفٌ"
+      ],
+      "a": "عَسَلٌ",
+      "why": "هٰذَا عَسَلٌ — Bu asal.",
+      "sayA": "عَسَلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "ظَرْفٌ — ma’nosi?",
+      "opts": [
+       "konvert",
+       "asal",
+       "olma",
+       "uy"
+      ],
+      "a": "konvert",
+      "why": "ظَرْفٌ (ẓarfun) — konvert.",
+      "say": "ظَرْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "عَسَلٌ — o‘qilishi?",
+      "opts": [
+       "ẓarfun",
+       "shamsun",
+       "gʻurābun",
+       "ʻasalun"
+      ],
+      "a": "ʻasalun",
+      "why": "عَسَلٌ = ʻasalun.",
+      "sayA": "عَسَلٌ"
+     },
+     {
+      "t": "mcq",
       "q": "عِنَبٌ — ma’nosi?",
       "opts": [
-       "baliq",
-       "asal",
-       "qarg‘a",
+       "yoz",
+       "daraxtlar",
+       "qilich",
        "uzum"
       ],
       "a": "uzum",
@@ -3134,51 +3383,12 @@
      },
      {
       "t": "mcq",
-      "q": "عَسَلٌ — ma’nosi?",
-      "opts": [
-       "asal",
-       "dars",
-       "non",
-       "olma"
-      ],
-      "a": "asal",
-      "why": "عَسَلٌ (ʻasalun) — asal.",
-      "say": "عَسَلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "عَسَلٌ — o‘qilishi?",
-      "opts": [
-       "ẓarfun",
-       "ʻasalun",
-       "ḍayfun",
-       "ṭabībun"
-      ],
-      "a": "ʻasalun",
-      "why": "عَسَلٌ = ʻasalun.",
-      "sayA": "عَسَلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«shifokor» arabchada qaysi?",
-      "opts": [
-       "طَبِيبٌ",
-       "عَسَلٌ",
-       "بَابٌ",
-       "بَيْتٌ"
-      ],
-      "a": "طَبِيبٌ",
-      "why": "هٰذَا طَبِيبٌ — Bu shifokor.",
-      "sayA": "طَبِيبٌ"
-     },
-     {
-      "t": "mcq",
       "q": "«bola (kichik)» arabchada qaysi?",
       "opts": [
-       "تُفَّاحٌ",
-       "سَيْفٌ",
-       "صَيْفٌ",
-       "طِفْلٌ"
+       "خَاتَمٌ",
+       "طِفْلٌ",
+       "رَجُلٌ",
+       "دَرْسٌ"
       ],
       "a": "طِفْلٌ",
       "why": "هٰذَا طِفْلٌ — Bu bola.",
@@ -3186,12 +3396,25 @@
      },
      {
       "t": "mcq",
+      "q": "عَسَلٌ — ma’nosi?",
+      "opts": [
+       "asal",
+       "yoz",
+       "kiyim, ko‘ylak",
+       "quyosh"
+      ],
+      "a": "asal",
+      "why": "عَسَلٌ (ʻasalun) — asal.",
+      "say": "عَسَلٌ"
+     },
+     {
+      "t": "mcq",
       "q": "طَبِيبٌ — ma’nosi?",
       "opts": [
+       "non",
        "shifokor",
-       "yoz",
-       "baliq",
-       "hovli"
+       "olma",
+       "baliq"
       ],
       "a": "shifokor",
       "why": "طَبِيبٌ (ṭabībun) — shifokor.",
@@ -3199,38 +3422,12 @@
      },
      {
       "t": "mcq",
-      "q": "ظَرْفٌ — o‘qilishi?",
-      "opts": [
-       "jabalun",
-       "zaytun",
-       "sayfun",
-       "ẓarfun"
-      ],
-      "a": "ẓarfun",
-      "why": "ظَرْفٌ = ẓarfun.",
-      "sayA": "ظَرْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "غُرَابٌ — ma’nosi?",
-      "opts": [
-       "baliq",
-       "qarg‘a",
-       "shifokor",
-       "arqon"
-      ],
-      "a": "qarg‘a",
-      "why": "غُرَابٌ (gʻurābun) — qarg‘a.",
-      "say": "غُرَابٌ"
-     },
-     {
-      "t": "mcq",
       "q": "طِفْلٌ — ma’nosi?",
       "opts": [
-       "daraxtlar",
-       "tuya",
+       "arqon",
        "bola (kichik)",
-       "uzuk"
+       "eshik",
+       "shifokor"
       ],
       "a": "bola (kichik)",
       "why": "طِفْلٌ (ṭiflun) — bola (kichik).",
@@ -3238,94 +3435,29 @@
      },
      {
       "t": "mcq",
-      "q": "«asal» arabchada qaysi?",
+      "q": "طِفْلٌ — o‘qilishi?",
       "opts": [
-       "عَسَلٌ",
-       "شَجَرٌ",
-       "بَيْتٌ",
-       "ظَرْفٌ"
-      ],
-      "a": "عَسَلٌ",
-      "why": "هٰذَا عَسَلٌ — Bu asal.",
-      "sayA": "عَسَلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "غُرَابٌ — o‘qilishi?",
-      "opts": [
-       "gʻurābun",
        "ṭiflun",
        "bintun",
-       "wardun"
+       "ṭabībun",
+       "thawbun"
       ],
-      "a": "gʻurābun",
-      "why": "غُرَابٌ = gʻurābun.",
-      "sayA": "غُرَابٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«uzum» arabchada qaysi?",
-      "opts": [
-       "ذَهَبٌ",
-       "دَارٌ",
-       "ثَوْبٌ",
-       "عِنَبٌ"
-      ],
-      "a": "عِنَبٌ",
-      "why": "هٰذَا عِنَبٌ — Bu uzum.",
-      "sayA": "عِنَبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«qarg‘a» arabchada qaysi?",
-      "opts": [
-       "رَجُلٌ",
-       "خَاتَمٌ",
-       "جَمَلٌ",
-       "غُرَابٌ"
-      ],
-      "a": "غُرَابٌ",
-      "why": "هٰذَا غُرَابٌ — Bu qarg‘a.",
-      "sayA": "غُرَابٌ"
+      "a": "ṭiflun",
+      "why": "طِفْلٌ = ṭiflun.",
+      "sayA": "طِفْلٌ"
      },
      {
       "t": "mcq",
       "q": "«konvert» arabchada qaysi?",
       "opts": [
-       "صَيْفٌ",
+       "سَمَكٌ",
+       "طَبِيبٌ",
        "ظَرْفٌ",
-       "شَجَرٌ",
-       "شَمْسٌ"
+       "عَسَلٌ"
       ],
       "a": "ظَرْفٌ",
       "why": "هٰذَا ظَرْفٌ — Bu konvert.",
       "sayA": "ظَرْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "عِنَبٌ — o‘qilishi?",
-      "opts": [
-       "ʻinabun",
-       "dhahabun",
-       "gʻurābun",
-       "bintun"
-      ],
-      "a": "ʻinabun",
-      "why": "عِنَبٌ = ʻinabun.",
-      "sayA": "عِنَبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "ظَرْفٌ — ma’nosi?",
-      "opts": [
-       "yoz",
-       "konvert",
-       "uy",
-       "quyosh"
-      ],
-      "a": "konvert",
-      "why": "ظَرْفٌ (ẓarfun) — konvert.",
-      "say": "ظَرْفٌ"
      }
     ]
    },
@@ -3341,10 +3473,10 @@
       "t": "mcq",
       "q": "عَسَلٌ — ma’nosi?",
       "opts": [
-       "bola",
        "asal",
-       "konvert",
-       "uzum"
+       "uzum",
+       "bola",
+       "konvert"
       ],
       "a": "asal",
       "why": "ʻasalun — o‘zbekcha «asal» shundan.",
@@ -3354,9 +3486,9 @@
       "t": "mcq",
       "q": "طِفْلٌ — qanday o‘qiladi?",
       "opts": [
+       "ẓarfun",
        "ṭiflun",
        "ṭuflun",
-       "ẓarfun",
        "taflun"
       ],
       "a": "ṭiflun",
@@ -3367,10 +3499,10 @@
       "t": "mcq",
       "q": "غُ — qanday o‘qiladi?",
       "opts": [
-       "ʻu",
        "gʻa",
-       "gʻu",
-       "qu"
+       "ʻu",
+       "qu",
+       "gʻu"
       ],
       "a": "gʻu",
       "why": "ghayn, zamma.",
@@ -3395,9 +3527,9 @@
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
        "asal",
-       "yoz",
-       "qarg‘a",
-       "dars"
+       "gul (atirgul)",
+       "dars",
+       "tuya"
       ],
       "a": "asal",
       "why": "عَسَلٌ (ʻasalun) — asal.",
@@ -3407,10 +3539,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "qilich",
        "shifokor",
-       "hovli",
-       "uzum"
+       "oltin",
+       "mehmon",
+       "hovli"
       ],
       "a": "shifokor",
       "why": "طَبِيبٌ (ṭabībun) — shifokor.",
@@ -3420,10 +3552,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "yoz",
-       "qarg‘a",
+       "gul (atirgul)",
+       "quyosh",
        "uzum",
-       "arqon"
+       "asal"
       ],
       "a": "uzum",
       "why": "عِنَبٌ (ʻinabun) — uzum.",
@@ -3433,10 +3565,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
+       "tuya",
+       "uzum",
        "qarg‘a",
-       "qilich",
-       "kiyim, ko‘ylak",
-       "shifokor"
+       "qiz bola"
       ],
       "a": "qarg‘a",
       "why": "غُرَابٌ (gʻurābun) — qarg‘a.",
@@ -3446,10 +3578,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
+       "sut",
+       "eshik",
        "bola (kichik)",
-       "mehmon",
-       "anjir",
-       "oltin"
+       "qilich"
       ],
       "a": "bola (kichik)",
       "why": "طِفْلٌ (ṭiflun) — bola (kichik).",
@@ -3791,6 +3923,19 @@
       "a": "yo‘q",
       "why": "lā — «yo‘q».",
       "say": "لَا"
+     },
+     {
+      "t": "mcq",
+      "q": "Ustida ikkita nuqta bor harf qaysi?",
+      "opts": [
+       "ف",
+       "ك",
+       "ق",
+       "ل"
+      ],
+      "a": "ق",
+      "why": "ق — qāf.",
+      "sayA": "قَافْ"
      }
     ]
    },
@@ -3846,181 +3991,12 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "قَلْبٌ — o‘qilishi?",
-      "opts": [
-       "dhahabun",
-       "bābun",
-       "qalbun",
-       "gʻurābun"
-      ],
-      "a": "qalbun",
-      "why": "قَلْبٌ = qalbun.",
-      "sayA": "قَلْبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«tun» arabchada qaysi?",
-      "opts": [
-       "خَاتَمٌ",
-       "لَيْلٌ",
-       "بَيْتٌ",
-       "طِفْلٌ"
-      ],
-      "a": "لَيْلٌ",
-      "why": "هٰذَا لَيْلٌ — Bu tun.",
-      "sayA": "لَيْلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«kitob» arabchada qaysi?",
-      "opts": [
-       "كِتَابٌ",
-       "فِيلٌ",
-       "بِنْتٌ",
-       "جَبَلٌ"
-      ],
-      "a": "كِتَابٌ",
-      "why": "هٰذَا كِتَابٌ — Bu kitob.",
-      "sayA": "كِتَابٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "كَلْبٌ — o‘qilishi?",
-      "opts": [
-       "xātamun",
-       "kalbun",
-       "samakun",
-       "bābun"
-      ],
-      "a": "kalbun",
-      "why": "كَلْبٌ = kalbun.",
-      "sayA": "كَلْبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "قَلَمٌ — ma’nosi?",
-      "opts": [
-       "qalam",
-       "yurak",
-       "tun",
-       "gul (atirgul)"
-      ],
-      "a": "qalam",
-      "why": "قَلَمٌ (qalamun) — qalam.",
-      "say": "قَلَمٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«fil» arabchada qaysi?",
-      "opts": [
-       "فِيلٌ",
-       "كَلْبٌ",
-       "طَبِيبٌ",
-       "تُفَّاحٌ"
-      ],
-      "a": "فِيلٌ",
-      "why": "هٰذَا فِيلٌ — Bu fil.",
-      "sayA": "فِيلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«yurak» arabchada qaysi?",
-      "opts": [
-       "ضَيْفٌ",
-       "لَيْلٌ",
-       "قَلْبٌ",
-       "زَيْتٌ"
-      ],
-      "a": "قَلْبٌ",
-      "why": "هٰذَا قَلْبٌ — Bu yurak.",
-      "sayA": "قَلْبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«it» arabchada qaysi?",
-      "opts": [
-       "سَيْفٌ",
-       "كَلْبٌ",
-       "بَيْتٌ",
-       "لَيْلٌ"
-      ],
-      "a": "كَلْبٌ",
-      "why": "هٰذَا كَلْبٌ — Bu it.",
-      "sayA": "كَلْبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "فِيلٌ — ma’nosi?",
-      "opts": [
-       "eshik",
-       "fil",
-       "qarg‘a",
-       "dars"
-      ],
-      "a": "fil",
-      "why": "فِيلٌ (fīlun) — fil.",
-      "say": "فِيلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "لَيْلٌ — ma’nosi?",
-      "opts": [
-       "gul (atirgul)",
-       "tun",
-       "kiyim, ko‘ylak",
-       "eshik"
-      ],
-      "a": "tun",
-      "why": "لَيْلٌ (laylun) — tun.",
-      "say": "لَيْلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«qalam» arabchada qaysi?",
-      "opts": [
-       "لَيْلٌ",
-       "قَلَمٌ",
-       "جَبَلٌ",
-       "خَاتَمٌ"
-      ],
-      "a": "قَلَمٌ",
-      "why": "هٰذَا قَلَمٌ — Bu qalam.",
-      "sayA": "قَلَمٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "كِتَابٌ — ma’nosi?",
-      "opts": [
-       "qiz bola",
-       "arqon",
-       "kitob",
-       "it"
-      ],
-      "a": "kitob",
-      "why": "كِتَابٌ (kitābun) — kitob.",
-      "say": "كِتَابٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "قَلَمٌ — o‘qilishi?",
-      "opts": [
-       "qalamun",
-       "tuffāḥun",
-       "fīlun",
-       "ʻasalun"
-      ],
-      "a": "qalamun",
-      "why": "قَلَمٌ = qalamun.",
-      "sayA": "قَلَمٌ"
-     },
-     {
-      "t": "mcq",
       "q": "كَلْبٌ — ma’nosi?",
       "opts": [
+       "gul (atirgul)",
        "it",
-       "uzuk",
-       "bola (kichik)",
-       "sut"
+       "kiyim, ko‘ylak",
+       "eshik"
       ],
       "a": "it",
       "why": "كَلْبٌ (kalbun) — it.",
@@ -4028,12 +4004,77 @@
      },
      {
       "t": "mcq",
+      "q": "«fil» arabchada qaysi?",
+      "opts": [
+       "فِيلٌ",
+       "خَاتَمٌ",
+       "لَيْلٌ",
+       "جَبَلٌ"
+      ],
+      "a": "فِيلٌ",
+      "why": "هٰذَا فِيلٌ — Bu fil.",
+      "sayA": "فِيلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "كِتَابٌ — o‘qilishi?",
+      "opts": [
+       "gʻurābun",
+       "kitābun",
+       "bābun",
+       "dhahabun"
+      ],
+      "a": "kitābun",
+      "why": "كِتَابٌ = kitābun.",
+      "sayA": "كِتَابٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«it» arabchada qaysi?",
+      "opts": [
+       "كَلْبٌ",
+       "طِفْلٌ",
+       "خَاتَمٌ",
+       "بَيْتٌ"
+      ],
+      "a": "كَلْبٌ",
+      "why": "هٰذَا كَلْبٌ — Bu it.",
+      "sayA": "كَلْبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "قَلْبٌ — o‘qilishi?",
+      "opts": [
+       "qalbun",
+       "samakun",
+       "xātamun",
+       "bābun"
+      ],
+      "a": "qalbun",
+      "why": "قَلْبٌ = qalbun.",
+      "sayA": "قَلْبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«yurak» arabchada qaysi?",
+      "opts": [
+       "جَبَلٌ",
+       "بِنْتٌ",
+       "قَلْبٌ",
+       "فِيلٌ"
+      ],
+      "a": "قَلْبٌ",
+      "why": "هٰذَا قَلْبٌ — Bu yurak.",
+      "sayA": "قَلْبٌ"
+     },
+     {
+      "t": "mcq",
       "q": "قَلْبٌ — ma’nosi?",
       "opts": [
+       "arqon",
        "yurak",
-       "quyosh",
-       "non",
-       "yog‘"
+       "qiz bola",
+       "it"
       ],
       "a": "yurak",
       "why": "قَلْبٌ (qalbun) — yurak.",
@@ -4041,16 +4082,120 @@
      },
      {
       "t": "mcq",
+      "q": "كِتَابٌ — ma’nosi?",
+      "opts": [
+       "uzuk",
+       "kitob",
+       "sut",
+       "bola (kichik)"
+      ],
+      "a": "kitob",
+      "why": "كِتَابٌ (kitābun) — kitob.",
+      "say": "كِتَابٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«kitob» arabchada qaysi?",
+      "opts": [
+       "بَيْتٌ",
+       "كِتَابٌ",
+       "سَيْفٌ",
+       "لَيْلٌ"
+      ],
+      "a": "كِتَابٌ",
+      "why": "هٰذَا كِتَابٌ — Bu kitob.",
+      "sayA": "كِتَابٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "قَلَمٌ — ma’nosi?",
+      "opts": [
+       "non",
+       "qalam",
+       "quyosh",
+       "yog‘"
+      ],
+      "a": "qalam",
+      "why": "قَلَمٌ (qalamun) — qalam.",
+      "say": "قَلَمٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "لَيْلٌ — o‘qilishi?",
+      "opts": [
+       "fīlun",
+       "tuffāḥun",
+       "laylun",
+       "ʻasalun"
+      ],
+      "a": "laylun",
+      "why": "لَيْلٌ = laylun.",
+      "sayA": "لَيْلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "فِيلٌ — ma’nosi?",
+      "opts": [
+       "fil",
+       "gul (atirgul)",
+       "tun",
+       "yurak"
+      ],
+      "a": "fil",
+      "why": "فِيلٌ (fīlun) — fil.",
+      "say": "فِيلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«tun» arabchada qaysi?",
+      "opts": [
+       "لَيْلٌ",
+       "شَجَرٌ",
+       "زَيْتٌ",
+       "بَيْتٌ"
+      ],
+      "a": "لَيْلٌ",
+      "why": "هٰذَا لَيْلٌ — Bu tun.",
+      "sayA": "لَيْلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "لَيْلٌ — ma’nosi?",
+      "opts": [
+       "tun",
+       "kitob",
+       "olma",
+       "shifokor"
+      ],
+      "a": "tun",
+      "why": "لَيْلٌ (laylun) — tun.",
+      "say": "لَيْلٌ"
+     },
+     {
+      "t": "mcq",
       "q": "فِيلٌ — o‘qilishi?",
       "opts": [
-       "ḍayfun",
-       "ẓarfun",
+       "ṭiflun",
+       "xubzun",
        "fīlun",
-       "dārun"
+       "zaytun"
       ],
       "a": "fīlun",
       "why": "فِيلٌ = fīlun.",
       "sayA": "فِيلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«qalam» arabchada qaysi?",
+      "opts": [
+       "زَيْتٌ",
+       "قَلَمٌ",
+       "لَيْلٌ",
+       "ضَيْفٌ"
+      ],
+      "a": "قَلَمٌ",
+      "why": "هٰذَا قَلَمٌ — Bu qalam.",
+      "sayA": "قَلَمٌ"
      }
     ]
    },
@@ -4066,10 +4211,10 @@
       "t": "mcq",
       "q": "كِتَابٌ — qanday o‘qiladi?",
       "opts": [
-       "katābun",
-       "kitābun",
+       "qitābun",
        "kutubun",
-       "qitābun"
+       "katābun",
+       "kitābun"
       ],
       "a": "kitābun",
       "why": "ki-tā-bun.",
@@ -4079,10 +4224,10 @@
       "t": "mcq",
       "q": "قَلَمٌ — ma’nosi?",
       "opts": [
-       "yurak",
        "kitob",
-       "fil",
-       "qalam"
+       "yurak",
+       "qalam",
+       "fil"
       ],
       "a": "qalam",
       "why": "qalamun.",
@@ -4093,9 +4238,9 @@
       "q": "قُ — qanday o‘qiladi?",
       "opts": [
        "ku",
-       "fu",
+       "qa",
        "qu",
-       "qa"
+       "fu"
       ],
       "a": "qu",
       "why": "qāf, zamma.",
@@ -4119,10 +4264,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "qiz bola",
+       "tog‘",
        "yurak",
-       "sut",
-       "yog‘"
+       "daraxtlar",
+       "tuya"
       ],
       "a": "yurak",
       "why": "قَلْبٌ (qalbun) — yurak.",
@@ -4132,10 +4277,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "daraxtlar",
+       "uy",
        "it",
        "tog‘",
-       "tuya"
+       "dars"
       ],
       "a": "it",
       "why": "كَلْبٌ (kalbun) — it.",
@@ -4145,10 +4290,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "uy",
+       "uzum",
+       "hovli",
        "kitob",
-       "tog‘",
-       "dars"
+       "shifokor"
       ],
       "a": "kitob",
       "why": "كِتَابٌ (kitābun) — kitob.",
@@ -4158,10 +4303,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "uzum",
-       "hovli",
+       "eshik",
        "qalam",
-       "shifokor"
+       "kiyim, ko‘ylak",
+       "arqon"
       ],
       "a": "qalam",
       "why": "قَلَمٌ (qalamun) — qalam.",
@@ -4171,10 +4316,10 @@
       "t": "mcq",
       "q": "Eshitgan so‘zingizning ma’nosi?",
       "opts": [
-       "eshik",
+       "shifokor",
+       "dars",
        "fil",
-       "kiyim, ko‘ylak",
-       "arqon"
+       "hovli"
       ],
       "a": "fil",
       "why": "فِيلٌ (fīlun) — fil.",
@@ -4214,7 +4359,7 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "Ustida uch nuqtali va tishli harf qaysi?",
+      "q": "Uch tishli va ustida uch nuqtali harf qaysi?",
       "opts": [
        "ث",
        "ق",
@@ -4242,21 +4387,23 @@
       "t": "mcq",
       "q": "Qaysi qatorda hammasi ulanmaydigan harf?",
       "opts": [
-       "ع غ ف",
-       "د ر ز",
-       "س ش ص",
-       "ب ت ث"
+       "عَ غَ فَ",
+       "دَ رَ زَ",
+       "سَ شَ صَ",
+       "بَ تَ ثَ"
       ],
-      "a": "د ر ز",
-      "why": "ا د ذ ر ز و."
+      "a": "دَ رَ زَ",
+      "why": "ا د ذ ر ز و.",
+      "sayA": "دَ رَ زَ"
      },
      {
       "t": "mcq",
       "q": "كَلْبٌ va قَلْبٌ farqi qaysi harfda?",
       "opts": [
-       "ikkinchi",
+       "farqi yo‘q",
        "birinchi",
-       "uchinchi"
+       "uchinchi",
+       "ikkinchi"
       ],
       "a": "birinchi",
       "why": "ك — ق.",
@@ -4292,20 +4439,6 @@
     "min": 12,
     "words": [
      {
-      "w": "لَيْلٌ",
-      "pos": "laylun",
-      "uz": "tun",
-      "ex": "هٰذَا لَيْلٌ — Bu tun",
-      "pic": "🌙"
-     },
-     {
-      "w": "تُفَّاحٌ",
-      "pos": "tuffāḥun",
-      "uz": "olma",
-      "ex": "هٰذَا تُفَّاحٌ — Bu olma",
-      "pic": "🍎"
-     },
-     {
       "w": "عَسَلٌ",
       "pos": "ʻasalun",
       "uz": "asal",
@@ -4327,18 +4460,18 @@
       "pic": "🟣"
      },
      {
-      "w": "بَيْتٌ",
-      "pos": "baytun",
-      "uz": "uy",
-      "ex": "هٰذَا بَيْتٌ — Bu uy",
-      "pic": "🏠"
+      "w": "كِتَابٌ",
+      "pos": "kitābun",
+      "uz": "kitob",
+      "ex": "هٰذَا كِتَابٌ — Bu kitob",
+      "pic": "📗"
      },
      {
-      "w": "دَرْسٌ",
-      "pos": "darsun",
-      "uz": "dars",
-      "ex": "هٰذَا دَرْسٌ — Bu dars",
-      "pic": "📖"
+      "w": "عِنَبٌ",
+      "pos": "ʻinabun",
+      "uz": "uzum",
+      "ex": "هٰذَا عِنَبٌ — Bu uzum",
+      "pic": "🍇"
      },
      {
       "w": "ظَرْفٌ",
@@ -4369,18 +4502,18 @@
       "pic": "🙋"
      },
      {
-      "w": "قَلَمٌ",
-      "pos": "qalamun",
-      "uz": "qalam",
-      "ex": "هٰذَا قَلَمٌ — Bu qalam",
-      "pic": "🖊"
+      "w": "قَلْبٌ",
+      "pos": "qalbun",
+      "uz": "yurak",
+      "ex": "هٰذَا قَلْبٌ — Bu yurak",
+      "pic": "❤️"
      },
      {
-      "w": "كَلْبٌ",
-      "pos": "kalbun",
-      "uz": "it",
-      "ex": "هٰذَا كَلْبٌ — Bu it",
-      "pic": "🐕"
+      "w": "تُفَّاحٌ",
+      "pos": "tuffāḥun",
+      "uz": "olma",
+      "ex": "هٰذَا تُفَّاحٌ — Bu olma",
+      "pic": "🍎"
      },
      {
       "w": "صَيْفٌ",
@@ -4388,147 +4521,31 @@
       "uz": "yoz",
       "ex": "هٰذَا صَيْفٌ — Bu yoz",
       "pic": "🏖"
+     },
+     {
+      "w": "شَجَرٌ",
+      "pos": "shajarun",
+      "uz": "daraxtlar",
+      "ex": "هٰذَا شَجَرٌ — Bu daraxtlar",
+      "pic": "🌳"
+     },
+     {
+      "w": "بَيْتٌ",
+      "pos": "baytun",
+      "uz": "uy",
+      "ex": "هٰذَا بَيْتٌ — Bu uy",
+      "pic": "🏠"
      }
     ],
     "qs": [
      {
       "t": "mcq",
-      "q": "قَلَمٌ — ma’nosi?",
-      "opts": [
-       "non",
-       "qalam",
-       "fil",
-       "oltin"
-      ],
-      "a": "qalam",
-      "why": "قَلَمٌ (qalamun) — qalam.",
-      "say": "قَلَمٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "ضَيْفٌ — ma’nosi?",
-      "opts": [
-       "varaq, qog‘oz",
-       "mehmon",
-       "konvert",
-       "shifokor"
-      ],
-      "a": "mehmon",
-      "why": "ضَيْفٌ (ḍayfun) — mehmon.",
-      "say": "ضَيْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "جَمَلٌ — ma’nosi?",
-      "opts": [
-       "tuya",
-       "shifokor",
-       "anjir",
-       "konvert"
-      ],
-      "a": "tuya",
-      "why": "جَمَلٌ (jamalun) — tuya.",
-      "say": "جَمَلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "ظَرْفٌ — o‘qilishi?",
-      "opts": [
-       "sayfun",
-       "zaytun",
-       "shubbākun",
-       "ẓarfun"
-      ],
-      "a": "ẓarfun",
-      "why": "ظَرْفٌ = ẓarfun.",
-      "sayA": "ظَرْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "تُفَّاحٌ — ma’nosi?",
-      "opts": [
-       "kiyim, ko‘ylak",
-       "daryo",
-       "fil",
-       "olma"
-      ],
-      "a": "olma",
-      "why": "تُفَّاحٌ (tuffāḥun) — olma.",
-      "say": "تُفَّاحٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«mehmon» arabchada qaysi?",
-      "opts": [
-       "سَيَّارَةٌ",
-       "ضَيْفٌ",
-       "كَلْبٌ",
-       "لَيْلٌ"
-      ],
-      "a": "ضَيْفٌ",
-      "why": "هٰذَا ضَيْفٌ — Bu mehmon.",
-      "sayA": "ضَيْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«tun» arabchada qaysi?",
-      "opts": [
-       "لَيْلٌ",
-       "سُكَّرٌ",
-       "سَمَكٌ",
-       "قَلْبٌ"
-      ],
-      "a": "لَيْلٌ",
-      "why": "هٰذَا لَيْلٌ — Bu tun.",
-      "sayA": "لَيْلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«qalam» arabchada qaysi?",
-      "opts": [
-       "نُورٌ",
-       "قَصِيرٌ",
-       "سَاعَةٌ",
-       "قَلَمٌ"
-      ],
-      "a": "قَلَمٌ",
-      "why": "هٰذَا قَلَمٌ — Bu qalam.",
-      "sayA": "قَلَمٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "كَلْبٌ — ma’nosi?",
-      "opts": [
-       "kichik",
-       "yangi",
-       "it",
-       "ota"
-      ],
-      "a": "it",
-      "why": "كَلْبٌ (kalbun) — it.",
-      "say": "كَلْبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "عَسَلٌ — ma’nosi?",
-      "opts": [
-       "ahvol, holat",
-       "asal",
-       "nur, yorug‘lik",
-       "ona"
-      ],
-      "a": "asal",
-      "why": "عَسَلٌ (ʻasalun) — asal.",
-      "say": "عَسَلٌ"
-     },
-     {
-      "t": "mcq",
       "q": "صَيْفٌ — ma’nosi?",
       "opts": [
-       "qisqa, past bo‘yli",
+       "non",
        "yoz",
-       "eshik",
-       "qilich"
+       "qalam",
+       "oltin"
       ],
       "a": "yoz",
       "why": "صَيْفٌ (ṣayfun) — yoz.",
@@ -4536,220 +4553,51 @@
      },
      {
       "t": "mcq",
-      "q": "«tuya» arabchada qaysi?",
+      "q": "تُفَّاحٌ — ma’nosi?",
       "opts": [
-       "طِفْلٌ",
-       "جَمَلٌ",
-       "حَبْلٌ",
-       "نَارٌ"
+       "varaq, qog‘oz",
+       "olma",
+       "konvert",
+       "shifokor"
       ],
-      "a": "جَمَلٌ",
-      "why": "هٰذَا جَمَلٌ — Bu tuya.",
-      "sayA": "جَمَلٌ"
+      "a": "olma",
+      "why": "تُفَّاحٌ (tuffāḥun) — olma.",
+      "say": "تُفَّاحٌ"
      },
      {
       "t": "mcq",
-      "q": "تُفَّاحٌ — o‘qilishi?",
+      "q": "ضَيْفٌ — ma’nosi?",
       "opts": [
-       "tuffāḥun",
-       "kalbun",
-       "sāʻatun",
-       "madīnatun"
-      ],
-      "a": "tuffāḥun",
-      "why": "تُفَّاحٌ = tuffāḥun.",
-      "sayA": "تُفَّاحٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "ظَرْفٌ — ma’nosi?",
-      "opts": [
-       "do‘st",
-       "tun",
-       "deraza",
+       "mehmon",
+       "shifokor",
+       "anjir",
        "konvert"
       ],
-      "a": "konvert",
-      "why": "ظَرْفٌ (ẓarfun) — konvert.",
-      "say": "ظَرْفٌ"
+      "a": "mehmon",
+      "why": "ضَيْفٌ (ḍayfun) — mehmon.",
+      "say": "ضَيْفٌ"
      },
      {
       "t": "mcq",
-      "q": "حَلِيبٌ — ma’nosi?",
+      "q": "حَلِيبٌ — o‘qilishi?",
       "opts": [
-       "qisqa, past bo‘yli",
-       "sut",
-       "oy",
-       "daraxt"
+       "ṭabībun",
+       "wardun",
+       "shubbākun",
+       "ḥalībun"
       ],
-      "a": "sut",
-      "why": "حَلِيبٌ (ḥalībun) — sut.",
-      "say": "حَلِيبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "دَرْسٌ — ma’nosi?",
-      "opts": [
-       "tun",
-       "bobo",
-       "kiyim, ko‘ylak",
-       "dars"
-      ],
-      "a": "dars",
-      "why": "دَرْسٌ (darsun) — dars.",
-      "say": "دَرْسٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«sut» arabchada qaysi?",
-      "opts": [
-       "سَلَامٌ",
-       "قَمَرٌ",
-       "تِينٌ",
-       "حَلِيبٌ"
-      ],
-      "a": "حَلِيبٌ",
-      "why": "هٰذَا حَلِيبٌ — Bu sut.",
+      "a": "ḥalībun",
+      "why": "حَلِيبٌ = ḥalībun.",
       "sayA": "حَلِيبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "قَلَمٌ — o‘qilishi?",
-      "opts": [
-       "jamalun",
-       "qalamun",
-       "muʻallimun",
-       "qiṭṭun"
-      ],
-      "a": "qalamun",
-      "why": "قَلَمٌ = qalamun.",
-      "sayA": "قَلَمٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«asal» arabchada qaysi?",
-      "opts": [
-       "كَلْبٌ",
-       "عَسَلٌ",
-       "جَمَلٌ",
-       "دَارٌ"
-      ],
-      "a": "عَسَلٌ",
-      "why": "هٰذَا عَسَلٌ — Bu asal.",
-      "sayA": "عَسَلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«it» arabchada qaysi?",
-      "opts": [
-       "كَلْبٌ",
-       "زَيْتٌ",
-       "سَيْفٌ",
-       "نَارٌ"
-      ],
-      "a": "كَلْبٌ",
-      "why": "هٰذَا كَلْبٌ — Bu it.",
-      "sayA": "كَلْبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«konvert» arabchada qaysi?",
-      "opts": [
-       "ظَرْفٌ",
-       "عَسَلٌ",
-       "خَيْرٌ",
-       "غُرْفَةٌ"
-      ],
-      "a": "ظَرْفٌ",
-      "why": "هٰذَا ظَرْفٌ — Bu konvert.",
-      "sayA": "ظَرْفٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«anjir» arabchada qaysi?",
-      "opts": [
-       "خُبْزٌ",
-       "قَلْبٌ",
-       "جَدِيدٌ",
-       "تِينٌ"
-      ],
-      "a": "تِينٌ",
-      "why": "هٰذَا تِينٌ — Bu anjir.",
-      "sayA": "تِينٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«uy» arabchada qaysi?",
-      "opts": [
-       "غُرْفَةٌ",
-       "نَظِيفٌ",
-       "بَيْتٌ",
-       "زَيْتٌ"
-      ],
-      "a": "بَيْتٌ",
-      "why": "هٰذَا بَيْتٌ — Bu uy.",
-      "sayA": "بَيْتٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«dars» arabchada qaysi?",
-      "opts": [
-       "قِطٌّ",
-       "شَجَرَةٌ",
-       "أَبٌ",
-       "دَرْسٌ"
-      ],
-      "a": "دَرْسٌ",
-      "why": "هٰذَا دَرْسٌ — Bu dars.",
-      "sayA": "دَرْسٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "لَيْلٌ — ma’nosi?",
-      "opts": [
-       "sut",
-       "suv",
-       "tun",
-       "bobo"
-      ],
-      "a": "tun",
-      "why": "لَيْلٌ (laylun) — tun.",
-      "say": "لَيْلٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "كَلْبٌ — o‘qilishi?",
-      "opts": [
-       "kalbun",
-       "jaddun",
-       "nahrun",
-       "wardun"
-      ],
-      "a": "kalbun",
-      "why": "كَلْبٌ = kalbun.",
-      "sayA": "كَلْبٌ"
-     },
-     {
-      "t": "mcq",
-      "q": "«baliq» arabchada qaysi?",
-      "opts": [
-       "أَبٌ",
-       "سَمَكٌ",
-       "سَيْفٌ",
-       "غُرَابٌ"
-      ],
-      "a": "سَمَكٌ",
-      "why": "هٰذَا سَمَكٌ — Bu baliq.",
-      "sayA": "سَمَكٌ"
      },
      {
       "t": "mcq",
       "q": "سَمَكٌ — ma’nosi?",
       "opts": [
-       "baliq",
-       "uy",
-       "uzuk",
-       "yurak"
+       "olma",
+       "daryo",
+       "fil",
+       "baliq"
       ],
       "a": "baliq",
       "why": "سَمَكٌ (samakun) — baliq.",
@@ -4757,25 +4605,12 @@
      },
      {
       "t": "mcq",
-      "q": "تِينٌ — ma’nosi?",
-      "opts": [
-       "sut",
-       "anjir",
-       "maktab",
-       "yog‘"
-      ],
-      "a": "anjir",
-      "why": "تِينٌ (tīnun) — anjir.",
-      "say": "تِينٌ"
-     },
-     {
-      "t": "mcq",
       "q": "«olma» arabchada qaysi?",
       "opts": [
+       "سَيَّارَةٌ",
        "تُفَّاحٌ",
-       "عَسَلٌ",
-       "نَارٌ",
-       "شُكْرًا"
+       "كَلْبٌ",
+       "لَيْلٌ"
       ],
       "a": "تُفَّاحٌ",
       "why": "هٰذَا تُفَّاحٌ — Bu olma.",
@@ -4783,12 +4618,25 @@
      },
      {
       "t": "mcq",
+      "q": "«asal» arabchada qaysi?",
+      "opts": [
+       "عَسَلٌ",
+       "سُكَّرٌ",
+       "سَمَكٌ",
+       "كِتَابٌ"
+      ],
+      "a": "عَسَلٌ",
+      "why": "هٰذَا عَسَلٌ — Bu asal.",
+      "sayA": "عَسَلٌ"
+     },
+     {
+      "t": "mcq",
       "q": "«yoz» arabchada qaysi?",
       "opts": [
-       "فِيلٌ",
-       "يَدٌ",
-       "صَيْفٌ",
-       "تِينٌ"
+       "نُورٌ",
+       "قَصِيرٌ",
+       "سَاعَةٌ",
+       "صَيْفٌ"
       ],
       "a": "صَيْفٌ",
       "why": "هٰذَا صَيْفٌ — Bu yoz.",
@@ -4796,16 +4644,315 @@
      },
      {
       "t": "mcq",
+      "q": "شَجَرٌ — ma’nosi?",
+      "opts": [
+       "kichik",
+       "yangi",
+       "daraxtlar",
+       "ota"
+      ],
+      "a": "daraxtlar",
+      "why": "شَجَرٌ (shajarun) — daraxtlar.",
+      "say": "شَجَرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "تِينٌ — ma’nosi?",
+      "opts": [
+       "ahvol, holat",
+       "anjir",
+       "nur, yorug‘lik",
+       "ona"
+      ],
+      "a": "anjir",
+      "why": "تِينٌ (tīnun) — anjir.",
+      "say": "تِينٌ"
+     },
+     {
+      "t": "mcq",
       "q": "بَيْتٌ — ma’nosi?",
       "opts": [
-       "o‘qituvchi",
-       "daraxt",
-       "olov",
-       "uy"
+       "qisqa, past bo‘yli",
+       "uy",
+       "eshik",
+       "qilich"
       ],
       "a": "uy",
       "why": "بَيْتٌ (baytun) — uy.",
       "say": "بَيْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«mehmon» arabchada qaysi?",
+      "opts": [
+       "طِفْلٌ",
+       "ضَيْفٌ",
+       "جَبَلٌ",
+       "نَارٌ"
+      ],
+      "a": "ضَيْفٌ",
+      "why": "هٰذَا ضَيْفٌ — Bu mehmon.",
+      "sayA": "ضَيْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "سَمَكٌ — o‘qilishi?",
+      "opts": [
+       "samakun",
+       "kalbun",
+       "sāʻatun",
+       "madīnatun"
+      ],
+      "a": "samakun",
+      "why": "سَمَكٌ = samakun.",
+      "sayA": "سَمَكٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "حَلِيبٌ — ma’nosi?",
+      "opts": [
+       "do‘st",
+       "tun",
+       "deraza",
+       "sut"
+      ],
+      "a": "sut",
+      "why": "حَلِيبٌ (ḥalībun) — sut.",
+      "say": "حَلِيبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "قَلْبٌ — ma’nosi?",
+      "opts": [
+       "qisqa, past bo‘yli",
+       "yurak",
+       "oy",
+       "daraxt"
+      ],
+      "a": "yurak",
+      "why": "قَلْبٌ (qalbun) — yurak.",
+      "say": "قَلْبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "جَمَلٌ — ma’nosi?",
+      "opts": [
+       "tun",
+       "bobo",
+       "kiyim, ko‘ylak",
+       "tuya"
+      ],
+      "a": "tuya",
+      "why": "جَمَلٌ (jamalun) — tuya.",
+      "say": "جَمَلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«yurak» arabchada qaysi?",
+      "opts": [
+       "سَلَامٌ",
+       "قَمَرٌ",
+       "تِينٌ",
+       "قَلْبٌ"
+      ],
+      "a": "قَلْبٌ",
+      "why": "هٰذَا قَلْبٌ — Bu yurak.",
+      "sayA": "قَلْبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "صَيْفٌ — o‘qilishi?",
+      "opts": [
+       "jamalun",
+       "ṣayfun",
+       "muʻallimun",
+       "qiṭṭun"
+      ],
+      "a": "ṣayfun",
+      "why": "صَيْفٌ = ṣayfun.",
+      "sayA": "صَيْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«anjir» arabchada qaysi?",
+      "opts": [
+       "كَلْبٌ",
+       "تِينٌ",
+       "حَلِيبٌ",
+       "دَرْسٌ"
+      ],
+      "a": "تِينٌ",
+      "why": "هٰذَا تِينٌ — Bu anjir.",
+      "sayA": "تِينٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«daraxtlar» arabchada qaysi?",
+      "opts": [
+       "شَجَرٌ",
+       "زَيْتٌ",
+       "طَبِيبٌ",
+       "نَارٌ"
+      ],
+      "a": "شَجَرٌ",
+      "why": "هٰذَا شَجَرٌ — Bu daraxtlar.",
+      "sayA": "شَجَرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«sut» arabchada qaysi?",
+      "opts": [
+       "حَلِيبٌ",
+       "عَسَلٌ",
+       "خَيْرٌ",
+       "غُرْفَةٌ"
+      ],
+      "a": "حَلِيبٌ",
+      "why": "هٰذَا حَلِيبٌ — Bu sut.",
+      "sayA": "حَلِيبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«uzum» arabchada qaysi?",
+      "opts": [
+       "حَلِيبٌ",
+       "قَلْبٌ",
+       "جَدِيدٌ",
+       "عِنَبٌ"
+      ],
+      "a": "عِنَبٌ",
+      "why": "هٰذَا عِنَبٌ — Bu uzum.",
+      "sayA": "عِنَبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«konvert» arabchada qaysi?",
+      "opts": [
+       "غُرْفَةٌ",
+       "نَظِيفٌ",
+       "ظَرْفٌ",
+       "رَجُلٌ"
+      ],
+      "a": "ظَرْفٌ",
+      "why": "هٰذَا ظَرْفٌ — Bu konvert.",
+      "sayA": "ظَرْفٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«tuya» arabchada qaysi?",
+      "opts": [
+       "قِطٌّ",
+       "شَجَرَةٌ",
+       "أَبٌ",
+       "جَمَلٌ"
+      ],
+      "a": "جَمَلٌ",
+      "why": "هٰذَا جَمَلٌ — Bu tuya.",
+      "sayA": "جَمَلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "عَسَلٌ — ma’nosi?",
+      "opts": [
+       "suv",
+       "bobo",
+       "asal",
+       "daryo"
+      ],
+      "a": "asal",
+      "why": "عَسَلٌ (ʻasalun) — asal.",
+      "say": "عَسَلٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "شَجَرٌ — o‘qilishi?",
+      "opts": [
+       "shajarun",
+       "jaddun",
+       "nahrun",
+       "wardun"
+      ],
+      "a": "shajarun",
+      "why": "شَجَرٌ = shajarun.",
+      "sayA": "شَجَرٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«kitob» arabchada qaysi?",
+      "opts": [
+       "أَبٌ",
+       "كِتَابٌ",
+       "ضَيْفٌ",
+       "عَسَلٌ"
+      ],
+      "a": "كِتَابٌ",
+      "why": "هٰذَا كِتَابٌ — Bu kitob.",
+      "sayA": "كِتَابٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "كِتَابٌ — ma’nosi?",
+      "opts": [
+       "kitob",
+       "uy",
+       "uzuk",
+       "qalam"
+      ],
+      "a": "kitob",
+      "why": "كِتَابٌ (kitābun) — kitob.",
+      "say": "كِتَابٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "عِنَبٌ — ma’nosi?",
+      "opts": [
+       "tuya",
+       "uzum",
+       "maktab",
+       "erkak kishi"
+      ],
+      "a": "uzum",
+      "why": "عِنَبٌ (ʻinabun) — uzum.",
+      "say": "عِنَبٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«baliq» arabchada qaysi?",
+      "opts": [
+       "سَمَكٌ",
+       "عَسَلٌ",
+       "نَارٌ",
+       "شُكْرًا"
+      ],
+      "a": "سَمَكٌ",
+      "why": "هٰذَا سَمَكٌ — Bu baliq.",
+      "sayA": "سَمَكٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "«uy» arabchada qaysi?",
+      "opts": [
+       "فِيلٌ",
+       "يَدٌ",
+       "بَيْتٌ",
+       "تُفَّاحٌ"
+      ],
+      "a": "بَيْتٌ",
+      "why": "هٰذَا بَيْتٌ — Bu uy.",
+      "sayA": "بَيْتٌ"
+     },
+     {
+      "t": "mcq",
+      "q": "ظَرْفٌ — ma’nosi?",
+      "opts": [
+       "o‘qituvchi",
+       "daraxt",
+       "olov",
+       "konvert"
+      ],
+      "a": "konvert",
+      "why": "ظَرْفٌ (ẓarfun) — konvert.",
+      "say": "ظَرْفٌ"
      }
     ]
    },
@@ -4819,7 +4966,7 @@
     "qs": [
      {
       "t": "mcq",
-      "q": "Uchinchi qatorda nima haqida so‘zlar?",
+      "q": "Uchinchi qatordagi so‘zlar kimlar yoki nimalar haqida?",
       "opts": [
        "odamlar",
        "hayvonlar",
