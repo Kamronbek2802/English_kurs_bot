@@ -5,7 +5,7 @@ Format `build.py` boshida. FORMAT namunasi — turk kursidan: `tools/turk/d008.t
 
 ## Har kun
 - `# sarlavha | maqsad` — maqsad «…siz» bilan (Kecha nima qilganingizni aytasiz).
-- `@explain` 10–22 qator: qoida jadvali (rod, kelishik qo'shimchalari, tuslanish), istisnolar, 8+ misol tarjimasi bilan, o'zbekcha bilan solishtirish; mavzuga oid «aldamchi so'z» (⚠️) bo'lsa — albatta (o'zbekchaga kirgan ruscha so'zlarning boshqa ma'nosi, masalan, «кабинет», «тормоз»; «магазин» aldamchi emas — ma’nosi bir xil). Urg‘u muhim bo'lsa, urg‘uli unlini izohda katta harf bilan ko'rsating, `[[ ]]` dan TASHQARIDA: «molOko».
+- `@explain` 10–22 qator: qoida jadvali (rod, kelishik qo'shimchalari, tuslanish), istisnolar, 8+ misol tarjimasi bilan, o'zbekcha bilan solishtirish; mavzuga oid «aldamchi so'z» (⚠️) haqiqatan bo'lsa (o'ylab topilmasin; o'zbekchaga kirgan ruscha so'zlarning boshqa ma'nosi, masalan, «кабинет», «тормоз»; «магазин» aldamchi emas — ma’nosi bir xil). Urg‘u muhim bo'lsa, urg‘uli unlini izohda katta harf bilan ko'rsating, `[[ ]]` dan TASHQARIDA: «molOko».
 - 6–8 ta savol: 6 ta `@q` (4 variant, birinchisi to'g'ri) + 2 ta `@g` (yozma). Faqat shu kun va oldingi kunlar grammatikasi.
 - `@w` 8 ta yangi so'z (7-kunlarda yo'q). Ot — bosh kelishikda, fe'l — infinitivda (juft bo'lsa nesovershenniy: «читать»; sovershenniyni misolda ko'rsatish mumkin). Misol 3–7 so'zli, so'zning o'zi (yoki shakli) ishlatilgan, emoji bilan.
 - `@read` — darajaga mos: A0/A1 6–8 qator, A1+/A2 8–12 qator, B1 120–160 so'z, B2 160–220 so'z, B2+/C1 200–280 so'z. `@rq` 3 ta (B1 dan 4 ta).

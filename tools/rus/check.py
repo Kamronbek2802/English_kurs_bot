@@ -10,7 +10,7 @@ import build as B  # noqa: E402
 
 a, b = int(sys.argv[1]), int(sys.argv[2])
 # diniy mavzu yo'q (foydalanuvchi talabi)
-REL = re.compile(r"\b(бог[аеуом]?\b|боже|господь|господи\b|господу\b|господн|мечет|намаз|рамад|рамаз|молит|аллах|церк|монаст|монах|храм|грех|христ|пасх|рождеств|свят|ислам|мусульм|коран|библи(?!о)|ураз|хадж|имам|ангел|рай\b|иншалл|бисмилл|masjid|namoz|ro‘za|alloh|hayit|xudo|ibodat)", re.I)
+REL = re.compile(r"\b(бог[аеуом]?\b|боже|господь|господи\b|господу\b|господн|мечет|намаз|рамад|рамаз|молит|аллах|церк|монаст|монах|храм|грех|христ|пасх|рождеств|свят|ислам|мусульм|коран|библи(?!о)|ураз|хадж|имам|ангел|рай\b|иншалл|бисмилл|masjid|namoz|ro‘za|alloh|hayit|fotiha|duo qil|xudo|ibodat)", re.I)
 BAD = re.compile("[қғўҳҚҒЎҲ]")          # o‘zbekcha kirill harflari
 LAT = re.compile("[A-Za-z‘ʻ’]")             # ruscha matnda lotin harfi bo‘lmasin
 err, seen = [], {}
