@@ -2659,7 +2659,7 @@ function kTimer(btn, min, mid){
 
 /* IELTS darslarida to‘g‘ri javob ko‘pincha 1-variant edi — ko‘rsatishda aralashtiramiz (savol matniga bog‘liq, har safar bir xil).
    A–F abzas harflari, i–x va a/an/the/– ro‘yxati tartibda qoladi. Javob matn bo‘lib yuboriladi, shuning uchun saqlangan javoblar buzilmaydi. */
-const kMix = (q, o) => { if (!/^ielts/.test(S.kc || S.course0 || "ielts7") || q.t !== "mcq" || o.some(x => /^–/.test(x)) || o.every(x => /^([A-H]|[ivx]+)$/.test(x))) return o;
+const kMix = (q, o) => { if (!/^ielts/.test(S.kc || S.course0 || "ielts7") || q.t !== "mcq" || o.length > 4 || o.some(x => /^(–|([A-Z]|[ivx]+)[.):])/.test(x)) || o.every(x => /^([A-H]|[ivx]+)$/.test(x))) return o;
   let h = 2166136261; for (const c of q.q + "|" + o.join("|")) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
   const a = [...o]; for (let i = a.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0; const j = h % (i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
@@ -4060,7 +4060,7 @@ async function renderMockPart(){
   let h = `<div class="mbar" id="mBar"><button id="mX">‹</button><b>${MP[p][0]} ${MP[p][1]}</b><span id="mT">${done ? `band ${bandTxt(x.band)}` : fmtT(x.left || 0)}</span>${p === "R" ? `<button id="mJ" aria-label="Matn / savollar">⇅</button>` : ""}${done ? "" : `<button class="btn" id="mSub">Topshirish</button>`}</div>`;
   if (p === "L" || p === "R") {
     A.ans = A.ans || []; let qn = 0;
-    const qHtml = (q, j) => { const g = A.ans[j] ?? "", ok = done ? (A.ok || [])[j] : null, opt = q.t === "tfng" ? ["TRUE","FALSE","NOT GIVEN"] : q.t === "ynng" ? ["YES","NO","NOT GIVEN"] : q.opts || [];
+    const qHtml = (q, j) => { const g = A.ans[j] ?? "", ok = done ? (A.ok || [])[j] : null, opt = q.t === "tfng" ? ["TRUE","FALSE","NOT GIVEN"] : q.t === "ynng" ? ["YES","NO","NOT GIVEN"] : kMix(q, q.opts || []);
       return `<div class="kqq${ok === 1 ? " right" : ok === 0 ? " wrong" : ""}"><div class="kqn"><span>${j + 1}</span><div data-nolat lang="en">${kmd(q.q)}</div></div>
         ${q.t === "gap" || q.t === "short" ? `<input data-mi="${j}" value="${esc(g)}" ${done ? "readonly" : ""} autocomplete="off" autocapitalize="off" spellcheck="false">`
           : q.t === "mcq" ? tilesHtml(opt, o => ({ attr:`data-mo="${j}" data-v="${esc(o)}" aria-pressed="${g === o}"`, dis:done, cls:done && o === q.a ? "key" : "" }), ` data-nolat lang="en"`)
