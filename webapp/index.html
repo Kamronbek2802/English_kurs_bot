@@ -2568,17 +2568,29 @@ async function arSayBind(el){
   jonBind(el);
   el.querySelectorAll(".kexp bdi, .kwhy bdi").forEach(b => { const t = audNorm(b.textContent); if (!audFind("male", t)) return; b.classList.add("ars"); b.onclick = () => { haptic(); arSay(t); }; });
 }
-/* 🗣 Jonli odam ovozi (ar00 paketi, Wikimedia Commons): faqat yozuvi bor so‘zda chiqadi; muallif va litsenziya ko‘rsatiladi */
-function jonBind(el){
-  const J = AUD.idx.ar00, box = el.querySelector("#kJon"); if (!box || !J || !J.clips || !J.src) return;
+/* 🗣 Jonli odam ovozi (Wikimedia Commons): arabcha — ar00, turkcha — trNNj (14 kunlik bo‘lak, faqat kerak bo‘lganda yuklanadi; src: [muallif raqami, fayl nomi]).
+   Faqat yozuvi bor so‘zda chiqadi; muallif va litsenziya ko‘rsatiladi */
+async function jonPack(box){
+  if (!kTur()) return AUD.idx.ar00;
+  const n = `tr${String(Math.floor((+box.dataset.n - 1) / 14) + 1).padStart(2, "0")}j`, all = AUD.packs ? await AUD.packs : [];
+  if (!all.includes(n)) return null;
+  if (!AUD.idx[n]) AUD.idx[n] = audIdx(n);
+  const j = AUD.idx[n] = await AUD.idx[n];
+  if (j && j.authors && Object.values(j.src)[0] && Array.isArray(Object.values(j.src)[0])) for (const k of Object.keys(j.src)) { const [a, f] = j.src[k];
+    j.src[k] = { ...j.authors[a], page:`https://commons.wikimedia.org/wiki/File:${encodeURIComponent(f.replace(/ /g, "_"))}` }; }
+  return j;
+}
+async function jonBind(el){
+  const box = el.querySelector("#kJon"); if (!box) return;
+  const J = await jonPack(box).catch(() => null); if (!J || !J.clips || !J.src || !box.isConnected) return;
   const seen = [];
   el.querySelectorAll("[data-jon]").forEach(b => { const k = audNorm(b.dataset.jon); if (!J.clips[`jonli|${k}`] || !J.src[k]) return;
     b.hidden = false; seen.push(k); b.onclick = e => { e.stopPropagation(); haptic(); say([{ t:k, v:"jonli" }], 1); }; });
   if (!seen.length) return;
   const url = u => /^https?:\/\//.test(u || "") ? esc(u) : "";
   const a = (u, t) => url(u) ? `<a href="${url(u)}" data-ext>${t}</a>` : t;
-  box.innerHTML = `<p class="note">🔊 — kurs ovozi, 🗣 — jonli odam ovozi (so‘z oxiridagi tanvin aytilmasligi mumkin).</p>
-    <details class="kdet"><summary>🗣 Ovoz mualliflari</summary><div>${seen.map(k => { const s = J.src[k]; return `<p><bdi dir="rtl">${esc(k)}</bdi> — ${esc(s.by)}, ${a(s.lu, esc(s.lic))} · ${a(s.page, "manba")}</p>`; }).join("")}
+  box.innerHTML = `<p class="note">🔊 — kurs ovozi, 🗣 — jonli odam ovozi${kTur() ? "" : " (so‘z oxiridagi tanvin aytilmasligi mumkin)"}.</p>
+    <details class="kdet"><summary>🗣 Ovoz mualliflari</summary><div>${seen.map(k => { const s = J.src[k]; return `<p><bdi${kTur() ? "" : ` dir="rtl"`}>${esc(k)}</bdi> — ${esc(s.by)}, ${a(s.lu, esc(s.lic))} · ${a(s.page, "manba")}</p>`; }).join("")}
     <p class="note">Yozuvlar Wikimedia Commons’dan olingan: boshi va oxiri qirqilgan, balandligi tekislangan. O‘zgartirilgan yozuvlar ham o‘sha litsenziya asosida tarqatiladi.</p></div></details>`;
   box.querySelectorAll("[data-ext]").forEach(x => x.onclick = e => { e.preventDefault(); if (tg && tg.openLink && !DEMO) tg.openLink(x.href); else window.open(x.href, "_blank"); });
 }
@@ -2589,7 +2601,7 @@ function openBlock(L, i){
   if (b.tip) body += `<div class="ktip">💡 ${kmd(b.tip)}</div>`;
   if (b.kind === "vocab" || b.kind === "review") {
     if (b.task_uz) body += `<p class="kuz">${kmd(b.task_uz)}</p>`;
-    body += `<div class="kwords">${(b.words || []).map(w => `<div class="kw"><div><b data-nolat lang="en">${esc(w.w)}</b>${w.pos ? ` <i data-nolat>${esc(w.pos)}</i>` : ""} <button class="ksay" data-say="${esc(w.w)}" aria-label="Talaffuz">🔊</button>${kArab() ? `<button class="ksay kjon" data-jon="${esc(w.w)}" aria-label="Jonli ovoz" hidden>🗣</button>` : ""}</div><span>${esc(w.uz)}</span><em data-nolat lang="en">${esc(w.ex)}</em></div>`).join("")}</div>${kArab() ? `<div id="kJon"></div>` : ""}`;
+    body += `<div class="kwords">${(b.words || []).map(w => `<div class="kw"><div><b data-nolat lang="en">${esc(w.w)}</b>${w.pos ? ` <i data-nolat>${esc(w.pos)}</i>` : ""} <button class="ksay" data-say="${esc(w.w)}" aria-label="Talaffuz">🔊</button>${kArab() || kTur() ? `<button class="ksay kjon" data-jon="${esc(w.w)}" aria-label="Jonli ovoz" hidden>🗣</button>` : ""}</div><span>${esc(w.uz)}</span><em data-nolat lang="en">${esc(w.ex)}</em></div>`).join("")}</div>${kArab() || kTur() ? `<div id="kJon" data-n="${L.n}"></div>` : ""}`;
   }
   if (b.kind === "grammar") body += (b.explain ? `<div class="kexp">${kmd(b.explain)}</div>` : "") + arLetters(b.letters);
   if (b.kind === "reading") body += `<div class="ktimer" id="kTm"><button id="kTs">⏱ ${b.min} daqiqa — boshlash</button></div><div class="ktext" data-nolat lang="en">${esc(b.text).split(/\n\n+/).map((p, j) => j === 0 && !kArab() && p.split(" ").length < 12 && !/[.?!]$/.test(p) ? `<h4>${p}</h4>` : `<p>${p.replace(/\n/g, "<br>")}</p>`).join("")}</div>`;
@@ -2755,7 +2767,7 @@ const audCourse = n => /^(ar|tr|ru)\d/.test(n) || n === "packs" ? S.kc || S.cour
 const audUrl = (n, ext) => `/app/audio/${encodeURIComponent(audCourse(n))}/${n}.${ext}`;
 async function audInit(){
   if (!AUD.packs) AUD.packs = fetch(audUrl("packs", "json")).then(r => r.ok ? r.json() : { packs:[] }).then(j => j.packs || []).catch(() => []);
-  const all = await AUD.packs, P = all.filter(n => !/^[lk]\d/.test(n) && !/_v\d$/.test(n) || AUD.mv > 1 && n.endsWith(`_v${AUD.mv}`));
+  const all = await AUD.packs, P = all.filter(n => !/^[lk]\d/.test(n) && !/_v\d$|^tr\d+j$/.test(n) || AUD.mv > 1 && n.endsWith(`_v${AUD.mv}`));
   await Promise.all(P.map(n => AUD.idx[n] || (AUD.idx[n] = audIdx(n))));
   for (const n of P) if (AUD.idx[n] instanceof Promise) AUD.idx[n] = await AUD.idx[n];
 }
@@ -2773,10 +2785,10 @@ function audPlay(c, rate){
   return new Promise(res => {
     let a = AUD.el[c.n]; if (!a) { a = AUD.el[c.n] = new Audio(audSrcP(c.n)); a.preload = "auto"; }
     if (!AUD.blob[c.n]) audCache(c.n);          // 💾 birinchi ishlatilganda — fonda telefonga yuklab qo'yiladi
-    const id = ++AUD.tok; let done = false, to = null, guard = null, ok = true;
+    const id = ++AUD.tok; a._want = id; let done = false, to = null, guard = null, ok = true;
     const bad = () => { ok = false; if (AUD.el[c.n] === a) delete AUD.el[c.n]; fin(); };   // fayl hali yuklanmagan (503) — keyingi safar qayta uriniladi
     a.addEventListener("error", bad, { once:true });
-    const fin = () => { if (done) return; done = true; clearTimeout(to); clearTimeout(guard); a.removeEventListener("timeupdate", tu); a.removeEventListener("error", bad); if (AUD.tok === id) a.pause(); res(ok); };
+    const fin = () => { if (done) return; done = true; if (a._want === id) a._want = 0; clearTimeout(to); clearTimeout(guard); a.removeEventListener("timeupdate", tu); a.removeEventListener("error", bad); if (AUD.tok === id) a.pause(); res(ok); };
     /* 🎯 Kerakli joyga surish tugaguncha (seeked) ijro boshlanmaydi — aks holda Android'da bir lahza eski joydan (boshqa so'z) o'ynab,
        to'xtash vaqti ham eski pozitsiyadan hisoblanib, to'g'ri so'z eshitilmay qolardi. To'xtash — klip uzunligidan hisoblanadi. */
     let started = false;
@@ -2788,7 +2800,7 @@ function audPlay(c, rate){
     /* 🩺 ovoz fayli vaqtlar ro'yxatiga mos kelmasa (telefondagi eski kesh yoki eski versiya) — keshni chetlab qayta olinadi */
     const jd = (AUD.idx[c.n] || {}).duration, stale = () => jd && isFinite(a.duration) && a.duration > 1 && Math.abs(a.duration - jd) > 2;
     const go = () => { if (done) return;
-      if (stale()) { done = true; clearTimeout(guard); a.removeEventListener("timeupdate", tu); a.removeEventListener("error", bad); a.pause();
+      if (stale()) { done = true; a._want = 0; clearTimeout(guard); a.removeEventListener("timeupdate", tu); a.removeEventListener("error", bad); a.pause();
         if (AUD.el[c.n] === a) delete AUD.el[c.n]; AUD.bust[c.n] = Date.now();
         return c._re ? res(false) : audPlay({ ...c, _re:1 }, rate).then(res); }
       a.pause();
@@ -2855,7 +2867,7 @@ function audCache(n){
       } else audUse(n);
       const blob = await res.blob(); if (!blob.size) return false;
       AUD.blob[n] = URL.createObjectURL(blob); AUDC.prog[n] = 100;
-      const a = AUD.el[n]; if (!a || a.paused) { if (a) try { a.removeAttribute("src"); a.load(); } catch(e){} delete AUD.el[n]; }      // keyingi ijro — telefondan
+      const a = AUD.el[n]; if (!a || a.paused && !a._want) { if (a) try { a.removeAttribute("src"); a.load(); } catch(e){} delete AUD.el[n]; }      // keyingi ijro — telefondan
       audProgPaint(); return true;
     } catch(e){ AUDC.prog[n] = -1; audProgPaint(); return false; }
     finally { delete AUDC.run[n]; }
