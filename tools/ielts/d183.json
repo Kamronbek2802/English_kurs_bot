@@ -1,0 +1,866 @@
+{
+ "day": 183,
+ "title": "Xatolarni tozalash (7): modal fe’llar; me’morchilik uslublari va binolar — mock haftasi (1)",
+ "focus": "Bugun me’morchilik va bino lug‘ati, modal fe’llardagi xatolar (modal + to, ikkita modal, must / mustn’t / don’t have to, must have + V3), MATCHING HEADINGS va TRUE / FALSE / NOT GIVEN, Listening 3-bo‘limda yakuniy qaror, Task 2 fikr inshosi va Speaking 1-qism — hammasi imtihon vaqti bilan.",
+ "blocks": [
+  {
+   "id": "vocab",
+   "kind": "vocab",
+   "title": "Lug‘at: Me’morchilik va binolar",
+   "min": 15,
+   "words": [
+    {
+     "w": "facade",
+     "pos": "n",
+     "uz": "binoning old tomoni, fasad",
+     "ex": "The museum's glass facade reflects the sky and the old square in front of it."
+    },
+    {
+     "w": "vernacular architecture",
+     "pos": "n",
+     "uz": "mahalliy xalq me’morchiligi: oddiy odamlar mahalliy materialdan, mahalliy iqlimga moslab quradigan uslub",
+     "ex": "Vernacular architecture in the mountains uses thick stone walls to keep out the cold."
+    },
+    {
+     "w": "load-bearing",
+     "pos": "adj",
+     "uz": "yukni ko‘taruvchi (devor, ustun)",
+     "ex": "In old brick houses the thick outer walls are load-bearing, so they cannot simply be removed."
+    },
+    {
+     "w": "ornate",
+     "pos": "adj",
+     "uz": "bezakli, naqshlarga boy",
+     "ex": "The theatre has an ornate ceiling covered in gold decoration."
+    },
+    {
+     "w": "austere",
+     "pos": "adj",
+     "uz": "sodda, bezaksiz, qattiqqo‘l ko‘rinishdagi",
+     "ex": "The austere concrete building had no decoration of any kind."
+    },
+    {
+     "w": "blueprint",
+     "pos": "n",
+     "uz": "chizma-reja; (ko‘chma) batafsil reja",
+     "ex": "The architect studied the blueprint for weeks before work began."
+    },
+    {
+     "w": "colonnade",
+     "pos": "n",
+     "uz": "ustunlar qatori (ko‘pincha yopiq yo‘lak)",
+     "ex": "Shoppers walked in the shade of a long stone colonnade."
+    },
+    {
+     "w": "atrium",
+     "pos": "n",
+     "uz": "binoning ichidagi yorug‘, shisha tomli keng markaziy zal",
+     "ex": "The hotel's glass atrium lets daylight into every floor."
+    },
+    {
+     "w": "cantilever",
+     "pos": "n",
+     "uz": "konsol: bir uchi mahkamlangan, ikkinchi uchi tayanchsiz chiqib turgan balka",
+     "ex": "The balcony is a cantilever, so no column stands beneath it."
+    },
+    {
+     "w": "minimalist",
+     "pos": "adj",
+     "uz": "minimalistik: juda sodda, ortiqcha narsasiz",
+     "ex": "She chose a minimalist design with plain white walls and almost no furniture."
+    },
+    {
+     "w": "brickwork",
+     "pos": "n",
+     "uz": "g‘isht terish; g‘isht devor",
+     "ex": "The brickwork on the old warehouse is in excellent condition."
+    },
+    {
+     "w": "symmetry",
+     "pos": "n",
+     "uz": "simmetriya: ikki yarmining teng, ko‘zguday ko‘rinishi",
+     "ex": "The palace's perfect symmetry makes it look calm and formal."
+    }
+   ],
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "The front of a building, especially the side facing the street, is called the ___.",
+     "opts": [
+      "facade",
+      "atrium",
+      "blueprint",
+      "cantilever"
+     ],
+     "a": "facade",
+     "why": "Facade — binoning old tomoni."
+    },
+    {
+     "t": "gap",
+     "q": "The architect's ___ showed every room, door and window in exact detail. (chizma-reja)",
+     "a": "blueprint",
+     "why": "Blueprint — chizma-reja."
+    },
+    {
+     "t": "mcq",
+     "q": "A building that uses plain shapes, white walls and almost no decoration can be described as ___.",
+     "opts": [
+      "minimalist",
+      "ornate",
+      "load-bearing",
+      "vernacular"
+     ],
+     "a": "minimalist",
+     "why": "Minimalist — juda sodda, bezaksiz."
+    },
+    {
+     "t": "gap",
+     "q": "The ceiling of the old opera house is highly ___, with golden flowers and painted figures. (bezakli)",
+     "a": "ornate",
+     "why": "Ornate — bezakli."
+    },
+    {
+     "t": "mcq",
+     "q": "Which word is the OPPOSITE of 'ornate'?",
+     "opts": [
+      "austere",
+      "colourful",
+      "elaborate",
+      "decorated"
+     ],
+     "a": "austere",
+     "why": "Austere — bezaksiz, sodda; ornate ning teskarisi."
+    },
+    {
+     "t": "mcq",
+     "q": "Houses built by local people from local stone, mud or wood to suit the weather are examples of ___ architecture.",
+     "opts": [
+      "vernacular",
+      "modernist",
+      "ornate",
+      "futuristic"
+     ],
+     "a": "vernacular",
+     "why": "Vernacular — mahalliy xalq me’morchiligi."
+    },
+    {
+     "t": "gap",
+     "q": "The glass roof of the shopping centre's central ___ fills the whole building with light. (markaziy yorug‘ zal)",
+     "a": "atrium",
+     "why": "Atrium — shisha tomli markaziy zal."
+    },
+    {
+     "t": "mcq",
+     "q": "A wall that carries the weight of the floors and roof above it is called a ___ wall.",
+     "opts": [
+      "load-bearing",
+      "ornate",
+      "minimalist",
+      "symmetrical"
+     ],
+     "a": "load-bearing",
+     "why": "Load-bearing — yukni ko‘taruvchi."
+    },
+    {
+     "t": "gap",
+     "q": "The two halves of the building are exactly the same, which gives it a feeling of balance and ___. (simmetriya)",
+     "a": "symmetry",
+     "why": "Symmetry — simmetriya."
+    },
+    {
+     "t": "mcq",
+     "q": "A long row of columns that supports a roof or forms a covered walkway is a ___.",
+     "opts": [
+      "colonnade",
+      "facade",
+      "atrium",
+      "brickwork"
+     ],
+     "a": "colonnade",
+     "why": "Colonnade — ustunlar qatori."
+    },
+    {
+     "t": "mcq",
+     "q": "The balcony sticks out from the wall with no support underneath. It is a ___ balcony.",
+     "opts": [
+      "cantilever",
+      "load-bearing",
+      "vernacular",
+      "austere"
+     ],
+     "a": "cantilever",
+     "why": "Cantilever — bir uchi mahkam, ikkinchisi erkin chiqib turadi."
+    },
+    {
+     "t": "gap",
+     "q": "Builders repaired the damaged ___ with bricks of the same colour and size. (g‘isht devor)",
+     "a": "brickwork",
+     "why": "Brickwork — g‘isht terish/devor."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence uses 'austere' correctly?",
+     "opts": [
+      "The austere hall had bare grey walls and wooden benches.",
+      "The austere hall was full of gold, mirrors and paintings.",
+      "The austere hall was crowded with noisy tourists.",
+      "The austere hall was built in only one week."
+     ],
+     "a": "The austere hall had bare grey walls and wooden benches.",
+     "why": "Austere — qattiq, bezaksiz; birinchi gap ma’noga mos."
+    },
+    {
+     "t": "mcq",
+     "q": "'The plans for the new library were still only a blueprint.' Here, 'blueprint' means ___.",
+     "opts": [
+      "a plan that had not yet been built",
+      "a very old document",
+      "a type of paint",
+      "a finished building"
+     ],
+     "a": "a plan that had not yet been built",
+     "why": "Blueprint — hali qurilmagan reja."
+    },
+    {
+     "t": "gap",
+     "q": "In a ___ building, the outer walls carry the weight, so you cannot knock them down freely. (yukni ko‘taruvchi)",
+     "a": "load-bearing",
+     "why": "Load-bearing walls."
+    },
+    {
+     "t": "mcq",
+     "q": "Which word best describes a design with no unnecessary decoration?",
+     "opts": [
+      "minimalist",
+      "ornate",
+      "luxurious",
+      "traditional"
+     ],
+     "a": "minimalist",
+     "why": "Minimalist — ortiqcha bezak yo‘q."
+    },
+    {
+     "t": "mcq",
+     "q": "Which pair of words is most closely related to the SHAPE of a building?",
+     "opts": [
+      "symmetry and facade",
+      "brickwork and mortar",
+      "blueprint and budget",
+      "atrium and tourist"
+     ],
+     "a": "symmetry and facade",
+     "why": "Symmetry va facade — bino ko‘rinishi bilan bog‘liq."
+    },
+    {
+     "t": "gap",
+     "q": "The tourists took photographs in the shade of the stone ___ along the front of the old market. (ustunlar qatori)",
+     "a": "colonnade",
+     "why": "Colonnade."
+    },
+    {
+     "t": "mcq",
+     "q": "An architect describes a roof that extends far beyond the wall, supported only at one end. Which word fits?",
+     "opts": [
+      "cantilever",
+      "atrium",
+      "colonnade",
+      "blueprint"
+     ],
+     "a": "cantilever",
+     "why": "Cantilever — bir uchi tayanchsiz."
+    },
+    {
+     "t": "gap",
+     "q": "A house made by local builders with local materials and no famous architect is an example of ___ architecture. (mahalliy)",
+     "a": "vernacular",
+     "why": "Vernacular architecture."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "kind": "grammar",
+   "title": "Xatolarni tozalash (7): modal fe’llar",
+   "min": 20,
+   "explain": "**Nega bu mavzu?** Modal fe’llar — IELTS Writing va Speaking’da eng ko‘p uchraydigan «kichik» xatolar manbai. O‘zbek tilida modal fe’l ham oddiy fe’lga o‘xshab tuslanadi, ingliz tilida esa boshqacha: shuning uchun «can to», «must to», «will can» kabi xatolar paydo bo‘ladi. Band 7 da bunday xatolar deyarli bo‘lmasligi kerak, ayniqsa taxmin va majburiyat ifodalarida.\n\n**1. Modal + fe’lning boshlang‘ich shakli (to‘siz)**\n✘ The architects can to change the design. → ✔ The architects **can change** the design.\n✘ She must to visit the site. → ✔ She **must visit** the site.\n✘ He cans / musts / shoulds → modalga -s qo‘shilmaydi: ✔ He **can** swim.\nIstisno: **ought to** va **have to** (to bilan): ✔ Cities **ought to** protect old districts.\n\n**2. Savol va inkor — do/does kerak emas**\n✘ Do you can see the tower? → ✔ **Can** you see the tower?\n✘ He doesn’t must come. → ✔ He **mustn’t** / **doesn’t have to** come.\n\n**3. Ikkita modal yonma-yon kelmaydi**\n✘ You will can use the audio guide. → ✔ You will **be able to** use the audio guide.\n✘ He might can help. → ✔ He **might be able to** help.\n\n**4. Taxmin (deduction): hozir va o‘tgan**\nHozir: **must** (deyarli aniq), **may / might / could** (ehtimol), **can’t** (deyarli imkonsiz) + fe’l.\n✔ That building **must be** very old. ✔ It **can’t be** the architect — he is abroad.\nO‘tgan: modal + **have + V3**. ✔ The wall **must have been** built in the 1800s. ✔ The fire **may have started** in the kitchen. ✔ She **can’t have forgotten** the key.\n✘ He must to have forgotten. ✘ She can’t forgot. ✘ It must had been.\n\n**5. must / have to / mustn’t / don’t have to**\n**must / have to** — majburiy. **mustn’t** — TAQIQLANGAN (✔ Visitors **mustn’t** touch the exhibits). **don’t have to** — shart EMAS (✔ Entry is free, so you **don’t have to** buy a ticket). Bu ikkisini adashtirish — juda keng tarqalgan xato. O‘tgan zamonda must o‘rniga **had to**: ✘ Yesterday I must go. → ✔ Yesterday I **had to** go. Kelasi zamonda: **will have to**.\n\n**6. could va was able to**\nUmumiy qobiliyat o‘tmishda: **could** (✔ As a child he could swim). Bitta aniq muvaffaqiyat: **was able to / managed to** (✔ After hours of queueing, we **were able to** buy tickets). Inkorda ikkalasi ham bo‘ladi.\n\n**7. should have / ought to have / needn’t have**\n**should have + V3** — qilishi kerak edi, lekin qilmadi (✔ You **should have called**). **needn’t have + V3** — qildi, lekin kerak emas ekan (✔ We **needn’t have taken** an umbrella). **didn’t need to** — kerak emas edi (va qilmagan bo‘lishi mumkin).\n\n**Tekshirish usuli:** modalni toping → undan keyin to yoki -s/-ed/-ing bormi? Taxmin o‘tmishga tegishli bo‘lsa — have + V3 bormi? Qisqa javob uchun: shu ikki savol xatoning 90 foizini topadi.",
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "The old bridge ___ built in the 1800s; its ironwork is typical of that period.",
+     "opts": [
+      "must have been",
+      "must be",
+      "must to have been",
+      "should been"
+     ],
+     "a": "must have been",
+     "why": "O‘tgan zamon taxmini: must + have + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "Which word is wrong? 'The architects can to change the design at any time.'",
+     "opts": [
+      "to",
+      "can",
+      "change",
+      "any"
+     ],
+     "a": "to",
+     "why": "Modal (can) dan keyin to ishlatilmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "The wall is badly cracked, so it ___ have been repaired properly. (imkonsiz, bitta so‘z)",
+     "a": "can't|cannot|couldn't|can’t|couldn’t",
+     "why": "Deyarli imkonsiz o‘tmish taxmini: can’t have been."
+    },
+    {
+     "t": "mcq",
+     "q": "You ___ wear a helmet on the building site; it is a legal rule.",
+     "opts": [
+      "must",
+      "may",
+      "needn't",
+      "might"
+     ],
+     "a": "must",
+     "why": "Qonuniy majburiyat — must."
+    },
+    {
+     "t": "mcq",
+     "q": "Visitors ___ touch the exhibits; the sign says it is forbidden.",
+     "opts": [
+      "mustn't",
+      "don't have to",
+      "needn't",
+      "might not"
+     ],
+     "a": "mustn't",
+     "why": "Taqiq — mustn’t."
+    },
+    {
+     "t": "mcq",
+     "q": "Entry to the gallery is free, so you ___ buy a ticket.",
+     "opts": [
+      "don't have to",
+      "mustn't",
+      "can't",
+      "shouldn't"
+     ],
+     "a": "don't have to",
+     "why": "Shart emas — don’t have to."
+    },
+    {
+     "t": "gap",
+     "q": "We took an umbrella, but the sun shone all day. We ___ have taken it. (kerak emas ekan)",
+     "a": "needn't|need not|needn’t",
+     "why": "Needn’t have + V3 — qildik, lekin kerak emas ekan."
+    },
+    {
+     "t": "mcq",
+     "q": "The council ___ to approve the plan last year, but it changed its mind.",
+     "opts": [
+      "was supposed",
+      "supposed",
+      "is supposed",
+      "suppose"
+     ],
+     "a": "was supposed",
+     "why": "Rejalashtirilgan o‘tmish — was supposed to."
+    },
+    {
+     "t": "gap",
+     "q": "Correct the error: 'He must to have forgotten the key.' → He must ___ forgotten the key.",
+     "a": "have",
+     "why": "Must + have + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "She was very ill, but she ___ finish the report on time.",
+     "opts": [
+      "was able to",
+      "can",
+      "would",
+      "might"
+     ],
+     "a": "was able to",
+     "why": "Bitta aniq muvaffaqiyat — was able to / managed to."
+    },
+    {
+     "t": "mcq",
+     "q": "You ___ called me before you left. I was very worried.",
+     "opts": [
+      "should have",
+      "should",
+      "must",
+      "would to"
+     ],
+     "a": "should have",
+     "why": "Qilmagan, lekin qilishi kerak bo‘lgan ish — should have + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence is correct?",
+     "opts": [
+      "The guide told us that we shouldn't touch the walls.",
+      "The guide told us that we shouldn't to touch the walls.",
+      "The guide told us that we don't should touch the walls.",
+      "The guide told us that we shouldn't touching the walls."
+     ],
+     "a": "The guide told us that we shouldn't touch the walls.",
+     "why": "Modal + to’siz fe’l; inkor — shouldn’t."
+    },
+    {
+     "t": "gap",
+     "q": "Correct the error: 'Do you can see the tower from here?' → ___ you see the tower from here?",
+     "a": "Can",
+     "why": "Modalli savolda do ishlatilmaydi."
+    },
+    {
+     "t": "mcq",
+     "q": "I ___ work late yesterday, so I missed the lecture.",
+     "opts": [
+      "had to",
+      "must",
+      "have to",
+      "should"
+     ],
+     "a": "had to",
+     "why": "Must ning o‘tgan zamoni — had to."
+    },
+    {
+     "t": "gap",
+     "q": "From next year, all owners will ___ to register their historic buildings. (majburiyat, bitta so‘z)",
+     "a": "have",
+     "why": "Will have to — kelasi zamondagi majburiyat."
+    },
+    {
+     "t": "mcq",
+     "q": "Someone is knocking. It ___ be the postman; he always comes at ten o'clock.",
+     "opts": [
+      "must",
+      "can't",
+      "needn't",
+      "mustn't"
+     ],
+     "a": "must",
+     "why": "Kuchli taxmin — must."
+    },
+    {
+     "t": "mcq",
+     "q": "It ___ be the postman; he is on holiday this week.",
+     "opts": [
+      "can't",
+      "must",
+      "should have",
+      "ought"
+     ],
+     "a": "can't",
+     "why": "Deyarli imkonsiz — can’t."
+    },
+    {
+     "t": "mcq",
+     "q": "The fire ___ started in the kitchen, but the investigators are not certain.",
+     "opts": [
+      "may have",
+      "must",
+      "needn't",
+      "should"
+     ],
+     "a": "may have",
+     "why": "Ehtimol (aniq emas) — may have + V3."
+    },
+    {
+     "t": "gap",
+     "q": "'Perhaps the roof leaked.' → The roof ___ have leaked. (ehtimol; bitta modal)",
+     "a": "may|might|could",
+     "why": "Ehtimol — may/might/could + have + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "In my opinion, cities ___ protect their oldest districts.",
+     "opts": [
+      "ought to",
+      "ought",
+      "must to",
+      "ought protect"
+     ],
+     "a": "ought to",
+     "why": "Ought + to + fe’l."
+    },
+    {
+     "t": "gap",
+     "q": "Correct the error: 'You shouldn't to have said that.' → You shouldn't ___ said that.",
+     "a": "have",
+     "why": "Should(n’t) + have + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "The tour guide asked me if I ___ help carry the equipment.",
+     "opts": [
+      "could",
+      "can",
+      "to can",
+      "am able"
+     ],
+     "a": "could",
+     "why": "Gapdagi zamon o‘tgan — could."
+    },
+    {
+     "t": "gap",
+     "q": "After queuing for hours, we were finally ___ to get tickets for the last tour. (bitta so‘z)",
+     "a": "able",
+     "why": "Were able to — bitta muvaffaqiyat."
+    },
+    {
+     "t": "mcq",
+     "q": "The stones ___ removed carefully before the wall is rebuilt.",
+     "opts": [
+      "must be",
+      "must",
+      "must to be",
+      "must been"
+     ],
+     "a": "must be",
+     "why": "Modal passiv: must + be + V3."
+    },
+    {
+     "t": "gap",
+     "q": "Correct the double modal: 'You will can use the audio guide free.' → You will ___ able to use the audio guide free. (bitta so‘z)",
+     "a": "be",
+     "why": "Ikkita modal yo‘q: will be able to."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "kind": "reading",
+   "title": "Reading: Buildings That Tell the Story of Their Time",
+   "min": 25,
+   "tip": "Imtihon rejimi: 20 daqiqa, lug‘atsiz. Zaif savol turi: MATCHING HEADINGS. Usul: 1) har abzasning birinchi va oxirgi gapini o‘qing; 2) o‘zingiz 3–5 so‘zli sarlavha o‘ylang; 3) shundan keyin ro‘yxatga qarang; 4) tafsilot tuzog‘iga ehtiyot bo‘ling — ro‘yxatda abzasda tilga olingan, lekin ASOSIY fikr bo‘lmagan sarlavhalar bor (ikkita sarlavha ortiqcha). Avval oson abzaslarni belgilang, ishlatilgan sarlavhani chizib tashlang.\n1–6: A–F abzaslariga sarlavha tanlang (i–viii). 7–9: TRUE / FALSE / NOT GIVEN. 10–13: ONE WORD ONLY.\n\nSARLAVHALAR RO‘YXATI:\ni. Natural air conditioning in a hot climate\nii. How place and climate shaped early building\niii. Cities that rebuilt themselves after disaster\niv. A recipe lost and then reinvented\nv. Factory-made parts and a new kind of speed\nvi. Plainness replaces decoration, then doubts set in\nvii. A frame that carries the weight, and a lift that makes it safe\nviii. A material that outlasted the people who invented it",
+   "text": "Buildings That Tell the Story of Their Time\n\nA. Walk through any old town and you can often tell, without a guidebook, roughly where in the world you are. In the dry plains of Central Asia and the Middle East, thick walls of sun-dried mud brick keep interiors cool by day and warm at night, because the heavy material takes in heat slowly and gives it back gradually. In the forests of Scandinavia and Japan, builders turned to timber, which was plentiful, light and easy to shape. In regions with abundant stone, such as parts of Italy and Scotland, whole villages were built from the rock beneath them. This kind of building, designed by local people from local materials to suit a local climate, is known as vernacular architecture, and it was the norm almost everywhere until transport became cheap enough to carry bricks, timber and tiles across continents.\n\nB. Some of the cleverest vernacular ideas dealt with heat. In the desert city of Yazd, in Iran, many traditional houses have a tall wind tower rising above the roof. It catches breezes high above the ground and channels them down into the rooms below, and in some designs the air passes over water, which cools it further. Courtyards worked in a similar way: the shaded open space at the centre of a house collected cool night air, and it was still there in the morning. Today, as engineers search for ways to cool buildings without using large amounts of electricity, a number of them are taking a fresh look at these old techniques, and some new office towers in hot countries now include wind catchers in their design.\n\nC. The Romans developed a very different approach, and their great achievement was concrete. Roman builders mixed lime, volcanic ash, water and chunks of rock into a material that could be poured into moulds and that hardened even under water. Combined with the arch, it allowed them to put up bridges, aqueducts, harbours and vast public buildings. The Colosseum in Rome, which opened in AD 80, stands on concrete foundations and uses concrete in some of its walls and vaults, alongside stone and brick. Several Roman harbour structures remain in the sea after almost two thousand years. After the Roman Empire declined, the recipe was largely forgotten in Europe, and modern concrete, which is based on a different kind of cement, was not developed until the nineteenth century.\n\nD. The Industrial Revolution brought new materials and, with them, new speed. The Iron Bridge in Shropshire, England, completed in 1779, was the first major bridge made of cast iron, and it showed engineers that metal could carry heavy loads over long distances. In 1851, an enormous exhibition hall of glass and iron, later known as the Crystal Palace, was built in London for the Great Exhibition. Its parts were made in factories and bolted together on site, and the finished building was more than 560 metres long. The construction took less than a year, which would have been impossible with stone. The building was later rebuilt in another part of London, where a fire destroyed it in 1936.\n\nE. The skyscraper needed two further inventions. The first was the safety elevator: in 1854, Elisha Otis demonstrated at a fair in New York that a lift platform would not fall even when its rope was cut, and passengers began to trust lifts. The second was the metal frame. In traditional masonry buildings the walls are load-bearing, so the taller the building, the thicker the walls at the bottom must be. A steel or iron skeleton changes this: the frame carries the weight, and the outer walls can be thin, or even made of glass. Chicago, rebuilt after a great fire in 1871, became the testing ground, and its Home Insurance Building, finished in 1885 and ten storeys tall when it opened, is often described as the first skyscraper.\n\nF. In the early twentieth century a reaction against decoration began. The Austrian architect Adolf Loos argued in an essay that ornament was wasteful, and the Bauhaus school, founded in Germany in 1919 by Walter Gropius, taught that a building's form should follow its purpose. Later, the German-born architect Ludwig Mies van der Rohe summed up the movement in three words: 'less is more'. Plain boxes of glass and steel spread around the world, and critics now complain that they have made many city centres look the same. Today architects are looking for alternatives. Mjøstårnet, in Brumunddal, Norway, completed in 2019, is about 85 metres tall and built mostly of timber, a material that stores carbon instead of releasing it. It suggests that the oldest building material may also be among the most modern.",
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for paragraph A.",
+     "opts": [
+      "i. Natural air conditioning in a hot climate",
+      "ii. How place and climate shaped early building",
+      "iii. Cities that rebuilt themselves after disaster",
+      "iv. A recipe lost and then reinvented",
+      "v. Factory-made parts and a new kind of speed",
+      "vi. Plainness replaces decoration, then doubts set in",
+      "vii. A frame that carries the weight, and a lift that makes it safe",
+      "viii. A material that outlasted the people who invented it"
+     ],
+     "a": "ii. How place and climate shaped early building",
+     "why": "A: mahalliy materiallar va iqlim — gapning asosiy mazmuni (mud brick, timber, stone, vernacular)."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for paragraph B.",
+     "opts": [
+      "i. Natural air conditioning in a hot climate",
+      "ii. How place and climate shaped early building",
+      "iii. Cities that rebuilt themselves after disaster",
+      "iv. A recipe lost and then reinvented",
+      "v. Factory-made parts and a new kind of speed",
+      "vi. Plainness replaces decoration, then doubts set in",
+      "vii. A frame that carries the weight, and a lift that makes it safe",
+      "viii. A material that outlasted the people who invented it"
+     ],
+     "a": "i. Natural air conditioning in a hot climate",
+     "why": "B: Yazd shamol minoralari va hovlilar — elektrsiz sovutish."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for paragraph C.",
+     "opts": [
+      "i. Natural air conditioning in a hot climate",
+      "ii. How place and climate shaped early building",
+      "iii. Cities that rebuilt themselves after disaster",
+      "iv. A recipe lost and then reinvented",
+      "v. Factory-made parts and a new kind of speed",
+      "vi. Plainness replaces decoration, then doubts set in",
+      "vii. A frame that carries the weight, and a lift that makes it safe",
+      "viii. A material that outlasted the people who invented it"
+     ],
+     "a": "viii. A material that outlasted the people who invented it",
+     "why": "C: Rim betoni ikki ming yildan keyin ham dengizda turibdi. iv — tuzoq: ‘retsept unutildi’ faqat oxirgi tafsilot, ‘qayta kashf’ haqida matnda aytilmagan."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for paragraph D.",
+     "opts": [
+      "i. Natural air conditioning in a hot climate",
+      "ii. How place and climate shaped early building",
+      "iii. Cities that rebuilt themselves after disaster",
+      "iv. A recipe lost and then reinvented",
+      "v. Factory-made parts and a new kind of speed",
+      "vi. Plainness replaces decoration, then doubts set in",
+      "vii. A frame that carries the weight, and a lift that makes it safe",
+      "viii. A material that outlasted the people who invented it"
+     ],
+     "a": "v. Factory-made parts and a new kind of speed",
+     "why": "D: Temir ko‘prik, Crystal Palace — zavodda tayyorlangan qismlar, «less than a year»."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for paragraph E.",
+     "opts": [
+      "i. Natural air conditioning in a hot climate",
+      "ii. How place and climate shaped early building",
+      "iii. Cities that rebuilt themselves after disaster",
+      "iv. A recipe lost and then reinvented",
+      "v. Factory-made parts and a new kind of speed",
+      "vi. Plainness replaces decoration, then doubts set in",
+      "vii. A frame that carries the weight, and a lift that makes it safe",
+      "viii. A material that outlasted the people who invented it"
+     ],
+     "a": "vii. A frame that carries the weight, and a lift that makes it safe",
+     "why": "E: lift va po‘lat karkas. iii — tuzoq: Chikago yong‘ini faqat tafsilot."
+    },
+    {
+     "t": "mcq",
+     "q": "Choose the correct heading for paragraph F.",
+     "opts": [
+      "i. Natural air conditioning in a hot climate",
+      "ii. How place and climate shaped early building",
+      "iii. Cities that rebuilt themselves after disaster",
+      "iv. A recipe lost and then reinvented",
+      "v. Factory-made parts and a new kind of speed",
+      "vi. Plainness replaces decoration, then doubts set in",
+      "vii. A frame that carries the weight, and a lift that makes it safe",
+      "viii. A material that outlasted the people who invented it"
+     ],
+     "a": "vi. Plainness replaces decoration, then doubts set in",
+     "why": "F: bezakka qarshi harakat, shisha-po‘lat qutilar, keyin tanqid va yog‘och minora."
+    },
+    {
+     "t": "tfng",
+     "q": "7. The Colosseum was built entirely of concrete.",
+     "a": "FALSE",
+     "why": "C: concrete «in some of its walls and vaults, alongside stone and brick» — butunlay emas."
+    },
+    {
+     "t": "tfng",
+     "q": "8. Modern concrete is based on the same recipe that the Romans used.",
+     "a": "FALSE",
+     "why": "C: zamonaviy beton «based on a different kind of cement»."
+    },
+    {
+     "t": "tfng",
+     "q": "9. Elisha Otis built the first working lift in the world.",
+     "a": "NOT GIVEN",
+     "why": "E: Otis xavfsiz lift namoyish qilgani aytilgan, ammo birinchi lift ekani aytilmagan."
+    },
+    {
+     "t": "short",
+     "q": "10. Mud-brick walls keep interiors cool because they take in heat ___. (ONE WORD)",
+     "a": "slowly",
+     "why": "A: «takes in heat slowly»."
+    },
+    {
+     "t": "short",
+     "q": "11. In some wind tower designs, the air passes over ___, which cools it further. (ONE WORD)",
+     "a": "water",
+     "why": "B: «the air passes over water»."
+    },
+    {
+     "t": "short",
+     "q": "12. The first major cast-iron bridge was built in ___, England. (ONE WORD)",
+     "a": "Shropshire",
+     "why": "D: «The Iron Bridge in Shropshire»."
+    },
+    {
+     "t": "short",
+     "q": "13. The Norwegian tower Mjøstårnet is built mostly of ___. (ONE WORD)",
+     "a": "timber",
+     "why": "F: «built mostly of timber»."
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "kind": "listening",
+   "title": "Listening 3-bo‘lim: tarixiy bekat haqida talabalar hisoboti",
+   "min": 20,
+   "tip": "Imtihon rejimi: audioni BIR marta tinglang. 3-bo‘lim — ikki talaba (ba’zan o‘qituvchi) muhokamasi. Tuzoq: bir kishi fikr aytadi, ikkinchisi rozi bo‘lmaydi yoki keyin fikrini o‘zgartiradi («I thought…, but actually…»). Savolni oldindan o‘qib, nimani so‘rayotganini (kim? nima uchun? qaysi qism?) belgilang va faqat YAKUNIY qarorni yozing.\n1–5: to‘g‘ri variant (A–C). 6–10: matching — hisobotning har qismi bilan nima qilishga qaror qilishdi (A–F; bitta variant ortiqcha).\nA. move it to an appendix  B. shorten it  C. check it with the tutor  D. add a photograph  E. rewrite it completely  F. leave it as it is",
+   "script": "A: Hi, Tom. Have you had a chance to look at the draft of our case study on Millbrook Station?\nB: I read it last night, Priya. Overall I thought it was good, but I have a few worries. The part I liked best was the history section.\nA: Really? I thought that was the weakest part, because I had to rely on one old newspaper article.\nB: Well, you made it clear where each fact came from, and the story of the station closing in 1968 is the most interesting thing in the whole report. What bothered me was the introduction. It goes on for nearly two pages before it says what the case study is actually about.\nA: Yes, Dr Okafor said the same about my last essay. I'll cut it down to one paragraph. Actually, no, it needs more than a cut. I'll write the whole thing again, starting with the question we are trying to answer.\nB: That sounds like the right approach. What about the interviews? You said you wanted to talk to the architect who designed the conversion.\nA: I did, but he died in 2015, so that's not possible. I wrote to the council instead, and all they sent back was a set of plans and a short statement.\nB: Hmm. Then the report could use some voices from ordinary people. A few quotations from the visitors who use the arts centre today would make it more lively.\nA: That's a good idea. I could stand outside on Saturday and ask people what they think of the building.\nB: Right. Now, the timeline on page three. It's accurate, but it looks very plain, just dates and words. Could we put in an old photograph of the station next to it?\nA: There's a lovely one from 1920 in the local library. I'll ask if we can use it.\nB: Great. And the floor plan? I know it took you ages to draw, but it's too detailed to be useful in the main text.\nA: I'd prefer to keep it near the front, though.\nB: Think about the reader, Priya. Most people want to see the conclusions first. If it goes at the back, it's still there for anyone who wants the detail.\nA: All right, you've convinced me. It can go in an appendix.\nB: And the budget table is fine. It's clear and short, so I wouldn't touch it.\nA: Good. What about the quotation from the council? I'm not sure I'm allowed to use it. It came in a private letter.\nB: Then it's better to ask Dr Okafor before the report goes in. She'll know the rules.\nA: I'll email her this afternoon. Finally, the conclusion. Honestly, I wrote it at midnight and I'm not happy with it.\nB: It does repeat the introduction almost word for word. Start again from the findings.\nA: Okay. Now, how should we divide the presentation next week?\nB: I think we should divide it by theme, not by who is talking. Let's do the building's design first, then its history, then how people use it today, and whoever knows a section best speaks.\nA: That makes sense. I'm happier with design anyway, and you can take today's use because of your photos.\nB: Fine. Let's meet on Thursday to practise.",
+   "voices": {
+    "A": "female",
+    "B": "male"
+   },
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "1. What does Tom like best about the draft?",
+     "opts": [
+      "the history section",
+      "the photographs",
+      "the conclusion"
+     ],
+     "a": "the history section",
+     "why": "«The part I liked best was the history section» (Priya uni eng zaif deydi — bu tuzoq)."
+    },
+    {
+     "t": "mcq",
+     "q": "2. What is Tom's criticism of the introduction?",
+     "opts": [
+      "It contains too many dates.",
+      "It takes too long to explain the purpose.",
+      "It does not mention the architect."
+     ],
+     "a": "It takes too long to explain the purpose.",
+     "why": "«goes on for nearly two pages before it says what the case study is actually about»."
+    },
+    {
+     "t": "mcq",
+     "q": "3. Why will Priya NOT interview the architect?",
+     "opts": [
+      "He has moved overseas.",
+      "He has refused to speak to her.",
+      "He is no longer alive."
+     ],
+     "a": "He is no longer alive.",
+     "why": "«he died in 2015»."
+    },
+    {
+     "t": "mcq",
+     "q": "4. What does Tom suggest adding to the report?",
+     "opts": [
+      "a comparison with another station",
+      "comments from visitors",
+      "a section about building costs"
+     ],
+     "a": "comments from visitors",
+     "why": "«a few quotations from the visitors who use the arts centre today»."
+    },
+    {
+     "t": "mcq",
+     "q": "5. How will they divide the presentation?",
+     "opts": [
+      "by theme",
+      "by who speaks better",
+      "by past and present"
+     ],
+     "a": "by theme",
+     "why": "«we should divide it by theme, not by who is talking»."
+    },
+    {
+     "t": "mcq",
+     "q": "6. The timeline",
+     "opts": [
+      "A. move it to an appendix",
+      "B. shorten it",
+      "C. check it with the tutor",
+      "D. add a photograph",
+      "E. rewrite it completely",
+      "F. leave it as it is"
+     ],
+     "a": "D. add a photograph",
+     "why": "«put in an old photograph of the station next to it» — D."
+    },
+    {
+     "t": "mcq",
+     "q": "7. The floor plan",
+     "opts": [
+      "A. move it to an appendix",
+      "B. shorten it",
+      "C. check it with the tutor",
+      "D. add a photograph",
+      "E. rewrite it completely",
+      "F. leave it as it is"
+     ],
+     "a": "A. move it to an appendix",
+     "why": "«It can go in an appendix» — A."
+    },
+    {
+     "t": "mcq",
+     "q": "8. The budget table",
+     "opts": [
+      "A. move it to an appendix",
+      "B. shorten it",
+      "C. check it with the tutor",
+      "D. add a photograph",
+      "E. rewrite it completely",
+      "F. leave it as it is"
+     ],
+     "a": "F. leave it as it is",
+     "why": "«I wouldn't touch it» — F."
+    },
+    {
+     "t": "mcq",
+     "q": "9. The quotation from the council",
+     "opts": [
+      "A. move it to an appendix",
+      "B. shorten it",
+      "C. check it with the tutor",
+      "D. add a photograph",
+      "E. rewrite it completely",
+      "F. leave it as it is"
+     ],
+     "a": "C. check it with the tutor",
+     "why": "«better to ask Dr Okafor before the report goes in» — C."
+    },
+    {
+     "t": "mcq",
+     "q": "10. The conclusion",
+     "opts": [
+      "A. move it to an appendix",
+      "B. shorten it",
+      "C. check it with the tutor",
+      "D. add a photograph",
+      "E. rewrite it completely",
+      "F. leave it as it is"
+     ],
+     "a": "E. rewrite it completely",
+     "why": "«Start again from the findings» — E."
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "kind": "writing",
+   "title": "Writing Task 2 (imtihon rejimi): fikr inshosi — ko‘rkam yangi binolar va shahar byudjeti",
+   "min": 40,
+   "task": "Write about the following topic.\n\nMany cities spend large sums of money on spectacular new buildings designed by famous architects. Some people think that this money would be better spent on basic services such as housing, transport and schools.\n\nTo what extent do you agree or disagree?\n\nWrite at least 250 words.",
+   "task_uz": "IMTIHON REJIMI: 40 daqiqa, lug‘atsiz, telefonsiz; 5 daqiqa reja, 30 daqiqa yozish, 5 daqiqa tekshirish. Savol «to what extent» — pozitsiyani aniq bildiring (partly agree ham bo‘ladi, lekin qaysi qismga rozi ekaningizni ayting).\n1) Kirish: mavzuni o‘z so‘zingiz bilan + pozitsiya.\n2) 1-abzas: nima uchun asosiy xizmatlar birinchi o‘rinda (xarajat oshib ketishi, uy-joy tanqisligi).\n3) 2-abzas: nima uchun ba’zi yangi binolar foydali (sayyohlar, mahalliy g‘urur) — bitta aniq misol bilan.\n4) Xulosa: shart bilan fikr (cheklangan summa, ochiq tanlov).\n5) Bugungi grammatika: modal fe’llar — should, ought to, can’t, may; modal + to yoki ikkita modal xatosi bo‘lmasin.",
+   "words": 250,
+   "model": "Few projects attract as much attention as a spectacular new building by a famous architect. Some people argue that such money should be spent on housing, transport and schools instead. I partly agree, because essential services must come first, but I do not believe that landmark buildings are a waste of money in every case.\n\nThe case against them is easy to understand. A city that cannot offer affordable homes or reliable buses is failing its residents, and a glittering museum will not solve a housing shortage. Moreover, the cost of ambitious buildings often rises far above the original budget, since unusual shapes demand special materials and complex engineering. When this happens, taxpayers pay for a symbol while ordinary services are cut. Schools, in particular, should never have to wait because a council has decided to impress visitors.\n\nNevertheless, a distinctive landmark can bring lasting economic benefits. The Guggenheim Museum in Bilbao, which opened in 1997, is widely credited with attracting visitors and investment to a city that had lost much of its heavy industry. The new income from hotels, restaurants and shops can then be used to improve the very services that critics want to protect. A well-designed building may also give residents a sense of pride and a shared identity, which is difficult to measure but valuable. It would be a mistake to assume that every such project must succeed, however; a city with no plan for how a building will be used can end up with an expensive empty shell.\n\nIn my view, cities should not be forced to choose between the two. Basic services ought to be funded first, and only then should a limited sum be set aside for landmarks, preferably chosen through an open competition and protected by strict cost limits. In this way, a city can improve everyday life and still invest in its future image.",
+   "check": [
+    "Pozitsiya kirishda aniq (partly agree) va xulosada bir xilmi?",
+    "Har abzasda bitta asosiy fikr va uni qo‘llab-quvvatlovchi misol bormi (Bilbao yoki o‘zingizning misolingiz)?",
+    "Modal fe’llar xatosiz: modal + to yo‘q, ikkita modal yo‘q (will can), should/ought to to‘g‘ri?",
+    "Kamida 4 ta band 7 collocation (landmark building, cost limits, sense of pride, essential services…)?",
+    "Faktlar to‘g‘ri yoki «widely credited» kabi ehtiyotkor ifoda bilan berilganmi?",
+    "250+ so‘z, 40 daqiqada yozildimi?"
+   ]
+  },
+  {
+   "id": "speaking",
+   "kind": "speaking",
+   "title": "Speaking 1-qism: uy va binolar (imtihon rejimi)",
+   "min": 15,
+   "part": 1,
+   "qs": [
+    "Do you live in a house or an apartment?",
+    "What do you like most about the building where you live?",
+    "Are there any old buildings in your town that you particularly like?",
+    "Would you prefer to live in an old building or a new one?"
+   ],
+   "model": "I live in an apartment on the fourth floor of a block that was built about thirty years ago. It is not particularly beautiful from the outside, but it's very practical, because the shops and the bus stop are just across the road.\n\nWhat I like most is the balcony. We've put a few plants there, and in the evening it's the quietest place in the flat. It looks onto a courtyard rather than the street, so there's hardly any traffic noise.\n\nYes, there's a small market hall in the centre of my town that was built over a hundred years ago. It has a lovely brick facade and a high glass roof, and it makes the whole street look more interesting. I'm glad the council decided to keep it.\n\nThat's a difficult choice. An old building usually has more character, but it can be cold in winter and expensive to repair. So, on balance, I'd prefer a newer one, as long as it's designed with some thought and not just a plain box.",
+   "phrases": [
+    "What I like most is…",
+    "It looks onto…",
+    "It has a lovely… facade",
+    "I'm glad the council decided to…",
+    "An old building usually has more character, but…",
+    "on balance, I'd prefer…",
+    "as long as it's designed with some thought",
+    "hardly any"
+   ],
+   "task_uz": "IMTIHON REJIMI: har savolga 20–30 soniya, to‘xtamasdan. Band 7: «ha/yo‘q» emas, fikr + sabab + qisqa misol. Ikkita narsani solishtirsangiz (old vs new) — «but» yoki «as long as» bilan cheklov qo‘shing. Grammatika: javobda modal fe’l ishlating (can be cold, would prefer, might be expensive) va modal + to xatosiga yo‘l qo‘ymang. Javobingizni telefoningizga yozib oling va keyin eshiting."
+  }
+ ]
+}

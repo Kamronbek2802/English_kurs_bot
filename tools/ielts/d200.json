@@ -1,0 +1,714 @@
+{
+ "day": 200,
+ "title": "Natijani kutish (takrorlash 4: passive va ko‘chirma gap)",
+ "focus": "Bugun natijani kutish lug‘ati (suspense, retake, setback, enquiry on results), passive va ko‘chirma gap takrori, TRUE/FALSE/NOT GIVEN va YES/NO/NOT GIVEN aralash qisqa Reading, Listening 2-qism uslubida natijalar haqida xabar, Task 2 da qisman rozilik uchun tayyor iboralar va Speaking 1-qismda ravon javoblar.",
+ "blocks": [
+  {
+   "id": "vocab",
+   "kind": "vocab",
+   "title": "Lug‘at: Natijani kutish",
+   "min": 15,
+   "words": [
+    {
+     "w": "anticipation",
+     "pos": "n",
+     "uz": "kutish, oldindan intilib kutish hissi",
+     "ex": "There was a mixture of anticipation and worry in the room on results day."
+    },
+    {
+     "w": "suspense",
+     "pos": "n",
+     "uz": "noaniqlik tufayli zo‘riqish",
+     "ex": "The suspense of waiting for the result was harder than the test itself."
+    },
+    {
+     "w": "on tenterhooks",
+     "pos": "idiom",
+     "uz": "xavotir bilan kutib; g‘ijimlanib",
+     "ex": "We were on tenterhooks until the results finally appeared."
+    },
+    {
+     "w": "distract yourself",
+     "pos": "phr",
+     "uz": "o‘zini chalg‘itmoq",
+     "ex": "Go for a walk or cook dinner to distract yourself while you wait."
+    },
+    {
+     "w": "overall band score",
+     "pos": "n",
+     "uz": "umumiy band balli",
+     "ex": "Your overall band score is the average of your four section scores."
+    },
+    {
+     "w": "enquiry on results",
+     "pos": "n",
+     "uz": "natijani qayta ko‘rib chiqish so‘rovi",
+     "ex": "If you disagree with a mark, you can submit an enquiry on results within a limited period."
+    },
+    {
+     "w": "retake",
+     "pos": "v",
+     "uz": "qayta topshirmoq",
+     "ex": "There is no limit to the number of times you may retake the test."
+    },
+    {
+     "w": "relieved",
+     "pos": "adj",
+     "uz": "yengil tortgan, xotirjam bo‘lgan",
+     "ex": "I felt relieved when I saw that my score was high enough."
+    },
+    {
+     "w": "thrilled",
+     "pos": "adj",
+     "uz": "juda xursand",
+     "ex": "She was thrilled to see 7.5 in Speaking."
+    },
+    {
+     "w": "come to terms with",
+     "pos": "phr v",
+     "uz": "bilan kelishmoq, qabul qilmoq",
+     "ex": "It took him a few days to come to terms with a lower score than he had hoped for."
+    },
+    {
+     "w": "stumbling block",
+     "pos": "n",
+     "uz": "yo‘ldagi to‘siq, g‘ov",
+     "ex": "A low score in one section can be a stumbling block, but it is not the end of your plans."
+    },
+    {
+     "w": "in limbo",
+     "pos": "phr",
+     "uz": "noaniq holatda, qaror kutib",
+     "ex": "While the results are pending, many candidates feel in limbo."
+    }
+   ],
+   "qs": [
+    {
+     "t": "gap",
+     "q": "He waited with ___ for the email that would show his score.",
+     "a": "anticipation",
+     "why": "anticipation — kutish, oldindan intilib kutish hissi."
+    },
+    {
+     "t": "gap",
+     "q": "I cannot bear the ___; please tell me my score now!",
+     "a": "suspense",
+     "why": "suspense — noaniqlik tufayli zo‘riqish."
+    },
+    {
+     "t": "gap",
+     "q": "She was ___ all morning while she waited for the phone call.",
+     "a": "on tenterhooks",
+     "why": "on tenterhooks — xavotir bilan kutib; g‘ijimlanib."
+    },
+    {
+     "t": "gap",
+     "q": "It helps to ___ with a hobby instead of checking your inbox every ten minutes.",
+     "a": "distract yourself",
+     "why": "distract yourself — o‘zini chalg‘itmoq."
+    },
+    {
+     "t": "gap",
+     "q": "The university asks for an ___ of at least 6.5.",
+     "a": "overall band score",
+     "why": "overall band score — umumiy band balli."
+    },
+    {
+     "t": "gap",
+     "q": "He asked for an ___ because his Writing score seemed too low.",
+     "a": "enquiry on results",
+     "why": "enquiry on results — natijani qayta ko‘rib chiqish so‘rovi."
+    },
+    {
+     "t": "gap",
+     "q": "If the score is lower than you need, you can ___ the test.",
+     "a": "retake",
+     "why": "retake — qayta topshirmoq."
+    },
+    {
+     "t": "gap",
+     "q": "The whole family was ___ when the long wait was over.",
+     "a": "relieved",
+     "why": "relieved — yengil tortgan, xotirjam bo‘lgan."
+    },
+    {
+     "t": "gap",
+     "q": "I was ___ to hear that I had reached my target.",
+     "a": "thrilled",
+     "why": "thrilled — juda xursand."
+    },
+    {
+     "t": "gap",
+     "q": "Give yourself time to ___ a disappointing result.",
+     "a": "come to terms with",
+     "why": "come to terms with — bilan kelishmoq, qabul qilmoq."
+    },
+    {
+     "t": "gap",
+     "q": "She treated the poor result as a temporary ___.",
+     "a": "stumbling block",
+     "why": "stumbling block — yo‘ldagi to‘siq, g‘ov."
+    },
+    {
+     "t": "gap",
+     "q": "Her plans were ___ until the report arrived.",
+     "a": "in limbo",
+     "why": "in limbo — noaniq holatda, qaror kutib."
+    },
+    {
+     "t": "mcq",
+     "q": "Quyidagi ma’noga qaysi so‘z yoki ibora mos? «kutish, oldindan intilib kutish hissi»",
+     "opts": [
+      "anticipation",
+      "distract yourself",
+      "enquiry on results",
+      "relieved"
+     ],
+     "a": "anticipation",
+     "why": "anticipation — kutish, oldindan intilib kutish hissi."
+    },
+    {
+     "t": "mcq",
+     "q": "Quyidagi ma’noga qaysi so‘z yoki ibora mos? «xavotir bilan kutib; g‘ijimlanib»",
+     "opts": [
+      "on tenterhooks",
+      "enquiry on results",
+      "relieved",
+      "come to terms with"
+     ],
+     "a": "on tenterhooks",
+     "why": "on tenterhooks — xavotir bilan kutib; g‘ijimlanib."
+    },
+    {
+     "t": "mcq",
+     "q": "Quyidagi ma’noga qaysi so‘z yoki ibora mos? «o‘zini chalg‘itmoq»",
+     "opts": [
+      "distract yourself",
+      "retake",
+      "thrilled",
+      "stumbling block"
+     ],
+     "a": "distract yourself",
+     "why": "distract yourself — o‘zini chalg‘itmoq."
+    },
+    {
+     "t": "mcq",
+     "q": "Quyidagi ma’noga qaysi so‘z yoki ibora mos? «natijani qayta ko‘rib chiqish so‘rovi»",
+     "opts": [
+      "enquiry on results",
+      "thrilled",
+      "stumbling block",
+      "anticipation"
+     ],
+     "a": "enquiry on results",
+     "why": "enquiry on results — natijani qayta ko‘rib chiqish so‘rovi."
+    },
+    {
+     "t": "mcq",
+     "q": "Quyidagi ma’noga qaysi so‘z yoki ibora mos? «qayta topshirmoq»",
+     "opts": [
+      "retake",
+      "come to terms with",
+      "in limbo",
+      "suspense"
+     ],
+     "a": "retake",
+     "why": "retake — qayta topshirmoq."
+    },
+    {
+     "t": "mcq",
+     "q": "Quyidagi ma’noga qaysi so‘z yoki ibora mos? «juda xursand»",
+     "opts": [
+      "thrilled",
+      "in limbo",
+      "suspense",
+      "distract yourself"
+     ],
+     "a": "thrilled",
+     "why": "thrilled — juda xursand."
+    },
+    {
+     "t": "mcq",
+     "q": "Quyidagi ma’noga qaysi so‘z yoki ibora mos? «bilan kelishmoq, qabul qilmoq»",
+     "opts": [
+      "come to terms with",
+      "anticipation",
+      "on tenterhooks",
+      "overall band score"
+     ],
+     "a": "come to terms with",
+     "why": "come to terms with — bilan kelishmoq, qabul qilmoq."
+    },
+    {
+     "t": "mcq",
+     "q": "Quyidagi ma’noga qaysi so‘z yoki ibora mos? «noaniq holatda, qaror kutib»",
+     "opts": [
+      "in limbo",
+      "on tenterhooks",
+      "overall band score",
+      "retake"
+     ],
+     "a": "in limbo",
+     "why": "in limbo — noaniq holatda, qaror kutib."
+    }
+   ]
+  },
+  {
+   "id": "grammar",
+   "kind": "grammar",
+   "title": "Takrorlash (4): majhul nisbat va ko‘chirma gap",
+   "min": 20,
+   "explain": "**Nega bu mavzu?** To‘rtinchi takror — **majhul nisbat (passive)** va **ko‘chirma gap (reported speech)**. Task 1 (jarayon, jadval) va Task 2 da passive ko‘p kerak; Speaking va Listening’da esa kimdir nima degani muhim.\n\n**1. Passive = be + V3**\nPresent: Results **are sent** by email. · Past: The test **was taken** in a large hall. · Future: Your result **will be released** next Friday. · Present Perfect: The results **have been sent**. · Continuous: The room **is being cleaned**.\nPassive ni ishlatamiz, qachonki ish egasi noma’lum yoki muhim emas: Papers **are marked** by trained examiners.\n✘ The test was took → ✔ was **taken**. ✘ will announce → ✔ will **be announced**.\nIt is said that… = People say that… (rasmiy uslub).\n\n**2. Ko‘chirma gap — zamon bir qadam orqaga**\nam/is → **was**; have finished → **had finished**; will → **would**; today → **that day**.\n«I am nervous,» she said. → She said (that) she **was** nervous.\n«I will call you.» → He said he **would** call me.\n\n**3. Savol → ko‘chirma**\nif/whether yoki so‘roq so‘zi + **oddiy gap tartibi** (ega + fe’l):\n«Do you feel ready?» → She asked **if I felt ready**.\n«Where is the room?» → He asked where **the room was**. (✘ where was the room)\n\n**4. Buyruq:** «Don’t be late.» → The teacher told us **not to** be late.\n**say / tell:** tell + shaxs (He **told** me…), say — shaxssiz (He **said** that…). ✘ He said me.\n\n**Tekshirish usuli:** passive da be + V3 bormi? Ko‘chirma da zamon orqaga surilganmi va savol tartibi oddiy gapga aylanganmi?",
+   "qs": [
+    {
+     "t": "mcq",
+     "q": "Results ___ to candidates by email.",
+     "opts": [
+      "are sent",
+      "send",
+      "are sending",
+      "sent"
+     ],
+     "a": "are sent",
+     "why": "Present passive: are + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "The test papers ___ marked by trained examiners.",
+     "opts": [
+      "are",
+      "is",
+      "have",
+      "do"
+     ],
+     "a": "are",
+     "why": "papers — ko‘plik: are marked."
+    },
+    {
+     "t": "gap",
+     "q": "The Speaking test ___ for quality checks. (record)",
+     "a": "is recorded",
+     "why": "Present passive: is recorded."
+    },
+    {
+     "t": "mcq",
+     "q": "Your result ___ next Friday.",
+     "opts": [
+      "will be released",
+      "will release",
+      "will released",
+      "is releasing"
+     ],
+     "a": "will be released",
+     "why": "Future passive: will be + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "The results have already ___ to the universities.",
+     "opts": [
+      "been sent",
+      "sent",
+      "being sent",
+      "send"
+     ],
+     "a": "been sent",
+     "why": "Present Perfect passive: have been + V3."
+    },
+    {
+     "t": "gap",
+     "q": "Correct the error: 'The test was took in a large hall.' → The test was ___ in a large hall.",
+     "a": "taken",
+     "why": "was + V3: taken."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence is passive?",
+     "opts": [
+      "The form was signed by the invigilator.",
+      "The invigilator signed the form.",
+      "The invigilator was signing the form.",
+      "The invigilator has signed the form."
+     ],
+     "a": "The form was signed by the invigilator.",
+     "why": "was signed — passive."
+    },
+    {
+     "t": "mcq",
+     "q": "Which sentence about languages is correct?",
+     "opts": [
+      "English is spoken in many countries.",
+      "English speaks in many countries.",
+      "English is speak in many countries.",
+      "English is speaking in many countries."
+     ],
+     "a": "English is spoken in many countries.",
+     "why": "Passive: is spoken."
+    },
+    {
+     "t": "gap",
+     "q": "Please wait outside. The room is ___ now. (clean)",
+     "a": "being cleaned",
+     "why": "Present Continuous passive: is being cleaned."
+    },
+    {
+     "t": "mcq",
+     "q": "This building ___ in 1990.",
+     "opts": [
+      "was built",
+      "built",
+      "is built",
+      "has been built"
+     ],
+     "a": "was built",
+     "why": "1990 — tugagan payt, passive: was built."
+    },
+    {
+     "t": "mcq",
+     "q": "'I am nervous,' she said. → She said that she ___ nervous.",
+     "opts": [
+      "was",
+      "is",
+      "will be",
+      "has been"
+     ],
+     "a": "was",
+     "why": "Ko‘chirma: am/is → was."
+    },
+    {
+     "t": "mcq",
+     "q": "'I have finished,' he said. → He said that he ___ finished.",
+     "opts": [
+      "had",
+      "has",
+      "have",
+      "was"
+     ],
+     "a": "had",
+     "why": "Present Perfect → Past Perfect."
+    },
+    {
+     "t": "gap",
+     "q": "'I will call you,' he said. → He said that he ___ call me.",
+     "a": "would",
+     "why": "will → would."
+    },
+    {
+     "t": "mcq",
+     "q": "'Do you feel ready?' she asked. → She asked me ___.",
+     "opts": [
+      "if I felt ready",
+      "if did I feel ready",
+      "did I feel ready",
+      "that I felt ready"
+     ],
+     "a": "if I felt ready",
+     "why": "Ha/yo‘q savol: if + oddiy tartib."
+    },
+    {
+     "t": "mcq",
+     "q": "'Where is the exam room?' he asked. → He asked where ___.",
+     "opts": [
+      "the exam room was",
+      "was the exam room",
+      "is the exam room",
+      "the exam room is being"
+     ],
+     "a": "the exam room was",
+     "why": "Savol tartibi yo‘qoladi, zamon orqaga."
+    },
+    {
+     "t": "gap",
+     "q": "'Don't be late,' the teacher told us. → The teacher told us ___ be late.",
+     "a": "not to",
+     "why": "Buyruq inkori: not to + fe’l."
+    },
+    {
+     "t": "mcq",
+     "q": "'Today is the day,' he said. → He said that ___ was the day.",
+     "opts": [
+      "that day",
+      "today",
+      "this day",
+      "tomorrow"
+     ],
+     "a": "that day",
+     "why": "Ko‘chirmada today → that day."
+    },
+    {
+     "t": "mcq",
+     "q": "She told ___ to wait outside.",
+     "opts": [
+      "us",
+      "to us",
+      "for us",
+      "with us"
+     ],
+     "a": "us",
+     "why": "tell + shaxs, predlog yo‘q."
+    },
+    {
+     "t": "gap",
+     "q": "Correct the error: 'He said me that he was ready.' → He ___ me that he was ready.",
+     "a": "told",
+     "why": "tell + shaxs: told me."
+    },
+    {
+     "t": "mcq",
+     "q": "She asked what time ___.",
+     "opts": [
+      "the test started",
+      "did the test start",
+      "does the test start",
+      "started the test"
+     ],
+     "a": "the test started",
+     "why": "Ko‘chirmada oddiy gap tartibi."
+    },
+    {
+     "t": "mcq",
+     "q": "People say that sleep helps memory. → It ___ that sleep helps memory.",
+     "opts": [
+      "is said",
+      "says",
+      "is saying",
+      "said"
+     ],
+     "a": "is said",
+     "why": "It is said that… — rasmiy passive."
+    },
+    {
+     "t": "gap",
+     "q": "Correct the error: 'The result will announce on Friday.' → The result will be ___ on Friday.",
+     "a": "announced",
+     "why": "will be + V3."
+    },
+    {
+     "t": "mcq",
+     "q": "The candidates ___ not allowed to use dictionaries.",
+     "opts": [
+      "are",
+      "is",
+      "do",
+      "have"
+     ],
+     "a": "are",
+     "why": "candidates — ko‘plik: are not allowed."
+    },
+    {
+     "t": "mcq",
+     "q": "I ___ a certificate when I finished the course.",
+     "opts": [
+      "was given",
+      "gave",
+      "was give",
+      "have given"
+     ],
+     "a": "was given",
+     "why": "Passive past: was given."
+    },
+    {
+     "t": "gap",
+     "q": "Correct the error: 'He asked me what was my score.' → He asked me what my score ___.",
+     "a": "was",
+     "why": "Ko‘chirmada savol tartibi yo‘q: what my score was."
+    }
+   ]
+  },
+  {
+   "id": "reading",
+   "kind": "reading",
+   "title": "Reading: Waiting for Your Results",
+   "min": 25,
+   "tip": "Qisqa mashq. Aralash savollar: TRUE/FALSE/NOT GIVEN (fakt), YES/NO/NOT GIVEN (muallif fikri), gap va variant. Fakt savollarida raqamlarga (thirteen days, two years), fikr savollarida «should», «it is worth» kabi so‘zlarga e’tibor bering.\n1–3: TRUE / FALSE / NOT GIVEN. 4–6: YES / NO / NOT GIVEN. 7: NO MORE THAN TWO WORDS. 8: variant.",
+   "text": "Waiting for Your Results\n\nThe test is over, the papers have been collected, and you have left the building. For many candidates, this is the moment when the real discomfort begins. During preparation there was always something to do: another passage, another essay, another list of words. After the test there is nothing to do except wait, and waiting can feel harder than studying. This article explains what happens to your papers, how long the process usually takes, and how to spend the days in between without losing your peace of mind.\n\nFirst, it helps to know what is happening behind the scenes. Listening and Reading papers are marked against an official answer key, and the number of correct answers is converted into a band score from one to nine. Writing and Speaking are assessed by trained examiners who use published descriptors for four criteria each. In Writing, for example, they look at task response, coherence and cohesion, vocabulary and grammar. The Speaking test is recorded, and the recording can be reviewed if a question about a result arises. Your overall band score is the average of the four section scores, rounded to the nearest half band, so scores such as 6.5 or 7.0 are possible, but 6.8 is not.\n\nSecond, timing. For the paper-based test, results are usually released about thirteen days after the test date. For the computer-delivered version, they usually arrive much faster, often within a few days. Your test centre will tell you the exact date and the way in which you can see the result, normally through an online account or by post. Candidates sometimes ask whether a friend may collect the result for them, but the rules about this differ from centre to centre, so you should ask your own centre. The official certificate, called the Test Report Form, is usually accepted by institutions for two years from the test date.\n\nThird, what to do if you are not satisfied. Candidates who believe that a mark is too low may submit an enquiry on results within a limited period after the result is published, and this normally involves a fee that is returned if the score changes. The procedure is calm and formal: the paper is checked again by a different person. Most scores stay the same, but a request is always possible, and it is worth knowing that it exists. Equally, there is no official limit on the number of times that a candidate may retake the test, and there is no compulsory waiting period. This means that a result is never a final verdict. It is a report of how you performed on a particular day.\n\nSo how should you spend the waiting days? The writer's first suggestion is to stay busy with ordinary life. Meet friends, go for a walk, cook a proper meal, return to a hobby you neglected during months of study. Distraction is not avoidance; it simply gives your mind a rest from a question that cannot be answered yet. The second suggestion is to resist the temptation to check the test in your head. Candidates often replay a question and decide that they got it wrong, but memory after a stressful event is unreliable, and no amount of replaying can change a paper that has already been handed in. The third suggestion is to avoid online rumours. Forums are full of people who claim that the test was unusually hard or unusually easy, and such comments say more about the person than about the test. Reading them will make the wait longer, not shorter.\n\nIt is also sensible to prepare for either outcome. If the score is as high as you hoped, you will know what to do next: send the report to the university or employer and begin planning. If it is lower, there will be a short period of disappointment, which is natural, and you should allow it. Then you can look at the four section scores, find the weakest, and decide whether to retake the test soon or after a few more weeks of focused practice. A disappointing number is a setback, but it is not a judgement on your intelligence or your ability to learn, and many successful students have needed more than one attempt.\n\nFinally, remember that your preparation has not been wasted, whatever the number says. You now read faster, write more clearly and speak more confidently than you did a year ago. Those skills will serve you in study, in work and in travel, long after the Test Report Form has expired. The result is only one picture of a single day. Your English belongs to you.",
+   "qs": [
+    {
+     "t": "tfng",
+     "q": "1. The overall band score is the average of the four section scores.",
+     "a": "TRUE",
+     "why": "2-abzas: «average of the four section scores, rounded to the nearest half band»."
+    },
+    {
+     "t": "tfng",
+     "q": "2. Candidates must wait at least six months before they can retake the test.",
+     "a": "FALSE",
+     "why": "4-abzas: «no compulsory waiting period»."
+    },
+    {
+     "t": "tfng",
+     "q": "3. Candidates can see their results only by post.",
+     "a": "FALSE",
+     "why": "3-abzas: natija «normally through an online account or by post» — faqat pochta emas."
+    },
+    {
+     "t": "ynng",
+     "q": "4. The writer thinks that checking online forums for rumours is a good way to pass the time.",
+     "a": "NO",
+     "why": "5-abzas: «Reading them will make the wait longer, not shorter»."
+    },
+    {
+     "t": "ynng",
+     "q": "5. The writer believes that a disappointing score says little about a person's ability to learn.",
+     "a": "YES",
+     "why": "6-abzas: «not a judgement on your intelligence or your ability to learn»."
+    },
+    {
+     "t": "ynng",
+     "q": "6. The writer recommends that candidates should prepare to retake the test as soon as possible.",
+     "a": "NOT GIVEN",
+     "why": "Muallif retake’ni variant sifatida aytadi («soon or after a few more weeks»), lekin «iloji boricha tezroq» deb tavsiya qilmaydi."
+    },
+    {
+     "t": "gap",
+     "q": "7. The Test Report Form is usually accepted for ___ years.",
+     "a": "two|2",
+     "why": "3-abzas: «accepted by institutions for two years»."
+    },
+    {
+     "t": "mcq",
+     "q": "8. Why does the writer say that waiting can feel harder than studying?",
+     "opts": [
+      "Because there is nothing to do except wait",
+      "Because the test papers are long",
+      "Because the results are always low",
+      "Because candidates must visit the centre again"
+     ],
+     "a": "Because there is nothing to do except wait",
+     "why": "1-abzas: «there is nothing to do except wait»."
+    }
+   ]
+  },
+  {
+   "id": "listening",
+   "kind": "listening",
+   "title": "Listening: Results Day Information (Part 2 uslubi)",
+   "min": 15,
+   "tip": "Qisqa mashq (Part 2): bitta ovozli xabar, javoblar ketma-ket. Raqamlar ko‘p: sanalar (thirteenth, fourth, eighteenth), pul (160), muddat (six weeks). Tuzoq: «three to five days» va «two or three weeks» — savol qaysisi haqida?\n1–10: variant yoki ONE WORD AND/OR A NUMBER.",
+   "script": "A: Thank you for calling the Greenfield Test Centre. This is a recorded message about results. Please listen carefully, because the information is different for each type of test.\nA: If you took the paper-based test, your results will be available on the thirteenth day after your test date. They will be published in your online account from nine o'clock in the morning, and the printed Test Report Form will be posted to the address that you gave when you registered. Please allow up to a week for the post.\nA: If you took the computer-delivered test, results are normally available within three to five days. You will receive an email with a link when your result is ready. Please check your junk folder if you do not see it.\nA: We cannot give results by telephone or by email attachment, and we cannot give a result to another person, even a family member, unless you have signed a form at the front desk in advance. This protects your private information.\nA: If you would like a second opinion on a mark, you can submit an enquiry on results. The fee is one hundred and sixty pounds, which is returned if your score changes. The application must be made within six weeks of the date on your result, and the answer normally comes after two or three weeks. Please note that you must submit the form online, and the front desk cannot accept it on paper.\nA: If you want to take the test again, you can book at any time. There is no waiting period, and you may choose the same centre or another one. The next available dates are the fourth and the eighteenth of next month. Booking closes seven days before each test.\nA: Your Test Report Form will normally be valid for two years. If you need extra copies for universities, you can request up to five copies free of charge when you register, or order further copies later for a small fee.\nA: Finally, if you have not received your result by the fifteenth day, please contact us on the number that you will hear after this message, and have your candidate number ready. This number is printed on your confirmation and has eight digits.\nA: Thank you for calling, and we wish you every success with your results.",
+   "voices": {
+    "A": "female"
+   },
+   "qs": [
+    {
+     "t": "short",
+     "q": "1. Paper-based results are available on day ___ after the test.",
+     "a": "thirteenth|13th|13",
+     "why": "«the thirteenth day»."
+    },
+    {
+     "t": "short",
+     "q": "2. They are published online from ___ o'clock in the morning.",
+     "a": "nine|9",
+     "why": "«from nine o'clock»."
+    },
+    {
+     "t": "short",
+     "q": "3. Computer-delivered results usually come in three to ___ days.",
+     "a": "five|5",
+     "why": "«within three to five days»."
+    },
+    {
+     "t": "mcq",
+     "q": "4. Where should candidates look if the email does not arrive?",
+     "opts": [
+      "in the junk folder",
+      "at the front desk",
+      "on the centre's website"
+     ],
+     "a": "in the junk folder",
+     "why": "«check your junk folder»."
+    },
+    {
+     "t": "mcq",
+     "q": "5. A result can be given to a family member only if you have ___.",
+     "opts": [
+      "signed a form at the front desk",
+      "sent an email",
+      "paid an extra fee"
+     ],
+     "a": "signed a form at the front desk",
+     "why": "«unless you have signed a form at the front desk in advance»."
+    },
+    {
+     "t": "short",
+     "q": "6. The enquiry fee is £___.",
+     "a": "160|one hundred and sixty",
+     "why": "«one hundred and sixty pounds»."
+    },
+    {
+     "t": "short",
+     "q": "7. The enquiry must be made within ___ weeks.",
+     "a": "six|6",
+     "why": "«within six weeks»."
+    },
+    {
+     "t": "mcq",
+     "q": "8. How can candidates submit the enquiry form?",
+     "opts": [
+      "online only",
+      "by post only",
+      "at the front desk"
+     ],
+     "a": "online only",
+     "why": "«you must submit the form online, and the front desk cannot accept it on paper»."
+    },
+    {
+     "t": "short",
+     "q": "9. Booking closes ___ days before each test.",
+     "a": "seven|7",
+     "why": "«Booking closes seven days before each test»."
+    },
+    {
+     "t": "short",
+     "q": "10. The candidate number has ___ digits.",
+     "a": "eight|8",
+     "why": "«has eight digits»."
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "kind": "writing",
+   "title": "Writing Task 2 (tayyor iboralar): to‘liq/qisman rozilik — muvaffaqiyatsizlik",
+   "min": 40,
+   "task": "You should spend about 40 minutes on this task.\n\nSome people say that failure is a necessary step towards success.\n\nTo what extent do you agree or disagree?\n\nWrite at least 250 words.",
+   "task_uz": "Takrorlash kuni: «tayyor iboralar». «To what extent do you agree?» — qisman rozilik (I largely agree…, although…).\n1) Kirish: mavzuni paraphrase qiling (It is often claimed that…) + pozitsiya: I largely agree with this view, because…, although I do not think that…\n2) 2-abzas — birinchi sabab (First, …): fikr → misol (a candidate who gets a low score…).\n3) 3-abzas — ikkinchi sabab (Second, …): fikr → misol.\n4) 4-abzas — cheklov: However, it would be an exaggeration to say that… (qarshi fikrni tan oling, lekin pozitsiyangiz o‘zgarmasin).\n5) Xulosa: In conclusion, I agree that… as long as…\n6) Majhul nisbat: mistakes are made / products were developed — kamida 2 ta passive gap.",
+   "words": 250,
+   "model": "It is often claimed that people cannot succeed without first failing at something. I largely agree with this view, because failure provides information, builds resilience and encourages people to try new approaches, although I do not think that it is the only path to success.\n\nFirst, failure shows us exactly what we need to improve. A candidate who gets a low score in Writing, for example, can read the feedback, identify the weak area, such as vocabulary, and then practise it. Without that experience, the same person might continue to rely on habits that do not work. In science and business, many important products were developed only after earlier designs failed, which suggests that mistakes are a normal part of progress.\n\nSecond, failure builds a stronger mindset. People who have never experienced a setback often fear any risk, whereas those who have bounced back from a disappointment know that they can survive one. This confidence allows them to take on harder challenges, such as studying abroad or starting a new career. A student who retakes a difficult exam and passes may feel more proud than one who passed easily, and this pride motivates further effort.\n\nHowever, it would be an exaggeration to say that failure is always necessary. Some people succeed through careful planning, good advice and steady practice without any major mistakes. Moreover, repeated failure without support can damage confidence, and some individuals give up altogether. Therefore, the way in which people respond to failure matters more than the failure itself.\n\nIn conclusion, I agree that failure is usually a valuable step towards success, as long as people reflect on it and keep trying. Schools and families should therefore teach young people to see setbacks as lessons rather than as final judgements.",
+   "check": [
+    "Pozitsiya aniq (largely agree) va kirish hamda xulosada bir xilmi?",
+    "Ikkita sabab har biri fikr + misol bilan bormi?",
+    "Cheklov abzasi (However, … exaggeration) bormi va pozitsiyani buzmaydimi?",
+    "Kamida 5 ta tayyor ibora (it is often claimed that, as long as, bounce back, setback…) bormi?",
+    "Kamida 2 ta to‘g‘ri passive bormi?",
+    "Sanalmaydigan otlarda xato yo‘qmi (feedback, advice, progress)?",
+    "250+ so‘z, 40 daqiqa?"
+   ]
+  },
+  {
+   "id": "speaking",
+   "kind": "speaking",
+   "title": "Speaking 1-qism: sabr va kutish (ishonch va ravonlik)",
+   "min": 5,
+   "part": 1,
+   "qs": [
+    "Are you a patient person?",
+    "What do you usually do when you have to wait?",
+    "Can you remember a time when you waited for something important?",
+    "Do you get anxious when you wait for news?"
+   ],
+   "model": "Yes, I think I'm quite patient, especially with people. For instance, I can explain the same thing to my younger brother three or four times without getting annoyed. But when I'm waiting in a queue, I do lose patience a little.\n\nWell, I usually look at my phone or listen to music. If I'm on a bus, I often read an article or reply to messages. I try not to just stare at the clock, because that makes the time feel much longer.\n\nI think it was when I waited for my university entrance result. I had to wait almost two weeks, and I felt on edge the whole time. In the end, I got a place, so it was worth the wait.\n\nIt depends. If it's something important, like exam results, then I can't help feeling a bit anxious. But if it's a small matter, like waiting for a parcel, then I don't mind at all.",
+   "phrases": [
+    "Yes, I think I'm quite…, especially with…",
+    "For instance, …",
+    "But when…, I do lose patience a little.",
+    "Well, I usually…",
+    "I try not to…, because…",
+    "I think it was when…",
+    "In the end, …",
+    "It depends. If…, then…"
+   ],
+   "task_uz": "«Ishonch va ravonlik»: 1-qism — 2–3 gap. Har javobda: javob → sabab yoki misol. «Yes/No» bilan to‘xtamang! Bugungi maqsad — «For instance, …» va «It depends. If…, then…» kabi tayyor qolipni ravon ishlatish. Telefonga yozib, tinglang: to‘xtashlar va «um» soni."
+  }
+ ]
+}
