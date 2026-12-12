@@ -8311,6 +8311,58 @@ async def cmd_skan(message: Message, command: CommandObject):
     asyncio.get_running_loop().create_task(skan_run(message.bot, message.from_user.id, ch, a, b, status))
 
 
+# ---------------------------- 📝 Referat boti reklamasi: har REKLAMA_KUN kunda (standart 3) REKLAMA_SOAT dan keyin hamma a'zolarga ----------------------------
+REK_BOT = (os.getenv("REKLAMA_BOT") or "Taqdimot_testlar_hujjatlar_bot").strip().lstrip("@")
+REK_KUN = int(os.getenv("REKLAMA_KUN") or 3)
+REK_AT = (os.getenv("REKLAMA_SOAT") or "19:00").strip()
+REK_MATN = [
+    "📝 <b>Referat, slayd yoki test kerakmi?</b>\n\n"
+    "Bizning yana bir botimiz buni bir neça daqiqada qilib beradi:\n"
+    "1️⃣ Mavzuni yozasiz\n2️⃣ Tilni va hajmni tanlaysiz\n3️⃣ Tayyor Word yoki PowerPoint fayl keladi\n\n"
+    f"👉 @{REK_BOT}",
+    "📊 <b>Ertaga taqdimot, slayd esa hali yöqmi?</b>\n\n"
+    "Botga mavzuni yozing — tayyor PowerPoint taqdimot keladi:\n"
+    "✅ Sarlavha va reja\n✅ Har slaydda qisqa, tuşunarli matn\n✅ Özbek, rus yoki ingliz tilida\n\n"
+    f"👉 @{REK_BOT}",
+    "📄 <b>Referat, mustaqil iş, kurs işi</b> — Word formatida, tayyor holda:\n"
+    "• Titul varağı va reja\n• Kiriş, asosiy qism, xulosa\n• Foydalanilgan adabiyotlar\n\n"
+    "Faylni oçib, xohlagan joyini özgartirişingiz mumkin.\n\n"
+    f"👉 @{REK_BOT}",
+    "✅ <b>Testga tayyorlanyapsizmi?</b>\n\n"
+    "Mavzuni yozing — bot javoblari bilan test tuzib beradi. Öqituvçilar uçun ham qulay: "
+    "nazorat işi va testlarni tez tayyorlaydi.\n\n"
+    f"👉 @{REK_BOT}",
+]
+
+
+async def reklama_tick(bot, n: datetime):
+    if not bot or os.getenv("NO_TELEGRAM") or not REK_BOT or n.strftime("%H:%M") < REK_AT:
+        return
+    last = await kv_get("reklama_last")
+    if last and (n.date() - date.fromisoformat(last)).days < REK_KUN:
+        return
+    await kv_set("reklama_last", d_iso(n.date()))      # xato bo'lsa ham shu davrda qayta yubormaydi
+    i = int(await kv_get("reklama_n") or 0)
+    await kv_set("reklama_n", str(i + 1))
+    asyncio.get_running_loop().create_task(reklama_send(bot, i))   # yuborish fonda: 30 soniyalik tsiklni to'xtatmasin
+
+
+async def reklama_send(bot, i: int):
+    body = REK_MATN[i % len(REK_MATN)]
+    kb = InlineKeyboardMarkup(inline_keyboard=[[InlineKeyboardButton(text="📝 Botni oçiş", url=f"https://t.me/{REK_BOT}?start=kurs")]])
+    ok = bad = 0
+    for u in list(_members):
+        if (_members.get(u) or {}).get("blocked"):
+            continue
+        try:
+            await bot.send_message(u, body, reply_markup=kb, disable_web_page_preview=True)
+            ok += 1
+        except Exception:
+            bad += 1
+        await asyncio.sleep(0.05)
+    log.info("📝 reklama #%s: %s ta, yetmadi %s", i % len(REK_MATN) + 1, ok, bad)
+
+
 async def tick(bot: Bot):
     n = now()
     try:
@@ -8330,6 +8382,10 @@ async def tick(bot: Bot):
         await bkc_tick(bot, n)
     except Exception:
         log.exception("Zaxira kanali")
+    try:
+        await reklama_tick(bot, n)
+    except Exception:
+        log.exception("Reklama")
 
 
 async def loop(bot: Bot):
