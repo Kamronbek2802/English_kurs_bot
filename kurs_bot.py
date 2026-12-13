@@ -1118,7 +1118,7 @@ def _norm_ans(s) -> str:
     s = s.replace("İ", "i").lower().replace("ı", "i").replace("ё", "е").replace("’", "'").replace("‘", "'").strip()          # ruscha: ё o'rniga е ham to'g'ri
     s = re.sub(r"[^\w' ]+", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
-    return re.sub(r"^(the|a|an) ", "", s)
+    return re.sub(r"^(the|a|an) ", "", s).replace(" ", "")          # ortiqcha bo'shliq xato emas
 
 
 def ans_ok(q: dict, given) -> bool:
