@@ -2325,9 +2325,8 @@ async def f_kurs_answer(request, body):
     # Writing / Speaking
     text = str(body.get("text") or "").strip()[:6000]
     nw = len(text.split())
-    need = int(b.get("min_words") or 20)
-    if b["kind"] == "writing" and nw < need:
-        raise FamError(f"Kamida {need} so‘z yozing — keyin tekshiramiz.")
+    if b["kind"] == "writing" and nw < 1:
+        raise FamError("Javobingizni yozing — keyin topshiring.")
     if body.get("ai") and kurs_lang(key) != "en":
         raise FamError("SI tekshiruvi hozircha faqat ingliz tili kursida.")
     fb, band = None, None
