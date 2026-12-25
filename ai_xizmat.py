@@ -259,10 +259,10 @@ def _est(system, messages, out):
     return (len(system) + sum(len(str(m.get("content") or "")) for m in messages) + len(out)) // 3
 
 
-async def complete(system, messages, max_tokens=1500, check=None):
-    """(matn, token). check(matn) False bo'lsa (masalan, JSON buzuq) — keyingi xizmat; ko'pi bilan 3 ta yaroqsiz javob."""
+async def complete(system, messages, max_tokens=1500, check=None, bepul=False):
+    """bepul=True — pullik Claude chaqirilmaydi (yordamchi robot). (matn, token). check(matn) False bo'lsa (masalan, JSON buzuq) — keyingi xizmat; ko'pi bilan 3 ta yaroqsiz javob."""
     t0, bad, last = time.time(), 0, ""
-    slots = _slots()
+    slots = [x for x in _slots() if not bepul or x[0] != "anthropic"]
     if not slots:
         raise _none_error()
     async with aiohttp.ClientSession(trust_env=True) as s:

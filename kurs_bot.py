@@ -31,6 +31,7 @@ from zoneinfo import ZoneInfo
 from aiohttp import web
 
 import ai_xizmat as AI
+import robot_ai
 from aiogram import Bot, Dispatcher, F, Router
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ChatType, ParseMode
@@ -2597,6 +2598,18 @@ async def ask_finish(uid, key, c, q, txt, tok, last_a) -> dict:
     return {"ok": True, "answer": tutor_clean(txt), "coins": await coins_out(uid, key, got), "left": max(0, KURS_ASK_DAY + await ask_extra(uid, key) - await kurs_ai_used(uid, "user"))}
 
 
+@api
+async def f_robot(request, body):
+    """🤖 Yordamchi robot: ilovadan foydalanish savoliga bepul AI javobi (robot_ai.py)."""
+    await ai_day()
+    try:
+        return await robot_ai.javob(request["uid"], body)
+    except robot_ai.Xato as e:
+        raise FamError(str(e), e.status)
+    finally:
+        await ai_save()
+
+
 def init_uid(request):
     """@api bilan bir xil tekshiruv (oqimli javoblar uchun)."""
     try:
@@ -4194,8 +4207,10 @@ def add_routes(app: web.Application, bot):
     app.router.add_get("/app/ru/{b}/{name}", page_ru_img)
     app.router.add_get("/app/vid/{name}", page_vid)
     app.router.add_get("/app/story/{name}", page_story)
+    robot_ai.ulash(app)
     app.router.add_post("/fapi/story", f_story)
     app.router.add_post("/fapi/kurs/ask_stream", f_kurs_ask_stream)
+    app.router.add_post("/fapi/robot", f_robot)
     app.router.add_post("/fapi/presence", f_presence)
     app.router.add_post("/fapi/clientlog", f_clientlog)
     app.router.add_get("/fapi/batch", f_batch)
