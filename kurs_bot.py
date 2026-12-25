@@ -9,6 +9,7 @@ hikoyalar, mock imtihonlar, SI ustoz (Writing/Speaking tekshiruvi), so'z duellar
 Oila botining (maktab-vazifa-bot / family.py) kurs qismidan ajratib olingan.
 """
 import asyncio
+import ctypes
 import hashlib
 import html
 import json
@@ -16,7 +17,11 @@ import logging
 import os
 import re
 import sys
+import threading
 import time
+import zlib
+from collections import OrderedDict
+from collections.abc import Mapping
 from contextvars import ContextVar
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -1051,6 +1056,72 @@ FREE_KINDS = ("writing", "speaking")
 _kurs: dict = {}
 
 
+class _Dars(Mapping):
+    """Bitta dars, mock yoki lug'at uniti: xotirada zlib bilan siqilgan JSON holida turadi, og'ir maydoni so'ralganda ochiladi.
+    Oddiy maydonlar (title, kind, pic...) va `m` (ro'yxat sahifalariga kerakli sanoqlar) ochiq — hamma darsni aylanib chiqish arzon.
+    Faqat o'qish uchun. Shu usul server xotirasini ~120 MB tejaydi (hamma kurslar oddiy dict holida ~150 MB edi)."""
+    __slots__ = ("z", "ochiq", "kalit", "m")
+    _oxirgi: OrderedDict = OrderedDict()          # oxirgi ochilganlari: {id: (dars, dict)}
+    _qulf = threading.Lock()                      # hd_index alohida oqimda ishlaydi
+    SONI = 40
+
+    def __init__(self, d: dict, m: dict):
+        self.z = zlib.compress(json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode("utf-8"), 6)
+        self.ochiq = {k: v for k, v in d.items() if v is None or isinstance(v, (str, int, float)) and len(str(v)) <= 200}
+        self.kalit = tuple(sys.intern(k) for k in d)
+        self.m = m
+
+    def toliq(self) -> dict:
+        k = id(self)
+        with self._qulf:
+            x = self._oxirgi.get(k)
+            if x:
+                self._oxirgi.move_to_end(k)
+                return x[1]
+        d = json.loads(zlib.decompress(self.z))
+        with self._qulf:
+            self._oxirgi[k] = (self, d)           # self saqlanadi — id qayta ishlatilib qolmaydi
+            while len(self._oxirgi) > self.SONI:
+                self._oxirgi.popitem(last=False)
+        return d
+
+    def __getitem__(self, k):
+        if k in self.ochiq:
+            return self.ochiq[k]
+        if k not in self.kalit:
+            raise KeyError(k)
+        return self.toliq()[k]
+
+    def __contains__(self, k):
+        return k in self.kalit
+
+    def __iter__(self):
+        return iter(self.kalit)
+
+    def __len__(self):
+        return len(self.kalit)
+
+
+def _kun(L: dict) -> _Dars:
+    bl = L.get("blocks") or []
+    return _Dars(L, {"ids": tuple(b["id"] for b in bl),
+                     "nw": sum(1 for b in bl if isinstance(b.get("words"), list) for w in b["words"] if isinstance(w, dict) and w.get("w") and w.get("uz"))})
+
+
+def _unit(x: dict) -> _Dars:
+    ws = x.get("words") or []
+    return _Dars(x, {"ex": tuple(k["id"] for k in x.get("blocks") or [] if k.get("k") == "ex"), "nw": len(ws), "pic": ws[0].get("pic") if ws else "",
+                     "story": bool(x.get("story")), "gs": bool(x.get("gs")), "cover": (x.get("gs") or {}).get("cover")})
+
+
+def xotira_qaytar():
+    """Yuklashdan bo'shagan xotirani tizimga qaytaradi (Linux/glibc; boshqa joyda — hech narsa)."""
+    try:
+        ctypes.CDLL(None).malloc_trim(0)
+    except (AttributeError, OSError, TypeError):
+        pass
+
+
 def kurs_load():
     _kurs.clear()
     if not KURS_DIR.exists():
@@ -1065,14 +1136,14 @@ def kurs_load():
         for f in sorted(d.glob("w*.json")):
             try:
                 for L in json.loads(f.read_text(encoding="utf-8")):
-                    days[int(L["day"])] = L
+                    days[int(L["day"])] = _kun(L)
             except Exception as e:
                 log.warning("Kurs darslari o'qilmadi (%s): %s", f.name, e)
         mocks = {}
         for f in sorted(d.glob("m*.json")):
             try:
                 m = json.loads(f.read_text(encoding="utf-8"))
-                mocks[int(m["n"])] = m
+                mocks[int(m["n"])] = _Dars(m, {})
             except Exception as e:
                 log.warning("Mock o'qilmadi (%s): %s", f.name, e)
         try:
@@ -1293,7 +1364,7 @@ async def kurs_prog(uid, key) -> dict:
 
 def _day_blocks(c, n) -> list:
     L = c["days"].get(n)
-    return [b["id"] for b in L["blocks"]] if L else []
+    return list(L.m["ids"]) if L else []
 
 
 def kurs_summary(c, prog: dict, enr) -> dict:
@@ -2050,7 +2121,7 @@ async def aud_status(course) -> dict:
         lg_load()
     for b, bk in sorted(_lg.items()):                  # Lug‘at audiosi: har 15 unitga bitta paket
         # faqat so'zli unitlar — grammatika kitoblarida (Round-Up, Grammarway, Destination) ovozli so'z paketi yo'q va kerak emas
-        stems += sorted({lg_pack(b, u) for u, x in bk["units"].items() if (x or {}).get("words")}, key=lambda n: (len(n), n))
+        stems += sorted({lg_pack(b, u) for u, x in bk["units"].items() if x.m["nw"]}, key=lambda n: (len(n), n))
     reg = {n: i for (c, n), i in (await aud_registered()).items() if c == course}
     files = []
     for st in stems:
@@ -2655,9 +2726,9 @@ def kurs_post_load(c: dict):
         if not m:
             continue
         keep = [{**b, "title": re.sub(r"^Haftalik test:\s*", "", b["title"])} for b in L["blocks"] if b["kind"] == "review"]
-        c["days"][n] = {**L, "title": f"{m['title']}: to‘liq imtihon",
+        c["days"][n] = _kun({**L, "title": f"{m['title']}: to‘liq imtihon",
                         "focus": "Haftaning so‘zlarini takrorlang, so‘ng haqiqiy imtihon sharoitida to‘liq mock: Listening, Reading, Writing, Speaking. Bo‘limlarni bugun yoki ertaga topshirish mumkin.",
-                        "blocks": keep + [{"id": "mock", "kind": "mock", "title": f"{m['title']} — to‘liq IELTS", "min": sum(MOCK_LIMIT.values()) - 2, "mock": m["n"]}]}
+                        "blocks": keep + [{"id": "mock", "kind": "mock", "title": f"{m['title']} — to‘liq IELTS", "min": sum(MOCK_LIMIT.values()) - 2, "mock": m["n"]}]})
 
 
 def kurs_get_mock(c, n):
@@ -4556,7 +4627,7 @@ def lg_load():
             try:
                 d = json.loads(f.read_text(encoding="utf-8"))
                 b = int(d["book"])
-                units = {int(u["u"]): u for u in d["units"]}
+                units = {int(u["u"]): _unit(u) for u in d["units"]}
                 new[b] = {"b": b, "level": d.get("level") or LG_LEVEL.get(b, ""), "units": units,
                           "series": d.get("series") or dd.name, "title": d.get("title") or f"{b}-kitob"}
             except Exception as e:
@@ -4647,6 +4718,7 @@ async def _prewarm():
     """Og'ir fayllarni (kitoblar, ilova sahifasi) ishga tushishda fonda tayyorlab qo'yish — birinchi foydalanuvchi kutib qolmasin."""
     try:
         await asyncio.to_thread(lg_load)
+        await asyncio.to_thread(xotira_qaytar)
         log.info("📚 Kitoblar xotiraga yuklandi: %d ta", len(_lg))
     except Exception:
         log.exception("Kitoblarni oldindan yuklab bo'lmadi")
@@ -4692,7 +4764,7 @@ def lg_is_ru(b) -> bool:
 
 def lg_ru_pct(x, bp) -> int:
     """Grammatika bo'limi natijasi: ≥80% bajarilgan mashqlar ulushi (%)."""
-    ids = [k["id"] for k in x.get("blocks", []) if k.get("k") == "ex"]
+    ids = x.m["ex"]
     return round(100 * sum(1 for i in ids if bp.get(i, 0) >= 80) / len(ids)) if ids else 0
 
 
@@ -4704,7 +4776,7 @@ def lg_book_work(bk, pb) -> tuple:
     tot, got = 0, []
     for u, x in bk["units"].items():
         bp = pb.get(u, {})
-        ids = [k["id"] for k in x.get("blocks", []) or [] if k.get("k") == "ex"] if bk["series"] in LG_GRAM             else LG_VOC_EX + (["story"] if x.get("story") else []) + (LG_GS_EX if x.get("gs") else [])
+        ids = list(x.m["ex"]) if bk["series"] in LG_GRAM             else LG_VOC_EX + (["story"] if x.m["story"] else []) + (LG_GS_EX if x.m["gs"] else [])
         tot += len(ids)
         got += [bp[i] for i in ids if i in bp]
     return tot, got
@@ -4752,15 +4824,15 @@ async def f_lugat(request, body):
         pb, units = P.get(b, {}), []
         for u in sorted(bk["units"]):
             x, bp = bk["units"][u], pb.get(u, {})
-            units.append({"u": u, "title": x.get("title") or f"Unit {u}", "pic": x.get("pic") or (x["words"][0].get("pic") if x.get("words") else "") or "📘",
-                          "cover": (x.get("gs") or {}).get("cover"),
-                          "kind": x.get("kind"), "nex": sum(1 for k in x.get("blocks", []) if k.get("k") == "ex"),
+            units.append({"u": u, "title": x.get("title") or f"Unit {u}", "pic": x.get("pic") or x.m["pic"] or "📘",
+                          "cover": x.m["cover"],
+                          "kind": x.get("kind"), "nex": len(x.m["ex"]),
                           "test": lg_ru_pct(x, bp) if bk["series"] in LG_GRAM else bp.get("test", 0), "n": len([k for k in bp if k not in ("test", "exam")]), "open": lg_open(P, b, u),
                           "exam": bp.get("exam") if u % 5 == 0 else None})
         passed = sum(1 for x in units if x["test"] >= 80)
         ex_tot, ex_got = lg_book_work(bk, pb)
         books.append({"b": b, "level": bk["level"], "units": units, "passed": passed, "total": len(units), "series": bk["series"], "title": bk["title"],
-                      "words": sum(len(x.get("words", [])) for x in bk["units"].values()),
+                      "words": sum(x.m["nw"] for x in bk["units"].values()),
                       # 📊 kitob bo'yicha: necha foizi ishlangan (bajarilgan mashqlar) va qanchalik to'g'ri (eng yaxshi natijalar o'rtachasi)
                       "ex_total": ex_tot, "ex_done": len(ex_got),
                       "done_pct": (max(1, round(100 * len(ex_got) / ex_tot)) if ex_got else 0) if ex_tot else 0,
@@ -5544,7 +5616,7 @@ async def hd_scope(src, uid, sp, us, tp, ds):
         days = [n for n in _ints(ds) if n in c["days"]]
         if not days:
             om, op_ = await kurs_dpct(uid, key, c), await kurs_dpct(sp, key, c)
-            days = [n for n in sorted(c["days"]) if max(om.get(n, 0), op_.get(n, 0)) >= HD_PASS and len(kurs_day_words(c, n)) >= 4]
+            days = [n for n in sorted(c["days"]) if max(om.get(n, 0), op_.get(n, 0)) >= HD_PASS and c["days"][n].m["nw"] >= 4]
             if not days:
                 raise FamError("Hali birorta kun o‘tilmagan — kunni pastdan tanlang.")
         if not ds:
@@ -5705,7 +5777,7 @@ async def hd_info(uid, sp) -> dict:
     key, c = await hd_kurs(uid, sp)
     if c:
         pm, po = await kurs_dpct(uid, key, c), await kurs_dpct(sp, key, c)
-        kd = {"days": [[n, ((c["days"][n].get("title") or "")[:60]), pm.get(n, 0), po.get(n, 0)] for n in sorted(c["days"]) if len(kurs_day_words(c, n)) >= 4]}
+        kd = {"days": [[n, ((c["days"][n].get("title") or "")[:60]), pm.get(n, 0), po.get(n, 0)] for n in sorted(c["days"]) if c["days"][n].m["nw"] >= 4]}
     rows = [dict(r) for r in await db.fetch("SELECT rk, n, ok, duels, wins FROM duel_ref WHERE user_id=?", uid)]
     weak = sorted((r for r in rows if r["n"] >= 3 and r["ok"] / r["n"] < 0.75), key=lambda r: (r["ok"] / r["n"], -r["n"]))
     stats = sorted(rows, key=lambda r: (-r["duels"], -r["n"]))[:8]
