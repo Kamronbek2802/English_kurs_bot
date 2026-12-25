@@ -593,6 +593,7 @@ html:has(.kpage){overflow-anchor:none}.kolder{align-self:center;flex:none;backgr
 
 
 .dban{display:block;width:100%;text-align:left;border-radius:18px;padding:13px 14px;margin-bottom:10px;background:var(--sheet);border:1px solid var(--line);box-shadow:var(--sh)}
+.dallw{display:flex;justify-content:flex-end;margin:0 0 8px}.dall{display:inline-flex;align-items:center;min-height:36px;padding:0 13px;border-radius:12px;background:var(--sheet);border:1px solid var(--line);color:var(--bad);font-weight:600;font-size:13.5px}.dall:disabled{opacity:.5}.dtop .dall{width:100%;justify-content:center;margin-top:8px}
 .dban>div:first-child{display:flex;flex-direction:column;gap:2px;margin-bottom:10px}.dban small{font-size:11.5px;color:var(--ink-2);font-weight:600;letter-spacing:.02em}.dban b{font:600 17px/1.25 var(--display)}
 .dban.in{background:linear-gradient(135deg,var(--sp-soft),var(--both-soft));border-color:transparent;animation:dpulse 1.6s ease-in-out infinite}
 .dban.hub{display:flex;align-items:center;gap:10px}.dban.hub>div:first-child{flex:1;margin:0}.dban.hub em{font-style:normal;font-weight:600;color:var(--sp-ink);white-space:nowrap;font-size:13.5px}
@@ -1866,6 +1867,7 @@ async function renderKursDuel(d){
   const fmt = r => r ? `${r.ok}/${r.n}${r.ms ? ` · ${Math.round(r.ms / 1000)} s` : ""}` : "hali o‘ynamadi";
   const res = h => h.winner === S.me.id ? "🏆" : h.winner === 0 ? "🤝" : "💪";
   $("#app").innerHTML = kBack("⚔️ So‘z dueli") + `
+    ${dAllHtml(L)}
     ${inv.map(m => `<div class="dban in"><div><small>${DM[m.mode][0]} ${DM[m.mode][1]} · ${fmtS(m.expires - dNow())} ichida</small><b>${esc(m.from_name)} sizni duelga chaqiryapti!</b></div>
       <div class="two"><button class="btn ghost" data-dno="${m.id}">Rad etish</button><button class="btn" data-dok="${m.id}">⚔️ Qabul qilish</button></div></div>`).join("")}
     ${chIn.map(m => `<div class="dban ch"><div><small>📨 Chaqiruv</small><b>${m.mine ? "Siz chaqiruv yaratdingiz" : `${esc(m.from_name)} sizga chaqiruv yubordi`}${m.op_fin ? `: ${m.op_fin.ok}/${m.n} · ${Math.round(m.op_fin.ms / 1000)} s` : ""}</b></div>
@@ -2040,6 +2042,7 @@ async function renderHDuel(fetch = true){
   const histHtml = L.hist.length ? `<span class="lbl">Oxirgi duellar</span><div class="card" style="padding:6px 12px">${L.hist.map(h => `<div class="rowx hdst"><span>${h.winner === me ? "🏆" : h.winner === 0 ? "🤝" : "💪"} ${esc(h.op_name || "")}<small class="muted">${esc(h.label || h.mode_t)} · ${uzD(h.at)}</small></span><b>${h.me} : ${h.op}</b>${h.req ? `<button class="ico" data-rm="${h.id}" aria-label="${h.winner === me ? "Yana" : "Revansh"}">🔁</button>` : ""}</div>`).join("")}</div>` : "";
 
   $("#app").innerHTML = kBack("⚔️ Duel markazi") + `
+    ${dAllHtml(L)}
     ${inv.map(m => `<div class="dban in"><div><small>${DM[m.mode][0]} ${DM[m.mode][1]}${m.cfg && m.cfg.label ? ` · ${esc(m.cfg.label)}` : ""}</small><b>${esc(m.from_name)} sizni duelga chaqiryapti!</b>${hdWarnHtml(m)}</div>
       <div class="two"><button class="btn ghost" data-dno="${m.id}">Rad etish</button><button class="btn" data-dok="${m.id}">⚔️ Qabul qilish</button></div></div>`).join("")}
     ${chIn.map(m => `<div class="dban ch"><div><small>📨 Chaqiruv${m.cfg && m.cfg.label ? ` · ${esc(m.cfg.label)}` : ""}</small><b>${m.mine ? "Siz chaqiruv yaratdingiz" : `${esc(m.from_name)} sizga chaqiruv yubordi`}</b>${m.mine ? "" : hdWarnHtml(m)}</div>
@@ -3936,6 +3939,7 @@ async function renderLgDuel(){
   const chIn = L.open.filter(m => m.state === "async" && !m.my_fin), chWait = L.open.filter(m => m.state === "async" && m.my_fin);
   const res = h => h.winner === S.me.id ? "🏆" : h.winner === 0 ? "🤝" : "💪";
   $("#app").innerHTML = kBack("⚔️ Lug‘at dueli", "ldBack") + `
+    ${dAllHtml(L)}
     ${inv.map(m => `<div class="dban in"><div><small>${DM[m.mode][0]} ${DM[m.mode][1]} · ${fmtS(m.expires - dNow())} ichida</small><b>${esc(m.from_name)} sizni lug‘at dueliga chaqiryapti!</b></div>
       <div class="two"><button class="btn ghost" data-dno="${m.id}">Rad etish</button><button class="btn" data-dok="${m.id}">⚔️ Qabul qilish</button></div></div>`).join("")}
     ${chIn.map(m => `<div class="dban ch"><div><small>📨 Chaqiruv</small><b>${m.mine ? "Siz chaqiruv yaratdingiz" : `${esc(m.from_name)} sizga chaqiruv yubordi`}${m.op_fin ? `: ${m.op_fin.ok}/${m.n} · ${Math.round(m.op_fin.ms / 1000)} s` : ""}</b></div>
@@ -3981,6 +3985,7 @@ async function renderArDuel(){
   const chIn = L.open.filter(m => m.state === "async" && !m.my_fin), chWait = L.open.filter(m => m.state === "async" && m.my_fin);
   const res = h => h.winner === S.me.id ? "🏆" : h.winner === 0 ? "🤝" : "💪";
   $("#app").innerHTML = header(`${lgU().n} dueli`, `${lgU().S} so‘z bellashuvi`) + `<div id="arDu">
+    ${dAllHtml(L)}
     ${inv.map(m => `<div class="dban in"><div><small>${DM[m.mode][0]} ${DM[m.mode][1]} · ${fmtS(m.expires - dNow())} ichida</small><b>${esc(m.from_name)} sizni ${lgU().s.replace("cha", "")} dueliga chaqiryapti!</b></div>
       <div class="two"><button class="btn ghost" data-dno="${m.id}">Rad etish</button><button class="btn" data-dok="${m.id}">⚔️ Qabul qilish</button></div></div>`).join("")}
     ${chIn.map(m => `<div class="dban ch"><div><small>📨 Chaqiruv</small><b>${m.mine ? "Siz chaqiruv yaratdingiz" : `${esc(m.from_name)} sizga chaqiruv yubordi`}${m.op_fin ? `: ${m.op_fin.ok}/${m.n} · ${Math.round(m.op_fin.ms / 1000)} s` : ""}</b></div>
@@ -4476,6 +4481,7 @@ async function renderBookDuel(){
   const res = h => h.winner === S.me.id ? "🏆" : h.winner === 0 ? "🤝" : "💪";
   const sel = S.bkDuel.b != null ? L.books.find(x => x.b === S.bkDuel.b) : null;
   $("#app").innerHTML = `<div class="bpbar"><button class="ico" id="bdBack" aria-label="Orqaga">‹</button><span>⚔️ Kitob dueli</span><span style="width:34px"></span></div>
+    ${dAllHtml(L)}
     ${inv.map(m => `<div class="dban in"><div><small>${DM[m.mode][0]} ${DM[m.mode][1]} · 📚 ${esc(m.book || "")} · ${fmtS(m.expires - dNow())} ichida</small><b>${esc(m.from_name)} sizni duelga chaqiryapti!</b></div>
       <div class="two"><button class="btn ghost" data-dno="${m.id}">Rad etish</button><button class="btn" data-dok="${m.id}">⚔️ Qabul qilish</button></div></div>`).join("")}
     ${chIn.map(m => `<div class="dban ch"><div><small>📨 Chaqiruv · 📚 ${esc(m.book || "")}</small><b>${m.mine ? "Siz chaqiruv yaratdingiz" : `${esc(m.from_name)} sizga chaqiruv yubordi`}${m.op_fin ? `: ${m.op_fin.ok}/${m.n} · ${Math.round(m.op_fin.ms / 1000)} s` : ""}</b></div>
@@ -5917,7 +5923,8 @@ function dbxPaint(items){
   el.innerHTML = `<div class="dtin"><b>${live ? `${DM[it.mode] ? DM[it.mode][0] : "⚔️"} ${esc(it.from_name)} sizni ${esc((DM[it.mode] || ["", "duel"])[1].toLowerCase())}ga chaqiryapti!` : `📨 ${esc(it.from_name)} sizga chaqiruv yubordi`}</b>
       ${it.label ? `<small>${esc(it.label)}</small>` : ""}${w ? `<small class="dtw">⚠️ ${w.all === 1 ? "Siz bu unitdan" : `Siz ${w.n} ta qismdan`} hali ${w.pass || 50}% ishlamagansiz</small>` : ""}
       ${live && it.expires ? `<small class="dtt" data-exp="${it.expires}"></small>` : ""}</div>
-    <div class="dtb"><button class="btn ghost" data-dtx>${live ? "Rad etish" : "Keyinroq"}</button><button class="btn" data-dty>${live ? "⚔️ Qabul qilish" : "▶ Javob berish"}</button></div>`;
+    <div class="dtb"><button class="btn ghost" data-dtx>${live ? "Rad etish" : "Keyinroq"}</button><button class="btn" data-dty>${live ? "⚔️ Qabul qilish" : "▶ Javob berish"}</button></div>
+    ${items.filter(x => x.state === "invite" || x.state === "async").length > 1 ? `<button class="dall" data-dall>✕ Hamma chaqiruvni rad etish</button>` : ""}`;
   const tick = () => { const e = el.querySelector("[data-exp]"); if (e) e.textContent = `⏳ ${fmtS(+e.dataset.exp - dNow())} ichida javob bering`; };
   tick(); clearInterval(DBX.tt); DBX.tt = setInterval(() => { if (!el.isConnected) return clearInterval(DBX.tt); tick(); }, 1000);
   el.querySelector("[data-dtx]").onclick = async () => { haptic(); DBX.hide.add(it.id); el.remove();
@@ -5930,6 +5937,21 @@ function dbxPaint(items){
     try { const r = await api("/fapi/duel/inbox", { action:"accept", match:it.id }); DBX.joined.add(it.id); el.remove(); dbxOpen({ ...it, view:r.view || it.view }, true); }
     catch(e){ toast(e.message); el.remove(); DBX.hide.add(it.id); } };
 }
+/* 🚫 Hamma kelgan taklif va chaqiruvlarni birdan rad etish — har bir duel sahifasida va tepadagi bannerda bitta tugma */
+const dAllHtml = L => { const o = (L && L.open) || [], n = o.filter(m => !m.mine && (m.state === "invite" || m.state === "async" && !m.my_fin)).length;
+  return n > 1 || n && o.length >= 6 ? `<div class="dallw"><button class="dall" data-dall>✕ Hamma chaqiruvni rad etish</button></div>` : ""; };
+async function dAllNo(b){
+  b.disabled = true; haptic();
+  try {
+    const q = await api("/fapi/duel/inbox", { action:"decline_all", dry:1 });
+    if (!q.n) toast("Javobsiz chaqiruv yo‘q");
+    else { const nm = q.names.slice(0, 5).join(", ") + (q.names.length > 5 ? ` va yana ${q.names.length - 5} kishi` : "");
+      if (!await confirmBox(`${q.n} ta duel chaqiruvi rad etilsinmi?\n\n${nm}`)) { b.disabled = false; return; }
+      const r = await api("/fapi/duel/inbox", { action:"decline_all" }); haptic("medium"); toast(`${r.n} ta chaqiruv rad etildi`); }
+    MEM.clear(); const el = document.getElementById("duelTop"); if (el) el.remove();
+    if (document.querySelector("#app .dban")) render();
+  } catch(e){ toast(e.message); b.disabled = false; } }
+document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-dall]"); if (b) { e.stopPropagation(); dAllNo(b); } });
 async function dbxPoll(){
   if (DBX.busy || DEMO || !tg || !tg.initData || document.visibilityState === "hidden" || !S.me) return;
   DBX.busy = true;

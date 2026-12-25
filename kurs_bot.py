@@ -5885,10 +5885,13 @@ def duel_view(course) -> str:
 @api
 async def f_duel_inbox(request, body):
     """📬 Duel qutisi — ilova ochiq turganda har ~3 s: menga kelgan takliflar / chaqiruvlar va boshlangan jonli duellar (hamma turdagi).
-    POST {action: accept|decline, match} — qaysi sahifada bo'lishidan qat'i nazar qabul qilish."""
+    POST {action: accept|decline, match} — qaysi sahifada bo'lishidan qat'i nazar qabul qilish.
+    POST {action: decline_all, dry?} — menga kelgan hamma javobsiz taklif va chaqiruvlarni birdan rad etish (dry — faqat soni va ismlar)."""
     uid = request["uid"]
     t = duel_clock()
     if request.method == "POST":
+        if body.get("action") == "decline_all":
+            return await duel_decline_all(uid, bool(body.get("dry")))
         m = await db.fetchrow("SELECT a, b, course FROM kurs_duel_match WHERE id=?", int(body.get("match") or 0))
         if not m or uid not in (m["a"], m["b"]):
             raise FamError("Duel topilmadi.", 404)
@@ -5909,6 +5912,24 @@ async def f_duel_inbox(request, body):
                       "mine": x["mine"], "label": cf.get("label") or (f"📚 {x['book']}" if x.get("book") else "") or (f"{LG_DUEL[duel_lg(m['course'])][0]} {LG_DUEL[duel_lg(m['course'])][1]} tili dueli" if duel_lg(m["course"]) in LG_DUEL else ""), "warn": cf.get("warn"),
                       "expires": x.get("expires"), "view": duel_view(m["course"]), "course": m["course"], "says": x.get("says")})
     return {"now": t, "items": items}
+
+
+async def duel_decline_all(uid, dry=False) -> dict:
+    """🚫 Menga kelgan, hali boshlamagan taklif va chaqiruvlar (hamma turdagi) birdan rad etiladi.
+    O'zim yuborganlarim, boshlagan / o'ynab bo'lganlarim va jonli duellarga tegilmaydi."""
+    rows = await db.fetch("SELECT id FROM kurs_duel_match WHERE b=? AND a<>? AND state IN ('invite', 'async') ORDER BY id DESC LIMIT 300", uid, uid)
+    n, who, me = 0, [], str(uid)
+    for r in rows:
+        async with _duel_locks.setdefault(r["id"], asyncio.Lock()):
+            m, d = await duel_load(r["id"])
+            if m["state"] not in ("invite", "async") or me in (d.get("st") or {}) or me in (d.get("fin") or {}):
+                continue
+            n += 1
+            who.append(member_name(m["a"]))
+            if not dry:
+                m["state"] = "declined"
+                await duel_save(m, d)
+    return {"ok": True, "n": n, "names": list(dict.fromkeys(who))}
 
 
 def duel_opp(uid, v=None):
