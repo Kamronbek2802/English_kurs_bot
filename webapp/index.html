@@ -1097,7 +1097,7 @@ html.qp.qpc #qpMini{opacity:1;visibility:visible}html:not(.qp) #qpMini{display:n
 #qpMini.tms .tmc{animation:tmTush .32s cubic-bezier(.2,.9,.25,1)}@keyframes tmTush{from{transform:translateY(-100%)}}
 @media (prefers-reduced-motion:reduce){#qpMini.tms .tmc{animation:none}}
 .pfb{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:600 18px/1 var(--display);background:var(--me-soft);color:var(--me-ink);border:1px solid var(--line)}
-.hdr>.hdt{flex:1;min-width:0}html.qp #app>.hdr .pfb,html.qp #app>.bpbar .pfb{background:#fff;color:var(--qc);border:0;box-shadow:0 0 0 3px rgba(255,255,255,.28)}
+html:not(.qp) .pchq{display:none}.hdr>.hdt{flex:1;min-width:0}html.qp #app>.hdr .pfb,html.qp #app>.bpbar .pfb{background:#fff;color:var(--qc);border:0;box-shadow:0 0 0 3px rgba(255,255,255,.28)}
 </style>
 </head>
 <body>
@@ -1522,16 +1522,17 @@ function drawNav(){
   $("#nav").querySelectorAll("[data-t]").forEach(b => b.onclick = () => { S.pSec = null; if (S.tab === b.dataset.t) { MEM.clear(); if (["kurs", "lugat", "duel"].includes(b.dataset.t)) { S.kDay = null; S.kMock = null; S.kPart = null; S.kView = null; S.kDuelM = null; } if (b.dataset.t === "books") { S.bkTab = null; S.bkBook = null; S.bkRead = null; S.bkDuel = null; } if (b.dataset.t === "spirit") { S.spView = null; S.spSub = "main"; } if (b.dataset.t === "goals") S.goSub = "home"; if (b.dataset.t === "money") { S.mFull = 0; S.mDay = null; } } if (S.tab !== b.dataset.t) { S.kDay = null; S.kMock = null; S.kPart = null; S.kView = null; S.kDuelM = null; } S.tab = b.dataset.t; haptic(); render(); window.scrollTo(0, 0); });
 }
 const pfAva = () => esc(S.me.emoji || (S.me.name || "?").trim()[0] || "?");      // 👤 profil belgisi → «A’zo kartasi»
+const goSet = () => (admMode() ? openAdmSettings : openSettings)();          // ⚙️ sozlama — profil içida
 const goProf = () => { haptic(); openProfile(S.me.id); };
 function header(title, sub){
   return `${DEMO ? `<p class="demo">Namuna rejimi — haqiqiy ma’lumotlar Telegram ichida</p>` : ""}
     <div class="hdr">${S.me ? `<button class="pfb" id="pfBtn" aria-label="Profil">${pfAva()}</button>` : ""}<div class="hdt"><h1>${title}</h1>${sub || isMgr() || S.staff ? `<small>${isMgr() ? `<span class="role">Menejer</span> ` : S.staff ? roleBtn() : ""}${sub || ""}</small>` : ""}</div>
-      <div style="display:flex;gap:6px;align-items:center">${S.me && !isMgr() && !admMode() ? `<button class="cpill hdc" id="hdCoin" aria-label="Tangalar: ${S.coins ?? 0}">🪙 <b>${S.coins ?? 0}</b></button>` : ""}${S.me && S.me.school_bot ? `<button class="ico" id="schBot" aria-label="Maktab ilovasiga o‘tish" title="Maktab">🏫</button>` : ""}${dual() ? `<button class="ico rolesw" id="roleSw" aria-label="Rolni almashtirish">${isMgr() ? "⭐" : "👤"}</button>` : ""}<button class="ico" id="setBtn" aria-label="Sozlamalar">⚙️</button></div></div>`;
+      <div style="display:flex;gap:6px;align-items:center">${S.me && !isMgr() && !admMode() ? `<button class="cpill hdc" id="hdCoin" aria-label="Tangalar: ${S.coins ?? 0}">🪙 <b>${S.coins ?? 0}</b></button>` : ""}${S.me && S.me.school_bot ? `<button class="ico" id="schBot" aria-label="Maktab ilovasiga o‘tish" title="Maktab">🏫</button>` : ""}${dual() ? `<button class="ico rolesw" id="roleSw" aria-label="Rolni almashtirish">${isMgr() ? "⭐" : "👤"}</button>` : ""}${S.me ? "" : `<button class="ico" id="setBtn" aria-label="Sozlamalar">⚙️</button>`}</div></div>`;
 }
 function bindHeader(){
   const pb = $("#pfBtn"); if (pb) pb.onclick = goProf;
   const rt = $("#roleTg"); if (rt) rt.onclick = e => { e.stopPropagation(); setMode(admMode() ? "member" : "admin"); };
-  $("#setBtn").onclick = admMode() ? openAdmSettings : openSettings;
+  const st = $("#setBtn"); if (st) st.onclick = goSet;
   const hc = $("#hdCoin"); if (hc) hc.onclick = e => { e.stopPropagation(); haptic(); kCoins().catch(er => toast(er.message)); };
   const sb = $("#schBot"); if (sb) sb.onclick = () => { haptic(); const u = S.me.school_bot; if (tg && tg.openTelegramLink && !DEMO) tg.openTelegramLink(u); else window.open(u, "_blank"); };
   const rs = $("#roleSw"); if (rs) rs.onclick = () => {
@@ -4665,6 +4666,7 @@ async function renderBookHome(){
   const mt = (id, ic, big, sub, c, extra = "") => `<button class="mtl ${c}" data-bk="${id}"><b>${big}</b><span>${sub}</span>${extra}<i aria-hidden="true">${ic}</i></button>`;
   const qp = st.quiz_total ? Math.round(100 * st.quiz_done / st.quiz_total) : 0;
   $("#app").innerHTML = header("Kitobxonlik", mine ? `${hi}, ${esc(S.me.name)}` : `${esc(nameOf(S.spUser))}ning kitoblari`) + `
+    ${others.length ? `<div class="chips pch pchq">${[{ id:S.me.id, name:"Mening kitoblarim" }, ...others].map(x => `<button data-spu="${x.id}" aria-pressed="${x.id === S.spUser}">${esc(x.name)}</button>`).join("")}</div>` : ""}
     ${mine ? "" : `<button class="btn ghost" data-spu="${S.me.id}" style="width:100%;margin-bottom:10px">← Mening kitoblarim</button>`}
     ${cur ? `<div class="bkhero" data-bopen="${cur.id}">${bCover(cur, "md")}
       <div class="bkh"><span class="bkey">${R.length > 1 ? `DAVOM ETING · ${R.length} ta kitob` : "DAVOM ETING"}</span><b>${esc(cur.title)}</b><small>${esc(cur.author || "")}</small>
@@ -5584,7 +5586,7 @@ async function openStory(kind){
 
 /* 🪪 A’zo kartasi — hammaga ko‘rinadi (bloklanganlardan tashqari): daraja, IELTS ball, duel, kurs, so‘zlar, kitoblar */
 async function openProfile(id){
-  let p; try { p = await api(`/fapi/profile?id=${id}`); } catch(e){ return toast(e.message); }
+  let p; try { p = await api(`/fapi/profile?id=${id}`); } catch(e){ toast(e.message); if (id === S.me.id) goSet(); return; }
   const L = p.lvl, D = p.duel, K = p.kurs, lp = Math.round(100 * L.cur / Math.max(1, L.need));
   const seen = p.on ? `<b style="color:#1a9d5a">🟢 hozir ilovada</b>` : p.at ? "oxirgi kirish: " + esc(String(p.at).replace("T", " ")) : "ilovaga hali kirmagan";
   const kpi = (ic, v, t) => `<div class="kpi" style="text-align:center"><div style="font-size:18px">${ic}</div><b style="font-size:19px;display:block">${v}</b><span style="font-size:11.5px;color:var(--ink-2)">${t}</span></div>`;
@@ -5593,6 +5595,7 @@ async function openProfile(id){
     <div class="khero" style="align-items:center"><div class="kgoal" style="font-size:30px;color:#1F2A2E;font-weight:800">${esc(p.emoji || (p.name || "?")[0])}</div>
       <div style="flex:1;min-width:0"><small>${p.role === "admin" ? "⭐ Admin · " : p.role === "manager" ? "🛠 Menejer · " : ""}${p.friend ? "🤝 do‘st · " : ""}qo‘shilgan ${esc(p.joined || "")}</small>
         <b style="display:block;font-size:19px">${esc(p.name)}</b><p style="margin:2px 0 0">${p.username ? "@" + esc(p.username) + " · " : ""}${seen}</p></div></div>
+    ${p.me ? `<button class="btn ghost" id="pfSet" style="width:100%;margin:0 0 10px">⚙️ Sozlamalar</button>` : ""}
     <div class="card"><div style="display:flex;justify-content:space-between;align-items:baseline"><b>⭐ ${L.n}-daraja · ${esc(L.title)}</b><small class="muted">${L.xp} XP</small></div>
       <div class="bar" style="margin:8px 0 4px"><i style="width:${lp}%"></i></div><small class="muted">Keyingi darajagacha ${L.need - L.cur} XP (XP — topilgan tangalar)</small></div>
     <div class="kpis k3">${kpi("🎯", K && K.band != null ? K.band : "—", "IELTS ball" + (K && K.target ? ` · maqsad ${esc(String(K.target))}` : ""))}${kpi("⚔️", p.elo.r, esc(p.elo.t))}${kpi("🔥", K ? K.streak : 0, "kunlik zanjir")}</div>
@@ -5604,6 +5607,7 @@ async function openProfile(id){
     ${p.reading.length ? `<span class="lbl">📖 Hozir o‘qiyapti</span><div class="list">${p.reading.map(b => `<div class="item"><span style="font-size:20px">${b.fmt === "audio" ? "🎧" : "📖"}</span><div class="body"><div class="t">${esc(b.title)}</div>
       <div class="meta">${b.author ? esc(b.author) + " · " : ""}${b.current}${b.pages ? ` / ${b.pages} ${b.fmt === "audio" ? "daq" : "bet"} · ${b.pct}%` : "-bet"}${b.today ? ` · bugun +${b.today}` : ""}</div></div></div>`).join("")}</div>` : ""}
     ${p.me ? `<button class="btn" id="pfStory" style="width:100%;margin-top:4px">📲 Natijamni hikoyaga ulashish</button>` : `<div class="acts">${p.meet ? `<button class="btn" id="pfDuel">⚔️ Duelga chaqirish</button>` : ""}<button class="btn ghost" id="pfBooks">📚 Kitoblari</button></div>`}`, { full:false });
+  const pz = $("#pfSet"); if (pz) pz.onclick = () => { closeSheet(); haptic(); goSet(); };
   const ps = $("#pfStory"); if (ps) ps.onclick = () => { haptic(); openStory("me"); };
   const du = $("#pfDuel"); if (du) du.onclick = () => { closeSheet(); S.duelVs = p.id; S.tab = "duel"; haptic(); render(); window.scrollTo(0, 0); };
   const bk = $("#pfBooks"); if (bk) bk.onclick = () => { closeSheet(); S.pnames = S.pnames || {}; S.pnames[p.id] = p.name; S.spUser = p.id; S.bkTab = null; S.bkBook = null; S.tab = "books"; haptic(); render(); window.scrollTo(0, 0); };
@@ -6172,11 +6176,11 @@ function qpModel(A, bar){
   const M = { hide:[] }, vt = A.getBoundingClientRect().top;
   const far = e => { if (e._qpF === undefined) e._qpF = !e.classList.contains("qpsrc") && e.getBoundingClientRect().top - vt > 320; return e._qpF; };
   const past = e => e.getBoundingClientRect().bottom < 40;
-  const pc = [...A.querySelectorAll(".kcs")].find(qpVis);
+  const pc = [...A.querySelectorAll(".kcs, .pch")].find(qpVis);
   if (pc) { const K = [...pc.querySelectorAll("button")], c = K.find(b => b.getAttribute("aria-pressed") === "true") || K[0], o = K.filter(b => b !== c);
     const g = { t:qpTxt(c), two:K.length === 2, dot:(o.map(b => b.querySelector(".pdot")).find(Boolean) || c.querySelector(".pdot") || {}).outerHTML || "", to:K.length === 2 ? qpTxt(o[0]) : "",
       fn:() => { if (K.length === 2) return o[0].click(); haptic();
-        sheet(`<h3>Qaysi kurs?<button data-close aria-label="Yopish">✕</button></h3><div class="list">${K.map((b, i) => `<button class="item" data-qk="${i}" style="width:100%;text-align:left"><div class="body"><div class="t">${b === c ? "✓ " : ""}${esc(qpTxt(b))}</div></div></button>`).join("")}</div>`);
+        sheet(`<h3>${pc.matches(".pch") ? "Kimning kitoblari?" : "Qaysi kurs?"}<button data-close aria-label="Yopish">✕</button></h3><div class="list">${K.map((b, i) => `<button class="item" data-qk="${i}" style="width:100%;text-align:left"><div class="body"><div class="t">${b === c ? "✓ " : ""}${esc(qpTxt(b))}</div></div></button>`).join("")}</div>`);
         document.querySelectorAll("[data-qk]").forEach(x => x.onclick = () => { const b = K[+x.dataset.qk]; closeSheet(); if (b !== c && b.isConnected) b.click(); }); } };
     if (!far(pc)) { M.g = g; M.hide.push(pc); } else if (past(pc)) M.g2 = g; }
   const per = e => { const B = [...e.querySelectorAll("button")], b = e.querySelector("b") || e.querySelector("span"), sm = e.querySelector("small");
@@ -6214,7 +6218,7 @@ function qpSync(){
   let mb = $("#qpMini");
   if (!mb) { mb = document.createElement("div"); mb.id = "qpMini"; mb.innerHTML = `<div class="tmc"></div>`; const t = document.createElement("div"); t.id = "qpTop"; document.body.append(t, mb); }
   // sahifaning öz yopişqoq qatori bölsa (dars, mutolaa, kitob paneli) — surilganda tomçi çiqmaydi
-  QP.bar = bar; QP.no = !bar || !!A.querySelector('.mbar, .kuh, .hlbar, .appin, .bkap, [style*="position:sticky"]') || document.body.classList.contains("nb");
+  QP.bar = bar; QP.no = !bar || !!A.querySelector('#mBar, .kuh, .hlbar, .appin, .bkap, [style*="position:sticky"]') || document.body.classList.contains("nb");
   R.classList.toggle("qph", !!bar && !document.body.classList.contains("nb"));
   // Telegram sarlavhasi (töliq ekran bölmaganda) — qalpoq rangida
   if (TGV8 && tg.setHeaderColor) { const c = getComputedStyle(R).getPropertyValue(bar ? "--qc" : "--paper").trim(); if (c && c !== QP.hc) { QP.hc = c; try { tg.setHeaderColor(c); } catch(e){} } }
@@ -6330,7 +6334,7 @@ window.ANIM_CFG = { box:"#app", bars:".hdr, .bpbar" };
 (function(){
   const app = document.getElementById("app"); if (!app || !window.ResizeObserver) return;
   const R = document.documentElement, NS = "http://www.w3.org/2000/svg", RM = matchMedia("(prefers-reduced-motion: reduce)");
-  const STICKY = '.mbar, .kuh, .hlbar, .appin, .bkap, [style*="position:sticky"]';
+  const STICKY = '#mBar, .kuh, .hlbar, .appin, .bkap, [style*="position:sticky"]';
   const fon = document.createElement("div"); fon.id = "tmFon"; fon.hidden = true;
   const chiz = document.createElementNS(NS, "svg"); chiz.id = "tmChiz"; chiz.setAttribute("aria-hidden", "true"); chiz.style.display = "none";
   const yol = document.createElementNS(NS, "path"); chiz.appendChild(yol);
