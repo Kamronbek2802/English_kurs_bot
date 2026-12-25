@@ -3693,10 +3693,15 @@ async def page(request):
 
 
 
-SW_JS = """const C = "kurs-v2";
-/* ⚡ Sahifa keshdan darhol ochiladi (sekin internetda ham), fonda yangisi yuklanadi; ETag o'zgarsa — ilovaga «yangilandi» xabari */
+SW_JS = """const C = "kurs-v3";
+/* ⚡ Sahifa avval serverdan (o'zgarmagan bo'lsa 304 — tez); 2 soniyada javob kelmasa yoki xato bo'lsa — keshdan ochiladi,
+   yangisi fonda yuklanadi va ETag o'zgargan bo'lsa ilovaga «yangilandi» xabari boradi */
 self.addEventListener("install", e => self.skipWaiting());
-self.addEventListener("activate", e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())));
+self.addEventListener("activate", e => e.waitUntil((async () => {
+  const eski = (await caches.keys()).filter(k => k !== C);
+  await Promise.all(eski.map(k => caches.delete(k))); await self.clients.claim();
+  if (eski.length) (await self.clients.matchAll({ type:"window" })).forEach(c => c.postMessage({ t:"upd" }));   // eski kesh bilan ochilgan oyna
+})()));
 self.addEventListener("fetch", e => {
   const r = e.request, u = new URL(r.url);
   if (r.method !== "GET") return;
@@ -3705,17 +3710,20 @@ self.addEventListener("fetch", e => {
   const key = page ? "/app" : r.url;
   e.respondWith(caches.open(C).then(async cache => {
     const old = await cache.match(key);
+    let kech = false;                                                     // sahifa keshdan berib bo'lindi
     const net = fetch(r).then(async res => {
       if (res.ok || res.type === "opaque") {
         await cache.put(key, res.clone());
-        if (page && old && res.headers.get("ETag") && old.headers.get("ETag") !== res.headers.get("ETag")) {
+        if (page && kech && old && res.headers.get("ETag") && old.headers.get("ETag") !== res.headers.get("ETag")) {
           (await self.clients.matchAll({ type:"window" })).forEach(c => c.postMessage({ t:"upd" }));
         }
       }
-      return res;
+      return page && old && res.status >= 500 ? old : res;               // bot qayta ishga tushayotganda ham ochiladi
     }).catch(() => old || Response.error());
-    if (old) { e.waitUntil(net.catch(() => {})); return old; }
-    return net;
+    if (!old) return net;
+    e.waitUntil(net.catch(() => {}));
+    if (!page) return old;
+    return Promise.race([net, new Promise(ok => setTimeout(() => { kech = true; ok(old.clone()); }, 2000))]);
   }));
 });
 """
