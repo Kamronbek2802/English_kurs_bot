@@ -1057,8 +1057,8 @@ html.tmsur #app>.hdr.tomchi h1{font-size:17px;white-space:nowrap;overflow:hidden
 @media (prefers-reduced-motion:reduce){#tmFon,#tmChiz{transition:none}}
 /* 💧 Yangi tomçi (2026-12-25, Maktab va Oila ilovalari bilan bir uslub): telefonda sarlavha — rangli qalpoq, hoşiyasi örtadan osilib tuşadi,
    içida kurs tanlaş. Rangi tanlangan dizaynga (A–E) qarab. Faqat html.qp (telefon); keng ekran (wd) eski şişa tomçida. Mantiq — qpSync() */
-:root{--qc:#0B6F62;--qn:var(--paper);--qs:var(--sheet);--qi:var(--ink);--qa:var(--me-ink);--ql:var(--line)}
-:root[data-skin="A"]{--qc:#4338CA}:root[data-skin="B"]{--qc:#3D2C96;--qn:#131129}:root[data-skin="C"]{--qc:#0E7C70}:root[data-skin="D"]{--qc:#4A2BB8;--qn:#755DFA;--qs:#fff;--qi:#2B1766;--qa:#6D3DF0;--ql:#E3DBFA}:root[data-skin="E"]{--qc:#1D2A4D}
+:root{--qc:#0B6F62;--qs:var(--sheet);--qi:var(--ink);--qa:var(--me-ink);--ql:var(--line)}
+:root[data-skin="A"]{--qc:#4338CA}:root[data-skin="B"]{--qc:#3D2C96}:root[data-skin="C"]{--qc:#0E7C70}:root[data-skin="D"]{--qc:#4A2BB8;--qs:#fff;--qi:#2B1766;--qa:#6D3DF0;--ql:#E3DBFA}:root[data-skin="E"]{--qc:#1D2A4D}
 #qpTop{position:fixed;left:0;right:0;top:0;height:var(--topoff);background:var(--qc);z-index:14;pointer-events:none;display:none}
 html.qp.qph #qpTop{display:block}
 html.qp.fs body{padding-top:var(--topoff)}
@@ -1073,13 +1073,10 @@ html.qp #app>.hdr .role{background:#fff;color:var(--qc);box-shadow:none}
 html.qp #app>.bpbar span{color:#fff;font-size:15px}
 html.qp #app>.qpd{border-radius:0;padding-top:9px;padding-bottom:40px;margin-bottom:28px}
 html.qp #app>.hdr{gap:12px}html.qp .qpsrc{display:none!important}
-.tmc{--tq:14px;display:flex;justify-content:center;pointer-events:none}
+.tmc{display:flex;justify-content:center;pointer-events:none}
 .qpd>.tmc{position:absolute;left:0;right:0;top:calc(100% - 32px);z-index:4}
-.tmc .tmq{position:relative;min-width:0;max-width:calc(100% - 64px);height:32.5px;background:var(--qn);padding:5px 5px 0;border-radius:21px 21px 0 0;pointer-events:auto}
-.tmc .tmq::before,.tmc .tmq::after{content:"";position:absolute;bottom:0;width:var(--tq);height:var(--tq)}
-.tmc .tmq::before{right:calc(100% - .5px);background:radial-gradient(circle at 0 0,transparent calc(var(--tq) - .5px),var(--qn) var(--tq))}
-.tmc .tmq::after{left:calc(100% - .5px);background:radial-gradient(circle at 100% 0,transparent calc(var(--tq) - .5px),var(--qn) var(--tq))}
-.tmk{display:flex;align-items:center;height:40px;min-width:0;border-radius:17px;box-shadow:0 3px 10px rgba(15,30,40,.16),0 0 0 1px var(--line);background:var(--qs);color:var(--qi);overflow:hidden}
+.tmc .tmq{position:relative;min-width:0;max-width:calc(100% - 64px);height:32.5px;padding:5px 5px 0;pointer-events:auto}
+.tmk{display:flex;align-items:center;height:40px;min-width:0;border-radius:17px;box-shadow:0 3px 10px rgba(15,30,40,.18),0 0 0 .5px rgba(15,30,40,.1);background:var(--qs);color:var(--qi);overflow:hidden}
 .tmk>*{position:relative;display:flex;align-items:center;gap:6px;height:100%;min-width:0;padding:0 13px;font-weight:600;font-size:14.5px;line-height:1.2;white-space:nowrap;color:var(--qi)}
 .tmk>*+*::before{content:"";position:absolute;left:0;top:11px;bottom:11px;width:1px;background:var(--ql)}
 .tmk>.tmd{flex:0 1 auto;max-width:58vw;padding:0}.tmk>.tmd::before,.tmk>.tmd+.tma::before{display:none}
